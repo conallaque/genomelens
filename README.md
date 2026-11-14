@@ -2,25 +2,38 @@
 
 **Health economics for genomic decisions: what a finding is worth, against what comparator, and how well the evidence supports the number.**
 
-**Who built it.** **Conall R. Aque**, an applied economist (M.S. candidate in Commerce and Economic Development, Financial Economics, Northeastern University, expected spring 2027), looking for a **full-time role in health economics, HEOR, real-world evidence or health technology assessment**. GenomeLens is my portfolio project. I conceived and directed it: I set its research and methodological requirements, evaluated its outputs, identified their limitations and oversaw the corrections. AI tools (Anthropic's Claude and OpenAI's ChatGPT) wrote the code and the documents under that direction ([details](#creator-role-and-ai-assisted-development)). Contact: [github.com/conallaque](https://github.com/conallaque)
+GenomeLens is an independently directed research project examining how genomic findings can inform health-economic decisions. It links findings to the clinical decisions they may change and examines incremental costs, quality-adjusted life-years (QALYs), cost-effectiveness, and net monetary benefit against stated comparators.
 
-**What it does.** It connects a genetic finding to the clinical decision it could change, values that decision against a named comparator the way a health-economics team would (quality-adjusted life-years, incremental cost-effectiveness ratios, net monetary benefit at a stated threshold), and labels every number as a published model's result, a hypothetical scenario, a measured null or a withheld figure.
+The emphasis is on evidence provenance and defensible interpretation: published-model results are distinguished from hypothetical scenarios, measured nulls, and findings for which an economic estimate is not supportable. GenomeLens does not assign a universal monetary value to a genome.
 
-**What it demonstrates.** Applied cost-effectiveness and cost-utility modeling; comparator and model selection; evidence synthesis and uncertainty; deterministic software testing; the line between economic modeling and clinical validation; and the refusal to monetize what the evidence cannot support.
+**Author:** Conall R. Aque, M.S. candidate in Commerce and Economic Development (Financial Economics), Northeastern University (expected spring 2027). I conceived and directed the project, defined its research and methodological requirements, reviewed outputs, and oversaw corrections. Code and documents were written using AI tools under that direction; the [development disclosure](#creator-role-and-ai-assisted-development) describes my role in full. I am interested in full-time opportunities in HEOR, real-world evidence, and health technology assessment. [Contact](https://github.com/conallaque).
 
-**Featured HEOR demonstration:** [a six-page report on one genome: a hypothetical scenario at age 45, with its comparator, counterfactual, uncertainty and evidence evaluation](demonstrations/v1.11/featured/GenomeLens_public_six_page_HEOR_report_hu4AE0F2.pdf) (public edition; the model's inputs are not published).
+## Research status
 
-**Inspect first (four reports):** [1. Lynch syndrome at age 30: a calculation derived from a published model](demonstrations/v1.11/GenomeLens_public_demonstration_hu4AE0F2_age30.pdf) · [2. the same carrier at age 45: an explicitly hypothetical scenario](demonstrations/v1.11/GenomeLens_public_demonstration_hu4AE0F2.pdf) · [3. CYP3A5 and tacrolimus: a qualified measured null](demonstrations/v1.11/GenomeLens_public_demonstration_huB4DBD7.pdf) · [4. NUDT15: an actionable finding whose monetization is withheld](demonstrations/v1.11/GenomeLens_public_demonstration_huDEFDD1.pdf). The [four demonstrations](#four-demonstrations) below explain each. Demonstration 1 also has a **HEOR technical dossier** (public edition: the cost-effectiveness plane, model cards, a CHEERS 2022 map and the validation record; the model's inputs are not published): [HEOR dossier, age 30](demonstrations/v1.11/dossiers/GenomeLens_public_HEOR_dossier_hu4AE0F2_age30.pdf).
+**November 14, 2026.** GenomeLens is research software under active development. The v1.11 engine is private; this repository publishes selected sanitized demonstrations, research documentation, and public verification tools. The work has been tested for software behavior and reproducibility, but formal independent scientific validation against observed outcomes remains outstanding. It is not a clinical tool, regulatory-cleared product, or evidence of realized savings.
 
-**What supports the results.** Of 98 registered decision values (rows of the registry, not independent studies), 27 rest on 6 published analyses and 71 are hypothetical, assumption-based scenarios built here from published components or stated assumptions (60 of them first-pass pediatric models); a finding the evidence cannot support gets no dollar figure, never a zero · more than 11,000 automated tests in a private suite and 107 checks in a public verification suite (105 pass; 2 wait for a published table that is not shipped) · a 50-genome end-to-end run on public genomes · scripts, in Python and R, that recompute the arithmetic of one published table (the table is the publisher's and is not shipped).
+## At a glance
 
-**Limits.** No model has been externally validated; my oversight and the AI review passes are not independent validation. This is research software: not a clinical tool, not regulatory-cleared, not a claim of realized savings. The engine is private; the repository shows results, methods at a high level, and checks anyone can rerun. See the [limitations](docs/LIMITATIONS.md).
+| Area | Publicly documented evidence |
+|---|---|
+| Economic analysis | Incremental costs and QALYs, ICERs, net monetary benefit, uncertainty, and stated comparators |
+| Registered decision values | 98 registry rows: 27 based on six published analyses and 71 hypothetical, assumption-based scenarios; not 98 independent studies |
+| Software testing | v1.11 release-candidate private suite: 11,165 passed, 68 skipped, one environment-related failure ([details](docs/VALIDATION.md#v111-release-candidate)) |
+| End-to-end testing | 50 public research genomes processed with the v1.11 release candidate |
+| Public checks | 107 verification checks: 105 passed, two require a publisher's table that is not distributed |
+| Availability | Public examples and selected checks; production engine and proprietary research assets are not distributed |
 
-**Why this fits HEOR.** My training is in financial economics (discounting, decision under uncertainty, threshold reasoning); GenomeLens applies it to health decisions, and a separate public repository, [heor-model-replication](https://github.com/conallaque/heor-model-replication), rebuilds four published health-economic models from their printed parameters and reproduces the costs, effects, ICERs and dominance verdicts the papers report.
+## Review the work
 
-**Judgment behind the reports.** At age 45 neither candidate model of the colorectal-surveillance decision is clean, so the counted value is labeled a hypothetical scenario and not a supported estimate: the counted model's comparator (no surveillance) biases it upward, its death-only crediting pulls the other way, the published alternative is not counted because its penetrance is not corrected for ascertainment, and none of this is sized (the reports print the first and the third; the second is stated in [demonstration 2](#four-demonstrations) and the [limitations](docs/LIMITATIONS.md)). A cost-effectiveness result for one gene is not transferred to another (TPMT to NUDT15, demonstration 4).
+**Featured report:** [Six-page HEOR demonstration](demonstrations/v1.11/featured/GenomeLens_public_six_page_HEOR_report_hu4AE0F2.pdf), showing a modeled decision, its comparator, uncertainty, and evidence limitations. The published report is a reduced public edition; proprietary model inputs and structure are withheld.
 
-**Start here (60 seconds):** [four demonstrations](#four-demonstrations) → [how a decision is modeled](docs/ECONOMICS.md) → [what it cannot tell you](docs/LIMITATIONS.md) → [how to read a report](docs/HOW_TO_READ_THE_REPORTS.md)
+**Four contrasting demonstrations:** [Published-model calculation](demonstrations/v1.11/GenomeLens_public_demonstration_hu4AE0F2_age30.pdf) · [Hypothetical scenario](demonstrations/v1.11/GenomeLens_public_demonstration_hu4AE0F2.pdf) · [Measured null](demonstrations/v1.11/GenomeLens_public_demonstration_huB4DBD7.pdf) · [Economic estimate withheld](demonstrations/v1.11/GenomeLens_public_demonstration_huDEFDD1.pdf).
+
+**HEOR technical dossier:** [Public dossier for the published-model calculation (age 30)](demonstrations/v1.11/dossiers/GenomeLens_public_HEOR_dossier_hu4AE0F2_age30.pdf).
+
+**Methods and scrutiny:** [Economic methods](docs/ECONOMICS.md) · [Validation record](docs/VALIDATION.md) · [Research limitations](docs/LIMITATIONS.md) · [How to read the reports](docs/HOW_TO_READ_THE_REPORTS.md).
+
+A separate [HEOR model reproduction repository](https://github.com/conallaque/heor-model-replication) documents work rebuilding published economic models and checking their reported results.
 
 ---
 
