@@ -14,7 +14,7 @@ entirely on your own machine.
 ![genomic processing](https://img.shields.io/badge/genomic%20processing-local-purple)
 ![AI](https://img.shields.io/badge/AI-optional%2C%20local-purple)
 ![input](https://img.shields.io/badge/input-chip%20%2B%20whole--genome%20VCF-blue)
-![license](https://img.shields.io/badge/license-GL--NCREL%201.0%20(source--available)-lightgrey)
+![license](https://img.shields.io/badge/license-GL--NCREL%201.0%20%28source--available%29-lightgrey)
 
 GenomeLens supports 100% offline operation, including optional AI-assisted interpretation through locally installed Ollama models, once the required software, reference data and models have been downloaded. No internet connection is required during offline analysis.
 
