@@ -1,0 +1,61 @@
+# Carrier-panel variant coordinates, GRCh38, LEFT-ALIGNED CANONICAL FORM.
+#
+# WHY THIS FILE EXISTS. The carrier panel looks variants up by rsID, and a
+# whole-genome callset frequently carries none -- so a variant present in the
+# file was reported "untested" for want of a coordinate. Measured on a public
+# 30x genome: 30 of 47 panel entries had no coordinate, and every priced gene
+# in the reproductive arm was among them. rs113993960 is F508del, the
+# commonest cystic fibrosis allele in the world.
+#
+# WHY THE ALLELES ARE CANONICAL AND NOT AS DBSNP PRINTS THEM. An indel has many
+# valid spellings, so matching on strings misses and matching on a fuzzy
+# "same length change, nearby" rule is worse -- it can assign the WRONG
+# variant, which here means a wrong dollar figure and a wrong life-years
+# estimate. Every row below is left-aligned against
+# reference/genome/GRCh38.fa by core/variant_norm.py, the same algorithm
+# bcftools norm and vt normalize use, and its REF was verified against the
+# assembly. Two rows were REFUSED on that verification when built from dbSNP's
+# chrpos rather than SPDI's own 0-based position -- the check works.
+#
+# Positions and alleles derive from dbSNP SPDI, which is self-consistent;
+# dbSNP's `chrpos` uses a different convention for indels and must not be
+# paired with SPDI allele strings. Gene labels were cross-checked against
+# dbSNP's own annotation and disputed entries refused, because a coordinate
+# under a wrong gene label turns a dormant error into a testable one.
+#
+# Refresh: no builder is committed (the tools/refresh_carrier_coords.py named here earlier never was), so edit rows
+# by hand from dbSNP SPDI; tools/audit/audit_coordinate_quality.py and tools/builders/build_allele_reconciliation.py read it.
+rsid	chrom	pos_grch38	ref	alt	class	panel_gene	dbsnp_genes
+rs77931234	1	75761161	A	G	snv	ACADM	ACADM
+rs1800546	9	101427574	C	G	snv	ALDOB	ALDOB
+rs28940279	17	3499000	A	C	snv	ASPA	ASPA,SPATA22
+rs76151636	13	51944145	G	T	snv	ATP7B	ATP7B
+rs80357906	17	43057062	T	TG	delins	BRCA1	BRCA1
+rs80357914	17	43124027	ACT	A	del	BRCA1	BRCA1
+rs80359550	13	32340300	GT	G	del	BRCA2	BRCA2
+rs80338685	3	15645224	A	C	snv	BTD	BTD
+rs113993960	7	117559590	ATCT	A	delins	CFTR	CFTR,CFTR-AS1
+rs121908769	7	117509127	CTT	C	delins	CFTR	CFTR
+rs121909001	7	117559592	CTTT	C	del	CFTR	CFTR,CFTR-AS1
+rs75961395	7	117509123	G	A	snv	CFTR	CFTR
+rs78655421	7	117530975	G	A	snv	CFTR	CFTR
+rs61816761	1	152313385	G	A	snv	FLG	FLG,FLG-AS1
+rs75391579	9	34648170	A	G	snv	GALT	GALT
+rs421016	1	155235252	A	G	snv	GBA	GBA
+rs11549407	11	5226774	G	A	snv	HBB	HBB
+rs33930165	11	5227003	C	T	snv	HBB	HBB
+rs387906309	15	72346579	G	GGATA	delins	HEXA	HEXA
+rs763035	6	32427068	G	A	snv	HLA-B*57:01 (proxy)	-
+rs642961	1	209815925	A	G	snv	IRF6	-
+rs28940579	16	3243310	A	G	snv	MEFV	MEFV
+rs61752717	16	3243407	T	C	snv	MEFV	MEFV
+rs63750449	3	37047640	A	C	snv	MLH1	MLH1
+rs5030849	12	102852875	C	T	snv	PAH	PAH
+rs17580	14	94380925	T	A	snv	SERPINA1	SERPINA1
+rs121912745	17	44255708	G	A	snv	SLC4A1	SLC4A1
+rs120074118	11	6394536	TGCC	T	delins	SMPD1	SMPD1
+rs113993959	7	117587778	G	T	snv	CFTR	CFTR
+rs77010898	7	117642566	G	A	snv	CFTR	CFTR
+rs80034486	7	117652877	C	G	snv	CFTR	CFTR
+rs137852870	19	41424582	T	A	snv	BCKDHA	BCKDHA
+rs79761867	6	80168945	G	C	snv	BCKDHB	BCKDHB

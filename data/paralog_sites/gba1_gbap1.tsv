@@ -1,0 +1,72 @@
+# GBA1 versus GBAP1: the sites where the two sequences differ, in GRCh38 coordinates on chr1 (plus strand), for core/paralog_pooled.py. Gene locus GBA1 chr1:155,231,270-155,245,178;
+# pseudogene locus GBAP1 (Ensembl: GBA1LP) chr1:155,214,368-155,218,874. gene_allele is the base a GBA1 copy carries, paralog_allele the base a GBAP1 copy carries.
+# Derivation (clean room, reference and public data only; no third-party caller code): the 3,113 bp block GBA1 chr1:155,233,627-155,236,739 aligned to GBAP1 chr1:155,213,001-155,216,061 with bwa mem on the
+# product's GRCh38 (61 single-base differences; indels are not sites here), plus two sites the reference hides (its own GBAP1 carries the gene-like base at the GBA1 c.1483 and c.1497 equivalents) taken from
+# HG002's GIAB v5.0q benchmark truth (homozygous alternate at chr1:155,214,576 and 155,214,590). panel_*: the pooled gene-like fraction at the site across the 26 public 1000 Genomes genomes of the B21 panel
+# (two per population for 13 populations; the genome with an extra GBAP1 copy left out): median, quartiles, number of genomes with at least 15 informative reads. stable=1 when the median is within 0.42-0.58
+# and at most 8% of the genomes lie beyond +-0.2 of 0.5, and the HPRC release-1 pangenome VCF (88 haplotypes, region fetch) shows the other locus's base on fewer than 3 haplotypes; the four sites with stable=0
+# (chr1:155,235,379, 155,235,412, 155,235,540, 155,235,866) are polymorphic inside GBA1 or GBAP1 themselves and are never used.
+site_id	gene_pos	paralog_pos	gene_allele	paralog_allele	stable	panel_median_fx	panel_q1	panel_q3	panel_n_genomes	origin	note
+GBA1_155233639	155233639	155213012	G	A	1	0.506	0.462	0.574	25	reference difference	
+GBA1_155235203	155235203	155214576	C	G	1	0.528	0.497	0.559	25	learned from HG002 benchmark truth (GRCh38 GBAP1 carries the gene-like base here)	c.1497 (V460V) equivalent
+GBA1_155235217	155235217	155214590	C	G	1	0.517	0.485	0.554	25	learned from HG002 benchmark truth (GRCh38 GBAP1 carries the gene-like base here)	c.1483 (A456P) equivalent
+GBA1_155235252	155235252	155214625	A	G	1	0.522	0.476	0.596	25	reference difference	L444P (c.1448)
+GBA1_155235379	155235379	155214752	A	G	0	0.481	0.45	0.545	25	reference difference	polymorphic in GBA1: the paralog-like base is carried by 7 of 89 haplotypes of the HPRC release-1 pangenome VCF at the gene locus (and showed as a single shifted site in NA18939)
+GBA1_155235412	155235412	155214785	G	A	0	0.477	0.431	0.537	25	reference difference	polymorphic in GBAP1: the gene-like base is carried by 6 of 74 haplotypes of the HPRC release-1 pangenome VCF at the paralog locus (and showed as a single shifted site in NA18939)
+GBA1_155235540	155235540	155214913	T	C	0	0.254	0.193	0.485	25	reference difference	
+GBA1_155235727	155235727	155215100	C	G	1	0.522	0.468	0.552	25	reference difference	
+GBA1_155235866	155235866	155215184	A	G	0	0.568	0.518	0.789	25	reference difference	
+GBA1_155235918	155235918	155215236	A	G	1	0.494	0.471	0.51	25	reference difference	
+GBA1_155236097	155236097	155215415	G	C	1	0.479	0.423	0.517	25	reference difference	
+GBA1_155236102	155236102	155215420	T	C	1	0.438	0.419	0.493	25	reference difference	
+GBA1_155236129	155236129	155215447	T	C	1	0.493	0.455	0.54	25	reference difference	
+GBA1_155236145	155236145	155215463	G	C	1	0.5	0.451	0.521	25	reference difference	
+GBA1_155236175	155236175	155215493	G	A	1	0.494	0.434	0.564	25	reference difference	
+GBA1_155236190	155236190	155215508	A	G	1	0.493	0.426	0.537	25	reference difference	
+GBA1_155236195	155236195	155215513	G	C	1	0.487	0.429	0.53	25	reference difference	
+GBA1_155236199	155236199	155215517	G	T	1	0.494	0.443	0.537	25	reference difference	
+GBA1_155236200	155236200	155215518	A	G	1	0.5	0.436	0.541	25	reference difference	
+GBA1_155236213	155236213	155215531	G	C	1	0.494	0.448	0.544	25	reference difference	
+GBA1_155236245	155236245	155215563	C	T	1	0.481	0.443	0.521	25	reference difference	
+GBA1_155236320	155236320	155215638	G	A	1	0.493	0.451	0.532	25	reference difference	
+GBA1_155236366	155236366	155215684	C	T	1	0.494	0.448	0.555	25	reference difference	
+GBA1_155236379	155236379	155215697	C	T	1	0.508	0.452	0.555	25	reference difference	
+GBA1_155236431	155236431	155215749	G	A	1	0.522	0.457	0.581	25	reference difference	
+GBA1_155236443	155236443	155215761	T	C	1	0.493	0.448	0.575	25	reference difference	
+GBA1_155236483	155236483	155215801	G	A	1	0.5	0.48	0.537	25	reference difference	
+GBA1_155236487	155236487	155215805	C	G	1	0.5	0.475	0.544	25	reference difference	
+GBA1_155236489	155236489	155215807	G	C	1	0.5	0.471	0.542	25	reference difference	
+GBA1_155236491	155236491	155215809	T	C	1	0.5	0.467	0.542	25	reference difference	
+GBA1_155236500	155236500	155215818	T	C	1	0.512	0.458	0.549	25	reference difference	
+GBA1_155236504	155236504	155215822	A	C	1	0.513	0.46	0.556	25	reference difference	
+GBA1_155236532	155236532	155215850	G	C	1	0.52	0.475	0.555	25	reference difference	
+GBA1_155236549	155236549	155215866	G	A	1	0.512	0.446	0.556	25	reference difference	
+GBA1_155236552	155236552	155215869	G	A	1	0.5	0.458	0.552	25	reference difference	
+GBA1_155236557	155236557	155215874	A	G	1	0.495	0.46	0.562	25	reference difference	
+GBA1_155236558	155236558	155215875	C	T	1	0.51	0.464	0.568	25	reference difference	
+GBA1_155236575	155236575	155215892	G	C	1	0.488	0.459	0.527	25	reference difference	
+GBA1_155236584	155236584	155215901	G	T	1	0.49	0.446	0.53	25	reference difference	
+GBA1_155236614	155236614	155215936	A	G	1	0.466	0.425	0.517	25	reference difference	
+GBA1_155236616	155236616	155215938	G	C	1	0.471	0.418	0.52	25	reference difference	
+GBA1_155236619	155236619	155215941	A	C	1	0.474	0.439	0.525	25	reference difference	
+GBA1_155236629	155236629	155215951	T	A	1	0.455	0.437	0.516	25	reference difference	
+GBA1_155236631	155236631	155215953	G	A	1	0.468	0.424	0.523	25	reference difference	
+GBA1_155236649	155236649	155215971	G	A	1	0.467	0.437	0.511	25	reference difference	
+GBA1_155236656	155236656	155215978	C	T	1	0.48	0.439	0.528	25	reference difference	
+GBA1_155236657	155236657	155215979	G	A	1	0.473	0.434	0.514	25	reference difference	
+GBA1_155236658	155236658	155215980	A	G	1	0.466	0.436	0.525	25	reference difference	
+GBA1_155236675	155236675	155215996	C	A	1	0.487	0.451	0.529	25	reference difference	
+GBA1_155236676	155236676	155215997	T	A	1	0.471	0.444	0.522	25	reference difference	
+GBA1_155236678	155236678	155215999	C	T	1	0.484	0.444	0.525	25	reference difference	
+GBA1_155236684	155236684	155216005	G	C	1	0.487	0.446	0.543	25	reference difference	
+GBA1_155236691	155236691	155216012	G	A	1	0.493	0.452	0.55	25	reference difference	
+GBA1_155236693	155236693	155216014	T	A	1	0.493	0.45	0.556	25	reference difference	
+GBA1_155236700	155236700	155216021	A	G	1	0.484	0.458	0.563	25	reference difference	
+GBA1_155236702	155236702	155216023	A	C	1	0.485	0.459	0.561	25	reference difference	
+GBA1_155236712	155236712	155216033	T	A	1	0.485	0.459	0.556	25	reference difference	
+GBA1_155236715	155236715	155216036	G	A	1	0.517	0.465	0.568	25	reference difference	
+GBA1_155236718	155236718	155216039	G	C	1	0.5	0.469	0.555	25	reference difference	
+GBA1_155236719	155236719	155216040	C	T	1	0.5	0.471	0.564	25	reference difference	
+GBA1_155236728	155236728	155216049	C	T	1	0.524	0.474	0.569	25	reference difference	
+GBA1_155236730	155236730	155216051	C	G	1	0.525	0.467	0.557	25	reference difference	
+GBA1_155236732	155236732	155216053	G	C	1	0.513	0.457	0.552	25	reference difference	

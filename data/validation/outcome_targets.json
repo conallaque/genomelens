@@ -1,0 +1,2430 @@
+{
+ "_about": "One aggregate-only entry per comparison of a model output with a target outside the model (A5, 2026-11-23; review of 2026-11-18, Q6). tests/unit/test_outcome_targets_ledger.py recomputes every entry on each run and fails when a stored value or result differs from the recomputation. Results are recorded as found and never tuned (D-031). Kinds after Eddy et al. 2012 (ISPOR-SMDM Task Force 7). No per-person data: the 1000 Genomes genotypes the CAD entries recompute from are public and sit in data/validation/fixtures.",
+ "entries": [
+  {
+   "id": "hfe_degraaff2017_reproduction",
+   "kind": "verification",
+   "count_as": "reproduced_against_source_outputs",
+   "statement_name": "HFE C282Y, de Graaff 2017",
+   "label": "HFE C282Y model rebuilt from de Graaff 2017, against its printed untreated-cohort outputs",
+   "model": "econ.pathways.iron.hfe_degraaff2017",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:hfe_reproduction",
+    "args": {
+     "years_abs": 0.2,
+     "le_abs": 0.25,
+     "rel": 0.02
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "the source's male cohort",
+    "statement": "the source's printed life expectancies, years in each category and QALYs per man screened"
+   },
+   "source": {
+    "citation": "de Graaff B et al., PharmacoEconomics Open 2017 (PMID 29442300); screening analysis PMID 28035629",
+    "table": "Tables 3 and 4; the screening analysis's abstract",
+    "retrieved": "not recorded when the model was built"
+   },
+   "independent": false,
+   "tolerance_rule": "the tolerances tests/unit/test_hfe_degraaff2017.py states: 0.25 years for population life expectancy, 0.2 years for the homozygote's life expectancy and each category's years, 2% for QALYs per man screened",
+   "note": "A reproduction verifies the arithmetic against the source; it is not a test of what the model predicts (D-031).",
+   "observed": {
+    "quantities": 7,
+    "within_tolerance": 7,
+    "largest_state_gap_years": 0.05
+   },
+   "result": "pass"
+  },
+  {
+   "id": "lynch_engine_vs_kastrinos2021",
+   "kind": "cross_validity",
+   "count_as": "cross_checked_against_a_model_by_others",
+   "label": "Lynch colorectal-surveillance model against Kastrinos 2021's printed base case, by gene",
+   "model": "econ.pathways.cancer.lynch_surveillance (built from Kang 2022)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:lynch_cross_check",
+    "args": {}
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "US Lynch carriers, by gene",
+    "statement": "the source's QALY gain of each gene's best strategy, at its printed precision"
+   },
+   "source": {
+    "citation": "Kastrinos F et al., Gastroenterology 2021 (PMID 33839100)",
+    "table": "Table 2 (base case by gene)",
+    "retrieved": "not recorded when the cross-check was built"
+   },
+   "independent": false,
+   "tolerance_rule": "agreement at the source's printed precision (0.001 QALY); the source prints no interval",
+   "note": "Not independent: the engine takes the source's case fatality and optimal protocol. The engine's QALY gain is lower in every gene, so it is the more conservative model; a cross-check shows how two models agree, not which is right.",
+   "observed": {
+    "genes": 4,
+    "agree_at_printed_precision": [],
+    "engine_qaly_gain_lower_in": [
+     "MLH1",
+     "MSH2",
+     "MSH6",
+     "PMS2"
+    ]
+   },
+   "result": "miss"
+  },
+  {
+   "id": "clopidogrel_engine_vs_dong2023_100pct_clopidogrel",
+   "kind": "cross_validity",
+   "count_as": "cross_checked_against_a_model_by_others",
+   "label": "clopidogrel escalation model (Limdi 2020) against the 100%-clopidogrel scenario of Dong 2023, net benefit per patient tested",
+   "model": "econ.totals.modeled_total.DECISIONS['clopidogrel'] (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:clopidogrel_vs_dong_clopidogrel_scenario",
+    "args": {
+     "test_cost": 94.0,
+     "dong_dcost": 229.0,
+     "dong_icer": 99987.0,
+     "dong_year": 2020,
+     "dong_psa_low_value_share": 0.91,
+     "within_factor": 3.0
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "US patients with acute coronary syndromes treated with a stent (the Veterans Health Administration cohort), per patient tested, 12 months",
+    "statement": "the source's own scenario of the same comparison, every patient on clopidogrel at baseline so that testing can only escalate: an incremental 229 USD and 0.0023 QALYs per person (FY2020 dollars), an ICER of 99,987 USD per QALY, and 91% of its probabilistic simulations at low value"
+   },
+   "source": {
+    "citation": "Dong OM et al., Eur Heart J Qual Care Clin Outcomes 2023;9:249-257 (PMID 35652783)",
+    "table": "Table 1, p. 252 (the row labeled 'Scenario 2: 100% clopidogrel baseline P2Y12 inhibitor assignment'; the text numbers the same scenario 1); the 91% is in the Results text, p. 253",
+    "retrieved": "read in the owner-supplied copy on 2026-11-28 (owner-attested)"
+   },
+   "independent": true,
+   "tolerance_rule": "the same sign, and the larger of the two net benefits per patient tested within a factor of 3 of the smaller; the source prints no interval for this scenario",
+   "note": "A cross-check shows how two models agree, not which is right. The engine's decision takes its terms from Limdi 2020 (an observational effect in a one-year model) and its own note says the randomized trial did not establish that effect; Dong's deterministic ICER is just under the report's willingness to pay (its own threshold is 150,000 USD) while most of its simulations are low value. Neither model establishes the sign, so the sign is stated as not established, not as negative. Recorded as found; nothing is tuned toward the target.",
+   "observed": {
+    "engine_net_benefit_per_patient_tested": 681.67,
+    "dong_net_benefit_per_patient_tested": 10.77,
+    "ratio_of_the_two": 63.3,
+    "same_sign": true,
+    "dong_icer_in_the_report_price_year": 114188.0,
+    "dong_share_of_simulations_low_value": 0.91,
+    "sign_established": false
+   },
+   "result": "miss"
+  },
+  {
+   "id": "legacy_markov_vs_engine_cohort",
+   "kind": "cross_validity",
+   "count_as": "cross_checked_between_two_engine_models",
+   "label": "The legacy cohort model against the engine's cohort model, on one question, with the differences inputs can remove removed",
+   "model": "econ.methods.markov.run_markov (the legacy structural model)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:legacy_markov_vs_engine",
+    "args": {
+     "start_age": 20,
+     "end_age": 50,
+     "incidence_rate": 0.01,
+     "rrr": 0.3,
+     "intervention_cost": 250.0,
+     "utility_loss": 0.22
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "a cohort of 20-year-olds, both sexes, followed to 50",
+    "statement": "the engine's incremental QALYs and incremental cost (econ.methods.engine.run_markov), its trace valued with the legacy model's half-cycle trapezoid"
+   },
+   "source": {
+    "citation": "GenomeLens's engine cohort model, econ/methods/engine.py::run_markov (not a publication)",
+    "table": "not applicable: the comparator is the engine's own model",
+    "retrieved": "2026-11-23"
+   },
+   "independent": false,
+   "tolerance_rule": "consistent when, with the engine's trace valued with the trapezoid, the incremental QALYs and the incremental cost each differ by no more than the two models' background survival ratio at the horizon, less one: background mortality (a Gompertz curve against the US 2015 life table) is the one mechanism inputs cannot align; pre-registered in the A7 note before any number was computed",
+   "note": "Neutralized through inputs, never by changing either model: no disease cost (the legacy model charges it each year in the disease state, the engine once at onset), no excess mortality (an additive rate against a hazard ratio), the engine given the probability the legacy model converts its rate to, the 30% cut applied to the rate in both, and one horizon (ages 20 to 50 at the same 31 points). Kept, not inputs: background mortality, with the order of competing risks from Well it sets, and the within-cycle weights. The question is the legacy model's own default (1% a year incidence, a 30% cut, $250 a year of care, a utility drop of 0.22) moved to 20 to 50, where background mortality, the difference inputs cannot remove, is small. Not independent: both models are this project's and share the registry's discount rate and healthy utility.",
+   "observed": {
+    "incremental_qalys": {
+     "legacy": 0.143347,
+     "engine": 0.138739,
+     "engine_trapezoid": 0.140804
+    },
+    "incremental_cost": {
+     "legacy": 4541.17,
+     "engine": 4379.96,
+     "engine_trapezoid": 4489.27
+    },
+    "incremental_life_years": {
+     "legacy": 0.0,
+     "engine": 0.0
+    },
+    "background_survival_at_horizon": {
+     "legacy": 0.98678,
+     "engine": 0.95158
+    },
+    "allowed_gap_percent": 3.7,
+    "gap_percent_with_the_same_weights": {
+     "qalys": 1.81,
+     "cost": 1.16
+    },
+    "gap_percent_with_each_models_own_weights": {
+     "qalys": 3.32,
+     "cost": 3.68
+    }
+   },
+   "result": "consistent"
+  },
+  {
+   "id": "kastrinos2021_table2_recomputed",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "printed_arithmetic_recomputed",
+   "label": "Kastrinos 2021's printed Table 2, recomputed from its printed totals",
+   "model": "econ.totals.modeled_total.lynch_published_strategy_comparison",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:kastrinos_printed_arithmetic",
+    "args": {}
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "US Lynch carriers, by gene",
+    "statement": "the printed dominance classes, the optimal strategy and every printed ICER"
+   },
+   "source": {
+    "citation": "Kastrinos F et al., Gastroenterology 2021 (PMID 33839100)",
+    "table": "Table 2",
+    "retrieved": "not recorded when the recomputation was built"
+   },
+   "independent": false,
+   "tolerance_rule": "each printed ICER within the source's rounding",
+   "note": "One printed ICER cannot be reproduced from the printed totals: the source's own inconsistency, set out in the validation record's source notes.",
+   "observed": {
+    "strategies": 20,
+    "classification_matches_printed": true,
+    "optimal_matches_highest_nmb": true,
+    "printed_icers_reproduced": 3,
+    "printed_icers_not_reproduced": 1
+   },
+   "result": "miss"
+  },
+  {
+   "id": "carrier_hboc_age30_restated_icer",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "carrier_hboc at age 30: the restated per-carrier value inverted to the source's printed ICER",
+   "model": "econ.totals.modeled_total._carrier_value_terms (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_row_icer",
+    "args": {
+     "key": "carrier_hboc",
+     "age": 30.0,
+     "printed_icer": 92600,
+     "printed_to": 100
+    }
+   },
+   "target": {
+    "value": 92600,
+    "interval": null,
+    "population": "per person screened, the source's price year",
+    "statement": "the printed ICER, 92,600 USD per QALY in the source's price year"
+   },
+   "source": {
+    "citation": "Guzauskas GF et al., 2020 (PMID 33119106)",
+    "table": "the figure the row's printed text quotes",
+    "retrieved": "as quoted in the row"
+   },
+   "independent": false,
+   "tolerance_rule": "within half the source's rounding (50 USD)",
+   "note": "Guards the D-038 restatement: applied twice, to the wrong year, or to the QALYs, it would fail.",
+   "observed": {
+    "icer_in_source_dollars": 92600.0,
+    "price_factor": 1.18891,
+    "restated_cost_per_carrier": 9607.38,
+    "qaly_per_carrier": 0.523594
+   },
+   "result": "pass"
+  },
+  {
+   "id": "carrier_hboc_age45_restated_icer",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "carrier_hboc at age 45: the restated per-carrier value inverted to the source's printed ICER",
+   "model": "econ.totals.modeled_total._carrier_value_terms (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_row_icer",
+    "args": {
+     "key": "carrier_hboc",
+     "age": 45.0,
+     "printed_icer": 354500,
+     "printed_to": 100
+    }
+   },
+   "target": {
+    "value": 354500,
+    "interval": null,
+    "population": "per person screened, the source's price year",
+    "statement": "the printed ICER, 354,500 USD per QALY in the source's price year"
+   },
+   "source": {
+    "citation": "Guzauskas GF et al., 2020 (PMID 33119106)",
+    "table": "the figure the row's printed text quotes",
+    "retrieved": "as quoted in the row"
+   },
+   "independent": false,
+   "tolerance_rule": "within half the source's rounding (50 USD)",
+   "note": "Guards the D-038 restatement: applied twice, to the wrong year, or to the QALYs, it would fail.",
+   "observed": {
+    "icer_in_source_dollars": 354501.0,
+    "price_factor": 1.18891,
+    "restated_cost_per_carrier": 12009.23,
+    "qaly_per_carrier": 0.142468
+   },
+   "result": "pass"
+  },
+  {
+   "id": "carrier_fh_age20_restated_icer",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "carrier_fh at age 20: the restated per-carrier value inverted to the source's printed ICER",
+   "model": "econ.totals.modeled_total._carrier_value_terms (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_row_icer",
+    "args": {
+     "key": "carrier_fh",
+     "age": 20.0,
+     "printed_icer": 181000,
+     "printed_to": 1000
+    }
+   },
+   "target": {
+    "value": 181000,
+    "interval": null,
+    "population": "per person screened, the source's price year",
+    "statement": "the printed ICER, 181,000 USD per QALY in the source's price year"
+   },
+   "source": {
+    "citation": "the FH screening analysis (PMID 35961838)",
+    "table": "the figure the row's printed text quotes",
+    "retrieved": "as quoted in the row"
+   },
+   "independent": false,
+   "tolerance_rule": "within half the source's rounding (500 USD)",
+   "note": "Guards the D-038 restatement: applied twice, to the wrong year, or to the QALYs, it would fail.",
+   "observed": {
+    "icer_in_source_dollars": 181000.0,
+    "price_factor": 1.12811,
+    "restated_cost_per_carrier": 256.65,
+    "qaly_per_carrier": 0.2775
+   },
+   "result": "pass"
+  },
+  {
+   "id": "carrier_fh_age35_restated_icer",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "carrier_fh at age 35: the restated per-carrier value inverted to the source's printed ICER",
+   "model": "econ.totals.modeled_total._carrier_value_terms (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_row_icer",
+    "args": {
+     "key": "carrier_fh",
+     "age": 35.0,
+     "printed_icer": 234000,
+     "printed_to": 1000
+    }
+   },
+   "target": {
+    "value": 234000,
+    "interval": null,
+    "population": "per person screened, the source's price year",
+    "statement": "the printed ICER, 234,000 USD per QALY in the source's price year"
+   },
+   "source": {
+    "citation": "the FH screening analysis (PMID 35961838)",
+    "table": "the figure the row's printed text quotes",
+    "retrieved": "as quoted in the row"
+   },
+   "independent": false,
+   "tolerance_rule": "within half the source's rounding (500 USD)",
+   "note": "Guards the D-038 restatement: applied twice, to the wrong year, or to the QALYs, it would fail.",
+   "observed": {
+    "icer_in_source_dollars": 234000.0,
+    "price_factor": 1.12811,
+    "restated_cost_per_carrier": -970.18,
+    "qaly_per_carrier": 0.21
+   },
+   "result": "pass"
+  },
+  {
+   "id": "carrier_lynch_age30_restated_icer",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "carrier_lynch at age 30: the restated per-carrier value inverted to the source's printed ICER",
+   "model": "econ.totals.modeled_total._carrier_value_terms (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_row_icer",
+    "args": {
+     "key": "carrier_lynch",
+     "age": 30.0,
+     "printed_icer": 153200,
+     "printed_to": 100
+    }
+   },
+   "target": {
+    "value": 153200,
+    "interval": null,
+    "population": "per person screened, the source's price year",
+    "statement": "the printed ICER, 153,200 USD per QALY in the source's price year"
+   },
+   "source": {
+    "citation": "Guzauskas GF et al., 2022 (PMID 35227606)",
+    "table": "the figure the row's printed text quotes",
+    "retrieved": "as quoted in the row"
+   },
+   "independent": false,
+   "tolerance_rule": "within half the source's rounding (50 USD)",
+   "note": "Guards the D-038 restatement: applied twice, to the wrong year, or to the QALYs, it would fail.",
+   "observed": {
+    "icer_in_source_dollars": 153200.0,
+    "price_factor": 1.12811,
+    "restated_cost_per_carrier": 12785.27,
+    "qaly_per_carrier": 0.509138
+   },
+   "result": "pass"
+  },
+  {
+   "id": "clopidogrel_restated_terms",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "clopidogrel: the restated per-carrier terms inverted to the source's printed terms",
+   "model": "econ.totals.modeled_total._per_exposed_health (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_decision_terms",
+    "args": {
+     "key": "clopidogrel",
+     "source_year": 2016,
+     "printed_cost": 446.0,
+     "printed_qaly": 0.01052756,
+     "test_removed": 94.0,
+     "cost_to": 0.5,
+     "qaly_to": 5e-06
+    }
+   },
+   "target": {
+    "value": 446.0,
+    "interval": null,
+    "population": "per patient tested, the source's price year",
+    "statement": "per patient tested, 2016 USD: 6,493 against 6,047 (an incremental 446 USD) and an ICER of 42,365 USD per QALY; the 94 USD test is removed by the engine (the sequencing is sunk)"
+   },
+   "source": {
+    "citation": "the CYP2C19-guided antiplatelet CEA (PMID 32042096)",
+    "table": "the figures the decision's note and inputs quote",
+    "retrieved": "as quoted in the record"
+   },
+   "independent": false,
+   "tolerance_rule": "the cost within half a dollar of the printed figure; the QALYs within the rounding of the stored term",
+   "note": "Guards the D-038 restatement of a drug-response decision.",
+   "observed": {
+    "cost_in_source_dollars": 446.0,
+    "qaly": 0.010528,
+    "record_price_year": 2016,
+    "restated_cost_per_carrier": 1403.64
+   },
+   "result": "pass"
+  },
+  {
+   "id": "dpyd_restated_terms",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "dpyd: the restated per-carrier terms inverted to the source's printed terms",
+   "model": "econ.totals.modeled_total._per_exposed_health (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_decision_terms",
+    "args": {
+     "key": "dpyd",
+     "source_year": 2020,
+     "printed_cost": 78.0,
+     "printed_qaly": 0.0038,
+     "test_removed": 174.42,
+     "cost_to": 0.5,
+     "qaly_to": 5e-05
+    }
+   },
+   "target": {
+    "value": 78.0,
+    "interval": null,
+    "population": "per patient tested, the source's price year",
+    "statement": "per patient tested, 2020 USD: +78 USD including the 174.42 USD test, and +0.0038 QALYs"
+   },
+   "source": {
+    "citation": "Brooks GA et al., 2022 (PMID 35668003)",
+    "table": "the figures the decision's note and inputs quote",
+    "retrieved": "as quoted in the record"
+   },
+   "independent": false,
+   "tolerance_rule": "the cost within half a dollar of the printed figure; the QALYs within the rounding of the stored term",
+   "note": "Guards the D-038 restatement of a drug-response decision.",
+   "observed": {
+    "cost_in_source_dollars": 78.0,
+    "qaly": 0.0038,
+    "record_price_year": 2020,
+    "restated_cost_per_carrier": -1747.85
+   },
+   "result": "pass"
+  },
+  {
+   "id": "prs_cad_statin_restated_terms",
+   "kind": "recomputation_of_printed_arithmetic",
+   "count_as": "restated_values_inverted_to_source_terms",
+   "label": "prs_cad_statin: the restated per-carrier terms inverted to the source's printed terms",
+   "model": "econ.totals.modeled_total._per_exposed_health (restated to the report's price year, D-038)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:restated_decision_terms",
+    "args": {
+     "key": "prs_cad_statin",
+     "source_year": 2019,
+     "printed_cost": -277.9683,
+     "printed_qaly": 0.0168931,
+     "test_removed": 0.0,
+     "cost_to": 0.5,
+     "qaly_to": 5e-06
+    }
+   },
+   "target": {
+    "value": -277.9683,
+    "interval": null,
+    "population": "per patient tested, the source's price year",
+    "statement": "181 USD saved and 0.011 QALYs per in-band adult (2019 USD), per top-fifth adult and times the 0.39 - 0.22 uptake increment, as the decision's own inputs state"
+   },
+   "source": {
+    "citation": "Mujwara D et al., 2022 (PMID 35699184), scaled by Aragam 2020 and MI-GENES as the decision states",
+    "table": "the figures the decision's note and inputs quote",
+    "retrieved": "as quoted in the record"
+   },
+   "independent": false,
+   "tolerance_rule": "the cost within half a dollar of the printed figure; the QALYs within the rounding of the stored term",
+   "note": "Recorded as a miss on 2026-11-23 (A5): the decision carried no price year, so its 2019-dollar cost reached the reports unrestated (the D-038 leak the 2026-11-18 review found; the engine's cost term inverted to -233.80 where the source prints -277.97). FIXED 2026-11-25 (E-102): `CAD_IN_BAND` and the borderline-band decision declare `cost_year=2019`, the rows net the restated cost through `restated_dcost` and show the restatement as an input, and the entry now passes. The row's value rose by the restated saving (+$52.51 on the 2,286.41 the in-band row showed before). The miss stays in git history: `data/validation/outcome_targets.json` at `f202a125`.",
+   "observed": {
+    "cost_in_source_dollars": -277.97,
+    "qaly": 0.016893,
+    "record_price_year": 2019,
+    "restated_cost_per_carrier": -330.48
+   },
+   "result": "pass"
+  },
+  {
+   "id": "hfe_untreated_morbidity_melbourne",
+   "kind": "external_validity",
+   "count_as": "checked_against_observed_outcomes",
+   "label": "Adult HFE: untreated men in Category 3 or 4 over ages 52-81",
+   "model": "econ.pathways.iron.hfe_degraaff2017, untreated arm",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:hfe_untreated_symptomatic_share",
+    "args": {
+     "sex": "male",
+     "age_from": 52,
+     "age_to": 81
+    }
+   },
+   "target": {
+    "value": 0.284,
+    "interval": [
+     0.188,
+     0.402
+    ],
+    "population": "Melbourne Collaborative Cohort Study, 95 male C282Y homozygotes, about 12 years of follow-up",
+    "statement": "28.4% (95% CI 18.8 to 40.2) with documented iron-overload-related disease"
+   },
+   "model_format": "{value:.1%} in Category 3 or 4",
+   "source": {
+    "citation": "Allen KJ et al., N Engl J Med 2008 (PMID 18199861)",
+    "table": "abstract",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "tolerance_rule": "inside the source's 95% confidence interval",
+   "note": "A miss, recorded and never tuned (D-031). Category 3 ('early symptoms') is broader than documented disease, but it carries a 0.26 utility drop, so documented disease is the comparator for the QALYs it holds.",
+   "observed": {
+    "value": 0.7235
+   },
+   "result": "miss"
+  },
+  {
+   "id": "hfe_untreated_mortality_ukbiobank",
+   "kind": "external_validity",
+   "count_as": "checked_against_observed_outcomes",
+   "label": "Adult HFE: untreated men's cumulative death from 40 to 80, over the background",
+   "model": "econ.pathways.iron.hfe_degraaff2017, untreated arm",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:hfe_untreated_death_ratio",
+    "args": {
+     "sex": "male",
+     "age_from": 40,
+     "age_to": 80
+    }
+   },
+   "target": {
+    "value": 1.28,
+    "interval": [
+     1.1,
+     1.48
+    ],
+    "population": "UK Biobank male C282Y homozygotes undiagnosed at baseline",
+    "statement": "a ratio of about 1.28 (1.10 to 1.48): cumulative death 32.5% against 25.4%"
+   },
+   "model_format": "a ratio of {value:.2f} ({dead:.1%} against {dead_background:.1%})",
+   "source": {
+    "citation": "Lucas MR et al., BMJ Open 2024 (PMID 38479735)",
+    "table": "cumulative incidence, ages 40 to 80",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "tolerance_rule": "inside the comparator's interval",
+   "note": "Consistent, at the low edge. A ratio of cumulative incidences is set against a hazard ratio across different life tables, so this is consistency, not validation.",
+   "observed": {
+    "value": 1.115,
+    "dead": 0.4164,
+    "dead_background": 0.3735
+   },
+   "result": "consistent"
+  },
+  {
+   "id": "hfe_calibrated_untreated_mortality_ukbiobank",
+   "kind": "external_validity",
+   "count_as": "checked_against_observed_outcomes",
+   "label": "Adult HFE, after the Melbourne calibration: untreated men's cumulative death from 40 to 80, over the background",
+   "model": "econ.pathways.iron.hfe_degraaff2017, untreated arm, Category 2 -> 3 move scaled to the Melbourne morbidity (the leading carrier_hh_male row)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:hfe_untreated_death_ratio",
+    "args": {
+     "sex": "male",
+     "age_from": 40,
+     "age_to": 80,
+     "calibrate_to_share": 0.284
+    }
+   },
+   "target": {
+    "value": 1.28,
+    "interval": [
+     1.1,
+     1.48
+    ],
+    "population": "UK Biobank male C282Y homozygotes undiagnosed at baseline",
+    "statement": "a ratio of about 1.28 (1.10 to 1.48): cumulative death 32.5% against 25.4%"
+   },
+   "model_format": "a ratio of {value:.2f} ({dead:.1%} against {dead_background:.1%})",
+   "source": {
+    "citation": "Lucas MR et al., BMJ Open 2024 (PMID 38479735)",
+    "table": "cumulative incidence, ages 40 to 80",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "tolerance_rule": "inside the comparator's interval",
+   "note": "A miss, recorded and never tuned (D-031), and the price of the Melbourne calibration. Scaling the untreated Category 2 -> 3 move to the observed morbidity lowers Category 4 occupancy and with it the deaths its 2.45-fold mortality adds, so the calibrated model's excess death falls below the interval the uncalibrated model sat just inside (`hfe_untreated_mortality_ukbiobank`, consistent). Matching both cohorts would need a second parameter, Category 4's mortality multiplier: that is the owner's decision, not made here. The leading row therefore matches Melbourne's morbidity and misses UK Biobank's mortality.",
+   "observed": {
+    "value": 1.041,
+    "dead": 0.3887,
+    "dead_background": 0.3735
+   },
+   "result": "miss"
+  },
+  {
+   "id": "hfe_untreated_morbidity_melbourne_calibrated",
+   "kind": "calibration_target",
+   "label": "Adult HFE: untreated men in Category 3 or 4 over ages 52-81, after the model is calibrated to the Melbourne cohort",
+   "model": "econ.pathways.iron.hfe_degraaff2017, untreated arm with its Category 2 -> 3 move scaled (the leading carrier_hh_male row)",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:hfe_calibrated_share",
+    "args": {
+     "sex": "male",
+     "age_from": 52,
+     "age_to": 81
+    }
+   },
+   "target": {
+    "value": 0.284,
+    "interval": [
+     0.188,
+     0.402
+    ],
+    "population": "Melbourne Collaborative Cohort Study, 95 male C282Y homozygotes, about 12 years of follow-up",
+    "statement": "28.4% (95% CI 18.8 to 40.2) with documented iron-overload-related disease"
+   },
+   "model_format": "{value:.1%} in Category 3 or 4, with the Category 2 -> 3 move at {scale:.3f} times the source's",
+   "source": {
+    "citation": "Allen KJ et al., N Engl J Med 2008 (PMID 18199861)",
+    "table": "abstract",
+    "retrieved": "2026-11-18"
+   },
+   "independent": false,
+   "tolerance_rule": "equal to the target within 0.001: it is the calibration's own objective, so no independent test remains",
+   "note": "A calibration, never a validation (D-031): matching the target is by construction. It answers the miss recorded in `hfe_untreated_morbidity_melbourne` (72.4% against 28.4%), which stays recorded and is not removed. One factor on the untreated Category 2 -> 3 move is found by bisection on the share; nothing else is adjusted. It moves the leading row's value (the per-homozygote QALYs at 45: the leading row at the engine's 3%, the published-source row at the source's 5%); it does not test the treated arm. An independent check would compare the calibrated model's mortality or a second cohort's morbidity, and the mortality comparison is the UK Biobank entry beside it.",
+   "observed": {
+    "value": 0.284,
+    "scale": 0.217,
+    "qaly_at_45": {
+     "leading_3pct": 1.256,
+     "published_source_5pct": 1.327
+    }
+   },
+   "result": "pass"
+  },
+  {
+   "id": "cad_prs_percentile_at_or_above_80",
+   "kind": "external_validity",
+   "count_as": "checked_against_observed_outcomes",
+   "label": "CAD polygenic score: share at or above the 80th percentile, by 1000 Genomes superpopulation",
+   "model": "risk.prs CAD panel as it stood when recorded (14 SNPs, the three 9p21 SNPs counted as three) and its percentile as it was then, the normal curve of the z-score (before E-103); the gate of prs_cad_statin",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad_percentile_shares",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "threshold": 80,
+     "variants": [
+      {
+       "rsid": "rs10455872",
+       "effect_allele": "G",
+       "log_or": 0.378,
+       "af": 0.07
+      },
+      {
+       "rsid": "rs3798220",
+       "effect_allele": "C",
+       "log_or": 0.531,
+       "af": 0.02
+      },
+      {
+       "rsid": "rs10757278",
+       "effect_allele": "G",
+       "log_or": 0.262,
+       "af": 0.5
+      },
+      {
+       "rsid": "rs1333049",
+       "effect_allele": "C",
+       "log_or": 0.247,
+       "af": 0.49
+      },
+      {
+       "rsid": "rs2383206",
+       "effect_allele": "G",
+       "log_or": 0.231,
+       "af": 0.49
+      },
+      {
+       "rsid": "rs12740374",
+       "effect_allele": "G",
+       "log_or": 0.148,
+       "af": 0.78
+      },
+      {
+       "rsid": "rs11591147",
+       "effect_allele": "T",
+       "log_or": -0.598,
+       "af": 0.02
+      },
+      {
+       "rsid": "rs11206510",
+       "effect_allele": "T",
+       "log_or": 0.14,
+       "af": 0.81
+      },
+      {
+       "rsid": "rs6511720",
+       "effect_allele": "T",
+       "log_or": -0.163,
+       "af": 0.1
+      },
+      {
+       "rsid": "rs693",
+       "effect_allele": "A",
+       "log_or": 0.075,
+       "af": 0.51
+      },
+      {
+       "rsid": "rs17465637",
+       "effect_allele": "C",
+       "log_or": 0.11,
+       "af": 0.74
+      },
+      {
+       "rsid": "rs7173743",
+       "effect_allele": "C",
+       "log_or": 0.085,
+       "af": 0.42
+      },
+      {
+       "rsid": "rs17228212",
+       "effect_allele": "C",
+       "log_or": 0.06,
+       "af": 0.3
+      },
+      {
+       "rsid": "rs5882",
+       "effect_allele": "G",
+       "log_or": -0.08,
+       "af": 0.32
+      }
+     ],
+     "curve": "normal"
+    }
+   },
+   "target": {
+    "value": 0.2,
+    "interval": null,
+    "population": "1000 Genomes phase 3, 2,504 samples, five superpopulations",
+    "statement": "20% of every population at or above the 80th percentile, by construction of a percentile"
+   },
+   "model_format": "EUR {EUR[share]:.1%}, AFR {AFR[share]:.1%}, EAS {EAS[share]:.1%}, SAS {SAS[share]:.1%}, AMR {AMR[share]:.1%}",
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "genotypes of all 2,504 samples at the CAD panel's 14 sites (GRCh37), and the sample panel file",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "tolerance_rule": "the target share must lie inside each superpopulation's Wilson 95% interval at its n",
+   "note": "Recorded as found (review 2026-11-18, L3-01). The scale is too wide within Europeans (SD of z about 1.4) and off-center across ancestries; the calibration and the 9p21 triple count are open questions for the owner. Kept as found on the panel of 2026-11-18, which counted the three 9p21 SNPs as three signals (14 SNPs). Since 2026-11-25 (A25, E-061) the engine counts each locus once, and `cad_prs_percentile_at_or_above_80_locus_once` records the same measurement for the panel as it stands. This entry carries its own 14 variants (`quantity.args.variants`), so a later change to the engine's panel does not change what was found. Since E-103 (2026-11-26, A30) the engine reads its percentile off the exact distribution of the score under the panel's own model; this entry still measures the normal curve on the 14 variants (`quantity.args.curve`), which is what was found, and does not follow the engine.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "share": 0.0272,
+     "wilson_95": [
+      0.0173,
+      0.0426
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "share": 0.3199,
+     "wilson_95": [
+      0.273,
+      0.3707
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "share": 0.3671,
+     "wilson_95": [
+      0.3261,
+      0.41
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "share": 0.2584,
+     "wilson_95": [
+      0.2221,
+      0.2984
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "share": 0.2454,
+     "wilson_95": [
+      0.2093,
+      0.2854
+     ]
+    }
+   },
+   "result": "miss"
+  },
+  {
+   "id": "cad_prs_percentile_at_or_above_80_locus_once",
+   "kind": "external_validity",
+   "label": "CAD polygenic score on the panel as it stands (each locus counted once): share at or above the 80th percentile, by 1000 Genomes superpopulation",
+   "model": "risk.prs CAD panel as it stands (each locus counted once since A25) and its percentile as the engine reports it (the exact rank in the distribution of the panel's own model since E-103; the normal curve before); the gate of prs_cad_statin",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad_percentile_shares",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "threshold": 80
+    }
+   },
+   "target": {
+    "value": 0.2,
+    "interval": null,
+    "population": "1000 Genomes phase 3, 2,504 samples, five superpopulations",
+    "statement": "20% of every population at or above the 80th percentile, by construction of a percentile"
+   },
+   "model_format": "EUR {EUR[share]:.1%}, AFR {AFR[share]:.1%}, EAS {EAS[share]:.1%}, SAS {SAS[share]:.1%}, AMR {AMR[share]:.1%}",
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "genotypes of all 2,504 samples at the CAD panel's sites (GRCh37; the fixture holds 14, two more than the panel counts since A25), and the sample panel file",
+    "retrieved": "2026-11-25"
+   },
+   "independent": true,
+   "tolerance_rule": "the target share must lie inside each superpopulation's Wilson 95% interval at its n",
+   "note": "Recorded as found on 2026-11-25 (A25, E-061) on the normal curve the engine read then, beside `cad_prs_percentile_at_or_above_80`, which keeps the panel as first recorded (14 SNPs, 9p21 counted three times) and the normal curve. RE-RECORDED 2026-11-26 (A30) when the engine's percentile became the exact rank in the distribution of the score under the panel's own model (E-103); this score has no dominant rare effect, so the shares move little (Europeans 17.3% to 17.5%, admixed American 31.7% to 32.3%, East Asian 23.2% to 25.0%, South Asian 6.5% to 7.6%, African-ancestry 0.8% and unchanged). Counting each locus once brings the spread of the score in European-ancestry samples to about 1.0 (it was about 1.4): the percentile fits Europeans (the target lies inside their interval) and still misses in the other groups, because it is centered on European allele frequencies: it puts almost no African-ancestry genomes in the top fifth and about a third of the admixed American ones. The calibrated percentile (`cad_prs_within_ancestry_at_or_above_80_held_out`) places a genome against its own group's table when an ancestry call is made. Not counted in the validation record (the as-found entry is). This entry follows the engine: it scores every genome through `risk.prs._score_panel`, so a later change to the panel or to how the percentile is read re-records it. Re-recorded 2026-11-26 (E-109, A36): the panel's MORF4L1 rs7173743 effect carried the protective allele with a positive sign (the GWAS Catalog's risk allele is T); with the sign corrected the European share moves 17.5% to 17.7%, the African-ancestry 0.8% to 0.4% and the admixed American 32.3% to 29.1%; the verdict is unchanged.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "share": 0.0045,
+     "wilson_95": [
+      0.0015,
+      0.0133
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "share": 0.2911,
+     "wilson_95": [
+      0.2458,
+      0.3409
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "share": 0.2024,
+     "wilson_95": [
+      0.1696,
+      0.2396
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "share": 0.1769,
+     "wilson_95": [
+      0.1461,
+      0.2127
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "share": 0.0613,
+     "wilson_95": [
+      0.0433,
+      0.0862
+     ]
+    }
+   },
+   "result": "miss"
+  },
+  {
+   "id": "cad_prs_percentile_at_or_above_95",
+   "kind": "external_validity",
+   "count_as": "checked_against_observed_outcomes",
+   "label": "CAD polygenic score: share at or above the 95th percentile, by 1000 Genomes superpopulation",
+   "model": "risk.prs CAD panel as it stood when recorded (14 SNPs, the three 9p21 SNPs counted as three) and its percentile as it was then, the normal curve of the z-score (before E-103); the gate of prs_cad_statin",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad_percentile_shares",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "threshold": 95,
+     "variants": [
+      {
+       "rsid": "rs10455872",
+       "effect_allele": "G",
+       "log_or": 0.378,
+       "af": 0.07
+      },
+      {
+       "rsid": "rs3798220",
+       "effect_allele": "C",
+       "log_or": 0.531,
+       "af": 0.02
+      },
+      {
+       "rsid": "rs10757278",
+       "effect_allele": "G",
+       "log_or": 0.262,
+       "af": 0.5
+      },
+      {
+       "rsid": "rs1333049",
+       "effect_allele": "C",
+       "log_or": 0.247,
+       "af": 0.49
+      },
+      {
+       "rsid": "rs2383206",
+       "effect_allele": "G",
+       "log_or": 0.231,
+       "af": 0.49
+      },
+      {
+       "rsid": "rs12740374",
+       "effect_allele": "G",
+       "log_or": 0.148,
+       "af": 0.78
+      },
+      {
+       "rsid": "rs11591147",
+       "effect_allele": "T",
+       "log_or": -0.598,
+       "af": 0.02
+      },
+      {
+       "rsid": "rs11206510",
+       "effect_allele": "T",
+       "log_or": 0.14,
+       "af": 0.81
+      },
+      {
+       "rsid": "rs6511720",
+       "effect_allele": "T",
+       "log_or": -0.163,
+       "af": 0.1
+      },
+      {
+       "rsid": "rs693",
+       "effect_allele": "A",
+       "log_or": 0.075,
+       "af": 0.51
+      },
+      {
+       "rsid": "rs17465637",
+       "effect_allele": "C",
+       "log_or": 0.11,
+       "af": 0.74
+      },
+      {
+       "rsid": "rs7173743",
+       "effect_allele": "C",
+       "log_or": 0.085,
+       "af": 0.42
+      },
+      {
+       "rsid": "rs17228212",
+       "effect_allele": "C",
+       "log_or": 0.06,
+       "af": 0.3
+      },
+      {
+       "rsid": "rs5882",
+       "effect_allele": "G",
+       "log_or": -0.08,
+       "af": 0.32
+      }
+     ],
+     "curve": "normal"
+    }
+   },
+   "target": {
+    "value": 0.05,
+    "interval": null,
+    "population": "1000 Genomes phase 3, 2,504 samples, five superpopulations",
+    "statement": "5% of every population at or above the 95th percentile, by construction of a percentile"
+   },
+   "model_format": "EUR {EUR[share]:.1%}, AFR {AFR[share]:.1%}, EAS {EAS[share]:.1%}, SAS {SAS[share]:.1%}, AMR {AMR[share]:.1%}",
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "genotypes of all 2,504 samples at the CAD panel's 14 sites (GRCh37), and the sample panel file",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "tolerance_rule": "the target share must lie inside each superpopulation's Wilson 95% interval at its n",
+   "note": "Recorded as found (review 2026-11-18, L3-01). The scale is too wide within Europeans (SD of z about 1.4) and off-center across ancestries; the calibration and the 9p21 triple count are open questions for the owner. Kept as found on the panel of 2026-11-18, which counted the three 9p21 SNPs as three signals (14 SNPs). Since 2026-11-25 (A25, E-061) the engine counts each locus once, and `cad_prs_percentile_at_or_above_95_locus_once` records the same measurement for the panel as it stands. This entry carries its own 14 variants (`quantity.args.variants`), so a later change to the engine's panel does not change what was found. Since E-103 (2026-11-26, A30) the engine reads its percentile off the exact distribution of the score under the panel's own model; this entry still measures the normal curve on the 14 variants (`quantity.args.curve`), which is what was found, and does not follow the engine.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "share": 0.0061,
+     "wilson_95": [
+      0.0024,
+      0.0155
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "share": 0.1816,
+     "wilson_95": [
+      0.1446,
+      0.2255
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "share": 0.1845,
+     "wilson_95": [
+      0.1531,
+      0.2207
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "share": 0.1431,
+     "wilson_95": [
+      0.1152,
+      0.1765
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "share": 0.0982,
+     "wilson_95": [
+      0.0748,
+      0.1277
+     ]
+    }
+   },
+   "result": "miss"
+  },
+  {
+   "id": "cad_prs_percentile_at_or_above_95_locus_once",
+   "kind": "external_validity",
+   "label": "CAD polygenic score on the panel as it stands (each locus counted once): share at or above the 95th percentile, by 1000 Genomes superpopulation",
+   "model": "risk.prs CAD panel as it stands (each locus counted once since A25) and its percentile as the engine reports it (the exact rank in the distribution of the panel's own model since E-103; the normal curve before); the gate of prs_cad_statin",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad_percentile_shares",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "threshold": 95
+    }
+   },
+   "target": {
+    "value": 0.05,
+    "interval": null,
+    "population": "1000 Genomes phase 3, 2,504 samples, five superpopulations",
+    "statement": "5% of every population at or above the 95th percentile, by construction of a percentile"
+   },
+   "model_format": "EUR {EUR[share]:.1%}, AFR {AFR[share]:.1%}, EAS {EAS[share]:.1%}, SAS {SAS[share]:.1%}, AMR {AMR[share]:.1%}",
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "genotypes of all 2,504 samples at the CAD panel's sites (GRCh37; the fixture holds 14, two more than the panel counts since A25), and the sample panel file",
+    "retrieved": "2026-11-25"
+   },
+   "independent": true,
+   "tolerance_rule": "the target share must lie inside each superpopulation's Wilson 95% interval at its n",
+   "note": "Recorded as found on 2026-11-25 (A25, E-061) on the normal curve the engine read then, beside `cad_prs_percentile_at_or_above_95`, which keeps the panel as first recorded (14 SNPs, 9p21 counted three times) and the normal curve. RE-RECORDED 2026-11-26 (A30) when the engine's percentile became the exact rank in the distribution of the score under the panel's own model (E-103): the shares at the 95th percentile are unchanged to four decimals (Europeans 4.4% against the 5% a percentile has by construction, inside their interval; African-ancestry 0.15%; admixed American 15.0%). The percentile fits Europeans and still misses in the other groups because it is centered on European allele frequencies. The calibrated percentile (`cad_prs_within_ancestry_at_or_above_95_held_out`) places a genome against its own group's table when an ancestry call is made. Not counted in the validation record (the as-found entry is). This entry follows the engine: it scores every genome through `risk.prs._score_panel`, so a later change to the panel or to how the percentile is read re-records it. Re-recorded 2026-11-26 (E-109, A36): the panel's MORF4L1 rs7173743 effect carried the protective allele with a positive sign (the GWAS Catalog's risk allele is T); with the sign corrected the European share moves 4.4% to 3.4%, the African-ancestry 0.1% to 0.1% and the admixed American 15.0% to 13.5%; the verdict is unchanged.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "share": 0.0015,
+     "wilson_95": [
+      0.0003,
+      0.0085
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "share": 0.1354,
+     "wilson_95": [
+      0.1034,
+      0.1755
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "share": 0.0714,
+     "wilson_95": [
+      0.052,
+      0.0973
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "share": 0.0338,
+     "wilson_95": [
+      0.0212,
+      0.0535
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "share": 0.0061,
+     "wilson_95": [
+      0.0021,
+      0.0179
+     ]
+    }
+   },
+   "result": "miss"
+  },
+  {
+   "id": "cad_prs_within_ancestry_at_or_above_80_held_out",
+   "kind": "calibration_target",
+   "label": "CAD polygenic score, placed among its own ancestry group: share at or above the 80th percentile, on a held-out half",
+   "model": "risk.prs_ancestry (the engine's z-score placed in each superpopulation's own quantile table); the CAD finding's percentile when an ancestry call is made",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad_calibrated_percentile_shares",
+    "args": {
+     "threshold": 80
+    }
+   },
+   "target": {
+    "value": 0.2,
+    "interval": null,
+    "population": "1000 Genomes phase 3, 2,504 samples, five superpopulations",
+    "statement": "20% of every population at or above the 80th percentile, by construction of a percentile"
+   },
+   "model_format": "held-out share: EUR {EUR[share_held_out]:.1%}, AFR {AFR[share_held_out]:.1%}, EAS {EAS[share_held_out]:.1%}, SAS {SAS[share_held_out]:.1%}, AMR {AMR[share_held_out]:.1%}",
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "genotypes of all 2,504 samples at the CAD panel's sites (GRCh37; the fixture holds 14, two more than the panel counts since A25), and the sample panel file",
+    "retrieved": "2026-11-18"
+   },
+   "independent": false,
+   "tolerance_rule": "the target share must lie inside each superpopulation's Wilson 95% interval on the half the table was not built from",
+   "note": "A calibration of the percentile's centering and spread, checked on a held-out half of the same 2,504 public samples, never a validation (D-031): it says the percentile now fills the top of each reference group as a percentile should. It does not test the score against disease, a group stands in for a person only as far as the person resembles it, and an ambiguous or missing ancestry call leaves the European-centered percentile, whose miss stays recorded in `cad_prs_percentile_at_or_above_80`. Re-recorded 2026-11-25 for the panel that counts each locus once (A25, E-061), with the quantile table rebuilt from it; on the panel as first built (14 SNPs) the held-out shares were EUR 17.5%, AFR 22.1%, EAS 24.2%, SAS 19.7%, AMR 17.9% (also a pass). Re-recorded 2026-11-26 (E-109, A36): the panel's MORF4L1 rs7173743 effect carried the protective allele with a positive sign (the GWAS Catalog's risk allele is T); with the sign corrected the European share moves 21.9% to 21.9%, the African-ancestry 23.3% to 21.8% and the admixed American 16.8% to 16.2%; the verdict is unchanged.",
+   "observed": {
+    "AFR": {
+     "n_fit": 331,
+     "n_held_out": 330,
+     "share_held_out": 0.2182,
+     "wilson_95": [
+      0.177,
+      0.2658
+     ],
+     "share_in_sample": 0.2027
+    },
+    "AMR": {
+     "n_fit": 174,
+     "n_held_out": 173,
+     "share_held_out": 0.1618,
+     "wilson_95": [
+      0.1144,
+      0.224
+     ],
+     "share_in_sample": 0.2017
+    },
+    "EAS": {
+     "n_fit": 252,
+     "n_held_out": 252,
+     "share_held_out": 0.1746,
+     "wilson_95": [
+      0.1327,
+      0.2263
+     ],
+     "share_in_sample": 0.2004
+    },
+    "EUR": {
+     "n_fit": 252,
+     "n_held_out": 251,
+     "share_held_out": 0.2191,
+     "wilson_95": [
+      0.1724,
+      0.2743
+     ],
+     "share_in_sample": 0.2028
+    },
+    "SAS": {
+     "n_fit": 245,
+     "n_held_out": 244,
+     "share_held_out": 0.168,
+     "wilson_95": [
+      0.1263,
+      0.22
+     ],
+     "share_in_sample": 0.2004
+    }
+   },
+   "result": "pass"
+  },
+  {
+   "id": "cad_prs_within_ancestry_at_or_above_95_held_out",
+   "kind": "calibration_target",
+   "label": "CAD polygenic score, placed among its own ancestry group: share at or above the 95th percentile, on a held-out half",
+   "model": "risk.prs_ancestry (the engine's z-score placed in each superpopulation's own quantile table); the CAD finding's percentile when an ancestry call is made",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad_calibrated_percentile_shares",
+    "args": {
+     "threshold": 95
+    }
+   },
+   "target": {
+    "value": 0.05,
+    "interval": null,
+    "population": "1000 Genomes phase 3, 2,504 samples, five superpopulations",
+    "statement": "5% of every population at or above the 95th percentile, by construction of a percentile"
+   },
+   "model_format": "held-out share: EUR {EUR[share_held_out]:.1%}, AFR {AFR[share_held_out]:.1%}, EAS {EAS[share_held_out]:.1%}, SAS {SAS[share_held_out]:.1%}, AMR {AMR[share_held_out]:.1%}",
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "genotypes of all 2,504 samples at the CAD panel's sites (GRCh37; the fixture holds 14, two more than the panel counts since A25), and the sample panel file",
+    "retrieved": "2026-11-18"
+   },
+   "independent": false,
+   "tolerance_rule": "the target share must lie inside each superpopulation's Wilson 95% interval on the half the table was not built from",
+   "note": "A calibration of the percentile's centering and spread, checked on a held-out half of the same 2,504 public samples, never a validation (D-031): it says the percentile now fills the top of each reference group as a percentile should. It does not test the score against disease, a group stands in for a person only as far as the person resembles it, and an ambiguous or missing ancestry call leaves the European-centered percentile, whose miss stays recorded in `cad_prs_percentile_at_or_above_95`. Re-recorded 2026-11-25 for the panel that counts each locus once (A25, E-061), with the quantile table rebuilt from it; on the panel as first built (14 SNPs) the held-out shares were EUR 4.0%, AFR 4.2%, EAS 3.6%, SAS 6.6%, AMR 3.5% (also a pass). Re-recorded 2026-11-26 (E-109, A36): the panel's MORF4L1 rs7173743 effect carried the protective allele with a positive sign (the GWAS Catalog's risk allele is T); with the sign corrected the European share moves 6.0% to 6.0%, the African-ancestry 2.7% to 4.2% and the admixed American 5.2% to 5.2%; the verdict is unchanged.",
+   "observed": {
+    "AFR": {
+     "n_fit": 331,
+     "n_held_out": 330,
+     "share_held_out": 0.0424,
+     "wilson_95": [
+      0.0254,
+      0.0699
+     ],
+     "share_in_sample": 0.0499
+    },
+    "AMR": {
+     "n_fit": 174,
+     "n_held_out": 173,
+     "share_held_out": 0.052,
+     "wilson_95": [
+      0.0276,
+      0.0959
+     ],
+     "share_in_sample": 0.0519
+    },
+    "EAS": {
+     "n_fit": 252,
+     "n_held_out": 252,
+     "share_held_out": 0.0357,
+     "wilson_95": [
+      0.0189,
+      0.0665
+     ],
+     "share_in_sample": 0.0516
+    },
+    "EUR": {
+     "n_fit": 252,
+     "n_held_out": 251,
+     "share_held_out": 0.0598,
+     "wilson_95": [
+      0.0365,
+      0.0962
+     ],
+     "share_in_sample": 0.0517
+    },
+    "SAS": {
+     "n_fit": 245,
+     "n_held_out": 244,
+     "share_held_out": 0.0656,
+     "wilson_95": [
+      0.0408,
+      0.1039
+     ],
+     "share_in_sample": 0.0491
+    }
+   },
+   "result": "pass"
+  },
+  {
+   "id": "darth_sick_sicker_intro_table2_as_printed",
+   "kind": "verification",
+   "count_as": "reproduced_against_source_outputs",
+   "statement_name": "Sick-Sicker, Table 2 as printed",
+   "miss_name": "Sick-Sicker (introductory), with Table 2's treatment B cost as printed",
+   "label": "DARTH Sick-Sicker (introductory tutorial) rebuilt through the cohort solver with treatment B's cost as Table 2 prints it ($12,000), against the tutorial's printed results",
+   "model": "econ.audit.published_models.sick_sicker_intro",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:darth_sick_sicker_intro",
+    "args": {
+     "c_trtB": 12000.0
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "the tutorial's hypothetical cohort of 25-year-olds, 75 annual cycles, four strategies",
+    "statement": "the printed cohort trace (cycles 0 to 5), each strategy's cost and QALYs, the incremental costs, QALYs and ICERs, and which strategy is dominated",
+    "printed": {
+     "trace": {
+      "Standard of care": [
+       [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.859,
+        0.139,
+        0.0,
+        0.002
+       ],
+       [
+        0.792,
+        0.189,
+        0.014,
+        0.005
+       ],
+       [
+        0.755,
+        0.206,
+        0.032,
+        0.008
+       ],
+       [
+        0.729,
+        0.208,
+        0.052,
+        0.011
+       ],
+       [
+        0.707,
+        0.206,
+        0.072,
+        0.015
+       ]
+      ],
+      "Strategy A": [
+       [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.859,
+        0.139,
+        0.0,
+        0.002
+       ],
+       [
+        0.792,
+        0.189,
+        0.014,
+        0.005
+       ],
+       [
+        0.755,
+        0.206,
+        0.032,
+        0.008
+       ],
+       [
+        0.729,
+        0.208,
+        0.052,
+        0.011
+       ],
+       [
+        0.707,
+        0.206,
+        0.072,
+        0.015
+       ]
+      ]
+     },
+     "cost": {
+      "Standard of care": 151580,
+      "Strategy A": 284805,
+      "Strategy B": 259100,
+      "Strategy AB": 378875
+     },
+     "qaly": {
+      "Standard of care": 20.711,
+      "Strategy A": 21.499,
+      "Strategy B": 22.184,
+      "Strategy AB": 23.137
+     },
+     "incremental": [
+      {
+       "strategy": "Strategy B",
+       "vs": "Standard of care",
+       "cost": 107521,
+       "qaly": 1.473,
+       "icer": 72988
+      },
+      {
+       "strategy": "Strategy AB",
+       "vs": "Strategy B",
+       "cost": 119775,
+       "qaly": 0.952,
+       "icer": 125764
+      }
+     ],
+     "status": {
+      "Standard of care": "ND",
+      "Strategy A": "D",
+      "Strategy B": "ND",
+      "Strategy AB": "ND"
+     }
+    }
+   },
+   "source": {
+    "citation": "Alarid-Escudero F, Krijkamp EM, Enns EA, et al., An Introductory Tutorial on Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making 2023;43(1):3-20 (PMID 35770931; PMC9742144)",
+    "table": "Tables 2 to 5 and the prose of section 6",
+    "retrieved": "2026-11-23, the full text from PubMed Central"
+   },
+   "independent": false,
+   "tolerance_rule": "a computed value matches when, rounded to its printed precision (costs and ICERs to the dollar, QALYs and cohort shares to three decimals), it equals the printed value; a pass needs every printed number to match. Fixed on 2026-11-23 before the first computation (the A16 pre-registration in the Lane A notes)",
+   "note": "Treatment B's cost is the one input the source disagrees with itself about: Table 2 prints $12,000 (with a gamma whose mean is $12,999), the prose says $13,000 and the code sets 13000. This entry reads the table, as a reader who trusted it would; the next entry reads the prose and the code. A reproduction verifies the arithmetic against the source; it is not a test of what the model predicts (D-031).",
+   "observed": {
+    "treatment_B_cost_used": 12000.0,
+    "checked": 66,
+    "matched": 62,
+    "mismatches": [
+     {
+      "quantity": "Strategy B: total cost",
+      "printed": 259100,
+      "computed": 249119.18
+     },
+     {
+      "quantity": "Strategy AB: total cost",
+      "printed": 378875,
+      "computed": 368893.97
+     },
+     {
+      "quantity": "Strategy B against Standard of care: incremental cost",
+      "printed": 107521,
+      "computed": 97539.31
+     },
+     {
+      "quantity": "Strategy B against Standard of care: ICER",
+      "printed": 72988,
+      "computed": 66212.13
+     }
+    ],
+    "model_cost": {
+     "Standard of care": 151579.87,
+     "Strategy A": 284804.51,
+     "Strategy B": 249119.18,
+     "Strategy AB": 368893.97
+    },
+    "model_qaly": {
+     "Standard of care": 20.71133,
+     "Strategy A": 21.49866,
+     "Strategy B": 22.18447,
+     "Strategy AB": 23.13684
+    },
+    "model_icers": {
+     "Strategy B": 66212.13,
+     "Strategy AB": 125763.79
+    },
+    "dominated": [
+     "Strategy A"
+    ],
+    "largest_conservation_error": 1.6e-15
+   },
+   "result": "miss"
+  },
+  {
+   "id": "darth_sick_sicker_intro_prose_and_code_inputs",
+   "kind": "verification",
+   "count_as": "reproduced_against_source_outputs",
+   "statement_name": "the DARTH Sick-Sicker introductory tutorial, Alarid-Escudero 2023",
+   "label": "DARTH Sick-Sicker (introductory tutorial) rebuilt through the cohort solver with the inputs of the paper's prose and code (treatment B costs $13,000), against the tutorial's printed results",
+   "model": "econ.audit.published_models.sick_sicker_intro",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:darth_sick_sicker_intro",
+    "args": {
+     "c_trtB": 13000.0
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "the tutorial's hypothetical cohort of 25-year-olds, 75 annual cycles, four strategies",
+    "statement": "the printed cohort trace (cycles 0 to 5), each strategy's cost and QALYs, the incremental costs, QALYs and ICERs, and which strategy is dominated",
+    "printed": {
+     "trace": {
+      "Standard of care": [
+       [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.859,
+        0.139,
+        0.0,
+        0.002
+       ],
+       [
+        0.792,
+        0.189,
+        0.014,
+        0.005
+       ],
+       [
+        0.755,
+        0.206,
+        0.032,
+        0.008
+       ],
+       [
+        0.729,
+        0.208,
+        0.052,
+        0.011
+       ],
+       [
+        0.707,
+        0.206,
+        0.072,
+        0.015
+       ]
+      ],
+      "Strategy A": [
+       [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+       ],
+       [
+        0.859,
+        0.139,
+        0.0,
+        0.002
+       ],
+       [
+        0.792,
+        0.189,
+        0.014,
+        0.005
+       ],
+       [
+        0.755,
+        0.206,
+        0.032,
+        0.008
+       ],
+       [
+        0.729,
+        0.208,
+        0.052,
+        0.011
+       ],
+       [
+        0.707,
+        0.206,
+        0.072,
+        0.015
+       ]
+      ]
+     },
+     "cost": {
+      "Standard of care": 151580,
+      "Strategy A": 284805,
+      "Strategy B": 259100,
+      "Strategy AB": 378875
+     },
+     "qaly": {
+      "Standard of care": 20.711,
+      "Strategy A": 21.499,
+      "Strategy B": 22.184,
+      "Strategy AB": 23.137
+     },
+     "incremental": [
+      {
+       "strategy": "Strategy B",
+       "vs": "Standard of care",
+       "cost": 107521,
+       "qaly": 1.473,
+       "icer": 72988
+      },
+      {
+       "strategy": "Strategy AB",
+       "vs": "Strategy B",
+       "cost": 119775,
+       "qaly": 0.952,
+       "icer": 125764
+      }
+     ],
+     "status": {
+      "Standard of care": "ND",
+      "Strategy A": "D",
+      "Strategy B": "ND",
+      "Strategy AB": "ND"
+     }
+    }
+   },
+   "source": {
+    "citation": "Alarid-Escudero F, Krijkamp EM, Enns EA, et al., An Introductory Tutorial on Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making 2023;43(1):3-20 (PMID 35770931; PMC9742144)",
+    "table": "Tables 2 to 5 and the prose of section 6",
+    "retrieved": "2026-11-23, the full text from PubMed Central"
+   },
+   "independent": false,
+   "tolerance_rule": "a computed value matches when, rounded to its printed precision (costs and ICERs to the dollar, QALYs and cohort shares to three decimals), it equals the printed value; a pass needs every printed number to match. Fixed on 2026-11-23 before the first computation (the A16 pre-registration in the Lane A notes)",
+   "note": "The model the paper's own code runs, so the like-for-like reproduction of its printed results. The value of treatment B's cost was chosen from the paper's text before any number was computed, not by its result. A reproduction verifies the arithmetic against the source; it is not a test of what the model predicts (D-031).",
+   "observed": {
+    "treatment_B_cost_used": 13000.0,
+    "checked": 66,
+    "matched": 66,
+    "mismatches": [],
+    "model_cost": {
+     "Standard of care": 151579.87,
+     "Strategy A": 284804.51,
+     "Strategy B": 259100.41,
+     "Strategy AB": 378875.2
+    },
+    "model_qaly": {
+     "Standard of care": 20.71133,
+     "Strategy A": 21.49866,
+     "Strategy B": 22.18447,
+     "Strategy AB": 23.13684
+    },
+    "model_icers": {
+     "Strategy B": 72987.64,
+     "Strategy AB": 125763.79
+    },
+    "dominated": [
+     "Strategy A"
+    ],
+    "largest_conservation_error": 1.6e-15
+   },
+   "result": "pass"
+  },
+  {
+   "id": "darth_sick_sicker_time_dependent_table2_as_printed",
+   "kind": "verification",
+   "count_as": "reproduced_against_source_outputs",
+   "statement_name": "Sick-Sicker (time-dependent), Table 2 as printed",
+   "miss_name": "Sick-Sicker (time-dependent), with Table 2's treatment B cost as printed",
+   "label": "DARTH Sick-Sicker (time-dependent tutorial) rebuilt through the cohort solver with treatment B's cost as Table 2 prints it ($12,000), against the tutorial's printed results",
+   "model": "econ.audit.published_models.sick_sicker_time_dependent",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:darth_sick_sicker_time_dependent",
+    "args": {
+     "c_trtB": 12000.0
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "the tutorial's hypothetical cohort of 25-year-olds, 75 annual cycles, age-dependent mortality, four strategies",
+    "statement": "Table 3's costs, QALYs, incremental costs, QALYs and ICERs and dominated strategy, and the first-cycle transition matrix the text prints",
+    "printed": {
+     "first_matrix": {
+      "H": {
+       "H": "0.8491385",
+       "S1": "0.1498480",
+       "D": "0.001013486"
+      },
+      "S1": {
+       "H": "0.4984813",
+       "S1": "0.3938002",
+       "S2": "0.1046811",
+       "D": "0.003037378"
+      },
+      "S2": {
+       "S2": "0.9899112",
+       "D": "0.010088764"
+      }
+     },
+     "cost": {
+      "Standard of care": 116374,
+      "Strategy A": 218789,
+      "Strategy B": 202536,
+      "Strategy AB": 296300
+     },
+     "qaly": {
+      "Standard of care": 18.879,
+      "Strategy A": 19.636,
+      "Strategy B": 20.199,
+      "Strategy AB": 21.097
+     },
+     "incremental": [
+      {
+       "strategy": "Strategy B",
+       "vs": "Standard of care",
+       "cost": 86162,
+       "qaly": 1.32,
+       "icer": 65288
+      },
+      {
+       "strategy": "Strategy AB",
+       "vs": "Strategy B",
+       "cost": 93764,
+       "qaly": 0.898,
+       "icer": 104461
+      }
+     ],
+     "status": {
+      "Standard of care": "ND",
+      "Strategy A": "D",
+      "Strategy B": "ND",
+      "Strategy AB": "ND"
+     }
+    }
+   },
+   "source": {
+    "citation": "Alarid-Escudero F, Krijkamp EM, Enns EA, et al., A Tutorial on Time-Dependent Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making 2023;43(1):21-41 (PMID 36112849; PMC9844995)",
+    "table": "Tables 2 and 3, the prose of section 6, and the first-cycle matrix printed in section 4.1",
+    "retrieved": "2026-11-23, the full text from PubMed Central"
+   },
+   "independent": false,
+   "tolerance_rule": "a computed value matches when, rounded to its printed precision (costs and ICERs to the dollar, QALYs to three decimals, each matrix entry to the digits printed), it equals the printed value; a pass needs every printed number to match. Fixed on 2026-11-23 before the first computation (the A16 pre-registration, part 2, in the Lane A notes)",
+   "note": "Table 2 prints treatment B at $12,000 and the prose of section 4 says $13,000; this entry reads the table, the next reads the prose. A reproduction verifies the arithmetic against the source; it is not a test of what the model predicts (D-031).",
+   "observed": {
+    "treatment_B_cost_used": 12000.0,
+    "checked": 27,
+    "matched": 18,
+    "mismatches": [
+     {
+      "quantity": "first-cycle transition probability H to H",
+      "printed": 0.8491385,
+      "computed": 0.859835661
+     },
+     {
+      "quantity": "first-cycle transition probability H to S1",
+      "printed": 0.149848,
+      "computed": 0.139150853
+     },
+     {
+      "quantity": "first-cycle transition probability S1 to H",
+      "printed": 0.4984813,
+      "computed": 0.392274225
+     },
+     {
+      "quantity": "first-cycle transition probability S1 to S1",
+      "printed": 0.3938002,
+      "computed": 0.505315672
+     },
+     {
+      "quantity": "first-cycle transition probability S1 to S2",
+      "printed": 0.1046811,
+      "computed": 0.099372725
+     },
+     {
+      "quantity": "Strategy B: total cost",
+      "printed": 202536,
+      "computed": 194722.8
+     },
+     {
+      "quantity": "Strategy AB: total cost",
+      "printed": 296300,
+      "computed": 288486.67
+     },
+     {
+      "quantity": "Strategy B against Standard of care: incremental cost",
+      "printed": 86162,
+      "computed": 78348.36
+     },
+     {
+      "quantity": "Strategy B against Standard of care: ICER",
+      "printed": 65288,
+      "computed": 59366.95
+     }
+    ],
+    "model_cost": {
+     "Standard of care": 116374.45,
+     "Strategy A": 218789.36,
+     "Strategy B": 194722.8,
+     "Strategy AB": 288486.67
+    },
+    "model_qaly": {
+     "Standard of care": 18.8792,
+     "Strategy A": 19.63556,
+     "Strategy B": 20.19893,
+     "Strategy AB": 21.09653
+    },
+    "model_icers": {
+     "Strategy B": 59366.95,
+     "Strategy AB": 104460.51
+    },
+    "dominated": [
+     "Strategy A"
+    ],
+    "largest_conservation_error": 4.4e-16
+   },
+   "result": "miss"
+  },
+  {
+   "id": "darth_sick_sicker_time_dependent_prose_inputs",
+   "kind": "verification",
+   "count_as": "reproduced_against_source_outputs",
+   "statement_name": "the DARTH time-dependent Sick-Sicker tutorial, Alarid-Escudero 2023",
+   "miss_name": "Sick-Sicker (time-dependent): every number of its Table 3 reproduces, the first-cycle matrix its text prints does not",
+   "label": "DARTH Sick-Sicker (time-dependent tutorial) rebuilt through the cohort solver with the prose's inputs (treatment B costs $13,000), against the tutorial's printed results",
+   "model": "econ.audit.published_models.sick_sicker_time_dependent",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:darth_sick_sicker_time_dependent",
+    "args": {
+     "c_trtB": 13000.0
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "the tutorial's hypothetical cohort of 25-year-olds, 75 annual cycles, age-dependent mortality, four strategies",
+    "statement": "Table 3's costs, QALYs, incremental costs, QALYs and ICERs and dominated strategy, and the first-cycle transition matrix the text prints",
+    "printed": {
+     "first_matrix": {
+      "H": {
+       "H": "0.8491385",
+       "S1": "0.1498480",
+       "D": "0.001013486"
+      },
+      "S1": {
+       "H": "0.4984813",
+       "S1": "0.3938002",
+       "S2": "0.1046811",
+       "D": "0.003037378"
+      },
+      "S2": {
+       "S2": "0.9899112",
+       "D": "0.010088764"
+      }
+     },
+     "cost": {
+      "Standard of care": 116374,
+      "Strategy A": 218789,
+      "Strategy B": 202536,
+      "Strategy AB": 296300
+     },
+     "qaly": {
+      "Standard of care": 18.879,
+      "Strategy A": 19.636,
+      "Strategy B": 20.199,
+      "Strategy AB": 21.097
+     },
+     "incremental": [
+      {
+       "strategy": "Strategy B",
+       "vs": "Standard of care",
+       "cost": 86162,
+       "qaly": 1.32,
+       "icer": 65288
+      },
+      {
+       "strategy": "Strategy AB",
+       "vs": "Strategy B",
+       "cost": 93764,
+       "qaly": 0.898,
+       "icer": 104461
+      }
+     ],
+     "status": {
+      "Standard of care": "ND",
+      "Strategy A": "D",
+      "Strategy B": "ND",
+      "Strategy AB": "ND"
+     }
+    }
+   },
+   "source": {
+    "citation": "Alarid-Escudero F, Krijkamp EM, Enns EA, et al., A Tutorial on Time-Dependent Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making 2023;43(1):21-41 (PMID 36112849; PMC9844995)",
+    "table": "Tables 2 and 3, the prose of section 6, and the first-cycle matrix printed in section 4.1",
+    "retrieved": "2026-11-23, the full text from PubMed Central"
+   },
+   "independent": false,
+   "tolerance_rule": "a computed value matches when, rounded to its printed precision (costs and ICERs to the dollar, QALYs to three decimals, each matrix entry to the digits printed), it equals the printed value; a pass needs every printed number to match. Fixed on 2026-11-23 before the first computation (the A16 pre-registration, part 2, in the Lane A notes)",
+   "note": "Treatment B's cost is read from the prose, chosen before any number was computed. Every number of Table 3 is reproduced; the result is a miss under the rule fixed in advance (every printed number) because the first-cycle matrix the text prints does not agree with the paper's own Table 3. Its entries for H to H, H to S1, S1 to H, S1 to S1 and S1 to S2 are exactly what one gets by reading the rates 0.15, 0.5 and 0.105 as probabilities (a test reproduces all nine printed entries that way), while Table 3 is reproduced by converting them as the introductory tutorial does, 1 - exp(-rate), and is not by that reading (standard of care would cost $114,560 and gain 19.142 QALYs, against the printed $116,374 and 18.879). The four mortality entries of the same matrix agree, which is also what makes the vendored life table the paper's. Recorded as found; the matrix was not dropped from the targets after it missed.",
+   "observed": {
+    "treatment_B_cost_used": 13000.0,
+    "checked": 27,
+    "matched": 22,
+    "mismatches": [
+     {
+      "quantity": "first-cycle transition probability H to H",
+      "printed": 0.8491385,
+      "computed": 0.859835661
+     },
+     {
+      "quantity": "first-cycle transition probability H to S1",
+      "printed": 0.149848,
+      "computed": 0.139150853
+     },
+     {
+      "quantity": "first-cycle transition probability S1 to H",
+      "printed": 0.4984813,
+      "computed": 0.392274225
+     },
+     {
+      "quantity": "first-cycle transition probability S1 to S1",
+      "printed": 0.3938002,
+      "computed": 0.505315672
+     },
+     {
+      "quantity": "first-cycle transition probability S1 to S2",
+      "printed": 0.1046811,
+      "computed": 0.099372725
+     }
+    ],
+    "model_cost": {
+     "Standard of care": 116374.45,
+     "Strategy A": 218789.36,
+     "Strategy B": 202536.46,
+     "Strategy AB": 296300.33
+    },
+    "model_qaly": {
+     "Standard of care": 18.8792,
+     "Strategy A": 19.63556,
+     "Strategy B": 20.19893,
+     "Strategy AB": 21.09653
+    },
+    "model_icers": {
+     "Strategy B": 65287.6,
+     "Strategy AB": 104460.51
+    },
+    "dominated": [
+     "Strategy A"
+    ],
+    "largest_conservation_error": 4.4e-16
+   },
+   "result": "miss"
+  },
+  {
+   "id": "tp53_on_preempt_inputs",
+   "kind": "verification",
+   "count_as": "reproduced_against_source_outputs",
+   "statement_name": "TP53 newborn screening, Kunst 2022",
+   "miss_name": "Li-Fraumeni TP53 newborn screening (the pediatric model), run on Kunst 2022's own inputs",
+   "label": "The pediatric TP53 newborn-screening model run on the source's own inputs, against PreEMPT's printed deaths averted and life-years",
+   "model": "econ.research.pediatric_models.tp53_child",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:pediatric_tp53_on_preempt_inputs",
+    "args": {
+     "carriers": 894,
+     "printed_deaths_averted": 14,
+     "printed_life_years": 361,
+     "rel": 0.1,
+     "settings": {
+      "usual_care_known": 0.0,
+      "uptake_child": 1.0,
+      "stage_shift": 1.0
+     }
+    }
+   },
+   "target": {
+    "value": null,
+    "interval": null,
+    "population": "the 894 carriers a TP53 newborn screen detects in an annual US birth cohort of 4 million",
+    "statement": "14 cancer deaths averted and 361 discounted life-years gained among the detected carriers, as the comparator ledger recorded them from the source's open full text on 2026-11-02; the abstract, re-read 2026-11-24, gives the 894 carriers and a 7.2% fall in cancer-related deaths",
+    "printed": {
+     "carriers": 894,
+     "deaths_averted": 14,
+     "life_years": 361
+    }
+   },
+   "source": {
+    "citation": "Kunst N et al., Population-Based Newborn Screening for Germline TP53 Variants: Clinical Benefits, Cost-Effectiveness, and Value of Further Research. J Natl Cancer Inst 2022 (PMID 35043946; PMC9086756; DOI 10.1093/jnci/djac013)",
+    "table": "the results: deaths averted and life-years among the detected carriers",
+    "retrieved": "2026-11-02 (open full text, read by the comparator search); 2026-11-24 (abstract only: PubMed Central sent no full text, and Europe PMC's full-text endpoint returned HTTP 500)"
+   },
+   "independent": false,
+   "tolerance_rule": "each printed output within 10% (research_grade.VALIDATION_TOLERANCE), measured against the printed integer with no allowance for its rounding; the gaps against the favorable edge of each rounding are recorded beside",
+   "note": "The model's drivers (the share of cancers diagnosed at an advanced stage, the survival gain of localized over advanced disease, and the carriers' cancer risk by age 20) are arithmetic on the source's own Table 1, so a pass would be verification, never cross validity (D-031): this entry names no research-grade model and cannot enter research_grade.VALIDATIONS. The settings put the three terms the model takes from other sources at the values that remove them (surveillance uptake 1, usual-care recognition 0, stage shift 1.0, which the registry's own record says PreEMPT assumes), so only the source's terms remain. At the model's own later-cancer factor the life-years are 326, 9.8% below the printed 361, which is why the registry's comparator ledger calls this a cross-check and not a pass. Recorded as found, not tuned.",
+   "observed": {
+    "deaths_averted": 15.42,
+    "life_years": 407.0,
+    "gap_deaths_averted": 0.102,
+    "gap_life_years": 0.127,
+    "gap_deaths_averted_at_the_printed_roundings_favorable_edge": 0.064,
+    "gap_life_years_at_the_printed_roundings_favorable_edge": 0.126,
+    "life_years_at_the_models_own_later_cancer_factor": 325.6,
+    "gap_life_years_at_the_models_own_later_cancer_factor": -0.098
+   },
+   "result": "miss"
+  },
+  {
+   "id": "cad14_implied_top_fifth_odds_as_counted",
+   "label": "CAD 14-SNP score: the odds its own published effects imply for its flagged top fifth, with every SNP counted as the engine counted it when this was recorded (a necessary condition, passed for a reason this entry states)",
+   "kind": "cross_validity",
+   "model": "risk.prs CAD panel as it stood on 2026-11-24 (14 SNPs) and its score; the gate of prs_cad_statin",
+   "target": {
+    "value": 1.9,
+    "interval": [
+     1.8,
+     2.0
+    ],
+    "population": "adults in three US health systems, the top fifth of a genome-wide CAD polygenic score against the rest (Mujwara 2022, Table 1, from Aragam 2020)",
+    "statement": "the flagged top fifth carries odds of CAD of at least 1.9 against the rest, which is what the in-band statin row's value was measured at"
+   },
+   "source": {
+    "citation": "Mujwara D et al., J Am Heart Assoc 2022 (PMID 35699184), Table 1; Aragam KG et al., J Am Coll Cardiol 2020 (PMID 32498804); 1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "the target: top quintile OR 1.9 (1.8 to 2.0); the data: genotypes of all 2,504 samples at the CAD panel's 14 sites (GRCh37) and the sample panel file; the effects: the panel's own published per-allele odds ratios (risk/prs.py)",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "model_format": "EUR {EUR[odds_flagged_by_engine_score]:.2f}, AFR {AFR[odds_flagged_by_engine_score]:.2f}, EAS {EAS[odds_flagged_by_engine_score]:.2f}, SAS {SAS[odds_flagged_by_engine_score]:.2f}, AMR {AMR[odds_flagged_by_engine_score]:.2f}",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad14_implied_top_fifth_odds",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "prevalence": 0.125,
+     "locus_snps": [
+      "rs10757278",
+      "rs1333049",
+      "rs2383206"
+     ],
+     "locus_kept": "rs10757278",
+     "target_odds": 1.9,
+     "truth": "as_counted",
+     "variants": [
+      {
+       "rsid": "rs10455872",
+       "effect_allele": "G",
+       "log_or": 0.378
+      },
+      {
+       "rsid": "rs3798220",
+       "effect_allele": "C",
+       "log_or": 0.531
+      },
+      {
+       "rsid": "rs10757278",
+       "effect_allele": "G",
+       "log_or": 0.262
+      },
+      {
+       "rsid": "rs1333049",
+       "effect_allele": "C",
+       "log_or": 0.247
+      },
+      {
+       "rsid": "rs2383206",
+       "effect_allele": "G",
+       "log_or": 0.231
+      },
+      {
+       "rsid": "rs12740374",
+       "effect_allele": "G",
+       "log_or": 0.148
+      },
+      {
+       "rsid": "rs11591147",
+       "effect_allele": "T",
+       "log_or": -0.598
+      },
+      {
+       "rsid": "rs11206510",
+       "effect_allele": "T",
+       "log_or": 0.14
+      },
+      {
+       "rsid": "rs6511720",
+       "effect_allele": "T",
+       "log_or": -0.163
+      },
+      {
+       "rsid": "rs693",
+       "effect_allele": "A",
+       "log_or": 0.075
+      },
+      {
+       "rsid": "rs17465637",
+       "effect_allele": "C",
+       "log_or": 0.11
+      },
+      {
+       "rsid": "rs7173743",
+       "effect_allele": "C",
+       "log_or": 0.085
+      },
+      {
+       "rsid": "rs17228212",
+       "effect_allele": "C",
+       "log_or": 0.06
+      },
+      {
+       "rsid": "rs5882",
+       "effect_allele": "G",
+       "log_or": -0.08
+      }
+     ]
+    }
+   },
+   "tolerance_rule": "the odds of the flagged top fifth against the rest, computed on the 2,504 public samples with the panel's published per-allele odds ratios taken as true and a mean risk of 12.5% (the middle of the 5 to under 20% band the row is gated on), must be at least 1.9 in every superpopulation. The pre-registered rule (lane-a.md, A24) also asked for the bootstrap 2.5th percentile to be at least 1.9; that interval (2.09 or more everywhere at risks of 5% and 12.5%) is in the notes, not recomputed here",
+   "note": "Pre-registered 2026-11-24 and recorded as found: it PASSES, and the pass is not evidence the instrument carries the source's odds. The model it uses adds the panel's three 9p21 SNPs as if independent, and in these same samples they are one signal (r2 0.85 to 0.97 between them; no other pair of the 14 sites is above 0.1). That triple count makes the score's standard deviation 0.59 in Europeans, above the 0.38 a normal genome-wide score needs for its top fifth to carry 1.9: a subset of the loci cannot separate more than the whole. Read cad14_implied_top_fifth_odds_locus_once beside it. No outcome is observed here: 1000 Genomes carries none, so the observed top-fifth odds of this score cannot be measured on public data on this machine, and the row stays research. The panel counted 9p21 three times when this was recorded and counts it once since A25 (E-061); the entry carries its 14 variants and still recomputes to what was found. Kept as found (2026-11-26, E-109): the panel's MORF4L1 rs7173743 sign was later found inverted; with it corrected this check would read 2.67 in Europeans against 2.72 found, and it would still pass: the pass was never evidence.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "sd_engine_score": 0.4194,
+     "sd_truth": 0.4194,
+     "odds_flagged_by_engine_score": 2.217,
+     "odds_flagged_by_locus_once_score": 2.022
+    },
+    "AMR": {
+     "n": 347,
+     "sd_engine_score": 0.6115,
+     "sd_truth": 0.6115,
+     "odds_flagged_by_engine_score": 2.944,
+     "odds_flagged_by_locus_once_score": 2.526
+    },
+    "EAS": {
+     "n": 504,
+     "sd_engine_score": 0.5999,
+     "sd_truth": 0.5999,
+     "odds_flagged_by_engine_score": 2.63,
+     "odds_flagged_by_locus_once_score": 2.301
+    },
+    "EUR": {
+     "n": 503,
+     "sd_engine_score": 0.59,
+     "sd_truth": 0.59,
+     "odds_flagged_by_engine_score": 2.724,
+     "odds_flagged_by_locus_once_score": 2.358
+    },
+    "SAS": {
+     "n": 489,
+     "sd_engine_score": 0.5769,
+     "sd_truth": 0.5769,
+     "odds_flagged_by_engine_score": 2.589,
+     "odds_flagged_by_locus_once_score": 2.311
+    }
+   },
+   "result": "pass"
+  },
+  {
+   "id": "cad14_implied_top_fifth_odds_locus_once",
+   "label": "CAD 14-SNP score: the odds its own published effects imply for its flagged top fifth, with the 9p21 locus counted once (post-hoc, decided after the as-counted entry passed)",
+   "kind": "cross_validity",
+   "model": "risk.prs CAD panel as it stood on 2026-11-24 (14 SNPs) and its score; the gate of prs_cad_statin",
+   "target": {
+    "value": 1.9,
+    "interval": [
+     1.8,
+     2.0
+    ],
+    "population": "adults in three US health systems, the top fifth of a genome-wide CAD polygenic score against the rest (Mujwara 2022, Table 1, from Aragam 2020)",
+    "statement": "the flagged top fifth carries odds of CAD of at least 1.9 against the rest, which is what the in-band statin row's value was measured at"
+   },
+   "source": {
+    "citation": "Mujwara D et al., J Am Heart Assoc 2022 (PMID 35699184), Table 1; Aragam KG et al., J Am Coll Cardiol 2020 (PMID 32498804); 1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502",
+    "table": "the target: top quintile OR 1.9 (1.8 to 2.0); the data: genotypes of all 2,504 samples at the CAD panel's 14 sites (GRCh37) and the sample panel file; the effects: the panel's own published per-allele odds ratios (risk/prs.py)",
+    "retrieved": "2026-11-18"
+   },
+   "independent": true,
+   "model_format": "EUR {EUR[odds_flagged_by_engine_score]:.2f}, AFR {AFR[odds_flagged_by_engine_score]:.2f}, EAS {EAS[odds_flagged_by_engine_score]:.2f}, SAS {SAS[odds_flagged_by_engine_score]:.2f}, AMR {AMR[odds_flagged_by_engine_score]:.2f}",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad14_implied_top_fifth_odds",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "prevalence": 0.125,
+     "locus_snps": [
+      "rs10757278",
+      "rs1333049",
+      "rs2383206"
+     ],
+     "locus_kept": "rs10757278",
+     "target_odds": 1.9,
+     "truth": "locus_once",
+     "variants": [
+      {
+       "rsid": "rs10455872",
+       "effect_allele": "G",
+       "log_or": 0.378
+      },
+      {
+       "rsid": "rs3798220",
+       "effect_allele": "C",
+       "log_or": 0.531
+      },
+      {
+       "rsid": "rs10757278",
+       "effect_allele": "G",
+       "log_or": 0.262
+      },
+      {
+       "rsid": "rs1333049",
+       "effect_allele": "C",
+       "log_or": 0.247
+      },
+      {
+       "rsid": "rs2383206",
+       "effect_allele": "G",
+       "log_or": 0.231
+      },
+      {
+       "rsid": "rs12740374",
+       "effect_allele": "G",
+       "log_or": 0.148
+      },
+      {
+       "rsid": "rs11591147",
+       "effect_allele": "T",
+       "log_or": -0.598
+      },
+      {
+       "rsid": "rs11206510",
+       "effect_allele": "T",
+       "log_or": 0.14
+      },
+      {
+       "rsid": "rs6511720",
+       "effect_allele": "T",
+       "log_or": -0.163
+      },
+      {
+       "rsid": "rs693",
+       "effect_allele": "A",
+       "log_or": 0.075
+      },
+      {
+       "rsid": "rs17465637",
+       "effect_allele": "C",
+       "log_or": 0.11
+      },
+      {
+       "rsid": "rs7173743",
+       "effect_allele": "C",
+       "log_or": -0.085
+      },
+      {
+       "rsid": "rs17228212",
+       "effect_allele": "C",
+       "log_or": 0.06
+      },
+      {
+       "rsid": "rs5882",
+       "effect_allele": "G",
+       "log_or": -0.08
+      }
+     ]
+    }
+   },
+   "tolerance_rule": "the odds of the group the engine flags (the top fifth of its score as it counts) against the rest, with the true log odds counting the 9p21 locus once (through rs10757278), must be at least 1.9 in every superpopulation; the panel's published per-allele odds ratios are taken as true and the mean risk is 12.5%",
+   "note": "Post-hoc: added after the as-counted entry passed for a reason its own model contradicts, and labeled so. The engine's flagged group carries about 1.6 in Europeans, 1.5 in African-ancestry samples, 1.6 in East Asian and 1.5 in South Asian samples and 1.9 in the admixed American samples, against 1.9 for the top fifth of the genome-wide score the row's sources measured; the top fifth of a score that counted 9p21 once carries 1.7, 1.6, 1.8, 1.6 and 2.2. The panel's effects are taken as true (discovery effects are inflated), so these are favorable. It agrees with the review's earlier read-only simulation (L5-01: about 1.6) on real genotypes and within each ancestry group. Recorded as found; the row stays research. Since A25 (E-061) the engine's panel IS the score with the 9p21 locus counted once: `odds_flagged_by_locus_once_score` is the odds its flagged fifth carries (the in-band statin row's caveat and scenario quote it, `econ/parameters/instrument_check.py`), and `odds_flagged_by_engine_score` is the panel as it stood. The panel counted 9p21 three times when this was recorded and counts it once since A25 (E-061); the entry carries its 14 variants and still recomputes to what was found. Re-recorded 2026-11-26 (E-109, A36): the copy of the 14 variants carried MORF4L1 rs7173743's protective allele with a positive sign (the GWAS Catalog's risk allele is T); with the sign corrected the Europeans' figures move 1.628 to 1.593 (the panel as it stood) and 1.775 to 1.746 (9p21 counted once); the verdict is unchanged, and the numbers in this note are those of the re-recording.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "sd_engine_score": 0.4184,
+     "sd_truth": 0.2419,
+     "odds_flagged_by_engine_score": 1.471,
+     "odds_flagged_by_locus_once_score": 1.55
+    },
+    "AMR": {
+     "n": 347,
+     "sd_engine_score": 0.6087,
+     "sd_truth": 0.4208,
+     "odds_flagged_by_engine_score": 1.94,
+     "odds_flagged_by_locus_once_score": 2.154
+    },
+    "EAS": {
+     "n": 504,
+     "sd_engine_score": 0.5934,
+     "sd_truth": 0.3192,
+     "odds_flagged_by_engine_score": 1.619,
+     "odds_flagged_by_locus_once_score": 1.813
+    },
+    "EUR": {
+     "n": 503,
+     "sd_engine_score": 0.5889,
+     "sd_truth": 0.3393,
+     "odds_flagged_by_engine_score": 1.593,
+     "odds_flagged_by_locus_once_score": 1.746
+    },
+    "SAS": {
+     "n": 489,
+     "sd_engine_score": 0.5744,
+     "sd_truth": 0.2783,
+     "odds_flagged_by_engine_score": 1.519,
+     "odds_flagged_by_locus_once_score": 1.576
+    }
+   },
+   "result": "miss"
+  },
+  {
+   "id": "cad_tier_text_top_5pct_implied_odds",
+   "label": "CAD panel: the odds its own published effects imply for the top 5% of its score, against the tier text's 'about 3-fold' (post-hoc, labeled)",
+   "kind": "cross_validity",
+   "model": "risk.prs CAD panel as it stood on 2026-11-25 (12 SNPs, each locus counted once) and its tier text `high_tier_implication`",
+   "target": {
+    "value": 3.0,
+    "interval": [
+     2.7,
+     3.3
+    ],
+    "population": "the CAD tier text: \"Top 5% PRS confers ~3-fold relative CAD risk\" (risk/prs.py)",
+    "statement": "the top 5% of the panel's score carries about three times the odds of the rest, as the report's tier text says"
+   },
+   "source": {
+    "citation": "1000 Genomes Project Consortium, Nature 2015 (PMID 26432245); IGSR phase 3 release 20130502; the panel's own published per-allele odds ratios (risk/prs.py)",
+    "table": "genotypes of all 2,504 samples at the CAD panel's sites (GRCh37) and the sample panel file; the effects: the panel's published per-allele odds ratios",
+    "retrieved": "2026-11-25"
+   },
+   "independent": true,
+   "model_format": "EUR {EUR[odds_top_fraction]:.2f}, AFR {AFR[odds_top_fraction]:.2f}, EAS {EAS[odds_top_fraction]:.2f}, SAS {SAS[odds_top_fraction]:.2f}, AMR {AMR[odds_top_fraction]:.2f}",
+   "quantity": {
+    "function": "econ.audit.outcome_targets:cad14_implied_top_fraction_odds",
+    "args": {
+     "fixture": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz",
+     "samples": "data/validation/fixtures/cad14_1000g_phase3_samples.txt.gz",
+     "panel": "data/validation/fixtures/integrated_call_samples_v3.20130502.ALL.panel.gz",
+     "prevalence": 0.125,
+     "fraction": 0.05,
+     "label_odds": 3.0,
+     "tolerance": 0.1,
+     "variants": [
+      {
+       "rsid": "rs10455872",
+       "effect_allele": "G",
+       "log_or": 0.378
+      },
+      {
+       "rsid": "rs3798220",
+       "effect_allele": "C",
+       "log_or": 0.531
+      },
+      {
+       "rsid": "rs10757278",
+       "effect_allele": "G",
+       "log_or": 0.262
+      },
+      {
+       "rsid": "rs12740374",
+       "effect_allele": "G",
+       "log_or": 0.148
+      },
+      {
+       "rsid": "rs11591147",
+       "effect_allele": "T",
+       "log_or": -0.598
+      },
+      {
+       "rsid": "rs11206510",
+       "effect_allele": "T",
+       "log_or": 0.14
+      },
+      {
+       "rsid": "rs6511720",
+       "effect_allele": "T",
+       "log_or": -0.163
+      },
+      {
+       "rsid": "rs693",
+       "effect_allele": "A",
+       "log_or": 0.075
+      },
+      {
+       "rsid": "rs17465637",
+       "effect_allele": "C",
+       "log_or": 0.11
+      },
+      {
+       "rsid": "rs7173743",
+       "effect_allele": "C",
+       "log_or": -0.085
+      },
+      {
+       "rsid": "rs17228212",
+       "effect_allele": "C",
+       "log_or": 0.06
+      },
+      {
+       "rsid": "rs5882",
+       "effect_allele": "G",
+       "log_or": -0.08
+      }
+     ]
+    }
+   },
+   "tolerance_rule": "the European odds of the top 5% must reach 2.7, a tenth below the tier text's 3",
+   "note": "Post-hoc: added on 2026-11-25 after the prototype showed the number, and labeled so (the pre-registered checks of A24 and A28 are the others). The effects are the panel's own published ones taken as true, so these are favorable figures (discovery effects are inflated). The text's 3 is the literature's figure for a genome-wide score; the 12-variant panel's top 5% carries about 2.0 in Europeans against the 1.9 the in-band statin row's source measured for the top fifth of a genome-wide score (`cad14_implied_top_fifth_odds_locus_once`). No outcome is observed here: 1000 Genomes carries none. Recorded as found; the tier text is the report owner's to change, and the proposed wording is in lane-a.md (A28). Re-recorded 2026-11-26 (E-109, A36): the copy of the 12 variants carried MORF4L1's protective allele with a positive sign; with the sign corrected the Europeans' figure moves 2.076 to 1.997, and the numbers in this note are those of the re-recording.",
+   "observed": {
+    "AFR": {
+     "n": 661,
+     "odds_top_fraction": 1.781
+    },
+    "AMR": {
+     "n": 347,
+     "odds_top_fraction": 2.593
+    },
+    "EAS": {
+     "n": 504,
+     "odds_top_fraction": 2.076
+    },
+    "EUR": {
+     "n": 503,
+     "odds_top_fraction": 1.997
+    },
+    "SAS": {
+     "n": 489,
+     "odds_top_fraction": 1.73
+    }
+   },
+   "result": "miss"
+  }
+ ]
+}

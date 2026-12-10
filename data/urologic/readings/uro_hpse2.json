@@ -1,0 +1,80 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_hpse2",
+ "record": {
+  "gene": "HPSE2",
+  "disease": "Urofacial syndrome 1 (Ochoa syndrome)"
+ },
+ "name": "Urofacial (Ochoa) syndrome 1, HPSE2",
+ "short": "HPSE2 urofacial syndrome",
+ "description": {
+  "text": "Urofacial syndrome is a rare recessive condition in which the bladder does not empty properly, usually with a typical facial grimace when smiling. Reflux of infected urine toward the kidneys can damage them over time.",
+  "claims": [
+   "G1-H-001"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic HPSE2 variant",
+   "state": "risk",
+   "headline": "Two copies of a pathogenic HPSE2 variant were found, consistent with urofacial syndrome.",
+   "text": "Two copies of one pathogenic HPSE2 variant fit the recessive pattern of urofacial syndrome. Severity varies, even within one family, and the facial sign can be subtle, so a clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "G1-H-001",
+    "G1-H-020",
+    "G1-H-023"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic HPSE2 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic HPSE2 variants were found; they may lie on different copies of the gene.",
+   "text": "Urofacial syndrome caused by HPSE2 needs a pathogenic variant on both copies of the gene. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "G1-H-001",
+    "G1-H-011"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic HPSE2 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic HPSE2 variant was found (carrier state).",
+   "text": "One copy of a pathogenic HPSE2 variant does not cause urofacial syndrome, which is recessive. In reported families, parents and siblings with one copy were clinically unaffected, although how closely they were examined was not always stated, and carriers have not been studied systematically.",
+   "claims": [
+    "G1-H-001",
+    "G1-H-017",
+    "G1-H-018",
+    "G1-H-019",
+    "G1-H-046"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. In one summary table, 4 of 19 distinct disease-causing HPSE2 alleles (21%) were deletions or a triplication of whole exons, which it cannot see. In one reported case, such a deletion was missed by the first exome analysis.",
+   "claims": [
+    "G1-H-032",
+    "G1-H-033",
+    "G1-H-034"
+   ]
+  },
+  {
+   "text": "No variant is found in HPSE2 or LRIG2 in up to 16% of people with urofacial syndrome, so a result without an HPSE2 variant does not rule the condition out.",
+   "claims": [
+    "G1-H-008"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "In reported studies, HPSE2 variants were rarely the cause of bladder problems without the facial sign: none were found in 21 patients with a non-neurogenic neurogenic bladder, and one possible disease-causing variant was found in 439 families with reflux alone.",
+  "claims": [
+   "G1-H-038",
+   "G1-H-040"
+  ]
+ },
+ "reviewer_notes": "Exemplar. Variant class: the record reports loss of function as established and two missense (one with a functional defect); ClinVar two-star P/LP records include stop, frameshift, splice and the p.Asn543Ile missense, so any pathogenic variant of the gene counts. STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

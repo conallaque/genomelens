@@ -1,0 +1,81 @@
+{
+  "gene": "HOXD13",
+  "disease_names": [
+    "Synpolydactyly type 1 (SPD1; syndactyly of fingers 3-4 and toes 4-5 with polydactyly), caused by expansion of the HOXD13 alanine repeat"
+  ],
+  "inheritance": "AD (incompletely penetrant, variably expressive; often inherited from an affected or unaffected carrier parent)",
+  "catalog_motif": "(GCN)*",
+  "source_motif_and_strand": "The source counts ALANINES in the protein: the first exon of HOXD13 encodes an alanine repeat of 15 alanines. The catalog entry this program adds (data/repeat/extra_catalog_loci.json) is (GCN)* on the plus strand (HOXD13 lies on the plus strand), so one counted unit is one alanine codon and the counts map 1:1 with NO offset. VERIFIED from the repository's GRCh38.fa, chr2:176093059-176093103 (1-based; the catalog region 2:176093058-176093103 is 0-based half-open and 45 bp): GCG GCG GCG GCG GCA GCG GCG GCT GCG GCG GCG GCG GCG GCA GCC, 15 GCN codons, translated in frame as 15 alanines (the local reference's longest alanine run in the frame is 15). STRchive's own reference-copy count for the tract is 14.0, one less than the 15 codons; its benign range (15) and pathogenic range (22-23) are in alanines. Unlike PABPN1, where the chapter counts all GCN codons and the catalog counts only the GCG run, nothing here is shifted.",
+  "bands": [
+    [
+      0,
+      14,
+      "indeterminate"
+    ],
+    [
+      15,
+      15,
+      "normal"
+    ],
+    [
+      16,
+      21,
+      "indeterminate"
+    ],
+    [
+      22,
+      22,
+      "reduced_penetrance"
+    ],
+    [
+      23,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928",
+      "pmid_or_url": "PMID 37427568; doi:10.1016/j.gim.2023.100928",
+      "quote": "an alanine repeat (15 alanines)",
+      "how_read": "p. 2 (introduction). Read directly in the text of the owner's PDF copy (owner-attested), extracted 2026-11-29. The normal protein has 15 alanines in this tract."
+    },
+    {
+      "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928",
+      "pmid_or_url": "PMID 37427568; doi:10.1016/j.gim.2023.100928",
+      "quote": "expanded by at least 7 alanines, the allele is considered pathogenic",
+      "how_read": "p. 2. So 15 + 7 = 22 or more alanines is pathogenic. The same page: the longest expansion described to date is 14 amino acids (29 alanines), and severity has been suggested to depend on the number of extra alanines."
+    },
+    {
+      "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928",
+      "pmid_or_url": "PMID 37427568; doi:10.1016/j.gim.2023.100928",
+      "quote": "3 of these 4 clinically unaffected individuals",
+      "how_read": "p. 14: these 3 clinically unaffected heterozygotes carried an expansion by exactly 7 alanines (the fourth carried a different variant), so +7 (22) is the incompletely penetrant size; the paper's Figure 4 (p. 16) plots severity at +7, +8 and +9."
+    },
+    {
+      "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928",
+      "pmid_or_url": "PMID 37427568; doi:10.1016/j.gim.2023.100928",
+      "quote": "incompletely penetrant and variably expressive",
+      "how_read": "p. 16: HOXD13-associated synpolydactyly is incompletely penetrant and variably expressive; no penetrance figure is given."
+    },
+    {
+      "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928",
+      "pmid_or_url": "PMID 37427568; doi:10.1016/j.gim.2023.100928",
+      "quote": "the effects of 3 to 6 additional alanines are unclear",
+      "how_read": "p. 2, with 'the addition of 1 or 2 alanines is considered benign' (a statement the paper takes from an earlier report, not from its own cohort). p. 16: the authors could not identify anyone with an expansion by 3 to 6 alanines in their cohort or in gnomAD, ClinVar or HGMD."
+    },
+    {
+      "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928",
+      "pmid_or_url": "PMID 37427568; doi:10.1016/j.gim.2023.100928",
+      "quote": "partial deletions of the alanine repeat have also been described",
+      "how_read": "p. 2: in limb malformations, with a clinical relevance and association with SPD1 that 'remains uncertain'; so a tract shorter than 15 gets no category."
+    }
+  ],
+  "caveats": "The count is of the alanine tract only: other HOXD13 variants (missense, nonsense, frameshift, deletions) also cause the condition and are invisible to a repeat count, so a normal count does not exclude it. 22 or more alanines (+7 or more) is pathogenic; at exactly +7 the condition is incompletely penetrant (3 of the 4 clinically unaffected heterozygotes in the source's cohort carried +7), and severity rises from +7 to +9 in that cohort. The source calls +1 or +2 benign (from an earlier report) and says the effect of +3 to +6 is unclear (none was found in its cohort or in the public databases it checked), so 16 to 21 get no category; a shorter tract (a partial deletion of the repeat) has uncertain relevance and gets none either. The rule reads the LONGER allele. The condition is autosomal dominant, so a result matters for family planning and for confirming a diagnosis, not for treatment; the finding is unpriced (no sourced US cost).",
+  "read_length_note": "The whole relevant range (15 to 29 alanines, 45 to 87 bp) fits inside one 150 bp read, so spanning reads size alleles to the unit. The tract is 100% GC, which short-read sequencing covers poorly, but in 50 healthy public 1000 Genomes founders (NYGC 30x, 150 bp reads; tools/benchmark/validate_hoxd13_population.py, scans in HOXD13-population-scans.jsonl) all 50 gave a confident direct call: 99 of 100 alleles were 15 alanines, which is the reference and the paper's normal, so the unit count is the alanine count with no offset (also checked on simulated reads at 15/15, 15/22 and 15/25 in tests/unit/test_hoxd13_repeat_rule.py). One allele was 19 (+4; HG03702, 20 spanning reads, 50x), a size the paper says it never saw: it gets no category, as +3 to +6 do. A low-coverage call is reported as low confidence and never as a negative.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "None of the 100 alleles in 50 healthy public genomes was 22 or more, so the rule agrees with healthy people's alleles (population_check in data/repeat/repeat_rules.json); that is 50 people, not a prevalence study, and an allele of +7 (22) is rare enough to be missed at that size.",
+    "GeneReviews 'HOXD13 Synpolydactyly' (NBK535148), which STRchive cites, was not read; STRchive's note that the 8 to 11 repeat range has been seen in syndactyly type V individuals is therefore not used, and shorter tracts get no category."
+  ]
+}

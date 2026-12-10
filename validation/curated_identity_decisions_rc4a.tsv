@@ -1,0 +1,81 @@
+# RC4a (2026-12-01): every curated row core.curated_name_identity flagged on main 6bf5c36b (78), what was done and why, decided under the coordinator's delegation as the owner would; reversible.
+# class: A the name names a variant the rsID is not; B the rsID is real and the gene label was wrong; C dbSNP merged the rsID; D withdrawn or not in dbSNP. review = the change touches a clinical finding (pathogenic call, carrier status, drug phenotype), listed for the coordinator.
+rsid	was_gene	was_name	flag	class	action	now_rsid	review	reason
+rs10033464	KCNN3	rs10033464	gene_mismatch	B	relabel	rs10033464	no	kept: PMID 17603472 (doi:10.1038/nature06007) ties rs10033464 to Atrial fibrillation/atrial flutter; gene relabeled
+rs1031458	PRDM11	Lung function	gene_mismatch	B	retire		no	no source ties rs1031458 to the row's trait. retired although a source names a trait: no effect allele stated (Asthma severity and asthma exacerbations; PMID 32795586)
+rs1045945	DAZL	rs1045945	gene_mismatch	B	retire		no	no source ties rs1045945 to the row's trait. No GWAS Catalog entry; no Europe PMC mentions.
+rs10510181	OCA2	Eye color	gene_mismatch	B	retire		no	no source ties rs10510181 to the row's trait. Only association: adolescent idiopathic scoliosis (suggestive, Sharma 2011); nothing on eye color.
+rs10519393	PPARA	rs10519393	gene_mismatch	B	retire		no	no source ties rs10519393 to the row's trait. No GWAS Catalog entry; no Europe PMC mentions.
+rs1053049	PPARA	intron 7 variant	gene_mismatch	B	retire		no	no source ties rs1053049 to the row's trait. retired although a source names a trait: no effect allele stated (Overall elite athletic performance (PPARD rs1053049; A/C/C haplotype underrepres; PMID 24118591)
+rs10759944	CYP1B1	Endometriosis modifier	gene_mismatch	B	retire		no	no source ties rs10759944 to the row's trait. Only association: serum TSH levels (suggestive, p=1e-6); nothing on endometriosis.
+rs1129044	ALDH1A1	Aldehyde dehydrogenase	+status:WITHDRAWN_OR_NOPOS	D	retire		no	ALDH1A1: the rsID is withdrawn
+rs11969344	CDH13	rs11969344	gene_mismatch	B	retire		no	no source ties rs11969344 to the row's trait. No GWAS Catalog entry; no Europe PMC mentions.
+rs1200638	CCR6	rs1200638	gene_mismatch	B	retire		no	no source ties rs1200638 to the row's trait. No GWAS Catalog entry; the four Europe PMC hits are HTRA1/AMD papers, likely a typo for rs11200638. Nothing on CCR6/autoimmunity.
+rs121907968	HEXA	1278insTATC (Tay-Sachs)	class_mismatch	A	retire		yes	HEXA 1278insTATC: the rsID is HEXA c.1453T>C (W485R); the carrier panel reads 1278insTATC itself (rs387906309)
+rs121912747	SLC4A1	Hereditary spherocytosis	+status:MERGED	C	re-key	rs121912745	yes	dbSNP merged the old rsID into rs121912745 (SLC4A1, the same variant); re-keyed together with the carrier panel (the coordinator\'s review)
+rs121964939	BCKDHA	MSUD (Y393N)	gene_mismatch	A	retire		yes	BCKDHA Y393N: the rsID is F10 c.160G>A; the carrier panel reads the MSUD founder variants (rs137852870) and has retired its copy of this rsID
+rs140803	FBN1	Marfan-associated common variant	gene_mismatch	B	retire		no	no source ties rs140803 to the row's trait. No GWAS Catalog entry; no literature; indel in ATXN1, unrelated to FBN1/Marfan.
+rs1530440	PLEKHA7	BP / blood pressure	gene_mismatch	B	relabel	rs1530440	no	kept: PMID 19430483 (doi:10.1038/ng.361) ties rs1530440 to Diastolic blood pressure; gene relabeled
+rs1554286236	SMN1	SMN1 deletion proxy	gene_mismatch	A	retire		yes	SMN1 deletion proxy: the rsID lies in RPS6KA2 on chromosome 6; SMN1 copy number is read from the reads (core/smn_calls.py) or a provider file
+rs1572312	NRF2	rs1572312	gene_mismatch	B	relabel	rs1572312	no	kept: PMID 25729143 (doi:10.5604/20831862.1124568) ties rs1572312 to Maximal oxygen uptake / elite endurance athlete status; gene relabeled
+rs17031614	ABCC9	Sleep duration	gene_mismatch	B	retire		no	no source ties rs17031614 to the row's trait. Only gene-by-gene interaction findings (PER3 x CRY1) for sleep disturbance, no main effect, and no sleep-duration association (Overton 2022; Goodell 2025 haplotypes). Curator likely meant the ABCC9 sleep-duration SNP rs1
+rs17222814	WDR12	CAD modifier	gene_mismatch	B	retire		no	no source ties rs17222814 to the row's trait. UNCERTAIN: member of ALOX5AP HapA (associated with MI as a haplotype), but meta-analysis found no single-SNP association with CHD.
+rs17223	TLR6	rs17223	gene_mismatch	B	retire		no	no source ties rs17223 to the row's trait. No GWAS Catalog entry; no literature. TLR6 is on chr4; TLR6 S249P is rs5743810.
+rs17716942	IL21	Celiac / T1D	gene_mismatch	B	relabel	rs17716942	no	kept: PMID 23143594 (doi:10.1038/ng.2467) ties rs17716942 to Psoriasis; gene relabeled
+rs17746501	MIR137	Schizophrenia	gene_mismatch	B	retire		no	no source ties rs17746501 to the row's trait. retired although a source names a trait: no effect allele stated (Schizophrenia; PMID 20468075)
+rs1801019	CYP17A1	T-34C (rs1801019)	gene_mismatch	A	re-key	rs743572	no	the old rsID is UMPS c.638G>A (G213A), on chromosome 3. CYP17A1 T-34C is rs743572 (GRCh38 10:102,837,395 A>G; CYP17A1 is on the minus strand, NM_000102.4:c.-34T>C, so plus-strand G is the -34C allele the row counts)
+rs1801214	WFS1	R611H (rs1801214)	name_mismatch	A	rename	rs1801214	no	the name said R611H (rs734312); rs1801214 is the WFS1 type 2 diabetes locus SNP the sentence describes
+rs2066827	PPARA	intron 7 L162V proxy	gene_mismatch	A	re-key	rs1800206	no	the old rsID is CDKN1B c.326T>A (V109G), on chromosome 12. PPARA L162V is rs1800206 (GRCh38 22:46,218,377 C>G; PPARA is on the plus strand, NM_001001928.4:c.484C>G, so G is Val162)
+rs2071348	HAMP	rs2071348 (Hepcidin)	gene_mismatch	B	retire		no	no source ties rs2071348 to the row's trait. Associated with fetal hemoglobin levels and beta-thalassemia/HbE severity, not hepcidin/iron. HAMP is on chr19.
+rs2074158	LTA	rs2074158	gene_mismatch	B	relabel	rs2074158	no	kept: PMID 29212778 (doi:10.1161/circresaha.117.312086) ties rs2074158 to Coronary artery disease; gene relabeled
+rs2227564	MLH1	rs2227564	gene_mismatch	B	retire		no	no source ties rs2227564 to the row's trait. PLAU P141L: meta-analysis found no association with cancer risk; GWAS links are PLAU protein levels, IBD/Crohn. Not MLH1.
+rs2227831	PNPLA3	rs2227831	gene_mismatch	B	retire		no	no source ties rs2227831 to the row's trait. Associated with mean platelet volume/platelet count and red cell indices, not NAFLD or CV disease.
+rs2230912	PER3	rs2230912	gene_mismatch	B	relabel	rs2230912	no	kept: PMID 18268501 (doi:10.1038/mp.2008.6) ties rs2230912 to Bipolar and unipolar affective disorders; gene relabeled
+rs2243421	MSTN	Myostatin	gene_mismatch	B	retire		no	no source ties rs2243421 to the row's trait. Associated with gastric cancer and CAD/T2D in small Chinese studies; nothing on muscle. Myostatin K153R is rs1805086.
+rs2249105	EHBP1L1	BP/CAD	gene_mismatch	B	relabel	rs2249105	no	kept: PMID 35762941 (doi:10.1167/iovs.63.6.29) ties rs2249105 to Systolic blood pressure; gene relabeled
+rs2279343	CYP2B6	*9 (Q172H)	name_mismatch	A	retire		yes	CYP2B6 *9: the rsID is K262R (c.785A>G, part of *4 and *6); Q172H is rs3745274, which is a curated row (the PGx module reads no CYP2B6 variant)
+rs2284665	CFI	rs2284665 (AMD complement)	gene_mismatch	B	relabel	rs2284665	no	kept: PMID 29346644 (doi:10.1093/hmg/ddy002) ties rs2284665 to Disease progression in age-related macular degeneration; gene relabeled
+rs2289823	TYR	Eye / skin pigmentation modifier	gene_mismatch	B	retire		no	no source ties rs2289823 to the row's trait. Associated with autism spectrum disorder (regulatory CYFIP1 variants), not pigmentation. TYR is on chr11.
+rs2295544	SHBG	rs2295544	gene_mismatch	B	retire		no	no source ties rs2295544 to the row's trait. No GWAS Catalog entry; one cerebral palsy paper. SHBG is on chr17.
+rs2302429	GH1	rs2302429	gene_mismatch	B	retire		no	no source ties rs2302429 to the row's trait. Associated with lipids (VLDL/LDL) and creatinine/eGFR, not GH/IGF-1 or exercise.
+rs2304672	PER3	rs2304672	gene_mismatch	B	relabel	rs2304672	no	kept: PMID 16120104 (doi:10.1111/j.1365-2869.2005.00471.x) ties rs2304672 to Diurnal preference (111G allele associates with morning preference); gene relabeled
+rs2384550	MEF2D	rs2384550	gene_mismatch	B	retire		no	no source ties rs2384550 to the row's trait. Replicated BP locus (TBX3), not T2D. MEF2D is on chr1.
+rs2402130	EDAR	rs2402130	gene_mismatch	B	retire		no	no source ties rs2402130 to the row's trait. UNCERTAIN: a pigmentation marker (eye/hair color, used in HIrisPlex-S/ForenSeq panels), not hair thickness or EDAR. Could be repurposed as an eye-color row with a source.
+rs2549513	KIF6	W719R proxy	gene_mismatch	A	re-key	rs20455	no	the old rsID lies near MAF on chromosome 16. KIF6 W719R is rs20455 (GRCh38 6:39,357,302 A>G; KIF6 is on the minus strand, NM_001289020.3:c.2104T>C, so plus-strand G is Arg719)
+rs2810226	ZNF652	BP	gene_mismatch	B	retire		no	no source ties rs2810226 to the row's trait. No GWAS Catalog entry; no literature. ZNF652 BP SNP is rs16948048.
+rs2854464	MSTN	rs2854464	gene_mismatch	B	relabel	rs2854464	no	kept: PMID 21063444 (doi:10.1038/ejhg.2010.173) ties rs2854464 to Knee muscle strength; gene relabeled
+rs28897696	CHEK2	1100delC	class_mismatch+gene_mismatch	A	re-key	rs555607708	yes	the old rsID is BRCA1 c.5123C>A (A1708E), on chromosome 17. CHEK2 1100delC is rs555607708 (GRCh38 22:28,695,869 G deletion; NM_007194.4:c.1100del, dbSNP refsnp)
+rs3093024	CCR2	rs3093024	gene_mismatch	B	relabel	rs3093024	no	kept: PMID 20453841 (doi:10.1038/ng.583) ties rs3093024 to Rheumatoid arthritis; gene relabeled
+rs34602416	AMPD1	Q12X (myoadenylate deaminase deficiency)	+status:WITHDRAWN_OR_NOPOS	D	retire		no	AMPD1 Q12X: the rsID is withdrawn; Q12X is rs17602729, already a curated row
+rs3811444	TRIM72	rs3811444	gene_mismatch	B	retire		no	no source ties rs3811444 to the row's trait. Associated with red cell indices and plasma proteins, not muscle repair. TRIM72 is on chr16.
+rs4316682	LIN28B	rs4316682	gene_mismatch	B	retire		no	no source ties rs4316682 to the row's trait. No GWAS Catalog entry; no literature. LIN28B (chr6) puberty SNP is rs314276/rs7759938.
+rs4646994	ACE	I/D proxy rs4646994	+status:NOT_FOUND	D	retire		no	ACE I/D proxy: dbSNP has no record of the rsID; ACE I/D is rs1799752, already a curated row
+rs4796909	USP26	rs4796909	gene_mismatch	B	retire		no	no source ties rs4796909 to the row's trait. No GWAS Catalog entry; no literature. USP26 is X-linked.
+rs4805834	UMOD	eGFR / CKD	gene_mismatch	B	relabel	rs4805834	no	kept: PMID 20383145 (doi:10.1038/ng.566) ties rs4805834 to Serum creatinine (kidney function) and chronic kidney disease; gene relabeled
+rs4915077	FOXE1	Thyroid	gene_mismatch	B	relabel	rs4915077	no	kept: PMID 22493691 (doi:10.1371/journal.pone.0034442) ties rs4915077 to Hypothyroidism; gene relabeled
+rs4926339	CACNA1A	Migraine susceptibility	gene_mismatch	B	retire		no	no source ties rs4926339 to the row's trait. Only candidate studies of macular pigment (lutein) response; nothing on migraine. CACNA1A is on chr19.
+rs4938445	CACNA1C	Bipolar additional	gene_mismatch	B	retire		no	no source ties rs4938445 to the row's trait. retired although a source names a trait: no effect allele stated (Schizophrenia; PMID 17357072)
+rs5743293	NOD2	1007fs (frameshift)	+status:MERGED	C	re-key	rs2066847	yes	dbSNP merged the old rsID into rs2066847, NOD2 c.3019dup (3020insC, Leu1007fs; GRCh38 16:50,729,868 CCC>CCCC)
+rs6151429	PRM1	rs6151429	gene_mismatch	B	retire		no	no source ties rs6151429 to the row's trait. ARSA pseudodeficiency / O-sulfo-L-tyrosine metabolite levels, not sperm. PRM1 is on chr16.
+rs61750900	GJB2	167delT	class_mismatch+gene_mismatch	A	re-key	rs80338942	yes	the old rsID is UGT2B10 c.199G>A, on chromosome 4. GJB2 167delT is rs80338942 (GRCh38 13:20,189,415 A deletion, NM_004004.6:c.167del, plus-strand A = the transcript T)
+rs6428370	UGT2B15	D85Y (rs6428370 proxy)	gene_mismatch	A	re-key	rs1902023	yes	the old rsID lies on chromosome 1. UGT2B15 D85Y (*2) is rs1902023 (GRCh38 4:68,670,366 A>C; UGT2B15 is on the minus strand, NM_001076.4:c.253T>G: the reference A is the Tyr85 (*2) allele, C is Asp85)
+rs6552828	ACVR1B	rs6552828	gene_mismatch	B	retire		no	no source ties rs6552828 to the row's trait. retired although a source names a trait: no effect allele stated (VO2max response (trainability) to standardized exercise training; PMID 21183627)
+rs6905288	VAV3	rs6905288	gene_mismatch	B	relabel	rs6905288	no	kept: PMID 38689001 (doi:10.1038/s41588-024-01714-w) ties rs6905288 to Diastolic and systolic blood pressure; gene relabeled
+rs71748309	GSTT1	rs71748309 (GSTT1 deletion proxy)	+status:WITHDRAWN_OR_NOPOS	D	retire		no	GSTT1 deletion proxy: the rsID is withdrawn and no single-site proxy for the GSTT1 deletion was found
+rs7176464	AMH	Anti-Müllerian hormone	gene_mismatch	B	retire		no	no source ties rs7176464 to the row's trait. No GWAS Catalog entry; no literature. AMH is on chr19.
+rs7224550	PRM2	rs7224550	gene_mismatch	B	retire		no	no source ties rs7224550 to the row's trait. No GWAS Catalog entry; no literature. PRM2 is on chr16.
+rs7385804	TF	rs7385804 (Transferrin)	gene_mismatch	B	relabel	rs7385804	no	kept: PMID 25352340 (doi:10.1038/ncomms5926) ties rs7385804 to Iron status biomarkers (serum iron, transferrin saturation); gene relabeled
+rs7559940	EDAR-region	Hair thickness / texture	+status:MERGED	C	retire		no	EDAR-region hair thickness: the rsID (merged into rs2652464) lies in KCNJ3 on chromosome 2, far from EDAR, and no source ties it to hair thickness
+rs7560163	PHACTR1	rs7560163	gene_mismatch	B	retire		no	no source ties rs7560163 to the row's trait. Associated with type 2 diabetes, not CAD. PHACTR1 is on chr6.
+rs760216249	PKD1	ADPKD-associated	gene_mismatch	A	retire		yes	PKD1 ADPKD-associated: the rsID lies in SLC22A3 on chromosome 6; PKD1 is read gene-wide by gene detection (adpkd)
+rs77086077	BHLHE41	rs77086077	gene_mismatch	B	retire		no	no source ties rs77086077 to the row's trait. No GWAS Catalog entry; no literature. DEC2 short-sleep variant P384R is rs121912617.
+rs7762395	SIRT1	rs7762395	gene_mismatch	B	retire		no	no source ties rs7762395 to the row's trait. retired although a source names a trait: no effect allele stated (Longevity (male longevity, nominal); PMID 27936216)
+rs7779	MT1X	rs7779	gene_mismatch	B	retire		no	no source ties rs7779 to the row's trait. Associated with age at menopause, not metallothionein/metals. MT1X is on chr16.
+rs8050671	CYP19A1	rs8050671 (aromatase)	gene_mismatch	B	retire		no	no source ties rs8050671 to the row's trait. No GWAS Catalog entry; no literature. CYP19A1 is on chr15.
+rs8175347	UGT1A1	*28 (TA7) Gilbert's	+status:MERGED	C	retire		yes	UGT1A1 *28: the rsID is merged into rs3064744 (the TA repeat), which short reads cannot size; *28 is read through its tag rs887829, already a curated row and a PGx input
+rs909241	HNF1A	LDL/CRP	+status:WITHDRAWN_OR_NOPOS	D	retire		no	HNF1A LDL/CRP: the rsID is withdrawn
+rs910873	PLA2G6	Melanoma	gene_mismatch	B	relabel	rs910873	no	kept: PMID 18488026 (doi:10.1038/ng.163) ties rs910873 to Melanoma; gene relabeled
+rs9332377	CYP2C9	*5	gene_mismatch	A	retire		yes	CYP2C9 *5: the rsID lies in ARVCF/COMT on chromosome 22; the PGx module reads *5 itself (rs28371686, c.1080C>G)
+rs9530139	BICC1	MDD	gene_mismatch	B	relabel	rs9530139	no	kept: PMID 29662059 (doi:10.1038/s41467-018-03819-3) ties rs9530139 to Depression (broad); gene relabeled
+rs9657904	CD58	MS	gene_mismatch	B	relabel	rs9657904	no	kept: PMID 20453840 (doi:10.1038/ng.584) ties rs9657904 to Multiple sclerosis; gene relabeled
+rs9826737	KCTD10	rs9826737	gene_mismatch	B	retire		no	no source ties rs9826737 to the row's trait. No GWAS Catalog entry; no literature on HDL or nutrition.

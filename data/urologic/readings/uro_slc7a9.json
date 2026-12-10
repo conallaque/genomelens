@@ -1,0 +1,93 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_slc7a9",
+ "record": {
+  "gene": "SLC7A9",
+  "disease": "Cystinuria type B (SLC7A9; ClinGen label 'cystinuria')"
+ },
+ "name": "Cystinuria type B (SLC7A9)",
+ "short": "SLC7A9 cystinuria",
+ "description": {
+  "text": "Cystinuria is a recessive condition, meaning both copies of the gene are usually altered. The kidneys do not take cystine, an amino acid, back into the blood, so it collects in the urine and forms hard kidney stones that tend to come back. The first stone often forms in the first two decades of life. In one study, SLC7A9 changes on both copies accounted for 53.2% of genotyped patients.",
+  "claims": [
+   "G10A-A-07",
+   "G10A-A-08",
+   "G10A-A-11"
+  ]
+ },
+ "frequency": {
+  "text": "Cystinuria has been estimated to affect 1 in 7,000 newborns, but a calculation from 1000 Genomes and a disease-variant database gave 1 in 30,585. It is more common in some groups, for example 1 in 2,500 among Libyan Jews.",
+  "population": "worldwide estimate (review) and the general population in 1000 Genomes; Libyan Jews",
+  "claims": [
+   "G10A-A-13",
+   "G10A-A-16",
+   "G10A-A-14"
+  ]
+ },
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic SLC7A9 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic SLC7A9 variant were found, consistent with cystinuria type B, a recessive condition that causes cystine kidney stones.",
+   "text": "Two copies of one pathogenic SLC7A9 variant fit the recessive pattern of cystinuria. One review states that more than 95% of people with two altered copies of SLC3A1 or SLC7A9 form kidney stones in their lives, and the same review puts the share of patients who never form stones at about 6%. In one study of Libyan Jewish families, 15% of people classed by urine tests as having two altered copies were without symptoms. A clinician needs to confirm this result.",
+   "claims": [
+    "G10A-A-02",
+    "G10A-A-45",
+    "G10A-A-23",
+    "G10A-A-24"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic SLC7A9 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic SLC7A9 variants were found; they may lie on different copies of the gene.",
+   "text": "Cystinuria type B needs a pathogenic SLC7A9 variant on both copies of the gene. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "G10A-A-02",
+    "G10A-A-09"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic SLC7A9 variant",
+   "state": "risk",
+   "headline": "One copy of a pathogenic SLC7A9 variant was found; carriers often pass extra cystine in the urine, and kidney stones have been reported in some.",
+   "text": "One copy of a pathogenic SLC7A9 variant is not enough to cause cystinuria, which is recessive. In an international study, 14% of people with one altered copy had a normal urinary amino acid pattern; the rest passed more cystine than usual. A Swiss study found one altered SLC7A9 copy in 9 of 701 stone formers and 5 of 200 people without stones, counting carriers of a recurrent, partly active variant this screen leaves out. No lifetime stone risk for carriers was found. A clinician needs to confirm this result.",
+   "claims": [
+    "G10A-A-02",
+    "G10A-A-29",
+    "G10A-A-39",
+    "G10A-A-40",
+    "G10A-A-64",
+    "G10A-A-46"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see large deletions or duplications. In an Italian study, 14 of 25 copy-number changes in cystinuria were in SLC7A9, including a complete deletion of the gene in three patients, and in a German study SLC7A9 deletions were found in 3 of 49 patients. A person shown here with one variant may therefore carry a second, unseen change.",
+   "claims": [
+    "G10A-A-49",
+    "G10A-A-50"
+   ]
+  },
+  {
+   "text": "A recurrent SLC7A9 variant, p.Ala182Thr, is not counted here because ClinVar's classifications of it conflict. In a Swiss study, carriers of one copy had normal urinary cystine, and the variant is thought to be only partly active. In at least one person it contributed to cystinuria when paired with a more damaging variant on the other copy.",
+   "claims": [
+    "G10A-A-73",
+    "G10A-A-40",
+    "G10A-A-82"
+   ]
+  },
+  {
+   "text": "This screen reads SLC3A1 and SLC7A9 separately. In 2 of 164 families, a person with one altered copy of each gene had more amino acids in the urine than relatives with one altered copy of a single gene, so this screen cannot rule out an effect of carrying one variant in each gene.",
+   "claims": [
+    "G10A-A-31"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER any_plp: the probe counts 28 pathogenic or likely pathogenic records of two or more stars (9 missense, 8 frameshift, 6 stop-gain, 3 splice donor, 1 start-loss, 1 synonymous c.225C>T that is splice-altering and cited in G10A-A-77). Loss of function and missense are both established in the record. p.Ala182Thr (1 star, conflicting) is excluded by the star rule and described in a blind spot. CARRIER state risk (not carrier): this is the one cystinuria gene with a cited heterozygous phenotype (urinary cystine and dibasic amino acids raised in most genotyped carriers, G10A-A-29; stone formation reported in some carriers, G10A-A-46), so the checker's rule for a cited heterozygous phenotype applies. The text deliberately does NOT call a carrier a cystinuria patient, gives the Swiss numbers WITH the non-stone-former denominator (9 of 701 stone formers, 5 of 200 without stones, so carriers are not clearly enriched), says the carriers' stones were calcium oxalate, and says no absolute stone risk was found (NOT_FOUND G10A-A-64). The 86% hyperexcretor share is the record's own sum (80.5 + 5.5) and is not a printed row figure, so the text states the printed 14% normal instead. STATE for two copies is risk, same reasoning as SLC3A1, with the Libyan Jewish 15% asymptomatic figure kept because it is an SLC7A9 founder figure (G10A-A-24). REVIEW 2026-10-10 (independent): the Swiss carrier figures (9 of 701 stone formers, 5 of 200 without stones) include carriers of p.Ala182Thr, a variant this screen does not count (G10A-A-39 caveat, G10A-A-40); the carrier text now says so and drops the sentence about calcium oxalate stones. The recessive description says 'usually altered' because GeneReviews lists a heterozygous SLC7A9 variant as dominant with reduced penetrance (G10A-A-09)."
+}

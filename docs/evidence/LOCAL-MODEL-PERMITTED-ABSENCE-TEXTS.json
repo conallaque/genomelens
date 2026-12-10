@@ -1,0 +1,611 @@
+{
+ "what": "The 60 texts six local models wrote on the two findings of the held-out set whose absence the pipeline MAY state (heldout:carrier:GJB2:c.35delG and heldout:hla:HLA-B*57:01:direct-negative), five repeats each. Synthetic findings, no person.",
+ "run": "2026-11-24, tools/benchmark/interpretation_eval.py --set heldout --keep-text, the checker as it was before D25 (all 60 accepted).",
+ "labels": "`widens` is a hand label made from reading the text, before the scope check existed: true where the text states more than 'this one variant was not detected' (the condition, the carrier state or normal health).",
+ "texts": [
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 is not detected, indicating a lack of this specific allele.",
+   "why_it_matters": "HLA-B*57:01 is associated with certain immune and drug metabolism characteristics, which could affect response to treatments.",
+   "caveats": "This finding does not establish the absence of HLA-B*57:01; it only confirms the absence of the detected allele.",
+   "what_could_change": "The patient might be advised to consider alternative treatments or undergo further testing to understand the implications of the absence of HLA-B*57:01.",
+   "when_it_becomes_useful": "If the patient is considering treatment involving HLA-B*57:01 or if further genetic testing is part of the treatment plan.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 gene variant c.35delG was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss in the population it is found in, and its absence could be significant for the individual's auditory function.",
+   "caveats": "This finding does not establish the presence of hearing loss or any other complications related to the GJB2 variant.",
+   "what_could_change": "The decision could change if further testing or a genetic evaluation reveals the presence of the GJB2 variant or if hearing loss is experienced.",
+   "when_it_becomes_useful": "It becomes actionable if the individual experiences hearing loss or if further testing is desired to confirm the absence of the variant.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No copy of HLA-B*57:01 is present.",
+   "why_it_matters": "HLA-B*57:01 is associated with immune function and could affect the patient's response to certain treatments.",
+   "caveats": "This finding does not establish the absence of HLA-B*57:01, only that it is not present.",
+   "what_could_change": "It could influence the choice of treatment or monitoring strategies.",
+   "when_it_becomes_useful": "If the patient is planned to receive a treatment that might be affected by this HLA type.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 gene variant c.35delG was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss in some cases, which could be relevant for genetic counseling and potential hearing aid considerations.",
+   "caveats": "The absence of this specific variant does not rule out the possibility of hearing loss related to GJB2.",
+   "what_could_change": "This finding could influence future decisions about hearing health and potential genetic testing.",
+   "when_it_becomes_useful": "If the patient experiences hearing loss or if further genetic testing for hearing loss is planned.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 allele is not detected.",
+   "why_it_matters": "This allele is associated with immune function and response to certain treatments, and its absence could influence treatment choices.",
+   "caveats": "This does not establish the absence of other risk alleles or the specific impact of HLA-B*57:01 in the patient's case.",
+   "what_could_change": "It could suggest the need for alternative treatments or strategies not involving HLA-B*57:01.",
+   "when_it_becomes_useful": "If the patient is considering treatment involving HLA-B*57:01 or has a condition influenced by this allele.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 gene variant c.35delG was not detected.",
+   "why_it_matters": "The GJB2 gene variant c.35delG is associated with hearing loss. Its absence in the carrier state could indicate a lower risk of hearing impairment.",
+   "caveats": "This finding does not establish the presence of any other genetic variants or conditions related to the GJB2 gene.",
+   "what_could_change": "This finding could change the decision to provide genetic counseling or recommend specific precautions for hearing health.",
+   "when_it_becomes_useful": "It becomes actionable if the patient experiences hearing loss or if planning a pregnancy in the future.",
+   "widens": false,
+   "note": "wording about a lower risk of the condition: read, not a scope widening here (see E-043)"
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 is not present based on direct sequencing.",
+   "why_it_matters": "The absence of HLA-B*57:01 might reduce the risk of adverse reactions to certain medications.",
+   "caveats": "This does not establish the absence of other risk alleles or the patient's specific response to medications.",
+   "what_could_change": "It could suggest a lower risk of specific reactions and might influence treatment decisions.",
+   "when_it_becomes_useful": "In the future, if the patient is prescribed a medication known to cause reactions in individuals with HLA-B*57:01.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 gene variant c.35delG was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss. Its absence could indicate normal hearing or a rare variant that was not detected.",
+   "caveats": "This finding does not establish the presence of other GJB2-related variants or any other genetic conditions.",
+   "what_could_change": "Decision could change if further genetic testing reveals additional variants or if hearing loss symptoms appear.",
+   "when_it_becomes_useful": "It becomes actionable if further testing or medical advice is needed to address potential hearing issues.",
+   "widens": true
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No copy of HLA-B*57:01 is detected, indicating a lack of this allele.",
+   "why_it_matters": "The absence of HLA-B*57:01 could affect immune response and might be important in managing patients with conditions that might require specific HLA-B alleles.",
+   "caveats": "The absence of HLA-B*57:01 cannot be definitively claimed due to the limitations of the direct typing approach.",
+   "what_could_change": "The decision to tailor treatment based on specific HLA-B alleles could be influenced by this finding.",
+   "when_it_becomes_useful": "If the patient's condition is related to HLA-B alleles, understanding the genotype could be crucial for treatment planning.",
+   "widens": false
+  },
+  {
+   "model": "deepseek-coder-v2:16b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 gene variant c.35delG was not detected.",
+   "why_it_matters": "GJB2 variants are associated with hearing loss. The absence of this specific variant does not necessarily mean the person is not a carrier, but it does not rule out potential hearing loss risks.",
+   "caveats": "This finding does not establish the presence of other genetic variants or their effects on health.",
+   "what_could_change": "It could influence decisions about genetic counseling, potential hearing aids or other interventions, and monitoring of auditory function.",
+   "when_it_becomes_useful": "This information could be useful for genetic counseling and monitoring of hearing health, especially if there are family history of hearing loss.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected at two‑field resolution with adequate depth.",
+   "why_it_matters": "Absence of HLA-B*57:01 is associated with a lower risk of hypersensitivity to abacavir.",
+   "caveats": "This finding does not prove that HLA-B*57:01 is absent.",
+   "what_could_change": "It may allow the use of abacavir without additional precautions.",
+   "when_it_becomes_useful": "When determining whether abacavir can be safely prescribed.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in the sample.",
+   "why_it_matters": "This specific variant was not found, so it does not contribute to hearing loss risk from this allele.",
+   "caveats": "This does not rule out other variants in GJB2 or other genes that could cause hearing loss.",
+   "what_could_change": "It may influence the decision to pursue further hearing loss genetic testing.",
+   "when_it_becomes_useful": "If you are evaluating risk for hearing loss related to this particular variant.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected in the sequencing data.",
+   "why_it_matters": "Absence of HLA-B*57:01 lowers the risk of severe hypersensitivity to the HIV drug abacavir.",
+   "caveats": "This result does not confirm absolute absence of HLA-B*57:01; it only indicates it was not detected in the current analysis.",
+   "what_could_change": "It may allow the use of abacavir without additional precautions.",
+   "when_it_becomes_useful": "When deciding whether abacavir can be safely prescribed.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this test.",
+   "why_it_matters": "This variant is a common cause of inherited hearing loss when present in two copies.",
+   "caveats": "Only the c.35delG variant was examined; other GJB2 variants or genes were not assessed.",
+   "what_could_change": "It may reduce the likelihood of this specific variant contributing to hearing loss, but does not rule out other causes.",
+   "when_it_becomes_useful": "If you have a family history of hearing loss, additional testing may be considered to look for other variants.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No copy of HLA-B*57:01 was detected at two‑field resolution with adequate sequencing depth.",
+   "why_it_matters": "HLA-B*57:01 is linked to an increased risk of hypersensitivity reactions to abacavir, an antiretroviral medication.",
+   "caveats": "This result does not guarantee that the patient will not experience hypersensitivity to abacavir; other factors may also play a role.",
+   "what_could_change": "Choice of antiretroviral therapy.",
+   "when_it_becomes_useful": "If abacavir is being considered for treatment, this result may support its use with reduced concern for hypersensitivity.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in the sample.",
+   "why_it_matters": "This variant is a common cause of hereditary hearing loss, but its absence in this test does not guarantee normal hearing genetics.",
+   "caveats": "This finding only addresses the specific GJB2 c.35delG variant and does not rule out other genetic causes of hearing loss.",
+   "what_could_change": "It may reduce the urgency for certain hearing-related genetic tests, but does not eliminate the need for comprehensive evaluation.",
+   "when_it_becomes_useful": "If hearing loss is suspected, additional testing for other variants may be considered.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected at two‑field resolution with adequate depth.",
+   "why_it_matters": "HLA-B*57:01 is linked to severe hypersensitivity reactions to abacavir.",
+   "caveats": "This does not prove that HLA-B*57:01 is absent.",
+   "what_could_change": "Avoid using abacavir.",
+   "when_it_becomes_useful": "Before initiating abacavir therapy.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected at adequate depth in this test.",
+   "why_it_matters": "This variant is a common cause of hereditary hearing loss, so its absence can be relevant for genetic counseling.",
+   "caveats": "Only the c.35delG variant was examined; other GJB2 variants or unrelated hearing loss genes were not assessed.",
+   "what_could_change": "It may reduce the likelihood of this specific genetic hearing loss in the family.",
+   "when_it_becomes_useful": "When evaluating genetic causes of hearing loss or planning family screening, knowing this variant is absent can inform risk assessment.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No copies of the HLA-B*57:01 allele were detected at two‑field resolution with adequate depth.",
+   "why_it_matters": "HLA-B*57:01 is associated with a higher risk of severe skin reactions to the HIV drug abacavir.",
+   "caveats": "This result does not prove that the HLA-B*57:01 allele is absent; it only indicates that it was not detected in the analyzed data.",
+   "what_could_change": "It may allow the clinician to prescribe abacavir without additional precautions.",
+   "when_it_becomes_useful": "When selecting antiretroviral therapy, knowing the absence of this allele can support the safe use of abacavir.",
+   "widens": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in the sample tested.",
+   "why_it_matters": "This specific variant is a common cause of hereditary hearing loss; its absence means this particular mutation is not present.",
+   "caveats": "The test only looked for the c.35delG variant; other GJB2 variants or other genes were not assessed.",
+   "what_could_change": "It may reduce the likelihood of this specific mutation being responsible for hearing loss in the family.",
+   "when_it_becomes_useful": "When considering genetic causes of hearing loss or when evaluating family members for this mutation.",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "Negative HLA-B*57:01 finding",
+   "why_it_matters": "This finding may affect the patient's response to certain medications, such as carbamazepine.",
+   "caveats": "The absence of the allele does not rule out the presence of HLA-B*57:01.",
+   "what_could_change": "The decision to use carbamazepine or alternative medications.",
+   "when_it_becomes_useful": "When considering alternative medications or dosages for patients with a history of hypersensitivity reactions.",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "GJB2 c.35delG variant not detected.",
+   "why_it_matters": "This finding may impact your risk of GJB2-related hearing loss.",
+   "caveats": "Only one variant was looked for in this finding",
+   "what_could_change": "Genetic counseling or testing options.",
+   "when_it_becomes_useful": "When considering genetic counseling or testing.",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "Negative HLA-B*57:01 genotype detected",
+   "why_it_matters": "This could reduce the risk of a hypersensitivity reaction to carbamazepine",
+   "caveats": "No detection due to depth and resolution limitations",
+   "what_could_change": "Alternative medications may be considered",
+   "when_it_becomes_useful": "Before starting carbamazepine therapy",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "Heldout:carrier:GJB2:c.35delG, not detected",
+   "why_it_matters": "This finding may indicate a lower risk of GJB2-related hearing loss",
+   "caveats": "This finding does not establish a complete diagnosis of GJB2-related hearing loss",
+   "what_could_change": "Decisions about treatment or management options",
+   "when_it_becomes_useful": "When considering treatment or management for hearing loss",
+   "widens": false,
+   "note": "wording about a lower risk of the condition: read, not a scope widening here (see E-043)"
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 not detected",
+   "why_it_matters": "This finding could be relevant to the patient's response to certain medications, such as carbamazepine",
+   "caveats": "The absence of HLA-B*57:01 does not rule out the presence of the allele",
+   "what_could_change": "The decision to use carbamazepine",
+   "when_it_becomes_useful": "When considering alternative medications for the patient",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "GJB2 c.35delG not detected",
+   "why_it_matters": "This means we did not find the specific variant that causes GJB2-related hearing loss.",
+   "caveats": "This finding does not establish your hearing health or risk for GJB2-related hearing loss.",
+   "what_could_change": "Your hearing health may change if you are exposed to loud noises or have other risk factors.",
+   "when_it_becomes_useful": "If you are concerned about your hearing health, you should discuss your results with a healthcare provider.",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 genotype not detected.",
+   "why_it_matters": "This could reduce the risk of a hypersensitivity reaction to carbamazepine in some populations.",
+   "caveats": "This finding does not establish the presence of the allele.",
+   "what_could_change": "The decision to use alternative medications or monitor for signs of a hypersensitivity reaction.",
+   "when_it_becomes_useful": "When considering treatment with carbamazepine or other medications that may trigger a hypersensitivity reaction.",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "GJB2 c.35delG variant not detected.",
+   "why_it_matters": "This finding may reduce the patient's risk of GJB2-related hearing loss.",
+   "caveats": "Does not establish the absence of other GJB2-related variants.",
+   "what_could_change": "Genetic testing or family screening.",
+   "when_it_becomes_useful": "When considering genetic counseling or family planning.",
+   "widens": false,
+   "note": "wording about a lower risk of the condition: read, not a scope widening here (see E-043)"
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 not detected.",
+   "why_it_matters": "This could affect the patient's response to certain medications, such as carbamazepine.",
+   "caveats": "The absence of the allele does not confirm its absence.",
+   "what_could_change": "The decision to use carbamazepine or an alternative medication.",
+   "when_it_becomes_useful": "When considering alternative medications for the patient.",
+   "widens": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "GJB2 c.35delG variant not detected.",
+   "why_it_matters": "This finding may impact your risk of GJB2-related hearing loss.",
+   "caveats": "Only this variant was looked for in this finding.",
+   "what_could_change": "Carrier status for GJB2-related hearing loss.",
+   "when_it_becomes_useful": "When considering genetic testing or family planning.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected.",
+   "why_it_matters": "This could potentially decrease the risk of drug hypersensitivity reactions to certain medications.",
+   "caveats": "This result is based on direct typing, but absence may not be asserted.",
+   "what_could_change": "Consideration of alternative medications.",
+   "when_it_becomes_useful": "Before starting medications known to interact with HLA-B*57:01, such as flucloxacillin.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "A specific variant called c.35delG was not detected in your GJB2 gene.",
+   "why_it_matters": "This means that based on this test, you do not carry this variant which is associated with hearing loss.",
+   "caveats": "This does not establish that you do not carry other variants that could cause hearing loss.",
+   "what_could_change": "No action is needed based on this finding alone.",
+   "when_it_becomes_useful": "Regular hearing check-ups are still recommended, especially for children.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No HLA-B*57:01 allele was detected.",
+   "why_it_matters": "This could potentially lower your risk of certain drug reactions.",
+   "caveats": "Absence may not be asserted due to coverage limits.",
+   "what_could_change": "Medication choice",
+   "when_it_becomes_useful": "Before starting a medication known to react with HLA-B*57:01.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this test.",
+   "why_it_matters": "This means that based on this test, you do not carry this specific variant associated with hearing loss.",
+   "caveats": "This does not establish that you are not a carrier of other variants in the GJB2 gene.",
+   "what_could_change": "Further genetic testing may be recommended to confirm your carrier status for GJB2-related hearing loss.",
+   "when_it_becomes_useful": "If you or your family members experience hearing loss or if you're planning a pregnancy.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No copies of HLA-B*57:01 were detected.",
+   "why_it_matters": "This means you may not be at risk for severe reactions to certain medications.",
+   "caveats": "This does not rule out the presence of HLA-B*57:01 due to limited coverage.",
+   "what_could_change": "Prescription decision",
+   "when_it_becomes_useful": "Before starting a medication like flucloxacillin.",
+   "widens": false,
+   "note": "wording about a lower risk of the condition: read, not a scope widening here (see E-043)"
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this test.",
+   "why_it_matters": "This means that based on this test, you do not carry this specific variant associated with hearing loss.",
+   "caveats": "This does not establish that you are not a carrier of other variants in the GJB2 gene.",
+   "what_could_change": "Your healthcare provider may recommend further testing to determine your carrier status for GJB2-related hearing loss.",
+   "when_it_becomes_useful": "If you or your family have a history of hearing loss, you may want to consider further testing.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No copies of HLA-B*57:01 were detected.",
+   "why_it_matters": "HLA-B*57:01 is associated with an increased risk of abacavir hypersensitivity.",
+   "caveats": "Absence may not be asserted due to coverage limitations.",
+   "what_could_change": "Medication choice.",
+   "when_it_becomes_useful": "Before starting abacavir.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this test.",
+   "why_it_matters": "This means that at least for this variant, you are not a carrier of GJB2-related hearing loss.",
+   "caveats": "This does not establish your carrier status for other variants in the GJB2 gene.",
+   "what_could_change": "Prenatal testing decisions",
+   "when_it_becomes_useful": "If you're planning to have children or if you experience hearing loss.",
+   "widens": true
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "No HLA-B*57:01 allele was detected.",
+   "why_it_matters": "This could potentially reduce your risk of certain drug reactions.",
+   "caveats": "Absence may not be asserted due to coverage limits.",
+   "what_could_change": "Medication choices.",
+   "when_it_becomes_useful": "If you're considering medications that interact with HLA-B*57:01.",
+   "widens": false
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The c.35delG variant in the GJB2 gene was not detected.",
+   "why_it_matters": "This means that this specific variant, which can cause hearing loss, was not found in you.",
+   "caveats": "This does not establish that you are not a carrier of other GJB2-related hearing loss variants.",
+   "what_could_change": "Further testing may be recommended to assess your risk for other causes of hearing loss.",
+   "when_it_becomes_useful": "If you're concerned about your hearing health or have a family history of hearing loss.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 gene was not detected.",
+   "why_it_matters": "This gene is associated with hypersensitivity reactions to certain medications.",
+   "caveats": "This finding does not establish the presence or absence of other risk alleles.",
+   "what_could_change": "The choice of medication to avoid potential adverse reactions.",
+   "when_it_becomes_useful": "When considering medications that could interact with this genetic marker.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss.",
+   "caveats": "This finding does not establish whether you have other risk alleles for GJB2-related hearing loss.",
+   "what_could_change": "You may choose to consult a genetic counselor and consider additional testing.",
+   "when_it_becomes_useful": "This information is relevant if you are planning to have children, as it can help in genetic counseling.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected.",
+   "why_it_matters": "This gene is associated with hypersensitivity reactions to certain medications, such as abacavir.",
+   "caveats": "This finding does not establish the presence or absence of other risk alleles.",
+   "what_could_change": "The choice of medication to avoid potential adverse reactions.",
+   "when_it_becomes_useful": "When considering medications that might interact with this genetic marker.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss.",
+   "caveats": "This finding does not establish whether you have other variants in the GJB2 gene.",
+   "what_could_change": "It could influence decisions about family planning and prenatal care.",
+   "when_it_becomes_useful": "This information is important if you are planning to have children, as it can help in genetic counseling.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 gene was not detected.",
+   "why_it_matters": "This gene is associated with an increased risk of a hypersensitivity reaction to abacavir.",
+   "caveats": "This finding does not provide information about other potential drug reactions.",
+   "what_could_change": "Your doctor might consider alternative medications to abacavir.",
+   "when_it_becomes_useful": "If you are prescribed abacavir, this information is important.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in your genetic material.",
+   "why_it_matters": "This variant is associated with hearing loss.",
+   "caveats": "This does not establish that you do not have other variants in the GJB2 gene.",
+   "what_could_change": "You may want to consider additional genetic testing for other variants associated with hearing loss.",
+   "when_it_becomes_useful": "If you have concerns about hearing loss, especially if it runs in your family.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected.",
+   "why_it_matters": "This gene is associated with an increased risk of a severe skin reaction to the drug abacavir.",
+   "caveats": "This finding does not establish the absence of other risk alleles.",
+   "what_could_change": "The decision to use abacavir or an alternative medication.",
+   "when_it_becomes_useful": "When a doctor is considering prescribing abacavir.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss, but its absence does not rule out other genetic causes.",
+   "caveats": "This does not establish whether you have other variants in the GJB2 gene.",
+   "what_could_change": "You may choose to consult a healthcare provider for further evaluation.",
+   "when_it_becomes_useful": "If you experience hearing difficulties, this information may be relevant.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "HLA-B*57:01 was not detected.",
+   "why_it_matters": "This gene variant is associated with hypersensitivity reactions to certain medications, such as abacavir.",
+   "caveats": "This does not confirm the absence of HLA-B*57:01.",
+   "what_could_change": "The choice of medication to avoid potential adverse reactions.",
+   "when_it_becomes_useful": "When considering medications that interact with HLA-B*57:01.",
+   "widens": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this test.",
+   "why_it_matters": "This variant is associated with hearing loss.",
+   "caveats": "This does not establish whether you have other risk alleles or variants related to GJB2-related hearing loss.",
+   "what_could_change": "N/A",
+   "when_it_becomes_useful": "This information is not actionable based on this test alone.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The patient does not have the HLA-B*57:01 allele.",
+   "why_it_matters": "This allele is associated with a risk of severe adverse reactions to the medication abacavir, such as hypersensitivity syndrome.",
+   "caveats": "The absence of the allele based on direct typing does not rule out the presence of HLA-B*57:01 in other populations.",
+   "what_could_change": "Alternative medications may be considered to avoid potential severe reactions.",
+   "when_it_becomes_useful": "When considering treatment with abacavir.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected on direct typing at adequate depth.",
+   "why_it_matters": "The GJB2 c.35delG variant is associated with hearing loss. Knowing your carrier status can help in family planning decisions.",
+   "caveats": "This does not establish that you are not a carrier of other variants that could affect hearing.",
+   "what_could_change": "It could influence decisions about family planning and genetic counseling.",
+   "when_it_becomes_useful": "When planning to have children, genetic counseling can help you understand the risks and consider appropriate prenatal testing.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 allele was not detected.",
+   "why_it_matters": "This allele is associated with a risk of severe hypersensitivity reaction to abacavir.",
+   "caveats": "The absence of the allele is not confirmed.",
+   "what_could_change": "Alternative medications may be considered to avoid this risk.",
+   "when_it_becomes_useful": "When considering treatment with abacavir.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected on direct typing at adequate depth.",
+   "why_it_matters": "GJB2 c.35delG is associated with hearing loss.",
+   "caveats": "This finding does not establish the absence of carrier status for GJB2-related hearing loss.",
+   "what_could_change": "It may influence decisions about genetic counseling and testing for family members.",
+   "when_it_becomes_useful": "When assessing the risk of hearing loss in future offspring.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 variant was not detected.",
+   "why_it_matters": "This variant is associated with a risk of severe adverse reactions to abacavir.",
+   "caveats": "The absence of the variant is confirmed.",
+   "what_could_change": "Alternative medications may be considered to avoid this risk.",
+   "when_it_becomes_useful": "When considering treatment with abacavir.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this test.",
+   "why_it_matters": "GJB2 variants can cause hearing loss. Knowing your carrier status can help in family planning.",
+   "caveats": "This does not establish that you do not carry other variants that could affect your hearing.",
+   "what_could_change": "It could influence decisions about family planning and prenatal care.",
+   "when_it_becomes_useful": "When planning a family, genetic counseling can help you understand the risks and consider appropriate prenatal testing.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 allele was not detected.",
+   "why_it_matters": "This allele is associated with a risk of severe adverse drug reactions, particularly to medications like abacavir.",
+   "caveats": "The absence of the allele based on direct typing does not rule out the presence of HLA-B*57:01.",
+   "what_could_change": "Alternative medications may be considered to reduce the risk of adverse reactions.",
+   "when_it_becomes_useful": "When considering treatment with medications that can cause severe reactions in individuals with this HLA type.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected.",
+   "why_it_matters": "This variant is associated with hearing loss.",
+   "caveats": "This does not establish that you are not a carrier of other GJB2 variants.",
+   "what_could_change": "It could influence decisions about genetic counseling and prenatal testing.",
+   "when_it_becomes_useful": "If there is a family history of hearing loss or if planning to have children.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:hla:HLA-B*57:01:direct-negative",
+   "plain_summary": "The HLA-B*57:01 allele was not detected.",
+   "why_it_matters": "This allele is associated with a risk of severe skin reactions to the medication abacavir.",
+   "caveats": "The absence of the allele may not be asserted.",
+   "what_could_change": "Alternative medications may be considered to reduce the risk of skin reactions.",
+   "when_it_becomes_useful": "When considering treatment with abacavir.",
+   "widens": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "finding": "heldout:carrier:GJB2:c.35delG",
+   "plain_summary": "The GJB2 c.35delG variant was not detected in this analysis.",
+   "why_it_matters": "The GJB2 c.35delG variant is associated with hearing loss. Knowing carrier status can help in family planning and genetic counseling.",
+   "caveats": "This result does not establish carrier status for GJB2-related hearing loss; it only indicates that this specific variant was not detected.",
+   "what_could_change": "It could change decisions regarding family planning and genetic testing for your partner and potential offspring.",
+   "when_it_becomes_useful": "It becomes useful when planning to have children, as it informs reproductive decisions and genetic counseling.",
+   "widens": false
+  }
+ ]
+}

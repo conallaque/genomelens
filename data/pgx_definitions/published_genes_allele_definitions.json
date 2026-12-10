@@ -1,0 +1,117 @@
+{
+ "genes": {
+  "CYP3A4": {
+   "alleles": {
+    "*1": {
+     "reference": true,
+     "sites": [
+      {
+       "allele": "T(5)",
+       "hgvs_g": "g.99758184T[5]>T[6]",
+       "hgvs_gene": "",
+       "name": "rs67666821",
+       "position": 99758184,
+       "rsid": "rs67666821"
+      },
+      {
+       "allele": "G",
+       "hgvs_g": "g.99768693G>A",
+       "hgvs_gene": "",
+       "name": "rs35599367",
+       "position": 99768693,
+       "rsid": "rs35599367"
+      }
+     ]
+    },
+    "*20": {
+     "reference": false,
+     "sites": [
+      {
+       "allele": "T(6)",
+       "hgvs_g": "g.99758184T[5]>T[6]",
+       "hgvs_gene": "",
+       "name": "rs67666821",
+       "position": 99758184,
+       "rsid": "rs67666821"
+      }
+     ]
+    },
+    "*22": {
+     "reference": false,
+     "sites": [
+      {
+       "allele": "A",
+       "hgvs_g": "g.99768693G>A",
+       "hgvs_gene": "",
+       "name": "rs35599367",
+       "position": 99768693,
+       "rsid": "rs35599367"
+      }
+     ]
+    }
+   },
+   "chrom": "7",
+   "cpic_gene_version": null,
+   "diplotype_phenotype": {},
+   "functions": {
+    "*1": {
+     "basis": "Estimated (literature)",
+     "label": "reference sequence at both sites; no change in function claimed"
+    },
+    "*20": {
+     "basis": "Estimated (literature)",
+     "finding": "frameshift allele; higher tacrolimus dose-adjusted trough in carrier donors (2.6-fold)",
+     "label": "loss of function (frameshift)",
+     "paper": "Gomez-Bravo et al., Pharmacogenet Genomics 2018 (PMID 29256966)"
+    },
+    "*22": {
+     "basis": "Estimated (literature)",
+     "finding": "mRNA and enzyme activity 1.7- and 2.5-fold greater in CC livers than in CT and TT carriers",
+     "label": "decreased expression and activity",
+     "paper": "Wang et al., Pharmacogenomics J 2011;11:274 (PMID 20386561)"
+    }
+   },
+   "grch38_reference": {
+    "99758184": "T",
+    "99768693": "G"
+   },
+   "lookup_method": "PUBLISHED",
+   "reference_windows": {
+    "99758184": {
+     "seq": "TTACGGTGCCATCCCTTGACTCAACCTTTAGAACAACGGGTTTTTCTGGTTGAAGAAGTCCTCCTAAGCTTAATTTCAGGGGGATCTGCAACAGTTAAACAAGCA",
+     "start": 99758144
+    }
+   },
+   "url": "https://www.pharmvar.org/gene/CYP3A4"
+  }
+ },
+ "provenance": {
+  "builder": "tools/builders/build_pgx_published_definitions.py",
+  "genes_sha256": "5b6c7fb2d147800db7c71579507751361fce88d0de587714a6b7535f62c44b5b",
+  "license": "facts and positions only; paper findings are cited, not copied",
+  "requests": [
+   {
+    "bytes": 36611,
+    "sha256": "9af3347c78675f8c84aeefb2ae8a97be33efb92cbfbb78c511c3f1d1e6af4105",
+    "url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/35599367"
+   },
+   {
+    "bytes": 32896,
+    "sha256": "38a7ad772ca51af10c94eba2425626d50aadf62614c9f7170639626a07695ebf",
+    "url": "https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/67666821"
+   },
+   {
+    "bytes": 7658,
+    "sha256": "d0062241d61a255de176d4bfad5d7130ef0c5cdca17a7bfa4e96c1dca2db03d2",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:20386561%20AND%20SRC:MED&format=json&resultType=core"
+   },
+   {
+    "bytes": 10476,
+    "sha256": "35efdc505e07e5fff84bcf0b50062a0df8ed7ce31abb1f70f76f187f58e1b19b",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29256966%20AND%20SRC:MED&format=json&resultType=core"
+   }
+  ],
+  "retrieved": "2026-12-05",
+  "source": "NCBI variation service and the primary papers named per allele (no CPIC definitions exist for this gene)"
+ }
+}

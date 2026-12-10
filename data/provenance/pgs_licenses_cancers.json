@@ -1,0 +1,466 @@
+{
+ "note": "RC8 batch cancers: see pgs_licenses.json for the policy; the Catalog default license defers to the authors, so commercial use is UNREVIEWED and fails closed.",
+ "schema": "genomelens-pgs-license-registry-1.0",
+ "scores": {
+  "PGS000074": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "colorectal"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000074",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Colorectal",
+   "pgs_id": "PGS000074",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Colorectal cancer",
+   "user_supplied_allowed": true,
+   "variants_number": 103
+  },
+  "PGS000075": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "endometrial"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000075",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Endo",
+   "pgs_id": "PGS000075",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Endometrial cancer",
+   "user_supplied_allowed": true,
+   "variants_number": 9
+  },
+  "PGS000077": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "lymphocytic"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000077",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_LL",
+   "pgs_id": "PGS000077",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Lymphocytic leukemia",
+   "user_supplied_allowed": true,
+   "variants_number": 75
+  },
+  "PGS000078": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "lung"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000078",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Lung",
+   "pgs_id": "PGS000078",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Lung cancer",
+   "user_supplied_allowed": true,
+   "variants_number": 109
+  },
+  "PGS000079": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "melanoma"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000079",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Melanoma",
+   "pgs_id": "PGS000079",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Melanoma",
+   "user_supplied_allowed": true,
+   "variants_number": 24
+  },
+  "PGS000081": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "oral cavity"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000081",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Oral",
+   "pgs_id": "PGS000081",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Oral cavity and pharyngeal cancers",
+   "user_supplied_allowed": true,
+   "variants_number": 14
+  },
+  "PGS000083": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "pancrea"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000083",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Pancreas",
+   "pgs_id": "PGS000083",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Pancreatic cancer",
+   "user_supplied_allowed": true,
+   "variants_number": 22
+  },
+  "PGS000086": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "testicular"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000086",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Testis",
+   "pgs_id": "PGS000086",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Testicular cancer",
+   "user_supplied_allowed": true,
+   "variants_number": 52
+  },
+  "PGS000087": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-021-21288-z",
+   "label_words": [
+    "thyroid"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000087",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "CC_Thyroid",
+   "pgs_id": "PGS000087",
+   "pmid": 33579919,
+   "publication": "Graff RE Nat Commun 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Thyroid cancer",
+   "user_supplied_allowed": true,
+   "variants_number": 12
+  },
+  "PGS000155": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1002/cam4.2143",
+   "label_words": [
+    "glioma"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000155",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "cGRS_Glioma",
+   "pgs_id": "PGS000155",
+   "pmid": 30968590,
+   "publication": "Shi Z Cancer Med 2019",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Glioma",
+   "user_supplied_allowed": true,
+   "variants_number": 19
+  },
+  "PGS001810": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1016/j.ajhg.2021.11.008",
+   "label_words": [
+    "polycythemia"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS001810",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "portability-PLR_200.1",
+   "pgs_id": "PGS001810",
+   "pmid": 34995502,
+   "publication": "Priv\u00e9 F Am J Hum Genet 2022",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Polycythemia vera",
+   "user_supplied_allowed": true,
+   "variants_number": 67
+  },
+  "PGS002261": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1158/1055-9965.epi-21-0782",
+   "label_words": [
+    "neuroblastoma"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS002261",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "PRS22_NB",
+   "pgs_id": "PGS002261",
+   "pmid": 35131881,
+   "publication": "Testori A Cancer Epidemiol Biomarkers Prev 2022",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Neuroblastoma",
+   "user_supplied_allowed": true,
+   "variants_number": 22
+  },
+  "PGS002281": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41431-021-00986-8",
+   "label_words": [
+    "myeloma"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS002281",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "PRS23_MM",
+   "pgs_id": "PGS002281",
+   "pmid": 34845334,
+   "publication": "Canzian F Eur J Hum Genet 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Multiple myeloma",
+   "user_supplied_allowed": true,
+   "variants_number": 23
+  },
+  "PGS003417": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-022-35345-8",
+   "label_words": [
+    "basal cell"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS003417",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "UKBPRS",
+   "pgs_id": "PGS003417",
+   "pmid": 36496446,
+   "publication": "Seviiri M Nat Commun 2022",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Basal cell carcinoma",
+   "user_supplied_allowed": true,
+   "variants_number": 273
+  },
+  "PGS005151": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s42003-025-07767-9",
+   "label_words": [
+    "colon polyp"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS005151",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "Colon polyp (CT-SLEB; EAS+EUR)",
+   "pgs_id": "PGS005151",
+   "pmid": 40045046,
+   "publication": "Jung HU Commun Biol 2025",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Colon polyp",
+   "user_supplied_allowed": true,
+   "variants_number": 496139
+  },
+  "PGS005209": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41591-024-02837-7",
+   "label_words": [
+    "squamous"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS005209",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "SCC_PRS",
+   "pgs_id": "PGS005209",
+   "pmid": 38454124,
+   "publication": "Gibson TM Nat Med 2024",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Squamous cell carcinoma",
+   "user_supplied_allowed": true,
+   "variants_number": 20
+  },
+  "PGS020001": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1016/j.ajt.2026.08.006",
+   "label_words": [
+    "actinic"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS020001",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "AK_PRS_SBayesRC",
+   "pgs_id": "PGS020001",
+   "pmid": 42595125,
+   "publication": "Parasuraman A Am J Transplant 2026",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Actinic keratosis",
+   "user_supplied_allowed": true,
+   "variants_number": 6794567
+  }
+ },
+ "updated_utc": "2026-12-03"
+}

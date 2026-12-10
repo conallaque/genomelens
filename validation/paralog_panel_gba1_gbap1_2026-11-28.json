@@ -1,0 +1,2831 @@
+{
+ "record": "paralog_panel_gba1_gbap1",
+ "date": "2026-11-28",
+ "module": "core/gba_reads.py on core/paralog_pooled.py",
+ "engine_constants": {
+  "MIN_CONTROL_DEPTH": 15.0,
+  "MIN_LOCUS_DEPTH": 10.0,
+  "CN_TOLERANCE": 0.3,
+  "MIN_SITE_READS": 15,
+  "OVERDISPERSION": 1.3,
+  "MIN_SHIFT": 0.15,
+  "Z_SHIFT": 3.5,
+  "MIN_TRACT_SITES": 3,
+  "MIN_TRACT_GAP": 0.12,
+  "TRACT_Z": 4.5,
+  "MAX_BASELINE_GAP": 0.12,
+  "JOINT_CN_SIGMA": 0.06,
+  "JOINT_BASELINE_SIGMA": 0.05,
+  "JOINT_MARGIN": 2.0,
+  "JOINT_MAX_DEVIATION": 0.4,
+  "JOINT_STRONG_MARGIN": 6.0,
+  "JOINT_MAX_DEVIATION_STRONG": 0.55
+ },
+ "pair": {
+  "key": "GBA1_GBAP1",
+  "sites_total": 63,
+  "sites_used": 59,
+  "gene_window": [
+   155232500,
+   155237500
+  ],
+  "paralog_window": [
+   155212500,
+   155216500
+  ],
+  "gene_unique": [
+   155238000,
+   155245500
+  ],
+  "paralog_unique": [
+   155216600,
+   155219500
+  ],
+  "gene_block": null,
+  "paralog_block": null,
+  "controls": [
+   [
+    155160000,
+    155165000
+   ],
+   [
+    155255000,
+    155260000
+   ]
+  ]
+ },
+ "data": {
+  "samples": "the first 2 genomes by name of each of 26 populations from the unrelated 2,504 of the NYGC 1000 Genomes 30x collection (BWA-MEM, GRCh38; AWS mirror)",
+  "index_sha256": "0eef89e1d7e00b7864d9aa421e4d06f618560f830c5c298837643eec6fa64f78",
+  "hg002_alignment": "https://storage.googleapis.com/deepvariant/case-study-testdata/HG002.novaseq.pcr-free.35x.dedup.grch38_no_alt.bam"
+ },
+ "summary": {
+  "genomes_read": 52,
+  "called": 51,
+  "no_call": 1,
+  "not_assessed": 0,
+  "states_gene_paralog": {
+   "2/2": 49,
+   "2/3": 2
+  },
+  "modal_state": [
+   2,
+   2
+  ],
+  "genomes_in_other_states": {
+   "HG01880": [
+    2,
+    3
+   ],
+   "HG00404": [
+    2,
+    3
+   ]
+  },
+  "genomes_with_a_tract": 3,
+  "genomes_with_shifted_sites_outside_a_tract": 3,
+  "bytes_received_as_slices": 30004927,
+  "l444p_supported": []
+ },
+ "per_sample": [
+  {
+   "sample": "HG01879",
+   "population": "ACB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.11,
+   "paralog_copies_estimate": 2.15,
+   "total_copies_estimate": 4.26,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.449,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 532001,
+   "seconds": 14.0,
+   "depth": {
+    "gene_unique": 34.7,
+    "paralog_unique": 35.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.0
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 81,
+    "fraction": 0.531,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.43,
+    "z_against_one_copy": 3.89
+   }
+  },
+  {
+   "sample": "HG01880",
+   "population": "ACB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.97,
+   "paralog_copies_estimate": 3.08,
+   "total_copies_estimate": 5.05,
+   "gene_cn": 2,
+   "paralog_cn": 3,
+   "total_cn": 5,
+   "expected_fraction": 0.4,
+   "baseline_fraction": 0.397,
+   "sites_used": 59,
+   "tracts": [
+    {
+     "first_gene_pos": 155233639,
+     "last_gene_pos": 155235252,
+     "sites": 4,
+     "mean_fraction": 0.584,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "GBAP1 has 3 copies (two are usual). Copy-number changes that span GBAP1 are common in people of African ancestry and are not a risk in themselves.",
+    "4 consecutive sites (chr1:155,233,639-155,235,252) read 0.58 gene-like where about 0.40 is usual: a pseudogene copy carries gene-like sequence there. That is not a risk allele in itself."
+   ],
+   "slice_bytes": 547437,
+   "seconds": 7.8,
+   "depth": {
+    "gene_unique": 32.0,
+    "paralog_unique": 50.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 32.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 97,
+    "fraction": 0.588,
+    "expected_fraction": 0.4,
+    "expected_if_one_gba1_copy_carries_it": 0.2,
+    "z_against_normal": 2.91,
+    "z_against_one_copy": 6.0
+   }
+  },
+  {
+   "sample": "NA19625",
+   "population": "ASW",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.12,
+   "paralog_copies_estimate": 1.73,
+   "total_copies_estimate": 3.85,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.526,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 566165,
+   "seconds": 15.5,
+   "depth": {
+    "gene_unique": 38.3,
+    "paralog_unique": 31.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 36.1
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 77,
+    "fraction": 0.584,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.13,
+    "z_against_one_copy": 4.51
+   }
+  },
+  {
+   "sample": "NA19700",
+   "population": "ASW",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 2.14,
+   "total_copies_estimate": 4.12,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.456,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 548752,
+   "seconds": 12.7,
+   "depth": {
+    "gene_unique": 34.6,
+    "paralog_unique": 37.3,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 34.8
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 80,
+    "fraction": 0.588,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.21,
+    "z_against_one_copy": 4.65
+   }
+  },
+  {
+   "sample": "HG03006",
+   "population": "BEB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.06,
+   "paralog_copies_estimate": 1.91,
+   "total_copies_estimate": 3.97,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.47,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 654002,
+   "seconds": 11.6,
+   "depth": {
+    "gene_unique": 44.6,
+    "paralog_unique": 41.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 43.4
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 92,
+    "fraction": 0.446,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.8,
+    "z_against_one_copy": 2.89
+   }
+  },
+  {
+   "sample": "HG03007",
+   "population": "BEB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.01,
+   "paralog_copies_estimate": 1.74,
+   "total_copies_estimate": 3.74,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.489,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 547755,
+   "seconds": 11.9,
+   "depth": {
+    "gene_unique": 33.8,
+    "paralog_unique": 29.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.7
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 70,
+    "fraction": 0.443,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.73,
+    "z_against_one_copy": 2.48
+   }
+  },
+  {
+   "sample": "HG00759",
+   "population": "CDX",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 1.92,
+   "total_copies_estimate": 3.85,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 511510,
+   "seconds": 9.3,
+   "depth": {
+    "gene_unique": 32.3,
+    "paralog_unique": 32.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.5
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 75,
+    "fraction": 0.533,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.44,
+    "z_against_one_copy": 3.77
+   }
+  },
+  {
+   "sample": "HG00766",
+   "population": "CDX",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 1.86,
+   "total_copies_estimate": 3.8,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.446,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 535842,
+   "seconds": 6.8,
+   "depth": {
+    "gene_unique": 34.7,
+    "paralog_unique": 33.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 35.7
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 92,
+    "fraction": 0.38,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -1.77,
+    "z_against_one_copy": 1.92
+   }
+  },
+  {
+   "sample": "NA06984",
+   "population": "CEU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 1.82,
+   "total_copies_estimate": 3.76,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.488,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 560144,
+   "seconds": 11.7,
+   "depth": {
+    "gene_unique": 37.4,
+    "paralog_unique": 35.0,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 38.5
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 82,
+    "fraction": 0.61,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.53,
+    "z_against_one_copy": 5.02
+   }
+  },
+  {
+   "sample": "NA06985",
+   "population": "CEU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.95,
+   "paralog_copies_estimate": 2.11,
+   "total_copies_estimate": 4.07,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.447,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 579538,
+   "seconds": 5.6,
+   "depth": {
+    "gene_unique": 36.4,
+    "paralog_unique": 39.4,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.3
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 93,
+    "fraction": 0.473,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.4,
+    "z_against_one_copy": 3.31
+   }
+  },
+  {
+   "sample": "NA18525",
+   "population": "CHB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.95,
+   "paralog_copies_estimate": 2.04,
+   "total_copies_estimate": 3.99,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.456,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 585155,
+   "seconds": 12.9,
+   "depth": {
+    "gene_unique": 36.9,
+    "paralog_unique": 38.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.9
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 68,
+    "fraction": 0.441,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.75,
+    "z_against_one_copy": 2.42
+   }
+  },
+  {
+   "sample": "NA18526",
+   "population": "CHB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.06,
+   "paralog_copies_estimate": 2.02,
+   "total_copies_estimate": 4.08,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.514,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 586222,
+   "seconds": 10.0,
+   "depth": {
+    "gene_unique": 40.6,
+    "paralog_unique": 39.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 39.4
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 78,
+    "fraction": 0.513,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.18,
+    "z_against_one_copy": 3.57
+   }
+  },
+  {
+   "sample": "HG00403",
+   "population": "CHS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.95,
+   "paralog_copies_estimate": 2.04,
+   "total_copies_estimate": 3.99,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 535067,
+   "seconds": 8.4,
+   "depth": {
+    "gene_unique": 33.9,
+    "paralog_unique": 35.4,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 34.8
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 84,
+    "fraction": 0.488,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.17,
+    "z_against_one_copy": 3.36
+   }
+  },
+  {
+   "sample": "HG00404",
+   "population": "CHS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.04,
+   "paralog_copies_estimate": 2.86,
+   "total_copies_estimate": 4.9,
+   "gene_cn": 2,
+   "paralog_cn": 3,
+   "total_cn": 5,
+   "expected_fraction": 0.4,
+   "baseline_fraction": 0.394,
+   "sites_used": 59,
+   "tracts": [
+    {
+     "first_gene_pos": 155233639,
+     "last_gene_pos": 155235252,
+     "sites": 4,
+     "mean_fraction": 0.672,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "GBAP1 has 3 copies (two are usual). Copy-number changes that span GBAP1 are common in people of African ancestry and are not a risk in themselves.",
+    "4 consecutive sites (chr1:155,233,639-155,235,252) read 0.67 gene-like where about 0.39 is usual: a pseudogene copy carries gene-like sequence there. That is not a risk allele in itself.",
+    "At c.1448 the pooled fraction is 0.67 from 72 reads (usual 0.40): shifted AWAY from the pseudogene's base, which is not L444P."
+   ],
+   "slice_bytes": 556395,
+   "seconds": 8.9,
+   "depth": {
+    "gene_unique": 33.8,
+    "paralog_unique": 47.4,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.1
+   },
+   "l444p": {
+    "status": "shifted_gene_like",
+    "reads": 72,
+    "fraction": 0.667,
+    "expected_fraction": 0.4,
+    "expected_if_one_gba1_copy_carries_it": 0.2,
+    "z_against_normal": 3.56,
+    "z_against_one_copy": 6.22
+   }
+  },
+  {
+   "sample": "HG01112",
+   "population": "CLM",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.21,
+   "paralog_copies_estimate": 2.03,
+   "total_copies_estimate": 4.24,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.563,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 519696,
+   "seconds": 8.9,
+   "depth": {
+    "gene_unique": 39.3,
+    "paralog_unique": 36.0,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 35.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 77,
+    "fraction": 0.519,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.26,
+    "z_against_one_copy": 3.63
+   }
+  },
+  {
+   "sample": "HG01113",
+   "population": "CLM",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.96,
+   "paralog_copies_estimate": 1.99,
+   "total_copies_estimate": 3.95,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.519,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 595273,
+   "seconds": 8.3,
+   "depth": {
+    "gene_unique": 39.2,
+    "paralog_unique": 39.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 39.9
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 105,
+    "fraction": 0.543,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.68,
+    "z_against_one_copy": 4.62
+   }
+  },
+  {
+   "sample": "HG02922",
+   "population": "ESN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.1,
+   "paralog_copies_estimate": 2.1,
+   "total_copies_estimate": 4.2,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.514,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 543424,
+   "seconds": 12.4,
+   "depth": {
+    "gene_unique": 35.6,
+    "paralog_unique": 35.8,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 34.0
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 79,
+    "fraction": 0.557,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.78,
+    "z_against_one_copy": 4.2
+   }
+  },
+  {
+   "sample": "HG02923",
+   "population": "ESN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.0,
+   "paralog_copies_estimate": 2.15,
+   "total_copies_estimate": 4.15,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.513,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 576711,
+   "seconds": 6.2,
+   "depth": {
+    "gene_unique": 36.9,
+    "paralog_unique": 39.6,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 36.9
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 74,
+    "fraction": 0.514,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.19,
+    "z_against_one_copy": 3.49
+   }
+  },
+  {
+   "sample": "HG00171",
+   "population": "FIN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.04,
+   "paralog_copies_estimate": 2.07,
+   "total_copies_estimate": 4.11,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.48,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 596833,
+   "seconds": 14.1,
+   "depth": {
+    "gene_unique": 37.0,
+    "paralog_unique": 37.6,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 36.3
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 82,
+    "fraction": 0.512,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.17,
+    "z_against_one_copy": 3.65
+   }
+  },
+  {
+   "sample": "HG00173",
+   "population": "FIN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.07,
+   "paralog_copies_estimate": 2.03,
+   "total_copies_estimate": 4.1,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.509,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [
+    "GBA1_155235203"
+   ],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "1 single site(s) are shifted outside any run (GBA1_155235203): sample-specific variation at a site where the loci differ, not a finding."
+   ],
+   "slice_bytes": 494314,
+   "seconds": 9.2,
+   "depth": {
+    "gene_unique": 33.6,
+    "paralog_unique": 33.1,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 32.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 73,
+    "fraction": 0.575,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.99,
+    "z_against_one_copy": 4.27
+   }
+  },
+  {
+   "sample": "HG00096",
+   "population": "GBR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.92,
+   "paralog_copies_estimate": 1.92,
+   "total_copies_estimate": 3.84,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.463,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 549436,
+   "seconds": 5.5,
+   "depth": {
+    "gene_unique": 35.5,
+    "paralog_unique": 35.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.0
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 62,
+    "fraction": 0.532,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.39,
+    "z_against_one_copy": 3.42
+   }
+  },
+  {
+   "sample": "HG00097",
+   "population": "GBR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 1.86,
+   "total_copies_estimate": 3.8,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.553,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 564953,
+   "seconds": 12.6,
+   "depth": {
+    "gene_unique": 35.9,
+    "paralog_unique": 34.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.1
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 95,
+    "fraction": 0.432,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -1.02,
+    "z_against_one_copy": 2.73
+   }
+  },
+  {
+   "sample": "NA20845",
+   "population": "GIH",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.06,
+   "paralog_copies_estimate": 1.9,
+   "total_copies_estimate": 3.95,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.576,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 564016,
+   "seconds": 11.6,
+   "depth": {
+    "gene_unique": 37.7,
+    "paralog_unique": 34.8,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 36.7
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 84,
+    "fraction": 0.476,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.34,
+    "z_against_one_copy": 3.19
+   }
+  },
+  {
+   "sample": "NA20846",
+   "population": "GIH",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.89,
+   "paralog_copies_estimate": 1.96,
+   "total_copies_estimate": 3.85,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.452,
+   "sites_used": 59,
+   "tracts": [
+    {
+     "first_gene_pos": 155233639,
+     "last_gene_pos": 155235252,
+     "sites": 4,
+     "mean_fraction": 0.687,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "4 consecutive sites (chr1:155,233,639-155,235,252) read 0.69 gene-like where about 0.45 is usual: a pseudogene copy carries gene-like sequence there. That is not a risk allele in itself.",
+    "At c.1448 the pooled fraction is 0.80 from 70 reads (usual 0.50): shifted AWAY from the pseudogene's base, which is not L444P."
+   ],
+   "slice_bytes": 579911,
+   "seconds": 9.5,
+   "depth": {
+    "gene_unique": 38.7,
+    "paralog_unique": 40.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 40.9
+   },
+   "l444p": {
+    "status": "shifted_gene_like",
+    "reads": 70,
+    "fraction": 0.8,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 3.86,
+    "z_against_one_copy": 7.08
+   }
+  },
+  {
+   "sample": "HG02461",
+   "population": "GWD",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.01,
+   "paralog_copies_estimate": 2.08,
+   "total_copies_estimate": 4.08,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.475,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 559014,
+   "seconds": 9.1,
+   "depth": {
+    "gene_unique": 35.3,
+    "paralog_unique": 36.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 35.2
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 79,
+    "fraction": 0.443,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.78,
+    "z_against_one_copy": 2.64
+   }
+  },
+  {
+   "sample": "HG02462",
+   "population": "GWD",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.02,
+   "paralog_copies_estimate": 1.9,
+   "total_copies_estimate": 3.92,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.474,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 569362,
+   "seconds": 12.9,
+   "depth": {
+    "gene_unique": 37.9,
+    "paralog_unique": 35.8,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 82,
+    "fraction": 0.476,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.33,
+    "z_against_one_copy": 3.15
+   }
+  },
+  {
+   "sample": "HG01500",
+   "population": "IBS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.8,
+   "paralog_copies_estimate": 1.85,
+   "total_copies_estimate": 3.65,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.492,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 494913,
+   "seconds": 12.0,
+   "depth": {
+    "gene_unique": 30.0,
+    "paralog_unique": 30.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.3
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 59,
+    "fraction": 0.475,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.3,
+    "z_against_one_copy": 2.66
+   }
+  },
+  {
+   "sample": "HG01501",
+   "population": "IBS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 2.05,
+   "total_copies_estimate": 4.03,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.453,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [
+    "GBA1_155233639"
+   ],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "1 single site(s) are shifted outside any run (GBA1_155233639): sample-specific variation at a site where the loci differ, not a finding."
+   ],
+   "slice_bytes": 592235,
+   "seconds": 8.2,
+   "depth": {
+    "gene_unique": 39.1,
+    "paralog_unique": 40.6,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 39.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 84,
+    "fraction": 0.5,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.0,
+    "z_against_one_copy": 3.53
+   }
+  },
+  {
+   "sample": "HG03713",
+   "population": "ITU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.18,
+   "paralog_copies_estimate": 1.98,
+   "total_copies_estimate": 4.16,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.54,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 568962,
+   "seconds": 9.5,
+   "depth": {
+    "gene_unique": 39.5,
+    "paralog_unique": 35.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 36.1
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 86,
+    "fraction": 0.453,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.67,
+    "z_against_one_copy": 2.9
+   }
+  },
+  {
+   "sample": "HG03714",
+   "population": "ITU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.95,
+   "paralog_copies_estimate": 2.03,
+   "total_copies_estimate": 3.98,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.547,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 543102,
+   "seconds": 11.6,
+   "depth": {
+    "gene_unique": 36.1,
+    "paralog_unique": 37.6,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.0
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 76,
+    "fraction": 0.447,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.71,
+    "z_against_one_copy": 2.64
+   }
+  },
+  {
+   "sample": "NA18939",
+   "population": "JPT",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.02,
+   "paralog_copies_estimate": 1.95,
+   "total_copies_estimate": 3.97,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.559,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 528668,
+   "seconds": 10.4,
+   "depth": {
+    "gene_unique": 34.0,
+    "paralog_unique": 32.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 75,
+    "fraction": 0.6,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.33,
+    "z_against_one_copy": 4.66
+   }
+  },
+  {
+   "sample": "NA18940",
+   "population": "JPT",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.09,
+   "paralog_copies_estimate": 1.96,
+   "total_copies_estimate": 4.04,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.466,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 575753,
+   "seconds": 10.4,
+   "depth": {
+    "gene_unique": 37.0,
+    "paralog_unique": 34.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 35.5
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 69,
+    "fraction": 0.594,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.2,
+    "z_against_one_copy": 4.4
+   }
+  },
+  {
+   "sample": "HG01595",
+   "population": "KHV",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.97,
+   "paralog_copies_estimate": 1.86,
+   "total_copies_estimate": 3.84,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.517,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 576475,
+   "seconds": 14.0,
+   "depth": {
+    "gene_unique": 37.1,
+    "paralog_unique": 35.1,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 74,
+    "fraction": 0.581,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.07,
+    "z_against_one_copy": 4.38
+   }
+  },
+  {
+   "sample": "HG01596",
+   "population": "KHV",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.0,
+   "paralog_copies_estimate": 2.16,
+   "total_copies_estimate": 4.16,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.533,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 589593,
+   "seconds": 12.9,
+   "depth": {
+    "gene_unique": 38.3,
+    "paralog_unique": 41.3,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 38.3
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 79,
+    "fraction": 0.494,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.08,
+    "z_against_one_copy": 3.34
+   }
+  },
+  {
+   "sample": "NA19017",
+   "population": "LWK",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.07,
+   "paralog_copies_estimate": 1.92,
+   "total_copies_estimate": 3.98,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.487,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 624950,
+   "seconds": 9.5,
+   "depth": {
+    "gene_unique": 41.5,
+    "paralog_unique": 38.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 40.1
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 81,
+    "fraction": 0.506,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.08,
+    "z_against_one_copy": 3.54
+   }
+  },
+  {
+   "sample": "NA19019",
+   "population": "LWK",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 1.88,
+   "total_copies_estimate": 3.86,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.506,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 600806,
+   "seconds": 7.6,
+   "depth": {
+    "gene_unique": 39.2,
+    "paralog_unique": 37.1,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 39.5
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 96,
+    "fraction": 0.5,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.0,
+    "z_against_one_copy": 3.77
+   }
+  },
+  {
+   "sample": "HG03052",
+   "population": "MSL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.92,
+   "paralog_copies_estimate": 1.92,
+   "total_copies_estimate": 3.84,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.582,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 538488,
+   "seconds": 11.9,
+   "depth": {
+    "gene_unique": 34.1,
+    "paralog_unique": 34.1,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 35.5
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 91,
+    "fraction": 0.582,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.2,
+    "z_against_one_copy": 4.87
+   }
+  },
+  {
+   "sample": "HG03054",
+   "population": "MSL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 1.94,
+   "total_copies_estimate": 3.87,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.49,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 663254,
+   "seconds": 13.2,
+   "depth": {
+    "gene_unique": 41.0,
+    "paralog_unique": 41.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 42.4
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 74,
+    "fraction": 0.486,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.19,
+    "z_against_one_copy": 3.12
+   }
+  },
+  {
+   "sample": "NA19648",
+   "population": "MXL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.16,
+   "paralog_copies_estimate": 1.82,
+   "total_copies_estimate": 3.98,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.463,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 519569,
+   "seconds": 9.0,
+   "depth": {
+    "gene_unique": 37.4,
+    "paralog_unique": 31.5,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 34.7
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 72,
+    "fraction": 0.403,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -1.27,
+    "z_against_one_copy": 2.0
+   }
+  },
+  {
+   "sample": "NA19649",
+   "population": "MXL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 1.84,
+   "total_copies_estimate": 3.77,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.507,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 473535,
+   "seconds": 11.5,
+   "depth": {
+    "gene_unique": 30.3,
+    "paralog_unique": 28.9,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 31.4
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 50,
+    "fraction": 0.56,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.65,
+    "z_against_one_copy": 3.37
+   }
+  },
+  {
+   "sample": "HG01565",
+   "population": "PEL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 1.9,
+   "total_copies_estimate": 3.79,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.489,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 648982,
+   "seconds": 13.2,
+   "depth": {
+    "gene_unique": 43.5,
+    "paralog_unique": 43.8,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 46.1
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 79,
+    "fraction": 0.418,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -1.12,
+    "z_against_one_copy": 2.3
+   }
+  },
+  {
+   "sample": "HG01566",
+   "population": "PEL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.99,
+   "paralog_copies_estimate": 1.83,
+   "total_copies_estimate": 3.82,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.44,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 590080,
+   "seconds": 9.8,
+   "depth": {
+    "gene_unique": 37.0,
+    "paralog_unique": 33.9,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.2
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 90,
+    "fraction": 0.522,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.32,
+    "z_against_one_copy": 3.97
+   }
+  },
+  {
+   "sample": "HG01583",
+   "population": "PJL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.06,
+   "paralog_copies_estimate": 2.09,
+   "total_copies_estimate": 4.15,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.494,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 582009,
+   "seconds": 10.4,
+   "depth": {
+    "gene_unique": 39.4,
+    "paralog_unique": 40.1,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 38.3
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 94,
+    "fraction": 0.532,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.48,
+    "z_against_one_copy": 4.21
+   }
+  },
+  {
+   "sample": "HG01586",
+   "population": "PJL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.97,
+   "paralog_copies_estimate": 1.89,
+   "total_copies_estimate": 3.86,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.464,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 553920,
+   "seconds": 10.5,
+   "depth": {
+    "gene_unique": 33.6,
+    "paralog_unique": 32.3,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 34.2
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 67,
+    "fraction": 0.597,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 1.22,
+    "z_against_one_copy": 4.37
+   }
+  },
+  {
+   "sample": "HG00551",
+   "population": "PUR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 2.23,
+   "total_copies_estimate": 4.17,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.464,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [
+    "GBA1_155235918"
+   ],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "1 single site(s) are shifted outside any run (GBA1_155235918): sample-specific variation at a site where the loci differ, not a finding."
+   ],
+   "slice_bytes": 764565,
+   "seconds": 12.3,
+   "depth": {
+    "gene_unique": 49.3,
+    "paralog_unique": 56.6,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 50.8
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 123,
+    "fraction": 0.472,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.48,
+    "z_against_one_copy": 3.79
+   }
+  },
+  {
+   "sample": "HG00553",
+   "population": "PUR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.05,
+   "paralog_copies_estimate": 1.86,
+   "total_copies_estimate": 3.91,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.487,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 555162,
+   "seconds": 9.1,
+   "depth": {
+    "gene_unique": 38.5,
+    "paralog_unique": 35.1,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 66,
+    "fraction": 0.485,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.19,
+    "z_against_one_copy": 2.94
+   }
+  },
+  {
+   "sample": "HG03642",
+   "population": "STU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.0,
+   "paralog_copies_estimate": 2.09,
+   "total_copies_estimate": 4.08,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.515,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 538771,
+   "seconds": 11.0,
+   "depth": {
+    "gene_unique": 35.2,
+    "paralog_unique": 36.8,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 35.3
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 63,
+    "fraction": 0.492,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": -0.1,
+    "z_against_one_copy": 2.96
+   }
+  },
+  {
+   "sample": "HG03643",
+   "population": "STU",
+   "status": "no_call",
+   "reason": "the number of copies of the shared sequence lies between two integers, so the sites cannot be read against it",
+   "gene_copies_estimate": 2.01,
+   "paralog_copies_estimate": 1.63,
+   "total_copies_estimate": 3.64,
+   "gene_cn": 2,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.478,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA could not be called from this alignment: the number of copies of the shared sequence lies between two integers, so the sites cannot be read against it. This is not a negative result."
+   ],
+   "slice_bytes": 533375,
+   "seconds": 11.5,
+   "depth": {
+    "gene_unique": 37.7,
+    "paralog_unique": 30.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.5
+   },
+   "l444p": {
+    "status": "not_assessable",
+    "reason": "the pooled counts at this site could not be used",
+    "reads": null,
+    "fraction": null
+   }
+  },
+  {
+   "sample": "NA20502",
+   "population": "TSI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 1.89,
+   "total_copies_estimate": 3.82,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.494,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 575620,
+   "seconds": 12.6,
+   "depth": {
+    "gene_unique": 36.4,
+    "paralog_unique": 35.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.7
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 69,
+    "fraction": 0.507,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.09,
+    "z_against_one_copy": 3.28
+   }
+  },
+  {
+   "sample": "NA20503",
+   "population": "TSI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 1.99,
+   "total_copies_estimate": 3.93,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.53,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 566257,
+   "seconds": 13.5,
+   "depth": {
+    "gene_unique": 36.8,
+    "paralog_unique": 37.6,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 37.9
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 83,
+    "fraction": 0.506,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 0.08,
+    "z_against_one_copy": 3.59
+   }
+  },
+  {
+   "sample": "NA18486",
+   "population": "YRI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.04,
+   "paralog_copies_estimate": 2.02,
+   "total_copies_estimate": 4.06,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.519,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 562759,
+   "seconds": 8.9,
+   "depth": {
+    "gene_unique": 36.9,
+    "paralog_unique": 36.7,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 36.2
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 82,
+    "fraction": 0.646,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 2.03,
+    "z_against_one_copy": 5.52
+   }
+  },
+  {
+   "sample": "NA18488",
+   "population": "YRI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.92,
+   "paralog_copies_estimate": 1.97,
+   "total_copies_estimate": 3.9,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.531,
+   "sites_used": 59,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+    "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+   ],
+   "slice_bytes": 515608,
+   "seconds": 11.3,
+   "depth": {
+    "gene_unique": 32.3,
+    "paralog_unique": 33.2,
+    "block_gene": null,
+    "block_paralog": null,
+    "controls": 33.6
+   },
+   "l444p": {
+    "status": "not_supported",
+    "reads": 75,
+    "fraction": 0.707,
+    "expected_fraction": 0.5,
+    "expected_if_one_gba1_copy_carries_it": 0.25,
+    "z_against_normal": 2.76,
+    "z_against_one_copy": 6.09
+   }
+  }
+ ],
+ "hg002": {
+  "sample": "HG002",
+  "population": "GIAB",
+  "status": "called",
+  "reason": "pooled counts at the sites read against the copy numbers",
+  "gene_copies_estimate": 2.1,
+  "paralog_copies_estimate": 1.72,
+  "total_copies_estimate": 3.83,
+  "gene_cn": 2,
+  "paralog_cn": 2,
+  "total_cn": 4,
+  "expected_fraction": 0.5,
+  "baseline_fraction": 0.54,
+  "sites_used": 59,
+  "tracts": [],
+  "shifted_sites": [],
+  "statements": [
+   "GBA1 and its pseudogene GBAP1 each have two copies (the usual arrangement).",
+   "No run of shifted sites and no shift at c.1448 was seen at the sites read. That is not a clinical negative: the 55 bp deletion that tells the loci apart, variants the two share and the unique half of GBA1 are not read here."
+  ],
+  "slice_bytes": 568588,
+  "seconds": 3.3,
+  "depth": {
+   "gene_unique": 45.2,
+   "paralog_unique": 37.0,
+   "block_gene": null,
+   "block_paralog": null,
+   "controls": 43.0
+  },
+  "l444p": {
+   "status": "not_supported",
+   "reads": 84,
+   "fraction": 0.548,
+   "expected_fraction": 0.5,
+   "expected_if_one_gba1_copy_carries_it": 0.25,
+   "z_against_normal": 0.68,
+   "z_against_one_copy": 4.2
+  },
+  "truth": {
+   "source": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/ (md5 of every file checked against GIAB's checksum.md5)",
+   "benchmark_region": "GBA1 13,909 of 13,909 bases and GBAP1 4,507 of 4,507 (small-variant and structural-variant sets)",
+   "variants": "GBA1: 24 small variants, none inside an exon (19 heterozygous SNVs, 1 homozygous SNV, 2 heterozygous deletions, 2 heterozygous insertions); GBAP1: 3 small variants, all exonic SNVs; no structural variant in either",
+   "reading": "GBA1 is a wild type with two copies of each locus: it can validate the NEGATIVE behavior and nothing about a carrier"
+  }
+ },
+ "per_site": [
+  {
+   "site_id": "GBA1_155233639",
+   "gene_pos": 155233639,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.464,
+   "q3": 0.565,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155235203",
+   "gene_pos": 155235203,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.481,
+   "q3": 0.554,
+   "share_beyond_0.2": 0.041
+  },
+  {
+   "site_id": "GBA1_155235217",
+   "gene_pos": 155235217,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.514,
+   "q1": 0.479,
+   "q3": 0.551,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155235252",
+   "gene_pos": 155235252,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.474,
+   "q3": 0.568,
+   "share_beyond_0.2": 0.041
+  },
+  {
+   "site_id": "GBA1_155235379",
+   "gene_pos": 155235379,
+   "used_by_the_reader": false,
+   "genomes": 49,
+   "median_fraction": 0.491,
+   "q1": 0.45,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.041
+  },
+  {
+   "site_id": "GBA1_155235412",
+   "gene_pos": 155235412,
+   "used_by_the_reader": false,
+   "genomes": 49,
+   "median_fraction": 0.476,
+   "q1": 0.429,
+   "q3": 0.518,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155235540",
+   "gene_pos": 155235540,
+   "used_by_the_reader": false,
+   "genomes": 49,
+   "median_fraction": 0.254,
+   "q1": 0.207,
+   "q3": 0.469,
+   "share_beyond_0.2": 0.673
+  },
+  {
+   "site_id": "GBA1_155235727",
+   "gene_pos": 155235727,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.529,
+   "q1": 0.477,
+   "q3": 0.555,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155235866",
+   "gene_pos": 155235866,
+   "used_by_the_reader": false,
+   "genomes": 49,
+   "median_fraction": 0.627,
+   "q1": 0.505,
+   "q3": 0.789,
+   "share_beyond_0.2": 0.469
+  },
+  {
+   "site_id": "GBA1_155235918",
+   "gene_pos": 155235918,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.477,
+   "q3": 0.525,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155236097",
+   "gene_pos": 155236097,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.493,
+   "q1": 0.451,
+   "q3": 0.528,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155236102",
+   "gene_pos": 155236102,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.453,
+   "q1": 0.427,
+   "q3": 0.509,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155236129",
+   "gene_pos": 155236129,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.493,
+   "q1": 0.457,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236145",
+   "gene_pos": 155236145,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.493,
+   "q1": 0.466,
+   "q3": 0.534,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236175",
+   "gene_pos": 155236175,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.506,
+   "q1": 0.458,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236190",
+   "gene_pos": 155236190,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.493,
+   "q1": 0.444,
+   "q3": 0.553,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236195",
+   "gene_pos": 155236195,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.457,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236199",
+   "gene_pos": 155236199,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.458,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236200",
+   "gene_pos": 155236200,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.455,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236213",
+   "gene_pos": 155236213,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.464,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236245",
+   "gene_pos": 155236245,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.459,
+   "q3": 0.542,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236320",
+   "gene_pos": 155236320,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.508,
+   "q1": 0.469,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155236366",
+   "gene_pos": 155236366,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.475,
+   "q3": 0.552,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236379",
+   "gene_pos": 155236379,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.515,
+   "q1": 0.48,
+   "q3": 0.554,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236431",
+   "gene_pos": 155236431,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.52,
+   "q1": 0.466,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236443",
+   "gene_pos": 155236443,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.454,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236483",
+   "gene_pos": 155236483,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.479,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236487",
+   "gene_pos": 155236487,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.471,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236489",
+   "gene_pos": 155236489,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.469,
+   "q3": 0.542,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236491",
+   "gene_pos": 155236491,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.469,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236500",
+   "gene_pos": 155236500,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.462,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236504",
+   "gene_pos": 155236504,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.507,
+   "q1": 0.464,
+   "q3": 0.541,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236532",
+   "gene_pos": 155236532,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.514,
+   "q1": 0.477,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236549",
+   "gene_pos": 155236549,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.514,
+   "q1": 0.471,
+   "q3": 0.554,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236552",
+   "gene_pos": 155236552,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.51,
+   "q1": 0.462,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236557",
+   "gene_pos": 155236557,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.51,
+   "q1": 0.467,
+   "q3": 0.556,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236558",
+   "gene_pos": 155236558,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.524,
+   "q1": 0.47,
+   "q3": 0.561,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236575",
+   "gene_pos": 155236575,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.494,
+   "q1": 0.46,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236584",
+   "gene_pos": 155236584,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.49,
+   "q1": 0.446,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.02
+  },
+  {
+   "site_id": "GBA1_155236614",
+   "gene_pos": 155236614,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.474,
+   "q1": 0.417,
+   "q3": 0.518,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236616",
+   "gene_pos": 155236616,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.471,
+   "q1": 0.416,
+   "q3": 0.52,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236619",
+   "gene_pos": 155236619,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.475,
+   "q1": 0.439,
+   "q3": 0.532,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236629",
+   "gene_pos": 155236629,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.462,
+   "q1": 0.432,
+   "q3": 0.516,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236631",
+   "gene_pos": 155236631,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.464,
+   "q1": 0.424,
+   "q3": 0.516,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236649",
+   "gene_pos": 155236649,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.463,
+   "q1": 0.431,
+   "q3": 0.498,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236656",
+   "gene_pos": 155236656,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.48,
+   "q1": 0.431,
+   "q3": 0.525,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236657",
+   "gene_pos": 155236657,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.479,
+   "q1": 0.434,
+   "q3": 0.516,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236658",
+   "gene_pos": 155236658,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.475,
+   "q1": 0.433,
+   "q3": 0.526,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236675",
+   "gene_pos": 155236675,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.49,
+   "q1": 0.447,
+   "q3": 0.529,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236676",
+   "gene_pos": 155236676,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.483,
+   "q1": 0.436,
+   "q3": 0.523,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236678",
+   "gene_pos": 155236678,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.487,
+   "q1": 0.441,
+   "q3": 0.524,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236684",
+   "gene_pos": 155236684,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.488,
+   "q1": 0.443,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236691",
+   "gene_pos": 155236691,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.493,
+   "q1": 0.449,
+   "q3": 0.538,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236693",
+   "gene_pos": 155236693,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.506,
+   "q1": 0.446,
+   "q3": 0.541,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236700",
+   "gene_pos": 155236700,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.487,
+   "q1": 0.458,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236702",
+   "gene_pos": 155236702,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.485,
+   "q1": 0.454,
+   "q3": 0.54,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236712",
+   "gene_pos": 155236712,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.493,
+   "q1": 0.459,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236715",
+   "gene_pos": 155236715,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.508,
+   "q1": 0.472,
+   "q3": 0.558,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236718",
+   "gene_pos": 155236718,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.467,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236719",
+   "gene_pos": 155236719,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.471,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236728",
+   "gene_pos": 155236728,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.469,
+   "q3": 0.549,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236730",
+   "gene_pos": 155236730,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.5,
+   "q1": 0.462,
+   "q3": 0.541,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "GBA1_155236732",
+   "gene_pos": 155236732,
+   "used_by_the_reader": true,
+   "genomes": 49,
+   "median_fraction": 0.489,
+   "q1": 0.456,
+   "q3": 0.534,
+   "share_beyond_0.2": 0.0
+  }
+ ],
+ "limits": [
+  "No genome of the panel is known to carry a pathogenic structure, so the panel shows the reader's NEGATIVE behavior, its copy-number spread and whatever variation turns up, not its sensitivity.",
+  "No orthogonal copy-number truth exists for these genomes: a copy-number call is checked against the pooled fraction it must produce, not against a laboratory result.",
+  "HG002 is read beside GIAB's benchmarks as stated in its record; where no benchmark covers the locus it is reported, not scored.",
+  "Single-base differences only; indels that tell the loci apart, variants the two share and each gene's unique half (where it has one) are read only as stated in the module."
+ ]
+}

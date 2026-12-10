@@ -1,0 +1,1367 @@
+{
+  "format": 1,
+  "date": "2026-11-30",
+  "build_before": "v1.11",
+  "build_after": "d4628c7f",
+  "genomes": 50,
+  "differences": 41437,
+  "explained": 41437,
+  "unexplained": 0,
+  "causes": [
+    {
+      "id": "MAIN-REGISTRY-PLACEMENT",
+      "title": "More curated rows have a GRCh38 coordinate, so a VCF without rsIDs matches more of them (owner, main, 2026-11-10)",
+      "explained": 8440
+    },
+    {
+      "id": "A-D038-F2019",
+      "title": "Money restated from 2019 dollars, x1.1889 (D-038, D-039)",
+      "explained": 4356
+    },
+    {
+      "id": "B-ACMG-COVERAGE-V33",
+      "title": "The variant watch's coverage list is the ACMG SF v3.3 list (84 genes), not the older 48-gene map (B7b)",
+      "explained": 4000
+    },
+    {
+      "id": "A-A11-PERSPECTIVE",
+      "title": "A producer declares only the perspective its inputs support; a figure's economic identity says whose money it is (A11, A17)",
+      "explained": 1872
+    },
+    {
+      "id": "A-Q2-BUDGET",
+      "title": "The payer budget analysis reads its test cost from the registry ($300 -> $100) and states its offset basis (Q2)",
+      "explained": 1850
+    },
+    {
+      "id": "A-GATEWAY-REFUSALS",
+      "title": "The economics gateway refuses what its inputs do not support (identity, trigger, risk equation fit to another requirement), and says which dimension refused",
+      "explained": 1826
+    },
+    {
+      "id": "A-D043-MR-COUNTS",
+      "title": "Mendelian-randomization findings reach the economics (D-043): the counts and sentences that include them",
+      "explained": 1516
+    },
+    {
+      "id": "B10-B-E421-ATP7B-KNOCK-ON",
+      "title": "The counts, sentences and lists computed from the finding rows follow the loss of the ATP7B rows (E-421)",
+      "explained": 1389
+    },
+    {
+      "id": "A-ACMG-V33-CARRIERS",
+      "title": "A pathogenic ClinVar finding whose inheritance the ACMG SF v3.3 list resolves enters the economics as a carrier or by its true class (`6ea70e25`, `7fd206d8`; Lane B's placement)",
+      "explained": 1318
+    },
+    {
+      "id": "A-Q5-UNCERTAINTY",
+      "title": "Headline uncertainty built the corrected way (Q5): the mean beside the point, the Monte Carlo error, the held list, the evidence-tier summary",
+      "explained": 1237
+    },
+    {
+      "id": "B14-A-KNOCK-ON-COUNTS",
+      "title": "The counts, sentences, lists and totals computed from the finding rows follow the rows that the withheld LDL projection, the PheWAS extreme rows and the held addiction rows moved",
+      "explained": 1228
+    },
+    {
+      "id": "A-D045-LYNCH-PRIMARY",
+      "title": "Lynch syndrome (MLH1, MSH2): the Guzauskas age-30 row leads at every age but 30, and the age-conditional row becomes an alternative (D-045, reversing F6)",
+      "explained": 1174
+    },
+    {
+      "id": "A-REPRO-ARM",
+      "title": "The reproductive arm: the sourced cost of IVF with embryo testing, penetrance ranges, and every total labeled",
+      "explained": 1113
+    },
+    {
+      "id": "A-D038-WTP",
+      "title": "Willingness to pay restated: $100,000 -> $118,891.36 per QALY, and its interval",
+      "explained": 1093
+    },
+    {
+      "id": "B14-B-NO-GENOTYPE-ROWS",
+      "title": "A curated position with no genotype in the file gets its own row, which says there is no genotype at this position",
+      "explained": 1056
+    },
+    {
+      "id": "A-D043-MR",
+      "title": "Mendelian-randomization findings reach the economics, refused, with their calculated value shown as an assumption (D-043): the rows",
+      "explained": 954
+    },
+    {
+      "id": "B10-B-E421-ATP7B-ROWS",
+      "title": "ATP7B K832R, which ClinVar classifies Benign, is no longer screened, so the Wilson-disease finding and the ATP7B carrier rows of a person who had only that variant are gone (E-421)",
+      "explained": 830
+    },
+    {
+      "id": "B14-A-HV44-ADDICTION-PANEL-HELD",
+      "title": "The stress and addiction panel rows GABRA2, CRHR1 and CHRNA5 keep their curated model on the row, held and never summed: the state is `held_not_supported` and the model sits beside the reason (HV-44)",
+      "explained": 828
+    },
+    {
+      "id": "A-D045-REGISTRY",
+      "title": "Five registry values retiered derived -> assumption (D-045), 26 cohort inputs registered (A9): the registry's counts and shares",
+      "explained": 726
+    },
+    {
+      "id": "B-SNPDB-RISK-ALLELE-SWAPS",
+      "title": "22 curated rows now name as the risk allele the allele the GWAS Catalog says raises the row's own trait, so a person's risk copies for them are the other count (E-166)",
+      "explained": 693
+    },
+    {
+      "id": "A-Q4-PROVENANCE",
+      "title": "Field-level sourcing counted (Q4): the judgment-alone share and the unresolved-sources list",
+      "explained": 659
+    },
+    {
+      "id": "A-Q1-PANEL-AGE",
+      "title": "The Tier 1 panel row says whose age it is for: per 30-year-old screened, the ICER at the person's age, the verdict at the threshold (Q1)",
+      "explained": 657
+    },
+    {
+      "id": "A-A5-LEDGER",
+      "title": "The outcome-targets ledger replaces typed validation counts (A5, A7)",
+      "explained": 650
+    },
+    {
+      "id": "A-D038-TEXT",
+      "title": "Words that state a dollar figure or its source year",
+      "explained": 630
+    },
+    {
+      "id": "B10-A-E115-MR-ROWS",
+      "title": "The Mendelian-randomization entries carry the odds ratio their source prints, so the finding rows are renamed to the new relative risk; Lp(a) to coronary disease is withheld because its source prints no per-SD figure (E-115), and the alcohol projection because it scored the alleles that lower drinking (E-116)",
+      "explained": 420
+    },
+    {
+      "id": "A-D044-SECTIONS",
+      "title": "Research models, model grades and the model audit enter the payload (D-044, Phase 9; model-grade labels `e51b9321`)",
+      "explained": 406
+    },
+    {
+      "id": "A-E165-PERCENTILE-BASIS",
+      "title": "The saved tier-1 summary carries each polygenic panel's percentile basis (batch 4, E-165)",
+      "explained": 350
+    },
+    {
+      "id": "A-E165B-Z-SCORE-KEY",
+      "title": "The saved tier-1 summary carries each polygenic panel's z-score (batch 6, E-165 second half)",
+      "explained": 350
+    },
+    {
+      "id": "B-PRS-NORMAL-CURVE-KEY",
+      "title": "The saved tier-1 summary carries each polygenic panel's normal-curve percentile beside the exact one (batch 4, E-103 follow-up)",
+      "explained": 350
+    },
+    {
+      "id": "B10-D-X1-CALIBRATED",
+      "title": "Each polygenic panel's summary says whether its percentile was calibrated for ancestry; none is, because the ancestry reference panel is not installed (X1)",
+      "explained": 350
+    },
+    {
+      "id": "B14-B-PLUS-STRAND-LETTERS",
+      "title": "Curated rows whose letters were written on the other strand are rewritten on the plus strand, so the risk allele and the copies follow (E-182 seven rows; E-179 ATP7B, GDF5, CYP21A2)",
+      "explained": 349
+    },
+    {
+      "id": "B-ACMG-EXCLUSION-ROWS",
+      "title": "The modeled total's exclusion rows follow the ACMG list: the carrier genes leave \"pathogenic (ClinVar)\" and gain a reproductive-information row (B7b)",
+      "explained": 330
+    },
+    {
+      "id": "B19-A-HV65-COHORT-DECLINED-PER-PERSON",
+      "title": "The cohort view's declined findings carry their one-person figure, labeled, in no cohort figure, where the personal table prints a figure for the finding too (assumption-based, call not established, held)",
+      "explained": 291
+    },
+    {
+      "id": "B-CURATED-IDENTITY-NOTE",
+      "title": "A curated row whose name is not the variant its rsID is carries an identity note (B5)",
+      "explained": 278
+    },
+    {
+      "id": "B-IVF-PGT-COST",
+      "title": "The reproductive arm charges the sourced cost of IVF with embryo testing (B11)",
+      "explained": 273
+    },
+    {
+      "id": "B19-A-HV65-DEFECT-E133",
+      "title": "DEFECT (E-133, S1): the cohort view's declined list gives a per-person figure to 133 findings whose personal table prints none (126 computed-zero entries: guideline no-change rows and measured nulls; 7 valued-by-decision entries), explained here as what batch 15 did",
+      "explained": 266
+    },
+    {
+      "id": "A-D045-STATUS",
+      "title": "The evidence status of rows that rest on the marginal-cost fraction or a model default: EXPECTED / MODELED -> DEFAULT / ASSUMPTION",
+      "explained": 252
+    },
+    {
+      "id": "A-B2-HFE-CAD",
+      "title": "HFE leads with its Melbourne-calibrated model and the CAD statin row is research (A19, batch 2): the validation record gains the observed-outcome checks",
+      "explained": 250
+    },
+    {
+      "id": "A-LYNCH-RESTATED-NOTE",
+      "title": "The Lynch published comparison carries a `cost_restatement` note and a reading",
+      "explained": 250
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E06",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1525 to x1.1608 at entries.projected_value, projected_terms.net",
+      "explained": 250
+    },
+    {
+      "id": "B19-D-E339-HLA-COLON-NAMES",
+      "title": "HLA allele names in the allergy registry's text use the colon-separated form (DQB1*0501 becomes DQB1*05:01, HLA-B*5701 becomes HLA-B*57:01, and the like)",
+      "explained": 250
+    },
+    {
+      "id": "A-Q5-UNCERTAINTY-TEXT",
+      "title": "The words the uncertainty and VOI sections print about their own method",
+      "explained": 246
+    },
+    {
+      "id": "B-REPRODUCTIVE-INTERVALS",
+      "title": "The reproductive arm carries penetrance ranges and a status on every total (B3)",
+      "explained": 240
+    },
+    {
+      "id": "B19-B2-PLUS-STRAND-SENTENCES",
+      "title": "Nine curated rows quote the plus-strand letter in their sentence, with the coding-strand letter in parentheses (CYP21A2 rs6467, GDF5 rs143383, TP53 rs1042522, CYP1B1 rs1056836, SLC45A2 rs16891982, DRD2 rs1801028, NR3C1 rs41423247, PTGS2 rs20417, TAS2R38 rs713598)",
+      "explained": 218
+    },
+    {
+      "id": "A-STROKE-INPUT",
+      "title": "QALYs lost per recurrent stroke at 65: 1.9 (assumption) -> 3.4 (derived)",
+      "explained": 202
+    },
+    {
+      "id": "A-HLA-5801-STRATA",
+      "title": "HLA-B*58:01 carriers are valued inside their published ancestry stratum, and only there (`6bf75ebf`)",
+      "explained": 200
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E10",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9831 to x0.9866 at rows.engine_dcost_vs_least_intensive",
+      "explained": 200
+    },
+    {
+      "id": "A-Q3-TESTING-DECISION",
+      "title": "The prospective testing decision with the restated costs and the registered price: value per finding +16%, net per person -$8 -> +$63, `worth_it` true",
+      "explained": 200
+    },
+    {
+      "id": "B-HLA-B5801-STRATUM",
+      "title": "The HLA producer receives the person's ancestry stratum, and the Jutkowitz caveat states what was derived (B13)",
+      "explained": 200
+    },
+    {
+      "id": "A-D038-LABEL-F10035",
+      "title": "The price year the payload names: 2019 -> 2026 (exact factor x1.0035)",
+      "explained": 196
+    },
+    {
+      "id": "A-PROVENANCE-GATE",
+      "title": "A finding's provenance tier says 'unresolved' where nothing resolved it (`72c8f2e6`)",
+      "explained": 190
+    },
+    {
+      "id": "B14-B-ESTIMATED-COUNT",
+      "title": "A curated row whose strand tier 1 cannot confirm carries an expected risk-allele count, flagged as estimated, with its readings and basis, instead of a refusal (owner's estimate rule; E-182, E-180)",
+      "explained": 188
+    },
+    {
+      "id": "B10-A-E115-MR-KNOCK-ON",
+      "title": "A withheld or promoted Mendelian-randomization row changes the counts, sentences and lists computed from the finding rows (E-115, E-368)",
+      "explained": 187
+    },
+    {
+      "id": "A-B2-USUAL-CARE",
+      "title": "Incremental attribution against usual care (A18, batch 2): the decision rows say what the genome adds over what the usual pathway would have found",
+      "explained": 180
+    },
+    {
+      "id": "A-VOI-COVERAGE",
+      "title": "The value-of-information coverage counts move with the findings they count (A9, A2, D-045, E-114, E-115): no single factor",
+      "explained": 168
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E13",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9929 to x0.9967 at rows.engine_dcost_vs_least_intensive",
+      "explained": 150
+    },
+    {
+      "id": "A-VOI-COVERAGE-COUNT",
+      "title": "A VOI coverage counter that was zero, and the counts by kind",
+      "explained": 150
+    },
+    {
+      "id": "B19-A-E336-CLOPIDOGREL-CARRIER-KNOCK-ON",
+      "title": "A genome whose CYP2C19 call moved from Normal to Intermediate (E-336) is now on the clopidogrel carrier pathway: its finding, decision rows, uncertainty rows, counts, totals and partner pathway follow the new call",
+      "explained": 146
+    },
+    {
+      "id": "E-DRUG-KEYED-ENTRIES",
+      "title": "A drug-specific decision is excluded or kept on its own record, not absorbed by its gene's exclusion (E-059, `lane-e/E1`)",
+      "explained": 146
+    },
+    {
+      "id": "B14-D-PHEWAS-EXTREME-ROWS",
+      "title": "The PheWAS headline lists the extreme marker scores the analyzer emits (High or Low marker score of a biomarker) as findings, unpriced rows and projected entries, labeled",
+      "explained": 141
+    },
+    {
+      "id": "A-STROKE-TOTALS",
+      "title": "The totals over a genome's own rows (the modeled total and its copies, the research value, the scenario at the stated age and at the alternative threshold): sums, so no single factor",
+      "explained": 132
+    },
+    {
+      "id": "PER-GENOME",
+      "title": "Changes whose cause is written for one genome (each is named in the audit's own report, not in this record)",
+      "explained": 125
+    },
+    {
+      "id": "B-FUT2-SECRETOR-TEXT-E171",
+      "title": "The FUT2 secretor-status rows' summary and recommendation sentences were rewritten from their sources (E-171)",
+      "explained": 124
+    },
+    {
+      "id": "E-ZERO-KINDS",
+      "title": "An evidence-supported total of zero says which kind of zero it is (E-060, `lane-e/E2`)",
+      "explained": 124
+    },
+    {
+      "id": "B-DPYD-HAPB3",
+      "title": "DPYD types HapB3 through its exonic tag, and a genotype resting on HapB3 alone books nothing (B9)",
+      "explained": 119
+    },
+    {
+      "id": "A-CYP2C19-VALUE",
+      "title": "The CYP2C19 de-escalation's value: x1.1809 (D-038 lists it by name)",
+      "explained": 115
+    },
+    {
+      "id": "A-D038-INPUT-ROWS",
+      "title": "The price-index input rows of a decision appear, change or are replaced (D-038, D-039)",
+      "explained": 109
+    },
+    {
+      "id": "A-PGX-BENEFIT-IDS",
+      "title": "A pharmacogenomic row's benefit id is keyed by its drug decision (`4a0b87a2`, `bd4a417b`)",
+      "explained": 109
+    },
+    {
+      "id": "MAIN-RECESSIVE-CARRIER-GENES",
+      "title": "GBA1, ELP1 and ABCA3 are recessive carrier genes, so a heterozygous pathogenic variant is a carrier finding (owner, main, 2026-10-30)",
+      "explained": 106
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E07",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9676 to x0.9686 at MLH1.engine_dcost_same_strategy, rows.engine_dcost_vs_least_intensive",
+      "explained": 100
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E08",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9731 to x0.9766 at rows.engine_dcost_vs_least_intensive",
+      "explained": 100
+    },
+    {
+      "id": "B14-A-HV29-SEQUENCING-PARTS",
+      "title": "The testing decision carries the two parts of the expected value of sequencing, each under its provenance label (HV-29)",
+      "explained": 100
+    },
+    {
+      "id": "C-ENGINE-COMMIT",
+      "title": "The record names the commit of the engine that wrote it",
+      "explained": 100
+    },
+    {
+      "id": "A-B2-USUAL-CARE-LISTS",
+      "title": "The genome's share beside each value, on the conditional, alternative and other-beneficiary rows too (A22, batch 2)",
+      "explained": 90
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E09",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1869 to x1.1934 at components.value",
+      "explained": 79
+    },
+    {
+      "id": "B19-A-E128-PROJECTED-TOTAL",
+      "title": "The projected total and its projected-findings part move by the sum of the MR entries' moves",
+      "explained": 72
+    },
+    {
+      "id": "B10-B-E425-BCO1-NAMES",
+      "title": "The two BCO1 rows swap their variant names (R267S is rs12934922, A379V is rs7501331), and the summary text follows (E-425)",
+      "explained": 69
+    },
+    {
+      "id": "B10-F-F5-FOUND-BY-SCREENING-ROWS",
+      "title": "Where the economics payload's reasons, contexts and row labels called a result 'incidental', they say it was found by screening (F5), row by row",
+      "explained": 66
+    },
+    {
+      "id": "B10-A-E115-MR-TOTALS",
+      "title": "The assumption-driven projected total includes the Mendelian-randomization rows' calculated values, so it moves with them (E-115)",
+      "explained": 59
+    },
+    {
+      "id": "A-D038-F2018",
+      "title": "Money restated from 2018 dollars, x1.2225 (D-038, D-039)",
+      "explained": 55
+    },
+    {
+      "id": "A-DPYD-DECISIONS",
+      "title": "A DPYD finding gets its decision rows: fluorouracil and capecitabine dosing, and the breast-cancer decision (`5702d0c4`, `1ef42f86`)",
+      "explained": 55
+    },
+    {
+      "id": "B19-A-E211-BDNF-GUIDELINE-ZERO",
+      "title": "The BDNF stress-resilience row's one verdict is the guideline zero (ISPG 2019: the genotype does not change care), no longer Not priced",
+      "explained": 52
+    },
+    {
+      "id": "E-DRUG-KEYED-VERDICT",
+      "title": "A finding's verdict is read from the decisions of its own drug (E-059, `lane-e/E1`)",
+      "explained": 51
+    },
+    {
+      "id": "A-A2-MARGINAL-COST",
+      "title": "The marginal-cost fraction read from the registry, with its range (A2)",
+      "explained": 50
+    },
+    {
+      "id": "A-B2-BRCA2-REGISTRY-F14318",
+      "title": "The generic stand-in for one actionable monogenic finding rests on the 69% its source prints (A23, batch 2) (exact factor x1.4318)",
+      "explained": 50
+    },
+    {
+      "id": "A-B2-BRCA2-REGISTRY-F14670",
+      "title": "The generic stand-in for one actionable monogenic finding rests on the 69% its source prints (A23, batch 2) (exact factor x1.4670)",
+      "explained": 50
+    },
+    {
+      "id": "A-D038-DERIVED-F11782",
+      "title": "A net built from restated components (several price years in one figure) (exact factor x1.1782)",
+      "explained": 50
+    },
+    {
+      "id": "A-D038-F2020",
+      "title": "Money restated from 2020 dollars, x1.1420 (D-038, D-039)",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E01",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.8744 to x0.8752 at rows.engine_dcost_vs_least_intensive",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E02",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9054 to x0.9063 at rows.engine_dcost_vs_least_intensive",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E03",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9096 to x0.9106 at rows.engine_dcost_vs_least_intensive",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E04",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9333 to x0.9342 at rows.engine_dcost_vs_least_intensive",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E05",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9362 to x0.9371 at rows.engine_dcost_vs_least_intensive",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E06",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9523 to x0.9533 at rows.engine_dcost_vs_least_intensive",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E09",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9756 to x0.9766 at MSH2.engine_dcost_same_strategy",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E11",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9834 to x0.9843 at PMS2.engine_dcost_same_strategy",
+      "explained": 50
+    },
+    {
+      "id": "A-LYNCH-RESTATED-E12",
+      "title": "The engine's incremental cost beside the Lynch published comparison: x0.9929 to x0.9939 at MSH6.engine_dcost_same_strategy",
+      "explained": 50
+    },
+    {
+      "id": "A-Q3-GENOME-PRICE-F19967",
+      "title": "The genome price comes from the registry ($300 -> $599) (Q3) (exact factor x1.9967)",
+      "explained": 50
+    },
+    {
+      "id": "A-STROKE-TOTALS-E03",
+      "title": "A scenario built over the clopidogrel rows: x1.1129 to x1.1141 at prepare_scenario.value_if_initiating",
+      "explained": 50
+    },
+    {
+      "id": "A-STROKE-TOTALS-E04",
+      "title": "A scenario built over the clopidogrel rows: x1.1130 to x1.1142 at prepare_scenario.value_today",
+      "explained": 50
+    },
+    {
+      "id": "B-CARRIED-VARIANTS-BLOCK",
+      "title": "A run records the variants the genome carries, for re-checks without the genome (B8)",
+      "explained": 50
+    },
+    {
+      "id": "B-JUTKOWITZ-CAVEAT",
+      "title": "The allopurinol cost-effectiveness caveat says the per-carrier figure is derived, and that the model predates CARES and prices febuxostat at its 2016 brand price (B13)",
+      "explained": 50
+    },
+    {
+      "id": "B10-A-CLOPIDOGREL-CROSSCHECK",
+      "title": "The clopidogrel model's cross-check against Dong 2023 is recorded as a miss with the sign not established; cross-checks by others rise from 1 to 2 (F3)",
+      "explained": 50
+    },
+    {
+      "id": "B10-A-CLOPIDOGREL-STATEMENT",
+      "title": "A sentence on the clopidogrel model is added to the payload's statement of external checks (F3)",
+      "explained": 50
+    },
+    {
+      "id": "B10-A-GUZAUSKAS-LABEL",
+      "title": "The hereditary-panel testing strategy's printed line says screening was offered to everyone, with some declining it, as its paper does",
+      "explained": 50
+    },
+    {
+      "id": "B10-A-REGISTRY-N-PARAMETERS",
+      "title": "The parameter registry has 77 parameters, not 74 (the PCSK9 anchor's parameters; registry restated)",
+      "explained": 50
+    },
+    {
+      "id": "B10-A-REGISTRY-N-PUBLISHED",
+      "title": "Ten of the registry's parameters are published, not 7 (the PCSK9 anchor's parameters; registry restated)",
+      "explained": 50
+    },
+    {
+      "id": "B10-A-REGISTRY-TEXT-ENGINE-VALIDATION-5-DETAIL",
+      "title": "The sentence at engine_validation[5].detail prints the registry's counts, which follow them (68.9% to 70.1%, 74 to 77, 466 to 469, 34.8% to 35.2%, 23.8% to 23.7%)",
+      "explained": 50
+    },
+    {
+      "id": "B10-F-F5-FOUND-BY-SCREENING",
+      "title": "Where reader text called a genome result 'incidental', it says the result was found by screening, not because of symptoms or family history (F5)",
+      "explained": 50
+    },
+    {
+      "id": "B14-A-HV-CALCULATED-SUMS",
+      "title": "The personal view carries `calculated_sums` (the cross-item sums printed only inside their marked container), empty here",
+      "explained": 50
+    },
+    {
+      "id": "B19-B2-TOTAL-MATCHED",
+      "title": "`total_matched` is the number of rows in the record, so it follows the retired and re-keyed rows",
+      "explained": 50
+    },
+    {
+      "id": "B19-D-E339-REGISTRY-HASH",
+      "title": "The allergy registry's recorded SHA-256 is the hash of the rebuilt registry file",
+      "explained": 50
+    },
+    {
+      "id": "C-PARTNER-V11-FILE",
+      "title": "The pipeline writes the partner record (contract 1.1) beside the other outputs",
+      "explained": 50
+    },
+    {
+      "id": "C-PARTNER-V2-FILE",
+      "title": "The pipeline writes the partner record, contract 2.0, beside the 1.1 record",
+      "explained": 50
+    },
+    {
+      "id": "E-CHARGED-TEST-COST",
+      "title": "The payload carries the test price the analysis charges (E-306, `6a513f9c`, from `lane-e/E6`, the commercial-cost section)",
+      "explained": 50
+    },
+    {
+      "id": "E-MARKET-PRICE-ITEMS",
+      "title": "The payload carries the six panels the retail comparison adds up (`lane-e/E6`, the commercial-cost section)",
+      "explained": 50
+    },
+    {
+      "id": "B-LONGEVITY-PANEL-E101-E163",
+      "title": "The genetic longevity percentile moves because the 9p21 locus now carries one weight (E-101) and two frequencies of the panel were corrected to the 1000 Genomes European values (E-163)",
+      "explained": 48
+    },
+    {
+      "id": "B-PRS-PANELS-E103-E061",
+      "title": "A polygenic panel's percentile and tier move because the panels count each locus once (E-061, A25) and the percentile is the exact rank in the panel's own model, not the normal curve (E-103)",
+      "explained": 46
+    },
+    {
+      "id": "A-D038-ROUNDED-F10465",
+      "title": "A small dollar figure printed to the whole dollar moves by the restatement plus its rounding (exact factor x1.0465)",
+      "explained": 44
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E05",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1452 to x1.1494 at entries.projected_value, projected_terms.net",
+      "explained": 44
+    },
+    {
+      "id": "B14-A-HV30-PREGNANCY-AT-MOST",
+      "title": "A reproductive risk row carries the most one pregnancy could cost for a dominant or undeclared allele, with its high bound (HV-30)",
+      "explained": 42
+    },
+    {
+      "id": "B14-B-TOTAL-MATCHED",
+      "title": "`total_matched` is the number of rows in the record, so it follows the added rows",
+      "explained": 42
+    },
+    {
+      "id": "B10-B-E425-IDENTITY-NAME-STATES-ANOTHER",
+      "title": "A curated row whose name states another variant than its rsID is carries a note saying which variant the rsID is (E-425)",
+      "explained": 41
+    },
+    {
+      "id": "B19-A-E210-SLCO1B1-SIMVASTATIN-ROWS",
+      "title": "An SLCO1B1 simvastatin row whose verdict says no economic estimate yet now reads no model yet (it read a computed zero, from a negated phrase in its verdict), and shows I-PICC and its own calculated value, labeled",
+      "explained": 40
+    },
+    {
+      "id": "B19-B2-NBPF3-REKEYED",
+      "title": "The NBPF3 curated row moves from rs6584433 to rs4654748 (the variant the cited paper names): the old row is gone, the new row is added",
+      "explained": 38
+    },
+    {
+      "id": "A-CYP2C19-COST",
+      "title": "The CYP2C19 de-escalation's cost term: x1.1313",
+      "explained": 36
+    },
+    {
+      "id": "A-E1-LEGITIMATE-ZERO-COUNT",
+      "title": "The count of legitimate zero verdicts falls by one for each finding Lane E's E1 moves out of ZERO_DECISION_DELTA (batch 2)",
+      "explained": 36
+    },
+    {
+      "id": "A-STROKE-RANGES",
+      "title": "The research total's percentiles (p05, p50, p95): quantiles of a sum over a genome's own rows, so no single factor",
+      "explained": 33
+    },
+    {
+      "id": "B14-B-NOT-INTERPRETED",
+      "title": "A row tier 1 does not interpret (HTT, HEXA, SMN1, GSTM1 and the like) says so, with its reason, instead of reading as a refusal",
+      "explained": 32
+    },
+    {
+      "id": "A-CEAC-E02",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x0.9880 to x0.9923 at clopidogrel.ceac",
+      "explained": 28
+    },
+    {
+      "id": "A-CEAC-E06",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0014 to x1.0067 at clopidogrel.ceac",
+      "explained": 28
+    },
+    {
+      "id": "A-D038-CENTS-2019",
+      "title": "The one small net printed to the cent, restated from 2019 dollars: x1.1876 where the factor is x1.1889",
+      "explained": 28
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E10",
+      "title": "A clopidogrel stroke row's own figure: x1.9370 to x1.9389 at considered.value_if_exposed, decisions.value_if_exposed",
+      "explained": 28
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E11",
+      "title": "A clopidogrel stroke row's own figure: x1.9831 to x1.9870 at clopidogrel_stroke.point, considered.nmb, decisions.nmb and 1 more",
+      "explained": 28
+    },
+    {
+      "id": "B19-A-E130-OPRM1-PANEL-RESTORED",
+      "title": "The OPRM1 addiction-panel row is back to its measured null (computed zero, valued once by the naltrexone trial) and shows the trial's printed result; batch 14's held $2,446 is gone (the reverse of B14-A-HV44-OPRM1-DEFECT-E130)",
+      "explained": 28
+    },
+    {
+      "id": "D-Y-BACKBONE-GRCH38",
+      "title": "Thirteen backbone markers now have a GRCh38 coordinate, so a GRCh38 whole-genome file of an O man is no longer stopped at K2 (D8e, 1c1dba19; E-257)",
+      "explained": 25
+    },
+    {
+      "id": "D-Y-FLOOR",
+      "title": "A whole-genome VCF whose Y does not clear the evidence floor reads the backbone only, with a note under the Y confidence badge (D8d, a6b28f5e; E-255)",
+      "explained": 25
+    },
+    {
+      "id": "D-Y-GRCH37-TABLE",
+      "title": "A GRCh37 whole-genome VCF whose Y clears the evidence floor is read through the lifted Y table, so its path is deeper (D8d, a6b28f5e)",
+      "explained": 25
+    },
+    {
+      "id": "D-Y-OVERLAY",
+      "title": "The Y tree is corrected through a tracked overlay: markers whose vote is withheld at a clade, and table clades routed under the backbone (D8a, ed116682)",
+      "explained": 25
+    },
+    {
+      "id": "D-Y-OWN-BUILD",
+      "title": "A Y marker is read only at positions of the file's own build, so a GRCh37 file no longer gets a deep call from GRCh38 positions (D1, dd18ae15)",
+      "explained": 25
+    },
+    {
+      "id": "D-Y-REFBLOCKS-GRCH38",
+      "title": "On a GRCh38 gVCF the Y tree's rsID-less markers are read from reference blocks and calls, with the reference base at each (D8c, 408e2667, cd245919, 29507ff2)",
+      "explained": 25
+    },
+    {
+      "id": "A-D038-F2017",
+      "title": "Money restated from 2017 dollars, x1.2467 (D-038, D-039)",
+      "explained": 24
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E10",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1869 to x1.1915 at results.interval",
+      "explained": 24
+    },
+    {
+      "id": "B19-A-HV28-PRINTED-NULL-RESULTS",
+      "title": "A measured null shows the result its zero follows from, Published, with its citation (tacrolimus, opioid analgesia, naltrexone)",
+      "explained": 24
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E13",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.2063 to x1.2075 at projected_terms.qaly_value",
+      "explained": 22
+    },
+    {
+      "id": "MAIN-CURATED-LETTER-COUNTABLE",
+      "title": "A curated risk letter that can never appear in a plus-strand genotype is flagged unresolved, not read as \"no risk allele\" (owner, main, 2026-11-10)",
+      "explained": 22
+    },
+    {
+      "id": "A-CEAC-E04",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x0.9950 to x0.9985 at clopidogrel.ceac",
+      "explained": 21
+    },
+    {
+      "id": "A-CEAC-E08",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0106 to x1.0156 at clopidogrel_after_10y.ceac",
+      "explained": 21
+    },
+    {
+      "id": "B-CALLER-TOOL-KEY",
+      "title": "A callset's provenance gains the field `caller_tool`, the GATK tool named in its header, empty when the header names none (B14)",
+      "explained": 20
+    },
+    {
+      "id": "A-D038-ROUNDED-F10417",
+      "title": "A small dollar figure printed to the whole dollar moves by the restatement plus its rounding (exact factor x1.0417)",
+      "explained": 18
+    },
+    {
+      "id": "A-D038-ROUNDED-F11809",
+      "title": "A small dollar figure printed to the whole dollar moves by the restatement plus its rounding (exact factor x1.1809)",
+      "explained": 18
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E04",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1307 to x1.1318 at components.value",
+      "explained": 18
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E07",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1803 to x1.1815 at results.value",
+      "explained": 18
+    },
+    {
+      "id": "B-ACMG-BUCKET-V33",
+      "title": "A ClinVar finding's bucket follows the ACMG SF v3.3 list (B7b)",
+      "explained": 18
+    },
+    {
+      "id": "B-ACMG-FINDING-LABEL",
+      "title": "The economics payload names a ClinVar finding with its bucket, so a finding that changed bucket changes name (B7b)",
+      "explained": 18
+    },
+    {
+      "id": "A-E103-T2D-DECISION-STOPS",
+      "title": "A genome's type 2 diabetes percentile falls under the 90th with the exact rank, so the top-decile decision `prs_t2d_prs` stops firing (E-103, A25)",
+      "explained": 17
+    },
+    {
+      "id": "B-CYP2D6-SPLIT-UNRESOLVED",
+      "title": "The new tricyclic decision (benefit:pgx:tricyclic_dosing, no tree figures) adds two conditional, comparator-unestablished rows, so the headline's unresolved count is two higher (B17, 87f75115)",
+      "explained": 17
+    },
+    {
+      "id": "B19-B2-RETIRED-CURATED-ROWS",
+      "title": "Eight curated rows the owner retired are gone from the tier-1 results (COMT rs1799976, BRCA2 rs28897743, ovarian rs10491378, HTT rs362331, ESR1 rs9342590, CLOCK rs10925130, LIN28B rs9536614, CDKN2A rs187429064)",
+      "explained": 17
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E07",
+      "title": "A clopidogrel stroke row's own figure: x1.8822 to x1.8840 at clopidogrel_stroke_after_10y.point, considered.nmb, decisions.nmb and 1 more",
+      "explained": 16
+    },
+    {
+      "id": "B-CYP2D6-SPLIT-OPIOID",
+      "title": "The lumped CYP2D6 decision is split: the opioid decision keeps the old figures under a new caption, \"codeine / tramadol\", so the old \"Avoid opioid toxicity or ineffective analgesia/SSRI dosing\" entry leaves the unpriced list (B17, 87f75115)",
+      "explained": 16
+    },
+    {
+      "id": "D-Y-HET-NO-VOTE",
+      "title": "A heterozygous Y call casts no vote (E-254, a2850c74)",
+      "explained": 16
+    },
+    {
+      "id": "D-Y-M269-NAME",
+      "title": "The M269 Y node is named R1b1a1b, and a table clade is routed under it (D1, dd18ae15; D8a, 81d6419b)",
+      "explained": 16
+    },
+    {
+      "id": "A-E103-T2D-DECISION-TOTALS",
+      "title": "Every total that held the type 2 diabetes decision falls by exactly its value when that decision stops firing (E-103, A25)",
+      "explained": 15
+    },
+    {
+      "id": "A-CEAC-E07",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0051 to x1.0081 at clopidogrel_after_10y.ceac",
+      "explained": 14
+    },
+    {
+      "id": "A-E1-VERDICT-STATE",
+      "title": "A finding's verdict is read from the decisions of its own drug (Lane E, E1, batch 2)",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E02",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1091 to x1.1106 at components.value, results.interval",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E17",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.2626 to x1.2640 at components.value, results.interval",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E18",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.3327 to x1.3375 at components.value, results.interval",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E19",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.7996 to x1.8016 at components.value",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E25",
+      "title": "A restated net or a stroke figure where no row key is in the path: x2.4123 to x2.4181 at components.value, results.interval",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E01",
+      "title": "A clopidogrel stroke row's own figure: x1.1914 to x1.1926 at lifetime_health.dcost_2019",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E02",
+      "title": "A clopidogrel stroke row's own figure: x1.1922 to x1.1934 at health_if_exposed.dcost_2019",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E03",
+      "title": "A clopidogrel stroke row's own figure: x1.7997 to x1.8015 at health_if_exposed.dqaly",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E04",
+      "title": "A clopidogrel stroke row's own figure: x1.8008 to x1.8047 at lifetime_health.dqaly",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E05",
+      "title": "A clopidogrel stroke row's own figure: x1.8021 to x1.8039 at tornado.point",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-RANGES-E04",
+      "title": "A clopidogrel row's sensitivity range or tail: x0.9648 to x0.9658 at tornado.high",
+      "explained": 14
+    },
+    {
+      "id": "A-STROKE-RANGES-E31",
+      "title": "A clopidogrel row's sensitivity range or tail: x4.8580 to x4.8629 at tornado.low",
+      "explained": 14
+    },
+    {
+      "id": "A-ADVANCED-DERIVED-F9975",
+      "title": "The secondary analyses computed from the person's headline value and uncertainty move with it (exact factor x0.9975)",
+      "explained": 13
+    },
+    {
+      "id": "A-D038-ROUNDED-F11889",
+      "title": "A small dollar figure printed to the whole dollar moves by the restatement plus its rounding (exact factor x1.1889)",
+      "explained": 13
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E12",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1899 to x1.1911 at entries.projected_value",
+      "explained": 13
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E06",
+      "title": "A clopidogrel stroke row's own figure: x1.8714 to x1.8733 at clopidogrel_stroke_after_10y.point, considered.nmb, decisions.nmb and 1 more",
+      "explained": 12
+    },
+    {
+      "id": "B-SNPDB-GLUL-IL23-E167",
+      "title": "GLUL rs10911021, VAV3-labeled rs6905288 and CFI-labeled rs2284665 now name the allele that raises their trait as the risk allele (their risk copies are the other count), and two IL23R rows stop saying that T protects and that IL-23 drugs help ankylosing spondylitis (E-167)",
+      "explained": 12
+    },
+    {
+      "id": "B19-A-B18-OWN-CALCULATED-VALUE-SHOWN",
+      "title": "A TPMT or UGT1A1 row with no economic model shows its own calculated expectation as a labeled line, in no total",
+      "explained": 11
+    },
+    {
+      "id": "B14-B-STRAND-ROWS-NOW-SCORED",
+      "title": "A curated row that was refused as written on the other strand, or as an insertion/deletion that could not be counted, is scored now (E-382, E-173c, the strand register, indels counted from their letters or dosage)",
+      "explained": 9
+    },
+    {
+      "id": "D-Y-UNDER-RESOLVED",
+      "title": "A Y call that stops above clades nothing could read is `under_resolved`, not `resolved` (D1c, a5aef381; E-252)",
+      "explained": 9
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E24",
+      "title": "A restated net or a stroke figure where no row key is in the path: x2.3478 to x2.3501 at components.value, results.interval",
+      "explained": 8
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E09",
+      "title": "A clopidogrel stroke row's own figure: x1.9027 to x1.9046 at decisions.lifetime_nmb",
+      "explained": 8
+    },
+    {
+      "id": "A-STROKE-RANGES-E12",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1870 to x1.1882 at tornado.swing",
+      "explained": 8
+    },
+    {
+      "id": "A-STROKE-RANGES-E13",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1871 to x1.1883 at tornado.nmb_at_low",
+      "explained": 8
+    },
+    {
+      "id": "B19-VS111-CODEINE-ROWS-RENAMED",
+      "title": "The CYP2D6 intermediate-metabolizer rows 'codeine / antidepressants' of v1.11 are the rows 'codeine / tramadol' of rc19: the decision was split and the benefit ids keyed by drug, so the old rows went",
+      "explained": 8
+    },
+    {
+      "id": "A-ADVANCED-DERIVED-F18836",
+      "title": "The secondary analyses computed from the person's headline value and uncertainty move with it (exact factor x1.8836)",
+      "explained": 7
+    },
+    {
+      "id": "A-ADVANCED-FROM-ZERO",
+      "title": "A spread that rounded to zero rounds to one",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E01",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x0.9792 to x0.9802 at clopidogrel.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E03",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x0.9947 to x0.9957 at clopidogrel_after_10y.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E05",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0005 to x1.0015 at clopidogrel_after_10y.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E09",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0193 to x1.0203 at clopidogrel_after_10y.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E10",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0278 to x1.0288 at clopidogrel_after_10y.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E11",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0333 to x1.0344 at clopidogrel_after_10y.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-CEAC-E12",
+      "title": "A clopidogrel row's probability of cost-effectiveness at one threshold: x1.0369 to x1.0380 at clopidogrel_after_10y.ceac",
+      "explained": 7
+    },
+    {
+      "id": "A-D038-F2025",
+      "title": "Money restated from 2025 dollars, x1.0215 (D-038, D-039)",
+      "explained": 7
+    },
+    {
+      "id": "A-E100-BRCA-MEN-COST-YEAR",
+      "title": "The BRCA men's rows name the price year of the 2019-dollar cost they now restate (E-100, A26, batch 3)",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E08",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1865 to x1.1877 at projected_terms.qaly_value",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E22",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.9831 to x1.9870 at results.value",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E03",
+      "title": "A clopidogrel row's sensitivity range or tail: x0.7183 to x0.7200 at tornado.swing",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E05",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1091 to x1.1106 at clopidogrel_after_10y.p05",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E10",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1783 to x1.1798 at tornado.nmb_at_high",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E14",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1903 to x1.1915 at clopidogrel_after_10y.p95",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E17",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.2626 to x1.2640 at clopidogrel_stroke.p95",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E18",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.3327 to x1.3375 at clopidogrel.p05",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E21",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.9154 to x1.9180 at tornado.nmb_at_low",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E24",
+      "title": "A clopidogrel row's sensitivity range or tail: x2.1516 to x2.1571 at tornado.nmb_at_high",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E27",
+      "title": "A clopidogrel row's sensitivity range or tail: x2.4123 to x2.4181 at clopidogrel_stroke.p05",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-RANGES-E30",
+      "title": "A clopidogrel row's sensitivity range or tail: x3.2984 to x3.3044 at tornado.nmb_at_low",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-TOTALS-E01",
+      "title": "A scenario built over the clopidogrel rows: x0.9391 to x0.9417 at scenario_at_stated_age.at_alt_wtp",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-TOTALS-E02",
+      "title": "A scenario built over the clopidogrel rows: x0.9981 to x0.9991 at scenario_at_stated_age.value_net_of_test",
+      "explained": 7
+    },
+    {
+      "id": "A-STROKE-TOTALS-E07",
+      "title": "A scenario built over the clopidogrel rows: x1.3327 to x1.3375 at uncertainty.p05",
+      "explained": 7
+    },
+    {
+      "id": "B-CURATED-IDENTITY-NOTE-E168",
+      "title": "26 more curated rows whose gene lies on another chromosome than their rsID carry an identity note, because the gate now reads the uncertain ClinVar table as well (E-168)",
+      "explained": 7
+    },
+    {
+      "id": "A-ADVANCED-DERIVED-F15000",
+      "title": "The secondary analyses computed from the person's headline value and uncertainty move with it (exact factor x1.5000)",
+      "explained": 6
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E01",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.0946 to x1.0960 at entries.projected_value, projected_terms.net",
+      "explained": 6
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E14",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.2147 to x1.2159 at components.value, results.interval",
+      "explained": 6
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E23",
+      "title": "A restated net or a stroke figure where no row key is in the path: x2.3339 to x2.3363 at components.value, results.interval",
+      "explained": 6
+    },
+    {
+      "id": "A-STROKE-NUMBERS-E08",
+      "title": "A clopidogrel stroke row's own figure: x1.8921 to x1.8940 at decisions.lifetime_nmb",
+      "explained": 6
+    },
+    {
+      "id": "B10-A-REGISTRY-TEXT-REPORT-VALIDATION-1-DETAIL",
+      "title": "The sentence at report_validation[1].detail prints the registry's counts, which follow them (68.9% to 70.1%, 74 to 77, 466 to 469, 34.8% to 35.2%, 23.8% to 23.7%)",
+      "explained": 6
+    },
+    {
+      "id": "B10-B-E425-IDENTITY-DBSNP-MERGED",
+      "title": "A curated row whose rsID dbSNP has merged into another carries a note saying so (E-425)",
+      "explained": 6
+    },
+    {
+      "id": "B14-A-E115B-SLOT-PASSES",
+      "title": "Where the LDL row is withheld, the coronary-disease outcome's one Mendelian-randomization slot passes to the next exposure (BMI), whose row appears",
+      "explained": 6
+    },
+    {
+      "id": "A-D038-F2022",
+      "title": "Money restated from 2022 dollars, x1.0842 (D-038, D-039)",
+      "explained": 5
+    },
+    {
+      "id": "A-D045-LYNCH-PRIMARY-NMB-F11889",
+      "title": "The Lynch rows' nets where the D-045 swap changes which row stands first (bounded) (exact factor x1.1889)",
+      "explained": 5
+    },
+    {
+      "id": "B-ACMG-CARRIER-FINDINGS",
+      "title": "A heterozygous pathogenic variant in a recessive gene newly on the ACMG list is a carrier finding (B7b)",
+      "explained": 5
+    },
+    {
+      "id": "A-D038-F2015",
+      "title": "Money restated from 2015 dollars, x1.3264 (D-038, D-039)",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E03",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1220 to x1.1231 at entries.projected_value, projected_terms.net",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E11",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.1870 to x1.1882 at results.value",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E21",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.8822 to x1.8840 at results.value",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E02",
+      "title": "A clopidogrel row's sensitivity range or tail: x0.6814 to x0.6821 at tornado.swing",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E07",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1177 to x1.1188 at tornado.nmb_at_high",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E09",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1536 to x1.1548 at tornado.swing",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E11",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1869 to x1.1881 at clopidogrel.p95",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E16",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.2160 to x1.2172 at tornado.swing",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E20",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.8179 to x1.8198 at tornado.nmb_at_low",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E23",
+      "title": "A clopidogrel row's sensitivity range or tail: x2.0423 to x2.0443 at tornado.nmb_at_high",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E26",
+      "title": "A clopidogrel row's sensitivity range or tail: x2.3478 to x2.3501 at clopidogrel_stroke_after_10y.p05",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-RANGES-E29",
+      "title": "A clopidogrel row's sensitivity range or tail: x3.1318 to x3.1349 at tornado.nmb_at_low",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-TOTALS-E05",
+      "title": "A scenario built over the clopidogrel rows: x1.1869 to x1.1881 at uncertainty.p95",
+      "explained": 4
+    },
+    {
+      "id": "A-STROKE-TOTALS-E06",
+      "title": "A scenario built over the clopidogrel rows: x1.1870 to x1.1882 at scenario_at_stated_age.value",
+      "explained": 4
+    },
+    {
+      "id": "B-ACMG-CDH1-EPCAM-WATCHLIST",
+      "title": "An uncertain variant in CDH1 or EPCAM is a watchlist item, no longer an uncertain variant in an ACMG gene (B7b)",
+      "explained": 4
+    },
+    {
+      "id": "A-D038-F2024",
+      "title": "Money restated from 2024 dollars, x1.0510 (D-038, D-039)",
+      "explained": 3
+    },
+    {
+      "id": "A-D045-LYNCH-PRIMARY-NMB-F11475",
+      "title": "The Lynch rows' nets where the D-045 swap changes which row stands first (bounded) (exact factor x1.1475)",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E20",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.8714 to x1.8733 at results.value",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E01",
+      "title": "A clopidogrel row's sensitivity range or tail: x0.6776 to x0.6783 at tornado.swing",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E06",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1113 to x1.1124 at tornado.nmb_at_high",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E08",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.1469 to x1.1480 at tornado.swing",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E15",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.2147 to x1.2159 at clopidogrel_stroke_after_10y.p95",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E19",
+      "title": "A clopidogrel row's sensitivity range or tail: x1.8073 to x1.8091 at tornado.nmb_at_low",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E22",
+      "title": "A clopidogrel row's sensitivity range or tail: x2.0303 to x2.0323 at tornado.nmb_at_high",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E25",
+      "title": "A clopidogrel row's sensitivity range or tail: x2.3339 to x2.3363 at clopidogrel_stroke_after_10y.p05",
+      "explained": 3
+    },
+    {
+      "id": "A-STROKE-RANGES-E28",
+      "title": "A clopidogrel row's sensitivity range or tail: x3.1148 to x3.1180 at tornado.nmb_at_low",
+      "explained": 3
+    },
+    {
+      "id": "B10-A-REGISTRY-TEXT-REPORT-VALIDATION-0-DETAIL",
+      "title": "The sentence at report_validation[0].detail prints the registry's counts, which follow them (68.9% to 70.1%, 74 to 77, 466 to 469, 34.8% to 35.2%, 23.8% to 23.7%)",
+      "explained": 3
+    },
+    {
+      "id": "A-ARAGAM-LABEL",
+      "title": "The note on the CAD band share names the source's cohort correctly (`36fddd02`)",
+      "explained": 2
+    },
+    {
+      "id": "A-D045-LYNCH-PRIMARY-NMB-F12318",
+      "title": "The Lynch rows' nets where the D-045 swap changes which row stands first (bounded) (exact factor x1.2318)",
+      "explained": 2
+    },
+    {
+      "id": "A-HLA-ROWS",
+      "title": "A carrier of HLA-B*58:01 (allopurinol) or HLA-B*57:01 (abacavir) is valued inside the published stratum, and only there (`6bf75ebf`, `035829eb`, `71c4924b`)",
+      "explained": 2
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E15",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.2198 to x1.2210 at entries.projected_value, projected_terms.net",
+      "explained": 2
+    },
+    {
+      "id": "B10-D-Y-UNDER-RESOLVED-2",
+      "title": "A Y call that stops above children the file did not test is `under_resolved`, not `resolved` (a later case of E-252)",
+      "explained": 2
+    },
+    {
+      "id": "B14-A-HV-EXCLUDED-SHOWN-VALUES",
+      "title": "An excluded finding carries the values it still has under their provenance labels (the trial's printed result, the transferred value for a NUDT15 carrier)",
+      "explained": 2
+    },
+    {
+      "id": "B19-D-E336-CYP2C19-STAR17-MASKED",
+      "title": "A CYP2C19 *2/*17 heterozygote reads Intermediate (activity 1.0), no longer Normal (1.5): a no-function *2 copy masks the *17 increase (CPIC's table)",
+      "explained": 2
+    },
+    {
+      "id": "A-DPYD-HAPB3",
+      "title": "A DPYD genotype that rests on HapB3 alone carries no value (`b1f9afb6`); HapB3 is typed (`406c5d85`); a DPYD decision for breast cancer treatment is added (`1ef42f86`)",
+      "explained": 1
+    },
+    {
+      "id": "A-PEN-BRCA2",
+      "title": "BRCA2's own finding carries the penetrance table's chosen estimate, 0.76, not the anchor's 0.55 (A22, batch 2)",
+      "explained": 1
+    },
+    {
+      "id": "A-PEN-MSH2",
+      "title": "MSH2's own finding carries the penetrance table's chosen estimate, 0.48, not the anchor's 0.45 (A22, batch 2)",
+      "explained": 1
+    },
+    {
+      "id": "A-PEN-PMS2-F6000",
+      "title": "PMS2's own finding carries the penetrance table's chosen estimate, 0.12 in women and 0.13 in men, not the anchor's 0.20 (A22, batch 2) (exact factor x0.6000)",
+      "explained": 1
+    },
+    {
+      "id": "A-PEN-UNTABLED",
+      "title": "The three familial hypercholesterolemia genes have no tabled penetrance, so the labeled default applies: 0.60 x the anchor (A22, batch 2)",
+      "explained": 1
+    },
+    {
+      "id": "A-STROKE-AGGREGATES-E16",
+      "title": "A restated net or a stroke figure where no row key is in the path: x1.2478 to x1.2491 at projected_terms.qaly_value",
+      "explained": 1
+    },
+    {
+      "id": "A-STROKE-TOTALS-E08",
+      "title": "A scenario built over the clopidogrel rows: x1.9990 to x2.0010 at coverage.n_material_unsourced_inputs",
+      "explained": 1
+    },
+    {
+      "id": "B19-VS111-T2D-PRS-ROW-STOPS",
+      "title": "A genome's top-decile type 2 diabetes decision stops firing, so its result row is gone (E-103, A25; the same cause as A-E103-T2D-DECISION-STOPS, for the qualified-economics row)",
+      "explained": 1
+    }
+  ]
+}

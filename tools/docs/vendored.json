@@ -1,0 +1,29 @@
+{
+  "_what_this_is": "The two npm packages the documentation site ships inside itself so that it loads nothing from the web (tools/docs/fetch_vendor.py downloads and checks them; tools/docs/build_site.py checks the files it copies).",
+  "katex": {
+    "version": "0.16.11",
+    "license": "MIT",
+    "tarball": "https://registry.npmjs.org/katex/-/katex-0.16.11.tgz",
+    "tarball_integrity": "sha512-RQrI8rlHY92OLf3rho/Ts8i/XvjgguEjOkO1BEXcU3N8BqPpSzBNwV/G0Ukr+P/l3ivvJUE/Fa/CwbS6HesGNQ==",
+    "tarball_sha256": "8c5494c5f7d8e8bf73ff3fe64d4bd09a340e4878b7eec9bbd9ef8d8f3e24193f",
+    "uses": "typesets the formulas of the models pages (MIT)",
+    "files": {
+      "dist/katex.min.js": "e6bfe5deebd4c7ccd272055bab63bd3ab2c73b907b6e6a22d352740a81381fd4",
+      "dist/katex.min.css": "717bc9ae7853b61f0f76455dddf0ecd4f527a783f42de2ac24684899c1c46258",
+      "dist/contrib/auto-render.min.js": "7b57d427ac6270677daf8d8380ded2cc73336f9149a167b8e1fe0d6ef66604ae",
+      "LICENSE": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    }
+  },
+  "iframe-worker": {
+    "version": "1.0.4",
+    "license": "MIT",
+    "tarball": "https://registry.npmjs.org/iframe-worker/-/iframe-worker-1.0.4.tgz",
+    "tarball_integrity": "sha512-roeaaI+Lg1LJNfgpCjoRe/+WzEjy9+Z08LoEvu85MCPbBjwm+qXz8Ag5U05lHa6V1CysZyGzE0SOkAtSUA5q7Q==",
+    "tarball_sha256": "e8c5d12d87829c503afba01d67772ea9f4aba5b7ae57a0c98e1917711030efbb",
+    "uses": "lets the search of a site opened from the disk run in the page: the script Material's offline plugin would load from unpkg.com",
+    "files": {
+      "shim/index.js": "e8e412dbcfea9b7e31b5ffa288d7b6035915e714c542f4176a0cdbe262fc9609",
+      "LICENSE": "dd69737a4768aab9f934a5aed9efab9561ac4062d4fdbe490d44369a2cf48b6b"
+    }
+  }
+}

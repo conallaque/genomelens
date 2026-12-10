@@ -1,0 +1,37 @@
+[
+  {
+    "label": "SYNTHETIC-A",
+    "gene": "COL4A5",
+    "sex": "male",
+    "age": 8,
+    "zygosity": "hemizygous",
+    "classification": "Pathogenic",
+    "hgvs": "synthetic variant, not a real call",
+    "clinical_note": "synthetic example: no kidney disease reported",
+    "proteinuria_status": "not_provided",
+    "source": "synthetic example, not a real patient"
+  },
+  {
+    "label": "SYNTHETIC-B",
+    "gene": "COL4A5",
+    "sex": "male",
+    "age": 5,
+    "zygosity": "hemizygous",
+    "classification": "Likely pathogenic",
+    "hgvs": "synthetic variant, not a real call",
+    "proteinuria_status": "microalbuminuria",
+    "clinical_data": {"hematuria": "synthetic: present"},
+    "source": "synthetic example, not a real patient"
+  },
+  {
+    "label": "SYNTHETIC-C",
+    "gene": "COL4A5",
+    "sex": "male",
+    "age": 9,
+    "zygosity": "hemizygous",
+    "classification": "Pathogenic",
+    "hgvs": "synthetic variant, not a real call",
+    "proteinuria_status": "proteinuria",
+    "source": "synthetic example, not a real patient"
+  }
+]

@@ -1,0 +1,180 @@
+{
+ "_what_this_is": "Sign-off on the formulas of each graded pediatric economic model, recorded by the person who reviewed the code. These are GenomeLens's own health-economic models, built from published inputs; this file is where a reviewer states that the formulas were read and what was found. It is verification of the code, not external validation against observed outcomes, and the label says so. Hand-edited; no tool writes it.",
+ "_how_to_fill_in": "For a model, set reviewed_by (a name), reviewed_on (YYYY-MM-DD), checks_passed (true, false, or a sentence saying which checks) and notes (anything found, including a formula you changed). Leave all four null until the review is done. The appendix prints the sign-off beside the model's formulas (econ/qualification/grade_labels.py).",
+ "models": {
+  "aadc": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "alagille": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "apc": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "chi": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "cpvt": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "ctx": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "dravet": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "gaucher": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "glut1": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "gorlin": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "hfe": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "hfi": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "hht": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "long_qt": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "marfan": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "neonatal_diabetes": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "nf1": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "nf2": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "otc": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "pcd": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "pde": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "retinoblastoma": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "rpe65": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "stickler": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "tp53": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "tsc": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "vhl": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "wilson": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  },
+  "xlh": {
+   "reviewed_by": null,
+   "reviewed_on": null,
+   "checks_passed": null,
+   "notes": null
+  }
+ }
+}

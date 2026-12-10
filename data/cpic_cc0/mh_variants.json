@@ -1,0 +1,507 @@
+{
+ "provenance": {
+  "source": "CPIC allele functionality, https://api.cpicpgx.org/v1/allele (RYR1, CACNA1S)",
+  "selection": "clinicalfunctionalstatus contains 'Malignant Hyperthermia'",
+  "basis_note": "CPIC's classification draws on ClinGen MHS Variant Curation Expert Panel curation (ACMG codes in each allele's findings); it is not the EMHG diagnostic list named in the 2019 guideline text.",
+  "licence": "CC0 1.0 Universal (CPIC curated content; CPIC database and API bound by the same terms)",
+  "licence_url": "https://www.clinpgx.org/page/dataUsagePolicy",
+  "attribution": "Clinical Pharmacogenetics Implementation Consortium (CPIC) database, https://api.cpicpgx.org/v1/, accessed 2026-12-01. CPIC content is updated over time; confirm current guidance at https://www.clinpgx.org.",
+  "date_accessed": "2026-12-01",
+  "raw_sha256": {
+   "allele_genesymbol_in__RYR1_CACNA1S_.json": "9d0223c2943dc18c0cdcc9e62dd24aa8c6d1540463a766e1f8c40f80774d371d"
+  },
+  "n_alleles": 98
+ },
+ "alleles": [
+  {
+   "gene": "CACNA1S",
+   "allele": "c.3257G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "CACNA1S",
+   "allele": "c.520C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1021G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1021G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1024G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.103T>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.11315G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.11708G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.11958C>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.11969G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1201C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1202G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1202G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.12149C>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.12700G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.12700G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.130C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1390C>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14209C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14210G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14477C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14497C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14512C>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14539G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14545G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14627A>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14803G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.14918C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1565A>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1565A>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1589G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1597C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1615T>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1615T>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1630G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1654C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1840C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.1841G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.3166G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.38T>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.455C>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.463C>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.487C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.488G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.5183C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.529C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.533A>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6349G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6387C>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6487C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6488G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6488G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6488G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6502G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6599C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6617C>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6617C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6628G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6757C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.6838G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7007G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7035C>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7042_7044delGAG",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7043A>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7048G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7060G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7063C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7076G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7084G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7090T>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7123G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7123G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7124G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7282G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7291G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7291G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7292A>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7300G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7304G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7304G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7310C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7354C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7358T>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7360C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7361G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7372C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7373G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7373G>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.742G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.742G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7522C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7523G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.7879G>C",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.8026C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.8189A>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.9310G>A",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.97A>G",
+   "clinical_function": "Malignant Hyperthermia associated"
+  },
+  {
+   "gene": "RYR1",
+   "allele": "c.982C>T",
+   "clinical_function": "Malignant Hyperthermia associated"
+  }
+ ]
+}

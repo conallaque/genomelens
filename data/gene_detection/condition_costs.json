@@ -1,0 +1,15 @@
+{
+ "_about": "RC7 D-A-208: the annual US cost of the treated condition, per gene-detection condition. The restated value is computed by econ.parameters.currency.inflate_usd (CPI-U medical care) and pinned here, so risk/ reads data only; tests/unit/test_pah_conditions_carry_a_cost.py recomputes it and fails when the index or the price year moves.",
+ "pah": {
+  "source": "Watzker, Pharmacoeconomics, 2025, PMID 39395085",
+  "pmids": [
+   "39395085"
+  ],
+  "pppm_payer": 14742,
+  "pppm_oop": 341,
+  "source_price_year": 2020,
+  "cohort": "commercially insured US adults with treated PAH",
+  "annual": 206700.0,
+  "price_year": 2026
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_wfs1",
+ "record": {
+  "gene": "WFS1",
+  "disease": "Wolfram syndrome (WFS1-related, autosomal recessive; DIDMOAD)"
+ },
+ "name": "Wolfram syndrome (diabetes with optic nerve damage and bladder problems), WFS1",
+ "short": "WFS1 Wolfram syndrome",
+ "description": {
+  "text": "Wolfram syndrome is a rare recessive condition defined by diabetes that needs insulin together with damage to the optic nerve (optic atrophy). Hearing loss and bladder problems are also part of it. The usual order is diabetes first, then optic nerve damage, then bladder problems.",
+  "claims": [
+   "g7-wfs1-09",
+   "g7-wfs1-11",
+   "g7-wfs1-08",
+   "g7-wfs1-13"
+  ]
+ },
+ "frequency": {
+  "text": "In a 1995 nationwide study in the United Kingdom, Wolfram syndrome affected about one person in 770,000, and about one person in 354 carried one copy.",
+  "population": "United Kingdom, nationwide study of 45 patients, 1995 estimate",
+  "claims": [
+   "g7-wfs1-13"
+  ]
+ },
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained"
+  ],
+  "why": {
+   "text": "Loss-of-function variants on both copies of WFS1 predicted Wolfram syndrome in a study of published variants, which is the class for which the evidence is clearest. WFS1 also causes separate dominant conditions, in which one changed copy is enough. The evidence reviewed does not settle which variants that change or remove a few building blocks belong to the recessive condition, so this screen counts only variants that stop the protein early or change the way the rest of the gene is read.",
+   "claims": [
+    "g7-wfs1-09",
+    "g7-wfs1-01"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic WFS1 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic WFS1 variant were found, consistent with Wolfram syndrome.",
+   "text": "Two copies of one pathogenic WFS1 variant fit the recessive pattern of Wolfram syndrome. The syndrome usually shows first as diabetes, then optic nerve damage, with bladder problems later. In one national study, about 90% of people with Wolfram syndrome who were tested had abnormal bladder function, yet only about 30% had urinary symptoms. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "g7-wfs1-01",
+    "g7-wfs1-08",
+    "g7-wfs1-03"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic WFS1 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic WFS1 variants were found; they may lie on different copies of the gene.",
+   "text": "The WFS1 form of Wolfram syndrome needs a pathogenic variant on both copies of the gene. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "g7-wfs1-01",
+    "g7-wfs1-09",
+    "g7-wfs1-13"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic WFS1 variant",
+   "state": "risk",
+   "headline": "One copy of a pathogenic WFS1 variant was found (carrier state); a review describes non-urinary health problems in people with one copy who are relatives of Wolfram syndrome patients.",
+   "text": "One copy of a pathogenic WFS1 variant does not by itself establish Wolfram syndrome, which is recessive. A review describes abnormal blood sugar, hearing loss found only on testing, and mental-health or nervous-system disturbances in people with one copy who are relatives of patients. It gave no figures, and it did not mention urinary problems in carriers. Separate dominant conditions of this gene exist and are not reported here.",
+   "claims": [
+    "g7-wfs1-14",
+    "g7-wfs1-12",
+    "g7-wfs1-01"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see deletions or duplications of whole exons or of the whole gene, and no figure for how often such changes cause Wolfram syndrome was found, so a result with no variant found does not rule the condition out.",
+   "claims": [
+    "g7-wfs1-12"
+   ]
+  },
+  {
+   "text": "WFS1 also causes separate dominant conditions, with hearing loss or a Wolfram-like picture, in which one changed copy is enough. This screen reports only the recessive condition and cannot tell from a single variant which of these conditions it relates to.",
+   "claims": [
+    "g7-wfs1-01"
+   ]
+  },
+  {
+   "text": "In one study of published variants, loss-of-function variants on both copies predicted Wolfram syndrome with a sensitivity of 79%, so not every person with the syndrome has this genotype. Variants of other kinds are listed in the table but are not read as the condition here.",
+   "claims": [
+    "g7-wfs1-09"
+   ]
+  },
+  {
+   "text": "Whether bladder problems occur may depend on where in the protein a variant lies, but this comes from a single analysis with wide uncertainty and has not been confirmed, so this screen cannot say whether a given genotype will affect the bladder.",
+   "claims": [
+    "g7-wfs1-10"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "A bladder problem on its own is not a typical sign of Wolfram syndrome: the usual order is diabetes, then optic nerve damage, then bladder problems. In two reported cases the bladder problems came first, and diabetes or optic nerve damage followed.",
+  "claims": [
+   "g7-wfs1-08"
+  ]
+ },
+ "reviewer_notes": "FILTER. lof_only with frameshift_variant and stop_gained only: counts 56 of the 110 two-star P/LP records of the snapshot (release 2026-09-23; 31 stop_gained + 25 frameshift) and leaves out 54 (39 missense, 8 in-frame deletions, 1 in-frame insertion, 6 canonical splice: c.233-1G>C, c.316-2A>G, c.460+1G>A, c.631+1G>A, c.861+1G>A, c.861+2T>C). This is the brief's fallback clause, not a finding that the left-out classes fail to cause Wolfram syndrome: no row says any left-out record does not cause it. The rows establish only loss of function (g7-wfs1-09; the record's mechanism table has loss_of_function established, missense reported, splice not_established) and separate dominant WFS1 pairs exist (g7-wfs1-01). The why text says the evidence does not settle the other classes. SIZE OF THE UNDER-CALL: 36 of the 54 left-out records carry the exact ClinVar label 'Wolfram syndrome' or 'Wolfram syndrome 1' (24 missense, 8 in-frame deletions, 1 in-frame insertion, 3 splice); 18 do not. A person with such a variant is shown the generic 'pathogenic variant, not read as this condition' line, never a clean negative. To count splice (the six records above; 3 carry the recessive label) add splice_donor_variant and splice_acceptor_variant to consequence_in. A trait gate on the recessive label was tested and rejected: it counts 81 of 110, adds 36 missense, in-frame and splice records, and still drops 11 of the truncating ones, because ClinVar merges the recessive and the dominant labels on one record. TOP CLINICIAN CHECKS ON THE COUNTED SET (lof_only cannot exclude them; only an allowlist could): (a) 11 counted truncating records have no recessive label at all: c.406C>T, c.1174C>T, c.1289C>A, c.1941C>A, c.1999C>T, c.2002C>T, c.2033G>A, c.2059C>T, c.2099G>A, c.2552_2553dup, c.2649del (labels 'not provided' or 'WFS1-related disorder'; two name only dominant or hearing-loss conditions: c.1941C>A with 'Autosomal dominant nonsyndromic hearing loss 6', c.2033G>A with 'Monogenic hearing loss'); 28 of the 45 labeled ones carry the recessive label merged with 'Wolfram-like syndrome', 'hearing loss 6' or 'Cataract 41'. (b) 44 of the 56 counted records lie in exon 8, the last exon, where a truncating variant may escape nonsense-mediated decay; no row addresses this. (c) Four counted frameshifts lie at the very end of the protein and their names show a LONGER protein, not a shorter one: c.2643_2644del p.Phe883LeufsTer56, c.2643_2646del p.Phe882SerfsTer69, c.2648_2651del p.Phe883SerfsTer68, c.2649del p.Phe884SerfsTer68 (the new stop lies 56 to 69 residues after codons 882 to 884; the protein is about 890 residues, quoted from memory, not from a row; the last residue any two-star record names is p.Pro885Leu). Three more counted records fall within the last 45 residues: c.2536_2539dup p.Cys847Ter, c.2552_2553dup p.Ala852TrpfsTer11, c.2600G>A p.Trp867Ter. CARRIER STATE = risk: PREREG section 6 and the brief switch on whether a heterozygous phenotype is cited; the record cites one (carrier_phenotype; g7-wfs1-14: glucose abnormalities, subclinical hearing loss, neuropsychiatric disturbances in heterozygous relatives of patients). It is one narrative review sentence, no figures, relatives of patients (ascertainment unknown), and not urinary; the headline says non-urinary so amber is not read as a bladder result, the text still says one copy does not establish the syndrome, and no test is suggested. If a clinician decides a figure-free review sentence is not a cited heterozygous phenotype, change the state to carrier (one word). 'Neuropsychiatric' is written 'mental-health or nervous-system disturbances'; 'subclinical hearing loss' as 'hearing loss found only on testing'. AFFECTED STATE = affected (ClinGen Definitive, exemplar convention); penetrance is unknown as a number (g7-wfs1-12). GENOTYPE AND URINARY SIGNAL: the topology association (cytoplasmic versus ER-lumenal, g7-wfs1-10, OR 22.013) is a single hypothesis-level ClinVar-derived analysis; the record also says the UK cohort found no association of genotype with bladder behavior (29277467), but that statement sits in the record's negative_evidence and expressivity_notes with no evidence row, so it is not in the text. The signal is therefore a blind spot, not a reading, and no odds ratio is printed. FIGURES: the 90% abnormal bladder function is Wragg's (g7-wfs1-03; WFS1 and CISD2 not separated in the abstract, so the text says people with Wolfram syndrome, not with WFS1 variants); 30% is that row's caveat (symptomatic share, 11 children). Not used: Barrett 58% renal-tract abnormalities (g7-wfs1-02), the La Valle 90% (g7-wfs1-07, secondary), post-void residual figures (g7-wfs1-04 to -06), and record fields with no row (diabetes insipidus 73%, deafness 62%, gut dysmotility 24%, median onset ages). The 79% in the blind spot is read as a sensitivity (share of cases with the genotype); the abstract-level row does not define it, so the sentence is worded 'not every person with the syndrome has this genotype'. CNV: cnv_dominant is unknown; g7-wfs1-12 is NOT_FOUND and the record's cnv_figure says to use the not-assessed wording until a reviewer checks. The mechanism table lists exon_deletion, whole_gene_deletion and cnv as not_established (not established), so under the coordinator's rule the builder will print the clean 'no variant' sentence for WFS1: the owner or coordinator has to decide whether to force the not-assessed wording; the blind spot carries the statement and says no figure was found. FREQUENCY: Barrett 1995 UK estimate (g7-wfs1-13), 45 patients, printed as a 1995 estimate. NOT_AN_EXPLANATION_FOR rests on case reports only (g7-wfs1-08). ClinGen Definitive dates from 2018-04-17 (re-curation not checked); abstract-level reading only for the cohorts; dominant WFS1 pairs (hearing loss, Wolfram-like) and CISD2 are separate and not read. STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

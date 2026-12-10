@@ -1,0 +1,189 @@
+{
+ "schema": "genomelens-validation/1",
+ "date": "2026-12-03",
+ "tool": "tools/benchmark/validate_tryptase_pooled_depth.py",
+ "what": "core.tryptase_reads on ten public 1000 Genomes NYGC 30x genomes. UNVALIDATED: no public sample with a known tryptase copy number was found. The raw pooled ratio of an unselected genome is 1.10 to 1.34 (median 1.234 on the first eight), not 1, so the estimate is read relative to that median; the baseline comes from the same genomes, a calibration and not a validation. All ten read four copies.",
+ "baseline_ratio": 1.234,
+ "samples": {
+  "HG00096": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 0.973,
+   "raw_ratio": 1.201,
+   "baseline": 1.234,
+   "copies_estimate": 3.89,
+   "pool_reads": 2797,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 0.97 of the usual for this region (raw 1.20; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00097": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 0.999,
+   "raw_ratio": 1.233,
+   "baseline": 1.234,
+   "copies_estimate": 4.0,
+   "pool_reads": 2685,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 1.00 of the usual for this region (raw 1.23; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00100": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 0.894,
+   "raw_ratio": 1.103,
+   "baseline": 1.234,
+   "copies_estimate": 3.57,
+   "pool_reads": 2328,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 0.89 of the usual for this region (raw 1.10; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00257": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 1.012,
+   "raw_ratio": 1.248,
+   "baseline": 1.234,
+   "copies_estimate": 4.05,
+   "pool_reads": 2944,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 1.01 of the usual for this region (raw 1.25; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "NA19430": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 1.086,
+   "raw_ratio": 1.34,
+   "baseline": 1.234,
+   "copies_estimate": 4.34,
+   "pool_reads": 2899,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 1.09 of the usual for this region (raw 1.34; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00125": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 1.007,
+   "raw_ratio": 1.243,
+   "baseline": 1.234,
+   "copies_estimate": 4.03,
+   "pool_reads": 2455,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 1.01 of the usual for this region (raw 1.24; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00099": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 1.001,
+   "raw_ratio": 1.235,
+   "baseline": 1.234,
+   "copies_estimate": 4.0,
+   "pool_reads": 3055,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 1.00 of the usual for this region (raw 1.23; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00101": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 1.007,
+   "raw_ratio": 1.243,
+   "baseline": 1.234,
+   "copies_estimate": 4.03,
+   "pool_reads": 2820,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 1.01 of the usual for this region (raw 1.24; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00103": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 0.94,
+   "raw_ratio": 1.16,
+   "baseline": 1.234,
+   "copies_estimate": 3.76,
+   "pool_reads": 2557,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 0.94 of the usual for this region (raw 1.16; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  },
+  "HG00105": {
+   "label": "Estimated",
+   "validated": false,
+   "validation_note": "no public sample with a known copy number was found (the registry asks for ddPCR), so this is not validated against any truth; the bands are the arithmetic of one quarter per copy",
+   "genes": [
+    "TPSAB1",
+    "TPSB2"
+   ],
+   "state": "four_copies_consistent",
+   "ratio": 0.914,
+   "raw_ratio": 1.127,
+   "baseline": 1.234,
+   "copies_estimate": 3.65,
+   "pool_reads": 2228,
+   "pool_span": 9744,
+   "control_windows": 24,
+   "statement": "Estimated: read depth over TPSAB1 and TPSB2 together is 0.91 of the usual for this region (raw 1.13; median 1.234 on 8 public genomes), consistent with four copies (the usual: two of each gene) of the two genes pooled. It cannot tell alpha from beta: five or more copies is consistent with an extra alpha-tryptase copy (hereditary alpha-tryptasemia) and not specific for it, and a TPSB2 deletion would hide one. This estimate is not validated against a known copy number; a ddPCR assay settles it."
+  }
+ }
+}

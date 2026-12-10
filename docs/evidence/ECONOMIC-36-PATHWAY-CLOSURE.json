@@ -1,0 +1,911 @@
+{
+  "audit": {
+    "total": 40,
+    "terminal": 40,
+    "unresolved": 0,
+    "by_terminal_class": {
+      "VALIDATED_CONDITIONAL": 10,
+      "VALIDATED_REFUSAL": 20,
+      "VALIDATED_SCENARIO": 7,
+      "VALIDATED_NOT_APPLICABLE": 2,
+      "VALIDATED_REPRODUCTIVE_COST_CONSEQUENCE": 1
+    },
+    "numeric_coverage": 0,
+    "by_model_family": {
+      "PGX_CHRONIC_TREATMENT": 10,
+      "PGX_ACUTE_TOXICITY": 10,
+      "CHRONIC_CARDIOVASCULAR": 6,
+      "LIFETIME_CANCER": 4,
+      "COST_CONSEQUENCE": 3,
+      "VALIDATED_REFUSAL": 3,
+      "NOT_APPLICABLE": 3,
+      "REPRODUCTIVE_COST_CONSEQUENCE": 1
+    },
+    "lifetime_engine_applicable": 10,
+    "delta_ly_estimable": 0,
+    "blocker_frequency": {
+      "TRANSPORTABILITY": 10,
+      "UNCERTAINTY": 10
+    },
+    "rows_with_defects": {},
+    "portfolio_invariants": {
+      "rows_missing_aggregation_identity": 0,
+      "numeric_rows_without_provenance": 0,
+      "nmb_without_components": 0,
+      "refusals_without_specific_reason": 0,
+      "blockers_without_next_action": 0,
+      "unmapped_model_families": 0
+    },
+    "architectural_blockers": [
+      "MARKOV RENDER BYPASS (severe): build_voi_html (report/pages/economics/voi.py) renders Markov incremental life-years from the raw voi_result dict, bypassing report/validate.py:897-909, which exists to block an unqualified life-year figure. Two consumption paths, one validated.",
+      "CONTRADICTORY DEDUP TIE-BREAKS (severe): econ/health_economics.py:3304 and :4326 are two dedup loops in one file; :4326 keeps the higher value, which :3210 names as 'precisely how a duplicate wins'.",
+      "FABRICATED QALY (severe): econ/value_of_information.py:334 uses float(f.get('qaly_gain') or 0.5). Being falsiness-based, it also converts a MEASURED 0.0 into 0.5 -- which is the reachable production case: econ/health_economics.py:3452-3469 deliberately sets qaly_gain = 0.0 for a finding with no declared anchor and sets no not_valued_reason, so voi.py:214 does not filter it. voi.py:344 then reads `is not None` and stamps qaly_explicit=True, and voi.py:1713-1717 promotes the fabricated figure to qaly_override, shadowing the registry anchor on the pooled path too -- so both aggregation paths are affected, not one. PALB2 is the one GENE_ANCHORS gene with no _COI_ROUTES needle, which is how the two classifiers (he:2708 ignores the gene, voi.py:723 consults it first) disagree and make the case reachable: $5,655.79, 41% of the finding's reported value. The 'qaly' entry in _REQUIRED_COI_FIELDS (voi.py:1215) is consequently a DEAD guard -- deleting it breaks zero tests. Not detectable downstream: econ/finding_provenance.py:46 resolve_tier takes no QALY argument at all. Evidence: docs/evidence/BLOCKERS-1-2-6-TRACE.md",
+      "PERSONAL SHEET POOLS ON A GENE REGEX (severe): econ/health_economics.py:4358,4373-4379 sums total_avoided / total_qaly_value / total_net over items deduplicated by a gene symbol extracted from prose (econ/engine.py:406-439) with an f'unique:{i}' list-index fallback. _COI_ROUTES:2634-2636 routes BOTH 'ischemic-stroke' and 'hypertension polygenic' to one CAD anchor, and this path pools neither -- so two polygenic panels book two averted events on one cardiovascular system. Renders as economic_analysis.html and PersonalView.total_health_economic_value.",
+      "VOI TOTAL IS A FLAT PER-FINDING SUM (severe): econ/value_of_information.py:1481 computes total_expost = sum(r['nmb'] for r in nmb_rows) - test_cost with one row per finding LABEL and no decision key, reached from the analyze_value_of_information call (now in pipeline/stages/synthesis.py) and rendered by build_voi_html (report/pages/economics/voi.py). Two genes on one anchor (BRCA1+PALB2, two of MLH1/MSH2/MSH6/PMS2, two of LDLR/APOB/PCSK9) are both priced and both summed: MLH1+MSH2 book $24,179 of averted colorectal cost against a $120,000 cost-of-illness figure for one colon, claiming 0.475 of a single case averted. The same function pools correctly at voi.py:1795-1796 via engine.pool_findings, and engine.py:350-352 publishes double_count_avoided -- the module computes the magnitude of the discrepancy its headline declines to apply. voi.py never imports econ/double_counting.py (zero hits), so the construct prohibition is unenforced rather than violated. Evidence: docs/evidence/BLOCKERS-1-2-6-TRACE.md",
+      "CROSS-MODAL DEDUP UNREACHABLE (severe): econ/cross_modal.py:101 deduplicate_benefits keys correctly on (benefit_id, arm, beneficiary) and has no production caller, so one decision reached by two producers books twice. econ/health_economics.py:3218-3231 states this in its own comment.",
+      "UNQUALIFIED SHEET SHIPS IN THE QUALIFIED MODE (severe): pipeline.py writes economic_analysis.html and economics.html carrying the unqualified personal headline regardless of execution mode. HALF of this blocker is closed and half is not, and the distinction matters: every artifact writer now passes through core/artifact_emission.py, which authorizes the DESTINATION, so there is no longer an ungated write. It does not inspect CONTENT, so it does not suppress an unqualified figure in the mode built to suppress unqualified figures. Claiming the privacy boundary closed this would be the over-claim it was written to prevent.",
+      "PERSONAL SHEET POOLS ON A GENE REGEX, SECOND FAILURE MODE (severe): econ/health_economics.py:4345-4369 wraps both the function-local engine import AND the vocabulary comprehension in one try whose handler is `except Exception`, setting _pooling_applied = False. Any failure there -- including a NameError on one of the eight economics dicts at he:4352-4355 -- silently disables pooling and the report prints the HIGHER, un-pooled total. he:2848-2849 has the identical shape. A failure that makes a number larger must not be reachable through a handler that logs nothing."
+    ],
+    "release_ready": false,
+    "blockers_to_release": [
+      "MARKOV RENDER BYPASS (severe): build_voi_html (report/pages/economics/voi.py) renders Markov incremental life-years from the raw voi_result dict, bypassing report/validate.py:897-909, which exists to block an unqualified life-year figure. Two consumption paths, one validated.",
+      "CONTRADICTORY DEDUP TIE-BREAKS (severe): econ/health_economics.py:3304 and :4326 are two dedup loops in one file; :4326 keeps the higher value, which :3210 names as 'precisely how a duplicate wins'.",
+      "FABRICATED QALY (severe): econ/value_of_information.py:334 uses float(f.get('qaly_gain') or 0.5). Being falsiness-based, it also converts a MEASURED 0.0 into 0.5 -- which is the reachable production case: econ/health_economics.py:3452-3469 deliberately sets qaly_gain = 0.0 for a finding with no declared anchor and sets no not_valued_reason, so voi.py:214 does not filter it. voi.py:344 then reads `is not None` and stamps qaly_explicit=True, and voi.py:1713-1717 promotes the fabricated figure to qaly_override, shadowing the registry anchor on the pooled path too -- so both aggregation paths are affected, not one. PALB2 is the one GENE_ANCHORS gene with no _COI_ROUTES needle, which is how the two classifiers (he:2708 ignores the gene, voi.py:723 consults it first) disagree and make the case reachable: $5,655.79, 41% of the finding's reported value. The 'qaly' entry in _REQUIRED_COI_FIELDS (voi.py:1215) is consequently a DEAD guard -- deleting it breaks zero tests. Not detectable downstream: econ/finding_provenance.py:46 resolve_tier takes no QALY argument at all. Evidence: docs/evidence/BLOCKERS-1-2-6-TRACE.md",
+      "PERSONAL SHEET POOLS ON A GENE REGEX (severe): econ/health_economics.py:4358,4373-4379 sums total_avoided / total_qaly_value / total_net over items deduplicated by a gene symbol extracted from prose (econ/engine.py:406-439) with an f'unique:{i}' list-index fallback. _COI_ROUTES:2634-2636 routes BOTH 'ischemic-stroke' and 'hypertension polygenic' to one CAD anchor, and this path pools neither -- so two polygenic panels book two averted events on one cardiovascular system. Renders as economic_analysis.html and PersonalView.total_health_economic_value.",
+      "VOI TOTAL IS A FLAT PER-FINDING SUM (severe): econ/value_of_information.py:1481 computes total_expost = sum(r['nmb'] for r in nmb_rows) - test_cost with one row per finding LABEL and no decision key, reached from the analyze_value_of_information call (now in pipeline/stages/synthesis.py) and rendered by build_voi_html (report/pages/economics/voi.py). Two genes on one anchor (BRCA1+PALB2, two of MLH1/MSH2/MSH6/PMS2, two of LDLR/APOB/PCSK9) are both priced and both summed: MLH1+MSH2 book $24,179 of averted colorectal cost against a $120,000 cost-of-illness figure for one colon, claiming 0.475 of a single case averted. The same function pools correctly at voi.py:1795-1796 via engine.pool_findings, and engine.py:350-352 publishes double_count_avoided -- the module computes the magnitude of the discrepancy its headline declines to apply. voi.py never imports econ/double_counting.py (zero hits), so the construct prohibition is unenforced rather than violated. Evidence: docs/evidence/BLOCKERS-1-2-6-TRACE.md",
+      "CROSS-MODAL DEDUP UNREACHABLE (severe): econ/cross_modal.py:101 deduplicate_benefits keys correctly on (benefit_id, arm, beneficiary) and has no production caller, so one decision reached by two producers books twice. econ/health_economics.py:3218-3231 states this in its own comment.",
+      "UNQUALIFIED SHEET SHIPS IN THE QUALIFIED MODE (severe): pipeline.py writes economic_analysis.html and economics.html carrying the unqualified personal headline regardless of execution mode. HALF of this blocker is closed and half is not, and the distinction matters: every artifact writer now passes through core/artifact_emission.py, which authorizes the DESTINATION, so there is no longer an ungated write. It does not inspect CONTENT, so it does not suppress an unqualified figure in the mode built to suppress unqualified figures. Claiming the privacy boundary closed this would be the over-claim it was written to prevent.",
+      "PERSONAL SHEET POOLS ON A GENE REGEX, SECOND FAILURE MODE (severe): econ/health_economics.py:4345-4369 wraps both the function-local engine import AND the vocabulary comprehension in one try whose handler is `except Exception`, setting _pooling_applied = False. Any failure there -- including a NameError on one of the eight economics dicts at he:4352-4355 -- silently disables pooling and the report prints the HIGHER, un-pooled total. he:2848-2849 has the identical shape. A failure that makes a number larger must not be reachable through a handler that logs nothing."
+    ]
+  },
+  "rows": [
+    {
+      "finding_id": "F01",
+      "finding": "CYP2C19 / clopidogrel antiplatelet selection",
+      "gene": "CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:cyp2c19:clopidogrel",
+      "economic_pathway_id": "benefit:pgx:clopidogrel",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": true,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F02",
+      "finding": "CYP2C19 / clopidogrel antiplatelet selection",
+      "gene": "CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:cyp2c19:clopidogrel",
+      "economic_pathway_id": "benefit:pgx:clopidogrel",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": true,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F03",
+      "finding": "HLA-B*57:01 / abacavir hypersensitivity",
+      "gene": "HLA-B*57:01",
+      "clinical_pathway_id": "pathway:pgx:hlab5701:abacavir",
+      "economic_pathway_id": "benefit:pgx:abacavir",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": true,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F04",
+      "finding": "HLA-B*57:01 / abacavir hypersensitivity",
+      "gene": "HLA-B*57:01",
+      "clinical_pathway_id": "pathway:pgx:hlab5701:abacavir",
+      "economic_pathway_id": "benefit:pgx:abacavir",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": true,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F05",
+      "finding": "CYP2C9 + VKORC1 / warfarin dosing",
+      "gene": "CYP2C9,VKORC1",
+      "clinical_pathway_id": "pathway:pgx:warfarin_dosing",
+      "economic_pathway_id": "benefit:pgx:warfarin_dosing",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "Composite is significant but carried by an INR surrogate; both real events are individually non-significant. No post-trial US evaluation exists, and a systematic review of 47 evaluations calls this pathway inconclusive.",
+      "notes": []
+    },
+    {
+      "finding_id": "F06",
+      "finding": "CYP2C9 + VKORC1 / warfarin dosing",
+      "gene": "CYP2C9,VKORC1",
+      "clinical_pathway_id": "pathway:pgx:warfarin_dosing",
+      "economic_pathway_id": "benefit:pgx:warfarin_dosing",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "Composite is significant but carried by an INR surrogate; both real events are individually non-significant. No post-trial US evaluation exists, and a systematic review of 47 evaluations calls this pathway inconclusive.",
+      "notes": []
+    },
+    {
+      "finding_id": "F07",
+      "finding": "TPMT + NUDT15 / thiopurine dosing",
+      "gene": "TPMT,NUDT15",
+      "clinical_pathway_id": "pathway:pgx:thiopurine_dosing",
+      "economic_pathway_id": "benefit:pgx:thiopurines_azathioprine_6_mercaptopurine",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F08",
+      "finding": "TPMT + NUDT15 / thiopurine dosing",
+      "gene": "TPMT,NUDT15",
+      "clinical_pathway_id": "pathway:pgx:thiopurine_dosing",
+      "economic_pathway_id": "benefit:pgx:thiopurines_azathioprine_6_mercaptopurine",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F09",
+      "finding": "CYP2D6 + CYP2C19 / tricyclic dosing",
+      "gene": "CYP2D6,CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:tricyclic_dosing",
+      "economic_pathway_id": "benefit:pgx:tricyclic_dosing",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F10",
+      "finding": "CYP2D6 + CYP2C19 / tricyclic dosing",
+      "gene": "CYP2D6,CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:tricyclic_dosing",
+      "economic_pathway_id": "benefit:pgx:tricyclic_dosing",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F11",
+      "finding": "SLCO1B1 / simvastatin myopathy",
+      "gene": "SLCO1B1",
+      "clinical_pathway_id": "pathway:pgx:slco1b1:simvastatin",
+      "economic_pathway_id": "benefit:pgx:simvastatin_myopathy_avoidance",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": true,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "Refused because the intervention effect was sought and not found. The figure usually substituted is a GENOTYPE risk at a dose since restricted. The only US evaluation assumed 100% simvastatin where it is 11% of statin use, and still cost $96 more per patient.",
+      "notes": []
+    },
+    {
+      "finding_id": "F12",
+      "finding": "SLCO1B1 / simvastatin myopathy",
+      "gene": "SLCO1B1",
+      "clinical_pathway_id": "pathway:pgx:slco1b1:simvastatin",
+      "economic_pathway_id": "benefit:pgx:simvastatin_myopathy_avoidance",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": true,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "Refused because the intervention effect was sought and not found. The figure usually substituted is a GENOTYPE risk at a dose since restricted. The only US evaluation assumed 100% simvastatin where it is 11% of statin use, and still cost $96 more per patient.",
+      "notes": []
+    },
+    {
+      "finding_id": "F13",
+      "finding": "CYP3A5 / tacrolimus dosing",
+      "gene": "CYP3A5",
+      "clinical_pathway_id": "pathway:pgx:cyp3a5:tacrolimus",
+      "economic_pathway_id": "benefit:pgx:tacrolimus_dosing",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "Refused on established absence of effect. The surrogate is also unlinked: a pooled analysis of three RCTs (n=1304) found trough concentration uncorrelated with rejection at every timepoint.",
+      "notes": []
+    },
+    {
+      "finding_id": "F14",
+      "finding": "CYP3A5 / tacrolimus dosing",
+      "gene": "CYP3A5",
+      "clinical_pathway_id": "pathway:pgx:cyp3a5:tacrolimus",
+      "economic_pathway_id": "benefit:pgx:tacrolimus_dosing",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "Refused on established absence of effect. The surrogate is also unlinked: a pooled analysis of three RCTs (n=1304) found trough concentration uncorrelated with rejection at every timepoint.",
+      "notes": []
+    },
+    {
+      "finding_id": "F15",
+      "finding": "UGT1A1 / irinotecan dosing",
+      "gene": "UGT1A1",
+      "clinical_pathway_id": "pathway:pgx:ugt1a1:irinotecan",
+      "economic_pathway_id": "benefit:pgx:irinotecan_dosing",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "CPIC level A with NO CPIC guideline, so the guided arm comes from a national working group and the drug label. No economic components retrieved.",
+      "notes": []
+    },
+    {
+      "finding_id": "F16",
+      "finding": "UGT1A1 / irinotecan dosing",
+      "gene": "UGT1A1",
+      "clinical_pathway_id": "pathway:pgx:ugt1a1:irinotecan",
+      "economic_pathway_id": "benefit:pgx:irinotecan_dosing",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "CPIC level A with NO CPIC guideline, so the guided arm comes from a national working group and the drug label. No economic components retrieved.",
+      "notes": []
+    },
+    {
+      "finding_id": "F17",
+      "finding": "LDLR / APOB / PCSK9 familial hypercholesterolemia",
+      "gene": "LDLR,APOB,PCSK9",
+      "clinical_pathway_id": "pathway:monogenic:familial_hypercholesterolemia",
+      "economic_pathway_id": "benefit:monogenic:fh_lipid_management",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "CHRONIC_CARDIOVASCULAR",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "STRUCTURALLY ZERO INCREMENT, not a missing model. A concentration at or above the threshold begins high-intensity therapy WITHOUT calculating risk, so the variant crosses no threshold the phenotype has not already crossed. Cascade screening of relatives is a real benefit accruing to a different population.",
+      "notes": []
+    },
+    {
+      "finding_id": "F18",
+      "finding": "LDLR / APOB / PCSK9 familial hypercholesterolemia",
+      "gene": "LDLR,APOB,PCSK9",
+      "clinical_pathway_id": "pathway:monogenic:familial_hypercholesterolemia",
+      "economic_pathway_id": "benefit:monogenic:fh_lipid_management",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "CHRONIC_CARDIOVASCULAR",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "STRUCTURALLY ZERO INCREMENT, not a missing model. A concentration at or above the threshold begins high-intensity therapy WITHOUT calculating risk, so the variant crosses no threshold the phenotype has not already crossed. Cascade screening of relatives is a real benefit accruing to a different population.",
+      "notes": []
+    },
+    {
+      "finding_id": "F19",
+      "finding": "LDLR / APOB / PCSK9 familial hypercholesterolemia",
+      "gene": "LDLR,APOB,PCSK9",
+      "clinical_pathway_id": "pathway:monogenic:familial_hypercholesterolemia",
+      "economic_pathway_id": "benefit:monogenic:fh_lipid_management",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "CHRONIC_CARDIOVASCULAR",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "STRUCTURALLY ZERO INCREMENT, not a missing model. A concentration at or above the threshold begins high-intensity therapy WITHOUT calculating risk, so the variant crosses no threshold the phenotype has not already crossed. Cascade screening of relatives is a real benefit accruing to a different population.",
+      "notes": []
+    },
+    {
+      "finding_id": "F20",
+      "finding": "LDLR / APOB / PCSK9 familial hypercholesterolemia",
+      "gene": "LDLR,APOB,PCSK9",
+      "clinical_pathway_id": "pathway:monogenic:familial_hypercholesterolemia",
+      "economic_pathway_id": "benefit:monogenic:fh_lipid_management",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "CHRONIC_CARDIOVASCULAR",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "STRUCTURALLY ZERO INCREMENT, not a missing model. A concentration at or above the threshold begins high-intensity therapy WITHOUT calculating risk, so the variant crosses no threshold the phenotype has not already crossed. Cascade screening of relatives is a real benefit accruing to a different population.",
+      "notes": []
+    },
+    {
+      "finding_id": "F21",
+      "finding": "LDLR / APOB / PCSK9 familial hypercholesterolemia",
+      "gene": "LDLR,APOB,PCSK9",
+      "clinical_pathway_id": "pathway:monogenic:familial_hypercholesterolemia",
+      "economic_pathway_id": "benefit:monogenic:fh_lipid_management",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "CHRONIC_CARDIOVASCULAR",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "STRUCTURALLY ZERO INCREMENT, not a missing model. A concentration at or above the threshold begins high-intensity therapy WITHOUT calculating risk, so the variant crosses no threshold the phenotype has not already crossed. Cascade screening of relatives is a real benefit accruing to a different population.",
+      "notes": []
+    },
+    {
+      "finding_id": "F22",
+      "finding": "LDLR / APOB / PCSK9 familial hypercholesterolemia",
+      "gene": "LDLR,APOB,PCSK9",
+      "clinical_pathway_id": "pathway:monogenic:familial_hypercholesterolemia",
+      "economic_pathway_id": "benefit:monogenic:fh_lipid_management",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "CHRONIC_CARDIOVASCULAR",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "STRUCTURALLY ZERO INCREMENT, not a missing model. A concentration at or above the threshold begins high-intensity therapy WITHOUT calculating risk, so the variant crosses no threshold the phenotype has not already crossed. Cascade screening of relatives is a real benefit accruing to a different population.",
+      "notes": []
+    },
+    {
+      "finding_id": "F23",
+      "finding": "BRCA1 / BRCA2 pathogenic variant",
+      "gene": "BRCA1,BRCA2",
+      "clinical_pathway_id": "pathway:monogenic:hereditary_breast_ovarian",
+      "economic_pathway_id": "benefit:monogenic:hboc_management",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "LIFETIME_CANCER",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F24",
+      "finding": "BRCA1 / BRCA2 pathogenic variant",
+      "gene": "BRCA1,BRCA2",
+      "clinical_pathway_id": "pathway:monogenic:hereditary_breast_ovarian",
+      "economic_pathway_id": "benefit:monogenic:hboc_management",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "LIFETIME_CANCER",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F25",
+      "finding": "BRCA1 / BRCA2 pathogenic variant",
+      "gene": "BRCA1,BRCA2",
+      "clinical_pathway_id": "pathway:monogenic:hereditary_breast_ovarian",
+      "economic_pathway_id": "benefit:monogenic:hboc_management",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "LIFETIME_CANCER",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F26",
+      "finding": "BRCA1 / BRCA2 pathogenic variant",
+      "gene": "BRCA1,BRCA2",
+      "clinical_pathway_id": "pathway:monogenic:hereditary_breast_ovarian",
+      "economic_pathway_id": "benefit:monogenic:hboc_management",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "LIFETIME_CANCER",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F27",
+      "finding": "CYP2C19 antiplatelet comparator scenarios",
+      "gene": "CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:cyp2c19:clopidogrel",
+      "economic_pathway_id": "benefit:pgx:clopidogrel",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "COST_CONSEQUENCE",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F28",
+      "finding": "CYP2C19 antiplatelet comparator scenarios",
+      "gene": "CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:cyp2c19:clopidogrel",
+      "economic_pathway_id": "benefit:pgx:clopidogrel",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "COST_CONSEQUENCE",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F29",
+      "finding": "CYP2C19 antiplatelet comparator scenarios",
+      "gene": "CYP2C19",
+      "clinical_pathway_id": "pathway:pgx:cyp2c19:clopidogrel",
+      "economic_pathway_id": "benefit:pgx:clopidogrel",
+      "terminal_class": "VALIDATED_SCENARIO",
+      "model_family": "COST_CONSEQUENCE",
+      "provenance": "SCENARIO",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F30",
+      "finding": "ASCVD primary prevention from genomic risk",
+      "gene": "multiple",
+      "clinical_pathway_id": "pathway:prevent:ascvd_primary_prevention",
+      "economic_pathway_id": "benefit:prevent:ascvd_primary_prevention",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "VALIDATED_REFUSAL",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "The risk equation's predictor list is CLOSED and contains no genetic term, so reclassification cannot occur arithmetically. The threshold link fails independently: a risk enhancer favors initiation within a band rather than moving a threshold.",
+      "notes": []
+    },
+    {
+      "finding_id": "F31",
+      "finding": "ASCVD primary prevention from genomic risk",
+      "gene": "multiple",
+      "clinical_pathway_id": "pathway:prevent:ascvd_primary_prevention",
+      "economic_pathway_id": "benefit:prevent:ascvd_primary_prevention",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "VALIDATED_REFUSAL",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "The risk equation's predictor list is CLOSED and contains no genetic term, so reclassification cannot occur arithmetically. The threshold link fails independently: a risk enhancer favors initiation within a band rather than moving a threshold.",
+      "notes": []
+    },
+    {
+      "finding_id": "F32",
+      "finding": "ASCVD primary prevention from genomic risk",
+      "gene": "multiple",
+      "clinical_pathway_id": "pathway:prevent:ascvd_primary_prevention",
+      "economic_pathway_id": "benefit:prevent:ascvd_primary_prevention",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "VALIDATED_REFUSAL",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "The risk equation's predictor list is CLOSED and contains no genetic term, so reclassification cannot occur arithmetically. The threshold link fails independently: a risk enhancer favors initiation within a band rather than moving a threshold.",
+      "notes": []
+    },
+    {
+      "finding_id": "F33",
+      "finding": "Life-years from the survival arm",
+      "gene": "n/a",
+      "clinical_pathway_id": "pathway:survival:life_years",
+      "economic_pathway_id": "benefit:survival:life_years",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "NOT_APPLICABLE",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE",
+        "TERMINAL_REFUSAL_REVIEW"
+      ],
+      "refusal_reason": "Background all-cause mortality is now registered with its unit, so no rate conversion is applied to a quantity that is already an annual probability. Disease-specific excess and post-event mortality remain unregistered, and the producing arm still reports its life-year evidence as unqualified, so the figure stays withheld.",
+      "notes": []
+    },
+    {
+      "finding_id": "F34",
+      "finding": "Value of information",
+      "gene": "n/a",
+      "clinical_pathway_id": "pathway:meta:value_of_information",
+      "economic_pathway_id": "benefit:meta:value_of_information",
+      "terminal_class": "VALIDATED_NOT_APPLICABLE",
+      "model_family": "NOT_APPLICABLE",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F35",
+      "finding": "Replacement testing price",
+      "gene": "n/a",
+      "clinical_pathway_id": "pathway:meta:replacement_testing",
+      "economic_pathway_id": "benefit:replace:testing",
+      "terminal_class": "VALIDATED_NOT_APPLICABLE",
+      "model_family": "NOT_APPLICABLE",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [
+        "TRANSPORTABILITY",
+        "UNCERTAINTY"
+      ],
+      "next_actions": [
+        "TRANSFERABILITY_ASSESSMENT",
+        "RESEARCH_PRIMARY_SOURCE"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F36",
+      "finding": "CFTR carrier partner screening",
+      "gene": "CFTR",
+      "clinical_pathway_id": "pathway:reproductive:cftr_partner_screening",
+      "economic_pathway_id": "benefit:reproductive:cftr_partner_screening",
+      "terminal_class": "VALIDATED_REPRODUCTIVE_COST_CONSEQUENCE",
+      "model_family": "REPRODUCTIVE_COST_CONSEQUENCE",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F37",
+      "finding": "DPYD / fluoropyrimidine dosing",
+      "gene": "DPYD",
+      "clinical_pathway_id": "pathway:pgx:dpyd:fluoropyrimidines",
+      "economic_pathway_id": "benefit:pgx:fluoropyrimidines_5_fluorouracil_capecitabine",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": true,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F38",
+      "finding": "DPYD / fluoropyrimidine dosing",
+      "gene": "DPYD",
+      "clinical_pathway_id": "pathway:pgx:dpyd:fluoropyrimidines",
+      "economic_pathway_id": "benefit:pgx:fluoropyrimidines_5_fluorouracil_capecitabine",
+      "terminal_class": "VALIDATED_CONDITIONAL",
+      "model_family": "PGX_ACUTE_TOXICITY",
+      "provenance": "SYNTHESIZED",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": true,
+      "delta_cost_estimable": true,
+      "nmb_estimable": true,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "",
+      "notes": []
+    },
+    {
+      "finding_id": "F39",
+      "finding": "CYP2D6 / opioid analgesia (codeine, tramadol)",
+      "gene": "CYP2D6",
+      "clinical_pathway_id": "pathway:pgx:codeine_tramadol_analgesia",
+      "economic_pathway_id": "benefit:pgx:codeine_tramadol_analgesia",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "Added 2026-11-25 (batch 2; appended last so no existing finding id shifts). B17 split the lumped CYP2D6 finding in two: the tricyclic half is the CYP2D6 + CYP2C19 group above, and these rows are the opioid half, which keeps the lump's figures relabeled and not re-sourced. A measured null, not booked: no usual-care comparator is established. Genomic confidence LOW: CYP2D6 structural alleles need a specialized caller. Worded by the batch-2 integrator from the modeled total's own record of the decision; Lane B confirms.",
+      "notes": []
+    },
+    {
+      "finding_id": "F40",
+      "finding": "CYP2D6 / opioid analgesia (codeine, tramadol)",
+      "gene": "CYP2D6",
+      "clinical_pathway_id": "pathway:pgx:codeine_tramadol_analgesia",
+      "economic_pathway_id": "benefit:pgx:codeine_tramadol_analgesia",
+      "terminal_class": "VALIDATED_REFUSAL",
+      "model_family": "PGX_CHRONIC_TREATMENT",
+      "provenance": "NOT_NUMERIC",
+      "delta_ly_estimable": false,
+      "delta_qaly_estimable": false,
+      "delta_cost_estimable": false,
+      "nmb_estimable": false,
+      "blockers": [],
+      "next_actions": [
+        "NONE_TERMINAL"
+      ],
+      "refusal_reason": "Added 2026-11-25 (batch 2; appended last so no existing finding id shifts). B17 split the lumped CYP2D6 finding in two: the tricyclic half is the CYP2D6 + CYP2C19 group above, and these rows are the opioid half, which keeps the lump's figures relabeled and not re-sourced. A measured null, not booked: no usual-care comparator is established. Genomic confidence LOW: CYP2D6 structural alleles need a specialized caller. Worded by the batch-2 integrator from the modeled total's own record of the decision; Lane B confirms.",
+      "notes": []
+    }
+  ]
+}

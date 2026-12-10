@@ -1,0 +1,53 @@
+{
+  "gene": "CACNA1A",
+  "disease_names": [
+    "Spinocerebellar ataxia type 6 (SCA6)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(CTG)*",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in CACNA1A. CACNA1A lies on the minus strand, so the catalog's hg38-forward CTG is the reverse complement of CAG; one unit = one CAG. The catalog reference tract is 13 pure units (39 bp, no interruptions), consistent with the chapter's normal range (18 or fewer).",
+  "bands": [
+    [
+      0,
+      18,
+      "normal"
+    ],
+    [
+      19,
+      19,
+      "indeterminate"
+    ],
+    [
+      20,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 6 (Last Update: November 21, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1140/",
+      "quote": "Normal alleles. ≤18 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 6 (Last Update: November 21, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1140/",
+      "quote": "Alleles of questionable significance. 19 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: a 19-repeat allele has expanded into the pathogenic range in one generation (so is 'mutable normal'), but has also been seen in elderly asymptomatic people, in an atypical case, and in one ataxic homozygote. Banded indeterminate (evidence conflicts but no authority dispute is reported)."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 6 (Last Update: November 21, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1140/",
+      "quote": "Full-penetrance alleles. 20-33 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter adds that an asymptomatic person with 20 or more repeats is expected to develop symptoms at some point; most common pathogenic allele has 22. 33 is the largest reported, not a stated ceiling, so the top band is open-ended."
+    }
+  ],
+  "caveats": "Expansions are small and stable: anticipation has not been observed and expansions are not commonly seen in parent-to-child transmission. Penetrance is nearly 100% but onset can be as late as the seventh decade. Homozygotes for the expansion have been reported with slightly earlier onset. Age of onset cannot be predicted from repeat size within the pathogenic range per the chapter. The 19-repeat allele is a reproductive-and-clinical gray zone (mutable normal versus rarely pathogenic).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. This is the best case for a short-read run: even the largest reported allele (33 = 99 bp) fits inside one 150 bp read, so spanning reads should size both alleles directly (not tested here). NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Top band open-ended (33 is the largest reported, not a ceiling).",
+    "Open question: whether 19 should be shown as indeterminate rather than 'possible mutable normal'."
+  ]
+}

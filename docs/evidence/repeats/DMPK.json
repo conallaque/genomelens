@@ -1,0 +1,63 @@
+{
+  "gene": "DMPK",
+  "disease_names": [
+    "Myotonic dystrophy type 1 (DM1; Steinert disease)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(CAG)*",
+  "source_motif_and_strand": "GeneReviews counts CTG repeats in the DMPK 3' UTR (transcript sense). DMPK lies on the minus strand, so the catalog's hg38-forward CAG is the reverse complement of CTG; one unit = one CTG. Catalog reference tract is 20 pure units (60 bp), inside the chapter's normal range.",
+  "bands": [
+    [
+      0,
+      4,
+      "indeterminate"
+    ],
+    [
+      5,
+      34,
+      "normal"
+    ],
+    [
+      35,
+      49,
+      "premutation"
+    ],
+    [
+      50,
+      50,
+      "no_consensus"
+    ],
+    [
+      51,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 1 (Last Update: Last Revision: November 14, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1165/",
+      "quote": "Normal alleles. 5-34 CTG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter says reference ranges were established by the Second International Myotonic Dystrophy Consortium (1999)."
+    },
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 1 (Last Update: Last Revision: November 14, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1165/",
+      "quote": "Mutable normal (premutation) alleles. 35-49 CTG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: carriers have not been reported to have symptoms, but their children are at increased risk of inheriting a larger repeat."
+    },
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 1 (Last Update: Last Revision: November 14, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1165/",
+      "quote": "Full-penetrance alleles. >50 CTG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter's Table 2 (phenotype by repeat size) lists Mild DM1 as 50-~150, so exactly 50 is covered by neither the text's '35-49' nor its '>50' and Table 2 disagrees with the '>50' text: exactly 50 is banded no_consensus."
+    }
+  ],
+  "caveats": "'Premutation' here is REPRODUCTIVE ONLY: the chapter says 35-49 carriers have not been reported with symptoms but their children are at increased risk of a larger repeat. It is NOT the FMR1 sense (FMR1 premutation carriers can themselves develop FXTAS or FXPOI). Above 50 the chapter's Table 2 gives mild 50-~150, classic ~100-~1,000 and congenital >1,000 and states the ranges overlap and repeat size should not be used to predict severity. Parent-of-origin effects on the congenital form are not in the passages read. PCR reliably detects only about 100-150 repeats; Southern blot is needed for larger.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (5-34 = up to 102 bp) fit inside a read; the premutation range tops out at 147 bp, at the read edge; anything over about 50 repeats is beyond a single read, and classic and congenital alleles (hundreds to thousands = kb scale) are beyond the fragment, so only 'expanded, lower bound' is possible there. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Use of 'premutation' for DMPK 35-49 follows the chapter's label; the owner may prefer 'intermediate' to avoid confusion with FMR1.",
+    "Open-ended top band (no published ceiling)."
+  ]
+}

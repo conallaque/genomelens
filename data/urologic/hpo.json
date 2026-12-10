@@ -1,0 +1,767 @@
+{
+ "classes": {
+  "bladder_functional": {
+   "label": "Bladder functional disease",
+   "roots": [
+    "HP:0000009",
+    "HP:0005340",
+    "HP:0025488",
+    "HP:0002839",
+    "HP:0041047"
+   ]
+  },
+  "isolated_luts": {
+   "label": "Isolated lower urinary tract symptoms",
+   "roots": [
+    "HP:0000012",
+    "HP:0000016",
+    "HP:0000019",
+    "HP:0000017",
+    "HP:0000020",
+    "HP:0000805"
+   ]
+  },
+  "neuro_urologic": {
+   "label": "Neuro-urologic disease",
+   "roots": [
+    "HP:0000011",
+    "HP:0005341",
+    "HP:0012332",
+    "HP:0002270",
+    "HP:0001258"
+   ]
+  },
+  "renal_developmental": {
+   "label": "Renal-developmental disease",
+   "roots": [
+    "HP:0012210",
+    "HP:0008678",
+    "HP:0000110",
+    "HP:0000003",
+    "HP:0000107"
+   ]
+  },
+  "structural_urinary": {
+   "label": "Structural urinary tract disease",
+   "roots": [
+    "HP:0025487",
+    "HP:0000795",
+    "HP:0000069",
+    "HP:0000076",
+    "HP:0000126",
+    "HP:0000021"
+   ]
+  },
+  "syndromic_urinary": {
+   "label": "Syndromic urinary disease",
+   "roots": []
+  }
+ },
+ "concepts": {
+  "abnormal_bladder_morphology": {
+   "fit": "exact",
+   "hpo_id": "HP:0025487",
+   "name": "Abnormal bladder morphology",
+   "note": ""
+  },
+  "abnormal_bladder_physiology": {
+   "fit": "closest",
+   "hpo_id": "HP:0000009",
+   "name": "Functional abnormality of the bladder",
+   "note": "HPO's physiology term for the bladder; there is no term literally named 'abnormal urinary bladder physiology'."
+  },
+  "abnormal_renal_morphology": {
+   "fit": "exact",
+   "hpo_id": "HP:0012210",
+   "name": "Abnormal renal morphology",
+   "note": "HPO's renal structural-abnormality term."
+  },
+  "abnormality_of_autonomic_nervous_system": {
+   "fit": "exact",
+   "hpo_id": "HP:0002270",
+   "name": "Abnormality of the autonomic nervous system",
+   "note": ""
+  },
+  "abnormality_of_bladder": {
+   "fit": "exact",
+   "hpo_id": "HP:0000014",
+   "name": "Abnormality of the bladder",
+   "note": ""
+  },
+  "abnormality_of_kidney": {
+   "fit": "exact",
+   "hpo_id": "HP:0000077",
+   "name": "Abnormality of the kidney",
+   "note": ""
+  },
+  "abnormality_of_ureter": {
+   "fit": "exact",
+   "hpo_id": "HP:0000069",
+   "name": "Abnormality of the ureter",
+   "note": ""
+  },
+  "abnormality_of_urethra": {
+   "fit": "exact",
+   "hpo_id": "HP:0000795",
+   "name": "Abnormality of the urethra",
+   "note": ""
+  },
+  "abnormality_of_urinary_system": {
+   "fit": "exact",
+   "hpo_id": "HP:0000079",
+   "name": "Abnormality of the urinary system",
+   "note": ""
+  },
+  "autonomic_bladder_dysfunction": {
+   "fit": "exact",
+   "hpo_id": "HP:0005341",
+   "name": "Autonomic bladder dysfunction",
+   "note": ""
+  },
+  "autonomic_dysfunction": {
+   "fit": "closest",
+   "hpo_id": "HP:0012332",
+   "name": "Abnormal autonomic nervous system physiology",
+   "note": "Physiology term; 'Abnormality of the autonomic nervous system' (HP:0002270) is the broader parent."
+  },
+  "bladder_diverticulum": {
+   "fit": "exact",
+   "hpo_id": "HP:0000015",
+   "name": "Bladder diverticulum",
+   "note": ""
+  },
+  "bladder_outlet_obstruction": {
+   "fit": "exact",
+   "hpo_id": "HP:0041047",
+   "name": "Bladder outlet obstruction",
+   "note": ""
+  },
+  "bladder_sphincter_dysfunction": {
+   "fit": "exact",
+   "hpo_id": "HP:0002839",
+   "name": "Urinary bladder sphincter dysfunction",
+   "note": ""
+  },
+  "congenital_urinary_tract_abnormality": {
+   "fit": "none",
+   "hpo_id": null,
+   "name": null,
+   "note": "No HPO term for CAKUT or congenital anomaly of the kidney and urinary tract in this release; the framework carries CAKUT as a GenomeLens category over HPO terms, not as an HPO id."
+  },
+  "detrusor_dysfunction": {
+   "fit": "closest",
+   "hpo_id": "HP:0000009",
+   "name": "Functional abnormality of the bladder",
+   "note": "No HPO term named detrusor dysfunction; the functional-abnormality parent is the nearest."
+  },
+  "detrusor_sphincter_dyssynergia": {
+   "fit": "exact",
+   "hpo_id": "HP:0025488",
+   "name": "Detrusor sphincter dyssynergia",
+   "note": ""
+  },
+  "detrusor_underactivity": {
+   "fit": "none",
+   "hpo_id": null,
+   "name": null,
+   "note": "No HPO term for detrusor underactivity or underactive bladder in this release."
+  },
+  "dysfunctional_voiding": {
+   "fit": "none",
+   "hpo_id": null,
+   "name": null,
+   "note": "No HPO term for dysfunctional voiding in this release; detrusor sphincter dyssynergia (HP:0025488) is a different, narrower concept."
+  },
+  "enuresis": {
+   "fit": "exact",
+   "hpo_id": "HP:0000805",
+   "name": "Enuresis",
+   "note": ""
+  },
+  "hydronephrosis": {
+   "fit": "exact",
+   "hpo_id": "HP:0000126",
+   "name": "Hydronephrosis",
+   "note": ""
+  },
+  "hydroureter": {
+   "fit": "exact",
+   "hpo_id": "HP:0000072",
+   "name": "Hydroureter",
+   "note": ""
+  },
+  "hyperactive_bladder": {
+   "fit": "closest",
+   "hpo_id": "HP:0005340",
+   "name": "Spastic/hyperactive bladder",
+   "note": "Nearest HPO term for detrusor overactivity; HPO has no 'detrusor overactivity' term."
+  },
+  "megacystis": {
+   "fit": "exact",
+   "hpo_id": "HP:0000021",
+   "name": "Megacystis",
+   "note": ""
+  },
+  "multicystic_kidney_dysplasia": {
+   "fit": "exact",
+   "hpo_id": "HP:0000003",
+   "name": "Multicystic kidney dysplasia",
+   "note": ""
+  },
+  "neurogenic_bladder": {
+   "fit": "exact",
+   "hpo_id": "HP:0000011",
+   "name": "Neurogenic bladder",
+   "note": ""
+  },
+  "nocturia": {
+   "fit": "exact",
+   "hpo_id": "HP:0000017",
+   "name": "Nocturia",
+   "note": ""
+  },
+  "posterior_urethral_valve": {
+   "fit": "exact",
+   "hpo_id": "HP:0010957",
+   "name": "Congenital posterior urethral valve",
+   "note": ""
+  },
+  "prune_belly": {
+   "fit": "exact",
+   "hpo_id": "HP:0004392",
+   "name": "Prune belly",
+   "note": ""
+  },
+  "recurrent_urinary_tract_infections": {
+   "fit": "exact",
+   "hpo_id": "HP:0000010",
+   "name": "Recurrent urinary tract infections",
+   "note": ""
+  },
+  "renal_cyst": {
+   "fit": "exact",
+   "hpo_id": "HP:0000107",
+   "name": "Renal cyst",
+   "note": ""
+  },
+  "renal_dysplasia": {
+   "fit": "exact",
+   "hpo_id": "HP:0000110",
+   "name": "Renal dysplasia",
+   "note": ""
+  },
+  "renal_hypoplasia_aplasia": {
+   "fit": "exact",
+   "hpo_id": "HP:0008678",
+   "name": "Renal hypoplasia/aplasia",
+   "note": ""
+  },
+  "spastic_paraplegia": {
+   "fit": "exact",
+   "hpo_id": "HP:0001258",
+   "name": "Spastic paraplegia",
+   "note": ""
+  },
+  "urinary_frequency": {
+   "fit": "none",
+   "hpo_id": null,
+   "name": null,
+   "note": "No HPO term for increased urinary frequency exists in this release; 'Urgency frequency syndrome' is only a RELATED synonym of urinary urgency."
+  },
+  "urinary_hesitancy": {
+   "fit": "exact",
+   "hpo_id": "HP:0000019",
+   "name": "Urinary hesitancy",
+   "note": ""
+  },
+  "urinary_incontinence": {
+   "fit": "exact",
+   "hpo_id": "HP:0000020",
+   "name": "Urinary incontinence",
+   "note": ""
+  },
+  "urinary_retention": {
+   "fit": "exact",
+   "hpo_id": "HP:0000016",
+   "name": "Urinary retention",
+   "note": ""
+  },
+  "urinary_urgency": {
+   "fit": "exact",
+   "hpo_id": "HP:0000012",
+   "name": "Urinary urgency",
+   "note": "HPO lists 'Overactive bladder' as an exact (layperson) synonym of this term."
+  },
+  "vesicoureteral_reflux": {
+   "fit": "exact",
+   "hpo_id": "HP:0000076",
+   "name": "Vesicoureteral reflux",
+   "note": ""
+  }
+ },
+ "hpo_release": "hp/releases/2026-09-01",
+ "source": "http://purl.obolibrary.org/obo/hp.obo",
+ "terms": {
+  "HP:0000001": {
+   "is_a": [],
+   "name": "All"
+  },
+  "HP:0000003": {
+   "is_a": [
+    "HP:0000107"
+   ],
+   "name": "Multicystic kidney dysplasia"
+  },
+  "HP:0000009": {
+   "is_a": [
+    "HP:0000014"
+   ],
+   "name": "Functional abnormality of the bladder"
+  },
+  "HP:0000010": {
+   "is_a": [
+    "HP:0002719",
+    "HP:5210135"
+   ],
+   "name": "Recurrent urinary tract infections"
+  },
+  "HP:0000011": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Neurogenic bladder"
+  },
+  "HP:0000012": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Urinary urgency"
+  },
+  "HP:0000014": {
+   "is_a": [
+    "HP:0010936"
+   ],
+   "name": "Abnormality of the bladder"
+  },
+  "HP:0000015": {
+   "is_a": [
+    "HP:0025487"
+   ],
+   "name": "Bladder diverticulum"
+  },
+  "HP:0000016": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Urinary retention"
+  },
+  "HP:0000017": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Nocturia"
+  },
+  "HP:0000019": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Urinary hesitancy"
+  },
+  "HP:0000020": {
+   "is_a": [
+    "HP:0000009",
+    "HP:0031064"
+   ],
+   "name": "Urinary incontinence"
+  },
+  "HP:0000021": {
+   "is_a": [
+    "HP:0010955"
+   ],
+   "name": "Megacystis"
+  },
+  "HP:0000069": {
+   "is_a": [
+    "HP:0010935"
+   ],
+   "name": "Abnormality of the ureter"
+  },
+  "HP:0000072": {
+   "is_a": [
+    "HP:0025633"
+   ],
+   "name": "Hydroureter"
+  },
+  "HP:0000076": {
+   "is_a": [
+    "HP:0000009",
+    "HP:0025634"
+   ],
+   "name": "Vesicoureteral reflux"
+  },
+  "HP:0000077": {
+   "is_a": [
+    "HP:0010935"
+   ],
+   "name": "Abnormality of the kidney"
+  },
+  "HP:0000079": {
+   "is_a": [
+    "HP:0000119"
+   ],
+   "name": "Abnormality of the urinary system"
+  },
+  "HP:0000107": {
+   "is_a": [
+    "HP:0012210"
+   ],
+   "name": "Renal cyst"
+  },
+  "HP:0000110": {
+   "is_a": [
+    "HP:0012210"
+   ],
+   "name": "Renal dysplasia"
+  },
+  "HP:0000118": {
+   "is_a": [
+    "HP:0000001"
+   ],
+   "name": "Phenotypic abnormality"
+  },
+  "HP:0000119": {
+   "is_a": [
+    "HP:0000118"
+   ],
+   "name": "Abnormality of the genitourinary system"
+  },
+  "HP:0000126": {
+   "is_a": [
+    "HP:0010946"
+   ],
+   "name": "Hydronephrosis"
+  },
+  "HP:0000707": {
+   "is_a": [
+    "HP:0000118"
+   ],
+   "name": "Abnormality of the nervous system"
+  },
+  "HP:0000795": {
+   "is_a": [
+    "HP:0010936"
+   ],
+   "name": "Abnormality of the urethra"
+  },
+  "HP:0000796": {
+   "is_a": [
+    "HP:0000795"
+   ],
+   "name": "Urethral obstruction"
+  },
+  "HP:0000805": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Enuresis"
+  },
+  "HP:0001257": {
+   "is_a": [
+    "HP:0001276",
+    "HP:0002493"
+   ],
+   "name": "Spasticity"
+  },
+  "HP:0001258": {
+   "is_a": [
+    "HP:0002061",
+    "HP:0010550"
+   ],
+   "name": "Spastic paraplegia"
+  },
+  "HP:0001276": {
+   "is_a": [
+    "HP:0003808"
+   ],
+   "name": "Hypertonia"
+  },
+  "HP:0002061": {
+   "is_a": [
+    "HP:0034353"
+   ],
+   "name": "Lower limb spasticity"
+  },
+  "HP:0002270": {
+   "is_a": [
+    "HP:0410008"
+   ],
+   "name": "Abnormality of the autonomic nervous system"
+  },
+  "HP:0002493": {
+   "is_a": [
+    "HP:0011442"
+   ],
+   "name": "Upper motor neuron dysfunction"
+  },
+  "HP:0002715": {
+   "is_a": [
+    "HP:0000118"
+   ],
+   "name": "Abnormality of the immune system"
+  },
+  "HP:0002719": {
+   "is_a": [
+    "HP:0032101"
+   ],
+   "name": "Recurrent infections"
+  },
+  "HP:0002839": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Urinary bladder sphincter dysfunction"
+  },
+  "HP:0003011": {
+   "is_a": [
+    "HP:0033127"
+   ],
+   "name": "Abnormality of the musculature"
+  },
+  "HP:0003808": {
+   "is_a": [
+    "HP:0011804"
+   ],
+   "name": "Abnormal muscle tone"
+  },
+  "HP:0004298": {
+   "is_a": [
+    "HP:0025031"
+   ],
+   "name": "Abnormal abdominal wall morphology"
+  },
+  "HP:0004392": {
+   "is_a": [
+    "HP:0004298"
+   ],
+   "name": "Prune belly"
+  },
+  "HP:0005340": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Spastic/hyperactive bladder"
+  },
+  "HP:0005341": {
+   "is_a": [
+    "HP:0012332"
+   ],
+   "name": "Autonomic bladder dysfunction"
+  },
+  "HP:0008678": {
+   "is_a": [
+    "HP:0012210"
+   ],
+   "name": "Renal hypoplasia/aplasia"
+  },
+  "HP:0010481": {
+   "is_a": [
+    "HP:0000796"
+   ],
+   "name": "Urethral valve"
+  },
+  "HP:0010549": {
+   "is_a": [
+    "HP:0002493"
+   ],
+   "name": "Weakness due to upper motor neuron dysfunction"
+  },
+  "HP:0010550": {
+   "is_a": [
+    "HP:0010551"
+   ],
+   "name": "Paraplegia"
+  },
+  "HP:0010551": {
+   "is_a": [
+    "HP:0010549"
+   ],
+   "name": "Paraplegia/paraparesis"
+  },
+  "HP:0010935": {
+   "is_a": [
+    "HP:0000079"
+   ],
+   "name": "Abnormality of the upper urinary tract"
+  },
+  "HP:0010936": {
+   "is_a": [
+    "HP:0000079"
+   ],
+   "name": "Abnormality of the lower urinary tract"
+  },
+  "HP:0010944": {
+   "is_a": [
+    "HP:0012210"
+   ],
+   "name": "Abnormal renal pelvis morphology"
+  },
+  "HP:0010946": {
+   "is_a": [
+    "HP:0010944"
+   ],
+   "name": "Dilatation of the renal pelvis"
+  },
+  "HP:0010955": {
+   "is_a": [
+    "HP:0025487"
+   ],
+   "name": "Dilatation of the bladder"
+  },
+  "HP:0010957": {
+   "is_a": [
+    "HP:0010481",
+    "HP:0034378"
+   ],
+   "name": "Congenital posterior urethral valve"
+  },
+  "HP:0010978": {
+   "is_a": [
+    "HP:0002715"
+   ],
+   "name": "Abnormality of immune system physiology"
+  },
+  "HP:0011277": {
+   "is_a": [
+    "HP:0000079"
+   ],
+   "name": "Abnormality of the urinary system physiology"
+  },
+  "HP:0011442": {
+   "is_a": [
+    "HP:0012638"
+   ],
+   "name": "Abnormal central motor function"
+  },
+  "HP:0011804": {
+   "is_a": [
+    "HP:0003011"
+   ],
+   "name": "Abnormal muscle physiology"
+  },
+  "HP:0012210": {
+   "is_a": [
+    "HP:0000077"
+   ],
+   "name": "Abnormal renal morphology"
+  },
+  "HP:0012332": {
+   "is_a": [
+    "HP:0002270"
+   ],
+   "name": "Abnormal autonomic nervous system physiology"
+  },
+  "HP:0012638": {
+   "is_a": [
+    "HP:0000707"
+   ],
+   "name": "Abnormal nervous system physiology"
+  },
+  "HP:0025031": {
+   "is_a": [
+    "HP:0000118"
+   ],
+   "name": "Abnormality of the digestive system"
+  },
+  "HP:0025142": {
+   "is_a": [
+    "HP:0000118"
+   ],
+   "name": "Constitutional symptom"
+  },
+  "HP:0025487": {
+   "is_a": [
+    "HP:0000014"
+   ],
+   "name": "Abnormal bladder morphology"
+  },
+  "HP:0025488": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Detrusor sphincter dyssynergia"
+  },
+  "HP:0025633": {
+   "is_a": [
+    "HP:0000069"
+   ],
+   "name": "Abnormal ureter morphology"
+  },
+  "HP:0025634": {
+   "is_a": [
+    "HP:0000069"
+   ],
+   "name": "Abnormal ureter physiology"
+  },
+  "HP:0031058": {
+   "is_a": [
+    "HP:0025142"
+   ],
+   "name": "Impairment of activities of daily living"
+  },
+  "HP:0031064": {
+   "is_a": [
+    "HP:0031058"
+   ],
+   "name": "Impaired continence"
+  },
+  "HP:0032101": {
+   "is_a": [
+    "HP:0010978"
+   ],
+   "name": "Unusual infection"
+  },
+  "HP:0032158": {
+   "is_a": [
+    "HP:0032101"
+   ],
+   "name": "Unusual infection by anatomical site"
+  },
+  "HP:0033127": {
+   "is_a": [
+    "HP:0000118"
+   ],
+   "name": "Abnormality of the musculoskeletal system"
+  },
+  "HP:0034353": {
+   "is_a": [
+    "HP:0001257"
+   ],
+   "name": "Appendicular spasticity"
+  },
+  "HP:0034378": {
+   "is_a": [
+    "HP:0000796"
+   ],
+   "name": "Urethrovesical occlusion"
+  },
+  "HP:0041047": {
+   "is_a": [
+    "HP:0000009"
+   ],
+   "name": "Bladder outlet obstruction"
+  },
+  "HP:0410008": {
+   "is_a": [
+    "HP:0000707"
+   ],
+   "name": "Abnormality of the peripheral nervous system"
+  },
+  "HP:5210135": {
+   "is_a": [
+    "HP:0011277",
+    "HP:0032158"
+   ],
+   "name": "Unusual genitourinary infection"
+  }
+ }
+}

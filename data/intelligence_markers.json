@@ -1,0 +1,1743 @@
+{
+ "title": "Neurodevelopment and Cognitive Genetics (exploratory research)",
+ "caveat": "This section does not measure or predict intelligence. It lists a set of genes, those involved in brain development and nerve signaling first and then the rest, with what this file shows in each. Rare disease-causing variants in many of them cause speech, learning, seizure or other conditions. The genes are not added up into any score. One published polygenic score for a cognitive test is shown apart, as research only: it is not clinically supported, is not placed on any intelligence scale and is not priced.",
+ "owner_decision": "2026-11-10: the owner's heading and gene list; every gene shown with its own role, the non-brain genes in their own group, common variants from the GWAS Catalog. 2026-11-12: 19 more genes (FOXP2 and TBR1 already in) and one published cognitive-test polygenic score, research only, beside its caveat. 2026-11-24: the heading is now \"Neurodevelopment and Cognitive Genetics (exploratory research)\" (the owner's external review), and the section sits in the report's exploratory part.",
+ "sources": {
+  "roles": "UniProtKB/Swiss-Prot FUNCTION annotations (CC BY 4.0), paraphrased; accession per gene",
+  "clinvar": "ClinVar pathogenic/likely pathogenic, distilled table, source Mon, 09 Nov 2026 15:02:14 GMT",
+  "gwas_catalog_queried": "2026-11-12",
+  "spans": "NCBI Gene: the GRCh38 extent of the current annotation release, and the GRCh37 extent of the latest annotation release on GRCh37.p13 (GCF_000001405.25)",
+  "ncbi_gene_queried": "2026-11-12",
+  "gwas_rule": "every trait on it is intelligence (EFO_0004337) or cognitive function measurement (EFO_0008354), p < 5e-8 and a single SNP; it can be read from a genome only with an explicit effect allele whose strand dbSNP's GRCh38 alleles settle"
+ },
+ "genes": [
+  {
+   "gene": "FOXP2",
+   "group": "brain",
+   "uniprot": "O15409",
+   "protein": "Forkhead box protein P2",
+   "role": "A gene-control protein involved in the brain mechanisms behind speech and language, and in synapse formation.",
+   "clinvar": {
+    "count": 66,
+    "conditions": [
+     "Childhood apraxia of speech",
+     "Intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 2,
+    "n_readable": 0,
+    "reasons": {
+     "no effect allele recorded": 2
+    },
+    "studies": [
+     "Londono-Correa D (PMID 42062297)"
+    ],
+    "results": [
+     {
+      "rsid": "rs683740",
+      "effect_allele": "?",
+      "p_value": 1e-09,
+      "pubmed_id": "42062297",
+      "first_author": "Londono-Correa D",
+      "accession": "GCST90827741",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs1194323",
+      "effect_allele": "?",
+      "p_value": 5e-09,
+      "pubmed_id": "42062297",
+      "first_author": "Londono-Correa D",
+      "accession": "GCST90827739",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "93986",
+    "chrom": "7",
+    "start": 114086327,
+    "end": 114693765,
+    "accession": "NC_000007.14"
+   },
+   "span_grch37": {
+    "ncbi_gene": "93986",
+    "chrom": "7",
+    "start": 113726382,
+    "end": 114333820,
+    "accession": "NC_000007.13",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "TBR1",
+   "group": "brain",
+   "uniprot": "Q16650",
+   "protein": "T-box brain protein 1",
+   "role": "A gene-control protein that shapes the cerebral cortex: how neurons migrate, which layer they form and where their axons project.",
+   "clinvar": {
+    "count": 80,
+    "conditions": [
+     "Intellectual developmental disorder with autism and speech delay",
+     "Autistic behavior",
+     "Moderate global developmental delay"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "10716",
+    "chrom": "2",
+    "start": 161416297,
+    "end": 161425870,
+    "accession": "NC_000002.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "10716",
+    "chrom": "2",
+    "start": 162272808,
+    "end": 162282381,
+    "accession": "NC_000002.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "PAX6",
+   "group": "brain",
+   "uniprot": "P26367",
+   "protein": "Paired box protein Pax-6",
+   "role": "A gene-control protein needed to develop the eye, nose, central nervous system and pancreas.",
+   "clinvar": {
+    "count": 459,
+    "conditions": [
+     "Aniridia 1",
+     "Irido-corneo-trabecular dysgenesis",
+     "Coloboma, ocular, autosomal dominant"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "5080",
+    "chrom": "11",
+    "start": 31789026,
+    "end": 31817961,
+    "accession": "NC_000011.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "5080",
+    "chrom": "11",
+    "start": 31810574,
+    "end": 31839509,
+    "accession": "NC_000011.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "TSHZ3",
+   "group": "brain",
+   "uniprot": "Q63HK5",
+   "protein": "Teashirt homolog 3",
+   "role": "A developmental gene-control protein; it regulates the development of neurons involved in breathing rhythm and airflow control, and is involved in modulating glutamate signaling and the long-term strengthening of synapses.",
+   "clinvar": {
+    "count": 1,
+    "conditions": [
+     "Congenital anomaly of kidney and urinary tract"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "57616",
+    "chrom": "19",
+    "start": 31149876,
+    "end": 31350877,
+    "accession": "NC_000019.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "57616",
+    "chrom": "19",
+    "start": 31640782,
+    "end": 31840342,
+    "accession": "NC_000019.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "GRIN2A",
+   "group": "brain",
+   "uniprot": "Q12879",
+   "protein": "Glutamate receptor ionotropic, NMDA 2A",
+   "role": "A subunit of the NMDA glutamate receptor, which takes part in the synaptic plasticity behind learning and memory.",
+   "clinvar": {
+    "count": 313,
+    "conditions": [
+     "Landau-Kleffner syndrome",
+     "Self-limited epilepsy with centrotemporal spikes",
+     "Seizure"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 9,
+    "n_readable": 0,
+    "reasons": {
+     "no effect allele recorded": 7,
+     "strand cannot be settled from the letters": 2
+    },
+    "studies": [
+     "Li M (PMID 39242605)",
+     "Savage JE (PMID 29942086)",
+     "Williams CM (PMID 36378351)",
+     "de la Fuente J (PMID 32895543)"
+    ],
+    "results": [
+     {
+      "rsid": "rs72772172",
+      "effect_allele": "?",
+      "p_value": 2e-15,
+      "pubmed_id": "39242605",
+      "first_author": "Li M",
+      "accession": "GCST90446168",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs13337187",
+      "effect_allele": "?",
+      "p_value": 4e-11,
+      "pubmed_id": "36378351",
+      "first_author": "Williams CM",
+      "accession": "GCST90264174",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs7206296",
+      "effect_allele": "?",
+      "p_value": 1e-10,
+      "pubmed_id": "32895543",
+      "first_author": "de la Fuente J",
+      "accession": "GCST90011293",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs72774188",
+      "effect_allele": "?",
+      "p_value": 2e-10,
+      "pubmed_id": "36378351",
+      "first_author": "Williams CM",
+      "accession": "GCST90264174",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs8060239",
+      "effect_allele": "?",
+      "p_value": 3.0000000000000004e-09,
+      "pubmed_id": "36378351",
+      "first_author": "Williams CM",
+      "accession": "GCST90264174",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs12597701",
+      "effect_allele": "?",
+      "p_value": 3.0000000000000004e-09,
+      "pubmed_id": "36378351",
+      "first_author": "Williams CM",
+      "accession": "GCST90264174",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs72774059",
+      "effect_allele": "A",
+      "p_value": 3.0000000000000004e-09,
+      "pubmed_id": "29942086",
+      "first_author": "Savage JE",
+      "accession": "GCST006250",
+      "beta": 5.911,
+      "beta_unit": "z-score",
+      "beta_direction": "increase",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "strand cannot be settled from the letters"
+     },
+     {
+      "rsid": "rs837705",
+      "effect_allele": "A",
+      "p_value": 3.0000000000000004e-08,
+      "pubmed_id": "29942086",
+      "first_author": "Savage JE",
+      "accession": "GCST006250",
+      "beta": 5.539,
+      "beta_unit": "z-score",
+      "beta_direction": "decrease",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "strand cannot be settled from the letters"
+     },
+     {
+      "rsid": "rs28550823",
+      "effect_allele": "?",
+      "p_value": 4e-08,
+      "pubmed_id": "36378351",
+      "first_author": "Williams CM",
+      "accession": "GCST90264174",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "2903",
+    "chrom": "16",
+    "start": 9753404,
+    "end": 10182908,
+    "accession": "NC_000016.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "2903",
+    "chrom": "16",
+    "start": 9847261,
+    "end": 10276765,
+    "accession": "NC_000016.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CHRNA4",
+   "group": "brain",
+   "uniprot": "P43681",
+   "protein": "Neuronal acetylcholine receptor subunit alpha-4",
+   "role": "A subunit of the most common nicotinic acetylcholine receptor in the brain; it influences the release of dopamine, glutamate and GABA.",
+   "clinvar": {
+    "count": 9,
+    "conditions": [
+     "Autosomal dominant nocturnal frontal lobe epilepsy 1",
+     "Familial sleep-related hypermotor epilepsy"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "1137",
+    "chrom": "20",
+    "start": 63343223,
+    "end": 63361349,
+    "accession": "NC_000020.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "1137",
+    "chrom": "20",
+    "start": 61974575,
+    "end": 61992701,
+    "accession": "NC_000020.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "SLC17A7",
+   "group": "brain",
+   "uniprot": "Q9P2U7",
+   "protein": "Vesicular glutamate transporter 1",
+   "role": "Loads glutamate into synaptic vesicles at the nerve endings of excitatory neurons.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "57030",
+    "chrom": "19",
+    "start": 49429401,
+    "end": 49441527,
+    "accession": "NC_000019.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "57030",
+    "chrom": "19",
+    "start": 49932658,
+    "end": 49944784,
+    "accession": "NC_000019.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "KHDRBS3",
+   "group": "brain",
+   "uniprot": "O75525",
+   "protein": "KH domain-containing, RNA-binding, signal transduction-associated protein 3",
+   "role": "An RNA-binding protein that helps regulate splicing, including the splicing of neurexins, which is thought to be involved in the function and plasticity of glutamate synapses.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "10656",
+    "chrom": "8",
+    "start": 135457456,
+    "end": 135656516,
+    "accession": "NC_000008.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "10656",
+    "chrom": "8",
+    "start": 136469699,
+    "end": 136659853,
+    "accession": "NC_000008.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "RAB10",
+   "group": "brain",
+   "uniprot": "P61026",
+   "protein": "Ras-related protein Rab-10",
+   "role": "Moves membrane vesicles inside cells; in neurons it helps axons grow.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "10890",
+    "chrom": "2",
+    "start": 26033285,
+    "end": 26137454,
+    "accession": "NC_000002.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "10890",
+    "chrom": "2",
+    "start": 26256953,
+    "end": 26360323,
+    "accession": "NC_000002.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CNTNAP2",
+   "group": "brain",
+   "uniprot": "Q9UHC6",
+   "protein": "Contactin-associated protein-like 2",
+   "role": "Organizes myelinated nerve fibers around the nodes where nerve impulses jump, which fast nerve conduction needs.",
+   "clinvar": {
+    "count": 103,
+    "conditions": [
+     "Cortical dysplasia-focal epilepsy syndrome",
+     "Autism, susceptibility to, 15",
+     "Intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "26047",
+    "chrom": "7",
+    "start": 146116801,
+    "end": 148420998,
+    "accession": "NC_000007.14"
+   },
+   "span_grch37": {
+    "ncbi_gene": "26047",
+    "chrom": "7",
+    "start": 145813893,
+    "end": 148118090,
+    "accession": "NC_000007.13",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CNTN4",
+   "group": "brain",
+   "uniprot": "Q8IWV2",
+   "protein": "Contactin-4",
+   "role": "A cell-surface protein that mediates contacts between cells as the nervous system develops; it promotes neurite outgrowth and may help form synapses.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "152330",
+    "chrom": "3",
+    "start": 2098866,
+    "end": 3057959,
+    "accession": "NC_000003.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "152330",
+    "chrom": "3",
+    "start": 2140550,
+    "end": 3099643,
+    "accession": "NC_000003.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CNTN5",
+   "group": "brain",
+   "uniprot": "O94779",
+   "protein": "Contactin-5",
+   "role": "A cell-surface protein that mediates contacts between cells as the nervous system develops; it promotes neurite outgrowth in cortical neurons and probably acts in the auditory system.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "53942",
+    "chrom": "11",
+    "start": 99020949,
+    "end": 100358885,
+    "accession": "NC_000011.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "53942",
+    "chrom": "11",
+    "start": 98891679,
+    "end": 100229616,
+    "accession": "NC_000011.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "SHANK3",
+   "group": "brain",
+   "uniprot": "Q9BYB0",
+   "protein": "SH3 and multiple ankyrin repeat domains protein 3",
+   "role": "A main scaffold of the postsynaptic density: it builds and maintains dendritic spines and links glutamate receptors to the cell skeleton.",
+   "clinvar": {
+    "count": 225,
+    "conditions": [
+     "Phelan-McDermid syndrome",
+     "Intellectual disability",
+     "Schizophrenia 15"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 2,
+    "n_readable": 2,
+    "reasons": {},
+    "studies": [
+     "Hill WD (PMID 29326435)",
+     "Lee JJ (PMID 30038396)"
+    ],
+    "results": [
+     {
+      "rsid": "rs8138473",
+      "effect_allele": "T",
+      "p_value": 3e-12,
+      "pubmed_id": "30038396",
+      "first_author": "Lee JJ",
+      "accession": "GCST006570",
+      "beta": 0.0194,
+      "beta_unit": "unit",
+      "beta_direction": "decrease",
+      "ci": [
+       0.014,
+       0.025
+      ],
+      "readable": true,
+      "why": "",
+      "effect_allele_plus": "T",
+      "position": {
+       "ref": "C",
+       "grch38": {
+        "chrom": "22",
+        "pos": 50696460
+       },
+       "grch37": {
+        "chrom": "22",
+        "pos": 51134888
+       }
+      }
+     },
+     {
+      "rsid": "rs5770820",
+      "effect_allele": "A",
+      "p_value": 4e-09,
+      "pubmed_id": "29326435",
+      "first_author": "Hill WD",
+      "accession": "GCST005316",
+      "beta": 0.020465491,
+      "beta_unit": "unit",
+      "beta_direction": "decrease",
+      "ci": [
+       0.014,
+       0.027
+      ],
+      "readable": true,
+      "why": "",
+      "effect_allele_plus": "A",
+      "position": {
+       "ref": "G",
+       "grch38": {
+        "chrom": "22",
+        "pos": 50712045
+       },
+       "grch37": {
+        "chrom": "22",
+        "pos": 51150473
+       }
+      }
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "85358",
+    "chrom": "22",
+    "start": 50672823,
+    "end": 50733212,
+    "accession": "NC_000022.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "85358",
+    "chrom": "22",
+    "start": 51111251,
+    "end": 51171640,
+    "accession": "NC_000022.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "NRXN1",
+   "group": "brain",
+   "uniprot": "Q9ULB1",
+   "protein": "Neurexin-1",
+   "role": "A neuronal cell-surface protein that helps regulate calcium-triggered neurotransmitter release and NMDA receptor activity, and may help form or maintain synaptic junctions.",
+   "clinvar": {
+    "count": 79,
+    "conditions": [
+     "Pitt-Hopkins-like syndrome 2",
+     "Autism spectrum disorder",
+     "Complex neurodevelopmental disorder"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 1,
+    "n_readable": 0,
+    "reasons": {
+     "strand cannot be settled from the letters": 1
+    },
+    "studies": [
+     "Schoeler T (PMID 40374629)"
+    ],
+    "results": [
+     {
+      "rsid": "rs7557525",
+      "effect_allele": "T",
+      "p_value": 2e-09,
+      "pubmed_id": "40374629",
+      "first_author": "Schoeler T",
+      "accession": "GCST90565842",
+      "beta": 0.0164516,
+      "beta_unit": "unit",
+      "beta_direction": "increase",
+      "ci": [
+       0.011,
+       0.022
+      ],
+      "readable": false,
+      "why": "strand cannot be settled from the letters"
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "9378",
+    "chrom": "2",
+    "start": 49918503,
+    "end": 51032132,
+    "accession": "NC_000002.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "9378",
+    "chrom": "2",
+    "start": 50145641,
+    "end": 51259270,
+    "accession": "NC_000002.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "DLG4",
+   "group": "brain",
+   "uniprot": "P78352",
+   "protein": "MAGUK scaffold protein DLG4",
+   "role": "A postsynaptic scaffold that clusters receptors at the synapse; it promotes synapse maturation and is needed for the synaptic plasticity driven by NMDA receptors.",
+   "clinvar": {
+    "count": 125,
+    "conditions": [
+     "Intellectual developmental disorder 62",
+     "Very long chain acyl-CoA dehydrogenase deficiency",
+     "Marfanoid habitus and intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "1742",
+    "chrom": "17",
+    "start": 7187187,
+    "end": 7220050,
+    "accession": "NC_000017.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "1742",
+    "chrom": "17",
+    "start": 7090506,
+    "end": 7123369,
+    "accession": "NC_000017.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "PTEN",
+   "group": "brain",
+   "uniprot": "P60484",
+   "protein": "Phosphatidylinositol 3,4,5-trisphosphate 3-phosphatase and dual-specificity protein phosphatase PTEN",
+   "role": "A phosphatase that restrains the PI3K-AKT growth pathway in many tissues; UniProt also names roles in how newborn neurons integrate and in synaptic plasticity.",
+   "clinvar": {
+    "count": 1340,
+    "conditions": [
+     "PTEN hamartoma tumor syndrome",
+     "Hereditary cancer-predisposing syndrome",
+     "Cowden syndrome 1"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "5728",
+    "chrom": "10",
+    "start": 87863625,
+    "end": 87971930,
+    "accession": "NC_000010.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "5728",
+    "chrom": "10",
+    "start": 89623382,
+    "end": 89731687,
+    "accession": "NC_000010.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "SYNGAP1",
+   "group": "brain",
+   "uniprot": "Q96PV0",
+   "protein": "Ras/Rap GTPase-activating protein SynGAP",
+   "role": "A major protein of the postsynaptic density at excitatory synapses; it regulates AMPA receptor-driven currents and may help control AMPA receptor trafficking and synaptic plasticity.",
+   "clinvar": {
+    "count": 468,
+    "conditions": [
+     "Intellectual disability, autosomal dominant 5",
+     "Complex neurodevelopmental disorder",
+     "Intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "8831",
+    "chrom": "6",
+    "start": 33418167,
+    "end": 33453689,
+    "accession": "NC_000006.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "8831",
+    "chrom": "6",
+    "start": 33387842,
+    "end": 33421466,
+    "accession": "NC_000006.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "ARID1B",
+   "group": "brain",
+   "uniprot": "Q8NFD5",
+   "protein": "AT-rich interactive domain-containing protein 1B",
+   "role": "Part of the SWI/SNF chromatin-remodeling complexes, including the neural-stem-cell and neuron-specific forms that steer neuron development and dendrite growth.",
+   "clinvar": {
+    "count": 624,
+    "conditions": [
+     "Coffin-Siris syndrome 1",
+     "ARID1B-related BAFopathy",
+     "Intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 3,
+    "n_readable": 0,
+    "reasons": {
+     "strand cannot be settled from the letters": 2,
+     "no effect allele recorded": 1
+    },
+    "studies": [
+     "Lee JJ (PMID 30038396)",
+     "Londono-Correa D (PMID 42062297)",
+     "Savage JE (PMID 29942086)"
+    ],
+    "results": [
+     {
+      "rsid": "rs287879",
+      "effect_allele": "A",
+      "p_value": 8e-10,
+      "pubmed_id": "29942086",
+      "first_author": "Savage JE",
+      "accession": "GCST006250",
+      "beta": 6.136,
+      "beta_unit": "z-score",
+      "beta_direction": "decrease",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "strand cannot be settled from the letters"
+     },
+     {
+      "rsid": "rs9372015",
+      "effect_allele": "?",
+      "p_value": 3.0000000000000004e-09,
+      "pubmed_id": "42062297",
+      "first_author": "Londono-Correa D",
+      "accession": "GCST90827739",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     },
+     {
+      "rsid": "rs287883",
+      "effect_allele": "A",
+      "p_value": 3.0000000000000004e-09,
+      "pubmed_id": "30038396",
+      "first_author": "Lee JJ",
+      "accession": "GCST006572",
+      "beta": 0.0186,
+      "beta_unit": "unit",
+      "beta_direction": "decrease",
+      "ci": [
+       0.013,
+       0.025
+      ],
+      "readable": false,
+      "why": "strand cannot be settled from the letters"
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "57492",
+    "chrom": "6",
+    "start": 156776026,
+    "end": 157210779,
+    "accession": "NC_000006.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "57492",
+    "chrom": "6",
+    "start": 157097160,
+    "end": 157531913,
+    "accession": "NC_000006.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "BDNF",
+   "group": "brain",
+   "uniprot": "P23560",
+   "protein": "Neurotrophic factor BDNF precursor form",
+   "role": "A growth factor that acts through NTRK2: it supports neuron survival and growth and is a major regulator of synaptic transmission and plasticity.",
+   "clinvar": {
+    "count": 3,
+    "conditions": [
+     "Obesity"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "627",
+    "chrom": "11",
+    "start": 27654893,
+    "end": 27722030,
+    "accession": "NC_000011.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "627",
+    "chrom": "11",
+    "start": 27676440,
+    "end": 27743577,
+    "accession": "NC_000011.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "GABRA2",
+   "group": "brain",
+   "uniprot": "P47869",
+   "protein": "Gamma-aminobutyric acid receptor subunit alpha-2",
+   "role": "A subunit of the GABA-A receptor, the chloride channel through which GABA, the brain's main inhibitory transmitter, dampens nerve signaling.",
+   "clinvar": {
+    "count": 20,
+    "conditions": [
+     "Developmental and epileptic encephalopathy, 78",
+     "Alcohol dependence",
+     "Intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 1,
+    "n_readable": 0,
+    "reasons": {
+     "no effect allele recorded": 1
+    },
+    "studies": [
+     "Li M (PMID 39242605)"
+    ],
+    "results": [
+     {
+      "rsid": "rs11943905",
+      "effect_allele": "?",
+      "p_value": 2e-12,
+      "pubmed_id": "39242605",
+      "first_author": "Li M",
+      "accession": "GCST90446168",
+      "beta": null,
+      "beta_unit": "",
+      "beta_direction": "",
+      "ci": [
+       null,
+       null
+      ],
+      "readable": false,
+      "why": "no effect allele recorded"
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "2555",
+    "chrom": "4",
+    "start": 46243548,
+    "end": 46390300,
+    "accession": "NC_000004.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "2555",
+    "chrom": "4",
+    "start": 46245565,
+    "end": 46392317,
+    "accession": "NC_000004.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CHRM2",
+   "group": "brain",
+   "uniprot": "P08172",
+   "protein": "Muscarinic acetylcholine receptor M2",
+   "role": "A receptor for acetylcholine in the brain, at nerve-muscle junctions and in autonomic ganglia; it signals by inhibiting adenylate cyclase.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "1129",
+    "chrom": "7",
+    "start": 136868652,
+    "end": 137020213,
+    "accession": "NC_000007.14"
+   },
+   "span_grch37": {
+    "ncbi_gene": "1129",
+    "chrom": "7",
+    "start": 136553399,
+    "end": 136704960,
+    "accession": "NC_000007.13",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CRTC1",
+   "group": "brain",
+   "uniprot": "Q6UUV9",
+   "protein": "CREB-regulated transcription coactivator 1",
+   "role": "A coactivator of the gene-control protein CREB1; in the hippocampus it helps maintain long-term potentiation, and it may be needed for dendrite growth.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "23373",
+    "chrom": "19",
+    "start": 18683680,
+    "end": 18782333,
+    "accession": "NC_000019.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "23373",
+    "chrom": "19",
+    "start": 18794490,
+    "end": 18893143,
+    "accession": "NC_000019.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "NTRK2",
+   "group": "brain",
+   "uniprot": "Q16620",
+   "protein": "BDNF/NT-3 growth factors receptor",
+   "role": "The receptor for BDNF: it regulates neuron survival, differentiation and synapse formation, and synaptic plasticity in learning and memory.",
+   "clinvar": {
+    "count": 14,
+    "conditions": [
+     "Obesity, hyperphagia, and developmental delay",
+     "Developmental and epileptic encephalopathy, 58"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "4915",
+    "chrom": "9",
+    "start": 84668522,
+    "end": 85027054,
+    "accession": "NC_000009.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "4915",
+    "chrom": "9",
+    "start": 87283437,
+    "end": 87641969,
+    "accession": "NC_000009.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CUX1",
+   "group": "brain",
+   "uniprot": "P39880",
+   "protein": "Homeobox protein cut-like 1",
+   "role": "A gene-control protein that steers neuron differentiation in the brain, including dendrite and spine formation in the upper cortical layers.",
+   "clinvar": {
+    "count": 54,
+    "conditions": [
+     "Global developmental delay with or without impaired intellectual development",
+     "Neurodevelopmental disorder"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 1,
+    "n_readable": 0,
+    "reasons": {
+     "strand cannot be settled from the letters": 1
+    },
+    "studies": [
+     "Hill WD (PMID 29326435)"
+    ],
+    "results": [
+     {
+      "rsid": "rs1297620",
+      "effect_allele": "A",
+      "p_value": 3.0000000000000004e-09,
+      "pubmed_id": "29326435",
+      "first_author": "Hill WD",
+      "accession": "GCST005316",
+      "beta": 0.02923038,
+      "beta_unit": "unit",
+      "beta_direction": "decrease",
+      "ci": [
+       0.02,
+       0.039
+      ],
+      "readable": false,
+      "why": "strand cannot be settled from the letters"
+     }
+    ]
+   },
+   "span_grch38": {
+    "ncbi_gene": "1523",
+    "chrom": "7",
+    "start": 101816007,
+    "end": 102283958,
+    "accession": "NC_000007.14"
+   },
+   "span_grch37": {
+    "ncbi_gene": "1523",
+    "chrom": "7",
+    "start": 101459287,
+    "end": 101927250,
+    "accession": "NC_000007.13",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "RAB3B",
+   "group": "other",
+   "uniprot": "P20337",
+   "protein": "Ras-related protein Rab-3B",
+   "role": "Controls how membrane vesicles form, move and fuse inside cells; its UniProt entry names no brain-specific role.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "5865",
+    "chrom": "1",
+    "start": 51907956,
+    "end": 51990700,
+    "accession": "NC_000001.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "5865",
+    "chrom": "1",
+    "start": 52373628,
+    "end": 52456372,
+    "accession": "NC_000001.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "RAB11B",
+   "group": "other",
+   "uniprot": "Q15907",
+   "protein": "Ras-related protein Rab-11B",
+   "role": "Recycles membrane proteins, including ion channels, back to the cell surface; its UniProt entry names no brain-specific role.",
+   "clinvar": {
+    "count": 7,
+    "conditions": [
+     "Neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
+     "Neurodevelopmental abnormality"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "9230",
+    "chrom": "19",
+    "start": 8390360,
+    "end": 8404434,
+    "accession": "NC_000019.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "9230",
+    "chrom": "19",
+    "start": 8455244,
+    "end": 8469318,
+    "accession": "NC_000019.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "TSHZ1",
+   "group": "other",
+   "uniprot": "Q6ZSZ6",
+   "protein": "Teashirt homolog 1",
+   "role": "Probably a developmental gene-control protein; UniProt describes its role only in general terms.",
+   "clinvar": {
+    "count": 1,
+    "conditions": [
+     "Aural atresia, congenital"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "10194",
+    "chrom": "18",
+    "start": 75210797,
+    "end": 75289944,
+    "accession": "NC_000018.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "10194",
+    "chrom": "18",
+    "start": 72922752,
+    "end": 73001899,
+    "accession": "NC_000018.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "TARDBP",
+   "group": "other",
+   "uniprot": "Q13148",
+   "protein": "TAR DNA-binding protein 43",
+   "role": "Processes RNA, including RNAs for proteins that neurons need to survive and for proteins tied to neurodegenerative diseases; its UniProt entry names no brain-development role.",
+   "clinvar": {
+    "count": 25,
+    "conditions": [
+     "Amyotrophic lateral sclerosis type 10",
+     "Frontotemporal lobar degeneration with TDP43 inclusions, TARDBP-related",
+     "Frontotemporal dementia with TDP43 inclusions, TARDBP-related"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "23435",
+    "chrom": "1",
+    "start": 11012654,
+    "end": 11030528,
+    "accession": "NC_000001.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "23435",
+    "chrom": "1",
+    "start": 11072711,
+    "end": 11085549,
+    "accession": "NC_000001.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "MTHFD1",
+   "group": "other",
+   "uniprot": "P11586",
+   "protein": "C-1-tetrahydrofolate synthase, cytoplasmic",
+   "role": "A folate enzyme that supplies the one-carbon units used to make DNA building blocks and amino acids.",
+   "clinvar": {
+    "count": 41,
+    "conditions": [
+     "Combined immunodeficiency and megaloblastic anemia with or without hyperhomocysteinemia",
+     "Neural tube defects, folate-sensitive",
+     "Severe combined immunodeficiency disease"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "4522",
+    "chrom": "14",
+    "start": 64388353,
+    "end": 64460025,
+    "accession": "NC_000014.9"
+   },
+   "span_grch37": {
+    "ncbi_gene": "4522",
+    "chrom": "14",
+    "start": 64855071,
+    "end": 64926743,
+    "accession": "NC_000014.8",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "MTHFD2",
+   "group": "other",
+   "uniprot": "P13995",
+   "protein": "Bifunctional methylenetetrahydrofolate dehydrogenase/cyclohydrolase, mitochondrial",
+   "role": "A mitochondrial enzyme of folate (one-carbon) metabolism.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "10797",
+    "chrom": "2",
+    "start": 74198615,
+    "end": 74217565,
+    "accession": "NC_000002.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "10797",
+    "chrom": "2",
+    "start": 74425742,
+    "end": 74444692,
+    "accession": "NC_000002.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "SPATA16",
+   "group": "other",
+   "uniprot": "Q9BXB7",
+   "protein": "Spermatogenesis-associated protein 16",
+   "role": "Takes part in forming the sperm acrosome; UniProt calls it essential for sperm development and male fertility.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "83893",
+    "chrom": "3",
+    "start": 172889357,
+    "end": 173141235,
+    "accession": "NC_000003.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "83893",
+    "chrom": "3",
+    "start": 172607147,
+    "end": 172859025,
+    "accession": "NC_000003.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "OVOL2",
+   "group": "other",
+   "uniprot": "Q9BRP0",
+   "protein": "Transcription factor Ovo-like 2",
+   "role": "A gene-control protein that keeps epithelial (lining) cells in their identity; it also promotes neuron differentiation.",
+   "clinvar": {
+    "count": 4,
+    "conditions": [
+     "Posterior polymorphous corneal dystrophy 1"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "58495",
+    "chrom": "20",
+    "start": 18024152,
+    "end": 18059188,
+    "accession": "NC_000020.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "58495",
+    "chrom": "20",
+    "start": 18004796,
+    "end": 18039832,
+    "accession": "NC_000020.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "SP140",
+   "group": "other",
+   "uniprot": "Q13342",
+   "protein": "Nuclear body protein SP140",
+   "role": "A nuclear-body protein that may regulate genes through chromatin; UniProt links it to leukemia and viral infection.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "11262",
+    "chrom": "2",
+    "start": 230186151,
+    "end": 230316571,
+    "accession": "NC_000002.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "11262",
+    "chrom": "2",
+    "start": 231090451,
+    "end": 231177930,
+    "accession": "NC_000002.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "ZNF580",
+   "group": "other",
+   "uniprot": "Q9UK33",
+   "protein": "Zinc finger protein 580",
+   "role": "Regulates the growth and migration of blood-vessel lining cells and may play a role in inflammation.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "51157",
+    "chrom": "19",
+    "start": 55641002,
+    "end": 55643470,
+    "accession": "NC_000019.10"
+   },
+   "span_grch37": {
+    "ncbi_gene": "51157",
+    "chrom": "19",
+    "start": 56152368,
+    "end": 56154836,
+    "accession": "NC_000019.9",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "KDM5C",
+   "group": "other",
+   "uniprot": "P41229",
+   "protein": "Lysine-specific demethylase 5C",
+   "role": "Removes methyl marks from histone H3 to switch genes off, among them neuronal genes it represses together with REST; its UniProt entry names no brain-development role. X-linked.",
+   "clinvar": {
+    "count": 209,
+    "conditions": [
+     "Syndromic X-linked intellectual disability Claes-Jensen type",
+     "Spastic paraplegia",
+     "Intellectual disability"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "8242",
+    "chrom": "X",
+    "start": 53176277,
+    "end": 53225207,
+    "accession": "NC_000023.11"
+   },
+   "span_grch37": {
+    "ncbi_gene": "8242",
+    "chrom": "X",
+    "start": 53205459,
+    "end": 53254389,
+    "accession": "NC_000023.10",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "HLA-DRB1",
+   "group": "other",
+   "uniprot": "P01911",
+   "protein": "HLA class II histocompatibility antigen, DRB1 beta chain",
+   "role": "Part of the HLA class II molecule that shows fragments of foreign proteins to helper T cells, steering the immune response.",
+   "clinvar": {
+    "count": 3,
+    "conditions": [
+     "Multiple sclerosis, susceptibility to",
+     "Pulmonary artery atresia"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "3123",
+    "chrom": "6",
+    "start": 32578775,
+    "end": 32589848,
+    "accession": "NC_000006.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "3123",
+    "chrom": "6",
+    "start": 32546552,
+    "end": 32557625,
+    "accession": "NC_000006.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "ATP2B1",
+   "group": "other",
+   "uniprot": "P20020",
+   "protein": "Plasma membrane calcium-transporting ATPase 1",
+   "role": "Pumps calcium out of cells; it helps regulate blood pressure and bone mineralization, and UniProt says it may play a role in synaptic transmission.",
+   "clinvar": {
+    "count": 50,
+    "conditions": [
+     "Intellectual developmental disorder, autosomal dominant 66",
+     "Neurodevelopmental disorder",
+     "Periventricular nodular heterotopia"
+    ]
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "490",
+    "chrom": "12",
+    "start": 89588049,
+    "end": 89709366,
+    "accession": "NC_000012.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "490",
+    "chrom": "12",
+    "start": 89981826,
+    "end": 90103143,
+    "accession": "NC_000012.11",
+    "annotation_release": "RS_2024_09"
+   }
+  },
+  {
+   "gene": "CPEB2",
+   "group": "other",
+   "uniprot": "Q7Z5Q1",
+   "protein": "Cytoplasmic polyadenylation element-binding protein 2",
+   "role": "May control the translation of stored messenger RNAs in developing sperm cells; also needed for cell division.",
+   "clinvar": {
+    "count": 0,
+    "conditions": []
+   },
+   "gwas": {
+    "n_genome_wide": 0,
+    "n_readable": 0,
+    "reasons": {},
+    "studies": [],
+    "results": []
+   },
+   "span_grch38": {
+    "ncbi_gene": "132864",
+    "chrom": "4",
+    "start": 15002481,
+    "end": 15070151,
+    "accession": "NC_000004.12"
+   },
+   "span_grch37": {
+    "ncbi_gene": "132864",
+    "chrom": "4",
+    "start": 15004105,
+    "end": 15071775,
+    "accession": "NC_000004.11",
+    "annotation_release": "RS_2024_09"
+   }
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+  "gene": "PHOX2B",
+  "disease_names": [
+    "Congenital central hypoventilation syndrome (CCHS; Ondine curse), including late-onset CCHS",
+    "Hirschsprung disease and neuroblastoma association in CCHS"
+  ],
+  "inheritance": "AD (usually de novo; affected people are described as having a 20/N genotype)",
+  "catalog_motif": "(GCN)*",
+  "source_motif_and_strand": "GeneReviews counts GCN codons (alanine) in the PHOX2B exon 3 polyalanine tract (N = any nucleotide; all four have been observed). The catalog uses the same degenerate motif (GCN)* on the plus strand, so counts map 1:1. Catalog reference tract is 20 units (60 bp), exactly the chapter's common normal allele (20).",
+  "bands": [
+    [
+      0,
+      19,
+      "indeterminate"
+    ],
+    [
+      20,
+      20,
+      "normal"
+    ],
+    [
+      21,
+      23,
+      "indeterminate"
+    ],
+    [
+      24,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Congenital Central Hypoventilation Syndrome (Last Update: Last Update: January 28, 2021)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1427/",
+      "quote": "Normal. 20 GCN (alanine) repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: 20 is most common; alleles with 9 (elsewhere 7), 13, 14 and 15 GCN repeats have been reported but not associated with CCHS. Sizes 0-19 are therefore not banded normal: only those reported sizes are described, so 0-19 is indeterminate."
+    },
+    {
+      "source": "GeneReviews, Congenital Central Hypoventilation Syndrome (Last Update: Last Update: January 28, 2021)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1427/",
+      "quote": "Individuals with 21-23 GCN repeats have not been described with CCHS to date",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: clinical significance not known."
+    },
+    {
+      "source": "GeneReviews, Congenital Central Hypoventilation Syndrome (Last Update: Last Update: January 28, 2021)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1427/",
+      "quote": "Individuals with 24 GCN repeats and a subset of individuals with 25 GCN repeats may have a very mild phenotype with delayed onset",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Listed under 'Full penetrance, Later onset'; chapter says individuals with 26-33 repeats, and most with 25, present in the newborn period; largest known is 33."
+    }
+  ],
+  "caveats": "Count is only part of the picture: non-polyalanine repeat expansion mutations (frameshift, missense, nonsense, splice and stop variants, plus partial or whole-gene deletions) also cause CCHS and are invisible to a repeat count, so a normal 20/20 does not exclude CCHS. Severity tracks size: 24 and a subset of 25 repeats can cause very mild or delayed-onset disease (sometimes unmasked only by respiratory depressants or severe lung illness); 26-33 and most 25 present in the newborn period. Affected people carry a 20/N genotype by convention. Associated Hirschsprung disease and neural-crest tumors vary with genotype.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. The whole relevant range (20-33 = 60-99 bp) fits inside one 150 bp read, so spanning reads should size alleles to the unit, which matters because the 20 vs 24/25 boundary is only 4-5 units. Not tested here; the degenerate N motif may complicate alignment (unverified). NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Confirm EH handles the degenerate (GCN)* motif and counts the three separate GC-rich runs the way the chapter counts total alanines.",
+    "Open-ended top band (33 is the largest known)."
+  ]
+}

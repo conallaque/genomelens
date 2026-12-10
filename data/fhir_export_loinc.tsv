@@ -1,0 +1,34 @@
+loinc_num	kind	long_common_name	status	loinc_version	used_for
+84413-4	test	Genotype display name	TRIAL	2.83	the code of a pharmacogenomic genotype Observation
+53034-5	test	Allelic state	ACTIVE	2.83	the allelic state of one variant
+81247-9	test	Master HL7 genetic variant reporting panel	TRIAL	2.83	the code of the report
+51963-7	test	Medication assessed [ID]	ACTIVE	2.83	the code of a drug recommendation Observation
+69548-6	test	Genetic variant assessment	ACTIVE	2.83	the code of a carrier Observation
+48018-6	test	Gene studied [ID]	ACTIVE	2.83	the gene a carrier Observation is about
+48005-3	test	Amino acid change (pHGVS)	ACTIVE	2.83	the protein change of a carrier variant
+81252-9	test	Discrete genetic variant	TRIAL	2.83	one variant, by its dbSNP identifier
+21619-2	test	APOE gene mutations found [Identifier] in Blood or Tissue by Targeted gene mutation analysis Nominal	ACTIVE	2.83	the code of the APOE Observation
+104665-5	test	DPYD Activity Score in Blood or Tissue	ACTIVE	2.83	the activity score of DPYD
+104666-3	test	CYP2B6 Activity Score in Blood or Tissue	ACTIVE	2.83	the activity score of CYP2B6
+104667-1	test	CYP2C19 Activity Score in Blood or Tissue	ACTIVE	2.83	the activity score of CYP2C19
+104668-9	test	CYP2C9 Activity Score in Blood or Tissue	ACTIVE	2.83	the activity score of CYP2C9
+104669-7	test	CYP2D6 Activity Score in Blood or Tissue	ACTIVE	2.83	the activity score of CYP2D6
+50956-2	test	HLA-B*57:01 [Presence]	ACTIVE	2.83	HLA-B*57:01 present
+79711-8	test	HLA-B*58:01 [Presence] in Blood or Tissue	ACTIVE	2.83	HLA-B*58:01 present
+57979-7	test	HLA-B*15:02 [Presence]	ACTIVE	2.83	HLA-B*15:02 present
+79712-6	test	HLA-A*31:01 [Presence] in Blood or Tissue	ACTIVE	2.83	HLA-A*31:01 present
+4821-5	test	HLA-B27 [Presence]	ACTIVE	2.83	HLA-B27 present
+59029-9	test	HLA-DRB1*15:01 [Presence]	ACTIVE	2.83	HLA-DRB1*15:01 present
+63558-1	test	HLA-DQB1*06:02 [Presence]	ACTIVE	2.83	HLA-DQB1*06:02 present
+44726-8	test	HLA-B51 [Presence]	ACTIVE	2.83	HLA-B51 present
+41283-3	test	HLA-DQ8 [Presence]	ACTIVE	2.83	HLA-DQ8 present
+LA6705-3	answer	Homozygous		2.83	the variant allele is homozygous
+LA6706-1	answer	Heterozygous		2.83	the variant allele is heterozygous
+LA9633-4	answer	Present		2.83	the finding is present
+LA9634-2	answer	Absent		2.83	the finding is absent
+LA21356-3	answer	APOE e2/e2		2.83	APOE e2/e2
+LA21357-1	answer	APOE e2/e3		2.83	APOE e2/e3
+LA21361-3	answer	APOE e2/e4		2.83	APOE e2/e4
+LA21358-9	answer	APOE e3/e3 (wild type)		2.83	APOE e3/e3
+LA21359-7	answer	APOE e3/e4		2.83	APOE e3/e4
+LA21360-5	answer	APOE e4/e4		2.83	APOE e4/e4

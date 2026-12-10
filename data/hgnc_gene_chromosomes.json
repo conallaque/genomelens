@@ -1,0 +1,2170 @@
+{
+ "source": "HGNC complete set (https://www.genenames.org, CC0), file last modified 2026-11-23, downloaded 2026-11-28 from storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt: 17037207 bytes, SHA-256 46b83736ec351f15e22331575dce2f08416c5233765b26a08c65e6b42e56b651. Only entries with status Approved; the chromosome is the one in the entry's `location`.",
+ "not_in_hgnc": [
+  "DGKB-TMEM195",
+  "OCA2-HERC2",
+  "TERT-CLPTM1L"
+ ],
+ "genes": {
+  "ABCA1": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "ABCA7": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "ABCB1": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "ABCC11": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "ABCC9": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "ABCG2": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "ABCG8": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "ABO": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "ACADM": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "ACE": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "ACTN3": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "ACVR1B": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "ADA": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "ADH1B": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "ADH1C": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "ADIPOQ": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "ADORA2A": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "ADRA2A": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "ADRB1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "ADRB2": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "ADRB3": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "AGT": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "AGTR1": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "AHR": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "ALDH2": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "ALDOB": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "ALS2CR12": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "FLACC1"
+   ]
+  },
+  "AMPD1": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "ANK3": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "ANKLE1": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "ANKS1A": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "APC": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "APOA2": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "APOB": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "APOE": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "AR": {
+   "chromosomes": [
+    "X"
+   ],
+   "via": "approved symbol"
+  },
+  "ARMS2": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "ASIP": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "ASPA": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "ATG16L1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "ATM": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "ATP2B1": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "ATP7B": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "B3GLCT": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "BCHE": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "BCKDHA": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "BCKDHB": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "BCMO1": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "BCO1"
+   ]
+  },
+  "BDNF": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "BIN1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "BMP4": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "BRCA1": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "BRCA2": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "BTBD9": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "BTD": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "CABCOCO1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CACNA1C": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "CALCR": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "CASS4": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "CATSPER1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "CBLB": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "CCL2": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "CCR2": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "CCR5": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "CCR6": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "CD226": {
+   "chromosomes": [
+    "18"
+   ],
+   "via": "approved symbol"
+  },
+  "CD36": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "CDH1": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "CDKAL1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "CDKN2B-AS1": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "CEP68": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "CEP89": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "CES1": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "CETP": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "CFH": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "CFTR": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "CHEK2": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "CHRNA3": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "CHRNA5": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "CLDN14": {
+   "chromosomes": [
+    "21"
+   ],
+   "via": "approved symbol"
+  },
+  "CLEC16A": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "CLOCK": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "CLU": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "COL1A1": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "COL4A1": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "COL5A1": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "COMT": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "CR1": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "CRHR1": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "CSK": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "CTLA4": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "CUBN": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CXCL12": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP17A1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP19A1": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP1A1": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP1A2": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP1B1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP21A2": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP2B6": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP2C19": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP2C9": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP2D6": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP2E1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP2R1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP3A4": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP3A5": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "CYP4F2": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "DBH": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "DDB2": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "DHX58": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "DIO1": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "DIO2": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "DPYD": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "DRD2": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "DRD3": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "DRD4": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "DVL3": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "EDAR": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "ESR1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "F11": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "F2": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "F5": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "F7": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "FADS1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "FGF21": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "FGFR2": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "FKBP5": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "FLG": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "FOXE1": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "FOXO3": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "FSHR": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "FTO": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "FUT2": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "G6PD": {
+   "chromosomes": [
+    "X"
+   ],
+   "via": "approved symbol"
+  },
+  "GALT": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "GBA": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "GBA1"
+   ]
+  },
+  "GC": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "GCK": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "GDF5": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "GIPR": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "GJB2": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "GJD2": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "GLUL": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "GNB3": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "GPX1": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "GSDMB": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "GSTA1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "GSTM1": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "GSTP1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "HBB": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "HDAC9": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "HERC2": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "HEXA": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "HFE": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "HHEX": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "HHIP": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "HK1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "HLA-C": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "HLA-DQA1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "HLA-DQB1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "HLA-DRB1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "HMG20A": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "HMOX1": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "HNF4A": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "HSD17B3": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "HTR1A": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "HTR2A": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "HTRA1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "IFIH1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "IFNG": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "IL10": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "IL13": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "IL17A": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "IL17F": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "IL1A": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "IL1B": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "IL1RL1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "IL33R"
+   ]
+  },
+  "IL23R": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "IL2RA": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "IL2RB": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "IL33": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "IL4": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "IL6": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "IL6R": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "IL7R": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "IL8": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "CXCL8"
+   ]
+  },
+  "IRF4": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "IRF5": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "IRF6": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "IRF7": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "IRS1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "ITGAM": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "ITGB3": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "ITIH3": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "JAZF1": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "KCNH7": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "KCNJ11": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "KCNQ1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "KIAA1109": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "BLTP1"
+   ]
+  },
+  "KIF21B": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "KIF6": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "KITLG": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "KLK3": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "LCT": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "LDLR": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "LEPR": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "LIPC": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "LOXL1": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "LPA": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "LPL": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "LRP5": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "LRRK2": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "LSP1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "LTA": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "MAEA": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "MAOA": {
+   "chromosomes": [
+    "X"
+   ],
+   "via": "approved symbol"
+  },
+  "MAP3K1": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "MC1R": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "MC4R": {
+   "chromosomes": [
+    "18"
+   ],
+   "via": "approved symbol"
+  },
+  "MCM6": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "MEF2C": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "MEFV": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "MIA3": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "MICA": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "MIR196A2": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "MLH1": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "MMP1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "MMP9": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "MORF4L1": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "MS4A6A": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "MSMB": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "MT1A": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "MT2A": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "MTHFD1": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "MTHFR": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "MTNR1B": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "MTR": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "MTRR": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "NAT2": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "NBPF3": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "NFIA": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "NOD2": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "NOS3": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "NQO1": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "NR3C1": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "NR3C2": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "NUDT15": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "OBFC1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "STN1"
+   ]
+  },
+  "OCA2": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "OGG1": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "OLFM4": {
+   "chromosomes": [
+    "13"
+   ],
+   "via": "approved symbol"
+  },
+  "OPRM1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "OR2M7": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "OR6A2": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "ORMDL3": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "OXTR": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "P2RX7": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "PAH": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "PBRM1": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "PCLO": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "PCSK1": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "PCSK9": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "PEMT": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "PER1": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "PER2": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "PER3": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "PHACTR1": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "PICALM": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "PIGU": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "PITX2": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "PLCE1": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "PNPLA3": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "POR": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "PPARA": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "PPARG": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "PPARGC1A": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "PRDM16": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "PRNP": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "PSORS1C3": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "PTK2B": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "PTPN2": {
+   "chromosomes": [
+    "18"
+   ],
+   "via": "approved symbol"
+  },
+  "PTPN22": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "RAD51": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "RHPN2": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "SERPINA1": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "SH2B3": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "SHBG": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "SHMT1": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC19A1": {
+   "chromosomes": [
+    "21"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC24A4": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC24A5": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC26A4": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC2A9": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC30A8": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC45A2": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC4A1": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC6A15": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC6A2": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC6A3": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "SLC6A4": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "SLCO1B1": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "SMAD3": {
+   "chromosomes": [
+    "15"
+   ],
+   "via": "approved symbol"
+  },
+  "SMAD7": {
+   "chromosomes": [
+    "18"
+   ],
+   "via": "approved symbol"
+  },
+  "SMPD1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "SNAP25": {
+   "chromosomes": [
+    "20"
+   ],
+   "via": "approved symbol"
+  },
+  "SNCA": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "SOD1": {
+   "chromosomes": [
+    "21"
+   ],
+   "via": "approved symbol"
+  },
+  "SOD2": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "SORL1": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "SORT1": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "SPATA16": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "SRD5A2": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "SRR": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "STAT3": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "STAT4": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "TAS2R38": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "TCF7L2": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "TCN2": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "TERT": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "TF": {
+   "chromosomes": [
+    "3"
+   ],
+   "via": "approved symbol"
+  },
+  "TFR2": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "TGFB1": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "TMPRSS6": {
+   "chromosomes": [
+    "22"
+   ],
+   "via": "approved symbol"
+  },
+  "TNF": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "TNFA": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "previous symbol",
+   "current": [
+    "TNF"
+   ]
+  },
+  "TOMM40": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "TOX3": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "TP53": {
+   "chromosomes": [
+    "17"
+   ],
+   "via": "approved symbol"
+  },
+  "TPH2": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "TPMT": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "TREM2": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "TRIB1": {
+   "chromosomes": [
+    "8"
+   ],
+   "via": "approved symbol"
+  },
+  "TSHR": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "TSLP": {
+   "chromosomes": [
+    "5"
+   ],
+   "via": "approved symbol"
+  },
+  "TYR": {
+   "chromosomes": [
+    "11"
+   ],
+   "via": "approved symbol"
+  },
+  "TYRP1": {
+   "chromosomes": [
+    "9"
+   ],
+   "via": "approved symbol"
+  },
+  "UBASH3A": {
+   "chromosomes": [
+    "21"
+   ],
+   "via": "approved symbol"
+  },
+  "UGT1A1": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "UGT2B15": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "UGT2B17": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "UMOD": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "VAV3": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "VDR": {
+   "chromosomes": [
+    "12"
+   ],
+   "via": "approved symbol"
+  },
+  "VEGFA": {
+   "chromosomes": [
+    "6"
+   ],
+   "via": "approved symbol"
+  },
+  "VKORC1": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "VTI1A": {
+   "chromosomes": [
+    "10"
+   ],
+   "via": "approved symbol"
+  },
+  "WDR12": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  },
+  "WFS1": {
+   "chromosomes": [
+    "4"
+   ],
+   "via": "approved symbol"
+  },
+  "WNT4": {
+   "chromosomes": [
+    "1"
+   ],
+   "via": "approved symbol"
+  },
+  "XRCC1": {
+   "chromosomes": [
+    "19"
+   ],
+   "via": "approved symbol"
+  },
+  "XRCC2": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "XRCC3": {
+   "chromosomes": [
+    "14"
+   ],
+   "via": "approved symbol"
+  },
+  "ZCWPW1": {
+   "chromosomes": [
+    "7"
+   ],
+   "via": "approved symbol"
+  },
+  "ZFHX3": {
+   "chromosomes": [
+    "16"
+   ],
+   "via": "approved symbol"
+  },
+  "ZNF804A": {
+   "chromosomes": [
+    "2"
+   ],
+   "via": "approved symbol"
+  }
+ }
+}

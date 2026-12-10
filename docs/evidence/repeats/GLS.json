@@ -1,0 +1,54 @@
+{
+  "gene": "GLS",
+  "disease_names": [
+    "Glutaminase deficiency (GLS 5' UTR GCA repeat expansion)"
+  ],
+  "inheritance": "Reported in three unrelated patients; the expanded allele was maternally inherited in at least the proband tested; mode of inheritance not established in the text read",
+  "catalog_motif": "(GCA)*",
+  "source_motif_and_strand": "van Kuilenburg 2019 counts GCA repeats in the 5' UTR of GLS; the catalog writes GCA too (same string), so counts map 1:1. Catalog reference tract is 16 units (48 bp), matching the paper's upper mode (bimodal at 8 and 16).",
+  "band_basis": "OBSERVED RANGES from one discovery paper (three patients); no cutoff exists.",
+  "bands": [
+    [
+      0,
+      4,
+      "indeterminate"
+    ],
+    [
+      5,
+      26,
+      "normal"
+    ],
+    [
+      27,
+      null,
+      "indeterminate"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "N Engl J Med 2019, 'Glutaminase Deficiency Caused by Short Tandem Repeat Expansion in GLS' (title checked)",
+      "pmid_or_url": "PMID 30970188 (PMC8819703)",
+      "quote": "The repeat number ranged from 5 to 26 in the majority of persons who were assayed, with a bimodal distribution centered at 8 and 16",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. The same sentence continues: 12 outliers had 26 to 38 repeats."
+    },
+    {
+      "source": "N Engl J Med 2019 (same paper)",
+      "pmid_or_url": "PMID 30970188 (PMC8819703)",
+      "quote": "Repeat PCR assays with the use of primers flanking the GCA repeat showed major expansion products of approximately 680, 900, and 1500 repeats",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. In blood of the three probands."
+    },
+    {
+      "source": "N Engl J Med 2019 (same paper)",
+      "pmid_or_url": "PMID 30970188 (PMC8819703)",
+      "quote": "we identified a trinucleotide expansion consisting of more than 90 GCAs",
+      "how_read": "Read directly (PMC page text). The sentence begins 'Applying Expansion Hunter, which detects expansions in genome-sequence data in a locus-specific manner,' so this is ExpansionHunter's own output on short-read WGS: only a lower bound ('more than 90') for an allele PCR measured at about 680 to 1500. The paper also says only one unaffected person among 8,295 genomes had a similarly large expansion."
+    }
+  ],
+  "caveats": "Only three patients are described, so there is no validated threshold: bands are the observed normal range (5-26, with 26-38 outliers of unknown significance) and everything above is indeterminate. A short-read count above 90 is a LOWER BOUND, since PCR gave 680-1500 in the patients; one unaffected person among 8,295 genomes carried a similarly large expansion, so a large count alone is not proof of disease. Expansions show somatic heterogeneity (400-1100 repeats in fibroblasts versus larger in blood).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. The paper's own use of ExpansionHunter is the best evidence here: on short-read WGS it reported 'more than 90 GCAs' for alleles that PCR sized at about 680-1500 repeats, i.e., EH gives a lower bound for the pathogenic alleles at this locus (read directly). Normal alleles (5-26 = up to 78 bp) are sized directly. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "No guideline or consensus threshold exists in what was read; do not label GLS 'pathogenic' from a count.",
+    "The 26-38 outlier alleles are of unknown significance."
+  ]
+}

@@ -1,0 +1,23 @@
+# SPDX-FileCopyrightText: 2026 Conall R. Aque
+# SPDX-License-Identifier: LicenseRef-GenomeLens-NCREL-1.0
+# Research use only; not medical advice; provided as is, use at your own risk (LICENSE §§18–19).
+"""Moved to `tools/builders/refresh_rsid_map.py` (restructure Phase 7).
+
+This alias keeps `tools.refresh_rsid_map` working: it is the same module object as `tools.builders.refresh_rsid_map`, so imports, attributes and
+`mock.patch("tools.refresh_rsid_map.<name>")` all reach the moved code. `python -m tools.refresh_rsid_map` and `python tools/refresh_rsid_map.py` still run it.
+New code should use `tools.builders.refresh_rsid_map`.
+"""
+# GENOMELENS-MOVED-MODULE-SHIM
+import sys
+
+if __name__ == "__main__":
+    import os
+    import runpy
+    _root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # run by file path: put the repo on the path
+    if _root not in sys.path:
+        sys.path.insert(0, _root)
+    runpy.run_module("tools.builders.refresh_rsid_map", run_name="__main__", alter_sys=True)
+else:
+    from tools.builders import refresh_rsid_map as _moved
+
+    sys.modules[__name__] = _moved

@@ -1,0 +1,16 @@
+marker	pos	rcrs_base	ancestral	derived	defines	level	phylotree_node	source	retrieved	notes
+T489C	489	T	T	C	M	macro	M	PhyloTree Build 17 (M.htm)	2026-09-12	M = T489C, C10400T, T14783C, G15043A
+C10400T	10400	C	C	T	M	macro	M	PhyloTree Build 17 (M.htm)	2026-09-12	corrected from A10400G; rCRS carries C
+T4216C	4216	T	T	C	R2'JT	major	R2'JT	PhyloTree Build 17 (JT.htm)	2026-09-12	defines R2'JT, the ancestor of JT — NOT JT itself
+A11251G	11251	A	A	G	JT	major	JT	PhyloTree Build 17 (JT.htm)	2026-09-12	JT = A11251G, C15452a, T16126C; module previously assigned this to T
+A10398G	10398	A	A	G	J	major	J	PhyloTree Build 17 (JT.htm)	2026-09-12	recurrent (marked ! in PhyloTree); supporting evidence only
+G13708A	13708	G	G	A	J	major	J	PhyloTree Build 17 (JT.htm)	2026-09-12	dbSNP rs28359178 maps here
+T10463C	10463	T	T	C	T	major	T	PhyloTree Build 17 (JT.htm)	2026-09-12	dbSNP rs28358279 maps here
+G13368A	13368	G	G	A	T	major	T	PhyloTree Build 17 (JT.htm)	2026-09-12	
+G14905A	14905	G	G	A	T	major	T	PhyloTree Build 17 (JT.htm)	2026-09-12	
+A15607G	15607	A	A	G	T	major	T	PhyloTree Build 17 (JT.htm)	2026-09-12	
+G15928A	15928	G	G	A	T	major	T	PhyloTree Build 17 (JT.htm)	2026-09-12	
+A4917G	4917	A	A	G	T	major	T	PhyloTree Build 17 (JT.htm)	2026-09-12	
+T7028C	7028	C	T	C	H	major	H	PhyloTree Build 17 (R0.htm)	2026-09-12	rCRS IS haplogroup H: the H-defining state equals the reference base
+G4580A	4580	G	G	A	V	major	V	PhyloTree Build 17 (R0.htm)	2026-09-12	corrected from C4580T; rCRS carries G
+A12308G	12308	A	A	G	U	major	U	PhyloTree Build 17 (U.htm)	2026-09-12	U = A11467G, A12308G, G12372A

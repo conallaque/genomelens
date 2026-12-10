@@ -1,0 +1,5 @@
+{
+ "schema": "genomelens-clingen-reviewed-changes/1",
+ "what_this_is": "Changes of the ClinGen sync that tools/builders/build_clingen_validity.py stops on (a downgrade, a lost curation, a Disputed, Refuted or No Known Disease Relationship classification, a change across the urologic reporting threshold) once someone has reviewed them: each entry names the condition, the gene, the classification it moves to, who decided and why. A downgrade of a gene the reports print is decided by the coordinator first.",
+ "changes": []
+}

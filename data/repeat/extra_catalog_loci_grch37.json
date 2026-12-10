@@ -1,0 +1,15 @@
+{
+ "_meta": {
+  "why": "The GRCh37 form of the loci this repository adds to the pinned ExpansionHunter v5.0.0 catalog (data/repeat/extra_catalog_loci.json is the GRCh38 form). Each entry's region is its GRCh38 region moved by the offset of the assembly mapping, with bare contig names, as the pinned tool's own grch37 catalog has them (core/repeat_eh.py::load_catalog(tool_root, 'grch37')).",
+  "added": "2026-12-04, Lane D (RC9 step 2, E-713)",
+  "HOXD13": "GRCh38 2:176093058-176093103 maps to GRCh37 2:176957786-176957831 (Ensembl assembly mapping, one piece of the same length). The 30 bases either side are identical in GRCh38.fa and hs37d5.fa, and the 46 bases of the alanine tract are the same sequence (checked when this file was made)."
+ },
+ "loci": [
+  {
+   "LocusId": "HOXD13",
+   "LocusStructure": "(GCN)*",
+   "ReferenceRegion": "2:176957786-176957831",
+   "VariantType": "Repeat"
+  }
+ ]
+}

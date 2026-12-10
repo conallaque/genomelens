@@ -1,0 +1,746 @@
+{
+  "execution": {
+    "total_findings": 40,
+    "economic_functions_executed": 40,
+    "function_errors": 0,
+    "silently_dropped": 0,
+    "fake_zero_placeholders": 0,
+    "unclassified": 0,
+    "model_gap": 0,
+    "model_conflict": 0
+  },
+  "counts": {
+    "display_rows": 40,
+    "unique_economic_pathways": 23,
+    "defensibly_monetized_findings": 0,
+    "by_disposition": {
+      "conditional": 8,
+      "reproductive_only": 1,
+      "evidence_gap": 23,
+      "scenario_model": 3,
+      "not_economically_applicable": 2,
+      "refused_or_error": 3
+    }
+  },
+  "pgx_semantics": {
+    "pathways": 9,
+    "semantics_established": 9,
+    "values_sourced": 0,
+    "model_defaults": 9,
+    "verified_anchors": 8,
+    "anchors_usable_as_lifetime_prx": 0
+  },
+  "exposure_reconstruction": {
+    "pathways": 8,
+    "reconstructed": 5,
+    "not_reconstructed": 3,
+    "window_years": 40,
+    "all_defaults_within_bracket": true,
+    "any_bracket_pins_a_point": false,
+    "widths_fold": {
+      "clopidogrel": 31.0,
+      "warfarin_dosing": 36.2,
+      "simvastatin_myopathy_avoidance": 27.1,
+      "codeine_antidepressant_metabolism": 7.5,
+      "tacrolimus_dosing": 37.9
+    },
+    "ex_ante_formable": false,
+    "why": "a bracket spanning roughly thirtyfold cannot weight a conditional value into an expected one without inventing precision"
+  },
+  "intervention_effects": {
+    "pathways_with_evidence_reviewed": 7,
+    "registered_rrr_supported": 2,
+    "effect_looked_for_and_not_found": 2,
+    "right_kind_but_not_significant": 1,
+    "unsupported": [
+      "clopidogrel",
+      "nudt15_thiopurine_dosing",
+      "simvastatin_myopathy_avoidance",
+      "tacrolimus_dosing",
+      "warfarin_dosing"
+    ],
+    "gates": {
+      "abacavir": "SUPPORTED",
+      "clopidogrel": "EFFECT_NOT_SIGNIFICANT",
+      "nudt15_thiopurine_dosing": "EFFECT_WRONG_OUTCOME",
+      "simvastatin_myopathy_avoidance": "EFFECT_NOT_ESTABLISHED",
+      "tacrolimus_dosing": "EFFECT_NOT_ESTABLISHED",
+      "thiopurines_azathioprine_6_mercaptopurine": "SUPPORTED",
+      "warfarin_dosing": "EFFECT_WRONG_OUTCOME"
+    }
+  },
+  "model_selection": {
+    "pathways": 9,
+    "direct_published": 1,
+    "synthesized": 2,
+    "none_available": 6
+  },
+  "selected_models": [
+    {
+      "pathway": "abacavir",
+      "basis": "SYNTHESIZED_DECISION_MODEL",
+      "denominator": "per identified carrier who receives the drug",
+      "nmb": 7901.91471704,
+      "comparator": "usual care: standard label-based selection and dosing, clinical monitoring, switch after failure or toxicity",
+      "why_selected": "No published evaluation prices this decision, so a two-arm model is synthesized and labeled as such.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "clopidogrel",
+      "basis": "DIRECT_PUBLISHED_ECONOMIC_MODEL",
+      "denominator": "per patient TESTED",
+      "nmb": 922.8556529684413,
+      "comparator": "observed usual care: 74% clopidogrel, 5% prasugrel, 21% ticagrelor, no genotyping",
+      "why_selected": "A published evaluation prices this exact decision against observed usual care and counts the harm the intervention causes. Its parameters were estimated for this question rather than chosen here.",
+      "alternative_considered": "The synthesized two-arm model, which is per identified carrier rather than per patient tested and whose inputs are order-of-magnitude defaults."
+    },
+    {
+      "pathway": "codeine_antidepressant_metabolism",
+      "basis": "NONE_AVAILABLE",
+      "denominator": null,
+      "nmb": null,
+      "comparator": null,
+      "why_selected": "No model is selected. The only candidate rests on an intervention effect that randomized trials looked for and did not find, and selection cannot rescue a refuted effect.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "fluoropyrimidine_toxicity",
+      "basis": "NONE_AVAILABLE",
+      "denominator": null,
+      "nmb": null,
+      "comparator": null,
+      "why_selected": "No published model and no registered parameters.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "irinotecan_dosing",
+      "basis": "NONE_AVAILABLE",
+      "denominator": null,
+      "nmb": null,
+      "comparator": null,
+      "why_selected": "No model is selected. The only candidate rests on an intervention effect that randomized trials looked for and did not find, and selection cannot rescue a refuted effect.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "simvastatin_myopathy_avoidance",
+      "basis": "NONE_AVAILABLE",
+      "denominator": null,
+      "nmb": null,
+      "comparator": null,
+      "why_selected": "No model is selected. The only candidate rests on an intervention effect that randomized trials looked for and did not find, and selection cannot rescue a refuted effect.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "tacrolimus_dosing",
+      "basis": "NONE_AVAILABLE",
+      "denominator": null,
+      "nmb": null,
+      "comparator": null,
+      "why_selected": "No model is selected. The only candidate rests on an intervention effect that randomized trials looked for and did not find, and selection cannot rescue a refuted effect.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "thiopurines_azathioprine_6_mercaptopurine",
+      "basis": "SYNTHESIZED_DECISION_MODEL",
+      "denominator": "per identified carrier who receives the drug",
+      "nmb": 624.8057978928,
+      "comparator": "usual care: standard label-based selection and dosing, clinical monitoring, switch after failure or toxicity",
+      "why_selected": "No published evaluation prices this decision, so a two-arm model is synthesized and labeled as such.",
+      "alternative_considered": null
+    },
+    {
+      "pathway": "warfarin_dosing",
+      "basis": "NONE_AVAILABLE",
+      "denominator": null,
+      "nmb": null,
+      "comparator": null,
+      "why_selected": "No model is selected. The only candidate rests on an intervention effect that randomized trials looked for and did not find, and selection cannot rescue a refuted effect.",
+      "alternative_considered": null
+    }
+  ],
+  "external_evidence": {
+    "scenarios_carried": 1,
+    "evaluations": 9,
+    "pathways_covered": 7,
+    "report_a_true_icer": 8,
+    "no_utility_produced": 1,
+    "transferable_without_rebasing": 2,
+    "us_based": 6
+  },
+  "double_counting": {
+    "credits_claimed": 9,
+    "distinct_intervention_outcome_pairs": 3,
+    "colliding_pairs": 3,
+    "findings_suppressed_from_value": 6,
+    "naive_total": 1190000.0,
+    "deduplicated_total": 260000.0,
+    "double_counted_avoided": 930000.0,
+    "largest_cluster": 5,
+    "clusters_unresolved": 1,
+    "unresolved": [
+      "enhanced_screening->breast_cancer"
+    ]
+  },
+  "prevent_chain": {
+    "links_recorded": 6,
+    "evidenced": 1,
+    "not_evidenced": 3,
+    "structurally_void": 2,
+    "prevent_accepts_genetic_input": false,
+    "prevent_input_count": 6,
+    "refusal_is_justified": true,
+    "fh_incremental_value": 0.0
+  },
+  "cost_utility": {
+    "cost_items": 21,
+    "cost_gaps": 2,
+    "utility_items": 13,
+    "utility_gaps": 7,
+    "charges_stored_as_costs": 0,
+    "lifetime_costs": 0,
+    "decrements_below_instrument_resolution": 2,
+    "price_years": [
+      2013,
+      2014,
+      2016,
+      2024
+    ],
+    "price_years_conflict": true,
+    "transferred_costs": [],
+    "mortality_background_registered": true,
+    "mortality_kinds_registered": 1,
+    "mortality_needs_rate_conversion": false
+  },
+  "acmg_sf": {
+    "current_version": "3.3",
+    "gene_count": 84,
+    "gene_count_previous": 81,
+    "genes_listed": 84,
+    "list_reconciles": true,
+    "added": [
+      "ABCD1",
+      "CYP27A1",
+      "PLN"
+    ],
+    "removed": [],
+    "rejected_not_removed": [
+      "ADA2",
+      "GCK",
+      "RUNX1",
+      "SLC4A1"
+    ],
+    "constraints_lost_by_table_reparse": [
+      "RYR1"
+    ],
+    "list_verified_against_mirror": true,
+    "machine_readable_licence": "CC0 1.0 Universal Public Domain Dedication",
+    "update_cadence": "annual"
+  },
+  "psa": {
+    "pathways_examined": 5,
+    "analysable": [
+      "codeine_antidepressant_metabolism",
+      "thiopurines_azathioprine_6_mercaptopurine"
+    ],
+    "monetised_but_not_analysable": [
+      "abacavir",
+      "clopidogrel"
+    ],
+    "analysable_but_already_null": [
+      "codeine_antidepressant_metabolism",
+      "thiopurines_azathioprine_6_mercaptopurine"
+    ],
+    "families_are_conventions": true,
+    "psa_would_add_information": false,
+    "why": "the pathways with published dispersion are already null, and the pathways carrying a value publish none; simulating the latter would decorate an invented standard error"
+  },
+  "validation": {
+    "total_rows": 40,
+    "certified": 40,
+    "assigned_only": 0,
+    "certification_rate": "40/40",
+    "groups": 9,
+    "rows_whose_state_could_change": 31,
+    "rows_terminal_regardless": 9,
+    "validated_does_not_mean_monetized": true
+  },
+  "quantity_contracts": {
+    "registered": 11,
+    "headline_admissible": [
+      "NMB",
+      "NPV_BENEFIT_MINUS_SPEND"
+    ],
+    "components_excluded_from_headline": [
+      "COST_AVERTED",
+      "EXPECTED_COST_OFFSET",
+      "INTERVENTION_COST",
+      "PSA_MEAN_NMB",
+      "QALY_VALUE",
+      "VOI",
+      "\u0394Cost"
+    ],
+    "sign_conflicting_usd_pairs": [
+      "COST_AVERTED|INTERVENTION_COST",
+      "COST_AVERTED|\u0394Cost",
+      "EXPECTED_COST_OFFSET|INTERVENTION_COST",
+      "EXPECTED_COST_OFFSET|\u0394Cost",
+      "INTERVENTION_COST|NMB",
+      "INTERVENTION_COST|NPV_BENEFIT_MINUS_SPEND",
+      "INTERVENTION_COST|PSA_MEAN_NMB",
+      "INTERVENTION_COST|QALY_VALUE",
+      "NMB|\u0394Cost",
+      "NPV_BENEFIT_MINUS_SPEND|\u0394Cost",
+      "PSA_MEAN_NMB|\u0394Cost",
+      "QALY_VALUE|\u0394Cost"
+    ]
+  },
+  "rrr_audit": {
+    "parameters": 10,
+    "unique_pathways": 8,
+    "registered_matching_published": 0,
+    "usable_in_a_base_case": 2,
+    "by_status": {
+      "SCENARIO_ONLY": 3,
+      "GUIDELINE_NO_EFFECT_ESTIMATE": 2,
+      "NOT_ESTABLISHED": 3,
+      "VALID_EFFECT": 2
+    },
+    "by_source_genre": {
+      "a dosing guideline": 7,
+      "a cost-effectiveness analysis": 2,
+      "a genotype-association study": 1
+    },
+    "carrying_a_pmid_in_the_registry": 0
+  },
+  "attribution": {
+    "pathways_analysed": 7,
+    "by_state": {
+      "ESTABLISHED": 1,
+      "PARTIAL": 2,
+      "REFUTED": 3,
+      "UNESTABLISHED": 1
+    },
+    "permitting_a_headline": 1,
+    "refuted_while_comparator_valid": [
+      "benefit:monogenic:ldlr",
+      "benefit:pgx:tacrolimus_dosing",
+      "benefit:prevent:ascvd_primary_prevention"
+    ],
+    "management_changes_but_outcome_does_not": [
+      "benefit:pgx:tacrolimus_dosing"
+    ]
+  },
+  "comparator_admissibility": {
+    "arms_checked": 8,
+    "by_status": {
+      "DIFFERENT_POPULATION": 2,
+      "NULL_RESULT": 2,
+      "NOT_COMPARABLE": 3,
+      "DIFFERENT_COMPARATOR": 1
+    },
+    "may_promote_strongest": [],
+    "null_results": [
+      "thiopurine_topic",
+      "tricyclic_pgx_trial"
+    ],
+    "sign_flipping": [
+      "tricyclic_pgx_trial"
+    ]
+  },
+  "precision": {
+    "parameters_assessed": 5,
+    "by_precision": {
+      "CROSSES_NULL": 2,
+      "WIDE_BUT_DIRECTIONAL": 2,
+      "TIGHT": 1
+    },
+    "supporting_a_robust_claim": [
+      "abacavir_effect"
+    ],
+    "sparse": [
+      "warfarin_bleeding"
+    ],
+    "crossing_null": [
+      "clopidogrel_effect",
+      "warfarin_bleeding"
+    ]
+  },
+  "harm_completeness": {
+    "pathways": 6,
+    "by_completeness": {
+      "MODEL_ONE_SIDED": 5,
+      "MODEL_COMPLETE": 1
+    },
+    "permitting_strongest_tier": [
+      "benefit:pgx:abacavir"
+    ],
+    "with_unmodelled_harms": [
+      "benefit:pgx:clopidogrel",
+      "benefit:pgx:irinotecan_dosing",
+      "benefit:pgx:tacrolimus_dosing",
+      "benefit:pgx:thiopurines_azathioprine_6_mercaptopurine",
+      "benefit:pgx:warfarin_dosing"
+    ],
+    "total_unmodelled_harms": 5
+  },
+  "validation_profile": {
+    "pathways": 8,
+    "headline_eligible": 0,
+    "gates_passed": {
+      "benefit:pgx:clopidogrel": 0,
+      "benefit:pgx:warfarin_dosing": 0,
+      "benefit:pgx:thiopurines_azathioprine_6_mercaptopurine": 1,
+      "benefit:pgx:abacavir": 4,
+      "benefit:pgx:tacrolimus_dosing": 0,
+      "benefit:pgx:irinotecan_dosing": 0,
+      "benefit:pgx:codeine_antidepressant_metabolism": 0,
+      "benefit:pgx:simvastatin_myopathy_avoidance": 0
+    },
+    "binding_gate_frequency": {
+      "comparator": 8,
+      "transportability": 8,
+      "attribution": 7,
+      "precision": 7,
+      "model_completeness": 7,
+      "effect": 6
+    },
+    "terminal": {
+      "EVIDENCE_GAP": 4,
+      "VALIDATED_REFUSAL": 3,
+      "VALIDATED_SCENARIO": 1
+    }
+  },
+  "acmg_reconciliation": {
+    "aligned": true,
+    "on_list_not_reported": 0,
+    "reported_not_on_list": []
+  },
+  "hfe_induction": {
+    "strata": 7,
+    "right_skewed_strata": 2,
+    "is_modellable": true,
+    "distribution": "log-normal, as the source's own analysis",
+    "conflation_factor_male": 2.6,
+    "conflation_factor_female": 41.7,
+    "counts_are_an_upper_bound": true,
+    "unmodelled": [
+      "incidental_ferritin_testing_rate",
+      "median_and_iqr",
+      "monitoring_interval_normal_ferritin",
+      "time_to_target",
+      "utility_weights"
+    ]
+  },
+  "lynch": {
+    "genes": 4,
+    "colorectal_risk_low": 0.104,
+    "colorectal_risk_high": 0.571,
+    "risk_fold_difference": 5.5,
+    "genes_whose_interval_spans_baseline": [
+      "PMS2"
+    ],
+    "uniform_protocol_overspend_on_lowest": 29292.66,
+    "interval_intensity_has_effect": false,
+    "comparator_resolved": false,
+    "unresolved": [
+      "age_conditional_risk",
+      "comparator",
+      "delta_cost_and_delta_qaly",
+      "discounting_arithmetic",
+      "surveillance_start_age"
+    ]
+  },
+  "monetization": {
+    "pathways_evaluated": 9,
+    "defensibly_monetized_pathways": 2,
+    "monetized": {
+      "abacavir": 162.46,
+      "clopidogrel": 922.86
+    },
+    "total_conditional_nmb": 1085.32,
+    "denominators": [
+      "PER_PATIENT_TESTED"
+    ],
+    "blocked": {
+      "thiopurines_azathioprine_6_mercaptopurine": [
+        "result_not_null"
+      ],
+      "allopurinol": [
+        "components_present"
+      ],
+      "carbamazepine": [
+        "components_present"
+      ],
+      "codeine_antidepressant_metabolism": [
+        "result_not_null"
+      ],
+      "familial_hypercholesterolemia": [
+        "components_present"
+      ],
+      "simvastatin_myopathy_avoidance": [
+        "effect_not_refuted"
+      ],
+      "tacrolimus_dosing": [
+        "effect_not_refuted"
+      ]
+    },
+    "ex_ante_available": false,
+    "ex_ante_blocker": "no lifetime exposure probability exists for any of these drugs; conditional value cannot be weighted into an expected value",
+    "current_realized_nmb": 0.0,
+    "realized_is_a_true_zero": true,
+    "threshold_verdicts": {
+      "carbamazepine": {
+        "nmb_per_qaly_gained": 7192.0,
+        "currency": "GBP",
+        "cost_effective": true
+      },
+      "familial_hypercholesterolemia": {
+        "nmb_per_qaly_gained": -403000.0,
+        "currency": "USD",
+        "cost_effective": false
+      }
+    },
+    "pathways_with_any_monetary_verdict": 4
+  },
+  "shared_cost": {
+    "naive_per_pathway_total": 2322.74,
+    "defensible_total": 200.0,
+    "double_counted_avoided": 2122.74
+  },
+  "monogenic_comparators": {
+    "management_arms": 3,
+    "transferable_without_rebasing": 0,
+    "palb2_penetrance_span": [
+      0.395,
+      0.53
+    ]
+  },
+  "ancestry": {
+    "genes_with_frequency_matrix": 3,
+    "thiopurine_gradients_inverted": true,
+    "registered_scalar_misfit": {
+      "TPMT/European": 1.12,
+      "TPMT/East Asian": 2.49,
+      "NUDT15/European": 7.31,
+      "NUDT15/East Asian": 0.48
+    }
+  },
+  "evidence_grades": {
+    "abacavir": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "clopidogrel": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "codeine_antidepressant_metabolism": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "fluoropyrimidine_toxicity": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "irinotecan_dosing": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "simvastatin_myopathy_avoidance": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "tacrolimus_dosing": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "thiopurines_azathioprine_6_mercaptopurine": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    },
+    "warfarin_dosing": {
+      "overall": "EXPLORATORY",
+      "binding_constraint": {
+        "dimension": "comparator_evidence",
+        "grade": "EXPLORATORY",
+        "rationale": "source genre 'clinical_guideline' cannot supply comparator_evidence; it is evidence for something else"
+      },
+      "genre_mismatches": [
+        "comparator_evidence",
+        "intervention_effect_evidence",
+        "cost_evidence",
+        "utility_evidence"
+      ],
+      "dimensions": {
+        "genomic_confidence": "LOW",
+        "clinical_actionability": "LOW",
+        "comparator_evidence": "EXPLORATORY",
+        "intervention_effect_evidence": "EXPLORATORY",
+        "cost_evidence": "EXPLORATORY",
+        "utility_evidence": "EXPLORATORY",
+        "exposure_evidence": "EXPLORATORY",
+        "external_validation": "EXPLORATORY"
+      }
+    }
+  }
+}

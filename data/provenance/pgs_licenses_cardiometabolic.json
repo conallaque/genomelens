@@ -1,0 +1,331 @@
+{
+ "note": "RC8 batch cardiometabolic: see pgs_licenses.json for the policy; the Catalog default license defers to the authors, so commercial use is UNREVIEWED and fails closed.",
+ "schema": "genomelens-pgs-license-registry-1.0",
+ "scores": {
+  "PGS000043": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41588-019-0519-3",
+   "label_words": [
+    "thromboembolism"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000043",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "PRS_VTE",
+   "pgs_id": "PGS000043",
+   "pmid": 31676865,
+   "publication": "Klarin D Nat Genet 2019",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Venous thromboembolism",
+   "user_supplied_allowed": true,
+   "variants_number": 297
+  },
+  "PGS000656": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1186/s12916-019-1364-z",
+   "label_words": [
+    "fatty liver"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000656",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "NAS-11",
+   "pgs_id": "PGS000656",
+   "pmid": 31311600,
+   "publication": "Namjou B BMC Med 2019",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Non-alcoholic fatty liver disease activity score",
+   "user_supplied_allowed": true,
+   "variants_number": 11
+  },
+  "PGS000705": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41588-020-00757-z",
+   "label_words": [
+    "gallstones"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000705",
+   "license_text": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "name": "HC188",
+   "pgs_id": "PGS000705",
+   "pmid": 33462484,
+   "publication": "Sinnott-Armstrong N Nat Genet 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Gallstones",
+   "user_supplied_allowed": true,
+   "variants_number": 183458
+  },
+  "PGS000710": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41588-020-00757-z",
+   "label_words": [
+    "myocardial infarction"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000710",
+   "license_text": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "name": "HC326",
+   "pgs_id": "PGS000710",
+   "pmid": 33462484,
+   "publication": "Sinnott-Armstrong N Nat Genet 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Myocardial infarction",
+   "user_supplied_allowed": true,
+   "variants_number": 183566
+  },
+  "PGS000753": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1161/circulationaha.120.047544",
+   "label_words": [
+    "aortic aneurysm"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000753",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "PRS29_AAA",
+   "pgs_id": "PGS000753",
+   "pmid": 32981348,
+   "publication": "Klarin D Circulation 2020",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Abdominal aortic aneurysm",
+   "user_supplied_allowed": true,
+   "variants_number": 29
+  },
+  "PGS000820": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1158/1078-0432.ccr-21-0921",
+   "label_words": [
+    "hypothyroidism"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS000820",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "PRS_hypothyroidism",
+   "pgs_id": "PGS000820",
+   "pmid": 34244291,
+   "publication": "Luo J Clin Cancer Res 2021",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Hypothyroidism (self-reported)",
+   "user_supplied_allowed": true,
+   "variants_number": 890908
+  },
+  "PGS002764": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1016/j.ajhg.2022.10.009",
+   "label_words": [
+    "hypercholesterol"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS002764",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "LDL_prscs",
+   "pgs_id": "PGS002764",
+   "pmid": 36347255,
+   "publication": "Mars N Am J Hum Genet 2022",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Hypercholesterolemia",
+   "user_supplied_allowed": true,
+   "variants_number": 1091280
+  },
+  "PGS002768": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1016/j.ajhg.2022.10.009",
+   "label_words": [
+    "osteoporosis"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS002768",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "BMD_prscs",
+   "pgs_id": "PGS002768",
+   "pmid": 36347255,
+   "publication": "Mars N Am J Hum Genet 2022",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Osteoporosis",
+   "user_supplied_allowed": true,
+   "variants_number": 1091549
+  },
+  "PGS004871": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-024-48938-2",
+   "label_words": [
+    "gout"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS004871",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "INTERVENE_MegaPRS_Gout",
+   "pgs_id": "PGS004871",
+   "pmid": 38866767,
+   "publication": "Jermy B Nat Commun 2024",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Gout",
+   "user_supplied_allowed": true,
+   "variants_number": 762621
+  },
+  "PGS004874": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1038/s41467-024-48938-2",
+   "label_words": [
+    "type 1 diabetes"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS004874",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "INTERVENE_MegaPRS_T1D",
+   "pgs_id": "PGS004874",
+   "pmid": 38866767,
+   "publication": "Jermy B Nat Commun 2024",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Type 1 diabetes (T1D)",
+   "user_supplied_allowed": true,
+   "variants_number": 56916
+  },
+  "PGS005085": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1016/j.xhgg.2024.100355",
+   "label_words": [
+    "heart failure"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS005085",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "Phe_428_1_prscsx_METAweight",
+   "pgs_id": "PGS005085",
+   "pmid": 39323095,
+   "publication": "Gunn S HGG Adv 2024",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Congestive heart failure (CHF), NOS (PheCode 428.1)",
+   "user_supplied_allowed": true,
+   "variants_number": 1256161
+  },
+  "PGS005217": {
+   "academic_research_use": "allowed",
+   "attribution": "Cite the PGS Catalog and the original publication.",
+   "build_policy": {
+    "commercial": "LICENSE_UNREVIEWED",
+    "research": "USER_SUPPLIED_ALLOWED"
+   },
+   "bundled_by_genomelens": false,
+   "commercial_contact": null,
+   "commercial_use": "unreviewed",
+   "doi": "10.1001/jamacardio.2025.1182",
+   "label_words": [
+    "peripheral artery"
+   ],
+   "license_source": "https://www.pgscatalog.org/rest/score/PGS005217",
+   "license_text": "PGS obtained from the Catalog should be cited appropriately, and used in accordance with any licensing restrictions set by the authors. See EBI Terms of Use (https://www.ebi.ac.uk/about/terms-of-use/) for additional details.",
+   "name": "PRS_PAD",
+   "pgs_id": "PGS005217",
+   "pmid": 40397457,
+   "publication": "Flores AM JAMA Cardiol 2025",
+   "reason_code_commercial": "LICENSE_UNREVIEWED",
+   "redistribution": "not_performed",
+   "retrieval_date": "2026-12-03",
+   "trait": "Peripheral artery disease",
+   "user_supplied_allowed": true,
+   "variants_number": 1296292
+  }
+ },
+ "updated_utc": "2026-12-03"
+}

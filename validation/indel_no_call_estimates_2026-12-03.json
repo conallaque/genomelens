@@ -1,0 +1,676 @@
+{
+ "schema": "genomelens-validation/1",
+ "date": "2026-12-03",
+ "tool": "tools/benchmark/validate_indel_no_call_estimates.py",
+ "what": "core.indel_no_call_estimates on public 1000 Genomes NYGC 30x genomes. No public truth for these five sites is held, so this records the estimates and the evidence. FINDING: ACE I/D read D/D at 100% in all five genomes with enough pairs, which is the method's bias against the insertion allele (its mates fall inside an Alu), so ACE is reported not-assessable with the evidence.",
+ "samples": {
+  "HG00096": {
+   "rs80338939": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 34,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999979071659,
+     "ref/alt": 2.0928342089807555e-09,
+     "alt/alt": 3.595461793408966e-33
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of six C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "AC to A at chr13:20189546",
+    "row": "GJB2 35delG"
+   },
+   "rs2066847": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 39,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999998892428,
+     "ref/alt": 1.1075728489945416e-10,
+     "alt/alt": 6.08894613039235e-38
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of three C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "G to GC at chr16:50729867",
+    "row": "NOD2 1007fs"
+   },
+   "rs1799750": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 49,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999999996898,
+     "ref/alt": 3.102038973661479e-13,
+     "alt/alt": 1.7462926957338087e-47
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of two C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "TC to T at chr11:102799764",
+    "row": "MMP1 1G/2G"
+   },
+   "rs1799752": {
+    "locus": "ACE I/D",
+    "gene": "ACE",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 287-base Alu insertion: PMID 11985486 (Niu et al., Drugs 2002); the reference carries the deletion allele (no insertion)",
+    "state": "not_assessable",
+    "n_pairs": 2,
+    "reason": "only 2 read pairs span the repeat (at least 3 are needed)",
+    "method": "insert_size",
+    "row": "ACE I/D"
+   },
+   "rs333": {
+    "locus": "CCR5 delta32",
+    "gene": "CCR5",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 32-base deletion named in the curated row; the reference carries the wild type",
+    "state": "estimated",
+    "n_pairs": 52,
+    "span_mean": 448.8,
+    "control_mean": 461.2,
+    "control_sd": 103.0,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "wild type/wild type": 0.3319010246167861,
+     "wild type/delta32": 0.47982664672115144,
+     "delta32/delta32": 0.18827232866206253
+    },
+    "most_likely": "wild type/delta32",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": false,
+    "informativeness_note": "52 read pairs span the repeat at this depth and their lengths do not separate the genotypes well (no genotype reaches 80%): treat the probabilities as weak. More depth, or a laboratory repeat assay, would settle it",
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 52 read pairs spanning the 32-base deletion, because short reads cannot count it directly; a 32-base shift is less than the spread of fragment lengths, so tens of pairs cannot always separate it",
+    "row": "CCR5 delta32"
+   }
+  },
+  "HG00097": {
+   "rs80338939": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 37,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999996411464,
+     "ref/alt": 3.588536029852009e-10,
+     "alt/alt": 4.932046364394274e-36
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of six C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "AC to A at chr13:20189546",
+    "row": "GJB2 35delG"
+   },
+   "rs2066847": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 33,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999962328985,
+     "ref/alt": 3.767101569858236e-09,
+     "alt/alt": 3.23591560865022e-32
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of three C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "G to GC at chr16:50729867",
+    "row": "NOD2 1007fs"
+   },
+   "rs1799750": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 15,
+    "depth": 32,
+    "fraction": 0.469,
+    "posterior": {
+     "ref/ref": 7.162789805052003e-07,
+     "ref/alt": 0.999999274878069,
+     "alt/alt": 8.842950376607432e-09
+    },
+    "most_likely": "ref/alt",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of two C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "TC to T at chr11:102799764",
+    "row": "MMP1 1G/2G"
+   },
+   "rs1799752": {
+    "locus": "ACE I/D",
+    "gene": "ACE",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 287-base Alu insertion: PMID 11985486 (Niu et al., Drugs 2002); the reference carries the deletion allele (no insertion)",
+    "state": "estimated",
+    "n_pairs": 26,
+    "span_mean": 496.2,
+    "control_mean": 475.0,
+    "control_sd": 106.2,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "D/D": 0.9999634875840081,
+     "D/I": 3.651241599188531e-05,
+     "I/I": 6.838259350996346e-36
+    },
+    "most_likely": "D/D",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 26 read pairs spanning the 287-base Alu insertion, because short reads cannot count it directly; a 287-base shift is large against a fragment-length spread of about 50 bases",
+    "row": "ACE I/D"
+   },
+   "rs333": {
+    "locus": "CCR5 delta32",
+    "gene": "CCR5",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 32-base deletion named in the curated row; the reference carries the wild type",
+    "state": "estimated",
+    "n_pairs": 37,
+    "span_mean": 490.1,
+    "control_mean": 470.3,
+    "control_sd": 105.3,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "wild type/wild type": 0.7629902670381579,
+     "wild type/delta32": 0.22036526733041037,
+     "delta32/delta32": 0.016644465631431824
+    },
+    "most_likely": "wild type/wild type",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": false,
+    "informativeness_note": "37 read pairs span the repeat at this depth and their lengths do not separate the genotypes well (no genotype reaches 80%): treat the probabilities as weak. More depth, or a laboratory repeat assay, would settle it",
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 37 read pairs spanning the 32-base deletion, because short reads cannot count it directly; a 32-base shift is less than the spread of fragment lengths, so tens of pairs cannot always separate it",
+    "row": "CCR5 delta32"
+   }
+  },
+  "HG00100": {
+   "rs80338939": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 47,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.999999999998995,
+     "ref/alt": 1.0050606274656201e-12,
+     "alt/alt": 1.414497083543409e-45
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of six C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "AC to A at chr13:20189546",
+    "row": "GJB2 35delG"
+   },
+   "rs2066847": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 39,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999998892428,
+     "ref/alt": 1.1075728489945416e-10,
+     "alt/alt": 6.08894613039235e-38
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of three C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "G to GC at chr16:50729867",
+    "row": "NOD2 1007fs"
+   },
+   "rs1799750": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 30,
+    "depth": 32,
+    "fraction": 0.938,
+    "posterior": {
+     "ref/ref": 1.9107747654695277e-27,
+     "ref/alt": 5.492431092862263e-07,
+     "alt/alt": 0.9999994507568907
+    },
+    "most_likely": "alt/alt",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of two C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "TC to T at chr11:102799764",
+    "row": "MMP1 1G/2G"
+   },
+   "rs1799752": {
+    "locus": "ACE I/D",
+    "gene": "ACE",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 287-base Alu insertion: PMID 11985486 (Niu et al., Drugs 2002); the reference carries the deletion allele (no insertion)",
+    "state": "estimated",
+    "n_pairs": 27,
+    "span_mean": 474.9,
+    "control_mean": 458.1,
+    "control_sd": 103.8,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "D/D": 0.9999832504399297,
+     "D/I": 1.6749560070197964e-05,
+     "I/I": 2.7541581959472233e-40
+    },
+    "most_likely": "D/D",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 27 read pairs spanning the 287-base Alu insertion, because short reads cannot count it directly; a 287-base shift is large against a fragment-length spread of about 50 bases",
+    "row": "ACE I/D"
+   },
+   "rs333": {
+    "locus": "CCR5 delta32",
+    "gene": "CCR5",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 32-base deletion named in the curated row; the reference carries the wild type",
+    "state": "estimated",
+    "n_pairs": 44,
+    "span_mean": 484.7,
+    "control_mean": 458.2,
+    "control_sd": 102.8,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "wild type/wild type": 0.8963074162298088,
+     "wild type/delta32": 0.10053316500971946,
+     "delta32/delta32": 0.0031594187604717635
+    },
+    "most_likely": "wild type/wild type",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 44 read pairs spanning the 32-base deletion, because short reads cannot count it directly; a 32-base shift is less than the spread of fragment lengths, so tens of pairs cannot always separate it",
+    "row": "CCR5 delta32"
+   }
+  },
+  "HG00257": {
+   "rs80338939": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 30,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.999999978030264,
+     "ref/alt": 2.1969735955506123e-08,
+     "alt/alt": 2.3589824357663145e-29
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of six C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "AC to A at chr13:20189546",
+    "row": "GJB2 35delG"
+   },
+   "rs2066847": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 39,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999998892428,
+     "ref/alt": 1.1075728489945416e-10,
+     "alt/alt": 6.08894613039235e-38
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of three C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "G to GC at chr16:50729867",
+    "row": "NOD2 1007fs"
+   },
+   "rs1799750": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 17,
+    "depth": 38,
+    "fraction": 0.447,
+    "posterior": {
+     "ref/ref": 3.007685366484588e-07,
+     "ref/alt": 0.9999996991856214,
+     "alt/alt": 4.5841874203391825e-11
+    },
+    "most_likely": "ref/alt",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of two C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "TC to T at chr11:102799764",
+    "row": "MMP1 1G/2G"
+   },
+   "rs1799752": {
+    "locus": "ACE I/D",
+    "gene": "ACE",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 287-base Alu insertion: PMID 11985486 (Niu et al., Drugs 2002); the reference carries the deletion allele (no insertion)",
+    "state": "estimated",
+    "n_pairs": 23,
+    "span_mean": 463.3,
+    "control_mean": 478.3,
+    "control_sd": 109.9,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "D/D": 0.9999902825075603,
+     "D/I": 9.717492439659998e-06,
+     "I/I": 2.1136595287964527e-38
+    },
+    "most_likely": "D/D",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 23 read pairs spanning the 287-base Alu insertion, because short reads cannot count it directly; a 287-base shift is large against a fragment-length spread of about 50 bases",
+    "row": "ACE I/D"
+   },
+   "rs333": {
+    "locus": "CCR5 delta32",
+    "gene": "CCR5",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 32-base deletion named in the curated row; the reference carries the wild type",
+    "state": "estimated",
+    "n_pairs": 47,
+    "span_mean": 495.6,
+    "control_mean": 478.7,
+    "control_sd": 111.2,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "wild type/wild type": 0.7970987706311943,
+     "wild type/delta32": 0.18825314212370386,
+     "delta32/delta32": 0.014648087245101915
+    },
+    "most_likely": "wild type/wild type",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": false,
+    "informativeness_note": "47 read pairs span the repeat at this depth and their lengths do not separate the genotypes well (no genotype reaches 80%): treat the probabilities as weak. More depth, or a laboratory repeat assay, would settle it",
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 47 read pairs spanning the 32-base deletion, because short reads cannot count it directly; a 32-base shift is less than the spread of fragment lengths, so tens of pairs cannot always separate it",
+    "row": "CCR5 delta32"
+   }
+  },
+  "NA19430": {
+   "rs80338939": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 23,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999986549705345,
+     "ref/alt": 1.3450294654144332e-06,
+     "alt/alt": 1.1282924933811195e-22
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of six C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "AC to A at chr13:20189546",
+    "row": "GJB2 35delG"
+   },
+   "rs2066847": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 27,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999998718725136,
+     "ref/alt": 1.281274864907841e-07,
+     "alt/alt": 1.71969801311436e-26
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of three C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "G to GC at chr16:50729867",
+    "row": "NOD2 1007fs"
+   },
+   "rs1799750": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 12,
+    "depth": 31,
+    "fraction": 0.387,
+    "posterior": {
+     "ref/ref": 0.0002900090677821927,
+     "ref/alt": 0.9997099908715841,
+     "alt/alt": 6.063369170533867e-11
+    },
+    "most_likely": "ref/alt",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of two C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "TC to T at chr11:102799764",
+    "row": "MMP1 1G/2G"
+   },
+   "rs1799752": {
+    "locus": "ACE I/D",
+    "gene": "ACE",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 287-base Alu insertion: PMID 11985486 (Niu et al., Drugs 2002); the reference carries the deletion allele (no insertion)",
+    "state": "estimated",
+    "n_pairs": 62,
+    "span_mean": 430.0,
+    "control_mean": 469.2,
+    "control_sd": 110.3,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "D/D": 0.9999999999999993,
+     "D/I": 6.238654323471878e-16,
+     "I/I": 9.135467523895825e-117
+    },
+    "most_likely": "D/D",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 62 read pairs spanning the 287-base Alu insertion, because short reads cannot count it directly; a 287-base shift is large against a fragment-length spread of about 50 bases",
+    "row": "ACE I/D"
+   },
+   "rs333": {
+    "locus": "CCR5 delta32",
+    "gene": "CCR5",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 32-base deletion named in the curated row; the reference carries the wild type",
+    "state": "estimated",
+    "n_pairs": 48,
+    "span_mean": 470.9,
+    "control_mean": 468.1,
+    "control_sd": 108.8,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "wild type/wild type": 0.6483531202251458,
+     "wild type/delta32": 0.2953295059970914,
+     "delta32/delta32": 0.05631737377776284
+    },
+    "most_likely": "wild type/wild type",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": false,
+    "informativeness_note": "48 read pairs span the repeat at this depth and their lengths do not separate the genotypes well (no genotype reaches 80%): treat the probabilities as weak. More depth, or a laboratory repeat assay, would settle it",
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 48 read pairs spanning the 32-base deletion, because short reads cannot count it directly; a 32-base shift is less than the spread of fragment lengths, so tens of pairs cannot always separate it",
+    "row": "CCR5 delta32"
+   }
+  },
+  "HG00125": {
+   "rs80338939": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 32,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.9999999932192172,
+     "ref/alt": 6.7807828053096805e-09,
+     "alt/alt": 2.912324039008409e-31
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of six C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "AC to A at chr13:20189546",
+    "row": "GJB2 35delG"
+   },
+   "rs2066847": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 0,
+    "depth": 31,
+    "fraction": 0.0,
+    "posterior": {
+     "ref/ref": 0.999999987794591,
+     "ref/alt": 1.2205408983347637e-08,
+     "alt/alt": 2.6210916208891505e-30
+    },
+    "most_likely": "ref/ref",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of three C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "G to GC at chr16:50729867",
+    "row": "NOD2 1007fs"
+   },
+   "rs1799750": {
+    "label": "Estimated",
+    "method": "read_fraction",
+    "caveat": "Estimated from the reads; the call stays a no-call and no public truth for this site has validated the estimate.",
+    "state": "estimated",
+    "reads_with_event": 29,
+    "depth": 34,
+    "fraction": 0.853,
+    "posterior": {
+     "ref/ref": 1.2535051043193847e-23,
+     "ref/alt": 0.00012356449739288225,
+     "alt/alt": 0.9998764355026071
+    },
+    "most_likely": "alt/alt",
+    "prior": "flat",
+    "uncertain_because": "a one-base change in a run of two C: slippage and alignment placement make the fraction of reads unreliable here, so the likelihood assumes a 10% error floor and ceiling",
+    "event": "TC to T at chr11:102799764",
+    "row": "MMP1 1G/2G"
+   },
+   "rs1799752": {
+    "locus": "ACE I/D",
+    "gene": "ACE",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 287-base Alu insertion: PMID 11985486 (Niu et al., Drugs 2002); the reference carries the deletion allele (no insertion)",
+    "state": "estimated",
+    "n_pairs": 23,
+    "span_mean": 475.4,
+    "control_mean": 476.0,
+    "control_sd": 108.5,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "D/D": 0.9999935415476907,
+     "D/I": 6.458452309294017e-06,
+     "I/I": 8.105018710352878e-36
+    },
+    "most_likely": "D/D",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 23 read pairs spanning the 287-base Alu insertion, because short reads cannot count it directly; a 287-base shift is large against a fragment-length spread of about 50 bases",
+    "row": "ACE I/D"
+   },
+   "rs333": {
+    "locus": "CCR5 delta32",
+    "gene": "CCR5",
+    "label": "Estimated",
+    "call": "no call",
+    "caveat": "Estimated from the insert sizes of read pairs spanning the repeat; no public length truth validated. The call itself stays a no-call and the curated rows beside it are unchanged.",
+    "source": "the 32-base deletion named in the curated row; the reference carries the wild type",
+    "state": "estimated",
+    "n_pairs": 35,
+    "span_mean": 498.1,
+    "control_mean": 472.3,
+    "control_sd": 105.2,
+    "ploidy": 2,
+    "ploidy_known": true,
+    "posterior": {
+     "wild type/wild type": 0.812594789247253,
+     "wild type/delta32": 0.17561865374861246,
+     "delta32/delta32": 0.01178655700413447
+    },
+    "most_likely": "wild type/wild type",
+    "prior": "flat",
+    "reason": "a fragment drawn from a heterozygote comes from either chromosome, so the lengths overlap; more pairs sharpen it",
+    "informative": true,
+    "method": "insert_size",
+    "uncertain_because": "measured from the insert sizes of 35 read pairs spanning the 32-base deletion, because short reads cannot count it directly; a 32-base shift is less than the spread of fragment lengths, so tens of pairs cannot always separate it",
+    "row": "CCR5 delta32"
+   }
+  }
+ }
+}

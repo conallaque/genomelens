@@ -1,0 +1,74 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_wt1_dds",
+ "record": {
+  "gene": "WT1",
+  "disease": "Denys-Drash syndrome (WT1)"
+ },
+ "name": "Denys-Drash syndrome (early kidney disease, sex development differences, Wilms tumor risk), WT1",
+ "short": "WT1 Denys-Drash syndrome",
+ "description": {
+  "text": "Denys-Drash syndrome is classically defined by kidney disease with heavy protein loss in the urine that does not respond to steroid medicine and starts in the first year of life, by differences in sex development, and by a higher risk of a childhood kidney cancer called Wilms tumor. It is dominant, so one changed copy of the gene is enough.",
+  "claims": [
+   "g5-wt1dds-01",
+   "g5-wt1dds-06"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "allowlist",
+  "hgvs_c": [
+   "c.1315C>T",
+   "c.1316G>A",
+   "c.1348C>T",
+   "c.1372T>C",
+   "c.1399C>T",
+   "c.1400G>A",
+   "c.1405G>A",
+   "c.1405G>T"
+  ],
+  "why": {
+   "text": "In ten children with early-onset nephrotic syndrome, every WT1 missense variant (a single amino-acid change) lay in exons 8 and 9, which encode part of the zinc-finger region, the part of the protein that attaches to DNA; one hotspot in exon 9 accounted for four. Variants that disturb splicing in the intron after exon 9 cause a different condition, Frasier syndrome. So only the missense variants of exons 8 and 9 are counted, and every other pathogenic WT1 variant is listed in the table but not read as this syndrome.",
+   "claims": [
+    "g5-wt1dds-03",
+    "g5-wt1dds-06"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic WT1 variant in the DNA-binding region",
+   "state": "risk",
+   "headline": "A pathogenic WT1 variant in the DNA-binding region was found, consistent with Denys-Drash syndrome.",
+   "text": "One pathogenic WT1 variant of this kind, a single amino-acid change in the DNA-binding part of the protein, fits the dominant pattern of Denys-Drash syndrome. In a study of ten children with early-onset nephrotic syndrome and such a variant, end-stage kidney failure came at onset or within four months in seven. All seven genetically male children had differences in genital development. The children were chosen for their kidney disease, so this does not show how often a carrier is affected. A clinician needs to confirm this result.",
+   "claims": [
+    "g5-wt1dds-03",
+    "g5-wt1dds-06"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen counts only the missense variants of exons 8 and 9 that the ClinVar database lists as pathogenic. A newer or rarer variant that causes the syndrome would not be flagged, and the location and type of a WT1 variant influence how the condition presents, how severe it is and when it appears.",
+   "claims": [
+    "g5-wt1dds-06",
+    "g5-wt1dds-03"
+   ]
+  },
+  {
+   "text": "Other pathogenic WT1 variants are listed in the table but not read as this syndrome. Variants that disturb splicing in the intron after exon 9 cause Frasier syndrome instead.",
+   "claims": [
+    "g5-wt1dds-06"
+   ]
+  },
+  {
+   "text": "The studies behind this result recruited people because they already had kidney disease, so they cannot show how often someone with the variant develops it.",
+   "claims": [
+    "g5-wt1dds-03",
+    "g5-wt1dds-04"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER allowlist, 8 exact c. names = the missense variants of exons 8 and 9: exon 8 c.1315C>T p.Arg439Cys, c.1316G>A p.Arg439His, c.1348C>T p.His450Tyr; exon 9 c.1372T>C p.Cys458Arg, c.1399C>T p.Arg467Trp, c.1400G>A p.Arg467Gln, c.1405G>A p.Asp469Asn, c.1405G>T p.Asp469Tyr. Basis: g5-wt1dds-03 (all ten missense variants of the cohort in exons 8-9, four at the exon 9 hotspot), g5-wt1dds-06 (exonic zinc-finger missense variants cause DDS; intron 9 KTS donor-splice variants cause Frasier syndrome) and the record's mechanism 'dominant-negative/zinc-finger missense (exons 8-9)'. The vendored transcript is NM_024426.6 (CTG start codon, 522 aa), so the names are ClinVar's MANE names, offset from the classical numbering: the textbook DDS hotspot R394W is c.1399C>T p.Arg467Trp here. The probe's 'exon 8 of 10' and 'exon 9 of 10' agree with the literature's exons 8 and 9 (the hotspot sits in exon 9). LEFT OUT, 18 of 26 two-star P/LP records (preview): the two exon 10 missense variants c.1498C>T p.Arg500Trp and c.1499G>A p.Arg500Gln (zinc finger 4; no row names exon 10, so I took the narrower set; a reviewer who reads 'zinc finger region' in g5-wt1dds-06 as including exon 10 can add both names); the intron 9 KTS-site variants c.1447+2T>C, c.1447+4C>T, c.1447+5G>A and the acceptor c.1448-1G>A (Frasier syndrome per g5-wt1dds-06); c.1354+2T>C (intron 8 donor); 7 nonsense (c.478C>T, c.634G>T, c.658C>T, c.1120C>T, c.1303C>T, c.1384C>T, c.1387C>T); 4 frameshift (c.410del, c.455del, c.834dup, c.1153delinsGG). The record marks loss of function and splice only 'reported' for DDS and ClinGen holds Wilms tumor 1 as a separate pair, so none of these is read as DDS. ClinVar names Drash syndrome on most of the left-out records as well, but it merges Wilms tumor 1, Frasier, Meacham and nephrotic syndrome type 4 onto nearly every WT1 record, so its condition names cannot separate them (checked with the probe). ROW TO CHECK: g5-wt1dds-03 writes the hotspot as 'R394N'; the usual DDS hotspot is R394W. No amino acid is named in any sentence. STATE risk: penetrance is unknown in the record and both cohorts are kidney-ascertained (g5-wt1dds-03 caveat: nephropathy 10/10 by design; g5-wt1dds-04 caveat), so the reading and the third blind spot say the children were chosen for kidney disease. FREQUENCY null: g5-wt1dds-04 (3.5%) counts WT1 variants of every type in a kidney-ascertained registry, which is not DDS in a population. The genital sentence comes from the g5-wt1dds-03 caveat (of 7 genotypic males, 5 ambiguous genitalia, 2 female phenotype). Wilms tumor is worded as the review's 'predisposition' (g5-wt1dds-06); the Brazilian series count (two of seven, g5-wt1dds-05) is not printed because it would read as a personal risk figure. cnv_dominant is false (DDS is missense-driven), so no deletion sentence is required and the builder will print the clean negative; the 11p13 deletion is the separate WAGR entry."
+}

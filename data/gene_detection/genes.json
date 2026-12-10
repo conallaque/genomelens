@@ -1,0 +1,734 @@
+{
+ "schema": 1,
+ "flank": 1000,
+ "clinvar_release": "20260923",
+ "genes": {
+  "BRCA1": {
+   "ensembl_transcript": "ENST00000357654",
+   "expected_version": 9,
+   "refseq_transcript": "NM_007294.4",
+   "refseq_protein": "NP_009225.1",
+   "legacy_exon_labels": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  "HFE": {
+   "ensembl_transcript": "ENST00000357618",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000410.4"
+  },
+  "F5": {
+   "ensembl_transcript": "ENST00000367797",
+   "expected_version": 9,
+   "refseq_transcript": "NM_000130.5"
+  },
+  "F2": {
+   "ensembl_transcript": "ENST00000311907",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000506.5"
+  },
+  "G6PD": {
+   "ensembl_transcript": "ENST00000393562",
+   "expected_version": 10,
+   "refseq_transcript": "NM_001360016.2"
+  },
+  "MYH7": {
+   "ensembl_transcript": "ENST00000355349",
+   "expected_version": 4,
+   "refseq_transcript": "NM_000257.4"
+  },
+  "MYBPC3": {
+   "ensembl_transcript": "ENST00000545968",
+   "expected_version": 6,
+   "refseq_transcript": "NM_000256.3"
+  },
+  "TTR": {
+   "ensembl_transcript": "ENST00000237014",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000371.4"
+  },
+  "COL4A3": {
+   "ensembl_transcript": "ENST00000396578",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000091.5"
+  },
+  "COL4A4": {
+   "ensembl_transcript": "ENST00000396625",
+   "expected_version": 5,
+   "refseq_transcript": "NM_000092.5"
+  },
+  "COL4A5": {
+   "ensembl_transcript": "ENST00000328300",
+   "expected_version": 11,
+   "refseq_transcript": "NM_033380.3"
+  },
+  "APOL1": {
+   "ensembl_transcript": "ENST00000397278",
+   "expected_version": 8,
+   "refseq_transcript": "NM_003661.4"
+  },
+  "VWF": {
+   "ensembl_transcript": "ENST00000261405",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000552.5"
+  },
+  "TTN": {
+   "ensembl_transcript": "ENST00000589042",
+   "expected_version": 5,
+   "refseq_transcript": "NM_001267550.2"
+  },
+  "LMNA": {
+   "ensembl_transcript": "ENST00000368300",
+   "expected_version": 9,
+   "refseq_transcript": "NM_170707.4"
+  },
+  "BAG3": {
+   "ensembl_transcript": "ENST00000369085",
+   "expected_version": 8,
+   "refseq_transcript": "NM_004281.4"
+  },
+  "FLNC": {
+   "ensembl_transcript": "ENST00000325888",
+   "expected_version": 13,
+   "refseq_transcript": "NM_001458.5"
+  },
+  "RBM20": {
+   "ensembl_transcript": "ENST00000369519",
+   "expected_version": 4,
+   "refseq_transcript": "NM_001134363.3"
+  },
+  "DES": {
+   "ensembl_transcript": "ENST00000373960",
+   "expected_version": 4,
+   "refseq_transcript": "NM_001927.4"
+  },
+  "TNNT2": {
+   "ensembl_transcript": "ENST00000656932",
+   "expected_version": 1,
+   "refseq_transcript": "NM_001276345.2"
+  },
+  "SCN5A": {
+   "ensembl_transcript": "ENST00000423572",
+   "expected_version": 7,
+   "refseq_transcript": "NM_000335.5"
+  },
+  "PLN": {
+   "ensembl_transcript": "ENST00000357525",
+   "expected_version": 6,
+   "refseq_transcript": "NM_002667.5"
+  },
+  "TNNI3": {
+   "ensembl_transcript": "ENST00000344887",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000363.5"
+  },
+  "TPM1": {
+   "ensembl_transcript": "ENST00000403994",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001018005.2"
+  },
+  "ACTC1": {
+   "ensembl_transcript": "ENST00000290378",
+   "expected_version": 6,
+   "refseq_transcript": "NM_005159.5"
+  },
+  "MYL2": {
+   "ensembl_transcript": "ENST00000228841",
+   "expected_version": 15,
+   "refseq_transcript": "NM_000432.4"
+  },
+  "MYL3": {
+   "ensembl_transcript": "ENST00000292327",
+   "expected_version": 6,
+   "refseq_transcript": "NM_000258.3"
+  },
+  "BRCA2": {
+   "ensembl_transcript": "ENST00000380152",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000059.4"
+  },
+  "MLH1": {
+   "ensembl_transcript": "ENST00000231790",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000249.4"
+  },
+  "MSH2": {
+   "ensembl_transcript": "ENST00000233146",
+   "expected_version": 7,
+   "refseq_transcript": "NM_000251.3"
+  },
+  "MSH6": {
+   "ensembl_transcript": "ENST00000234420",
+   "expected_version": 11,
+   "refseq_transcript": "NM_000179.3"
+  },
+  "PMS2": {
+   "ensembl_transcript": "ENST00000265849",
+   "expected_version": 12,
+   "refseq_transcript": "NM_000535.7"
+  },
+  "LDLR": {
+   "ensembl_transcript": "ENST00000558518",
+   "expected_version": 6,
+   "refseq_transcript": "NM_000527.5"
+  },
+  "APOB": {
+   "ensembl_transcript": "ENST00000233242",
+   "expected_version": 5,
+   "refseq_transcript": "NM_000384.3"
+  },
+  "PCSK9": {
+   "ensembl_transcript": "ENST00000302118",
+   "expected_version": 5,
+   "refseq_transcript": "NM_174936.4"
+  },
+  "HBB": {
+   "ensembl_transcript": "ENST00000335295",
+   "expected_version": 4,
+   "refseq_transcript": "NM_000518.5"
+  },
+  "PKD1": {
+   "ensembl_transcript": "ENST00000262304",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001009944.3"
+  },
+  "PKD2": {
+   "ensembl_transcript": "ENST00000237596",
+   "expected_version": 7,
+   "refseq_transcript": "NM_000297.4"
+  },
+  "PKP2": {
+   "ensembl_transcript": "ENST00000340811",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001005242.3"
+  },
+  "DSP": {
+   "ensembl_transcript": "ENST00000379802",
+   "expected_version": 8,
+   "refseq_transcript": "NM_004415.4"
+  },
+  "DSG2": {
+   "ensembl_transcript": "ENST00000261590",
+   "expected_version": 13,
+   "refseq_transcript": "NM_001943.5"
+  },
+  "DSC2": {
+   "ensembl_transcript": "ENST00000280904",
+   "expected_version": 11,
+   "refseq_transcript": "NM_024422.6"
+  },
+  "HMBS": {
+   "ensembl_transcript": "ENST00000652429",
+   "expected_version": 1,
+   "refseq_transcript": "NM_000190.4"
+  },
+  "FBN1": {
+   "ensembl_transcript": "ENST00000316623",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000138.5"
+  },
+  "ENG": {
+   "ensembl_transcript": "ENST00000373203",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001114753.3"
+  },
+  "ACVRL1": {
+   "ensembl_transcript": "ENST00000388922",
+   "expected_version": 9,
+   "refseq_transcript": "NM_000020.3"
+  },
+  "SMAD4": {
+   "ensembl_transcript": "ENST00000342988",
+   "expected_version": 8,
+   "refseq_transcript": "NM_005359.6"
+  },
+  "GCK": {
+   "ensembl_transcript": "ENST00000403799",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000162.5"
+  },
+  "HNF1A": {
+   "ensembl_transcript": "ENST00000257555",
+   "expected_version": 11,
+   "refseq_transcript": "NM_000545.8"
+  },
+  "HNF4A": {
+   "ensembl_transcript": "ENST00000316673",
+   "expected_version": 9,
+   "refseq_transcript": "NM_175914.5"
+  },
+  "CYP24A1": {
+   "ensembl_transcript": "ENST00000216862",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000782.5"
+  },
+  "BTD": {
+   "ensembl_transcript": "ENST00000643237",
+   "expected_version": 3,
+   "refseq_transcript": "NM_001370658.1"
+  },
+  "ACTA2": {
+   "ensembl_transcript": "ENST00000224784",
+   "expected_version": 10,
+   "refseq_transcript": "NM_001613.4"
+  },
+  "ACTG2": {
+   "ensembl_transcript": "ENST00000345517",
+   "expected_version": 8,
+   "refseq_transcript": "NM_001615.4"
+  },
+  "AGT": {
+   "ensembl_transcript": "ENST00000366667",
+   "expected_version": 6,
+   "refseq_transcript": "NM_001384479.1"
+  },
+  "AGTR1": {
+   "ensembl_transcript": "ENST00000349243",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000685.5"
+  },
+  "CHD7": {
+   "ensembl_transcript": "ENST00000423902",
+   "expected_version": 7,
+   "refseq_transcript": "NM_017780.4"
+  },
+  "CHRNA3": {
+   "ensembl_transcript": "ENST00000326828",
+   "expected_version": 6,
+   "refseq_transcript": "NM_000743.5"
+  },
+  "CYP7B1": {
+   "ensembl_transcript": "ENST00000310193",
+   "expected_version": 4,
+   "refseq_transcript": "NM_004820.5"
+  },
+  "EYA1": {
+   "ensembl_transcript": "ENST00000340726",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000503.6"
+  },
+  "FRAS1": {
+   "ensembl_transcript": "ENST00000512123",
+   "expected_version": 4,
+   "refseq_transcript": "NM_025074.7"
+  },
+  "FREM2": {
+   "ensembl_transcript": "ENST00000280481",
+   "expected_version": 9,
+   "refseq_transcript": "NM_207361.6"
+  },
+  "GATA3": {
+   "ensembl_transcript": "ENST00000379328",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001002295.2"
+  },
+  "GREB1L": {
+   "ensembl_transcript": "ENST00000424526",
+   "expected_version": 7,
+   "refseq_transcript": "NM_001142966.3"
+  },
+  "GRIP1": {
+   "ensembl_transcript": "ENST00000359742",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001366722.1"
+  },
+  "HNF1B": {
+   "ensembl_transcript": "ENST00000617811",
+   "expected_version": 5,
+   "refseq_transcript": "NM_000458.4"
+  },
+  "HPSE2": {
+   "ensembl_transcript": "ENST00000370552",
+   "expected_version": 8,
+   "refseq_transcript": "NM_021828.5"
+  },
+  "ITGA8": {
+   "ensembl_transcript": "ENST00000378076",
+   "expected_version": 4,
+   "refseq_transcript": "NM_003638.3"
+  },
+  "JAG1": {
+   "ensembl_transcript": "ENST00000254958",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000214.3"
+  },
+  "KDM6A": {
+   "ensembl_transcript": "ENST00000611820",
+   "expected_version": 5,
+   "refseq_transcript": "NM_001291415.2"
+  },
+  "KMT2D": {
+   "ensembl_transcript": "ENST00000301067",
+   "expected_version": 12,
+   "refseq_transcript": "NM_003482.4"
+  },
+  "LRIG2": {
+   "ensembl_transcript": "ENST00000361127",
+   "expected_version": 6,
+   "refseq_transcript": "NM_014813.3"
+  },
+  "MYH11": {
+   "ensembl_transcript": "ENST00000300036",
+   "expected_version": 6,
+   "refseq_transcript": "NM_002474.3"
+  },
+  "MYOCD": {
+   "ensembl_transcript": "ENST00000425538",
+   "expected_version": 6,
+   "refseq_transcript": "NM_001146312.3"
+  },
+  "NFIA": {
+   "ensembl_transcript": "ENST00000403491",
+   "expected_version": 8,
+   "refseq_transcript": "NM_001134673.4"
+  },
+  "NOTCH2": {
+   "ensembl_transcript": "ENST00000256646",
+   "expected_version": 7,
+   "refseq_transcript": "NM_024408.4"
+  },
+  "PAX2": {
+   "ensembl_transcript": "ENST00000355243",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000278.5"
+  },
+  "PBX1": {
+   "ensembl_transcript": "ENST00000420696",
+   "expected_version": 7,
+   "refseq_transcript": "NM_002585.4"
+  },
+  "SALL1": {
+   "ensembl_transcript": "ENST00000251020",
+   "expected_version": 9,
+   "refseq_transcript": "NM_002968.3"
+  },
+  "SPAST": {
+   "ensembl_transcript": "ENST00000315285",
+   "expected_version": 9,
+   "refseq_transcript": "NM_014946.4"
+  },
+  "SPG11": {
+   "ensembl_transcript": "ENST00000261866",
+   "expected_version": 12,
+   "refseq_transcript": "NM_025137.4"
+  },
+  "WDR37": {
+   "ensembl_transcript": "ENST00000263150",
+   "expected_version": 9,
+   "refseq_transcript": "NM_014023.4"
+  },
+  "WFS1": {
+   "ensembl_transcript": "ENST00000226760",
+   "expected_version": 5,
+   "refseq_transcript": "NM_006005.3"
+  },
+  "WT1": {
+   "ensembl_transcript": "ENST00000452863",
+   "expected_version": 10,
+   "refseq_transcript": "NM_024426.6",
+   "start_codon": "CTG"
+  },
+  "SLC3A1": {
+   "ensembl_transcript": "ENST00000260649",
+   "expected_version": 11,
+   "refseq_transcript": "NM_000341.4"
+  },
+  "SLC7A9": {
+   "ensembl_transcript": "ENST00000023064",
+   "expected_version": 9,
+   "refseq_transcript": "NM_014270.5"
+  },
+  "HOXB13": {
+   "ensembl_transcript": "ENST00000290295",
+   "expected_version": 8,
+   "refseq_transcript": "NM_006361.6"
+  },
+  "MET": {
+   "ensembl_transcript": "ENST00000397752",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000245.4"
+  },
+  "TMPRSS6": {
+   "ensembl_transcript": "ENST00000676104",
+   "expected_version": 1,
+   "refseq_transcript": "NM_001374504.1"
+  },
+  "SLC52A2": {
+   "ensembl_transcript": "ENST00000643944",
+   "expected_version": 2,
+   "refseq_transcript": "NM_001363118.2"
+  },
+  "SLC52A3": {
+   "ensembl_transcript": "ENST00000645534",
+   "expected_version": 1,
+   "refseq_transcript": "NM_033409.4"
+  },
+  "SLC19A3": {
+   "ensembl_transcript": "ENST00000644224",
+   "expected_version": 2,
+   "refseq_transcript": "NM_025243.4"
+  },
+  "CUBN": {
+   "ensembl_transcript": "ENST00000377833",
+   "expected_version": 10,
+   "refseq_transcript": "NM_001081.4"
+  },
+  "AMN": {
+   "ensembl_transcript": "ENST00000299155",
+   "expected_version": 10,
+   "refseq_transcript": "NM_030943.4"
+  },
+  "TCN2": {
+   "ensembl_transcript": "ENST00000215838",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000355.4"
+  },
+  "MMACHC": {
+   "ensembl_transcript": "ENST00000401061",
+   "expected_version": 9,
+   "refseq_transcript": "NM_015506.3"
+  },
+  "SLC39A4": {
+   "ensembl_transcript": "ENST00000301305",
+   "expected_version": 8,
+   "refseq_transcript": "NM_130849.4"
+  },
+  "SLC46A1": {
+   "ensembl_transcript": "ENST00000612814",
+   "expected_version": 5,
+   "refseq_transcript": "NM_080669.6"
+  },
+  "FOLR1": {
+   "ensembl_transcript": "ENST00000393676",
+   "expected_version": 5,
+   "refseq_transcript": "NM_016729.3"
+  },
+  "ALDH7A1": {
+   "ensembl_transcript": "ENST00000409134",
+   "expected_version": 8,
+   "refseq_transcript": "NM_001182.5"
+  },
+  "PNPO": {
+   "ensembl_transcript": "ENST00000642017",
+   "expected_version": 2,
+   "refseq_transcript": "NM_018129.4"
+  },
+  "CYP2R1": {
+   "ensembl_transcript": "ENST00000334636",
+   "expected_version": 10,
+   "refseq_transcript": "NM_024514.5"
+  },
+  "CYP27B1": {
+   "ensembl_transcript": "ENST00000228606",
+   "expected_version": 9,
+   "refseq_transcript": "NM_000785.4"
+  },
+  "VDR": {
+   "ensembl_transcript": "ENST00000549336",
+   "expected_version": 6,
+   "refseq_transcript": "NM_000376.3"
+  },
+  "SERPING1": {
+   "ensembl_transcript": "ENST00000278407",
+   "expected_version": 9,
+   "refseq_transcript": "NM_000062.3"
+  },
+  "STAT3": {
+   "ensembl_transcript": "ENST00000264657",
+   "expected_version": 10,
+   "refseq_transcript": "NM_139276.3"
+  },
+  "DOCK8": {
+   "ensembl_transcript": "ENST00000432829",
+   "expected_version": 7,
+   "refseq_transcript": "NM_203447.4"
+  },
+  "FOXP3": {
+   "ensembl_transcript": "ENST00000376207",
+   "expected_version": 10,
+   "refseq_transcript": "NM_014009.4"
+  },
+  "WAS": {
+   "ensembl_transcript": "ENST00000376701",
+   "expected_version": 5,
+   "refseq_transcript": "NM_000377.3"
+  },
+  "ARPC1B": {
+   "ensembl_transcript": "ENST00000646101",
+   "expected_version": 2,
+   "refseq_transcript": "NM_005720.4"
+  },
+  "CARD11": {
+   "ensembl_transcript": "ENST00000396946",
+   "expected_version": 9,
+   "refseq_transcript": "NM_032415.7"
+  },
+  "DSG1": {
+   "ensembl_transcript": "ENST00000257192",
+   "expected_version": 5,
+   "refseq_transcript": "NM_001942.4"
+  },
+  "IL6ST": {
+   "ensembl_transcript": "ENST00000381298",
+   "expected_version": 7,
+   "refseq_transcript": "NM_002184.4"
+  },
+  "PGM3": {
+   "ensembl_transcript": "ENST00000513973",
+   "expected_version": 6,
+   "refseq_transcript": "NM_015599.3"
+  },
+  "PLCG2": {
+   "ensembl_transcript": "ENST00000564138",
+   "expected_version": 6,
+   "refseq_transcript": "NM_002661.5"
+  },
+  "RAG1": {
+   "ensembl_transcript": "ENST00000299440",
+   "expected_version": 6,
+   "refseq_transcript": "NM_000448.3"
+  },
+  "RAG2": {
+   "ensembl_transcript": "ENST00000311485",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000536.4"
+  },
+  "SPINK5": {
+   "ensembl_transcript": "ENST00000256084",
+   "expected_version": 8,
+   "refseq_transcript": "NM_006846.4"
+  },
+  "STAT5B": {
+   "ensembl_transcript": "ENST00000293328",
+   "expected_version": 8,
+   "refseq_transcript": "NM_012448.4"
+  },
+  "TGFBR1": {
+   "ensembl_transcript": "ENST00000374994",
+   "expected_version": 9,
+   "refseq_transcript": "NM_004612.4"
+  },
+  "TGFBR2": {
+   "ensembl_transcript": "ENST00000295754",
+   "expected_version": 10,
+   "refseq_transcript": "NM_003242.6"
+  },
+  "SMAD3": {
+   "ensembl_transcript": "ENST00000327367",
+   "expected_version": 9,
+   "refseq_transcript": "NM_005902.4"
+  },
+  "TGFB2": {
+   "ensembl_transcript": "ENST00000366930",
+   "expected_version": 9,
+   "refseq_transcript": "NM_003238.6"
+  },
+  "TGFB3": {
+   "ensembl_transcript": "ENST00000238682",
+   "expected_version": 8,
+   "refseq_transcript": "NM_003239.5"
+  },
+  "ZNF341": {
+   "ensembl_transcript": "ENST00000375200",
+   "expected_version": 6,
+   "refseq_transcript": "NM_001282933.2"
+  },
+  "STAT6": {
+   "ensembl_transcript": "ENST00000300134",
+   "expected_version": 8,
+   "refseq_transcript": "NM_003153.5"
+  },
+  "BCKDHA": {
+   "ensembl_transcript": "ENST00000269980",
+   "expected_version": 7,
+   "refseq_transcript": "NM_000709.4"
+  },
+  "BCKDHB": {
+   "ensembl_transcript": "ENST00000320393",
+   "expected_version": 9,
+   "refseq_transcript": "NM_183050.4"
+  },
+  "DBT": {
+   "ensembl_transcript": "ENST00000370132",
+   "expected_version": 8,
+   "refseq_transcript": "NM_001918.5"
+  },
+  "DLD": {
+   "ensembl_transcript": "ENST00000205402",
+   "expected_version": 10,
+   "refseq_transcript": "NM_000108.5"
+  },
+  "BMPR2": {
+   "ensembl_transcript": "ENST00000374580",
+   "expected_version": 10,
+   "refseq_transcript": "NM_001204.7"
+  },
+  "GDF2": {
+   "ensembl_transcript": "ENST00000581492",
+   "expected_version": 3,
+   "refseq_transcript": "NM_016204.4"
+  },
+  "SMAD9": {
+   "ensembl_transcript": "ENST00000379826",
+   "expected_version": 5,
+   "refseq_transcript": "NM_001127217.3"
+  },
+  "SOX17": {
+   "ensembl_transcript": "ENST00000297316",
+   "expected_version": 5,
+   "refseq_transcript": "NM_022454.4"
+  },
+  "ATP13A3": {
+   "ensembl_transcript": "ENST00000645319",
+   "expected_version": 2,
+   "refseq_transcript": "NM_001367549.1"
+  },
+  "CAV1": {
+   "ensembl_transcript": "ENST00000341049",
+   "expected_version": 7,
+   "refseq_transcript": "NM_001753.5"
+  },
+  "KCNK3": {
+   "ensembl_transcript": "ENST00000302909",
+   "expected_version": 4,
+   "refseq_transcript": "NM_002246.3"
+  },
+  "KDR": {
+   "ensembl_transcript": "ENST00000263923",
+   "expected_version": 5,
+   "refseq_transcript": "NM_002253.4"
+  },
+  "TBX4": {
+   "ensembl_transcript": "ENST00000644296",
+   "expected_version": 1,
+   "refseq_transcript": "NM_001321120.2"
+  },
+  "EIF2AK4": {
+   "ensembl_transcript": "ENST00000263791",
+   "expected_version": 10,
+   "refseq_transcript": "NM_001013703.4"
+  }
+ }
+}

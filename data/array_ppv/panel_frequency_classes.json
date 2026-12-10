@@ -1,0 +1,826 @@
+{
+ "_comment": "Frequency class of each carrier-panel variant, for risk/array_ppv.py. Built by scripts/build_array_ppv_classes.py; never hand-edited.",
+ "built": "2026-11-28",
+ "resource": {
+  "name": "gnomAD allele-frequency file (GATK Mutect2 resource, GRCh38 lift-over), as installed under reference/gnomad",
+  "file": "gnomad.af_only.hg38.vcf.gz",
+  "bytes": 3184275189,
+  "sha256": "2b0577083e34734bcb8c60eaa0637f1dc960c297d659e3056e0dcfaf25f5f2ef",
+  "reference_line": "##reference=file:///Users/shlee/Documents/ref/hg38/Homo_sapiens_assembly38.fasta",
+  "use": "gnomAD's frequency stands in for the study's UK Biobank frequency; a state with no frequency is unclassed"
+ },
+ "classes": {
+  "very_rare": "minor allele frequency below 0.001%",
+  "between_the_studys_classes": "from 0.001% to 1%",
+  "common": "above 1%",
+  "unclassed": "frequency not established here"
+ },
+ "variants": {
+  "rs1050828": {
+   "gene": "G6PD",
+   "variant": "V68M (A- variant)",
+   "panel_status": "active",
+   "coordinate": [
+    "X",
+    154536002,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.028,
+   "class": "common",
+   "basis": "gnomAD AF 2.800e-02 for this exact allele"
+  },
+  "rs1061472": {
+   "gene": "ATP7B",
+   "variant": "K832R",
+   "panel_status": "not_a_disease_allele",
+   "coordinate": [
+    "13",
+    51950352,
+    "T",
+    "C"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.552,
+   "class": "common",
+   "basis": "gnomAD AF 5.520e-01 for this exact allele"
+  },
+  "rs113993959": {
+   "gene": "CFTR",
+   "variant": "G542X",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117587778,
+    "G",
+    "T"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0002217,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 2.217e-04 for this exact allele"
+  },
+  "rs113993960": {
+   "gene": "CFTR",
+   "variant": "F508del",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117559590,
+    "ATCT",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.007831,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 7.831e-03 for this exact allele"
+  },
+  "rs11549407": {
+   "gene": "HBB",
+   "variant": "Codon 39 (Q39X) β-thal",
+   "panel_status": "active",
+   "coordinate": [
+    "11",
+    5226774,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001723,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.723e-04 for this exact allele"
+  },
+  "rs120074118": {
+   "gene": "SMPD1",
+   "variant": "R608del",
+   "panel_status": "active",
+   "coordinate": [
+    "11",
+    6394536,
+    "TGCC",
+    "T"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 2.462e-05,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 2.462e-05 for this exact allele"
+  },
+  "rs121908769": {
+   "gene": "CFTR",
+   "variant": "394delTT",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117509127,
+    "CTT",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0005171,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 5.171e-04 for this exact allele"
+  },
+  "rs121909001": {
+   "gene": "CFTR",
+   "variant": "F508del (alternate representation)",
+   "panel_status": "redundant_representation",
+   "coordinate": [
+    "7",
+    117559592,
+    "CTTT",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "FREQUENCY_UNRESOLVED",
+   "af": null,
+   "class": "unclassed",
+   "basis": "gnomAD records at this position carry a different reference allele; the coordinate or build does not agree"
+  },
+  "rs121912745": {
+   "gene": "SLC4A1",
+   "variant": "Hereditary Spherocytosis",
+   "panel_status": "active",
+   "coordinate": [
+    "17",
+    44255708,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "ABSENT_FROM_GNOMAD",
+   "af": null,
+   "class": "unclassed",
+   "basis": "no gnomAD record at this position"
+  },
+  "rs121964939": {
+   "gene": "BCKDHA",
+   "variant": "Y393N",
+   "panel_status": "retired_identity",
+   "coordinate": null,
+   "coordinate_source": null,
+   "state": "NO_COORDINATE",
+   "af": null,
+   "class": "unclassed",
+   "basis": "no GRCh38 coordinate with an oriented pathogenic allele is registered for this entry"
+  },
+  "rs137852870": {
+   "gene": "BCKDHA",
+   "variant": "Y438N (c.1312T>A; Y393N in older papers)",
+   "panel_status": "active",
+   "coordinate": [
+    "19",
+    41424582,
+    "T",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001231,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.231e-04 for this exact allele"
+  },
+  "rs17580": {
+   "gene": "SERPINA1",
+   "variant": "S allele (Glu264Val)",
+   "panel_status": "active",
+   "coordinate": [
+    "14",
+    94380925,
+    "T",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.026,
+   "class": "common",
+   "basis": "gnomAD AF 2.600e-02 for this exact allele"
+  },
+  "rs17879961": {
+   "gene": "CHEK2",
+   "variant": "I157T",
+   "panel_status": "active",
+   "coordinate": [
+    "22",
+    28725099,
+    "A",
+    "G"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.011,
+   "class": "common",
+   "basis": "gnomAD AF 1.100e-02 for this exact allele"
+  },
+  "rs1799945": {
+   "gene": "HFE",
+   "variant": "H63D",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    26090951,
+    "C",
+    "G"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.105,
+   "class": "common",
+   "basis": "gnomAD AF 1.050e-01 for this exact allele"
+  },
+  "rs1799963": {
+   "gene": "F2",
+   "variant": "Prothrombin G20210A",
+   "panel_status": "active",
+   "coordinate": [
+    "11",
+    46739505,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.008961,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 8.961e-03 for this exact allele"
+  },
+  "rs1800546": {
+   "gene": "ALDOB",
+   "variant": "A149P",
+   "panel_status": "active",
+   "coordinate": [
+    "9",
+    101427574,
+    "C",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.004332,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 4.332e-03 for this exact allele"
+  },
+  "rs1800562": {
+   "gene": "HFE",
+   "variant": "C282Y",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    26092913,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.04,
+   "class": "common",
+   "basis": "gnomAD AF 4.000e-02 for this exact allele"
+  },
+  "rs2187668": {
+   "gene": "HLA-DQA1",
+   "variant": "DQ2.5 tag",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    32638107,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "ABSENT_FROM_GNOMAD",
+   "af": null,
+   "class": "unclassed",
+   "basis": "no gnomAD record at this position"
+  },
+  "rs2476601": {
+   "gene": "PTPN22",
+   "variant": "R620W",
+   "panel_status": "active",
+   "coordinate": null,
+   "coordinate_source": null,
+   "state": "NO_COORDINATE",
+   "af": null,
+   "class": "unclassed",
+   "basis": "no GRCh38 coordinate with an oriented pathogenic allele is registered for this entry"
+  },
+  "rs28929474": {
+   "gene": "SERPINA1",
+   "variant": "Z allele (Glu342Lys)",
+   "panel_status": "active",
+   "coordinate": [
+    "14",
+    94378610,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.012,
+   "class": "common",
+   "basis": "gnomAD AF 1.200e-02 for this exact allele"
+  },
+  "rs28940279": {
+   "gene": "ASPA",
+   "variant": "E285A",
+   "panel_status": "active",
+   "coordinate": [
+    "17",
+    3499000,
+    "A",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001231,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.231e-04 for this exact allele"
+  },
+  "rs28940579": {
+   "gene": "MEFV",
+   "variant": "V726A",
+   "panel_status": "active",
+   "coordinate": [
+    "16",
+    3243310,
+    "A",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0008124,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 8.124e-04 for this exact allele"
+  },
+  "rs334": {
+   "gene": "HBB",
+   "variant": "HbS (Glu6Val)",
+   "panel_status": "active",
+   "coordinate": [
+    "11",
+    5227002,
+    "T",
+    "A"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.009846,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 9.846e-03 for this exact allele"
+  },
+  "rs33930165": {
+   "gene": "HBB",
+   "variant": "HbC (Glu6Lys)",
+   "panel_status": "active",
+   "coordinate": [
+    "11",
+    5227003,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.003274,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 3.274e-03 for this exact allele"
+  },
+  "rs387906309": {
+   "gene": "HEXA",
+   "variant": "1278insTATC",
+   "panel_status": "active",
+   "coordinate": [
+    "15",
+    72346579,
+    "G",
+    "GGATA"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0002708,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 2.708e-04 for this exact allele"
+  },
+  "rs421016": {
+   "gene": "GBA",
+   "variant": "L444P",
+   "panel_status": "active",
+   "coordinate": [
+    "1",
+    155235252,
+    "A",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.001649,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.649e-03 for this exact allele"
+  },
+  "rs4349859": {
+   "gene": "HLA-B*27 region",
+   "variant": "HLA-B*27 proxy",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    31398010,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.039,
+   "class": "common",
+   "basis": "gnomAD AF 3.900e-02 for this exact allele"
+  },
+  "rs5030849": {
+   "gene": "PAH",
+   "variant": "R261Q",
+   "panel_status": "active",
+   "coordinate": [
+    "12",
+    102852875,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001231,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.231e-04 for this exact allele"
+  },
+  "rs5030858": {
+   "gene": "PAH",
+   "variant": "R408W",
+   "panel_status": "active",
+   "coordinate": [
+    "12",
+    102840493,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.001896,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.896e-03 for this exact allele"
+  },
+  "rs5742904": {
+   "gene": "APOB",
+   "variant": "R3500Q (FDB)",
+   "panel_status": "active",
+   "coordinate": [
+    "2",
+    21006288,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0004431,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 4.431e-04 for this exact allele"
+  },
+  "rs6025": {
+   "gene": "F5",
+   "variant": "Factor V Leiden (R506Q)",
+   "panel_status": "active",
+   "coordinate": [
+    "1",
+    169549811,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "ABSENT_FROM_GNOMAD",
+   "af": null,
+   "class": "unclassed",
+   "basis": "no gnomAD record at this position"
+  },
+  "rs61752717": {
+   "gene": "MEFV",
+   "variant": "M694V",
+   "panel_status": "active",
+   "coordinate": [
+    "16",
+    3243407,
+    "T",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001723,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.723e-04 for this exact allele"
+  },
+  "rs61816761": {
+   "gene": "FLG",
+   "variant": "R501X",
+   "panel_status": "active",
+   "coordinate": [
+    "1",
+    152313385,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.009995,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 9.995e-03 for this exact allele"
+  },
+  "rs63750449": {
+   "gene": "MLH1",
+   "variant": "Lynch splice variant",
+   "panel_status": "retired_identity",
+   "coordinate": [
+    "3",
+    37047640,
+    "A",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.003224,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 3.224e-03 for this exact allele"
+  },
+  "rs642961": {
+   "gene": "IRF6",
+   "variant": "Cleft lip / palate",
+   "panel_status": "active",
+   "coordinate": [
+    "1",
+    209815925,
+    "A",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.825,
+   "class": "common",
+   "basis": "gnomAD AF 8.250e-01 for this exact allele"
+  },
+  "rs7454108": {
+   "gene": "HLA-DQB1",
+   "variant": "DQ8 tag",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    32713706,
+    "T",
+    "C"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.089,
+   "class": "common",
+   "basis": "gnomAD AF 8.900e-02 for this exact allele"
+  },
+  "rs75391579": {
+   "gene": "GALT",
+   "variant": "Q188R",
+   "panel_status": "active",
+   "coordinate": [
+    "9",
+    34648170,
+    "A",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.002093,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 2.093e-03 for this exact allele"
+  },
+  "rs75932628": {
+   "gene": "TREM2",
+   "variant": "R47H",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    41161514,
+    "C",
+    "T"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.001428,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.428e-03 for this exact allele"
+  },
+  "rs75961395": {
+   "gene": "CFTR",
+   "variant": "G85E",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117509123,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 2.462e-05,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 2.462e-05 for this exact allele"
+  },
+  "rs76151636": {
+   "gene": "ATP7B",
+   "variant": "H1069Q",
+   "panel_status": "active",
+   "coordinate": [
+    "13",
+    51944145,
+    "G",
+    "T"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0016,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.600e-03 for this exact allele"
+  },
+  "rs763035": {
+   "gene": "HLA-B*57:01 (proxy)",
+   "variant": "B*57:01 tag",
+   "panel_status": "retired_identity",
+   "coordinate": [
+    "6",
+    32427068,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_COMMON",
+   "af": 0.143,
+   "class": "common",
+   "basis": "gnomAD AF 1.430e-01 for this exact allele"
+  },
+  "rs76763715": {
+   "gene": "GBA",
+   "variant": "N370S",
+   "panel_status": "active",
+   "coordinate": [
+    "1",
+    155235843,
+    "T",
+    "C"
+   ],
+   "coordinate_source": "data/rsid_grch38_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.001674,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.674e-03 for this exact allele"
+  },
+  "rs77010898": {
+   "gene": "CFTR",
+   "variant": "W1282X",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117642566,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001724,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.724e-04 for this exact allele"
+  },
+  "rs77931234": {
+   "gene": "ACADM",
+   "variant": "K304E",
+   "panel_status": "active",
+   "coordinate": [
+    "1",
+    75761161,
+    "A",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.00352,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 3.520e-03 for this exact allele"
+  },
+  "rs78655421": {
+   "gene": "CFTR",
+   "variant": "R117H",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117530975,
+    "G",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.001403,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.403e-03 for this exact allele"
+  },
+  "rs79761867": {
+   "gene": "BCKDHB",
+   "variant": "R183P (c.548G>C)",
+   "panel_status": "active",
+   "coordinate": [
+    "6",
+    80168945,
+    "G",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 9.845e-05,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 9.845e-05 for this exact allele"
+  },
+  "rs80034486": {
+   "gene": "CFTR",
+   "variant": "N1303K",
+   "panel_status": "active",
+   "coordinate": [
+    "7",
+    117652877,
+    "C",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 7.39e-05,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 7.390e-05 for this exact allele"
+  },
+  "rs80338685": {
+   "gene": "BTD",
+   "variant": "Q456H",
+   "panel_status": "active",
+   "coordinate": [
+    "3",
+    15645224,
+    "A",
+    "C"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0003692,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 3.692e-04 for this exact allele"
+  },
+  "rs80357906": {
+   "gene": "BRCA1",
+   "variant": "5382insC (Slavic founder)",
+   "panel_status": "active",
+   "coordinate": [
+    "17",
+    43057062,
+    "T",
+    "TG"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.0001723,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.723e-04 for this exact allele"
+  },
+  "rs80357914": {
+   "gene": "BRCA1",
+   "variant": "185delAG (AJ founder)",
+   "panel_status": "active",
+   "coordinate": [
+    "17",
+    43124027,
+    "ACT",
+    "A"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 9.847e-05,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 9.847e-05 for this exact allele"
+  },
+  "rs80359550": {
+   "gene": "BRCA2",
+   "variant": "6174delT (AJ founder)",
+   "panel_status": "active",
+   "coordinate": [
+    "13",
+    32340300,
+    "GT",
+    "G"
+   ],
+   "coordinate_source": "data/carrier_coordinates.tsv",
+   "state": "CONFIRMED_RARE",
+   "af": 0.000197,
+   "class": "between_the_studys_classes",
+   "basis": "gnomAD AF 1.970e-04 for this exact allele"
+  }
+ }
+}

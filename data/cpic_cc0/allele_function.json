@@ -1,0 +1,1360 @@
+{
+ "provenance": {
+  "source": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.<GENE>&select=name,clinicalfunctionalstatus,activityvalue",
+  "license": "CC0 1.0 (CPIC data)",
+  "attribution": "Clinical Pharmacogenetics Implementation Consortium (CPIC), cpicpgx.org",
+  "retrieved": "2026-12-07",
+  "builder": "tools/builders/build_cpic_allele_function.py",
+  "genes": [
+   "CYP2B6",
+   "CYP2C19",
+   "CYP2C9",
+   "CYP3A5",
+   "NUDT15",
+   "SLCO1B1",
+   "TPMT",
+   "UGT1A1",
+   "VKORC1"
+  ]
+ },
+ "genes": {
+  "CYP2B6": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*10": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*11": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*12": {
+    "function": "No function",
+    "activity": null
+   },
+   "*13": {
+    "function": "No function",
+    "activity": null
+   },
+   "*14": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*15": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*17": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*18": {
+    "function": "No function",
+    "activity": null
+   },
+   "*19": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*2": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*20": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*21": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*22": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*23": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*24": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*25": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*26": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*27": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*28": {
+    "function": "No function",
+    "activity": null
+   },
+   "*29": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*3": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*30": {
+    "function": "No function",
+    "activity": null
+   },
+   "*31": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*32": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*33": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*34": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*35": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*36": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*37": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*38": {
+    "function": "No function",
+    "activity": null
+   },
+   "*39": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*4": {
+    "function": "Increased function",
+    "activity": null
+   },
+   "*40": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*41": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*42": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*43": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*44": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*45": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*46": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*47": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*48": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*49": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*5": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*50": {
+    "function": "",
+    "activity": null
+   },
+   "*6": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*7": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*8": {
+    "function": "No function",
+    "activity": null
+   },
+   "*9": {
+    "function": "Decreased function",
+    "activity": null
+   }
+  },
+  "CYP2C19": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*10": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*11": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*12": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*13": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*14": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*15": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*16": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*17": {
+    "function": "Increased function",
+    "activity": null
+   },
+   "*18": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*19": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*2": {
+    "function": "No function",
+    "activity": null
+   },
+   "*22": {
+    "function": "No function",
+    "activity": null
+   },
+   "*23": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*24": {
+    "function": "No function",
+    "activity": null
+   },
+   "*25": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*26": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*28": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*29": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*3": {
+    "function": "No function",
+    "activity": null
+   },
+   "*30": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*31": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*32": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*33": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*34": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*35": {
+    "function": "No function",
+    "activity": null
+   },
+   "*36": {
+    "function": "No function",
+    "activity": null
+   },
+   "*37": {
+    "function": "No function",
+    "activity": null
+   },
+   "*38": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*39": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*4": {
+    "function": "No function",
+    "activity": null
+   },
+   "*40": {
+    "function": "",
+    "activity": null
+   },
+   "*41": {
+    "function": "",
+    "activity": null
+   },
+   "*42": {
+    "function": "",
+    "activity": null
+   },
+   "*43": {
+    "function": "",
+    "activity": null
+   },
+   "*44": {
+    "function": "",
+    "activity": null
+   },
+   "*45": {
+    "function": "",
+    "activity": null
+   },
+   "*46": {
+    "function": "",
+    "activity": null
+   },
+   "*47": {
+    "function": "",
+    "activity": null
+   },
+   "*48": {
+    "function": "",
+    "activity": null
+   },
+   "*49": {
+    "function": "",
+    "activity": null
+   },
+   "*5": {
+    "function": "No function",
+    "activity": null
+   },
+   "*50": {
+    "function": "",
+    "activity": null
+   },
+   "*51": {
+    "function": "",
+    "activity": null
+   },
+   "*52": {
+    "function": "",
+    "activity": null
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null
+   },
+   "*8": {
+    "function": "No function",
+    "activity": null
+   },
+   "*9": {
+    "function": "Decreased function",
+    "activity": null
+   }
+  },
+  "CYP2C9": {
+   "*1": {
+    "function": "Normal function",
+    "activity": "1.0"
+   },
+   "*10": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*11": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*12": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*13": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*14": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*15": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*16": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*17": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*18": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*19": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*2": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*20": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*21": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*22": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*23": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*24": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*25": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*26": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*27": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*28": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*29": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*3": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*30": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*31": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*32": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*33": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*34": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*35": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*36": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*37": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*38": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*39": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*4": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*40": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*41": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*42": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*43": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*44": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*45": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*46": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*47": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*48": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*49": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*5": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*50": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*51": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*52": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*53": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*54": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*55": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*56": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*57": {
+    "function": "Unknown function",
+    "activity": "n/a"
+   },
+   "*58": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*59": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*6": {
+    "function": "No function",
+    "activity": "0.0"
+   },
+   "*60": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*61": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*62": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*63": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*64": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*65": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*66": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*67": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*68": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*69": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*7": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*70": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*71": {
+    "function": "Uncertain function",
+    "activity": "n/a"
+   },
+   "*72": {
+    "function": "Unknown function",
+    "activity": "n/a"
+   },
+   "*73": {
+    "function": "Unknown function",
+    "activity": "n/a"
+   },
+   "*74": {
+    "function": "Unknown function",
+    "activity": "n/a"
+   },
+   "*75": {
+    "function": "Unknown function",
+    "activity": "n/a"
+   },
+   "*76": {
+    "function": "",
+    "activity": null
+   },
+   "*77": {
+    "function": "",
+    "activity": null
+   },
+   "*78": {
+    "function": "",
+    "activity": null
+   },
+   "*79": {
+    "function": "",
+    "activity": null
+   },
+   "*8": {
+    "function": "Decreased function",
+    "activity": "0.5"
+   },
+   "*80": {
+    "function": "",
+    "activity": null
+   },
+   "*81": {
+    "function": "",
+    "activity": null
+   },
+   "*82": {
+    "function": "",
+    "activity": null
+   },
+   "*83": {
+    "function": "",
+    "activity": null
+   },
+   "*84": {
+    "function": "",
+    "activity": null
+   },
+   "*85": {
+    "function": "",
+    "activity": null
+   },
+   "*86": {
+    "function": "",
+    "activity": null
+   },
+   "*87": {
+    "function": "",
+    "activity": null
+   },
+   "*88": {
+    "function": "",
+    "activity": null
+   },
+   "*89": {
+    "function": "",
+    "activity": null
+   },
+   "*9": {
+    "function": "Normal function",
+    "activity": "1.0"
+   },
+   "*90": {
+    "function": "",
+    "activity": null
+   },
+   "*91": {
+    "function": "",
+    "activity": null
+   },
+   "*92": {
+    "function": "",
+    "activity": null
+   },
+   "*93": {
+    "function": "",
+    "activity": null
+   },
+   "*94": {
+    "function": "",
+    "activity": null
+   }
+  },
+  "CYP3A5": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*10": {
+    "function": "",
+    "activity": null
+   },
+   "*11": {
+    "function": "",
+    "activity": null
+   },
+   "*3": {
+    "function": "No function",
+    "activity": null
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null
+   },
+   "*8": {
+    "function": "Unknown function",
+    "activity": null
+   },
+   "*9": {
+    "function": "Unknown function",
+    "activity": null
+   }
+  },
+  "NUDT15": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*10": {
+    "function": "No function",
+    "activity": null
+   },
+   "*11": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*12": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*13": {
+    "function": "No function",
+    "activity": null
+   },
+   "*14": {
+    "function": "No function",
+    "activity": null
+   },
+   "*15": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*16": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*17": {
+    "function": "No function",
+    "activity": null
+   },
+   "*18": {
+    "function": "No function",
+    "activity": null
+   },
+   "*19": {
+    "function": "No function",
+    "activity": null
+   },
+   "*2": {
+    "function": "No function",
+    "activity": null
+   },
+   "*20": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*21": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*22": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*23": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*3": {
+    "function": "No function",
+    "activity": null
+   },
+   "*4": {
+    "function": "No function",
+    "activity": null
+   },
+   "*5": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null
+   },
+   "*8": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*9": {
+    "function": "No function",
+    "activity": null
+   }
+  },
+  "SLCO1B1": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*10": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*11": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*14": {
+    "function": "Increased function",
+    "activity": null
+   },
+   "*15": {
+    "function": "No function",
+    "activity": null
+   },
+   "*16": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*19": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*2": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*20": {
+    "function": "Increased function",
+    "activity": null
+   },
+   "*23": {
+    "function": "No function",
+    "activity": null
+   },
+   "*24": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*25": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*26": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*27": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*28": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*29": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*30": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*31": {
+    "function": "No function",
+    "activity": null
+   },
+   "*32": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*33": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*34": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*36": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*37": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*39": {
+    "function": "No function",
+    "activity": null
+   },
+   "*4": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*40": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*41": {
+    "function": "No function",
+    "activity": null
+   },
+   "*42": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*43": {
+    "function": "Unknown function",
+    "activity": null
+   },
+   "*44": {
+    "function": "Unknown function",
+    "activity": null
+   },
+   "*45": {
+    "function": "No function",
+    "activity": null
+   },
+   "*47": {
+    "function": "No function",
+    "activity": null
+   },
+   "*48": {
+    "function": "No function",
+    "activity": null
+   },
+   "*49": {
+    "function": "No function",
+    "activity": null
+   },
+   "*5": {
+    "function": "No function",
+    "activity": null
+   },
+   "*50": {
+    "function": "",
+    "activity": null
+   },
+   "*51": {
+    "function": "",
+    "activity": null
+   },
+   "*52": {
+    "function": "",
+    "activity": null
+   },
+   "*53": {
+    "function": "",
+    "activity": null
+   },
+   "*54": {
+    "function": "",
+    "activity": null
+   },
+   "*55": {
+    "function": "",
+    "activity": null
+   },
+   "*56": {
+    "function": "",
+    "activity": null
+   },
+   "*57": {
+    "function": "",
+    "activity": null
+   },
+   "*58": {
+    "function": "",
+    "activity": null
+   },
+   "*6": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*8": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*9": {
+    "function": "No function",
+    "activity": null
+   }
+  },
+  "TPMT": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*10": {
+    "function": "No function",
+    "activity": null
+   },
+   "*11": {
+    "function": "No function",
+    "activity": null
+   },
+   "*12": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*13": {
+    "function": "No function",
+    "activity": null
+   },
+   "*14": {
+    "function": "No function",
+    "activity": null
+   },
+   "*15": {
+    "function": "No function",
+    "activity": null
+   },
+   "*16": {
+    "function": "No function",
+    "activity": null
+   },
+   "*17": {
+    "function": "No function",
+    "activity": null
+   },
+   "*18": {
+    "function": "No function",
+    "activity": null
+   },
+   "*19": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*2": {
+    "function": "No function",
+    "activity": null
+   },
+   "*20": {
+    "function": "No function",
+    "activity": null
+   },
+   "*21": {
+    "function": "No function",
+    "activity": null
+   },
+   "*22": {
+    "function": "No function",
+    "activity": null
+   },
+   "*23": {
+    "function": "No function",
+    "activity": null
+   },
+   "*24": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*25": {
+    "function": "No function",
+    "activity": null
+   },
+   "*26": {
+    "function": "No function",
+    "activity": null
+   },
+   "*27": {
+    "function": "No function",
+    "activity": null
+   },
+   "*28": {
+    "function": "No function",
+    "activity": null
+   },
+   "*29": {
+    "function": "No function",
+    "activity": null
+   },
+   "*30": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*31": {
+    "function": "No function",
+    "activity": null
+   },
+   "*32": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*33": {
+    "function": "No function",
+    "activity": null
+   },
+   "*34": {
+    "function": "No function",
+    "activity": null
+   },
+   "*35": {
+    "function": "Unknown function",
+    "activity": null
+   },
+   "*36": {
+    "function": "Unknown function",
+    "activity": null
+   },
+   "*37": {
+    "function": "No function",
+    "activity": null
+   },
+   "*38": {
+    "function": "No function",
+    "activity": null
+   },
+   "*39": {
+    "function": "No function",
+    "activity": null
+   },
+   "*3A": {
+    "function": "No function",
+    "activity": null
+   },
+   "*3B": {
+    "function": "No function",
+    "activity": null
+   },
+   "*3C": {
+    "function": "No function",
+    "activity": null
+   },
+   "*4": {
+    "function": "No function",
+    "activity": null
+   },
+   "*40": {
+    "function": "Uncertain function",
+    "activity": null
+   },
+   "*41": {
+    "function": "No function",
+    "activity": null
+   },
+   "*42": {
+    "function": "No function",
+    "activity": null
+   },
+   "*43": {
+    "function": "No function",
+    "activity": null
+   },
+   "*44": {
+    "function": "No function",
+    "activity": null
+   },
+   "*45": {
+    "function": "No function",
+    "activity": null
+   },
+   "*46": {
+    "function": "No function",
+    "activity": null
+   },
+   "*47": {
+    "function": "No function",
+    "activity": null
+   },
+   "*5": {
+    "function": "No function",
+    "activity": null
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null
+   },
+   "*8": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*9": {
+    "function": "Uncertain function",
+    "activity": null
+   }
+  },
+  "UGT1A1": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null
+   },
+   "*27": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*28": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*36": {
+    "function": "Increased function",
+    "activity": null
+   },
+   "*37": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*6": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*80": {
+    "function": "Unknown function",
+    "activity": null
+   },
+   "*80+*28": {
+    "function": "Decreased function",
+    "activity": null
+   },
+   "*80+*37": {
+    "function": "Decreased function",
+    "activity": null
+   }
+  },
+  "VKORC1": {
+   "rs9923231 reference (C)": {
+    "function": "",
+    "activity": null
+   },
+   "rs9923231 variant (T)": {
+    "function": "",
+    "activity": null
+   }
+  }
+ }
+}

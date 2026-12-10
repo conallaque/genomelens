@@ -1,0 +1,34 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_gata3",
+ "record": {"gene": "GATA3", "disease": "Hypoparathyroidism-deafness-renal disease syndrome (GATA3)"},
+ "name": "Hypoparathyroidism, deafness and kidney disease syndrome (GATA3)",
+ "short": "GATA3 hypoparathyroidism-deafness-renal",
+ "description": {
+  "text": "Hypoparathyroidism-deafness-renal disease is a dominant condition with three main parts: underactive parathyroid glands, which can lead to low blood calcium; hearing loss; and kidney problems. It varies from person to person, and not everyone has all three parts.",
+  "claims": ["g5-gata3-01", "g5-gata3-04", "g5-gata3-06"]
+ },
+ "frequency": null,
+ "variant_filter": {"basis": "any_plp"},
+ "readings": {
+  "affected": {
+   "title": "A pathogenic GATA3 variant",
+   "state": "risk",
+   "headline": "A pathogenic GATA3 variant was found, consistent with hypoparathyroidism-deafness-renal disease, in which kidney findings are common but not constant.",
+   "text": "One pathogenic GATA3 variant fits the dominant pattern of this condition. In a review of 115 earlier cases, 60% had kidney abnormalities and 10% reached kidney failure. In a Japanese kidney-disease study, kidney anomalies were found in 90% of ten carriers, and half presented with deafness and kidney findings but no hypoparathyroidism. Both groups were selected because of illness, so these figures may overstate how often a carrier is affected. A clinician needs to confirm this result.",
+   "claims": ["g5-gata3-03", "g5-gata3-04"]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions, so it cannot see larger deletions. In a Japanese kidney-disease study, one of the GATA3 variants found was a deletion of the whole gene, and the authors state that testing that includes copy-number analysis is essential. Larger deletions of this part of chromosome 10 have also been reported, but the share of cases they explain cannot be stated from this study.",
+   "claims": ["g5-gata3-05", "g5-gata3-04"]
+  },
+  {
+   "text": "Both studies recruited people because of illness, one by reviewing published cases and the other from a kidney-disease cohort, so they cannot show how often a carrier in the general population is affected.",
+   "claims": ["g5-gata3-03", "g5-gata3-04"]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER any_plp, nothing left out (18 of 18 two-star P/LP records counted). Rule I applied across my files, taken from the record's own variant_mechanism flags: any_plp only where both loss of function and missense are 'established' (GATA3); lof_only where missense is only 'reported' (CHD7, KMT2D, KDM6A, JAG1). Here the rows cover truncating, missense and indel variants without a class restriction (g5-gata3-03 'all types'; g5-gata3-04: 3 missense, 2 nonsense, 2 indels, 1 whole-gene deletion; g5-gata3-06: missense cluster near the two zinc fingers, plus truncating variants), and the 18 records are all GATA3 variants named for this syndrome, 'GATA3-related disorder' or unspecified. Three counted records lack the syndrome name: c.815C>T p.Thr272Ile ('Monogenic hearing loss' + not provided), c.895C>T p.Arg299Trp (Inborn genetic diseases + not provided), c.701dup (not provided only); hearing loss is a defining part of the syndrome, so I did not gate by trait. The missense clustering is a domain restriction the engine cannot test (the four missense records are p.Thr272Ile, p.Arg276Gln, p.Arg299Trp, p.Arg299Gln); a reviewer who wants the strictest reading can switch to lof_only. STATE risk: penetrance is variable per component in the record (hypoparathyroidism 45-95%, deafness 95-100%, renal 60-90%) and only 40% of the Japanese carriers had the full triad (g5-gata3-04), so there is no near-complete penetrance for the kidney part. The kidney figure is printed twice (60% of 115 reviewed cases, g5-gata3-03; 90% of ten carriers, g5-gata3-04) with both ascertainment caveats; 10% kidney failure is from g5-gata3-03. FREQUENCY null: g5-gata3-07 pools six genes and is prediction-based (includes missense). BUILDER FLAG: cnv_dominant is 'unknown' with whole-gene deletion and CNV only 'reported' (not established), so under the new rule (b) the builder prints the clean sentence 'No pathogenic GATA3 variant detected'; the dossier's note 8 says to treat none-detected as not assessed for GATA3, so the table or the rule needs changing (outside the readings). The first blind spot states the screen limit with the one cited figure (one whole-gene deletion in a Japanese cohort; no share can be stated, g5-gata3-05 caveat)."
+}

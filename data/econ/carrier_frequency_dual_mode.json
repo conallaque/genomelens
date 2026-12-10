@@ -1,0 +1,75 @@
+{
+ "genes": {
+  "BRCA1": {
+   "het_afr": 0.001521,
+   "het_amr": 0.001067,
+   "het_asj": 0.011027,
+   "het_eas": 0.002138,
+   "het_fin": 0.000657,
+   "het_freq_all": 0.001736,
+   "het_mid": 0.001645,
+   "het_nfe": 0.001495,
+   "het_sas": 0.00248,
+   "n_clinvar_plp": 3990,
+   "n_variants": 414
+  },
+  "BRCA2": {
+   "het_afr": 0.003159,
+   "het_amr": 0.004374,
+   "het_asj": 0.011517,
+   "het_eas": 0.004058,
+   "het_fin": 0.001595,
+   "het_freq_all": 0.00362,
+   "het_mid": 0.003962,
+   "het_nfe": 0.003538,
+   "het_sas": 0.002702,
+   "n_clinvar_plp": 5579,
+   "n_variants": 704
+  },
+  "BRIP1": {
+   "het_afr": 0.001388,
+   "het_amr": 0.001035,
+   "het_asj": 0.00027,
+   "het_eas": 0.00116,
+   "het_fin": 0.000219,
+   "het_freq_all": 0.001543,
+   "het_mid": 0.000994,
+   "het_nfe": 0.001777,
+   "het_sas": 0.000619,
+   "n_clinvar_plp": 877,
+   "n_variants": 171
+  },
+  "PALB2": {
+   "het_afr": 0.001761,
+   "het_amr": 0.001533,
+   "het_asj": 0.00027,
+   "het_eas": 0.001158,
+   "het_fin": 0.003556,
+   "het_freq_all": 0.001632,
+   "het_mid": 0.002318,
+   "het_nfe": 0.001658,
+   "het_sas": 0.00101,
+   "n_clinvar_plp": 1437,
+   "n_variants": 212
+  }
+ },
+ "provenance": {
+  "built": "2026-12-02",
+  "clinvar": "clinvar_plp_grch38.tsv.gz, source last modified Tue, 24 Nov 2026 01:23:12 GMT",
+  "gnomad": "gnomAD v4 joint (dataset gnomad_r4), public API https://gnomad.broadinstitute.org/api",
+  "label": "Calculated from published data (gnomAD v4 x ClinVar P/LP), the carrier-panel table's method",
+  "method": "per gene, q = sum of gnomAD v4 joint allele frequencies (all ancestries, and per ancestry) over ClinVar pathogenic / likely pathogenic variants with review criteria provided (one star or more); heterozygote frequency 2q(1-q); the method of data/econ/carrier_frequency_gnomad4.json (Gruzin 2025, PMID 40677268)",
+  "reproduction": {
+   "ATM": {
+    "carrier_panel_table": 0.004264,
+    "ratio": 0.949,
+    "this_method": 0.004047
+   },
+   "FANCA": {
+    "carrier_panel_table": 0.003113,
+    "ratio": 1.031,
+    "this_method": 0.003211
+   }
+  }
+ }
+}

@@ -1,0 +1,64 @@
+{
+  "gene": "ATXN2",
+  "disease_names": [
+    "Spinocerebellar ataxia type 2 (SCA2)"
+  ],
+  "inheritance": "AD (the chapter also lists homozygous 31/31 alleles as recessive SCA2-causing)",
+  "catalog_motif": "(GCT)*",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in ATXN2. ATXN2 lies on the minus strand, so the catalog's hg38-forward GCT is the reverse complement of the AGC frame of CAG; one unit = one triplet. The catalog reference tract is 23 triplets (69 bp) with one CAA-type interruption; the chapter says the two common normal alleles have 22 and 23 CAG, so the reference count of 23 is consistent with a 1:1 mapping that counts the interrupting triplet.",
+  "bands": [
+    [
+      0,
+      31,
+      "normal"
+    ],
+    [
+      32,
+      32,
+      "indeterminate"
+    ],
+    [
+      33,
+      34,
+      "reduced_penetrance"
+    ],
+    [
+      35,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 2 (Last Update: February 14, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1275/",
+      "quote": "Alleles with 31 or fewer CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Listed as alleles not causing SCA2."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 2 (Last Update: February 14, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1275/",
+      "quote": "A 32-CAG repeat is an uncommon allele and information is insufficient to classify it as normal or pathogenic.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Banded indeterminate (insufficient evidence), not no_consensus, because the chapter reports no disagreement, only too little data."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 2 (Last Update: February 14, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1275/",
+      "quote": "Reduced-penetrance SCA2-causing alleles. 33-34 CAG trinucleotide repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 2 (Last Update: February 14, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1275/",
+      "quote": "Full-penetrance SCA2-causing alleles. More than 34 CAG trinucleotide repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Most common disease alleles 37-39; more than 200 reported."
+    }
+  ],
+  "caveats": "The chapter lists homozygous 31/31 alleles as recessive SCA2-causing (Tojima 2018), so a 'normal' 31 on both alleles is not automatically reassuring. A CAA interruption inside an expanded allele does NOT lessen pathogenicity (both CAG and CAA code glutamine) but may stabilize transmission; interruptions are not visible in a count. Longer normal alleles have length-dependent meiotic instability.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (22-23 = ~69 bp) are sized directly; full-penetrance alleles of 37-39 (111-117 bp) sit near the 150 bp read and are marginal; very large expansions are lower-bound only. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Literature links intermediate ATXN2 alleles (about 27-33) to ALS risk; that was NOT read in this session and is not banded.",
+    "Whether to flag 31/31 homozygosity (chapter's recessive note) as a special case."
+  ]
+}

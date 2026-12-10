@@ -1,0 +1,35 @@
+{
+ "about": "NA12878 DRAGEN 3.7.6 30x gVCF (GRCh38, public), scored by risk.pgs_catalog; truth = its own 1000G score among the other 502 EUR genomes (leave-one-out). validation-public/pgs-null/run-1203b, 2026-12-03",
+ "panels": {
+  "PGS000014": {
+   "expected_mean": 55.5281,
+   "raw": 55.404397165763605,
+   "sd_loo": 0.12132450824348245,
+   "truth_z": -0.702
+  },
+  "PGS000016": {
+   "expected_mean": 32.3089,
+   "raw": 32.14952804684664,
+   "sd_loo": 0.11162391160895158,
+   "truth_z": -1.294
+  },
+  "PGS000018": {
+   "expected_mean": -0.1741,
+   "raw": -0.6654979452977497,
+   "sd_loo": 0.5656471764296483,
+   "truth_z": -0.94
+  },
+  "PGS000027": {
+   "expected_mean": 38.9715,
+   "raw": 38.69671101359752,
+   "sd_loo": 0.14336247415356396,
+   "truth_z": -1.817
+  },
+  "PGS000039": {
+   "expected_mean": 1.9427,
+   "raw": 1.4435502521598627,
+   "sd_loo": 0.28292326883569635,
+   "truth_z": -1.74
+  }
+ }
+}

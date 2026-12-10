@@ -1,0 +1,580 @@
+{
+ "_about": "modeled_total of hu4AE0F2 (PGP-HMS public genome) exactly as saved by run PRE_GATE_DEBUG_d12a33a755 (commit d12a33a), the run in which every renderer but one said no finding was monetized; trimmed to the keys the reporting pipeline reads. Public data; --age 45 was passed without --age-source, so the age reads as observed.",
+ "modeled_total": {
+  "age_observed": true,
+  "alternatives": [
+   {
+    "decision": "carrier_lynch",
+    "decision_key": "colorectal_surveillance",
+    "label": "Lynch syndrome carrier identified: colonoscopy surveillance",
+    "modelled_reason": null,
+    "nmb": 40160.1,
+    "note": "Guzauskas 2022 (US, lifetime, Feb 2021 USD). The base case includes relatives' cascade gains; the person's own value uses the no-cascade scenario (age 30 only). Four genes pooled; applied to MLH1 and MSH2 only, whose risk is above the average",
+    "status": "EXPECTED / MODELLED"
+   }
+  ],
+  "assessment": {
+   "n_unquantified": 1,
+   "reasons": {
+    "EVIDENCE_INSUFFICIENT": [
+     "Wilson Disease (variable) carrier -- uncertain"
+    ],
+    "SUPPORTED_ZERO_OR_NEGATIVE": [
+     "ANKK1",
+     "DRD2",
+     "wellness_vitamin_d"
+    ]
+   },
+   "sentence": "INCOMPLETE ASSESSMENT: 1 evidence insufficient. The quantified subtotal is not a conclusion that the genome has no further economic value.",
+   "state": "INCOMPLETE_ASSESSMENT"
+  },
+  "at_alt_wtp": {
+   "evidence_supported_value": 137992.25,
+   "held_at_base_wtp": [],
+   "research_value": 0,
+   "wtp": 150000.0
+  },
+  "available": true,
+  "citations": [
+   "BLS CPI-U medical care, CUUR0000SAM, annual average",
+   "PMID 25394171",
+   "PMID 35939577",
+   "https://ispg.net/genetic-testing-statement/"
+  ],
+  "conditional": [],
+  "conditions": [],
+  "coverage": {
+   "n_material_unsourced_inputs": 0,
+   "n_negative": 0,
+   "n_not_calculated": 0,
+   "n_null": 3,
+   "n_positive_fully_sourced": 1,
+   "n_research": 0,
+   "positive_value_considered": 90492.25,
+   "positive_value_fully_sourced": 90492.25,
+   "research_value_excluded": 0,
+   "share_fully_sourced": 1.0
+  },
+  "decisions": [
+   {
+    "age_at_identification": 45.0,
+    "basis": "derived from published estimates",
+    "conditional_context": "",
+    "decision": "carrier_lynch_b45",
+    "decision_key": "colorectal_surveillance",
+    "exposure": 1.0,
+    "genes": [
+     "MSH2"
+    ],
+    "health": {
+     "dcost_2019": 4507.75,
+     "dly": null,
+     "dqaly": 0.95
+    },
+    "if_exposed_basis": "derived from published estimates",
+    "if_exposed_label": "if identified at 45",
+    "if_exposed_status": "DERIVED \u2014 VERIFIED INPUTS",
+    "inputs": [
+     {
+      "citation": "PMID 25394171",
+      "gap": "",
+      "name": "QALYs gained per carrier identified at 45",
+      "ref": "Table 2, generally healthy, age 45: incremental $3,500 and 0.95 QALYs per carrier (2013 USD); Table 1: post-test counselling $250 and variant review $95, added here",
+      "tier": "derived",
+      "unit": "",
+      "value": 0.95
+     },
+     {
+      "citation": "PMID 25394171",
+      "gap": "",
+      "name": "incremental cost per carrier identified, 2013 USD (negative is a saving)",
+      "ref": "",
+      "tier": "published",
+      "unit": "usd",
+      "value": 3845.0
+     },
+     {
+      "citation": "BLS CPI-U medical care, CUUR0000SAM, annual average",
+      "gap": "",
+      "name": "medical-care price index 2013 to 2019",
+      "ref": "",
+      "tier": "derived",
+      "unit": "",
+      "value": 1.1724
+     }
+    ],
+    "label": "Lynch syndrome carrier identified (Bennette 2015)",
+    "method": "PRICED_DIRECT_CEA",
+    "nmb": 90492.25,
+    "note": "Bennette 2015 (US, lifetime, payer, 3%, 2013 USD), per carrier identified, sequencing excluded",
+    "priority": 0,
+    "sources": [
+     "PMID 25394171"
+    ],
+    "status": "DERIVED \u2014 VERIFIED INPUTS",
+    "strategy": "colorectal_surveillance",
+    "value_if_exposed": 90492.25
+   },
+   {
+    "basis": "measured null",
+    "decision": "wellness_vitamin_d",
+    "exposure": null,
+    "genes": [],
+    "if_exposed_basis": null,
+    "inputs": [
+     {
+      "citation": "PMID 35939577",
+      "gap": "",
+      "name": "effect in a randomized trial (measured null)",
+      "ref": "",
+      "tier": "published",
+      "unit": "",
+      "value": 0.0
+     }
+    ],
+    "label": "Vitamin D testing and supplementation",
+    "method": "DEMONSTRATED_NULL",
+    "nmb": 0.0,
+    "note": "VITAL: vitamin D3 did not lower fractures (HR 0.98, 0.89-1.08)",
+    "sources": [
+     "PMID 35939577"
+    ],
+    "status": "MEASURED NULL",
+    "value_if_exposed": null
+   }
+  ],
+  "discount_rate": 0.03,
+  "drug_response": [],
+  "evidence_supported_range_if_sex_unresolved": null,
+  "evidence_supported_value": 90492.25,
+  "excluded": [
+   {
+    "label": "DRD2/ANKK1 DRD2 / ANKK1 Taq1A \u2014 DRD2/ANKK1 Taq1A \u2014 reward-pathway variant",
+    "method": "COUNTED_ELSEWHERE",
+    "reason": "valued at no change in care (guideline), in the table below"
+   },
+   {
+    "label": "Vitamin D Synthesis Efficiency \u2014 Nutrient-metabolism variant \u2014 deficiency prevention",
+    "method": "COUNTED_ELSEWHERE",
+    "reason": "priced by the clinical decision it changes"
+   },
+   {
+    "label": "MSH2 Lynch syndrome variant (heterozygous)",
+    "method": "COUNTED_ELSEWHERE",
+    "reason": "priced by the clinical decision it changes"
+   },
+   {
+    "label": "Hereditary Hemochromatosis (mild variant) carrier -- modifier_allele",
+    "method": "MODIFIER_ONLY",
+    "reason": "modifies another finding rather than carrying its own"
+   },
+   {
+    "label": "Wilson Disease (variable) carrier -- uncertain",
+    "method": "EVIDENCE_INSUFFICIENT",
+    "reason": "no disease model of its own yet"
+   },
+   {
+    "label": "Lynch syndrome carrier identified: colonoscopy surveillance",
+    "method": "COUNTED_ELSEWHERE",
+    "reason": "same clinical decision as a row already counted: Lynch syndrome carrier identified (Bennette 2015)"
+   }
+  ],
+  "horizon_years": 10.0,
+  "intake": {
+   "current_n": 0,
+   "current_rows": [],
+   "planned_n": 0,
+   "planned_rows": []
+  },
+  "monetization": {
+   "counts": {
+    "COUNTED_ELSEWHERE": 4,
+    "DEMONSTRATED_NULL": 1,
+    "EVIDENCE_INSUFFICIENT": 1,
+    "FAMILY_CASCADE_VALUE": 1,
+    "MODIFIER_ONLY": 1,
+    "PRICED_DIRECT_CEA": 1,
+    "ZERO_DECISION_DELTA": 2
+   },
+   "n_counted_elsewhere": 4,
+   "n_legitimate_zero": 3,
+   "n_priced": 1,
+   "n_priced_nonzero": 1,
+   "n_unclassified": 0,
+   "n_unpriced": 2,
+   "n_valued_outside_total": 1,
+   "rows": [
+    {
+     "label": "carrier_lynch_b45",
+     "state": "PRICED_DIRECT_CEA",
+     "value": 90492.25,
+     "where": "decision"
+    },
+    {
+     "label": "wellness_vitamin_d",
+     "state": "DEMONSTRATED_NULL",
+     "value": 0.0,
+     "where": "decision"
+    },
+    {
+     "label": "ANKK1",
+     "state": "ZERO_DECISION_DELTA",
+     "value": 0.0,
+     "where": "no_change"
+    },
+    {
+     "label": "DRD2",
+     "state": "ZERO_DECISION_DELTA",
+     "value": 0.0,
+     "where": "no_change"
+    },
+    {
+     "label": "carrier_lynch_cascade",
+     "state": "FAMILY_CASCADE_VALUE",
+     "value": 7204.56,
+     "where": "cascade"
+    },
+    {
+     "label": "DRD2/ANKK1 DRD2 / ANKK1 Taq1A \u2014 DRD2/ANKK1 Taq1A \u2014 reward-pathway variant",
+     "state": "COUNTED_ELSEWHERE",
+     "value": null,
+     "where": "excluded"
+    },
+    {
+     "label": "Vitamin D Synthesis Efficiency \u2014 Nutrient-metabolism variant \u2014 deficiency prevention",
+     "state": "COUNTED_ELSEWHERE",
+     "value": null,
+     "where": "excluded"
+    },
+    {
+     "label": "MSH2 Lynch syndrome variant (heterozygous)",
+     "state": "COUNTED_ELSEWHERE",
+     "value": null,
+     "where": "excluded"
+    },
+    {
+     "label": "Hereditary Hemochromatosis (mild variant) carrier -- modifier_allele",
+     "state": "MODIFIER_ONLY",
+     "value": null,
+     "where": "excluded"
+    },
+    {
+     "label": "Wilson Disease (variable) carrier -- uncertain",
+     "state": "EVIDENCE_INSUFFICIENT",
+     "value": null,
+     "where": "excluded"
+    },
+    {
+     "label": "Lynch syndrome carrier identified: colonoscopy surveillance",
+     "state": "COUNTED_ELSEWHERE",
+     "value": null,
+     "where": "excluded"
+    }
+   ]
+  },
+  "nmb": 90492.25,
+  "nmb_on_sourced_parameters_only": 90492.25,
+  "nmb_resting_on_defaults": 0,
+  "no_change_in_care": [
+   {
+    "basis": "no change in care (guideline)",
+    "gene": "ANKK1",
+    "inputs": [
+     {
+      "citation": "https://ispg.net/genetic-testing-statement/",
+      "gap": "",
+      "name": "guideline: no change in care",
+      "ref": "",
+      "tier": "published",
+      "unit": "",
+      "value": 0.0
+     }
+    ],
+    "nmb": 0.0,
+    "reason": "ISPG 2019: common psychiatric risk variants are individually of no clinical significance and should not be tested for",
+    "sources": [
+     "https://ispg.net/genetic-testing-statement/"
+    ],
+    "status": "NO CHANGE IN CARE (GUIDELINE)"
+   },
+   {
+    "basis": "no change in care (guideline)",
+    "gene": "DRD2",
+    "inputs": [
+     {
+      "citation": "https://ispg.net/genetic-testing-statement/",
+      "gap": "",
+      "name": "guideline: no change in care",
+      "ref": "",
+      "tier": "published",
+      "unit": "",
+      "value": 0.0
+     }
+    ],
+    "nmb": 0.0,
+    "reason": "ISPG 2019: common psychiatric risk variants are individually of no clinical significance and should not be tested for",
+    "sources": [
+     "https://ispg.net/genetic-testing-statement/"
+    ],
+    "status": "NO CHANGE IN CARE (GUIDELINE)"
+   }
+  ],
+  "other_beneficiaries": [
+   {
+    "basis": "derived from published estimates",
+    "beneficiary": "first-degree relatives",
+    "inputs": [
+     {
+      "citation": "PMID 35227606",
+      "gap": "",
+      "name": "relatives' QALYs per person screened (cascade)",
+      "ref": "T; a; b; l; e;  ; 1; :;  ; $; 2; 4; 6;  ; p; e; r;  ; p; e; r; s; o; n;  ; s; c; r; e; e; n; e; d;  ; a; t;  ; 3; 0;  ; w; i; t; h;  ; c; a; s; c; a; d; e;  ; t; e; s; t; i; n; g; ;;  ; s; c; e; n; a; r; i; o;  ; w; i; t; h; o; u; t;  ; c; a; s; c; a; d; e; :;  ; c; o; s; t;  ; a; n; d;  ; Q; A; L; Y; s;  ; p; e; r;  ; 1; 0; 0; ,; 0; 0; 0;  ; l; o; w; e; r;  ; b; y;  ; a; b; o; u; t;  ; $; 1; .; 2;  ; m; i; l; l; i; o; n;  ; a; n; d;  ; 3; 3; ,;  ; I; C; E; R;  ; $; 1; 5; 3; ,; 2; 0; 0; ;;  ; L; S;  ; p; r; e; v; a; l; e; n; c; e;  ; 0; .; 3; %; ;;  ; t; e; s; t;  ; $; 2; 0; 0",
+      "tier": "derived",
+      "unit": "",
+      "value": 0.00033
+     },
+     {
+      "citation": "PMID 35227606",
+      "gap": "",
+      "name": "relatives' cost per person screened (cascade)",
+      "ref": "",
+      "tier": "published",
+      "unit": "usd",
+      "value": 12.0
+     },
+     {
+      "citation": "PMID 35227606",
+      "gap": "",
+      "name": "carrier prevalence in the model",
+      "ref": "",
+      "tier": "published",
+      "unit": "",
+      "value": 0.003
+     },
+     {
+      "citation": "BLS CPI-U medical care, CUUR0000SAM, annual average",
+      "gap": "",
+      "name": "medical-care price index 2021 to 2019",
+      "ref": "",
+      "tier": "derived",
+      "unit": "",
+      "value": 0.9489
+     }
+    ],
+    "key": "carrier_lynch_cascade",
+    "label": "Lynch syndrome carrier identified: colonoscopy surveillance: cascade testing of relatives",
+    "sources": [
+     "PMID 35227606"
+    ],
+    "status": "DERIVED \u2014 VERIFIED INPUTS",
+    "value": 7204.56
+   }
+  ],
+  "prepare_scenario": {
+   "inputs": [
+    {
+     "citation": "PMID 41502919",
+     "gap": "",
+     "name": "QALYs gained per patient starting an index drug",
+     "ref": "",
+     "tier": "published",
+     "unit": "",
+     "value": 0.00178
+    },
+    {
+     "citation": "PMID 41502919",
+     "gap": "",
+     "name": "EUR saved per patient, pre-emptive (test cost excluded)",
+     "ref": "",
+     "tier": "published",
+     "unit": "eur",
+     "value": 103.6
+    },
+    {
+     "citation": "",
+     "gap": "modelled",
+     "name": "price year of the CUA's costs",
+     "ref": "not stated in the source; 2020 assumed",
+     "tier": "assumption",
+     "unit": "",
+     "value": 2020.0
+    },
+    {
+     "citation": "Federal Reserve G.5A, 2020 annual average, 1.1410 USD per EUR",
+     "gap": "",
+     "name": "USD per EUR, 2020",
+     "ref": "",
+     "tier": "published",
+     "unit": "",
+     "value": 1.141
+    },
+    {
+     "citation": "",
+     "gap": "modelled",
+     "name": "P(starting any DPWG index drug)",
+     "ref": "VA pharmacy data with an English cohort's age pattern (research/pgx_carrier_exposure.md); not re-verified",
+     "tier": "assumption",
+     "unit": "",
+     "value": 0.42
+    }
+   ],
+   "label": "PREPARE pre-emptive panel (alternative aggregate scenario)",
+   "p_any_index_drug": 0.42,
+   "per_drug_rows_sum": 0,
+   "role": "an alternative to summing the per-drug rows; overlaps them, so never added to either total",
+   "sources": [
+    "PMID 36739136",
+    "PMID 41502919"
+   ],
+   "status": "EXPECTED / MODELLED",
+   "value_if_initiating": 291.55,
+   "value_today": 105.63
+  },
+  "price_year": 2019,
+  "qualification": "modeled, unresolved",
+  "reproductive_information": [],
+  "research_value": 0,
+  "scenario_high": {
+   "components": [],
+   "note": "what the best defensible alternative of each decision would add to its expected row if its stated assumption held; never the expected result, never a qualified figure, never added to either total",
+   "uplift": 0.0
+  },
+  "selection": [
+   {
+    "considered": [
+     {
+      "decision": "carrier_lynch_b45",
+      "in_total": true,
+      "label": "Lynch syndrome carrier identified (Bennette 2015)",
+      "nmb": 90492.25,
+      "reason": "primary model of the strategy: the best evidence and fit to this person (not the size of its value)",
+      "role": "selected",
+      "source": "PMID 25394171",
+      "status": "DERIVED \u2014 VERIFIED INPUTS",
+      "strategy": "colorectal_surveillance",
+      "value_if_exposed": 90492.25
+     },
+     {
+      "decision": "carrier_lynch",
+      "in_total": false,
+      "label": "Lynch syndrome carrier identified: colonoscopy surveillance",
+      "nmb": 40160.1,
+      "reason": "another model of the same strategy; less evidence-supported (EXPECTED / MODELLED against DERIVED \u2014 VERIFIED INPUTS)",
+      "role": "alternative model",
+      "source": "PMID 35227606",
+      "status": "EXPECTED / MODELLED",
+      "strategy": "colorectal_surveillance",
+      "value_if_exposed": 40160.1
+     }
+    ],
+    "decision_key": "colorectal_surveillance",
+    "relationship": "models of one strategy",
+    "selected": "carrier_lynch_b45"
+   },
+   {
+    "considered": [
+     {
+      "decision": "wellness_vitamin_d",
+      "in_total": true,
+      "label": "Vitamin D testing and supplementation",
+      "nmb": 0.0,
+      "reason": "the only candidate for this decision",
+      "role": "selected",
+      "source": "PMID 35939577",
+      "status": "MEASURED NULL",
+      "strategy": "wellness_vitamin_d",
+      "value_if_exposed": null
+     }
+    ],
+    "decision_key": "wellness_vitamin_d",
+    "relationship": "single candidate",
+    "selected": "wellness_vitamin_d"
+   }
+  ],
+  "sequencing_sunk": true,
+  "sex_branches": null,
+  "sex_context": {
+   "conflict": null,
+   "detail": "https://my.pgp-hms.org/profile/hu4AE0F2",
+   "source": "verified_public_metadata",
+   "state": "SEX_KNOWN_MALE"
+  },
+  "sex_observed": true,
+  "structure": [
+   {
+    "citation": "",
+    "gap": "default",
+    "name": "horizon, years",
+    "ref": "horizon_years_personal",
+    "tier": "assumption",
+    "unit": "",
+    "value": 10.0
+   },
+   {
+    "citation": "PMID:27623463 doi:10.1001/jama.2016.12195",
+    "gap": "",
+    "name": "discount rate",
+    "ref": "discount_rate",
+    "tier": "published",
+    "unit": "",
+    "value": 0.03
+   },
+   {
+    "citation": "PMID:33136426 doi:10.7326/M20-1392",
+    "gap": "",
+    "name": "willingness to pay per QALY",
+    "ref": "wtp_per_qaly",
+    "tier": "derived",
+    "unit": "usd",
+    "value": 100000.0
+   },
+   {
+    "citation": "ISBN:9780199665877",
+    "gap": "",
+    "name": "marginal share of an averted cost",
+    "ref": "marginal_cost_fraction",
+    "tier": "derived",
+    "unit": "",
+    "value": 0.6
+   },
+   {
+    "citation": "https://nebula.org/whole-genome-sequencing-dna-test/",
+    "gap": "",
+    "name": "price of the test",
+    "ref": "cost_wgs",
+    "tier": "derived",
+    "unit": "usd",
+    "value": 599.0
+   }
+  ],
+  "test_cost": 599.0,
+  "test_cost_charged": 0.0,
+  "uncertainty": {
+   "draws": 2000,
+   "evidence": {
+    "p05": 58771.36,
+    "p50": 90687.47,
+    "p95": 123505.72
+   },
+   "method": "source-printed ranges, triangular, independent; parameter uncertainty only",
+   "p_evidence_positive": 1.0,
+   "research": {
+    "p05": 0.0,
+    "p50": 0.0,
+    "p95": 0.0
+   },
+   "rows": {
+    "carrier_lynch_b45": {
+     "p05": 58771.36,
+     "p95": 123505.72,
+     "point": 90492.25
+    }
+   },
+   "seed": 20260926,
+   "unranged_rows": []
+  },
+  "uncited_inputs": [],
+  "value_net_of_test": 89893.25,
+  "wtp": 100000.0
+ }
+}

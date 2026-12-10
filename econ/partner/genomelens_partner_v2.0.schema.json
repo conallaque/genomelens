@@ -1,0 +1,587 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:genomelens:schema:genomelens_partner_v2.0",
+  "title": "genomelens_partner_v2.0",
+  "description": "The GenomeLens partner contract (genomelens_partner_v2), version 2.0: one genome's analysis as a partner receives it. It carries everything version 1.1 carries (the decisions the genome puts in play that the pharmacogenomic pathway model prices, who each one benefits, its value and how well it is evidenced, per-gene callability and the price basis) and adds the clinical decisions and the carrier decisions the genome puts in play, and how much of the carrier panel was read. No decision is in two lists. It never carries a genotype, a variant row, an rsID, a file name, a local path, a parameter table or a per-gene call. The contract is closed: a record holding a field its version does not list is refused, so any new field comes with a new version. An empty list is never an all-clear: it says that nothing was found in what could be read.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "analysis",
+    "pathways",
+    "callability",
+    "price_basis",
+    "clinical_decisions",
+    "carrier_decisions",
+    "carrier_screen"
+  ],
+  "properties": {
+    "schema_version": {
+      "description": "This record's exact version: the contract's name and a minor version.",
+      "enum": [
+        "genomelens_partner_v2.0"
+      ]
+    },
+    "analysis": {
+      "$ref": "#/$defs/analysis"
+    },
+    "pathways": {
+      "description": "One record per pharmacogenomic decision this genome puts in play, with its state and figures (as in version 1.1). Empty when the analysis failed.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/pathway"
+      }
+    },
+    "callability": {
+      "description": "Per-gene callability (see $defs/callability). An empty object when the analysis failed.",
+      "type": "object"
+    },
+    "price_basis": {
+      "$ref": "#/$defs/price_basis"
+    },
+    "clinical_decisions": {
+      "description": "One record per other clinical decision this genome puts in play: the decisions of the run's modeled total that are neither pharmacogenomic (those are in pathways) nor reproductive (those are in carrier_decisions). Empty when the analysis failed, and when no such decision arose or none could be read.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/clinical_decision"
+      }
+    },
+    "carrier_decisions": {
+      "description": "One record per gene in which the genome carries a pathogenic variant, as the reproductive decision it puts in play. Empty when the analysis failed, and when no such gene was found in the part of the panel that was read (carrier_screen says how much that was).",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/carrier_decision"
+      }
+    },
+    "carrier_screen": {
+      "description": "How much of the carrier panel was read (see $defs/carrier_screen). An empty object when the analysis failed.",
+      "type": "object"
+    }
+  },
+  "if": {
+    "required": [
+      "analysis"
+    ],
+    "properties": {
+      "analysis": {
+        "required": [
+          "status"
+        ],
+        "properties": {
+          "status": {
+            "const": "failed"
+          }
+        }
+      }
+    }
+  },
+  "then": {
+    "properties": {
+      "pathways": {
+        "maxItems": 0
+      },
+      "callability": {
+        "maxProperties": 0
+      },
+      "clinical_decisions": {
+        "maxItems": 0
+      },
+      "carrier_decisions": {
+        "maxItems": 0
+      },
+      "carrier_screen": {
+        "maxProperties": 0
+      }
+    }
+  },
+  "else": {
+    "properties": {
+      "callability": {
+        "$ref": "#/$defs/callability"
+      },
+      "carrier_screen": {
+        "$ref": "#/$defs/carrier_screen"
+      }
+    }
+  },
+  "$defs": {
+    "analysis": {
+      "description": "What happened to the genome.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "study_id",
+        "status",
+        "source_type",
+        "genome_build",
+        "status_reason"
+      ],
+      "properties": {
+        "study_id": {
+          "description": "A generic identifier of the analysis: never a person, a file or an organization.",
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "description": "success: analyzed. partial: analyzed, but part of the panel could not be read, so the counts are usable and the coverage is not. failed: not analyzed; status_reason says why.",
+          "enum": [
+            "success",
+            "partial",
+            "failed"
+          ]
+        },
+        "source_type": {
+          "description": "The kind of input, for example array or wgs.",
+          "type": "string",
+          "minLength": 1
+        },
+        "genome_build": {
+          "description": "The genome build the input was read on, for example GRCh37 or GRCh38, or unknown.",
+          "type": "string",
+          "minLength": 1
+        },
+        "status_reason": {
+          "description": "Why the status is not success; null when it is.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "pathway": {
+      "description": "One clinical decision. Its two figures are never merged: expected_present_value is probability-weighted and discounted, conditional_payoff is what the decision is worth if its trigger occurs.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "mechanism",
+        "economic_state",
+        "beneficiary",
+        "identity_status",
+        "expected_present_value",
+        "conditional_payoff",
+        "genomic_attribution_resolved",
+        "blocked_by",
+        "unlocked_by"
+      ],
+      "properties": {
+        "decision": {
+          "description": "A readable gene / drug pair, never an internal identifier.",
+          "type": "string",
+          "minLength": 1
+        },
+        "mechanism": {
+          "description": "How the decision creates value.",
+          "enum": [
+            "individual_health",
+            "pharmacogenomic",
+            "diagnostic_odyssey",
+            "replacement_testing",
+            "reproductive",
+            "family_cascade",
+            "future_option"
+          ]
+        },
+        "economic_state": {
+          "description": "evidence_qualified and expected_future carry an expected present value, which may be added to other expected present values. conditional, scenario_only and unpriced never do.",
+          "enum": [
+            "evidence_qualified",
+            "expected_future",
+            "conditional",
+            "scenario_only",
+            "unpriced"
+          ]
+        },
+        "beneficiary": {
+          "description": "Who the value accrues to.",
+          "enum": [
+            "individual",
+            "payer",
+            "relative",
+            "prospective_child",
+            "provider"
+          ]
+        },
+        "identity_status": {
+          "description": "How well the finding's genomic identity is established.",
+          "enum": [
+            "identity_verified",
+            "identity_partial",
+            "identity_unknown",
+            "identity_conflict",
+            "identity_retired"
+          ]
+        },
+        "expected_present_value": {
+          "description": "The decision's expected present value in US dollars of the record's price year, in an expected state only; otherwise null.",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "conditional_payoff": {
+          "description": "What the decision is worth if its trigger occurs, in US dollars; never in an expected state, and never to be added to an expected present value.",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "genomic_attribution_resolved": {
+          "description": "Whether the share of the value owed to the genome itself was resolved.",
+          "type": "boolean"
+        },
+        "blocked_by": {
+          "description": "The named evidence gap that keeps the decision from being priced; null when none does.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unlocked_by": {
+          "description": "The evidence that would close that gap; null when none is needed.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "if": {
+        "required": [
+          "economic_state"
+        ],
+        "properties": {
+          "economic_state": {
+            "enum": [
+              "evidence_qualified",
+              "expected_future"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "conditional_payoff": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "expected_present_value": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "callability": {
+      "description": "Per-gene callability, with each gene's structural completeness stated beside it: a fraction of loci called is not a resolved diplotype.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "snp_callability_is_not_diplotype_resolution",
+        "by_module"
+      ],
+      "properties": {
+        "basis": {
+          "description": "What snp_callable_fraction measures.",
+          "type": "string",
+          "minLength": 1
+        },
+        "snp_callability_is_not_diplotype_resolution": {
+          "const": true
+        },
+        "by_module": {
+          "description": "One entry per gene of the panel, keyed by gene.",
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/module"
+          }
+        }
+      }
+    },
+    "module": {
+      "description": "One gene's callability. A gene whose phenotype depends on copy number is structurally resolved only when copy number was measured, for example read from an alignment.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "snp_callable_fraction",
+        "structurally_resolved"
+      ],
+      "properties": {
+        "snp_callable_fraction": {
+          "description": "The share of the gene's declared loci that produced a call.",
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "structurally_resolved": {
+          "type": "boolean"
+        },
+        "structural_basis": {
+          "description": "How the structure was resolved, when the analysis measured it.",
+          "type": "string",
+          "minLength": 1
+        },
+        "structural_limitation": {
+          "description": "Why the structure is not resolved.",
+          "type": "string",
+          "minLength": 1
+        },
+        "untested_alleles": {
+          "description": "The clinically significant alleles the analysis cannot see while the structure is unresolved.",
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "if": {
+        "required": [
+          "structurally_resolved"
+        ],
+        "properties": {
+          "structurally_resolved": {
+            "const": true
+          }
+        }
+      },
+      "then": {
+        "not": {
+          "anyOf": [
+            {
+              "required": [
+                "structural_limitation"
+              ]
+            },
+            {
+              "required": [
+                "untested_alleles"
+              ]
+            }
+          ]
+        }
+      },
+      "else": {
+        "required": [
+          "structural_limitation",
+          "untested_alleles"
+        ],
+        "not": {
+          "required": [
+            "structural_basis"
+          ]
+        }
+      }
+    },
+    "price_basis": {
+      "description": "The currency and price year of every dollar figure in the record; required since version 1.1.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "currency",
+        "price_year",
+        "basis"
+      ],
+      "properties": {
+        "currency": {
+          "const": "USD"
+        },
+        "price_year": {
+          "type": "integer"
+        },
+        "basis": {
+          "description": "How each figure was brought to the price year.",
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "clinical_decision": {
+      "description": "One clinical decision other than a pharmacogenomic or reproductive one. A figure goes only with the state evidence_qualified, where it is the decision's expected present value in US dollars of the record's price year.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "mechanism",
+        "economic_state",
+        "beneficiary",
+        "expected_present_value",
+        "blocked_by",
+        "unlocked_by"
+      ],
+      "properties": {
+        "decision": {
+          "description": "A readable label, the gene and the decision it informs; never an internal identifier.",
+          "type": "string",
+          "minLength": 1
+        },
+        "mechanism": {
+          "description": "How the decision creates value.",
+          "enum": [
+            "individual_health",
+            "diagnostic_odyssey",
+            "replacement_testing",
+            "family_cascade",
+            "future_option"
+          ]
+        },
+        "economic_state": {
+          "description": "evidence_qualified carries an expected present value; conditional means the value arises only if a trigger occurs; scenario_only means two credible comparators answer different questions and each is shown on its own; unpriced carries no figure and names why.",
+          "enum": [
+            "evidence_qualified",
+            "conditional",
+            "scenario_only",
+            "unpriced"
+          ]
+        },
+        "beneficiary": {
+          "description": "Who the value accrues to.",
+          "enum": [
+            "individual",
+            "payer",
+            "relative",
+            "prospective_child",
+            "provider"
+          ]
+        },
+        "expected_present_value": {
+          "description": "The decision's expected present value in US dollars of the record's price year, in the state evidence_qualified only; null otherwise.",
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "blocked_by": {
+          "description": "What keeps the decision from being priced, in a fixed phrase; null when it is priced.",
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "unlocked_by": {
+          "description": "What would close that gap, in a fixed phrase; null when none is needed or none is known.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "if": {
+        "required": [
+          "economic_state"
+        ],
+        "properties": {
+          "economic_state": {
+            "const": "evidence_qualified"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "expected_present_value": {
+            "type": "number"
+          },
+          "blocked_by": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "expected_present_value": {
+            "type": "null"
+          },
+          "blocked_by": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "carrier_decision": {
+      "description": "The reproductive decision one gene puts in play when the genome carries a pathogenic copy of it: one copy is a carrier, two (or a compound state) is affected. It accrues to a prospective child and carries no figure.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decision",
+        "carrier_state",
+        "mechanism",
+        "economic_state",
+        "beneficiary",
+        "blocked_by",
+        "unlocked_by"
+      ],
+      "properties": {
+        "decision": {
+          "description": "A readable label, the gene and the decision it informs; never an internal identifier.",
+          "type": "string",
+          "minLength": 1
+        },
+        "carrier_state": {
+          "description": "carrier: one pathogenic copy. affected: two, or a compound state.",
+          "enum": [
+            "carrier",
+            "affected"
+          ]
+        },
+        "mechanism": {
+          "enum": [
+            "reproductive"
+          ]
+        },
+        "economic_state": {
+          "enum": [
+            "unpriced"
+          ]
+        },
+        "beneficiary": {
+          "enum": [
+            "prospective_child"
+          ]
+        },
+        "blocked_by": {
+          "description": "Why no figure is given, in a fixed phrase.",
+          "type": "string",
+          "minLength": 1
+        },
+        "unlocked_by": {
+          "description": "What would close that gap, in a fixed phrase; null when none is needed or none is known.",
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "carrier_screen": {
+      "description": "How much of the carrier panel the analysis could read. A gene with no carrier decision was either read and found without a pathogenic copy, or not read at all; this says how much was read.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "panel_fraction_read",
+        "a_negative_is_not_an_all_clear"
+      ],
+      "properties": {
+        "basis": {
+          "description": "What the fraction counts.",
+          "type": "string",
+          "minLength": 1
+        },
+        "panel_fraction_read": {
+          "description": "The share of the panel's loci the analysis could read, between 0 and 1; null when the screen did not run.",
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 1
+        },
+        "a_negative_is_not_an_all_clear": {
+          "const": true
+        }
+      }
+    }
+  }
+}

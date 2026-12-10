@@ -1,0 +1,968 @@
+{
+ "_about": "Pairwise linkage disequilibrium (r2) between the variants of each polygenic panel that sit at one locus, in each 1000 Genomes phase 3 superpopulation, and the decision of the rule fixed before the measurement (lane-a.md, A25): r2 in the European group of at least 0.5 is one signal, counted once through the member with the largest absolute published log odds ratio; 0.2 to under 0.5 is listed and left as it is. Built by tools/research/build_prs_ld_clusters.py. Aggregate only: no sample and no genotype.",
+ "rule": {
+  "edge_r2_in": "EUR",
+  "edge_r2_at_least": 0.5,
+  "partial_r2_from": 0.2,
+  "kept": "the member with the largest absolute published log odds ratio; ties go to the first in the panel's order"
+ },
+ "source": {
+  "samples": "IGSR 1000 Genomes phase 3, release 20130502, 2,504 samples (Nature 2015, PMID 26432245); GRCh37",
+  "cad_sites": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz (the 14 CAD panel sites; A5)",
+  "other_sites": "26 sites read by region with `bcftools query -r CHR:POS-POS -f '<rsid>\\t%CHROM\\t%POS\\t%REF\\t%ALT[\\t%GT]\\n'` from https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chr{N}.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz; positions are `original_pos` (GRCh37) in data/rsid_grch38_coordinates.tsv; retrieved 2026-11-25"
+ },
+ "effects_as_published": {
+  "Coronary Artery Disease": {
+   "9p21": [
+    {
+     "rsid": "rs10757278",
+     "effect_allele": "G",
+     "log_or": 0.262
+    },
+    {
+     "rsid": "rs1333049",
+     "effect_allele": "C",
+     "log_or": 0.247
+    },
+    {
+     "rsid": "rs2383206",
+     "effect_allele": "G",
+     "log_or": 0.231
+    }
+   ],
+   "LPA": [
+    {
+     "rsid": "rs10455872",
+     "effect_allele": "G",
+     "log_or": 0.378
+    },
+    {
+     "rsid": "rs3798220",
+     "effect_allele": "C",
+     "log_or": 0.531
+    }
+   ],
+   "PCSK9": [
+    {
+     "rsid": "rs11591147",
+     "effect_allele": "T",
+     "log_or": -0.598
+    },
+    {
+     "rsid": "rs11206510",
+     "effect_allele": "T",
+     "log_or": 0.14
+    }
+   ]
+  },
+  "Type 2 Diabetes": {
+   "FTO": [
+    {
+     "rsid": "rs9939609",
+     "effect_allele": "A",
+     "log_or": 0.166
+    },
+    {
+     "rsid": "rs8050136",
+     "effect_allele": "A",
+     "log_or": 0.149
+    }
+   ],
+   "MTNR1B": [
+    {
+     "rsid": "rs10830963",
+     "effect_allele": "G",
+     "log_or": 0.105
+    },
+    {
+     "rsid": "rs1387153",
+     "effect_allele": "T",
+     "log_or": 0.092
+    }
+   ],
+   "ADIPOQ": [
+    {
+     "rsid": "rs2241766",
+     "effect_allele": "G",
+     "log_or": 0.122
+    },
+    {
+     "rsid": "rs1501299",
+     "effect_allele": "T",
+     "log_or": 0.075
+    }
+   ],
+   "WFS1": [
+    {
+     "rsid": "rs10010131",
+     "effect_allele": "G",
+     "log_or": 0.075
+    },
+    {
+     "rsid": "rs1801214",
+     "effect_allele": "C",
+     "log_or": 0.06
+    }
+   ]
+  },
+  "Breast Cancer": {
+   "FGFR2": [
+    {
+     "rsid": "rs2981582",
+     "effect_allele": "A",
+     "log_or": 0.236
+    },
+    {
+     "rsid": "rs2981579",
+     "effect_allele": "A",
+     "log_or": 0.236
+    },
+    {
+     "rsid": "rs1219648",
+     "effect_allele": "G",
+     "log_or": 0.182
+    }
+   ]
+  },
+  "Prostate Cancer": {
+   "8q24": [
+    {
+     "rsid": "rs1447295",
+     "effect_allele": "A",
+     "log_or": 0.262
+    },
+    {
+     "rsid": "rs6983267",
+     "effect_allele": "G",
+     "log_or": 0.182
+    },
+    {
+     "rsid": "rs10505477",
+     "effect_allele": "A",
+     "log_or": 0.14
+    },
+    {
+     "rsid": "rs10086908",
+     "effect_allele": "T",
+     "log_or": 0.08
+    }
+   ],
+   "TERT and CLPTM1L": [
+    {
+     "rsid": "rs401681",
+     "effect_allele": "C",
+     "log_or": 0.07
+    },
+    {
+     "rsid": "rs2736098",
+     "effect_allele": "T",
+     "log_or": 0.075
+    }
+   ]
+  },
+  "Alzheimer's Disease (Late-onset)": {
+   "PICALM": [
+    {
+     "rsid": "rs3851179",
+     "effect_allele": "T",
+     "log_or": 0.095
+    },
+    {
+     "rsid": "rs10792832",
+     "effect_allele": "A",
+     "log_or": 0.095
+    }
+   ],
+   "CLU": [
+    {
+     "rsid": "rs9331896",
+     "effect_allele": "T",
+     "log_or": 0.095
+    },
+    {
+     "rsid": "rs11136000",
+     "effect_allele": "T",
+     "log_or": 0.075
+    }
+   ],
+   "APOE and TOMM40": [
+    {
+     "rsid": "rs429358",
+     "effect_allele": "C",
+     "log_or": 1.099
+    },
+    {
+     "rsid": "rs7412",
+     "effect_allele": "T",
+     "log_or": -0.511
+    },
+    {
+     "rsid": "rs6857",
+     "effect_allele": "T",
+     "log_or": 0.5
+    }
+   ]
+  },
+  "BMI / Obesity Tendency": {
+   "FTO": [
+    {
+     "rsid": "rs9939609",
+     "effect_allele": "A",
+     "log_or": 0.166
+    },
+    {
+     "rsid": "rs8050136",
+     "effect_allele": "A",
+     "log_or": 0.149
+    }
+   ],
+   "MC4R": [
+    {
+     "rsid": "rs17782313",
+     "effect_allele": "C",
+     "log_or": 0.11
+    },
+    {
+     "rsid": "rs2229616",
+     "effect_allele": "T",
+     "log_or": -0.14
+    }
+   ]
+  }
+ },
+ "clusters": {
+  "Coronary Artery Disease": {
+   "9p21": {
+    "members": [
+     "rs10757278",
+     "rs1333049",
+     "rs2383206"
+    ],
+    "pairs": [
+     {
+      "a": "rs10757278",
+      "b": "rs1333049",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.4954,
+       "AMR": 0.9519,
+       "EAS": 0.942,
+       "EUR": 0.9692,
+       "SAS": 0.937
+      },
+      "decision": "one signal"
+     },
+     {
+      "a": "rs10757278",
+      "b": "rs2383206",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.2338,
+       "AMR": 0.7938,
+       "EAS": 0.881,
+       "EUR": 0.8479,
+       "SAS": 0.8186
+      },
+      "decision": "one signal"
+     },
+     {
+      "a": "rs1333049",
+      "b": "rs2383206",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.3074,
+       "AMR": 0.8124,
+       "EAS": 0.8977,
+       "EUR": 0.8482,
+       "SAS": 0.8492
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs10757278",
+      "drop": [
+       "rs1333049",
+       "rs2383206"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "LPA": {
+    "members": [
+     "rs10455872",
+     "rs3798220"
+    ],
+    "pairs": [
+     {
+      "a": "rs10455872",
+      "b": "rs3798220",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0533,
+       "AMR": 0.0051,
+       "EAS": 0.0021,
+       "EUR": 0.0031,
+       "SAS": 0.0001
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [],
+    "partial_linkage_left_as_is": []
+   },
+   "PCSK9": {
+    "members": [
+     "rs11591147",
+     "rs11206510"
+    ],
+    "pairs": [
+     {
+      "a": "rs11591147",
+      "b": "rs11206510",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": null,
+       "AMR": 0.0952,
+       "EAS": null,
+       "EUR": 0.0501,
+       "SAS": null
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [],
+    "partial_linkage_left_as_is": []
+   }
+  },
+  "Type 2 Diabetes": {
+   "FTO": {
+    "members": [
+     "rs9939609",
+     "rs8050136"
+    ],
+    "pairs": [
+     {
+      "a": "rs9939609",
+      "b": "rs8050136",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.7791,
+       "AMR": 0.9639,
+       "EAS": 0.9802,
+       "EUR": 0.9926,
+       "SAS": 0.9949
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs9939609",
+      "drop": [
+       "rs8050136"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "MTNR1B": {
+    "members": [
+     "rs10830963",
+     "rs1387153"
+    ],
+    "pairs": [
+     {
+      "a": "rs10830963",
+      "b": "rs1387153",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0061,
+       "AMR": 0.5546,
+       "EAS": 0.5832,
+       "EUR": 0.7195,
+       "SAS": 0.4819
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs10830963",
+      "drop": [
+       "rs1387153"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "ADIPOQ": {
+    "members": [
+     "rs2241766",
+     "rs1501299"
+    ],
+    "pairs": [
+     {
+      "a": "rs2241766",
+      "b": "rs1501299",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0237,
+       "AMR": 0.1156,
+       "EAS": 0.1636,
+       "EUR": 0.0755,
+       "SAS": 0.0364
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [],
+    "partial_linkage_left_as_is": []
+   },
+   "WFS1": {
+    "members": [
+     "rs10010131",
+     "rs1801214"
+    ],
+    "pairs": [
+     {
+      "a": "rs10010131",
+      "b": "rs1801214",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.3959,
+       "AMR": 0.941,
+       "EAS": 0.9561,
+       "EUR": 0.9731,
+       "SAS": 0.9342
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs10010131",
+      "drop": [
+       "rs1801214"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   }
+  },
+  "Breast Cancer": {
+   "FGFR2": {
+    "members": [
+     "rs2981582",
+     "rs2981579",
+     "rs1219648"
+    ],
+    "pairs": [
+     {
+      "a": "rs2981582",
+      "b": "rs2981579",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.4321,
+       "AMR": 0.8455,
+       "EAS": 0.4806,
+       "EUR": 0.8594,
+       "SAS": 0.6909
+      },
+      "decision": "one signal"
+     },
+     {
+      "a": "rs2981582",
+      "b": "rs1219648",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.258,
+       "AMR": 0.8887,
+       "EAS": 0.6994,
+       "EUR": 0.9454,
+       "SAS": 0.7408
+      },
+      "decision": "one signal"
+     },
+     {
+      "a": "rs2981579",
+      "b": "rs1219648",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.2416,
+       "AMR": 0.8007,
+       "EAS": 0.7039,
+       "EUR": 0.8944,
+       "SAS": 0.8496
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs2981582",
+      "drop": [
+       "rs2981579",
+       "rs1219648"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   }
+  },
+  "Prostate Cancer": {
+   "8q24": {
+    "members": [
+     "rs1447295",
+     "rs6983267",
+     "rs10505477",
+     "rs10086908"
+    ],
+    "pairs": [
+     {
+      "a": "rs1447295",
+      "b": "rs6983267",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0165,
+       "AMR": 0.001,
+       "EAS": 0.0007,
+       "EUR": 0.0006,
+       "SAS": 0.0
+      },
+      "decision": "separate"
+     },
+     {
+      "a": "rs1447295",
+      "b": "rs10505477",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0078,
+       "AMR": 0.0026,
+       "EAS": 0.0003,
+       "EUR": 0.0006,
+       "SAS": 0.0
+      },
+      "decision": "separate"
+     },
+     {
+      "a": "rs1447295",
+      "b": "rs10086908",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0009,
+       "AMR": 0.0075,
+       "EAS": 0.0001,
+       "EUR": 0.0007,
+       "SAS": 0.0032
+      },
+      "decision": "separate"
+     },
+     {
+      "a": "rs6983267",
+      "b": "rs10505477",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.3493,
+       "AMR": 0.9084,
+       "EAS": 0.9578,
+       "EUR": 0.9086,
+       "SAS": 0.8819
+      },
+      "decision": "one signal"
+     },
+     {
+      "a": "rs6983267",
+      "b": "rs10086908",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0018,
+       "AMR": 0.0018,
+       "EAS": 0.0033,
+       "EUR": 0.0001,
+       "SAS": 0.0003
+      },
+      "decision": "separate"
+     },
+     {
+      "a": "rs10505477",
+      "b": "rs10086908",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0002,
+       "AMR": 0.0049,
+       "EAS": 0.0017,
+       "EUR": 0.0,
+       "SAS": 0.0004
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs6983267",
+      "drop": [
+       "rs10505477"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "TERT and CLPTM1L": {
+    "members": [
+     "rs401681",
+     "rs2736098"
+    ],
+    "pairs": [
+     {
+      "a": "rs401681",
+      "b": "rs2736098",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0855,
+       "AMR": 0.1216,
+       "EAS": 0.0779,
+       "EUR": 0.1862,
+       "SAS": 0.0881
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [],
+    "partial_linkage_left_as_is": []
+   }
+  },
+  "Alzheimer's Disease (Late-onset)": {
+   "PICALM": {
+    "members": [
+     "rs3851179",
+     "rs10792832"
+    ],
+    "pairs": [
+     {
+      "a": "rs3851179",
+      "b": "rs10792832",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.8676,
+       "AMR": 0.9786,
+       "EAS": 0.9748,
+       "EUR": 0.9877,
+       "SAS": 0.9629
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs3851179",
+      "drop": [
+       "rs10792832"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "CLU": {
+    "members": [
+     "rs9331896",
+     "rs11136000"
+    ],
+    "pairs": [
+     {
+      "a": "rs9331896",
+      "b": "rs11136000",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.7072,
+       "AMR": 0.9752,
+       "EAS": 0.983,
+       "EUR": 0.9103,
+       "SAS": 0.9554
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs9331896",
+      "drop": [
+       "rs11136000"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "APOE and TOMM40": {
+    "members": [
+     "rs429358",
+     "rs7412",
+     "rs6857"
+    ],
+    "pairs": [
+     {
+      "a": "rs429358",
+      "b": "rs7412",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0327,
+       "AMR": 0.0076,
+       "EAS": 0.0058,
+       "EUR": 0.0098,
+       "SAS": 0.0116
+      },
+      "decision": "separate"
+     },
+     {
+      "a": "rs429358",
+      "b": "rs6857",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0025,
+       "AMR": 0.5544,
+       "EAS": 0.7254,
+       "EUR": 0.7064,
+       "SAS": 0.4637
+      },
+      "decision": "one signal"
+     },
+     {
+      "a": "rs7412",
+      "b": "rs6857",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0054,
+       "AMR": 0.0018,
+       "EAS": 0.0065,
+       "EUR": 0.0094,
+       "SAS": 0.0105
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs429358",
+      "drop": [
+       "rs6857"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   }
+  },
+  "BMI / Obesity Tendency": {
+   "FTO": {
+    "members": [
+     "rs9939609",
+     "rs8050136"
+    ],
+    "pairs": [
+     {
+      "a": "rs9939609",
+      "b": "rs8050136",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.7791,
+       "AMR": 0.9639,
+       "EAS": 0.9802,
+       "EUR": 0.9926,
+       "SAS": 0.9949
+      },
+      "decision": "one signal"
+     }
+    ],
+    "counted_once": [
+     {
+      "keep": "rs9939609",
+      "drop": [
+       "rs8050136"
+      ]
+     }
+    ],
+    "partial_linkage_left_as_is": []
+   },
+   "MC4R": {
+    "members": [
+     "rs17782313",
+     "rs2229616"
+    ],
+    "pairs": [
+     {
+      "a": "rs17782313",
+      "b": "rs2229616",
+      "n": {
+       "AFR": 661,
+       "AMR": 347,
+       "EAS": 504,
+       "EUR": 503,
+       "SAS": 489
+      },
+      "r2": {
+       "AFR": 0.0,
+       "AMR": 0.0003,
+       "EAS": 0.0087,
+       "EUR": 0.0021,
+       "SAS": 0.0036
+      },
+      "decision": "separate"
+     }
+    ],
+    "counted_once": [],
+    "partial_linkage_left_as_is": []
+   }
+  }
+ }
+}

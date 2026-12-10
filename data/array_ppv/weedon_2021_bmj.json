@@ -1,0 +1,59 @@
+{
+  "_comment": "Positive predictive value of genotyping-array calls against sequencing, as one study measured it. Hand-entered from the article's Table 1, Table 2 and Results text, every number as printed there; read in full on 2026-11-24. Never edited without re-reading the article. Research values: no total, ranking or dollar figure reads them (risk/array_ppv.py).",
+  "source": {
+    "citation": "Weedon MN, Jackson L, Harrison JW, Ruth KS, Tyrrell J, Hattersley AT, Wright CF. Use of SNP chips to detect rare pathogenic variants: retrospective, population based diagnostic evaluation. BMJ 2021;372:n214.",
+    "doi": "10.1136/bmj.n214",
+    "pmid": "33589468",
+    "pmcid": "PMC7879796",
+    "publisher_terms": "Open access; the publisher states re-use is permitted under CC BY-NC and that commercial re-use is not (PubMed copyright record, checked 2026-11-24). Numbers and the citation only are taken: no text or figure is reproduced.",
+    "date_read": "2026-11-24"
+  },
+  "study": {
+    "design": "Retrospective comparison of chip genotyping (index test) with next-generation sequencing (reference standard) in the same people.",
+    "participants": 49908,
+    "chips": {
+      "axiom": {"name": "Applied Biosystems UK Biobank Axiom Array", "participants": 45871},
+      "bileve": {"name": "Applied Biosystems UK BiLEVE Axiom Array", "participants": 4037}
+    },
+    "reference_standard": "Exome sequencing (UK Biobank)",
+    "calls_measured": "Heterozygous calls only: the study reports no figure for homozygous calls.",
+    "metric_basis": "Table 1 figures are simple means of each metric across the relevant single-nucleotide variants; insertions and deletions are excluded from Table 1.",
+    "population_frequency_source": "Allele frequency among the 488,377 chip-genotyped UK Biobank participants, not gnomAD."
+  },
+  "classes": {
+    "common": {
+      "definition": "Minor allele frequency above 1%",
+      "axiom": {"ppv_percent": 99.0, "ci_percent": [98.9, 99.1]},
+      "bileve": {"ppv_percent": 98.7, "ci_percent": [98.6, 98.8]}
+    },
+    "very_rare": {
+      "definition": "Population frequency below 0.001%",
+      "frequency_below": 1e-05,
+      "heterozygous_genotypes_total": 4757,
+      "axiom": {"ppv_percent": 16.1, "ci_percent": [14.9, 17.3], "sensitivity_percent": 29.5, "true_positives": 708, "participants": 4239, "variants": 3422},
+      "bileve": {"ppv_percent": 9.4, "ci_percent": [6.8, 12.0], "sensitivity_percent": 4.4, "true_positives": 46, "participants": 518, "variants": 488}
+    },
+    "brca_pathogenic": {
+      "definition": "Pathogenic and likely pathogenic BRCA1 and BRCA2 variants assayed on the chips (1,139 variants, 80% of them with allele frequency below 0.01% in UK Biobank); single-nucleotide variants, insertions and deletions; every sequencing-positive variant was inspected by eye",
+      "variants_assayed": 1139,
+      "both_chips": {"ppv_percent": 4.2, "sensitivity_percent": 34.6, "specificity_percent": 98.3, "npv_percent": 99.9, "positive_participants": 889, "confirmed_participants": 37},
+      "axiom": {"true_positives": 32, "false_positives": 157, "false_negatives": 65, "true_negatives": 45613, "ppv_percent": 16.9, "ci_percent": [12.9, 22.0]},
+      "bileve": {"true_positives": 5, "false_positives": 695, "false_negatives": 5, "true_negatives": 3321, "ppv_percent": 0.7, "ci_percent": [0.4, 1.3]}
+    },
+    "consumer_chips_pgp": {
+      "definition": "Personal Genome Project participants with direct-to-consumer chip data (a different manufacturer and design than the UK Biobank chips) and genome sequencing",
+      "people": 21,
+      "very_rare_frequency_below": 0.0001,
+      "very_rare_ppv_percent": 14,
+      "very_rare_true_positives": 83,
+      "very_rare_variants": 594,
+      "rare_pathogenic_snvs_incorrectly_genotyped": {"count": 47, "of": 47},
+      "truncating_indels_incorrectly_genotyped": {"count": 25, "of": 34},
+      "people_with_a_false_positive_rare_pathogenic_variant": {"count": 20, "of": 21}
+    }
+  },
+  "what_a_chip_positive_meant_for_cancer": {
+    "odds_ratio_chip_positive_brca": {"value": 1.31, "ci": [0.99, 1.71]},
+    "odds_ratio_sequencing_positive_brca": {"value": 4.05, "ci": [2.72, 6.03]}
+  }
+}

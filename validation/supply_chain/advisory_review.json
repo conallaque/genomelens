@@ -1,0 +1,17 @@
+{
+  "_about": "What a person has read about each advisory the scan reported (decision D-034 and the owner's labeling rule: a finding is reviewed, never silently ignored). `tools/dev/supply_chain.py check` fails when the recorded scan lists an advisory that is not here, or when the lock changed after the scan.",
+  "advisories": {
+    "PYSEC-2026-2275": {
+      "aliases": [
+        "CVE-2026-25645",
+        "GHSA-gc5v-m9x4-r6x2"
+      ],
+      "package": "requests",
+      "version": "2.32.5",
+      "fixed_in": "2.33.0",
+      "reviewed": "2026-11-23",
+      "assessment": "Not affected. The advisory concerns `requests.utils.extract_zipped_paths()`, which extracts files from zip archives into a predictable temporary name, and says standard use of the library is not affected. The product never calls it: its only uses of requests are `requests.post` to the local Ollama daemon (`core/ollama.py`, `report/narrative.py`) and the reference-data downloads in `setup.py`.",
+      "action": "Keep the audited pin (the suite last passed on it). Move to requests 2.33.0 at the next audit and re-run the suite; setting TMPDIR to a folder only the user can write is the advisory's own workaround."
+    }
+  }
+}

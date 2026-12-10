@@ -1,0 +1,14 @@
+{
+  "_comment": "PUBLIC/SYNTHETIC COMPARISON PROFILE. Not any individual's clinical data. Applied IDENTICALLY to HG002, HG003 and HG004 so the clinical decision state is held constant and only the genome varies. Total cholesterol and HDL are deliberately ABSENT: the lipid-panel EVSI values an as-yet-unobserved measurement, so supplying them would close the question rather than answer it.",
+  "systolic_bp": 125,
+  "diastolic_bp": 78,
+  "creatinine": 0.75,
+  "fasting_glucose": 92,
+  "hba1c": 5.3,
+  "crp": 1.1,
+  "alt": 22,
+  "hemoglobin": 14.2,
+  "platelets": 240,
+  "wbc": 6.0,
+  "tsh": 1.9
+}

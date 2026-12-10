@@ -1,0 +1,63 @@
+{
+  "gene": "ATXN3",
+  "disease_names": [
+    "Spinocerebellar ataxia type 3 / Machado-Joseph disease (SCA3/MJD)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(GCT)*",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in ATXN3. ATXN3 lies on the minus strand, so the catalog's hg38-forward GCT is the reverse complement of the AGC frame of CAG. MAPPING NOT RESOLVED: the catalog's reference tract is only 11 triplets (33 bp, one CAA-type interruption), below the chapter's lowest normal allele of 12, so the catalog span is probably shorter than the clinically counted tract by a small fixed number. Do not assume 1:1 until a control of known size is run.",
+  "bands": [
+    [
+      0,
+      11,
+      "indeterminate"
+    ],
+    [
+      12,
+      44,
+      "normal"
+    ],
+    [
+      45,
+      59,
+      "intermediate"
+    ],
+    [
+      60,
+      60,
+      "no_consensus"
+    ],
+    [
+      61,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 3 (Last Update: June 4, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1196/",
+      "quote": "Normal. 12 to 44 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 3 (Last Update: June 4, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1196/",
+      "quote": "The smallest unstable repeat size is 45 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Under 'Intermediate'. Another sentence: rare intermediate alleles of 45 to about 60 CAG repeats may show variable expressivity."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 3 (Last Update: June 4, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1196/",
+      "quote": "Pathogenic (full penetrance). ~60 to 87",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter adds the smallest full-penetrance allele is not well defined. Because intermediate is 'about 60' at the top and full penetrance is '~60' at the bottom, exactly 60 is banded no_consensus. A table cell in the same chapter reads '~60-97' for full penetrance, disagreeing with the text's 87 (likely a typo; flagged, no effect on bands because the top band is open-ended)."
+    }
+  ],
+  "caveats": "Intermediate (45 to about 59) alleles are unstable and can show variable expressivity; some are not associated with classic SCA3, and the chapter says reduced-penetrance sizes are not firmly defined (an asymptomatic 66-year-old with 68 CAG is reported). Expansion on transmission is more common than contraction (anticipation); paternal bias is mild. Somatic instability makes expanded alleles appear smeared. Homozygosity has been linked to more severe disease in a few families.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles up to 44 (132 bp) are near the 150 bp read, so even the upper normal range is borderline for direct spanning; pathogenic alleles (about 60-87 = 180-260 bp) exceed the read and are estimated from in-repeat reads, with a wide interval that straddles the 45-60 intermediate zone. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Catalog tract (11 units) vs chapter's smallest normal (12): calibrate the offset with a known-size control before using the 12/44/45/60 cut points.",
+    "Chapter text 87 vs table '~60-97'."
+  ]
+}

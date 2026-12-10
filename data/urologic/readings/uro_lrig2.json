@@ -1,0 +1,97 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_lrig2",
+ "record": {
+  "gene": "LRIG2",
+  "disease": "Urofacial syndrome 2"
+ },
+ "name": "Urofacial syndrome 2 (bladder and facial grimace condition), LRIG2",
+ "short": "LRIG2 urofacial syndrome",
+ "description": {
+  "text": "Urofacial syndrome 2 is a rare recessive condition in which the bladder does not work properly from birth, so urine can back up toward the kidneys, with a significant risk of kidney failure. In most reported cases, variants on both copies that cut the LRIG2 protein short were found with the full condition, including a typical facial grimace when smiling, laughing or crying.",
+  "claims": [
+   "G1-L-001",
+   "G1-L-007",
+   "G1-L-008",
+   "G1-L-014",
+   "G1-L-015",
+   "G1-L-023"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained"
+  ],
+  "why": {
+   "text": "Variants that stop the protein early or change the way the rest of the gene is read, found on both copies, explain the full condition in the reported families. Most variants that change a single building block were reported in people with bladder disease and no facial sign, but the evidence is not settled: one is classed as conflicting in the public variant database, and one was reported with the facial sign and is of uncertain meaning. So this screen counts only variants of the first kind.",
+   "claims": [
+    "G1-L-004",
+    "G1-L-007",
+    "G1-L-008",
+    "G1-L-011",
+    "G1-L-020"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic LRIG2 variant",
+   "state": "risk",
+   "headline": "Two copies of a pathogenic LRIG2 variant were found, consistent with urofacial syndrome 2 (moderate evidence).",
+   "text": "Two copies of one pathogenic LRIG2 variant fit the recessive pattern of urofacial syndrome 2. Signs can differ within one family: in one family, a young brother who shared the family's affected region had the facial sign but no urinary symptoms. Only a small number of people have been reported, so how often a person with this genotype is affected is not known. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "G1-L-001",
+    "G1-L-012",
+    "G1-L-023"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic LRIG2 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic LRIG2 variants were found; they may lie on different copies of the gene (moderate evidence).",
+   "text": "Urofacial syndrome 2 needs a pathogenic variant on both copies of LRIG2. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "G1-L-001",
+    "G1-L-004"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic LRIG2 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic LRIG2 variant was found (carrier state; moderate evidence).",
+   "text": "One copy of a pathogenic LRIG2 variant does not cause urofacial syndrome 2, which is recessive. In one reported family, the parents of an affected child each carried one copy and were healthy, although carriers have not been studied systematically.",
+   "claims": [
+    "G1-L-001",
+    "G1-L-016",
+    "G1-L-022"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. In one table of reported variants, 1 of 9 distinct LRIG2 variants was a long inserted segment of 371 letters, which sequencing of this kind may miss, and no deletion of whole exons or of the whole gene was listed. Too few variants are known to say how common such changes are.",
+   "claims": [
+    "G1-L-005",
+    "G1-L-006",
+    "G1-L-021"
+   ]
+  },
+  {
+   "text": "The four LRIG2 variants first reported in affected families are filed in the public variant database with no review stars, and this screen counts only variants with at least two review stars. A person who carries one of them is therefore not counted as carrying a pathogenic variant.",
+   "claims": [
+    "G1-D-011"
+   ]
+  },
+  {
+   "text": "In one series of 14 families with classic urofacial syndrome, 2 had a variant in neither HPSE2 nor LRIG2, so a result with no LRIG2 variant does not rule the condition out.",
+   "claims": [
+    "G1-L-003"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "COUNTS (vendored snapshot, release 2026-09-23; probe and preview): ZERO pathogenic or likely pathogenic LRIG2 records with two or more review stars, so the filter counts 0 of 0 and NO LRIG2 headline can fire today (a fact about the snapshot, not a defect of the reading). All 14 P/LP records of the snapshot are below the gate: 5 at zero stars (the Stuart 2013 alleles c.1230del, c.2088del, c.2125C>T among them, G1-D-011) and 9 at one star (newer likely pathogenic entries labeled urofacial syndrome 2, for example c.524_527del, c.1800_1801del, c.2530+1G>T); p.Arg550Cys (c.1648C>T) is Conflicting at one star (G1-L-020); p.Ile852Phe has no germline classification in the esummary. FILTER: lof_only with frameshift_variant and stop_gained only. The rows name stop and frameshift alleles as the full condition (G1-L-004, G1-L-007). No row names a canonical splice-site LRIG2 variant (the record's splice 'reported' is the Alu insertion that skips exon 14, which a short-variant screen cannot see), so the splice classes are left out; widening is one line (add splice_donor_variant and splice_acceptor_variant); 3 of the 9 one-star records are splice records. Missense is left out because causality is unproven: biallelic missense with bladder-limited disease (G1-L-008 to G1-L-010), p.Arg550Cys conflicting (G1-L-020), and a homozygous p.Pro474Arg VUS WITH the facial grimace (G1-L-011). The why text says the evidence is not settled and never says missense does not cause the condition. any_plp would also count 0 of 0 today. STATE: the affected reading is written as risk (amber), not affected: the grade is derived MODERATE (ClinGen has not curated the gene, G1-D-001), penetrance is unknown, and the truncating-versus-missense split rests on one literature synthesis (G1-L-007) with exceptions both ways (G1-L-011; G1-L-013 is confounded by ligase IV syndrome). The HPSE2 exemplar uses affected; changing the state is a one-word edit. LABEL: PREREG section 3 wants a MODERATE finding labeled in its text and the schema has no field, so '(moderate evidence)' is in every headline; remove it if the builder adds the grade itself. CNV: cnv_dominant is unknown. The figure is 1 of 9 distinct variants (a 371 base-pair Alu insertion; derived tally of one table, G1-L-006), no exon or whole-gene deletion found (G1-L-021), too few alleles for a share. All deletion mechanism fields are not_reported (structural_variant 'reported' is the insertion), so under the coordinator's rule the builder will print the clean 'no variant' sentence; the blind spot carries the statement. CLAIMS: G1-H-008 (up to 16 percent with neither gene) is not in this record's claim list, so G1-L-003 is used. The sibling in G1-L-012 shares the homozygous region but his genotype is inferred, not confirmed (row caveat), which is why the text says 'shared the family's affected region'. FREQUENCY null: G1-L-002 (3 of 14 families, one research series) is a share of urofacial families, not a population figure, and G1-L-023 says no population frequency exists. DESCRIPTION: 'full condition with truncating variants' is the literature synthesis G1-L-007; Fadda's homozygous p.Arg709* girl lacked the classic grimace (G1-L-013, confounded) and is not in the text beyond 'signs can differ'. NOT USED: Sinha 2018 (G1-L-019, not opened), gnomAD constraint (G1-D-007, loss of function not depleted), mouse and fetal-tissue rows."
+}

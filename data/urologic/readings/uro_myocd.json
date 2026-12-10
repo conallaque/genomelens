@@ -1,0 +1,122 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_myocd",
+ "record": {
+  "gene": "MYOCD",
+  "disease": "Megabladder, congenital (MYOCD; sex-limited autosomal dominant in males, biallelic in both sexes with cardiovascular disease)"
+ },
+ "name": "Congenital megabladder, MYOCD (one changed copy in males; both copies in either sex)",
+ "short": "MYOCD megabladder",
+ "description": {
+  "text": "Congenital megabladder is a condition present before birth in which the bladder is hugely enlarged. It can come with prune-belly syndrome and a bladder pouch. In the one reported woman with changes in both copies of MYOCD it also came with heart and blood-vessel disease. MYOCD normally switches on genes that smooth muscle needs, and variants that stop it working reduce that activity in laboratory tests.",
+  "claims": [
+   "g2-myocd-04",
+   "g2-myocd-08",
+   "g2-myocd-09"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "The variants reported in affected people are mostly truncating or splice-site changes, or deletions of the whole gene, which switch off a copy of the gene. In laboratory tests, the variants studied lost their ability to switch on smooth muscle genes.",
+   "claims": [
+    "g2-myocd-04",
+    "g2-myocd-05",
+    "g2-myocd-10",
+    "g2-myocd-13"
+   ]
+  }
+ },
+ "readings": {
+  "homozygous": {
+   "when": {
+    "zygosity": "homozygous"
+   },
+   "title": "Two copies of the same pathogenic MYOCD variant",
+   "state": "risk",
+   "headline": "Two copies of a pathogenic MYOCD variant were found, consistent with congenital megabladder with heart and blood-vessel disease.",
+   "text": "A published study reports that changes in both copies of MYOCD cause megabladder in both sexes, together with heart and blood-vessel disease. The woman it describes carried two different variants, one on each copy; no person with two identical copies is described in the cited reports. Two identical copies are read the same way here, because both copies are changed. A clinician needs to confirm the result.",
+   "claims": [
+    "g2-myocd-04",
+    "g2-myocd-06",
+    "g2-myocd-08"
+   ]
+  },
+  "two_variants": {
+   "when": {
+    "zygosity": "two_variants"
+   },
+   "title": "Two different pathogenic MYOCD variants",
+   "state": "risk",
+   "headline": "Two different pathogenic MYOCD variants were found; if they lie on different copies, both copies of the gene are changed.",
+   "text": "If the two variants lie on opposite copies, both copies are changed, which is reported to cause megabladder in either sex with heart and blood-vessel disease; the reported woman carried two different variants. If both lie on the same copy, the finding is like one changed copy, which is linked to megabladder in males but was not seen in females. One sequencing file cannot show which copy each variant is on.",
+   "claims": [
+    "g2-myocd-04",
+    "g2-myocd-06",
+    "g2-myocd-08"
+   ]
+  },
+  "male_one_copy": {
+   "when": {
+    "zygosity": "heterozygous",
+    "sex": "male"
+   },
+   "title": "One copy of a pathogenic MYOCD variant in a male",
+   "state": "risk",
+   "headline": "One copy of a pathogenic MYOCD variant was found in a male, consistent with congenital megabladder, though not every male carrier is affected.",
+   "text": "On its own, one changed copy of MYOCD is reported to cause megabladder in males. In the first report, 7 of 8 males with one changed copy died before birth. A healthy male carrier was also found in that report, and an unaffected father of an affected fetus in a second, so the effect is incomplete rather than certain. No numeric estimate can be given from so few males. A clinician needs to confirm the result.",
+   "claims": [
+    "g2-myocd-04",
+    "g2-myocd-06",
+    "g2-myocd-07",
+    "g2-myocd-13"
+   ]
+  },
+  "female_one_copy": {
+   "when": {
+    "zygosity": "heterozygous",
+    "sex": "female"
+   },
+   "title": "One copy of a pathogenic MYOCD variant in a female",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic MYOCD variant was found in a female; in reported families such women were healthy (carrier state).",
+   "text": "On its own, one changed copy of MYOCD was not seen to cause disease in females: all 6 women with one changed copy in the first report appeared healthy, and the mother, grandmother and sister examined in one family had normal bladder and heart imaging. Healthy mothers with one changed copy had sons with megabladder or prune-belly syndrome. A clinician needs to confirm what this means for the person and her family.",
+   "claims": [
+    "g2-myocd-06",
+    "g2-myocd-09",
+    "g2-myocd-10"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions of the whole gene. In a fetal series, a newly arisen deletion of 373 thousand DNA letters that includes MYOCD accounted for one of the two MYOCD cases, and a deletion of 1.34 million letters that includes MYOCD was found in one of 34 prune-belly syndrome cases. A result with no variant therefore does not rule this condition out.",
+   "claims": [
+    "g2-myocd-13",
+    "g2-myocd-14"
+   ]
+  },
+  {
+   "text": "ClinVar lists the reported MYOCD variants with no assertion criteria or from a single submitter, one review star at best, so this screen, which requires two stars, is unlikely to flag any of them. A result with no pathogenic MYOCD variant does not rule this condition out.",
+   "claims": [
+    "g2-myocd-11"
+   ]
+  },
+  {
+   "text": "The effect of one changed copy depends on sex, so this screen gives a one-copy reading only where the person's sex is known from the file.",
+   "claims": [
+    "g2-myocd-04",
+    "g2-myocd-06"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER: lof_only, all four classes. The record gives loss of function as established, splice as reported and missense as not established (variant_mechanism); the rows' variants are nonsense, frameshift, splice and whole-gene deletions, plus one 'leucine-zipper' allele (g2-myocd-08) whose class no row states, so the why says 'mostly'. THE READING CANNOT FIRE TODAY: the snapshot (ClinVar release 2026-09-23) holds ten P/LP MYOCD records and none has two stars (zero or one star each): eight are truncating or splice-site by name (c.55+2T>C, c.232del, c.343C>T, c.572del, c.919C>T, c.1053_1054del, c.1125+1G>A, c.1300C>T), one is a missense (c.422A>T p.Gln141Leu, one star, outside the filter) and one a small intronic deletion (c.971+3_971+6del, one star). Preview counts 0 of 0. It becomes live only if ClinVar raises a record to two stars (g2-myocd-11: one star at best); a blind spot says so. READING KEYS (each with when; order matters because the builder gives complex records no excludes and the first counted reading supplies the headline): homozygous, two_variants, male_one_copy (heterozygous, male), female_one_copy (heterozygous, female). A person with two variants also fires the one-copy reading of their sex; both one-copy texts open 'On its own' so they stay true beside the two-variant reading, and two_variants is listed first so its headline wins. PHASING GAP (builder, not fixable in a reading): only the autosomal recessive two-variant and carrier rules are phase-aware; the complex branch counts plain variants and `when` has no phase key, so a woman whose two variants a read-backed phase set puts on ONE copy (healthy carrier range) would still get the risk headline of two_variants, and in a phased trans file the text still says one file cannot show the copy. SEX: written exactly 'male' and 'female'; the biallelic readings carry no sex key because the rows report biallelic disease in both sexes (g2-myocd-04, -06). If the file's sex is unresolved, a single heterozygous variant fires NO reading and the page shows the generic 'pathogenic variant found, not one this screen reads' headline (limited review). I did not add a sex-blind heterozygous reading: a risk-state reading with no sex would outrank the quiet female reading and tell women they may have it. WHAT THE ROWS SAY. Heterozygous males: 7 of 8 died before birth (g2-myocd-06; this is deaths, not megabladder as such), a healthy male carrier in family D (g2-myocd-07) and an unaffected father of a male fetus (g2-myocd-13, independent second report): incomplete penetrance, no estimate, so state risk; an adult male carrier is a survivor of a mostly lethal genotype and the text says both. Heterozygous females: 6 of 6 appeared healthy (g2-myocd-06); mother, grandmother and sister with normal bladder and heart imaging (g2-myocd-09, family B); healthy mothers of affected sons (g2-myocd-09, -10): state carrier, which counts as quiet; the sons sentence is a cited fact, not a probability. Biallelic: one woman with S229Qfs*17 plus a leucine-zipper variant, i.e. compound heterozygous, with antenatal megabladder and later heart disease; her brother had megabladder and prune belly at autopsy (genotype not stated in that row) (g2-myocd-08). NO ROW REPORTS A HOMOZYGOTE. The homozygous reading extrapolates from the compound heterozygote and says so; state risk. A clinician should decide whether a homozygous reading belongs. DELETIONS: cnv_dominant is 'unknown' and variant_mechanism marks whole_gene_deletion and cnv as 'reported', not 'established'. The latest builder treats 'unknown' like 'true' (deletions_not_assessed), so the none-detected headline reads 'No pathogenic MYOCD small variant was found; deletions and rearrangements were not assessed.'; an earlier builder would have printed the clean sentence although two independent deletions are documented (g2-myocd-13: 373 kb de novo, one of two MYOCD cases; g2-myocd-14: 1.34 Mb, one of 34 prune-belly cases). The first blind spot carries the statement. NOT USED: frequency (3 of 22 families, g2-myocd-05, is a yield in a selected cohort, not a frequency, and g2-myocd-12 says no larger cohort was found); the 14% yield; ClinGen (not curated, g2-myocd-01)."
+}

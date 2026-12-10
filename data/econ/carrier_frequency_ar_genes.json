@@ -1,0 +1,28 @@
+{
+ "genes": {
+  "RBM8A": {
+   "het_afr": 2.7e-05,
+   "het_amr": 0.0,
+   "het_asj": 0.0,
+   "het_eas": 0.000267,
+   "het_fin": 0.0,
+   "het_freq_all": 7.3e-05,
+   "het_mid": 0.0,
+   "het_nfe": 8.5e-05,
+   "het_sas": 2.2e-05,
+   "n_clinvar_plp": 9,
+   "n_variants": 3
+  }
+ },
+ "provenance": {
+  "built": "2026-12-03",
+  "clinvar": "clinvar_plp_grch38.tsv.gz, source last modified Tue, 24 Nov 2026 01:23:12 GMT",
+  "gnomad": "gnomAD v4 joint (dataset gnomad_r4), public API https://gnomad.broadinstitute.org/api",
+  "label": "Calculated from published data (gnomAD v4 x ClinVar P/LP), the carrier-panel table's method",
+  "method": "per gene, q = sum of gnomAD v4 joint allele frequencies (all ancestries, and per ancestry) over ClinVar pathogenic / likely pathogenic variants with review criteria provided (one star or more); heterozygote frequency 2q(1-q); the method of data/econ/carrier_frequency_gnomad4.json (Gruzin 2025, PMID 40677268), as tools/builders/build_dual_mode_carrier_frequency.py applies it (two panel genes reproduced there)",
+  "n_requested": 1,
+  "not_returned": {},
+  "scope": "ClinGen genes whose Definitive/Strong/Moderate curations are all autosomal recessive and that the carrier-panel table lacks",
+  "scope_note": "this build holds RBM8A only, the AR gene the public smoke genomes needed; the full 599-gene build (tools/builders/build_ar_carrier_frequency.py) follows as its own change. A gene not here takes the labeled default"
+ }
+}

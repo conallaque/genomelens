@@ -1,0 +1,83 @@
+{
+ "reduced_from": "artifacts/hg002-current-HEAD/concordance.json",
+ "omitted": [
+  "by_variant_class",
+  "ingestion_profile",
+  "per_locus",
+  "runtime_s",
+  "reference_data_provenance (all but the run's identity)"
+ ],
+ "artifact": "giab-truthset-concordance-1.1",
+ "benchmark": {
+  "giab_id": "HG002",
+  "coriell_id": "NA24385",
+  "pgp_id": "huAA53E0",
+  "pgp_id_provenance": "verified against primary sources",
+  "role": "son",
+  "vcf_sample_column": "HG002",
+  "truth_version": "NIST v4.2.1",
+  "assembly": "GRCh38",
+  "scope": "chr1-22 only; no chrX, chrY, chrM"
+ },
+ "denominator_definitions": {
+  "requested_loci": "every entry in core.rsid_coordinates; protocol 6.2 default denominator",
+  "genotype_concordance": "explicit truth records inside the confident region ONLY",
+  "reference_callability": "requested loci with no truth record inside the confident region; scored separately and never folded into genotype concordance"
+ },
+ "requested_loci": 490,
+ "autosomal_benchmark_eligible": 418,
+ "explicit_truth_calls": 169,
+ "genotype_concordance": {
+  "matches": 169,
+  "denominator": 169,
+  "rate_pct": 100.0,
+  "mismatches": 0,
+  "normalization_failures": 0
+ },
+ "reference_callability": {
+  "bed_supported_absences": 228,
+  "resolver_agreed_reference": 228,
+  "rate_pct": 100.0
+ },
+ "absent_but_refused": {
+  "n": 11,
+  "why": "absent inside the confident region and the resolver declined to call reference: the SNV mask does not vouch for indels. A fail-closed refusal (protocol 6.3), not a reference call and not a concordance failure.",
+  "loci": [
+   "rs113993960",
+   "rs120074118",
+   "rs121908769",
+   "rs121909001",
+   "rs1799750",
+   "rs1799752",
+   "rs333",
+   "rs387906309",
+   "rs80357906",
+   "rs80359550",
+   "rs8176719"
+  ]
+ },
+ "truth_no_call": 1,
+ "outside_truth_scope": 9,
+ "not_assayed_by_benchmark": 72,
+ "unresolved_total": 1,
+ "state_counts": {
+  "TRUE_MATCH": 169,
+  "CONFIDENT_REFERENCE": 228,
+  "NOT_ASSAYED": 72,
+  "ABSENT_REFUSED": 11,
+  "OUTSIDE_TRUTH_SCOPE": 9,
+  "UNRESOLVED": 1
+ },
+ "mask": {
+  "region_count": 481622,
+  "vouches_for_indels": false
+ },
+ "run": {
+  "engine_commit": "d15231e2c5f0c736dd6e1214898cad137ede86fd",
+  "engine_commit_short": "d15231e",
+  "engine_tree_dirty": true,
+  "run_utc": "2026-09-17T00:38:13+00:00",
+  "truth_vcf": "HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+  "truth_vcf_sha256": "adb4d4a50048aa13353a06b84fcfcbca09a5d17525efaa4cea44f8822e81175c"
+ }
+}

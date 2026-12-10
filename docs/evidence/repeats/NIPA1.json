@@ -1,0 +1,37 @@
+{
+  "gene": "NIPA1",
+  "disease_names": [
+    "Amyotrophic lateral sclerosis susceptibility (NIPA1 polyalanine repeat; a risk factor, not a Mendelian disease cause)"
+  ],
+  "inheritance": "Not Mendelian in the sources read (risk allele, odds ratio about 1.5)",
+  "catalog_motif": "(GCG)*",
+  "source_motif_and_strand": "Tazelaar 2019 counts GCG repeats of the NIPA1 polyalanine tract (exon 1); the catalog writes GCG too (same string), so counts map 1:1. Catalog reference tract is 8 units (24 bp) = the paper's reference/upper-normal allele (long = more than 8). Hereditary spastic paraplegia type 6 (SPG6) is caused by NIPA1 point variants in the paper's introduction, not by this repeat.",
+  "band_basis": "Association cutoff (more than 8 = 'long'), not a diagnostic threshold.",
+  "bands": [
+    [
+      0,
+      8,
+      "normal"
+    ],
+    [
+      9,
+      null,
+      "indeterminate"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Neurobiol Aging 2019, 'Association of NIPA1 repeat expansions with amyotrophic lateral sclerosis in a large international cohort' (title checked)",
+      "pmid_or_url": "PMID 30342764 (PMC7893598)",
+      "quote": "expanded (>8) GCG repeat length (odds ratio = 1.50, p = 3.8×10−5)",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Meta-analysis of 6,245 patients and 5,051 controls. The paper's own words for the class: expanded or 'long' alleles (repeat length of 9 or longer): 2.80% of patients versus 1.86% of controls in its cohort."
+    }
+  ],
+  "caveats": "This is a SUSCEPTIBILITY marker, not a diagnostic cutoff: nine or more repeats raise ALS risk modestly (odds ratio about 1.5; carriers 2.80% of patients versus 1.86% of controls), and most carriers never develop ALS. 'Normal' here means 'not in the long class', not 'no risk'. The program has no risk-factor category, so 9+ is indeterminate with this note. Repeat length also modifies survival and age at onset in the earlier Blauw 2012 report (abstract only).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. All relevant alleles are tiny (8-12 units = 24-36 bp) and fit well inside a read, so short reads should size them to the unit (not tested here). NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "Should a low-effect risk allele be reported at all? A 9+ finding raises ALS odds about 1.5-fold and cannot be priced as a pathogenic result.",
+    "Upper bound of reported alleles not read."
+  ]
+}

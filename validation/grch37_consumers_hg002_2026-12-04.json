@@ -1,0 +1,163 @@
+{
+ "allergy_indels": {
+  "copies": {
+   "1:152311183:AC:A": 0,
+   "1:152311212:TG:T": 0,
+   "1:152311564:CT:C": 0,
+   "1:152312600:CACTG:C": 0
+  },
+  "copies_agree": 4,
+  "loci": 4
+ },
+ "ancient_dna_markers": {
+  "copies_agree": 14,
+  "markers": 14,
+  "read_on_both": 14
+ },
+ "builds": [
+  "GRCh37",
+  "GRCh38"
+ ],
+ "carrier_callability": {
+  "common": 45,
+  "counts_grch37": {
+   "alternate_observed": 1,
+   "not_assessable": 2,
+   "screened_negative": 42
+  },
+  "counts_grch38": {
+   "alternate_observed": 1,
+   "not_assessable": 3,
+   "screened_negative": 42
+  },
+  "only_grch38": [
+   "rs6025"
+  ],
+  "positions_grch37": 45,
+  "positions_grch38": 46,
+  "state_agree": 44,
+  "states_differ": [
+   {
+    "grch37": "screened_negative",
+    "grch38": "not_assessable",
+    "rsid": "rs421016"
+   }
+  ]
+ },
+ "date": "2026-12-04",
+ "input": "Public GIAB HG002 NovaSeq 30x PCR-free alignments: Lane C's GRCh38 slice and a dedicated GRCh37 slice of the regions the consumers ask for (1,158 regions, 2,031,094 reads). No personal data.",
+ "insert_size": {
+  "5-HTTLPR": {
+   "grch37": "L/L",
+   "grch38": "L/L",
+   "informative": [
+    false,
+    false
+   ],
+   "match": true,
+   "n_pairs": [
+    7,
+    7
+   ]
+  },
+  "MAOA-uVNTR": {
+   "grch37": "5R",
+   "grch38": "5R",
+   "informative": [
+    false,
+    false
+   ],
+   "match": true,
+   "n_pairs": [
+    11,
+    11
+   ]
+  }
+ },
+ "sample": "HG002",
+ "tier1_no_call_reads": {
+  "counted_grch37": 820,
+  "counted_grch38": 833,
+  "counted_on_both": 819,
+  "counted_only_grch37": [
+   "rs421016"
+  ],
+  "counted_only_grch38": [
+   "rs1056836",
+   "rs10993994",
+   "rs1135840",
+   "rs143383",
+   "rs143384",
+   "rs16947",
+   "rs1815739",
+   "rs2032624",
+   "rs2032636",
+   "rs2289823",
+   "rs2810226",
+   "rs505922",
+   "rs6025",
+   "rs776746"
+  ],
+  "disagree": [],
+  "genotype_agree": 819,
+  "loci_asked": 846,
+  "note": "13 of the 14 counted only on GRCh38 are loci whose reference base differs between the two assemblies (listed under snv_excluded in data/grch37_positions.json; rs6025, factor V Leiden, is one) and are not read on GRCh37"
+ },
+ "whole_gene_depth": {
+  "DBT": {
+   "grch37": {
+    "ratio": 1.096,
+    "state": "two_copies_consistent"
+   },
+   "grch38": {
+    "ratio": 1.09,
+    "state": "two_copies_consistent"
+   },
+   "match": true
+  },
+  "GREB1L": {
+   "grch37": {
+    "ratio": 0.985,
+    "state": "two_copies_consistent"
+   },
+   "grch38": {
+    "ratio": 0.989,
+    "state": "two_copies_consistent"
+   },
+   "match": true
+  },
+  "HNF1B": {
+   "grch37": {
+    "ratio": 1.017,
+    "state": "two_copies_consistent"
+   },
+   "grch38": {
+    "ratio": 1.03,
+    "state": "two_copies_consistent"
+   },
+   "match": true
+  },
+  "LRIG2": {
+   "grch37": {
+    "ratio": 1.057,
+    "state": "two_copies_consistent"
+   },
+   "grch38": {
+    "ratio": 1.057,
+    "state": "two_copies_consistent"
+   },
+   "match": true
+  },
+  "WT1": {
+   "grch37": {
+    "ratio": 1.137,
+    "state": "two_copies_consistent"
+   },
+   "grch38": {
+    "ratio": 1.137,
+    "state": "two_copies_consistent"
+   },
+   "match": true
+  }
+ }
+}

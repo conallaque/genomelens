@@ -1,0 +1,860 @@
+{
+ "what": "supplement-rule firing rates by 1000 Genomes superpopulation; not an accuracy",
+ "sources": [
+  "a multi-sample panel (3202 samples)",
+  "per-locus region files of a multi-sample panel (15 positions, 3202 samples)"
+ ],
+ "founders_counted": 2590,
+ "region_files_not_read": {},
+ "cross_check_between_sources": {
+  "pairs_compared": 9606,
+  "pairs_differing": 0
+ },
+ "rules": {
+  "b12": {
+   "loci": [
+    "rs1801198",
+    "rs602662"
+   ],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 577,
+     "rate": 0.8411,
+     "on_a_carried_variant": 577,
+     "strongest_tier": {
+      "recommended": 577
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 2419,
+     "rate": 0.934,
+     "on_a_carried_variant": 2419,
+     "strongest_tier": {
+      "recommended": 2419
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 339,
+     "rate": 0.9603,
+     "on_a_carried_variant": 339,
+     "strongest_tier": {
+      "recommended": 339
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 512,
+     "rate": 1.0,
+     "on_a_carried_variant": 512,
+     "strongest_tier": {
+      "recommended": 512
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 484,
+     "rate": 0.9219,
+     "on_a_carried_variant": 484,
+     "strongest_tier": {
+      "recommended": 484
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 507,
+     "rate": 0.9864,
+     "on_a_carried_variant": 507,
+     "strongest_tier": {
+      "recommended": 507
+     }
+    }
+   },
+   "note": "fires for nearly everyone (2590 founders assessable)"
+  },
+  "caffeine": {
+   "loci": [
+    "rs762551"
+   ],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 465,
+     "rate": 0.6778,
+     "on_a_carried_variant": 465,
+     "strongest_tier": {
+      "optional": 465
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 1524,
+     "rate": 0.5884,
+     "on_a_carried_variant": 1524,
+     "strongest_tier": {
+      "optional": 1524
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 145,
+     "rate": 0.4108,
+     "on_a_carried_variant": 145,
+     "strongest_tier": {
+      "optional": 145
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 279,
+     "rate": 0.5449,
+     "on_a_carried_variant": 279,
+     "strongest_tier": {
+      "optional": 279
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 276,
+     "rate": 0.5257,
+     "on_a_carried_variant": 276,
+     "strongest_tier": {
+      "optional": 276
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 359,
+     "rate": 0.6984,
+     "on_a_carried_variant": 359,
+     "strongest_tier": {
+      "optional": 359
+     }
+    }
+   },
+   "note": ""
+  },
+  "comt": {
+   "loci": [
+    "rs4680"
+   ],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 421,
+     "rate": 0.6137,
+     "on_a_carried_variant": 421,
+     "strongest_tier": {
+      "essential": 59,
+      "optional": 362
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 1455,
+     "rate": 0.5618,
+     "on_a_carried_variant": 1455,
+     "strongest_tier": {
+      "essential": 390,
+      "optional": 1065
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 172,
+     "rate": 0.4873,
+     "on_a_carried_variant": 172,
+     "strongest_tier": {
+      "essential": 43,
+      "optional": 129
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 310,
+     "rate": 0.6055,
+     "on_a_carried_variant": 310,
+     "strongest_tier": {
+      "essential": 44,
+      "optional": 266
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 275,
+     "rate": 0.5238,
+     "on_a_carried_variant": 275,
+     "strongest_tier": {
+      "essential": 136,
+      "optional": 139
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 277,
+     "rate": 0.5389,
+     "on_a_carried_variant": 277,
+     "strongest_tier": {
+      "essential": 108,
+      "optional": 169
+     }
+    }
+   },
+   "note": ""
+  },
+  "creatine": {
+   "loci": [
+    "rs1815739"
+   ],
+   "takes_context": [
+    "wellness"
+   ],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 686,
+     "rate": 1.0,
+     "on_a_carried_variant": 683,
+     "strongest_tier": {
+      "optional": 3,
+      "recommended": 683
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 2590,
+     "rate": 1.0,
+     "on_a_carried_variant": 2114,
+     "strongest_tier": {
+      "optional": 476,
+      "recommended": 2114
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 353,
+     "rate": 1.0,
+     "on_a_carried_variant": 247,
+     "strongest_tier": {
+      "optional": 106,
+      "recommended": 247
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 512,
+     "rate": 1.0,
+     "on_a_carried_variant": 414,
+     "strongest_tier": {
+      "optional": 98,
+      "recommended": 414
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 525,
+     "rate": 1.0,
+     "on_a_carried_variant": 429,
+     "strongest_tier": {
+      "optional": 96,
+      "recommended": 429
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 514,
+     "rate": 1.0,
+     "on_a_carried_variant": 341,
+     "strongest_tier": {
+      "optional": 173,
+      "recommended": 341
+     }
+    }
+   },
+   "note": "fires for nearly everyone (2590 founders assessable)"
+  },
+  "curcumin": {
+   "loci": [
+    "rs1800795"
+   ],
+   "takes_context": [
+    "phewas"
+   ],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 685,
+     "rate": 0.9985,
+     "on_a_carried_variant": 685,
+     "strongest_tier": {
+      "recommended": 685
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 2461,
+     "rate": 0.9502,
+     "on_a_carried_variant": 2461,
+     "strongest_tier": {
+      "recommended": 2461
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 339,
+     "rate": 0.9603,
+     "on_a_carried_variant": 339,
+     "strongest_tier": {
+      "recommended": 339
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 512,
+     "rate": 1.0,
+     "on_a_carried_variant": 512,
+     "strongest_tier": {
+      "recommended": 512
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 423,
+     "rate": 0.8057,
+     "on_a_carried_variant": 423,
+     "strongest_tier": {
+      "recommended": 423
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 502,
+     "rate": 0.9767,
+     "on_a_carried_variant": 502,
+     "strongest_tier": {
+      "recommended": 502
+     }
+    }
+   },
+   "note": "fires for nearly everyone (2590 founders assessable)"
+  },
+  "glutathione": {
+   "loci": [
+    "rs1695",
+    "rs6721961"
+   ],
+   "takes_context": [
+    "tier1"
+   ],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 523,
+     "rate": 0.7624,
+     "on_a_carried_variant": 523,
+     "strongest_tier": {
+      "recommended": 523
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 1778,
+     "rate": 0.6865,
+     "on_a_carried_variant": 1778,
+     "strongest_tier": {
+      "recommended": 1778
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 283,
+     "rate": 0.8017,
+     "on_a_carried_variant": 283,
+     "strongest_tier": {
+      "recommended": 283
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 311,
+     "rate": 0.6074,
+     "on_a_carried_variant": 311,
+     "strongest_tier": {
+      "recommended": 311
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 352,
+     "rate": 0.6705,
+     "on_a_carried_variant": 352,
+     "strongest_tier": {
+      "recommended": 352
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 309,
+     "rate": 0.6012,
+     "on_a_carried_variant": 309,
+     "strongest_tier": {
+      "recommended": 309
+     }
+    }
+   },
+   "note": ""
+  },
+  "iron": {
+   "loci": [
+    "rs855791"
+   ],
+   "takes_context": [
+    "carrier"
+   ],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 134,
+     "rate": 0.1953,
+     "on_a_carried_variant": 134,
+     "strongest_tier": {
+      "optional": 134
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 1557,
+     "rate": 0.6012,
+     "on_a_carried_variant": 1557,
+     "strongest_tier": {
+      "optional": 1557
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 266,
+     "rate": 0.7535,
+     "on_a_carried_variant": 266,
+     "strongest_tier": {
+      "optional": 266
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 425,
+     "rate": 0.8301,
+     "on_a_carried_variant": 425,
+     "strongest_tier": {
+      "optional": 425
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 321,
+     "rate": 0.6114,
+     "on_a_carried_variant": 321,
+     "strongest_tier": {
+      "optional": 321
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 411,
+     "rate": 0.7996,
+     "on_a_carried_variant": 411,
+     "strongest_tier": {
+      "optional": 411
+     }
+    }
+   },
+   "note": ""
+  },
+  "mthfr": {
+   "loci": [],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    }
+   },
+   "note": "by design: the rule never suggests a product"
+  },
+  "mthfr_a1298c": {
+   "loci": [],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 0,
+     "rate": 0.0,
+     "on_a_carried_variant": 0,
+     "strongest_tier": {}
+    }
+   },
+   "note": "by design: the rule never suggests a product"
+  },
+  "omega3": {
+   "loci": [
+    "rs174547"
+   ],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 30,
+     "rate": 0.0437,
+     "on_a_carried_variant": 30,
+     "strongest_tier": {
+      "recommended": 30
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 1137,
+     "rate": 0.439,
+     "on_a_carried_variant": 1137,
+     "strongest_tier": {
+      "essential": 395,
+      "recommended": 742
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 283,
+     "rate": 0.8017,
+     "on_a_carried_variant": 283,
+     "strongest_tier": {
+      "essential": 130,
+      "recommended": 153
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 394,
+     "rate": 0.7695,
+     "on_a_carried_variant": 394,
+     "strongest_tier": {
+      "essential": 187,
+      "recommended": 207
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 295,
+     "rate": 0.5619,
+     "on_a_carried_variant": 295,
+     "strongest_tier": {
+      "essential": 68,
+      "recommended": 227
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 135,
+     "rate": 0.2626,
+     "on_a_carried_variant": 135,
+     "strongest_tier": {
+      "essential": 10,
+      "recommended": 125
+     }
+    }
+   },
+   "note": ""
+  },
+  "vitamin_d": {
+   "loci": [
+    "rs10741657",
+    "rs2228570",
+    "rs2282679",
+    "rs731236"
+   ],
+   "takes_context": [
+    "wellness",
+    "phewas"
+   ],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 686,
+     "rate": 1.0,
+     "on_a_carried_variant": 663,
+     "strongest_tier": {
+      "essential": 47,
+      "optional": 23,
+      "recommended": 616
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 2590,
+     "rate": 1.0,
+     "on_a_carried_variant": 2440,
+     "strongest_tier": {
+      "essential": 478,
+      "optional": 150,
+      "recommended": 1962
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 353,
+     "rate": 1.0,
+     "on_a_carried_variant": 337,
+     "strongest_tier": {
+      "essential": 80,
+      "optional": 16,
+      "recommended": 257
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 512,
+     "rate": 1.0,
+     "on_a_carried_variant": 479,
+     "strongest_tier": {
+      "essential": 116,
+      "optional": 33,
+      "recommended": 363
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 525,
+     "rate": 1.0,
+     "on_a_carried_variant": 483,
+     "strongest_tier": {
+      "essential": 109,
+      "optional": 42,
+      "recommended": 374
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 514,
+     "rate": 1.0,
+     "on_a_carried_variant": 478,
+     "strongest_tier": {
+      "essential": 126,
+      "optional": 36,
+      "recommended": 352
+     }
+    }
+   },
+   "note": "fires for nearly everyone (2590 founders assessable)"
+  },
+  "zinc_dhea": {
+   "loci": [
+    "rs1799941"
+   ],
+   "takes_context": [],
+   "by_superpopulation": {
+    "AFR": {
+     "founders": 686,
+     "assessable": 686,
+     "fired": 49,
+     "rate": 0.0714,
+     "on_a_carried_variant": 49,
+     "strongest_tier": {
+      "optional": 49
+     }
+    },
+    "ALL": {
+     "founders": 2590,
+     "assessable": 2590,
+     "fired": 458,
+     "rate": 0.1768,
+     "on_a_carried_variant": 458,
+     "strongest_tier": {
+      "optional": 458
+     }
+    },
+    "AMR": {
+     "founders": 353,
+     "assessable": 353,
+     "fired": 96,
+     "rate": 0.272,
+     "on_a_carried_variant": 96,
+     "strongest_tier": {
+      "optional": 96
+     }
+    },
+    "EAS": {
+     "founders": 512,
+     "assessable": 512,
+     "fired": 1,
+     "rate": 0.002,
+     "on_a_carried_variant": 1,
+     "strongest_tier": {
+      "optional": 1
+     }
+    },
+    "EUR": {
+     "founders": 525,
+     "assessable": 525,
+     "fired": 235,
+     "rate": 0.4476,
+     "on_a_carried_variant": 235,
+     "strongest_tier": {
+      "optional": 235
+     }
+    },
+    "SAS": {
+     "founders": 514,
+     "assessable": 514,
+     "fired": 77,
+     "rate": 0.1498,
+     "on_a_carried_variant": 77,
+     "strongest_tier": {
+      "optional": 77
+     }
+    }
+   },
+   "note": ""
+  }
+ }
+}

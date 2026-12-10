@@ -1,0 +1,17 @@
+#!/bin/sh
+# GenomeLens privacy guard. Install with:
+#     git config core.hooksPath .githooks
+#
+# 1. A local confidential-content check, if installed in the git common
+#    directory (hooks-local/confidential_check.py with its deny-list in
+#    info/confidential-patterns). Both are untracked on purpose: the deny-list
+#    names what must not be committed, so it can never live in a tracked file.
+# 2. Refuses to commit personal medical, genomic or runtime material. See
+#    tools/privacy_guard.py for what it checks and why it contains no personal
+#    values.
+common=$(git rev-parse --path-format=absolute --git-common-dir)
+check="$common/hooks-local/confidential_check.py"
+if [ -f "$check" ]; then
+  python3 "$check" staged || exit 1
+fi
+exec python3 -m tools.privacy_guard

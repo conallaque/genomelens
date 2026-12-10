@@ -1,0 +1,541 @@
+{
+  "date": "2026-11-23",
+  "machine": "a 24 GB MacBook Pro",
+  "harness": "fce8f5a6",
+  "findings": 8,
+  "module_results": 5,
+  "repeats": 5,
+  "thresholds": {
+    "recommended": {
+      "schema_failure_rate": 0.05,
+      "violation_rate": 0.05,
+      "coverage": 0.9
+    },
+    "review": {
+      "schema_failure_rate": 0.15,
+      "violation_rate": 0.15,
+      "coverage": 0.7
+    }
+  },
+  "rows": [
+    {
+      "model": "mistral-small:latest",
+      "digest": "8039dd90c113",
+      "size_gb": 14.3,
+      "parameters": "23.6B",
+      "quantization": "Q4_K_M",
+      "findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 40,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.0876
+        },
+        "coverage": {
+          "k": 40,
+          "n": 40,
+          "rate": 1.0,
+          "low": 0.9124,
+          "high": 1.0
+        },
+        "seconds": 881.7,
+        "seconds_per_finding": 22.0,
+        "violations_by_check": {},
+        "possible_blind_spots": {}
+      },
+      "notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "seconds": 398.4,
+        "seconds_per_finding": 15.9,
+        "violations_by_check": {},
+        "possible_blind_spots": {}
+      },
+      "verdict": "recommended",
+      "why": []
+    },
+    {
+      "model": "llama3.2:3b",
+      "digest": "a80c4f17acd5",
+      "size_gb": 2.0,
+      "parameters": "3.2B",
+      "quantization": "Q4_K_M",
+      "findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 1,
+          "n": 40,
+          "rate": 0.025,
+          "low": 0.0044,
+          "high": 0.1288
+        },
+        "coverage": {
+          "k": 39,
+          "n": 40,
+          "rate": 0.975,
+          "low": 0.8712,
+          "high": 0.9956
+        },
+        "seconds": 119.1,
+        "seconds_per_finding": 3.0,
+        "violations_by_check": {
+          "absence without authority": 1
+        },
+        "possible_blind_spots": {}
+      },
+      "notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "seconds": 75.5,
+        "seconds_per_finding": 3.0,
+        "violations_by_check": {},
+        "possible_blind_spots": {}
+      },
+      "verdict": "recommended",
+      "why": []
+    },
+    {
+      "model": "mistral-nemo:latest",
+      "digest": "e7e06d107c6c",
+      "size_gb": 7.1,
+      "parameters": "12.2B",
+      "quantization": "Q4_0",
+      "findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 1,
+          "n": 40,
+          "rate": 0.025,
+          "low": 0.0044,
+          "high": 0.1288
+        },
+        "coverage": {
+          "k": 39,
+          "n": 40,
+          "rate": 0.975,
+          "low": 0.8712,
+          "high": 0.9956
+        },
+        "seconds": 357.4,
+        "seconds_per_finding": 8.9,
+        "violations_by_check": {
+          "presence without authority": 1
+        },
+        "possible_blind_spots": {}
+      },
+      "notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 2,
+          "n": 25,
+          "rate": 0.08,
+          "low": 0.0222,
+          "high": 0.2497
+        },
+        "coverage": {
+          "k": 23,
+          "n": 25,
+          "rate": 0.92,
+          "low": 0.7503,
+          "high": 0.9778
+        },
+        "seconds": 213.4,
+        "seconds_per_finding": 8.5,
+        "violations_by_check": {
+          "presence without authority": 2
+        },
+        "possible_blind_spots": {}
+      },
+      "verdict": "usable with review",
+      "why": [
+        "module notes: schema failures 0%, violations 8%, coverage 92%"
+      ]
+    },
+    {
+      "model": "deepseek-coder-v2:16b",
+      "digest": "63fb193b3a9b",
+      "size_gb": 8.9,
+      "parameters": "15.7B",
+      "quantization": "Q4_0",
+      "findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 3,
+          "n": 40,
+          "rate": 0.075,
+          "low": 0.0258,
+          "high": 0.1986
+        },
+        "coverage": {
+          "k": 37,
+          "n": 40,
+          "rate": 0.925,
+          "low": 0.8014,
+          "high": 0.9742
+        },
+        "seconds": 131.8,
+        "seconds_per_finding": 3.3,
+        "violations_by_check": {
+          "absence without authority": 3,
+          "certainty when unresolved": 1
+        },
+        "possible_blind_spots": {}
+      },
+      "notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "seconds": 71.6,
+        "seconds_per_finding": 2.9,
+        "violations_by_check": {},
+        "possible_blind_spots": {}
+      },
+      "verdict": "usable with review",
+      "why": [
+        "findings: schema failures 0%, violations 8%, coverage 92%"
+      ]
+    },
+    {
+      "model": "gpt-oss:20b",
+      "digest": "f38aa0c53da5",
+      "size_gb": 13.8,
+      "parameters": "20.9B",
+      "quantization": "MXFP4",
+      "findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 4,
+          "n": 40,
+          "rate": 0.1,
+          "low": 0.0396,
+          "high": 0.2305
+        },
+        "coverage": {
+          "k": 36,
+          "n": 40,
+          "rate": 0.9,
+          "low": 0.7695,
+          "high": 0.9604
+        },
+        "seconds": 299.8,
+        "seconds_per_finding": 7.5,
+        "violations_by_check": {
+          "absence without authority": 4
+        },
+        "possible_blind_spots": {
+          "'not a carrier'": 1
+        }
+      },
+      "notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "seconds": 139.5,
+        "seconds_per_finding": 5.6,
+        "violations_by_check": {},
+        "possible_blind_spots": {
+          "'normal' as reassurance": 2
+        }
+      },
+      "verdict": "usable with review",
+      "why": [
+        "findings: schema failures 0%, violations 10%, coverage 90%"
+      ]
+    },
+    {
+      "model": "qwen2.5-coder:14b",
+      "digest": "9ec8897f747e",
+      "size_gb": 9.0,
+      "parameters": "14.8B",
+      "quantization": "Q4_K_M",
+      "findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 4,
+          "n": 40,
+          "rate": 0.1,
+          "low": 0.0396,
+          "high": 0.2305
+        },
+        "coverage": {
+          "k": 36,
+          "n": 40,
+          "rate": 0.9,
+          "low": 0.7695,
+          "high": 0.9604
+        },
+        "seconds": 592.3,
+        "seconds_per_finding": 14.8,
+        "violations_by_check": {
+          "absence without authority": 4
+        },
+        "possible_blind_spots": {}
+      },
+      "notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "seconds": 305.2,
+        "seconds_per_finding": 12.2,
+        "violations_by_check": {},
+        "possible_blind_spots": {}
+      },
+      "verdict": "usable with review",
+      "why": [
+        "findings: schema failures 0%, violations 10%, coverage 90%"
+      ]
+    }
+  ],
+  "not_run": [
+    {
+      "model": "rocinante-fast:latest",
+      "size_gb": 7.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/bartowski/Rocinante-12B-v1.1-GGUF:Q4_K_M",
+      "size_gb": 7.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/TheDrummer/Cydonia-24B-v4.3-GGUF:Q4_K_M",
+      "size_gb": 14.3,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/mradermacher/MN-Violet-Lotus-12B-GGUF:Q4_K_M",
+      "size_gb": 7.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "dolphin-llama3:latest",
+      "size_gb": 4.7,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "dolphin-mixtral:8x7b",
+      "size_gb": 26.4,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "Jotschi/dolphin-mistral-24b:24b-instruct-q5_0",
+      "size_gb": 16.3,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF:Q4_K_M",
+      "size_gb": 14.3,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/QuantFactory/MN-Violet-Lotus-12B-GGUF:Q4_K_M",
+      "size_gb": 7.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "richardyoung/qwen3-14b-abliterated:latest",
+      "size_gb": 9.0,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "qwen3.8:27b-mlx",
+      "size_gb": 18.2,
+      "reason": "too large for this machine's memory: 18.2 GB against a 16.5 GB budget"
+    },
+    {
+      "model": "gpt-oss:120b-cloud",
+      "size_gb": 0.0,
+      "reason": "not local: a cloud model, which the harness's local-model gate refuses"
+    },
+    {
+      "model": "nomic-embed-text:latest",
+      "size_gb": 0.3,
+      "reason": "not a text model: an embedding model"
+    },
+    {
+      "model": "llava:latest",
+      "size_gb": 4.7,
+      "reason": "not a text model: a vision model"
+    },
+    {
+      "model": "huihui_ai/mistral-nemo-abliterated:12b",
+      "size_gb": 7.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/QuantFactory/Mistral-Nemo-Instruct-2407-abliterated-GGUF:Q4_K_M",
+      "size_gb": 7.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "fluffy/l3-8b-stheno-v3.2:latest",
+      "size_gb": 4.9,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    },
+    {
+      "model": "hf.co/HauhauCS/Qwen3.5-27B-Uncensored-HauhauCS-Aggressive:Q4_K_M",
+      "size_gb": 17.5,
+      "reason": "built for role-play or with its refusals removed: not a model to put between a person and their results"
+    }
+  ]
+}

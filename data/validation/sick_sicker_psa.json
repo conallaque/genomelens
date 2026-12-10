@@ -1,0 +1,371 @@
+{
+ "source": "Alarid-Escudero et al., Med Decis Making 2023;43(1):3-20 (PMID 35770931), Table 2 and section 7",
+ "pre_registration": "build-notes/lane-a.md, A42, written before any number of this analysis was computed",
+ "inputs": {
+  "table2": [
+   [
+    "r_HS1",
+    "gamma_rate",
+    30.0,
+    200.0
+   ],
+   [
+    "r_S1H",
+    "gamma_rate",
+    60.0,
+    120.0
+   ],
+   [
+    "r_S1S2",
+    "gamma_rate",
+    84.0,
+    800.0
+   ],
+   [
+    "r_HD",
+    "gamma_rate",
+    20.0,
+    10000.0
+   ],
+   [
+    "hr_S1",
+    "lognormal",
+    1.0986122886681098,
+    0.01
+   ],
+   [
+    "hr_S2",
+    "lognormal",
+    2.302585092994046,
+    0.02
+   ],
+   [
+    "c_H",
+    "gamma_scale",
+    100.0,
+    20.0
+   ],
+   [
+    "c_S1",
+    "gamma_scale",
+    177.8,
+    22.5
+   ],
+   [
+    "c_S2",
+    "gamma_scale",
+    225.0,
+    66.7
+   ],
+   [
+    "c_trtA",
+    "gamma_scale",
+    73.5,
+    163.3
+   ],
+   [
+    "u_H",
+    "beta",
+    200.0,
+    3.0
+   ],
+   [
+    "u_S1",
+    "beta",
+    130.0,
+    45.0
+   ],
+   [
+    "u_S2",
+    "beta",
+    230.0,
+    230.0
+   ],
+   [
+    "u_trtA",
+    "beta",
+    300.0,
+    15.0
+   ],
+   [
+    "c_trtB",
+    "gamma_scale",
+    86.2,
+    150.8
+   ],
+   [
+    "hr_S1S2_trtB",
+    "lognormal",
+    -0.5108256237659907,
+    0.02
+   ]
+  ],
+  "treatment_b_cost_reading": "the gamma's own mean (about $13,000)"
+ },
+ "grid": [
+  0.0,
+  10000.0,
+  20000.0,
+  30000.0,
+  40000.0,
+  50000.0,
+  60000.0,
+  70000.0,
+  80000.0,
+  90000.0,
+  100000.0,
+  110000.0,
+  120000.0,
+  130000.0,
+  140000.0,
+  150000.0,
+  160000.0,
+  170000.0,
+  180000.0,
+  190000.0,
+  200000.0
+ ],
+ "printed_regions": {
+  "standard_of_care": "below 80,000",
+  "strategy_b": "80,000 to below 120,000",
+  "strategy_ab": "120,000 and above"
+ },
+ "large_sample": {
+  "draws": 20000,
+  "seed": 20260822,
+  "means": {
+   "Standard of care": {
+    "cost": 151146.0524140172,
+    "qaly": 20.55919847825493,
+    "cost_mc_se": 113.21352442469217,
+    "qaly_mc_se": 0.006852364379664286
+   },
+   "Strategy A": {
+    "cost": 283707.21240025933,
+    "qaly": 21.379581145958284,
+    "cost_mc_se": 238.6617765670942,
+    "qaly_mc_se": 0.006522206054316966
+   },
+   "Strategy B": {
+    "cost": 258099.00523150788,
+    "qaly": 21.973085709558614,
+    "cost_mc_se": 218.73343067822918,
+    "qaly_mc_se": 0.006291404463574842
+   },
+   "Strategy AB": {
+    "cost": 377358.1395093853,
+    "qaly": 22.965281087613256,
+    "cost_mc_se": 327.5657121628924,
+    "qaly_mc_se": 0.005791735858334195
+   }
+  },
+  "regions": [
+   {
+    "wtp": 0.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 10000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 20000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 30000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 40000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 50000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 60000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 70000.0,
+    "highest_probability": "Standard of care",
+    "highest_expected_nmb": "Standard of care"
+   },
+   {
+    "wtp": 80000.0,
+    "highest_probability": "Strategy B",
+    "highest_expected_nmb": "Strategy B"
+   },
+   {
+    "wtp": 90000.0,
+    "highest_probability": "Strategy B",
+    "highest_expected_nmb": "Strategy B"
+   },
+   {
+    "wtp": 100000.0,
+    "highest_probability": "Strategy B",
+    "highest_expected_nmb": "Strategy B"
+   },
+   {
+    "wtp": 110000.0,
+    "highest_probability": "Strategy B",
+    "highest_expected_nmb": "Strategy B"
+   },
+   {
+    "wtp": 120000.0,
+    "highest_probability": "Strategy B",
+    "highest_expected_nmb": "Strategy B"
+   },
+   {
+    "wtp": 130000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 140000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 150000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 160000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 170000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 180000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 190000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   },
+   {
+    "wtp": 200000.0,
+    "highest_probability": "Strategy AB",
+    "highest_expected_nmb": "Strategy AB"
+   }
+  ],
+  "frontier_on_means_at_100000": [
+   [
+    "Standard of care",
+    "efficient",
+    null
+   ],
+   [
+    "Strategy B",
+    "efficient",
+    75645
+   ],
+   [
+    "Strategy A",
+    "dominated",
+    null
+   ],
+   [
+    "Strategy AB",
+    "efficient",
+    120197
+   ]
+  ]
+ },
+ "replicates": {
+  "runs": 100,
+  "draws_each": 1000,
+  "first_seed": 20260823,
+  "share_expected_nmb_pattern_equals_printed": 0.51,
+  "patterns": [
+   {
+    "share": 0.51,
+    "strategies_on_the_grid": [
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Strategy B",
+     "Strategy B",
+     "Strategy B",
+     "Strategy B",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB"
+    ]
+   },
+   {
+    "share": 0.49,
+    "strategies_on_the_grid": [
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Standard of care",
+     "Strategy B",
+     "Strategy B",
+     "Strategy B",
+     "Strategy B",
+     "Strategy B",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB",
+     "Strategy AB"
+    ]
+   }
+  ]
+ },
+ "verdict": {
+  "result": "miss",
+  "grid_points_that_differ_expected_nmb": [
+   120000.0
+  ],
+  "grid_points_that_differ_probability": [
+   120000.0
+  ],
+  "ordering": {
+   "AB has the highest expected cost": true,
+   "AB has the highest expected QALYs": true,
+   "SoC has the lowest expected cost": true,
+   "SoC has the lowest expected QALYs": true,
+   "B is more effective than A": true,
+   "B is less costly than A": true,
+   "A is strongly dominated": true
+  }
+ },
+ "what_a_pass_is_worth": "verification of the engine's cohort solver, discounting, incremental analysis and probabilistic machinery against a published tutorial, not a validation of its parameters (D-031)"
+}

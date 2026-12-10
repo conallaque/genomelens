@@ -1,0 +1,9 @@
+{
+ "site": "GBA1 c.1448T>C (L444P), plus-strand A in GBA1 and G in GBAP1",
+ "chrom": "1",
+ "grch38": 155235252,
+ "grch37": 155205043,
+ "offset_grch37_minus_grch38": -30209,
+ "half_window": 400,
+ "checked": "hs37d5.fa and GRCh38.fa hold identical bases over the whole window"
+}

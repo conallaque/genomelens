@@ -1,0 +1,93 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_itga8",
+ "record": {
+  "gene": "ITGA8",
+  "disease": "renal hypodysplasia/aplasia 1 (bilateral renal agenesis)"
+ },
+ "name": "Renal hypodysplasia/aplasia 1, ITGA8 (both kidneys missing or poorly formed)",
+ "short": "ITGA8 kidney malformation",
+ "description": {
+  "text": "Renal hypodysplasia/aplasia 1 is a recessive condition, which needs a variant on both copies of the gene. Both kidneys form poorly or are missing. Two families had several fetuses with both kidneys missing, and two unrelated patients with poorly formed kidneys had chronic kidney disease that worsened slowly.",
+  "claims": [
+   "G4-ITGA8-02",
+   "G4-ITGA8-03",
+   "G4-ITGA8-04"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "The two unrelated patients with slowly worsening kidney disease carried loss-of-function variants, which switch the gene off, on both copies. The first report does not state which kinds of variant it found in the two families, so other kinds of variant are not counted.",
+   "claims": [
+    "G4-ITGA8-04",
+    "G4-ITGA8-03"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic ITGA8 variant",
+   "state": "risk",
+   "headline": "Two copies of the same pathogenic ITGA8 variant were found, consistent with ITGA8 kidney malformation (moderate evidence).",
+   "text": "Two copies of one pathogenic ITGA8 variant fit the recessive pattern of this condition. All reported cases with variants on both copies had a kidney malformation: both kidneys missing in two families, and poorly formed kidneys in two unrelated patients. Reported severity ranges from lethal absence of both kidneys to slowly worsening kidney disease. Few cases are reported, and a clinician needs to confirm this result.",
+   "claims": [
+    "G4-ITGA8-03",
+    "G4-ITGA8-04",
+    "G4-ITGA8-07"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic ITGA8 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic ITGA8 variants were found; they may lie on different copies of the gene (moderate evidence).",
+   "text": "This condition needs a pathogenic variant on both copies of ITGA8. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on. A clinician needs to confirm this result.",
+   "claims": [
+    "G4-ITGA8-03",
+    "G4-ITGA8-04"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic ITGA8 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic ITGA8 variant was found (carrier state).",
+   "text": "One copy of a pathogenic ITGA8 variant is not enough to establish this recessive condition. No effect of a single copy is described in the reports read for this screen, and variants that switch this gene off are seen in the general population, though somewhat less often than expected.",
+   "claims": [
+    "G4-ITGA8-03",
+    "G4-ITGA8-06"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions or duplications of whole exons or of the whole gene. The first report does not state which kinds of variant it found in the two families, and the sources reviewed give no figure for how many cases such changes explain.",
+   "claims": [
+    "G4-ITGA8-03",
+    "G4-ITGA8-05"
+   ]
+  },
+  {
+   "text": "ITGA8 is one of six recessive genes that together explained 2.5% of 590 families with isolated malformations of the kidney and urinary tract (15 families), and the figure for ITGA8 alone is not given. A result with no pathogenic ITGA8 variant therefore does not rule out a genetic cause.",
+   "claims": [
+    "G4-ITGA8-05"
+   ]
+  },
+  {
+   "text": "The link rests on a few reports: two families and two unrelated patients. The Clinical Genome Resource, which rates gene-disease links, has not reviewed it, and the evidence is rated moderate.",
+   "claims": [
+    "G4-ITGA8-01",
+    "G4-ITGA8-03",
+    "G4-ITGA8-04"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER. lof_only (frameshift, stop_gained, splice donor, splice acceptor). Preview counts 3 of 3 two-star pathogenic records and leaves none out (c.2626C>T and c.2812C>T stop-gain; c.2982+2T>C splice donor; all carry the ClinVar name Renal hypodysplasia/aplasia 1). Why narrow: the only class the rows state is loss of function (two homozygous patients, G4-ITGA8-04); the first report gives no variant types in its abstract (-03) and the record marks missense as not established. Of 23 pathogenic or likely pathogenic ITGA8 records, 18 have one star and 2 none; they are listed, never headlined. Two of them are missense named for this condition (c.1219G>A p.Gly407Arg, c.562C>T p.Arg188Trp): a reviewer with the full text of Humbert 2014 could widen to any_plp. STATE. risk for two copies: the record gives penetrance as unknown, the evidence is two families and two patients, and -04 shows a milder course, so red is not used. Carrier for one copy: the -06 caveat says no heterozygous phenotype is claimed; 'somewhat less often than expected' stands for 91 seen against 142.3 expected (mild depletion; the numbers are not printed). The word lethal in the affected text is the authors' own phrase in -04 (beyond lethal agenesis); no row gives a proportion, so usually is not written. Most biallelic cases are prenatal (record note), so two copies in a living adult should prompt a check of the call. CNV. cnv_dominant is unknown. No row among this record's claims is a NOT_FOUND search for the CNV share (that NOT_FOUND is stated only in mechanism_notes), so the blind spot says the sources give no figure and cites -03 (variant types not stated) and -05; it does not say has not been studied. The builder prints the clean sentence No pathogenic ITGA8 variant detected for this record, so this blind spot is the only caution a reader sees. OTHER. frequency null: the only figure (2.5%, 15 of 590 families, -05) pools six genes, so it sits in a blind spot with that caveat. The expert-panel sentence rests on the NOT_FOUND ClinGen row (-01); PanelApp green (-02) is cited only to name the condition. The headline carries the label moderate evidence (PREREGISTRATION 3)."
+}

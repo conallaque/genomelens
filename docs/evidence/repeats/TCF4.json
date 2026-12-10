@@ -1,0 +1,60 @@
+{
+  "gene": "TCF4",
+  "disease_names": [
+    "Fuchs endothelial corneal dystrophy (FECD), late-onset, CTG18.1 expansion type"
+  ],
+  "inheritance": "AD with incomplete, age-dependent penetrance; biallelic expansion reported as sufficient",
+  "catalog_motif": "(CAG)*",
+  "source_motif_and_strand": "The papers count the CTG18.1 repeat in TCF4 intron 3: Wieben 2012 writes it as a TGC repeat (25 complete copies in the reference they report); Mootha writes CTG. TGC and CTG are frames of the same strand. TCF4 lies on the minus strand, so the catalog's hg38-forward CAG is the reverse complement; one catalog unit = one CTG/TGC unit. Catalog reference tract is 24 units (72 bp) versus Wieben's 25 reference copies, a possible one-unit offset that was not resolved.",
+  "band_basis": "Cutoffs differ between papers; bands encode that disagreement rather than choosing one.",
+  "bands": [
+    [
+      0,
+      39,
+      "normal"
+    ],
+    [
+      40,
+      50,
+      "no_consensus"
+    ],
+    [
+      51,
+      103,
+      "reduced_penetrance"
+    ],
+    [
+      104,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Wieben ED et al., PLoS One 2012, 'A common trinucleotide repeat expansion within the transcription factor 4 (TCF4, E2-2) gene predicts Fuchs corneal dystrophy' (title checked via Europe PMC)",
+      "pmid_or_url": "PMID 23185296 (PMC3504061)",
+      "quote": "specificity of >50 repeats identifying an FECD case ... was 96%",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Table 1 of that paper bins the longest allele as >50, 40-50 and <40 repeats; 52 of 66 cases and 2 of 63 controls had more than 50; control alleles averaged 19 repeats (range 12-34) in one set; one unaffected control had 83 copies."
+    },
+    {
+      "source": "Invest Ophthalmol Vis Sci 2014, 'Association and familial segregation of CTG18.1 trinucleotide repeat expansion of TCF4 gene in Fuchs endothelial corneal dystrophy' (title checked)",
+      "pmid_or_url": "PMID 24255041",
+      "quote": "The cytosine-thymine-guanine (CTG) repeat length of ≥40 was classified as an expanded CTG18.1 allele.",
+      "how_read": "Abstract only (PubMed/Europe PMC); the full text was not read. Abstract also: expanded allele cosegregated with complete penetrance in 52% (15/29) of families and incomplete penetrance in 10% (3/29)."
+    },
+    {
+      "source": "Invest Ophthalmol Vis Sci 2015, 'Expansion of CTG18.1 Trinucleotide Repeat in TCF4 Is a Potent Driver of Fuchs Corneal Dystrophy' (title checked)",
+      "pmid_or_url": "PMID 26200491 (PMC4515948)",
+      "quote": "threshold of expansion to 103 CTG repeats above which the allele confers causality",
+      "how_read": "Abstract only (PubMed/Europe PMC); the full text was not read. Abstract also: (CTG)n>40 showed a strong association; non-expanded defined as N <= 40; a biallelic expansion is sufficient to be causal."
+    }
+  ],
+  "caveats": "Authorities disagree on the cutoff: Wieben 2012 uses more than 50, Mootha 2014 uses 40 or more, Mootha 2015 calls more than 40 expanded and puts the threshold of causality for a single allele at more than 103. The bands therefore mark 40-50 no_consensus, 51-103 reduced_penetrance (expanded by every definition, below the stated causal threshold) and 104+ pathogenic. Penetrance is incomplete and age-dependent (some families show incomplete penetrance); about 3% of controls had more than 50 repeats in Wieben's series; about 21% of cases had under 50, so a short allele does not exclude FECD from other causes. Expansion shows somatic instability (a blood count can differ from corneal endothelium). A biallelic expansion is reported as sufficient. The condition is an adult-onset eye disease; a count is a risk marker, not a diagnosis.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Anything over 50 repeats (150 bp) is longer than a read and the 103-repeat causal threshold (309 bp) is near or past a typical fragment, so the call is an estimate with a wide interval or only a lower bound; the 40/50 decision region is where reads stop spanning. Wieben and Mootha sized alleles by STR assay, triplet-primed PCR and Southern blot, not from short reads. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "Which cutoff should the report show? The 2025 Delphi consensus on FECD (Am J Ophthalmol) was NOT read and may settle this.",
+    "Wieben's full text and Mootha's abstracts were read; Mootha 2015 full text (PMC4515948) was not.",
+    "Confirm the one-unit offset between the catalog (24) and Wieben's reference (25)."
+  ]
+}

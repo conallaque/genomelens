@@ -1,0 +1,831 @@
+{
+ "about": "NA12878 (public, 1000 Genomes; DRAGEN 3.7.6 hg38 gVCF, 3.8 GB) run through the production PGx path whole and as the region slice tools/benchmark/public_truth_pgx.py reads; measured on main fa5b8319 2026-12-04",
+ "full": {
+  "ABCG2": {
+   "alleles_excluded_unread": [],
+   "alternatives": null,
+   "diplotype": "rs2231142 reference (G)/rs2231142 reference (G)",
+   "n_positions": 1,
+   "n_positions_read": 1,
+   "phenotype": "Normal Function",
+   "phenotype_code": "NM",
+   "reason": null
+  },
+  "CYP2B6": {
+   "alleles_excluded_unread": [
+    "*18",
+    "*29",
+    "*30"
+   ],
+   "alternatives": null,
+   "diplotype": "*1/*1",
+   "n_positions": 48,
+   "n_positions_read": 48,
+   "phenotype": "Normal Metabolizer",
+   "phenotype_code": "NM",
+   "reason": null
+  },
+  "CYP2C19": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 2,
+   "cpic_diplotype": "*1/*2",
+   "cpic_result": "Intermediate Metabolizer",
+   "engine_phenotype": "Intermediate Metabolizer (IM)",
+   "indeterminate": false,
+   "phenotype": "Intermediate Metabolizer (IM)",
+   "phenotype_code": "IM",
+   "total_variants": 2,
+   "untested_alleles": [
+    "*3",
+    "*4",
+    "*6",
+    "*8",
+    "*35"
+   ],
+   "variant_calls": {
+    "rs12248560": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*17"
+    },
+    "rs4244285": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "AG",
+     "star": "*2"
+    }
+   }
+  },
+  "CYP2C9": {
+   "activity_score": 1.5,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 3,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Intermediate Metabolizer (IM)",
+   "phenotype_code": "IM",
+   "total_variants": 3,
+   "untested_alleles": [
+    "*6",
+    "*8",
+    "*11"
+   ],
+   "variant_calls": {
+    "rs1057910": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "AA",
+     "star": "*3"
+    },
+    "rs1799853": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*2"
+    },
+    "rs28371686": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*5"
+    }
+   }
+  },
+  "CYP2D6": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 5,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Intermediate Metabolizer (IM)",
+   "phenotype_code": "IM",
+   "total_variants": 7,
+   "untested_alleles": [
+    "*5 (whole-gene deletion)",
+    "*1xN/*2xN (duplication)",
+    "*13/*36/*68 (hybrid structures)",
+    "*3",
+    "*6",
+    "*9",
+    "*17",
+    "*29"
+   ],
+   "variant_calls": {
+    "rs1065852": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "AG",
+     "star": "*10"
+    },
+    "rs1135840": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CG",
+     "star": "*2/*4 tag"
+    },
+    "rs16947": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "GG",
+     "star": "*2"
+    },
+    "rs28371725": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*41"
+    },
+    "rs35742686": {
+     "called": false,
+     "dosage": null,
+     "genotype": null,
+     "star": "*3"
+    },
+    "rs3892097": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*4"
+    },
+    "rs5030655": {
+     "called": false,
+     "dosage": null,
+     "genotype": null,
+     "star": "*6"
+    }
+   }
+  },
+  "CYP3A5": {
+   "activity_score": 0.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 1,
+   "cpic_diplotype": "*3/*3",
+   "cpic_result": "Poor Metabolizer",
+   "engine_phenotype": "Non-expressor (PM)",
+   "indeterminate": false,
+   "phenotype": "Poor Metabolizer (non-expressor)",
+   "phenotype_code": "PM",
+   "total_variants": 1,
+   "untested_alleles": [
+    "*6",
+    "*7"
+   ],
+   "variant_calls": {
+    "rs776746": {
+     "called": true,
+     "dosage": 2,
+     "genotype": "CC",
+     "star": "*3"
+    }
+   }
+  },
+  "DPYD": {
+   "activity_score": 2.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 4,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Normal Metabolizer (NM)",
+   "phenotype_code": "NM",
+   "total_variants": 4,
+   "untested_alleles": [
+    "c.1129-5923C>G (rs75017182), the likely cause of HapB3, which is called here only through its tag",
+    "six rarer variants with moderate evidence: c.1898del (*3), c.295_298del (*7), c.703C>T (*8), c.2983G>T (*10), c.1156G>T (*12) and c.557A>G (decreased function)"
+   ],
+   "variant_calls": {
+    "rs3918290": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*2A"
+    },
+    "rs55886062": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "AA",
+     "star": "*13"
+    },
+    "rs56038477": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "HapB3"
+    },
+    "rs67376798": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "TT",
+     "star": "c.2846A>T"
+    }
+   }
+  },
+  "G6PD": {
+   "alleles_excluded_unread": [
+    "Amsterdam",
+    "Brighton",
+    "Nara",
+    "North Dallas",
+    "Stonybrook",
+    "Sunderland",
+    "Tondela",
+    "Tsukui",
+    "Urayasu",
+    "Villeurbanne"
+   ],
+   "alternatives": null,
+   "diplotype": "B (reference)/B (reference)",
+   "n_positions": 163,
+   "n_positions_read": 163,
+   "phenotype": "Normal",
+   "phenotype_code": "NM",
+   "reason": null
+  },
+  "HLA-B*57:01": {
+   "activity_score": null,
+   "call_status": null,
+   "callable_variants": 1,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Negative for HLA-B*57:01 tag",
+   "phenotype_code": "NEG",
+   "total_variants": 1,
+   "untested_alleles": null,
+   "variant_calls": {
+    "rs2395029": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "TT",
+     "star": "B*57:01 tag"
+    }
+   }
+  },
+  "NAT2": {
+   "alleles_excluded_unread": [],
+   "alternatives": [
+    "*1/*16",
+    "*4/*5"
+   ],
+   "diplotype": null,
+   "n_positions": 47,
+   "n_positions_read": 47,
+   "phenotype": "Intermediate Metabolizer",
+   "phenotype_code": "IM",
+   "reason": null
+  },
+  "NUDT15": {
+   "activity_score": 2.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 1,
+   "cpic_diplotype": "*1/*1",
+   "cpic_result": "Normal Metabolizer",
+   "engine_phenotype": "Normal Metabolizer (NM)",
+   "indeterminate": false,
+   "phenotype": "Normal Metabolizer (NM)",
+   "phenotype_code": "NM",
+   "total_variants": 1,
+   "untested_alleles": [
+    "*2",
+    "*4",
+    "*5",
+    "*6"
+   ],
+   "variant_calls": {
+    "rs116855232": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*3"
+    }
+   }
+  },
+  "SLCO1B1": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 2,
+   "cpic_diplotype": "*1/*5",
+   "cpic_result": "Decreased Function",
+   "engine_phenotype": "Decreased Function",
+   "indeterminate": false,
+   "phenotype": "Decreased Function",
+   "phenotype_code": "IM",
+   "total_variants": 2,
+   "untested_alleles": [
+    "*5 vs *15 discrimination"
+   ],
+   "variant_calls": {
+    "rs2306283": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "AG",
+     "star": "*37"
+    },
+    "rs4149056": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*5/*15"
+    }
+   }
+  },
+  "TPMT": {
+   "activity_score": 2.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 2,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Normal Metabolizer (NM)",
+   "phenotype_code": "NM",
+   "total_variants": 2,
+   "untested_alleles": [
+    "*2",
+    "*4"
+   ],
+   "variant_calls": {
+    "rs1142345": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "TT",
+     "star": "*3C"
+    },
+    "rs1800460": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*3A/*3B"
+    }
+   }
+  },
+  "UGT1A1": {
+   "activity_score": null,
+   "call_status": "NOT_CALLABLE",
+   "callable_variants": 1,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": true,
+   "phenotype": "Indeterminate -- CPIC assigns no phenotype to a diplotype with 1 copy of an unknown-function allele",
+   "phenotype_code": "IND",
+   "total_variants": 1,
+   "untested_alleles": [
+    "*6 (Asian-predominant)",
+    "*36",
+    "*37"
+   ],
+   "variant_calls": {
+    "rs887829": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*80"
+    }
+   }
+  },
+  "VKORC1": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 1,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Intermediate Warfarin Sensitivity",
+   "phenotype_code": "IM",
+   "total_variants": 1,
+   "untested_alleles": null,
+   "variant_calls": {
+    "rs9923231": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "Hap A (-1639 G>A)"
+    }
+   }
+  }
+ },
+ "slice": {
+  "ABCG2": {
+   "alleles_excluded_unread": [],
+   "alternatives": null,
+   "diplotype": "rs2231142 reference (G)/rs2231142 reference (G)",
+   "n_positions": 1,
+   "n_positions_read": 1,
+   "phenotype": "Normal Function",
+   "phenotype_code": "NM",
+   "reason": null
+  },
+  "CYP2B6": {
+   "alleles_excluded_unread": [
+    "*18",
+    "*29",
+    "*30"
+   ],
+   "alternatives": null,
+   "diplotype": "*1/*1",
+   "n_positions": 48,
+   "n_positions_read": 48,
+   "phenotype": "Normal Metabolizer",
+   "phenotype_code": "NM",
+   "reason": null
+  },
+  "CYP2C19": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 2,
+   "cpic_diplotype": "*1/*2",
+   "cpic_result": "Intermediate Metabolizer",
+   "engine_phenotype": "Intermediate Metabolizer (IM)",
+   "indeterminate": false,
+   "phenotype": "Intermediate Metabolizer (IM)",
+   "phenotype_code": "IM",
+   "total_variants": 2,
+   "untested_alleles": [
+    "*3",
+    "*4",
+    "*6",
+    "*8",
+    "*35"
+   ],
+   "variant_calls": {
+    "rs12248560": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*17"
+    },
+    "rs4244285": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "AG",
+     "star": "*2"
+    }
+   }
+  },
+  "CYP2C9": {
+   "activity_score": 1.5,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 3,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Intermediate Metabolizer (IM)",
+   "phenotype_code": "IM",
+   "total_variants": 3,
+   "untested_alleles": [
+    "*6",
+    "*8",
+    "*11"
+   ],
+   "variant_calls": {
+    "rs1057910": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "AA",
+     "star": "*3"
+    },
+    "rs1799853": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*2"
+    },
+    "rs28371686": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*5"
+    }
+   }
+  },
+  "CYP2D6": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 5,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Intermediate Metabolizer (IM)",
+   "phenotype_code": "IM",
+   "total_variants": 7,
+   "untested_alleles": [
+    "*5 (whole-gene deletion)",
+    "*1xN/*2xN (duplication)",
+    "*13/*36/*68 (hybrid structures)",
+    "*3",
+    "*6",
+    "*9",
+    "*17",
+    "*29"
+   ],
+   "variant_calls": {
+    "rs1065852": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "AG",
+     "star": "*10"
+    },
+    "rs1135840": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CG",
+     "star": "*2/*4 tag"
+    },
+    "rs16947": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "GG",
+     "star": "*2"
+    },
+    "rs28371725": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*41"
+    },
+    "rs35742686": {
+     "called": false,
+     "dosage": null,
+     "genotype": null,
+     "star": "*3"
+    },
+    "rs3892097": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*4"
+    },
+    "rs5030655": {
+     "called": false,
+     "dosage": null,
+     "genotype": null,
+     "star": "*6"
+    }
+   }
+  },
+  "CYP3A5": {
+   "activity_score": 0.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 1,
+   "cpic_diplotype": "*3/*3",
+   "cpic_result": "Poor Metabolizer",
+   "engine_phenotype": "Non-expressor (PM)",
+   "indeterminate": false,
+   "phenotype": "Poor Metabolizer (non-expressor)",
+   "phenotype_code": "PM",
+   "total_variants": 1,
+   "untested_alleles": [
+    "*6",
+    "*7"
+   ],
+   "variant_calls": {
+    "rs776746": {
+     "called": true,
+     "dosage": 2,
+     "genotype": "CC",
+     "star": "*3"
+    }
+   }
+  },
+  "DPYD": {
+   "activity_score": 2.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 4,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Normal Metabolizer (NM)",
+   "phenotype_code": "NM",
+   "total_variants": 4,
+   "untested_alleles": [
+    "c.1129-5923C>G (rs75017182), the likely cause of HapB3, which is called here only through its tag",
+    "six rarer variants with moderate evidence: c.1898del (*3), c.295_298del (*7), c.703C>T (*8), c.2983G>T (*10), c.1156G>T (*12) and c.557A>G (decreased function)"
+   ],
+   "variant_calls": {
+    "rs3918290": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*2A"
+    },
+    "rs55886062": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "AA",
+     "star": "*13"
+    },
+    "rs56038477": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "HapB3"
+    },
+    "rs67376798": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "TT",
+     "star": "c.2846A>T"
+    }
+   }
+  },
+  "G6PD": {
+   "alleles_excluded_unread": [
+    "Amsterdam",
+    "Brighton",
+    "Nara",
+    "North Dallas",
+    "Stonybrook",
+    "Sunderland",
+    "Tondela",
+    "Tsukui",
+    "Urayasu",
+    "Villeurbanne"
+   ],
+   "alternatives": null,
+   "diplotype": "B (reference)/B (reference)",
+   "n_positions": 163,
+   "n_positions_read": 163,
+   "phenotype": "Normal",
+   "phenotype_code": "NM",
+   "reason": null
+  },
+  "HLA-B*57:01": {
+   "activity_score": null,
+   "call_status": null,
+   "callable_variants": 1,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Negative for HLA-B*57:01 tag",
+   "phenotype_code": "NEG",
+   "total_variants": 1,
+   "untested_alleles": null,
+   "variant_calls": {
+    "rs2395029": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "TT",
+     "star": "B*57:01 tag"
+    }
+   }
+  },
+  "NAT2": {
+   "alleles_excluded_unread": [],
+   "alternatives": [
+    "*1/*16",
+    "*4/*5"
+   ],
+   "diplotype": null,
+   "n_positions": 47,
+   "n_positions_read": 47,
+   "phenotype": "Intermediate Metabolizer",
+   "phenotype_code": "IM",
+   "reason": null
+  },
+  "NUDT15": {
+   "activity_score": 2.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 1,
+   "cpic_diplotype": "*1/*1",
+   "cpic_result": "Normal Metabolizer",
+   "engine_phenotype": "Normal Metabolizer (NM)",
+   "indeterminate": false,
+   "phenotype": "Normal Metabolizer (NM)",
+   "phenotype_code": "NM",
+   "total_variants": 1,
+   "untested_alleles": [
+    "*2",
+    "*4",
+    "*5",
+    "*6"
+   ],
+   "variant_calls": {
+    "rs116855232": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*3"
+    }
+   }
+  },
+  "SLCO1B1": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 2,
+   "cpic_diplotype": "*1/*5",
+   "cpic_result": "Decreased Function",
+   "engine_phenotype": "Decreased Function",
+   "indeterminate": false,
+   "phenotype": "Decreased Function",
+   "phenotype_code": "IM",
+   "total_variants": 2,
+   "untested_alleles": [
+    "*5 vs *15 discrimination"
+   ],
+   "variant_calls": {
+    "rs2306283": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "AG",
+     "star": "*37"
+    },
+    "rs4149056": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*5/*15"
+    }
+   }
+  },
+  "TPMT": {
+   "activity_score": 2.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 2,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Normal Metabolizer (NM)",
+   "phenotype_code": "NM",
+   "total_variants": 2,
+   "untested_alleles": [
+    "*2",
+    "*4"
+   ],
+   "variant_calls": {
+    "rs1142345": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "TT",
+     "star": "*3C"
+    },
+    "rs1800460": {
+     "called": true,
+     "dosage": 0,
+     "genotype": "CC",
+     "star": "*3A/*3B"
+    }
+   }
+  },
+  "UGT1A1": {
+   "activity_score": null,
+   "call_status": "NOT_CALLABLE",
+   "callable_variants": 1,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": true,
+   "phenotype": "Indeterminate -- CPIC assigns no phenotype to a diplotype with 1 copy of an unknown-function allele",
+   "phenotype_code": "IND",
+   "total_variants": 1,
+   "untested_alleles": [
+    "*6 (Asian-predominant)",
+    "*36",
+    "*37"
+   ],
+   "variant_calls": {
+    "rs887829": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "*80"
+    }
+   }
+  },
+  "VKORC1": {
+   "activity_score": 1.0,
+   "call_status": "COMPLETE_FOR_SUPPORTED_ALLELES",
+   "callable_variants": 1,
+   "cpic_diplotype": null,
+   "cpic_result": null,
+   "engine_phenotype": null,
+   "indeterminate": false,
+   "phenotype": "Intermediate Warfarin Sensitivity",
+   "phenotype_code": "IM",
+   "total_variants": 1,
+   "untested_alleles": null,
+   "variant_calls": {
+    "rs9923231": {
+     "called": true,
+     "dosage": 1,
+     "genotype": "CT",
+     "star": "Hap A (-1639 G>A)"
+    }
+   }
+  }
+ }
+}

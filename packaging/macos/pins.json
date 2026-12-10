@@ -1,0 +1,13 @@
+{
+  "_what_this_is": "The one download the macOS build makes: the Python that travels inside the app. A relocatable CPython from the python-build-standalone project (license PSF-2.0; it links only macOS system libraries and holds OpenSSL, SQLite, Tcl/Tk and the other libraries named in python-licenses/MANIFEST.json, whose texts the build copies into the app). build_app.py refuses an archive whose SHA-256 is not the one written here (the project's own published SHA256SUMS for that release has the same value).",
+  "python": {
+    "version": "3.13.18",
+    "release": "20261110",
+    "url": "https://releases.astral.sh/github/python-build-standalone/releases/download/20261110/cpython-3.13.18%2B20261110-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "file": "cpython-3.13.18+20261110-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "sha256": "7a2384641584ab9984221fcb0fc9265df465922af71be71410529e2a9c3f0540",
+    "bytes": 25479437
+  },
+  "minimum_macos": "14.0",
+  "bundle_identifier": "local.genomelens.desktop"
+}

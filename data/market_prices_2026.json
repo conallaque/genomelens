@@ -1,0 +1,405 @@
+{
+ "title": "What each test or analysis would cost to buy separately (US, 2026)",
+ "researched": "2026-12-06",
+ "method": "Each typical figure is the median of the offerings found for that category; each range runs from the lowest to the highest price found (a sale or member price counts as a range low). Prices are self-pay or cash unless a note says otherwise. A price is not a value: nothing here enters any total, headline or value in this report.",
+ "per_offering_sources": "build-notes/market-prices-2026-12-06.md",
+ "flags": {
+  "estimate": "Estimate: no US self-pay price was found; the figure is built from a single institutional price.",
+  "assistance_price": "The typical figure is an income-qualifying financial-assistance price, not a general self-pay price.",
+  "price_2023": "The price is from 2023 or older; no 2026 price was found.",
+  "serology_kit": "A serology kit or laboratory antibody test, not genotyping.",
+  "review_site": "Some of this category's figures come from review or comparison sites, not the seller's own page.",
+  "single_source": "Only one priced source was found.",
+  "undated_source": "At least one source page shows no date; it was read on 2026-12-06 and treated as current."
+ },
+ "categories": [
+  {
+   "id": 1,
+   "name": "Clinical-grade whole-genome sequencing with interpretation",
+   "typical": 599,
+   "low": 499,
+   "high": 1900,
+   "offerings": 3,
+   "price_year": "2026 (one source undated)",
+   "note": "Median of two consumer-facing 'clinical-grade' list prices and one clinical-laboratory diagnostic genome. Consumer raw-data sequencing products are left out of the median. Only the clinical-laboratory figure is a diagnostic-report price.",
+   "flags": [
+    "undated_source"
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Multi-gene pharmacogenomics panel",
+   "typical": 424,
+   "low": 349,
+   "high": 499,
+   "offerings": 2,
+   "price_year": "2026 (review sites)",
+   "note": "Two list prices; a third panel posts its price only after a clinician signs up and is not counted.",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Psychiatric-medication pharmacogenomic test",
+   "typical": 399,
+   "low": 330,
+   "high": 599,
+   "offerings": 3,
+   "price_year": "2026 (one source undated)",
+   "note": "Three tests, two of which need a prescription.",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 4,
+   "name": "HLA drug-hypersensitivity typing (four alleles)",
+   "typical": 600,
+   "low": 375,
+   "high": 1500,
+   "offerings": 1,
+   "price_year": "undated",
+   "note": "ESTIMATE. No US self-pay price was found. The one figure found is one allele at an institutional laboratory, with no currency stated. Low end: one allele. High end: four separate single-allele tests. Typical: one high-resolution HLA-B typing plus one HLA-A*31:01 test.",
+   "flags": [
+    "estimate",
+    "undated_source"
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Celiac genetic test (HLA-DQ2/DQ8)",
+   "typical": 299,
+   "low": 189,
+   "high": 380,
+   "offerings": 3,
+   "price_year": "undated (accessed 2026-12-06)",
+   "note": "Three self-pay prices; the high end is a non-member price (a membership lowers it).",
+   "flags": [
+    "undated_source"
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Expanded carrier screening",
+   "typical": 300,
+   "low": 249,
+   "high": 349,
+   "offerings": 2,
+   "price_year": "2025 to 2026",
+   "note": "Two prompt-pay prices; a third (about $349) comes only from an unverified ranking site and is not counted.",
+   "flags": []
+  },
+  {
+   "id": 7,
+   "name": "Hereditary cancer panel",
+   "typical": 250,
+   "low": 249,
+   "high": 250,
+   "offerings": 3,
+   "price_year": "2025 to 2026",
+   "note": "Patient-pay prices; one includes genetic counseling.",
+   "flags": []
+  },
+  {
+   "id": 8,
+   "name": "Cardiovascular genetic panel",
+   "typical": 299,
+   "low": 250,
+   "high": 1200,
+   "offerings": 3,
+   "price_year": "2025 and undated",
+   "note": "The $299 typical figure is an income-qualifying financial-assistance price, not a general self-pay price. A 62-gene cardiomyopathy panel at a clinical laboratory is $1,200.",
+   "flags": [
+    "assistance_price",
+    "undated_source"
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Proactive / ACMG secondary-findings screen",
+   "typical": 499,
+   "low": 299,
+   "high": 1500,
+   "offerings": 3,
+   "price_year": "2025 to 2026",
+   "note": "A 163-gene screen with counselor access ($499), a comprehensive risk panel ($299, 2025) and a clinical-laboratory expanded screening ($1,500). An internal-rate figure from a university laboratory is excluded.",
+   "flags": []
+  },
+  {
+   "id": 10,
+   "name": "Polygenic risk score report",
+   "typical": 255,
+   "low": 199,
+   "high": 1700,
+   "offerings": 1,
+   "price_year": "undated",
+   "note": "One clinical-laboratory price ($255, six conditions). The range comes from a low-quality, unverified review site, and its $1,700 high end drives the high total.",
+   "flags": [
+    "single_source",
+    "review_site",
+    "undated_source"
+   ]
+  },
+  {
+   "id": 11,
+   "name": "APOE genotyping",
+   "typical": 234,
+   "low": 130,
+   "high": 419,
+   "offerings": 4,
+   "price_year": "undated",
+   "note": "A laboratory price (member price is the low end) and three resale prices of one reference-laboratory test.",
+   "flags": [
+    "undated_source"
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Ancestry composition with chromosome painting",
+   "typical": 99,
+   "low": 39,
+   "high": 128,
+   "offerings": 3,
+   "price_year": "2026 (review sites)",
+   "note": "Three consumer kit list prices; the low end is a promotional price.",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 13,
+   "name": "Ancient-DNA and deep-ancestry reports",
+   "typical": 88,
+   "low": 18,
+   "high": 596,
+   "offerings": 4,
+   "price_year": "undated",
+   "note": "Four offerings: sale and list prices of an ancient-admixture analysis, a Neanderthal-ancestry report, and tiered analysis services ($0 to $596).",
+   "flags": [
+    "undated_source"
+   ]
+  },
+  {
+   "id": 14,
+   "name": "Deep Y-chromosome sequencing",
+   "typical": 449,
+   "low": 399,
+   "high": 449,
+   "offerings": 1,
+   "price_year": "2026",
+   "note": "One list price; the low end is a 2026 sale price.",
+   "flags": [
+    "single_source"
+   ]
+  },
+  {
+   "id": 15,
+   "name": "Full mitochondrial sequence",
+   "typical": 159,
+   "low": 129,
+   "high": 159,
+   "offerings": 1,
+   "price_year": "2026",
+   "note": "One list price; the low end is a 2026 sale price.",
+   "flags": [
+    "single_source"
+   ]
+  },
+  {
+   "id": 16,
+   "name": "Nutrigenomics / diet DNA report",
+   "typical": 184,
+   "low": 179,
+   "high": 199,
+   "offerings": 2,
+   "price_year": "2026",
+   "note": "Two consumer list prices.",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 17,
+   "name": "Fitness DNA report",
+   "typical": 189,
+   "low": 30,
+   "high": 197,
+   "offerings": 3,
+   "price_year": "2026 (review sites)",
+   "note": "Three prices; the $30 low end is an upload-only report that may have been a sale.",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 18,
+   "name": "Wellness and traits report",
+   "typical": 128,
+   "low": 29,
+   "high": 199,
+   "offerings": 3,
+   "price_year": "2026",
+   "note": "Three prices; the $199 high end is a bundle that includes traits.",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 19,
+   "name": "Repeat-expansion testing (FMR1, HTT, C9orf72)",
+   "typical": 1095,
+   "low": 985,
+   "high": 1130,
+   "offerings": 4,
+   "price_year": "undated",
+   "note": "The sum of the three tests' median prices (about $390, $355 and $350), from four clinical laboratories. No consumer repeat panel exists.",
+   "flags": [
+    "undated_source"
+   ]
+  },
+  {
+   "id": 20,
+   "name": "Clonal hematopoiesis (CHIP) test",
+   "typical": 900,
+   "low": 643,
+   "high": 900,
+   "offerings": 1,
+   "price_year": "undated",
+   "note": "One price ($899.64; the low end is a member price). A clinical CHIP panel at a reference laboratory posts no price.",
+   "flags": [
+    "single_source",
+    "undated_source"
+   ]
+  },
+  {
+   "id": 21,
+   "name": "Newborn and pediatric genomic screen",
+   "typical": 975,
+   "low": 649,
+   "high": 3000,
+   "offerings": 4,
+   "price_year": "2023 and older",
+   "note": "No 2026 price was found. A self-pay newborn whole-genome screen was about $3,000 in 2023; panels ran $649 to $1,200 in older reports.",
+   "flags": [
+    "price_2023",
+    "undated_source"
+   ]
+  },
+  {
+   "id": 22,
+   "name": "Blood group (ABO and RhD)",
+   "typical": 17,
+   "low": 10,
+   "high": 100,
+   "offerings": 2,
+   "price_year": "undated",
+   "note": "SEROLOGY, not genotyping: a home antibody-card kit (about $14 to $17) and a laboratory blood type ($40 to $100). No consumer ABO/RhD genotyping product was found.",
+   "flags": [
+    "serology_kit",
+    "undated_source"
+   ]
+  },
+  {
+   "id": 23,
+   "name": "Biological / epigenetic age test",
+   "typical": 348,
+   "low": 229,
+   "high": 499,
+   "offerings": 3,
+   "price_year": "2026",
+   "note": "Two epigenetic-clock tests ($499, $249) and a glycan-based test (about $348, a third-party figure).",
+   "flags": [
+    "review_site"
+   ]
+  },
+  {
+   "id": 24,
+   "name": "Keratoconus genetic risk test",
+   "typical": 300,
+   "low": 300,
+   "high": 300,
+   "offerings": 1,
+   "price_year": "2023",
+   "note": "About $300 patient-pay, quoted by a clinician in 2023. The test's maker posts no list price.",
+   "flags": [
+    "single_source",
+    "price_2023"
+   ]
+  },
+  {
+   "id": 25,
+   "name": "Genetic counseling (one self-pay session)",
+   "typical": 189,
+   "low": 159,
+   "high": 250,
+   "offerings": 4,
+   "price_year": "2026 (one source undated)",
+   "note": "Up to $250 without insurance at a telehealth program; $159 to $199 on program pages.",
+   "flags": []
+  },
+  {
+   "id": 26,
+   "name": "Methylation / MTHFR DNA report",
+   "typical": 159,
+   "low": 69,
+   "high": 248,
+   "offerings": 2,
+   "price_year": "undated",
+   "note": "An upload-only report ($69) and a report with a kit ($248).",
+   "flags": [
+    "undated_source"
+   ]
+  }
+ ],
+ "overlap_removed": [
+  {
+   "category": 2,
+   "reason": "The consolidated whole-genome product's own description lists pharmacogenomic markers."
+  },
+  {
+   "category": 3,
+   "reason": "Same genes as the general pharmacogenomic panel, which the genome product's description already lists."
+  },
+  {
+   "category": 6,
+   "reason": "The genome product's description lists carrier status for hereditary conditions."
+  },
+  {
+   "category": 16,
+   "reason": "The genome product's description lists nutrition and metabolism traits."
+  },
+  {
+   "category": 17,
+   "reason": "The genome product's description lists exercise response."
+  },
+  {
+   "category": 18,
+   "reason": "The genome product's description lists traits."
+  },
+  {
+   "category": 7,
+   "reason": "The proactive screen (category 9) names hereditary cancers."
+  },
+  {
+   "category": 8,
+   "reason": "The proactive screen names cardiomyopathies, arrhythmias and inherited cholesterol disorders. A dedicated 62-gene cardiomyopathy panel is broader, so this removal favors the low side."
+  },
+  {
+   "category": 25,
+   "reason": "The proactive screen includes access to a board-certified genetic counselor."
+  }
+ ],
+ "overlap_rule": "A category is removed only when another counted category's own seller description says it already includes that content.",
+ "alternative_reading": {
+  "add_back": [
+   2,
+   3,
+   6,
+   16,
+   17,
+   18
+  ],
+  "note": "If the genome product counts only as sequencing plus disease interpretation, categories 2, 3, 6, 16, 17 and 18 stay in."
+ }
+}

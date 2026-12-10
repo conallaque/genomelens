@@ -1,0 +1,1438 @@
+{
+  "alcohol": {
+    "factors": [
+      "No alcohol-related SNPs typed"
+    ],
+    "guidance": "No alcohol-risk variants typed \u2014 standard moderation applies (\u22641-2 drinks/day for men, \u22641 for women).",
+    "risk": "Standard"
+  },
+  "antioxidants": {
+    "factors": [
+      "Antioxidant SNPs not typed"
+    ],
+    "guidance": "Standard endogenous antioxidant capacity \u2014 a normal varied diet suffices. Aim for diverse plant colors weekly.",
+    "reduced_capacity": false
+  },
+  "avoid": [
+    "Sugary drinks",
+    "White bread / pastries",
+    "Sweetened breakfast cereals",
+    "Processed meats / deli",
+    "Salted snacks",
+    "High-sodium soups & sauces",
+    "Butter/coconut oil as primary fats",
+    "Processed red meat"
+  ],
+  "b12": {
+    "factors": [
+      "rs1801198 (TCN2) GC"
+    ],
+    "guidance": "Variants in B12 transport/secretor status \u2014 prioritize high-bioavailable B12 sources: clams, beef liver, sardines, eggs, dairy. Consider 500 \u00b5g methylcobalamin sublingual 2\u20133\u00d7/week if vegetarian/vegan.",
+    "lower_functional_b12": true
+  },
+  "caffeine": {
+    "cutoff_time": "12:00",
+    "factors": [
+      "rs762551 (CYP1A2) AC \u2014 slow",
+      "rs5751876 (ADORA2A) TT \u2014 anxiety-prone"
+    ],
+    "guidance": "Slow metabolizer \u2014 caffeine half-life prolonged (8+ h). Cap at 200 mg/day (\u2248 1 large coffee) and avoid after lunch. Higher dose links to elevated CV risk in slow metabolizers. L-Theanine 100-200 mg paired with caffeine smooths anxiety response.",
+    "limit_mg": 200,
+    "metabolism": "Slow (*1F carrier)"
+  },
+  "caloric": {
+    "gain_surplus_kcal": 250,
+    "guidance": "Compute TDEE from formula. For fat loss: subtract 400\u2013500 kcal (smaller deficit if appetite-elevated genotype \u2014 sustainability beats speed). For lean gain: +250 kcal with strength training. Protein floor regardless of goal: 1.6\u20132.0 g/kg body weight, distributed across 3\u20134 meals.",
+    "loss_deficit_kcal": 400,
+    "protein_g_per_kg": 1.8,
+    "tdee_formula": "Mifflin-St Jeor: BMR(\u2642) = 10\u00b7kg + 6.25\u00b7cm \u2212 5\u00b7age + 5; (\u2640) \u2212161. TDEE = BMR \u00d7 activity (1.4 sedentary, 1.55 moderate, 1.75 active, 1.9 athlete)."
+  },
+  "cardiometabolic_dashboard": {
+    "axes": [
+      {
+        "axis": "LDL response to saturated fat",
+        "leverage": "Average \u2014 standard guidance applies.",
+        "percentile": 50.0,
+        "tier": "Average"
+      },
+      {
+        "axis": "Postprandial triglyceride response",
+        "leverage": "Average \u2014 standard guidance applies.",
+        "percentile": 50.0,
+        "tier": "Average"
+      },
+      {
+        "axis": "HDL maintenance",
+        "leverage": "Insufficient typed variants \u2014 assume average.",
+        "percentile": null,
+        "tier": "Insufficient data"
+      },
+      {
+        "axis": "Glycemic vulnerability",
+        "leverage": "Average \u2014 standard guidance applies.",
+        "percentile": 50.0,
+        "tier": "Average"
+      },
+      {
+        "axis": "Blood-pressure response to sodium",
+        "leverage": "Average \u2014 standard guidance applies.",
+        "percentile": 50.0,
+        "tier": "Average"
+      }
+    ]
+  },
+  "choline": {
+    "factors": [
+      "PEMT/MTHFD1 not typed"
+    ],
+    "guidance": "Adequate intake target 425 mg/day (women) / 550 mg/day (men). 1\u20132 whole eggs daily covers most.",
+    "increased_need": false,
+    "target_mg": 425
+  },
+  "daily_template": [
+    {
+      "example": "3 eggs + saut\u00e9ed spinach + \u00bd avocado + black coffee",
+      "meal": "Breakfast"
+    },
+    {
+      "example": "Almonds + apple OR 1 boiled egg",
+      "meal": "Mid-morning"
+    },
+    {
+      "example": "Grilled salmon + large mixed-greens salad + olive oil + 1/2 sweet potato",
+      "meal": "Lunch"
+    },
+    {
+      "example": "Light snack \u2014 cheese + olives; caffeine cutoff 12:00",
+      "meal": "Afternoon"
+    },
+    {
+      "example": "Lean protein (chicken, turkey, or tofu) + cruciferous vegetables (broccoli, Brussels) + extra olive oil",
+      "meal": "Dinner"
+    },
+    {
+      "example": "Optional: small glass of red wine; finish \u22652 h before sleep.",
+      "meal": "Evening"
+    }
+  ],
+  "detoxification": {
+    "cruciferous_target_servings_per_week": 3,
+    "guidance": "Phase I/II balance acceptable. Support with cruciferous veg 3\u00d7/week + alliums + adequate protein for amino-acid conjugation pool.",
+    "phase1_typed": [
+      "CYP1A2 AC"
+    ],
+    "phase2_typed": [
+      "GSTP1 AG",
+      "COMT AG"
+    ],
+    "slow_phase2_clearance": false
+  },
+  "emphasize": [
+    "Non-starchy vegetables",
+    "Berries",
+    "Quinoa / oats (modest portions)",
+    "Fatty fish (salmon, sardines) 2-3\u00d7/week",
+    "Olive oil (extra-virgin) \u2014 primary cooking fat",
+    "Leafy greens daily (folate + nitrates)",
+    "Nuts & seeds (small handful daily)",
+    "Berries (antioxidant load)",
+    "Oily fish 3\u20134\u00d7/week (salmon, sardines, mackerel) \u2014 FADS poor converter",
+    "Extra-virgin olive oil (primary fat), Mediterranean pattern"
+  ],
+  "fiber": {
+    "factors": [
+      "Elevated appetite \u2014 fiber is the most powerful free satiety lever.",
+      "Salt-sensitive \u2014 potassium-rich high-fiber foods (legumes, potato) double-up benefit."
+    ],
+    "guidance": "Target 40 g fiber/day \u2014 most adults eat 15. Practical: 1 cup oats (8 g), 1 cup berries (8 g), 1 cup beans/lentils (15 g), 2 cups veg (10 g), 1 oz chia/flax (10 g). Ramp up 5 g/week to avoid GI distress; pair with water increase.",
+    "target_g": 40
+  },
+  "gluten": {
+    "celiac_risk_haplotype": false,
+    "factors": [
+      "rs2187668 (HLA-DQ2 tag) CC",
+      "rs7454108 (HLA-DQ8 tag) AA"
+    ],
+    "guidance": "No DQ2/DQ8 risk haplotype typed/detected \u2014 celiac disease is essentially ruled out. Gluten avoidance unnecessary for autoimmune reasons."
+  },
+  "glycemic_threshold": {
+    "factors": [
+      "TCF7L2 CT"
+    ],
+    "guidance": "Personal carb ceiling: ~65 g/meal at breakfast/lunch, ~50 g at dinner (circadian glucose tolerance drops PM). Reference portions: 1 cup cooked rice \u2248 45 g, 1 medium banana \u2248 27 g, 1 slice bread \u2248 15 g, 1 cup oats \u2248 27 g, 1 medium potato \u2248 37 g, 1 cup berries \u2248 14 g. Pairing with 25-30 g protein + 10 g fiber + healthy fat blunts glucose excursion 30-50%.",
+    "max_carbs_dinner_g": 50,
+    "max_carbs_per_meal_g": 65
+  },
+  "histamine": {
+    "elevated_risk": false,
+    "factors": [
+      "Histamine SNPs not typed"
+    ],
+    "guidance": "Normal histamine clearance \u2014 fermented and aged foods well tolerated; they contribute meaningfully to gut-microbiome diversity.",
+    "score": 0
+  },
+  "hydration": {
+    "factors": [
+      "Hydration SNPs not typed"
+    ],
+    "guidance": "Baseline: 30\u201335 mL/kg body weight daily, +500\u2013750 mL per hour exercise. Salt-sensitive: pre-load 500 mL water on waking; emphasize potassium-rich fluids (coconut water, broth) over electrolyte powders.",
+    "target_ml_per_kg": 33
+  },
+  "inflammation": {
+    "factors": [
+      "rs1800795 (IL6 -174) GG"
+    ],
+    "guidance": "Mediterranean pattern with 2\u00d7 weekly fish, daily berries + nuts, 1 tsp turmeric, minimize processed foods.",
+    "score": 2,
+    "tier": "Mild inflammatory tendency"
+  },
+  "iron": {
+    "factors": [
+      "rs1800562 (HFE C282Y) GG",
+      "rs1799945 (HFE H63D) CG",
+      "rs855791 (TMPRSS6) GG"
+    ],
+    "guidance": "Single H63D copy \u2014 minimal clinical risk; no action needed.",
+    "overload_risk": "Mild"
+  },
+  "lactose": {
+    "factors": [
+      "rs4988235 (LCT) GA"
+    ],
+    "guidance": "Lactase persistence \u2014 dairy is well tolerated lifelong. Greek yogurt, kefir, and aged cheeses are excellent protein/probiotic sources.",
+    "tolerance": "Persistent"
+  },
+  "macro_periodisation": {
+    "guidance": "Cycling carbs by training load improves body composition and insulin sensitivity vs flat macros. Elevated-appetite genotype: limit carb cycling depth \u2014 large --day swings can trigger evening cravings.",
+    "rest_day": {
+      "carb_timing": "Lower-carb day \u2014 emphasize protein, vegetables, healthy fats. Useful for insulin sensitivity restoration.",
+      "pct_carbs": 22,
+      "pct_fat": 48,
+      "pct_protein": 30
+    },
+    "training_day": {
+      "carb_timing": "60% of carbs in pre+post-workout window (65 g pre-session 60 min before, refill within 2 h post). Remaining 40% spread across other meals.",
+      "pct_carbs": 47,
+      "pct_fat": 28,
+      "pct_protein": 25
+    }
+  },
+  "macros": {
+    "factors": [
+      "rs9939609 (FTO) AT \u2014 better response to lower-carb diet",
+      "rs7903146 (TCF7L2) CT \u2014 reduced glucose tolerance; minimize refined carbs",
+      "APOE \u03b54 carrier \u2014 lower saturated fat, prefer mono/poly",
+      "rs174547 (FADS1) TC \u2014 favor direct EPA/DHA from fish, not ALA"
+    ],
+    "pct_carbs": 32,
+    "pct_fat": 33,
+    "pct_protein": 35,
+    "rationale": "Lower-carb skew (~30%) \u2014 your variants reduce glucose tolerance."
+  },
+  "meal_timing": {
+    "eating_window": "08:00\u201320:00",
+    "factors": [
+      "rs1801260 (CLOCK) AA"
+    ],
+    "guidance": "Standard 10\u201312 h eating window; finish dinner \u22652 h before sleep."
+  },
+  "methylation": {
+    "factors": [
+      "rs1801133 (MTHFR C677T) GA",
+      "rs1801131 (MTHFR A1298C) TG"
+    ],
+    "guidance": "Emphasize folate-rich foods: leafy greens (spinach, kale, romaine), liver, lentils, asparagus, broccoli. Avoid synthetic folic-acid fortified products (many cereals, breads) \u2014 they compete with active folate. Choose methylfolate-supplemented options if available.",
+    "needs_methylation_support": true
+  },
+  "omega3": {
+    "ala_conversion": "Poor",
+    "epa_dha_target_mg": 1500,
+    "factors": [
+      "rs174547 (FADS1) TC"
+    ],
+    "guidance": "Reduced-activity FADS desaturase variant \u2014 ALA from flax/chia/walnut converts inefficiently (<5%) to EPA/DHA. Hit 1.5\u20132 g combined EPA+DHA daily from oily fish (salmon, sardines, mackerel, herring) 3\u20134\u00d7/week, or algal-/fish-oil supplementation. Vegetarians: algae-oil 500\u20131000 mg EPA+DHA daily."
+  },
+  "polygenic_scores": {
+    "Alcohol_dependence_protection": {
+      "coverage": 100.0,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 2,
+      "loci_typed": 2,
+      "max_possible": 4.1,
+      "max_possible_full_panel": 4.1,
+      "missing": [],
+      "percentile": 0.1,
+      "score": 0.0,
+      "tier": "Very low",
+      "typed": [
+        "ADH1B*2 (rs1229984)=CC",
+        "ALDH2*2 (rs671)=GG"
+      ],
+      "z": -3.0
+    },
+    "BP_systolic": {
+      "coverage": 25.0,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 4,
+      "loci_typed": 1,
+      "max_possible": 0.2,
+      "max_possible_full_panel": 0.64,
+      "missing": [
+        "ACE",
+        "NPPA",
+        "MTHFR-NPPA"
+      ],
+      "percentile": 50.0,
+      "score": 0.1,
+      "tier": "Average",
+      "typed": [
+        "AGT (rs699)=AG"
+      ],
+      "z": 0.0
+    },
+    "Caffeine_consumption": {
+      "coverage": 0,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 2,
+      "loci_typed": 0,
+      "max_possible": 0.0,
+      "max_possible_full_panel": 0.62,
+      "missing": [
+        "CYP1A2/15q24",
+        "AHR"
+      ],
+      "percentile": null,
+      "score": null,
+      "tier": "Insufficient data",
+      "typed": [],
+      "withheld_because": "no locus in this panel produced a readable genotype, so there is no sub-score to place in a distribution",
+      "z": null
+    },
+    "Celiac_risk": {
+      "coverage": 100.0,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 2,
+      "loci_typed": 2,
+      "max_possible": 2.8,
+      "max_possible_full_panel": 2.8,
+      "missing": [],
+      "percentile": 0.1,
+      "score": 0.0,
+      "tier": "Very low",
+      "typed": [
+        "HLA-DQ2.5 (rs2187668)=CC",
+        "HLA-DQ8 (rs7454108)=AA"
+      ],
+      "z": -3.0
+    },
+    "HDL_cholesterol": {
+      "coverage": 0,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 4,
+      "loci_typed": 0,
+      "max_possible": 0.0,
+      "max_possible_full_panel": 1.36,
+      "missing": [
+        "CETP",
+        "CETP -629",
+        "LPL",
+        "LIPC"
+      ],
+      "percentile": null,
+      "score": null,
+      "tier": "Insufficient data",
+      "typed": [],
+      "withheld_because": "no locus in this panel produced a readable genotype, so there is no sub-score to place in a distribution",
+      "z": null
+    },
+    "LDL_cholesterol": {
+      "coverage": 16.7,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 6,
+      "loci_typed": 1,
+      "max_possible": 0.68,
+      "max_possible_full_panel": 1.74,
+      "missing": [
+        "LDLR",
+        "SORT1",
+        "CELSR2",
+        "PCSK9",
+        "APOA2"
+      ],
+      "percentile": 50.0,
+      "score": 0.34,
+      "tier": "Average",
+      "typed": [
+        "APOE \u03b54 (rs429358)=TC"
+      ],
+      "z": 0.0
+    },
+    "Obesity_BMI": {
+      "coverage": 16.7,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 6,
+      "loci_typed": 1,
+      "max_possible": 0.78,
+      "max_possible_full_panel": 2.22,
+      "missing": [
+        "MC4R",
+        "LEPR",
+        "TMEM18",
+        "SH2B1",
+        "GNPDA2"
+      ],
+      "percentile": 50.0,
+      "score": 0.39,
+      "tier": "Average",
+      "typed": [
+        "FTO (rs9939609)=AT"
+      ],
+      "z": 0.0
+    },
+    "T2D": {
+      "coverage": 28.6,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 7,
+      "loci_typed": 2,
+      "max_possible": 0.88,
+      "max_possible_full_panel": 1.88,
+      "missing": [
+        "MTNR1B",
+        "KCNJ11",
+        "SLC30A8",
+        "PPARG",
+        "CDKAL1"
+      ],
+      "percentile": 50.0,
+      "score": 0.44,
+      "tier": "Average",
+      "typed": [
+        "TCF7L2 (rs7903146)=CT",
+        "FTO (rs9939609)=AT"
+      ],
+      "z": 0.0
+    },
+    "Triglycerides": {
+      "coverage": 16.7,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 6,
+      "loci_typed": 1,
+      "max_possible": 0.14,
+      "max_possible_full_panel": 1.72,
+      "missing": [
+        "ZPR1/APOA5",
+        "APOA5",
+        "GCKR",
+        "ANGPTL3",
+        "LPL"
+      ],
+      "percentile": 50.0,
+      "score": 0.07,
+      "tier": "Average",
+      "typed": [
+        "FADS1 (rs174547)=TC"
+      ],
+      "z": 0.0
+    },
+    "Vitamin_D_deficiency": {
+      "coverage": 66.7,
+      "estimand": "percentile within the sub-score this panel could measure, not within the full published score; see coverage",
+      "loci_in_panel": 3,
+      "loci_typed": 2,
+      "max_possible": 0.58,
+      "max_possible_full_panel": 0.78,
+      "missing": [
+        "DHCR7"
+      ],
+      "percentile": 99.9,
+      "score": 0.58,
+      "tier": "Very high",
+      "typed": [
+        "CYP2R1 (rs10741657)=GG",
+        "GC/VDBP (rs2282679)=GG"
+      ],
+      "z": 3.0
+    }
+  },
+  "protocols": {
+    "cooking_methods": {
+      "oil_smoke_points_C": {
+        "Avocado oil": 271,
+        "Butter": 150,
+        "Coconut oil": 175,
+        "Extra-virgin olive oil": 190,
+        "Ghee": 250,
+        "Industrial seed oils (corn, soybean)": "Avoid as primary",
+        "Refined olive oil": 240
+      },
+      "practical": [
+        "Default to steam, sous-vide, slow-cook, and lower-temp roasting.",
+        "Marinade meats 30+ min in acid (lemon, vinegar, yogurt) before any dry heat.",
+        "Pair high-AGE meals with high-polyphenol foods (berries, herbs, tea).",
+        "Use a thermometer \u2014 most home ovens overshoot by 15-20 \u00b0C."
+      ],
+      "rationale": "Advanced glycation end-products (AGEs) form when proteins/fats are exposed to dry, high heat. They accelerate vascular aging and oxidative stress. Same food, different method, can differ 10-100\u00d7 in AGE load.",
+      "rules": [
+        {
+          "AGE_load": "Lowest",
+          "method": "Steam, boil, poach, sous-vide",
+          "use_for": "Fish, vegetables, eggs (poached), chicken, beans"
+        },
+        {
+          "AGE_load": "Low",
+          "method": "Stew, braise, slow-cook (wet, <100 \u00b0C)",
+          "use_for": "Tough cuts (chuck, shank), legumes, root vegetables"
+        },
+        {
+          "AGE_load": "Moderate",
+          "method": "Stir-fry (high oil, short time)",
+          "use_for": "Vegetables + tofu; use a smoke-point-stable oil (avocado, refined olive)"
+        },
+        {
+          "AGE_load": "Moderate",
+          "method": "Bake/roast at \u2264180 \u00b0C with marinade",
+          "use_for": "Marinade (acid + olive oil) cuts AGE formation 30-50%"
+        },
+        {
+          "AGE_load": "High",
+          "method": "Grill, broil, pan-sear, deep-fry",
+          "use_for": "Use sparingly; never char meat. Pair with antioxidant veg/herbs."
+        },
+        {
+          "AGE_load": "Very high",
+          "method": "Char-grill / barbecue",
+          "use_for": "Avoid. If used: trim charred bits, marinate in lemon/vinegar/garlic \u226530 min first."
+        }
+      ]
+    },
+    "cycle_phase": {
+      "RED_S_screening": "Relative Energy Deficiency in Sport \u2014 if cycle becomes irregular or absent while training hard, ENERGY AVAILABILITY is likely too low. Target >40 kcal/kg lean mass/day. Long-term bone density, immunity, performance all suffer. This is a red-flag medical issue, not a body-comp 'win'.",
+      "follicular_d1_14": {
+        "iron": "Replace menstrual losses \u2014 vitamin C with iron-rich meals",
+        "macro_emphasis": "Higher carb tolerance (insulin sensitivity peak)",
+        "training": "Best window for strength PRs and high-intensity work"
+      },
+      "luteal_d17_28": {
+        "cravings": "Magnesium 400 mg/day from food (pumpkin seeds, dark chocolate, leafy greens)",
+        "macro_emphasis": "+5-10% calories (BMR rises 100-300 kcal), more complex carbs and magnesium",
+        "training": "Endurance feels harder (higher core temp); shorten intervals"
+      },
+      "menstrual_d1_5": {
+        "macro_emphasis": "Iron-rich foods + vitamin C cofactor",
+        "training": "Reduce volume 20-30% if symptoms; gentle movement helps cramps"
+      },
+      "note": "Activate by passing reproductive_state. Tailors macros, iron, and training-fueling to follicular/ovulatory/luteal/menstrual phases.",
+      "ovulation_d14_16": {
+        "macro_emphasis": "Antioxidants for ovulatory inflammation \u2014 berries, leafy greens",
+        "training": "Peak power output \u2014 schedule key sessions"
+      }
+    },
+    "fasting": {
+      "break_fast_meal": "Break-fast meal: 30-40 g protein + 8-10 g fiber + healthy fat + low-GI carbs \u226430 g. e.g. 3-egg omelette + spinach + avocado + \u00bd cup berries.",
+      "cautions": [
+        "Pregnant/breastfeeding \u2192 no fasting beyond \u226412 h overnight.",
+        "History of eating disorder \u2192 no restrictive windows.",
+        "On glucose-lowering meds \u2192 coordinate with physician.",
+        "Heavy training day \u2192 no fasted workouts >75 min unless adapted."
+      ],
+      "rationale": "Elevated-appetite genotype \u2014 long fasts can trigger evening binges. Start with 12-h overnight fast; progress to 14:10 only if it doesn't drive compensatory overeating. AVOID OMAD/20:4 \u2014 these undermine adherence.",
+      "recommended_protocol": "12:12 (gentle) or 14:10"
+    },
+    "glucose_simulator": [
+      {
+        "available_carbs_g": 73.5,
+        "carb_ceiling_for_this_meal_g": 65,
+        "estimated_iAUC": 595,
+        "estimated_peak_mg_dL": 173,
+        "meal": "Bagel + orange juice (na\u00efve)",
+        "modifiers_applied": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "verdict": "Caution \u2014 modify (split carbs, walk, protein-first)"
+      },
+      {
+        "available_carbs_g": 72.5,
+        "carb_ceiling_for_this_meal_g": 65,
+        "estimated_iAUC": 194,
+        "estimated_peak_mg_dL": 128,
+        "meal": "Bagel + OJ \u2014 engineered (eggs first, vinegar, walk)",
+        "modifiers_applied": [
+          "protein-first sequencing",
+          "vinegar 1 tbsp pre-meal",
+          null,
+          null,
+          "15 min post-meal walk",
+          null
+        ],
+        "verdict": "Safe \u2014 peak <140 mg/dL"
+      },
+      {
+        "available_carbs_g": 52.0,
+        "carb_ceiling_for_this_meal_g": 65,
+        "estimated_iAUC": 295,
+        "estimated_peak_mg_dL": 120,
+        "meal": "White rice + grilled chicken + broccoli",
+        "modifiers_applied": [
+          "protein-first sequencing",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "verdict": "Safe \u2014 peak <140 mg/dL"
+      },
+      {
+        "available_carbs_g": 40.5,
+        "carb_ceiling_for_this_meal_g": 65,
+        "estimated_iAUC": 184,
+        "estimated_peak_mg_dL": 109,
+        "meal": "Steel-cut oats + berries + Greek yogurt",
+        "modifiers_applied": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        "verdict": "Safe \u2014 peak <140 mg/dL"
+      },
+      {
+        "available_carbs_g": 23.0,
+        "carb_ceiling_for_this_meal_g": 65,
+        "estimated_iAUC": 54,
+        "estimated_peak_mg_dL": 94,
+        "meal": "Power salad (greens + chickpeas + chicken + olive oil)",
+        "modifiers_applied": [
+          null,
+          "vinegar 1 tbsp pre-meal",
+          "fiber 14 g",
+          "fat 22 g slows absorption",
+          null,
+          null
+        ],
+        "verdict": "Safe \u2014 peak <140 mg/dL"
+      },
+      {
+        "available_carbs_g": 82.0,
+        "carb_ceiling_for_this_meal_g": 50,
+        "estimated_iAUC": 528,
+        "estimated_peak_mg_dL": 168,
+        "meal": "Spaghetti bolognese (dinner)",
+        "modifiers_applied": [
+          null,
+          null,
+          null,
+          "fat 18 g slows absorption",
+          null,
+          "evening circadian penalty"
+        ],
+        "verdict": "Caution \u2014 modify (split carbs, walk, protein-first)"
+      }
+    ],
+    "meal_plan_30d": [
+      {
+        "breakfast": "3-egg veggie omelette + \u00bd avocado + side spinach",
+        "day": 1,
+        "dinner": "Sheet-pan salmon + broccoli + sweet potato + olive oil + lemon",
+        "lunch": "Mediterranean bowl: quinoa, chickpeas, cucumber, tomato, feta, olive oil, lemon",
+        "snack_am": "Apple + 1 oz almonds",
+        "snack_pm": "Edamame + sea salt"
+      },
+      {
+        "breakfast": "Smoked-salmon + ricotta-light roll-ups + cucumber + capers",
+        "day": 2,
+        "dinner": "Sheet-pan salmon +  beans, ground turkey, tomato, peppers, cumin",
+        "lunch": "Power salad: arugula, grilled chicken, white beans, avocado, pumpkin seeds",
+        "snack_am": "Greek yogurt + berries",
+        "snack_pm": "Cottage cheese + cinnamon + walnuts"
+      },
+      {
+        "breakfast": "Greek yogurt + walnuts + raspberries + chia seeds",
+        "day": 3,
+        "dinner": "Grilled chicken thighs + roasted Brussels sprouts + farro",
+        "lunch": "Tuna Ni\u00e7oise: greens, hard-boiled eggs, olives, green beans, potato, anchovy",
+        "snack_am": "Carrots + hummus",
+        "snack_pm": "Dark chocolate (\u226575%) + few walnuts"
+      },
+      {
+        "breakfast": "Cottage cheese bowl + flax + walnuts + cinnamon",
+        "day": 4,
+        "dinner": "Cod en papillote + cherry tomatoes + olives + capers + spinach",
+        "lunch": "Lentil soup + side salad + olive oil + sourdough (or GF crackers)",
+        "snack_am": "Hard-boiled egg + 1 oz cheese",
+        "snack_pm": "Beef/turkey jerky + olives"
+      },
+      {
+        "breakfast": "Tofu scramble + mushrooms + spinach + nutritional yeast",
+        "day": 5,
+        "dinner": "Tofu stir-fry + bok choy + shiitake + brown rice + ginger-tamari",
+        "lunch": "Salmon poke bowl: brown rice, edamame, cucumber, avocado, sesame, nori",
+        "snack_am": "Edamame + sea salt",
+        "snack_pm": "Apple + 1 oz almonds"
+      },
+      {
+        "breakfast": "3-egg veggie omelette + \u00bd avocado + side spinach",
+        "day": 6,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Turkey + hummus wrap (or lettuce wraps) + carrot sticks + bell pepper",
+        "snack_am": "Cottage cheese + cinnamon + walnuts",
+        "snack_pm": "Greek yogurt + berries"
+      },
+      {
+        "breakfast": "Smoked-salmon + ricotta-light roll-ups + cucumber + capers",
+        "day": 7,
+        "dinner": "Shrimp scampi + zucchini noodles + garlic + parsley",
+        "lunch": "Cold soba + grilled tofu + sesame + scallions + miso dressing",
+        "snack_am": "Dark chocolate (\u226575%) + few walnuts",
+        "snack_pm": "Carrots + hummus"
+      },
+      {
+        "breakfast": "Greek yogurt + walnuts + raspberries + chia seeds",
+        "day": 8,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Stuffed bell peppers: ground turkey, quinoa, tomato, herbs",
+        "snack_am": "Beef/turkey jerky + olives",
+        "snack_pm": "Hard-boiled egg + 1 oz cheese"
+      },
+      {
+        "breakfast": "Cottage cheese bowl + flax + walnuts + cinnamon",
+        "day": 9,
+        "dinner": "Sheet-pan salmon + broccoli + sweet potato + olive oil + lemon",
+        "lunch": "Mediterranean bowl: quinoa, chickpeas, cucumber, tomato, feta, olive oil, lemon",
+        "snack_am": "Apple + 1 oz almonds",
+        "snack_pm": "Edamame + sea salt"
+      },
+      {
+        "breakfast": "Tofu scramble + mushrooms + spinach + nutritional yeast",
+        "day": 10,
+        "dinner": "Sheet-pan salmon +  beans, ground turkey, tomato, peppers, cumin",
+        "lunch": "Power salad: arugula, grilled chicken, white beans, avocado, pumpkin seeds",
+        "snack_am": "Greek yogurt + berries",
+        "snack_pm": "Cottage cheese + cinnamon + walnuts"
+      },
+      {
+        "breakfast": "3-egg veggie omelette + \u00bd avocado + side spinach",
+        "day": 11,
+        "dinner": "Grilled chicken thighs + roasted Brussels sprouts + farro",
+        "lunch": "Tuna Ni\u00e7oise: greens, hard-boiled eggs, olives, green beans, potato, anchovy",
+        "snack_am": "Carrots + hummus",
+        "snack_pm": "Dark chocolate (\u226575%) + few walnuts"
+      },
+      {
+        "breakfast": "Smoked-salmon + ricotta-light roll-ups + cucumber + capers",
+        "day": 12,
+        "dinner": "Cod en papillote + cherry tomatoes + olives + capers + spinach",
+        "lunch": "Lentil soup + side salad + olive oil + sourdough (or GF crackers)",
+        "snack_am": "Hard-boiled egg + 1 oz cheese",
+        "snack_pm": "Beef/turkey jerky + olives"
+      },
+      {
+        "breakfast": "Greek yogurt + walnuts + raspberries + chia seeds",
+        "day": 13,
+        "dinner": "Tofu stir-fry + bok choy + shiitake + brown rice + ginger-tamari",
+        "lunch": "Salmon poke bowl: brown rice, edamame, cucumber, avocado, sesame, nori",
+        "snack_am": "Edamame + sea salt",
+        "snack_pm": "Apple + 1 oz almonds"
+      },
+      {
+        "breakfast": "Cottage cheese bowl + flax + walnuts + cinnamon",
+        "day": 14,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Turkey + hummus wrap (or lettuce wraps) + carrot sticks + bell pepper",
+        "snack_am": "Cottage cheese + cinnamon + walnuts",
+        "snack_pm": "Greek yogurt + berries"
+      },
+      {
+        "breakfast": "Tofu scramble + mushrooms + spinach + nutritional yeast",
+        "day": 15,
+        "dinner": "Shrimp scampi + zucchini noodles + garlic + parsley",
+        "lunch": "Cold soba + grilled tofu + sesame + scallions + miso dressing",
+        "snack_am": "Dark chocolate (\u226575%) + few walnuts",
+        "snack_pm": "Carrots + hummus"
+      },
+      {
+        "breakfast": "3-egg veggie omelette + \u00bd avocado + side spinach",
+        "day": 16,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Stuffed bell peppers: ground turkey, quinoa, tomato, herbs",
+        "snack_am": "Beef/turkey jerky + olives",
+        "snack_pm": "Hard-boiled egg + 1 oz cheese"
+      },
+      {
+        "breakfast": "Smoked-salmon + ricotta-light roll-ups + cucumber + capers",
+        "day": 17,
+        "dinner": "Sheet-pan salmon + broccoli + sweet potato + olive oil + lemon",
+        "lunch": "Mediterranean bowl: quinoa, chickpeas, cucumber, tomato, feta, olive oil, lemon",
+        "snack_am": "Apple + 1 oz almonds",
+        "snack_pm": "Edamame + sea salt"
+      },
+      {
+        "breakfast": "Greek yogurt + walnuts + raspberries + chia seeds",
+        "day": 18,
+        "dinner": "Sheet-pan salmon +  beans, ground turkey, tomato, peppers, cumin",
+        "lunch": "Power salad: arugula, grilled chicken, white beans, avocado, pumpkin seeds",
+        "snack_am": "Greek yogurt + berries",
+        "snack_pm": "Cottage cheese + cinnamon + walnuts"
+      },
+      {
+        "breakfast": "Cottage cheese bowl + flax + walnuts + cinnamon",
+        "day": 19,
+        "dinner": "Grilled chicken thighs + roasted Brussels sprouts + farro",
+        "lunch": "Tuna Ni\u00e7oise: greens, hard-boiled eggs, olives, green beans, potato, anchovy",
+        "snack_am": "Carrots + hummus",
+        "snack_pm": "Dark chocolate (\u226575%) + few walnuts"
+      },
+      {
+        "breakfast": "Tofu scramble + mushrooms + spinach + nutritional yeast",
+        "day": 20,
+        "dinner": "Cod en papillote + cherry tomatoes + olives + capers + spinach",
+        "lunch": "Lentil soup + side salad + olive oil + sourdough (or GF crackers)",
+        "snack_am": "Hard-boiled egg + 1 oz cheese",
+        "snack_pm": "Beef/turkey jerky + olives"
+      },
+      {
+        "breakfast": "3-egg veggie omelette + \u00bd avocado + side spinach",
+        "day": 21,
+        "dinner": "Tofu stir-fry + bok choy + shiitake + brown rice + ginger-tamari",
+        "lunch": "Salmon poke bowl: brown rice, edamame, cucumber, avocado, sesame, nori",
+        "snack_am": "Edamame + sea salt",
+        "snack_pm": "Apple + 1 oz almonds"
+      },
+      {
+        "breakfast": "Smoked-salmon + ricotta-light roll-ups + cucumber + capers",
+        "day": 22,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Turkey + hummus wrap (or lettuce wraps) + carrot sticks + bell pepper",
+        "snack_am": "Cottage cheese + cinnamon + walnuts",
+        "snack_pm": "Greek yogurt + berries"
+      },
+      {
+        "breakfast": "Greek yogurt + walnuts + raspberries + chia seeds",
+        "day": 23,
+        "dinner": "Shrimp scampi + zucchini noodles + garlic + parsley",
+        "lunch": "Cold soba + grilled tofu + sesame + scallions + miso dressing",
+        "snack_am": "Dark chocolate (\u226575%) + few walnuts",
+        "snack_pm": "Carrots + hummus"
+      },
+      {
+        "breakfast": "Cottage cheese bowl + flax + walnuts + cinnamon",
+        "day": 24,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Stuffed bell peppers: ground turkey, quinoa, tomato, herbs",
+        "snack_am": "Beef/turkey jerky + olives",
+        "snack_pm": "Hard-boiled egg + 1 oz cheese"
+      },
+      {
+        "breakfast": "Tofu scramble + mushrooms + spinach + nutritional yeast",
+        "day": 25,
+        "dinner": "Sheet-pan salmon + broccoli + sweet potato + olive oil + lemon",
+        "lunch": "Mediterranean bowl: quinoa, chickpeas, cucumber, tomato, feta, olive oil, lemon",
+        "snack_am": "Apple + 1 oz almonds",
+        "snack_pm": "Edamame + sea salt"
+      },
+      {
+        "breakfast": "3-egg veggie omelette + \u00bd avocado + side spinach",
+        "day": 26,
+        "dinner": "Sheet-pan salmon +  beans, ground turkey, tomato, peppers, cumin",
+        "lunch": "Power salad: arugula, grilled chicken, white beans, avocado, pumpkin seeds",
+        "snack_am": "Greek yogurt + berries",
+        "snack_pm": "Cottage cheese + cinnamon + walnuts"
+      },
+      {
+        "breakfast": "Smoked-salmon + ricotta-light roll-ups + cucumber + capers",
+        "day": 27,
+        "dinner": "Grilled chicken thighs + roasted Brussels sprouts + farro",
+        "lunch": "Tuna Ni\u00e7oise: greens, hard-boiled eggs, olives, green beans, potato, anchovy",
+        "snack_am": "Carrots + hummus",
+        "snack_pm": "Dark chocolate (\u226575%) + few walnuts"
+      },
+      {
+        "breakfast": "Greek yogurt + walnuts + raspberries + chia seeds",
+        "day": 28,
+        "dinner": "Cod en papillote + cherry tomatoes + olives + capers + spinach",
+        "lunch": "Lentil soup + side salad + olive oil + sourdough (or GF crackers)",
+        "snack_am": "Hard-boiled egg + 1 oz cheese",
+        "snack_pm": "Beef/turkey jerky + olives"
+      },
+      {
+        "breakfast": "Cottage cheese bowl + flax + walnuts + cinnamon",
+        "day": 29,
+        "dinner": "Tofu stir-fry + bok choy + shiitake + brown rice + ginger-tamari",
+        "lunch": "Salmon poke bowl: brown rice, edamame, cucumber, avocado, sesame, nori",
+        "snack_am": "Edamame + sea salt",
+        "snack_pm": "Apple + 1 oz almonds"
+      },
+      {
+        "breakfast": "Tofu scramble + mushrooms + spinach + nutritional yeast",
+        "day": 30,
+        "dinner": "Sheet-pan salmon + roasted vegetables",
+        "lunch": "Turkey + hummus wrap (or lettuce wraps) + carrot sticks + bell pepper",
+        "snack_am": "Cottage cheese + cinnamon + walnuts",
+        "snack_pm": "Greek yogurt + berries"
+      }
+    ],
+    "mind_diet": {
+      "additional_\u03b54_specific": [
+        "Choline 550 mg/day (eggs, liver) \u2014 precursor for acetylcholine",
+        "Sleep 7-9 h \u2014 glymphatic A\u03b2 clearance happens in deep sleep",
+        "Aerobic exercise 150+ min/week \u2014 single most-evidenced cognitive intervention",
+        "Avoid coconut oil and saturated tropical fats despite hype \u2014 \u03b54 LDL response is harsh",
+        "Consider DHA-rich algae oil 1 g/day if fish intake limited"
+      ],
+      "applicable": true,
+      "header": "MIND diet (Mediterranean-DASH-Intervention for Neurodegenerative Delay). Strongest evidence base for slowing cognitive decline; effect size in MIND trial \u2248 53% lower Alzheimer's risk with high adherence vs low.",
+      "high_leverage_actions": [
+        "Daily 1 cup leafy greens \u2014 biggest single win",
+        "Walnuts daily (1 oz) \u2014 only nut with meaningful ALA",
+        "Salmon or sardines 2-3\u00d7/week \u2014 direct DHA",
+        "Eliminate butter; cook in EVOO",
+        "Berries 2\u00d7 weekly minimum (frozen counts)"
+      ],
+      "include_weekly": [
+        {
+          "food": "Leafy greens",
+          "servings": "\u22656/week",
+          "why": "Folate, lutein, vitamin K1 \u2014 slows cognitive decline ~11 yrs equivalent"
+        },
+        {
+          "food": "Other vegetables",
+          "servings": "\u22651/day",
+          "why": "Carotenoids, vitamin C"
+        },
+        {
+          "food": "Berries",
+          "servings": "\u22652/week",
+          "why": "Anthocyanins cross blood-brain barrier; flavonoids improve memory"
+        },
+        {
+          "food": "Nuts (especially walnuts)",
+          "servings": "\u22655/week",
+          "why": "\u03b1-linolenic acid, vitamin E, polyphenols"
+        },
+        {
+          "food": "Olive oil",
+          "servings": "Primary cooking fat",
+          "why": "Oleocanthal \u2014 natural ibuprofen-like anti-inflammatory; MUFA"
+        },
+        {
+          "food": "Whole grains",
+          "servings": "\u22653/day",
+          "why": "B vitamins, fiber"
+        },
+        {
+          "food": "Fish (esp oily)",
+          "servings": "\u22651/week (aim 2-3)",
+          "why": "DHA \u2014 neuronal membrane; \u03b54 carriers especially benefit"
+        },
+        {
+          "food": "Beans/legumes",
+          "servings": "\u22653/week",
+          "why": "Folate, fiber, B vitamins"
+        },
+        {
+          "food": "Poultry",
+          "servings": "\u22652/week",
+          "why": "Lean protein"
+        },
+        {
+          "food": "Wine (red, if no contraindication)",
+          "servings": "\u22641 glass/day",
+          "why": "Resveratrol \u2014 discontinue if any ALDH2 variant"
+        }
+      ],
+      "limit_strictly": [
+        {
+          "food": "Red meat (including beef, pork)",
+          "limit": "\u22643 servings/week"
+        },
+        {
+          "food": "Butter / margarine",
+          "limit": "<1 tbsp/day \u2014 olive oil instead"
+        },
+        {
+          "food": "Cheese",
+          "limit": "\u22641 serving/week"
+        },
+        {
+          "food": "Pastries / sweets",
+          "limit": "\u22644 servings/week"
+        },
+        {
+          "food": "Fried / fast food",
+          "limit": "\u22641 serving/week \u2014 ideally 0"
+        }
+      ]
+    },
+    "minerals": [
+      {
+        "mineral": "Magnesium",
+        "note": "Most adults eat <300 mg. Glycinate form best-absorbed if supplementing 200-400 mg/night.",
+        "rda_mg": 500,
+        "sources": "Pumpkin seeds (1 oz=170), dark chocolate (1 oz=65), almonds (1 oz=80), spinach (cup=150), avocado (1=60), black beans (cup=120)"
+      },
+      {
+        "mineral": "Potassium",
+        "note": "Salt-sensitive: lean hard on potassium \u2014 lowers SBP 4-5 mmHg as much as a drug.",
+        "rda_mg": 4700,
+        "sources": "Potato (1 medium=900), spinach (cup cooked=840), banana (450), salmon (4 oz=500), lentils (cup=730), avocado (1=975), yogurt (1 cup=380)"
+      },
+      {
+        "mineral": "Zinc",
+        "note": "Vegetarians need +50% (phytate). Don't exceed 40 mg supplemented \u2014 depletes copper.",
+        "rda_mg": 11,
+        "sources": "Oysters (3 oz=74!), beef (3 oz=7), pumpkin seeds (1 oz=2.2), chickpeas (cup=2.5), cashews (1 oz=1.6)"
+      },
+      {
+        "mineral": "Selenium",
+        "note": "2 Brazil nuts/week is the simplest selenium strategy. Toxic above 400 \u00b5g/day.",
+        "rda_mcg": 55,
+        "sources": "Brazil nuts (1 nut=68-90 \u2014 TWO nuts = full week's need!), tuna (3 oz=92), sardines (3 oz=45), eggs (15)"
+      },
+      {
+        "mineral": "Copper",
+        "note": "Excess zinc (>40 mg/day chronic) depletes copper \u2014 watch this if supplementing zinc.",
+        "rda_mg": 0.9,
+        "sources": "Liver (3 oz=12!!), oysters (3 oz=4.8), cashews (1 oz=0.6), sunflower seeds (1 oz=0.5)"
+      },
+      {
+        "mineral": "Iodine",
+        "note": "Vegans avoiding seaweed and iodized salt commonly deficient \u2014 track carefully.",
+        "rda_mcg": 150,
+        "sources": "Seaweed (1 sheet nori=20), cod (3 oz=99), iodized salt (1 g=77), yogurt (cup=75), eggs (24)"
+      },
+      {
+        "mineral": "Chromium",
+        "note": "Glucose tolerance support \u2014 minor effect; food sources sufficient.",
+        "rda_mcg": 35,
+        "sources": "Broccoli (\u00bd cup=11), grape juice (cup=8), whole grains, beef"
+      },
+      {
+        "mineral": "Calcium",
+        "note": "If avoiding dairy: fortified plant milks (250-450 mg/cup), canned fish with bones, leafy greens.",
+        "rda_mg": 1000,
+        "sources": "Yogurt (cup=300), milk (cup=300), sardines w/bones (3 oz=325), kale (cup cooked=180), tofu set with Ca (\u00bd cup=250-400)"
+      },
+      {
+        "mineral": "Sodium",
+        "note": "Salt-sensitive \u2014 strict \u22641500 mg/day",
+        "rda_mg": 1500,
+        "sources": "Processed foods dominate \u2014 bread, soup, sauce. Be aware not avoid."
+      }
+    ],
+    "polyphenols": {
+      "foods": [
+        {
+          "food": "Berries (\u00bd cup)",
+          "key_polyphenols": "Anthocyanins, ellagitannins",
+          "mg": 380
+        },
+        {
+          "food": "Coffee (8 oz)",
+          "key_polyphenols": "Chlorogenic acid",
+          "mg": 350
+        },
+        {
+          "food": "Dark chocolate (1 oz, \u226575%)",
+          "key_polyphenols": "Catechins, procyanidins",
+          "mg": 250
+        },
+        {
+          "food": "Green tea (8 oz)",
+          "key_polyphenols": "EGCG",
+          "mg": 200
+        },
+        {
+          "food": "Red onion (\u00bd medium)",
+          "key_polyphenols": "Quercetin",
+          "mg": 130
+        },
+        {
+          "food": "Extra-virgin olive oil (1 tbsp)",
+          "key_polyphenols": "Oleocanthal, hydroxytyrosol",
+          "mg": 90
+        },
+        {
+          "food": "Apples (1 medium, with skin)",
+          "key_polyphenols": "Quercetin, catechins",
+          "mg": 110
+        },
+        {
+          "food": "Cherries (\u00bd cup)",
+          "key_polyphenols": "Anthocyanins",
+          "mg": 130
+        },
+        {
+          "food": "Walnuts (1 oz)",
+          "key_polyphenols": "Ellagic acid, urolithins (precursor)",
+          "mg": 90
+        },
+        {
+          "food": "Pomegranate (\u00bd fruit)",
+          "key_polyphenols": "Punicalagins",
+          "mg": 600
+        },
+        {
+          "food": "Turmeric (1 tsp + pepper + fat)",
+          "key_polyphenols": "Curcumin",
+          "mg": 200
+        },
+        {
+          "food": "Red wine (5 oz \u2014 if no alcohol contraindication)",
+          "key_polyphenols": "Resveratrol, anthocyanins",
+          "mg": 200
+        }
+      ],
+      "guidance": "Polyphenol target: 1500 mg/day. Mixing diverse sources beats single-source mega-dosing. Daily template: 1 cup berries (380), 8 oz coffee (350), 2 tbsp olive oil (180), 1 cup green tea (200), 1 apple (110), 1 oz dark chocolate (250). Total \u22481500 mg. Polyphenols cluster: anthocyanins (berries) + flavanols (cocoa, tea) + hydroxytyrosols (olive) + lignans (flax, sesame) + curcuminoids (turmeric) = broad signaling. Reduced antioxidant capacity flagged \u2014 double down on diversity.",
+      "target_mg_per_day": 1500
+    },
+    "pre_bed_mps": {
+      "avoid_pre_bed": [
+        "High-fat very-late meals (>20 g fat within 2 h of sleep can fragment sleep)",
+        "Alcohol (suppresses REM, blunts MPS)",
+        "Large carb loads if glycemic-vulnerable \u2014 slow-release fine, sugar-spike not"
+      ],
+      "options": [
+        "1 cup Greek yogurt (or skyr) + 1 tbsp almond butter + cinnamon (~30 g protein)",
+        "Casein shake 30 g + water",
+        "Cottage cheese \u00bd cup + walnuts (~28 g protein)",
+        "If lactose-intolerant: pea-isolate or rice-isolate 40 g + 1 tbsp tahini"
+      ],
+      "rationale": "Overnight is the longest fasting window. 30-40 g slow-digesting protein 1-2 h before sleep elevates overnight MPS ~22% (Trommelen 2016) and doesn't impair sleep quality. Especially valuable for those training PM or with strength/hypertrophy goals."
+    },
+    "restaurant_guides": [
+      {
+        "cuisine": "Italian",
+        "order": [
+          "Antipasto: grilled vegetables, olives, prosciutto (skip if iron overload)",
+          "Primi: minestrone, ribollita, or simple tomato pasta (\u00bd portion if appetite-elevated)",
+          "Secondi: grilled fish (branzino, salmon), chicken piccata, osso buco",
+          "Contorni: saut\u00e9ed greens, roasted vegetables, white-bean salad",
+          "Skip: heavy cream sauces, deep-fried calamari, charred meats"
+        ],
+        "your_tweak": "ApoE \u03b54 \u2014 choose tomato/olive-oil sauces over cream; skip butter."
+      },
+      {
+        "cuisine": "Japanese / sushi",
+        "order": [
+          "Edamame, miso soup, seaweed salad to start",
+          "Sashimi (salmon, tuna, mackerel) or chirashi over white rice",
+          "Brown-rice rolls if available; skip tempura batter",
+          "Grilled fish + steamed vegetables main",
+          "Skip: spicy mayo rolls, cream-cheese rolls"
+        ],
+        "your_tweak": "Sushi/sashimi excellent for FADS poor-converters (direct EPA/DHA)."
+      },
+      {
+        "cuisine": "Mexican",
+        "order": [
+          "Guacamole + jicama sticks instead of chips",
+          "Fish tacos on corn tortillas (gluten-free)",
+          "Bowls: black beans + chicken + salsa + avocado + greens (skip rice if low-carb)",
+          "Side: salsa verde, pico de gallo",
+          "Skip: deep-fried chimichangas, queso, sour-cream lakes"
+        ],
+        "your_tweak": "Standard ordering OK."
+      },
+      {
+        "cuisine": "Indian",
+        "order": [
+          "Tandoori chicken or fish tikka (marinated, lower AGEs than fried)",
+          "Daal (lentil) + chana masala (chickpea)",
+          "Side: cucumber raita (skip if lactose), kachumber salad",
+          "Naan \u00bd portion or skip; brown basmati if available",
+          "Skip: korma/butter chicken (heavy cream), samosas, pakoras"
+        ],
+        "your_tweak": "ApoE \u03b54 \u2014 avoid butter chicken/korma; pick tikka, daal, vegetable curries."
+      },
+      {
+        "cuisine": "American / Steakhouse",
+        "order": [
+          "Wedge or house salad (dressing on side)",
+          "Filet mignon or grilled fish \u2014 \u22646 oz portion",
+          "Sides: roasted Brussels, asparagus, steamed broccoli, sweet potato (no marshmallow)",
+          "Skip: fried appetizers, creamed spinach, mac & cheese, dessert bread"
+        ],
+        "your_tweak": "Choose leaner cuts, smaller portions. Appetite-elevated \u2014 order an appetizer salad first."
+      },
+      {
+        "cuisine": "Mediterranean / Greek",
+        "order": [
+          "Greek salad, tabbouleh, hummus, baba ghanoush",
+          "Grilled lamb or chicken souvlaki, grilled fish",
+          "Side: rice pilaf (\u00bd portion), grilled vegetables",
+          "Skip: spanakopita (phyllo/cheese), gyro (high-AGE)"
+        ],
+        "your_tweak": "Generally well-suited \u2014 Mediterranean pattern is best-evidence for most genotypes."
+      },
+      {
+        "cuisine": "Thai / Vietnamese",
+        "order": [
+          "Tom yum, pho (broth) to start",
+          "Curries with vegetables + protein, brown rice if available",
+          "Grilled fish, larb, summer rolls (rice paper = GF)",
+          "Skip: pad thai (sugar-heavy), deep-fried spring rolls"
+        ],
+        "your_tweak": "Standard."
+      },
+      {
+        "cuisine": "Fast / casual (when stuck)",
+        "order": [
+          "Chipotle: bowl, double protein, fajita veg, black beans, fresh salsa, guac",
+          "Sweetgreen / Cava: kale + greens base, protein + chickpeas + veg, olive-oil-based dressing",
+          "McDonald's last resort: grilled chicken salad, apple slices, water",
+          "Starbucks: egg-white bites + Americano (skip pastries)"
+        ],
+        "your_tweak": "Pre-portion mentally: half the rice, skip the bread, double the vegetables."
+      }
+    ],
+    "travel_jetlag": {
+      "header": "5-step protocol to compress jet-lag adjustment from 1 day/timezone to ~half.",
+      "steps": [
+        {
+          "action": "Begin shifting meal times 1 h/day toward destination. East travel: earlier; west: later. Hydrate aggressively. Stop caffeine 8 h before intended sleep window.",
+          "step": "Pre-flight (24-48 h before)"
+        },
+        {
+          "action": "Set watch to destination time immediately. Eat ONLY at destination meal times \u2014 even if not hungry, force a small protein-fat meal. Skip the in-flight cocktail (alcohol worsens circadian disruption). 240-360 mL water per hour.",
+          "step": "On the plane"
+        },
+        {
+          "action": "First destination-morning meal: heavy protein (30 g) + caffeine + 10-15 min sunlight exposure. Anchors cortisol awakening response to new time zone.",
+          "step": "Arrival breakfast"
+        },
+        {
+          "action": "Carb-leaning dinner finished by 19:00 local. Tryptophan-rich (turkey, salmon, pumpkin seeds) + complex carbs to spike serotonin \u2192 melatonin conversion. Melatonin 0.3-0.5 mg 4 h before intended sleep \u2014 micro-dose, not the 3-5 mg sold OTC (too much sedates without phase-shifting).",
+          "step": "First evening"
+        },
+        {
+          "action": "Maintain destination meal timing strictly. Don't nap >20 min before 14:00 local. Daily morning sunlight 15 min. Caffeine cutoff 8 h before intended bedtime.",
+          "step": "Days 2-3"
+        }
+      ],
+      "supplements_considered": [
+        "Melatonin 0.3 mg micro-dose 4 h before bed at destination",
+        "L-theanine 200 mg with caffeine for smoother wake-up",
+        "Electrolyte mix on flight \u2014 dehydration amplifies jet-lag fatigue"
+      ]
+    }
+  },
+  "recipes": [
+    {
+      "ingredients": [
+        "1 whole egg + 3 egg whites",
+        "\u00bd cup riced cauliflower saut\u00e9ed",
+        "1 cup Greek yogurt",
+        "\u00bd cup mixed berries (blueberries + raspberries)",
+        "1 tbsp ground flaxseed + 1 tbsp chia",
+        "1 tbsp chopped walnuts",
+        "1 tbsp extra-virgin olive oil drizzle",
+        "Pinch cinnamon + dash of vanilla"
+      ],
+      "macros_est": "~35 g protein \u00b7 12 g carbs \u00b7 28 g fat \u00b7 8 g fiber",
+      "method": "1) Cook oats with water + cinnamon. 2) Scramble eggs in olive oil. 3) Assemble bowl: oats base, top with yogurt, eggs alongside, scatter berries, flax, chia, walnuts. 4) Drizzle olive oil. Eat within 30 min.",
+      "name": "High-Protein Breakfast Bowl",
+      "why_for_you": [
+        "Reduced whole-egg dose limits saturated fat (APOE \u03b54)",
+        "Flax+chia give ALA for FADS poor converters",
+        "Greek yogurt = high-protein satiety anchor",
+        "Berries deliver anthocyanins (Nrf2 antioxidant pathway)"
+      ]
+    },
+    {
+      "ingredients": [
+        "2 cups mixed greens (arugula + spinach + romaine)",
+        "1 cup chickpeas (rinsed)",
+        "5 oz grilled chicken or canned tuna (water-packed)",
+        "\u00bd cucumber + 1 cup cherry tomatoes + \u00bc red onion",
+        "\u00bc avocado",
+        "2 tbsp pumpkin seeds",
+        "Dressing: 2 tbsp olive oil + 1 tbsp lemon juice + Dijon + garlic"
+      ],
+      "macros_est": "~35 g protein \u00b7 30 g carbs \u00b7 22 g fat \u00b7 16 g fiber",
+      "method": "1) Toss greens with dressing in large bowl. 2) Layer beans/chickpeas, cucumber, tomatoes, onion, avocado. 3) Top with protein + seeds. 4) Mix thoroughly so flavor reaches every bite (eating speed matters \u2014 aim 20 min).",
+      "name": "Volume-Density Power Salad",
+      "why_for_you": [
+        "FTO/MC4R appetite genotype \u2014 volume + fiber + protein density",
+        "Chickpeas: fiber + protein + folate",
+        "Avocado MUFA + olive oil for HDL maintenance"
+      ]
+    },
+    {
+      "ingredients": [
+        "1 lb wild salmon fillets",
+        "1 lb broccoli + Brussels sprouts (Phase II / cruciferous)",
+        "1 cup cauliflower rice",
+        "1 red onion + 1 lemon (sliced)",
+        "3 tbsp extra-virgin olive oil",
+        "4 garlic cloves minced + 1 tsp turmeric + \u00bd tsp black pepper + 1 tsp oregano",
+        "1 tbsp tahini + 2 tbsp lemon juice + water (drizzle sauce)"
+      ],
+      "macros_est": "~45 g protein \u00b7 18 g carbs \u00b7 30 g fat \u00b7 11 g fiber",
+      "method": "1) Preheat oven 425 \u00b0F. 2) Toss cruciferous + sweet potato + onion in olive oil + spices on sheet pan; roast 18 min. 3) Add protein + lemon slices; roast 12 more min (salmon) or 18 (chicken). 4) Whisk tahini + lemon + water. 5) Plate, drizzle tahini sauce, finish with fresh parsley.",
+      "name": "Mediterranean Sheet-Pan Dinner",
+      "why_for_you": [
+        "Salmon = direct EPA+DHA (FADS poor converter)",
+        "Cruciferous + roasted at 400 \u00b0F with olive oil (sulforaphane induces Phase II detox enzymes)",
+        "Turmeric + pepper + olive oil: 2000% bioavailability boost for curcumin",
+        "ApoE \u03b54 friendly \u2014 fish + olive oil, no butter"
+      ]
+    }
+  ],
+  "salt": {
+    "factors": [
+      "rs699 (AGT M235T) AG \u2014 salt-sensitive hypertension allele"
+    ],
+    "guidance": "Reduce sodium to \u22642.3 g/day; emphasize potassium-rich foods (leafy greens, beans, potato). DASH-style pattern especially beneficial.",
+    "sensitive": true
+  },
+  "satiety": {
+    "appetite_phenotype": "Mildly elevated hunger",
+    "factors": [
+      "rs9939609 (FTO) AT"
+    ],
+    "guidance": "High-satiety eating pattern is critical. Anchor every meal with: (1) 30\u201340 g protein (eggs, Greek yogurt, fish, lean meat, tofu), (2) 8\u201310 g fiber (legumes, berries, vegetables), (3) volume from non-starchy veg. Front-load calories to breakfast/lunch; keep dinner lighter. Avoid liquid calories (juice, smoothies as meals \u2014 they bypass satiety). Pre-meal water 500 mL + salad reduces total intake. 12-hour overnight fast helps; longer (16:8) only if it doesn't trigger evening binges.",
+    "satiety_score": 1
+  },
+  "saturated_fat": {
+    "apoe_genotype": "\u03b54 carrier",
+    "factors": [
+      "APOE: rs429358=TC, rs7412=CC (\u03b54 carrier)"
+    ],
+    "guidance": "APOE \u03b54 carrier \u2014 markedly elevated LDL response to saturated fat. Cap saturated fat at \u226415 g/day (~7% of calories). Replace butter/coconut oil with extra-virgin olive oil and avocado; limit red meat to 1\u20132\u00d7/week, choose poultry/fish. Prioritize MUFA (olive, avocado, almonds) and PUFA (walnuts, fatty fish). Mediterranean pattern is best-evidence.",
+    "saturated_fat_cap_g": 15
+  },
+  "shopping_list": [
+    {
+      "category": "Proteins",
+      "items": [
+        "20 oz wild salmon/sardines/mackerel",
+        "15 oz chicken/turkey breast",
+        "4 large eggs",
+        "6 cans (15 oz) of mixed beans/lentils/chickpeas",
+        "Tofu/tempeh block (14 oz)"
+      ]
+    },
+    {
+      "category": "Dairy / alternatives",
+      "items": [
+        "3 \u00d7 6 oz Greek yogurt or kefir",
+        "1 oz aged cheese (parmesan/cheddar/manchego)"
+      ]
+    },
+    {
+      "category": "Produce \u2014 vegetables",
+      "items": [
+        "10 cups spinach/kale/arugula",
+        "3 crowns broccoli OR Brussels sprouts bag",
+        "5 bulbs garlic / large onions",
+        "5 mixed bell peppers / carrots / beets"
+      ]
+    },
+    {
+      "category": "Produce \u2014 fruit",
+      "items": [
+        "7 cups frozen mixed berries (cheapest year-round)",
+        "7 pieces of fruit (apples, pears, citrus)"
+      ]
+    },
+    {
+      "category": "Nuts / seeds / fats",
+      "items": [
+        "7 oz mixed walnuts/almonds (raw, unsalted)",
+        "10 tbsp ground flaxseed + chia jar",
+        "21 tbsp extra-virgin olive oil (~5 oz)"
+      ]
+    },
+    {
+      "category": "Grains / staples",
+      "items": [
+        "5 servings: rolled oats, quinoa, brown rice"
+      ]
+    },
+    {
+      "category": "Beverages / extras",
+      "items": [
+        "Coffee \u2014 4 cups/week",
+        "Green tea \u2014 3 cups/week",
+        "Dark chocolate (\u226575% cacao) \u2014 3 oz",
+        "Turmeric (ground), black pepper, ginger, garlic powder, oregano, cinnamon"
+      ]
+    }
+  ],
+  "status": "ok",
+  "taste": {
+    "bitter": "Unknown",
+    "bitter_guidance": "Bitter-taste variant not typed.",
+    "factors": [
+      "Taste-perception SNPs not typed"
+    ],
+    "fat_guidance": "Normal fat-taste \u2014 internal satiety cues for high-fat foods are reliable.",
+    "fat_taste": "Unknown"
+  },
+  "vitamin_a": {
+    "beta_carotene_converter": "Normal",
+    "factors": [
+      "BCO1 not typed"
+    ],
+    "guidance": "Normal \u03b2-carotene conversion \u2014 colorful plant sources (sweet potato, carrot, kale, pumpkin) cover retinol needs."
+  },
+  "vitamin_c": {
+    "factors": [
+      "SLC23A SNPs not typed"
+    ],
+    "guidance": "Standard 90 mg/day (men)/75 mg (women) from varied produce.",
+    "higher_need": false,
+    "target_mg": 90
+  },
+  "vitamin_d_food": {
+    "factors": [
+      "rs10741657 (CYP2R1) GG",
+      "rs2282679 (GC/VDBP) GG",
+      "rs2228570 (VDR FokI) AA"
+    ],
+    "guidance": "Prioritize high-D foods: wild salmon, sardines, herring, egg yolks, UV-treated mushrooms, fortified dairy. Combine with daytime sun exposure where possible (10-30 min, depending on skin tone, latitude, season).",
+    "needs_more_intake": true
+  },
+  "vitamin_e": {
+    "factors": [
+      "CYP4F2 not typed"
+    ],
+    "guidance": "Standard vitamin-E from nuts/seeds/oils. Supplementation usually unnecessary.",
+    "higher_retention": false
+  },
+  "weekly_food_matrix": {
+    "servings_per_week": {
+      "Aged cheese (matchbox-sized)": 1,
+      "Alcohol (standard drink)": 3,
+      "Allium veg (garlic/onion/leek)": 5,
+      "Berries (1/2 cup)": 7,
+      "Coffee (8 oz)": 4,
+      "Colorful veg (bell pepper/carrot/beet)": 5,
+      "Cruciferous veg (broccoli/cauliflower/Brussels)": 3,
+      "Dark chocolate (\u226575%, 1 oz)": 3,
+      "Extra-virgin olive oil (tbsp)": 21,
+      "Greek yogurt / kefir": 3,
+      "Green tea (cups)": 3,
+      "Leafy greens (1 cup cooked or 2 raw)": 10,
+      "Lean protein (chicken/turkey/lean beef)": 3,
+      "Legumes (beans/lentils/chickpeas)": 6,
+      "Nuts (1 oz)": 7,
+      "Oily fish (salmon/sardines/mackerel)": 4,
+      "Processed/cured meat": 0,
+      "Red meat (lean cut, palm-sized)": 1,
+      "Seeds (chia/flax/pumpkin, 1 tbsp)": 10,
+      "Sugary drinks": 0,
+      "Tofu/tempeh": 1,
+      "Whole eggs": 4,
+      "Whole fruit (apple/pear/citrus)": 7,
+      "Whole grains (oats/quinoa/brown rice)": 5
+    }
+  }
+}

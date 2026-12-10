@@ -1,0 +1,498 @@
+{
+ "measured_on": {
+  "program_commit": "1e3cc276",
+  "tool": "minimap2 v2.31 (MIT), -x asm20 -c --secondary=yes -N 50 -p 0.3",
+  "truth": "HPRC release 2 hifiasm assemblies (open data, pre-publication policy: check before any public claim)",
+  "queries": "GRCh38 windows in tools/benchmark/public_truth_hprc.py",
+  "thresholds": "coverage>=0.90, identity>=0.95"
+ },
+ "assemblies": [
+  {
+   "sample": "HG00133",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG00133/assemblies/release2/HG00133_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG00133/assemblies/release2/HG00133_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 899032995
+  },
+  {
+   "sample": "HG00133",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG00133/assemblies/release2/HG00133_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG00133/assemblies/release2/HG00133_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 901198597
+  },
+  {
+   "sample": "HG00423",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG00423/assemblies/release2/HG00423_pat_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG00423/assemblies/release2/HG00423_pat_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 900442443
+  },
+  {
+   "sample": "HG00423",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG00423/assemblies/release2/HG00423_mat_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG00423/assemblies/release2/HG00423_mat_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 902270900
+  },
+  {
+   "sample": "HG03225",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG03225/assemblies/release2/HG03225_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG03225/assemblies/release2/HG03225_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 867965503
+  },
+  {
+   "sample": "HG03225",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG03225/assemblies/release2/HG03225_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG03225/assemblies/release2/HG03225_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 902897038
+  },
+  {
+   "sample": "HG03521",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG03521/assemblies/release2/HG03521_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG03521/assemblies/release2/HG03521_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 865303241
+  },
+  {
+   "sample": "HG03521",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/HG03521/assemblies/release2/HG03521_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/HG03521/assemblies/release2/HG03521_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 912031481
+  },
+  {
+   "sample": "NA18565",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/NA18565/assemblies/release2/NA18565_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/NA18565/assemblies/release2/NA18565_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 901897965
+  },
+  {
+   "sample": "NA18565",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/NA18565/assemblies/release2/NA18565_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/NA18565/assemblies/release2/NA18565_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 900708215
+  },
+  {
+   "sample": "NA18945",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPP/NA18945/assemblies/release2/NA18945_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPP/NA18945/assemblies/release2/NA18945_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 863858015
+  },
+  {
+   "sample": "NA18945",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPP/NA18945/assemblies/release2/NA18945_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPP/NA18945/assemblies/release2/NA18945_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 898832708
+  },
+  {
+   "sample": "NA18952",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/NA18952/assemblies/release2/NA18952_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/NA18952/assemblies/release2/NA18952_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 866979962
+  },
+  {
+   "sample": "NA18952",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/NA18952/assemblies/release2/NA18952_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/NA18952/assemblies/release2/NA18952_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 899512302
+  },
+  {
+   "sample": "NA18959",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPP/NA18959/assemblies/release2/NA18959_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPP/NA18959/assemblies/release2/NA18959_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 862809422
+  },
+  {
+   "sample": "NA18959",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPP/NA18959/assemblies/release2/NA18959_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPP/NA18959/assemblies/release2/NA18959_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 909218037
+  },
+  {
+   "sample": "NA19700",
+   "haplotype": "1",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/NA19700/assemblies/release2/NA19700_hap1_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/NA19700/assemblies/release2/NA19700_hap1_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 869461886
+  },
+  {
+   "sample": "NA19700",
+   "haplotype": "2",
+   "assembly_url": "https://s3-us-west-2.amazonaws.com/human-pangenomics/working/HPRC/NA19700/assemblies/release2/NA19700_hap2_hprc_r2_v1.0.1.fa.gz",
+   "assembly_md5_listed": "s3://human-pangenomics/working/HPRC/NA19700/assemblies/release2/NA19700_hap2_hprc_r2_v1.0.1.fa.gz.md5",
+   "assembly_bytes": 899857872
+  }
+ ],
+ "rows": [
+  {
+   "sample": "HG00133",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "HG00423",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "HG03225",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "HG03521",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "NA18565",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "NA18945",
+   "truth": {
+    "HBA_block": 5,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 3,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 3,
+     "paralog_cn": 2,
+     "total_cn": 5
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "NA18952",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "NA18959",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  },
+  {
+   "sample": "NA19700",
+   "truth": {
+    "HBA_block": 4,
+    "GBA1_own": 2,
+    "GBAP1_own": 2,
+    "GBA_shared_gene": 4
+   },
+   "per_haplotype": {
+    "1": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    },
+    "2": {
+     "HBA_block": 2,
+     "GBA1_own": 1,
+     "GBAP1_own": 1,
+     "GBA_shared_gene": 2
+    }
+   },
+   "hba": "match",
+   "gba": "match",
+   "reader": {
+    "hba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    },
+    "gba": {
+     "status": "called",
+     "gene_cn": 2,
+     "paralog_cn": 2,
+     "total_cn": 4
+    }
+   }
+  }
+ ],
+ "summary": {
+  "n": 9,
+  "hba_total_match": 9,
+  "gba_match": 9,
+  "non_normal_in_truth": [
+   "NA18945"
+  ]
+ }
+}

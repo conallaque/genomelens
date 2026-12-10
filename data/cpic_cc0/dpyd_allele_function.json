@@ -1,0 +1,347 @@
+{
+ "provenance": {
+  "source": "https://api.cpicpgx.org/v1/allele?genesymbol=eq.DPYD&select=name,clinicalfunctionalstatus,activityvalue&limit=1000",
+  "license": "CC0 1.0 (CPIC data)",
+  "attribution": "Clinical Pharmacogenetics Implementation Consortium (CPIC), cpicpgx.org",
+  "retrieved": "2026-12-05",
+  "builder": "tools/builders/build_dpyd_allele_function.py"
+ },
+ "alleles": {
+  "Reference": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1003G>T (*11)": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1024G>A": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1057C>T": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1108A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1129-5923C>G": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.1129-5923C>G, c.1236G>A (HapB3)": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.1156G>T (*12)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1180C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1181G>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1218G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1260T>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1278G>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1294G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1314T>G": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.1349C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1358C>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1371C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1403C>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1475C>T": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1484A>G": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1519G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1543G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1577C>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1601G>A (*4)": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1615G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1627A>G (*5)": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1679T>G (*13)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1682G>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1774C>T": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1775G>A": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1777G>A": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1796T>C": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1896T>C": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1898delC (*3)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1905+1G>A (*2A)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.1905C>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1906A>C": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.1990G>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2021G>A": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.2161G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2186C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2194G>A (*6)": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2195T>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2279C>T": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.2303C>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2336C>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2482G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2582A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2623A>C": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2639G>T": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.2656C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2657G>A (*9B)": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2846A>T": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.2872A>G": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.2915A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2921A>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2933A>G": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.295_298delTCAT (*7)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.2977C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2978T>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.2983G>T (*10)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.3049G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.3061G>C": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.3067C>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.313G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.343A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.451A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.46C>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.496A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.498G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.525G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.557A>G": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.601A>C": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.61C>T": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.62G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.632A>G": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.703C>T (*8)": {
+   "function": "No function",
+   "activity": "0.0"
+  },
+  "c.775A>G": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.85T>C (*9A)": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.868A>G": {
+   "function": "Decreased function",
+   "activity": "0.5"
+  },
+  "c.929T>C": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.934C>T": {
+   "function": "Normal function",
+   "activity": "1.0"
+  },
+  "c.967G>A": {
+   "function": "Normal function",
+   "activity": "1.0"
+  }
+ }
+}

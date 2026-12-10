@@ -1,0 +1,1241 @@
+{
+ "what": "the ancestry fallback panel, measured on public 1000 Genomes founders; a match rate is not the accuracy of any result a person sees, because the engine shows no ancestry call from this panel",
+ "sources": [
+  "per-locus region files (12 positions, 3202 samples) of the 1000 Genomes high-coverage panel"
+ ],
+ "founders_counted": 2590,
+ "founders_by_superpopulation": {
+  "EUR": 525,
+  "EAS": 512,
+  "AMR": 353,
+  "SAS": 514,
+  "AFR": 686
+ },
+ "region_files_not_read": {},
+ "markers": 12,
+ "independent_markers": 11,
+ "frequencies": {
+  "rs1426654": {
+   "gene": "SLC24A5",
+   "effect_allele": "A",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 1047,
+     "alleles": 1050,
+     "measured": 0.9971,
+     "low": 0.9916,
+     "high": 0.999,
+     "shipped": 0.997,
+     "difference": -0.0001,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 101,
+     "alleles": 1372,
+     "measured": 0.0736,
+     "low": 0.061,
+     "high": 0.0887,
+     "shipped": 0.074,
+     "difference": 0.0004,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 12,
+     "alleles": 1024,
+     "measured": 0.0117,
+     "low": 0.0067,
+     "high": 0.0204,
+     "shipped": 0.012,
+     "difference": 0.0003,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 698,
+     "alleles": 1028,
+     "measured": 0.679,
+     "low": 0.6498,
+     "high": 0.7068,
+     "shipped": 0.679,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 418,
+     "alleles": 706,
+     "measured": 0.5921,
+     "low": 0.5554,
+     "high": 0.6277,
+     "shipped": 0.592,
+     "difference": -0.0001,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 2276,
+     "alleles": 5180,
+     "measured": 0.4394,
+     "low": 0.4259,
+     "high": 0.4529
+    }
+   }
+  },
+  "rs16891982": {
+   "gene": "SLC45A2",
+   "effect_allele": "G",
+   "excluded": 0,
+   "palindromic": true,
+   "selection": false,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 987,
+     "alleles": 1050,
+     "measured": 0.94,
+     "low": 0.924,
+     "high": 0.9528,
+     "shipped": 0.94,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 46,
+     "alleles": 1372,
+     "measured": 0.0335,
+     "low": 0.0252,
+     "high": 0.0444,
+     "shipped": 0.034,
+     "difference": 0.0005,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 7,
+     "alleles": 1024,
+     "measured": 0.0068,
+     "low": 0.0033,
+     "high": 0.014,
+     "shipped": 0.007,
+     "difference": 0.0002,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 61,
+     "alleles": 1028,
+     "measured": 0.0593,
+     "low": 0.0465,
+     "high": 0.0755,
+     "shipped": 0.059,
+     "difference": -0.0003,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 329,
+     "alleles": 706,
+     "measured": 0.466,
+     "low": 0.4295,
+     "high": 0.5029,
+     "shipped": 0.466,
+     "difference": -0.0,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 1430,
+     "alleles": 5180,
+     "measured": 0.2761,
+     "low": 0.2641,
+     "high": 0.2884
+    }
+   }
+  },
+  "rs1042602": {
+   "gene": "TYR",
+   "effect_allele": "A",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 393,
+     "alleles": 1050,
+     "measured": 0.3743,
+     "low": 0.3455,
+     "high": 0.404,
+     "shipped": 0.374,
+     "difference": -0.0003,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 16,
+     "alleles": 1372,
+     "measured": 0.0117,
+     "low": 0.0072,
+     "high": 0.0189,
+     "shipped": 0.012,
+     "difference": 0.0003,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 1,
+     "alleles": 1024,
+     "measured": 0.001,
+     "low": 0.0002,
+     "high": 0.0055,
+     "shipped": 0.001,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 64,
+     "alleles": 1028,
+     "measured": 0.0623,
+     "low": 0.0491,
+     "high": 0.0787,
+     "shipped": 0.062,
+     "difference": -0.0003,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 170,
+     "alleles": 706,
+     "measured": 0.2408,
+     "low": 0.2107,
+     "high": 0.2737,
+     "shipped": 0.241,
+     "difference": 0.0002,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 644,
+     "alleles": 5180,
+     "measured": 0.1243,
+     "low": 0.1156,
+     "high": 0.1336
+    }
+   }
+  },
+  "rs1805007": {
+   "gene": "MC1R",
+   "effect_allele": "T",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 77,
+     "alleles": 1050,
+     "measured": 0.0733,
+     "low": 0.0591,
+     "high": 0.0907,
+     "shipped": 0.073,
+     "difference": -0.0003,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 4,
+     "alleles": 1372,
+     "measured": 0.0029,
+     "low": 0.0011,
+     "high": 0.0075,
+     "shipped": 0.003,
+     "difference": 0.0001,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 1,
+     "alleles": 1024,
+     "measured": 0.001,
+     "low": 0.0002,
+     "high": 0.0055,
+     "shipped": 0.001,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 5,
+     "alleles": 1028,
+     "measured": 0.0049,
+     "low": 0.0021,
+     "high": 0.0113,
+     "shipped": 0.005,
+     "difference": 0.0001,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 11,
+     "alleles": 706,
+     "measured": 0.0156,
+     "low": 0.0087,
+     "high": 0.0277,
+     "shipped": 0.016,
+     "difference": 0.0004,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 98,
+     "alleles": 5180,
+     "measured": 0.0189,
+     "low": 0.0155,
+     "high": 0.023
+    }
+   }
+  },
+  "rs12913832": {
+   "gene": "HERC2",
+   "effect_allele": "G",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": "HERC2_eye",
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 680,
+     "alleles": 1050,
+     "measured": 0.6476,
+     "low": 0.6182,
+     "high": 0.6759,
+     "shipped": 0.648,
+     "difference": 0.0004,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 37,
+     "alleles": 1372,
+     "measured": 0.027,
+     "low": 0.0196,
+     "high": 0.0369,
+     "shipped": 0.027,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 1,
+     "alleles": 1024,
+     "measured": 0.001,
+     "low": 0.0002,
+     "high": 0.0055,
+     "shipped": 0.001,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 73,
+     "alleles": 1028,
+     "measured": 0.071,
+     "low": 0.0569,
+     "high": 0.0884,
+     "shipped": 0.071,
+     "difference": -0.0,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 142,
+     "alleles": 706,
+     "measured": 0.2011,
+     "low": 0.1732,
+     "high": 0.2323,
+     "shipped": 0.201,
+     "difference": -0.0001,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 933,
+     "alleles": 5180,
+     "measured": 0.1801,
+     "low": 0.1699,
+     "high": 0.1908
+    }
+   }
+  },
+  "rs3827760": {
+   "gene": "EDAR",
+   "effect_allele": "G",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": "EDAR",
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 11,
+     "alleles": 1050,
+     "measured": 0.0105,
+     "low": 0.0059,
+     "high": 0.0187,
+     "shipped": 0.011,
+     "difference": 0.0005,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 4,
+     "alleles": 1372,
+     "measured": 0.0029,
+     "low": 0.0011,
+     "high": 0.0075,
+     "shipped": 0.003,
+     "difference": 0.0001,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 893,
+     "alleles": 1024,
+     "measured": 0.8721,
+     "low": 0.8502,
+     "high": 0.8911,
+     "shipped": 0.872,
+     "difference": -0.0001,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 15,
+     "alleles": 1028,
+     "measured": 0.0146,
+     "low": 0.0089,
+     "high": 0.0239,
+     "shipped": 0.015,
+     "difference": 0.0004,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 276,
+     "alleles": 706,
+     "measured": 0.3909,
+     "low": 0.3556,
+     "high": 0.4274,
+     "shipped": 0.391,
+     "difference": 0.0001,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 1199,
+     "alleles": 5180,
+     "measured": 0.2315,
+     "low": 0.2202,
+     "high": 0.2431
+    }
+   }
+  },
+  "rs17822931": {
+   "gene": "ABCC11",
+   "effect_allele": "T",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 142,
+     "alleles": 1050,
+     "measured": 0.1352,
+     "low": 0.1159,
+     "high": 0.1573,
+     "shipped": 0.135,
+     "difference": -0.0002,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 16,
+     "alleles": 1372,
+     "measured": 0.0117,
+     "low": 0.0072,
+     "high": 0.0189,
+     "shipped": 0.012,
+     "difference": 0.0003,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 800,
+     "alleles": 1024,
+     "measured": 0.7812,
+     "low": 0.7549,
+     "high": 0.8055,
+     "shipped": 0.781,
+     "difference": -0.0002,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 494,
+     "alleles": 1028,
+     "measured": 0.4805,
+     "low": 0.4501,
+     "high": 0.5111,
+     "shipped": 0.48,
+     "difference": -0.0005,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 98,
+     "alleles": 706,
+     "measured": 0.1388,
+     "low": 0.1153,
+     "high": 0.1663,
+     "shipped": 0.139,
+     "difference": 0.0002,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 1550,
+     "alleles": 5180,
+     "measured": 0.2992,
+     "low": 0.2869,
+     "high": 0.3118
+    }
+   }
+  },
+  "rs671": {
+   "gene": "ALDH2",
+   "effect_allele": "A",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": true,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 0,
+     "alleles": 1050,
+     "measured": 0.0,
+     "low": 0.0,
+     "high": 0.0036,
+     "shipped": 0.001,
+     "difference": 0.001,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 1,
+     "alleles": 1372,
+     "measured": 0.0007,
+     "low": 0.0001,
+     "high": 0.0041,
+     "shipped": 0.001,
+     "difference": 0.0003,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 178,
+     "alleles": 1024,
+     "measured": 0.1738,
+     "low": 0.1518,
+     "high": 0.1982,
+     "shipped": 0.174,
+     "difference": 0.0002,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 0,
+     "alleles": 1028,
+     "measured": 0.0,
+     "low": 0.0,
+     "high": 0.0037,
+     "shipped": 0.001,
+     "difference": 0.001,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 2,
+     "alleles": 706,
+     "measured": 0.0028,
+     "low": 0.0008,
+     "high": 0.0103,
+     "shipped": 0.003,
+     "difference": 0.0002,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 181,
+     "alleles": 5180,
+     "measured": 0.0349,
+     "low": 0.0303,
+     "high": 0.0403
+    }
+   }
+  },
+  "rs1229984": {
+   "gene": "ADH1B",
+   "effect_allele": "A",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": true,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 29,
+     "alleles": 1050,
+     "measured": 0.0276,
+     "low": 0.0193,
+     "high": 0.0394,
+     "shipped": 0.028,
+     "difference": 0.0004,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 2,
+     "alleles": 1372,
+     "measured": 0.0015,
+     "low": 0.0004,
+     "high": 0.0053,
+     "shipped": 0.002,
+     "difference": 0.0005,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 712,
+     "alleles": 1024,
+     "measured": 0.6953,
+     "low": 0.6664,
+     "high": 0.7227,
+     "shipped": 0.695,
+     "difference": -0.0003,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 21,
+     "alleles": 1028,
+     "measured": 0.0204,
+     "low": 0.0134,
+     "high": 0.031,
+     "shipped": 0.02,
+     "difference": -0.0004,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 41,
+     "alleles": 706,
+     "measured": 0.0581,
+     "low": 0.0431,
+     "high": 0.0778,
+     "shipped": 0.058,
+     "difference": -0.0001,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 805,
+     "alleles": 5180,
+     "measured": 0.1554,
+     "low": 0.1458,
+     "high": 0.1655
+    }
+   }
+  },
+  "rs2814778": {
+   "gene": "DARC/ACKR1",
+   "effect_allele": "C",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": false,
+   "ld_block": null,
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 6,
+     "alleles": 1050,
+     "measured": 0.0057,
+     "low": 0.0026,
+     "high": 0.0124,
+     "shipped": 0.006,
+     "difference": 0.0003,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 1324,
+     "alleles": 1372,
+     "measured": 0.965,
+     "low": 0.9539,
+     "high": 0.9735,
+     "shipped": 0.965,
+     "difference": -0.0,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 0,
+     "alleles": 1024,
+     "measured": 0.0,
+     "low": 0.0,
+     "high": 0.0037,
+     "shipped": 0.001,
+     "difference": 0.001,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 0,
+     "alleles": 1028,
+     "measured": 0.0,
+     "low": 0.0,
+     "high": 0.0037,
+     "shipped": 0.001,
+     "difference": 0.001,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 54,
+     "alleles": 706,
+     "measured": 0.0765,
+     "low": 0.0591,
+     "high": 0.0985,
+     "shipped": 0.076,
+     "difference": -0.0005,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 1384,
+     "alleles": 5180,
+     "measured": 0.2672,
+     "low": 0.2553,
+     "high": 0.2794
+    }
+   }
+  },
+  "rs4988235": {
+   "gene": "LCT",
+   "effect_allele": "A",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": true,
+   "ld_block": "LCT_MCM6",
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 545,
+     "alleles": 1050,
+     "measured": 0.519,
+     "low": 0.4888,
+     "high": 0.5491,
+     "shipped": 0.519,
+     "difference": -0.0,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 36,
+     "alleles": 1372,
+     "measured": 0.0262,
+     "low": 0.019,
+     "high": 0.0361,
+     "shipped": 0.026,
+     "difference": -0.0002,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 0,
+     "alleles": 1024,
+     "measured": 0.0,
+     "low": 0.0,
+     "high": 0.0037,
+     "shipped": 0.001,
+     "difference": 0.001,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 115,
+     "alleles": 1028,
+     "measured": 0.1119,
+     "low": 0.094,
+     "high": 0.1326,
+     "shipped": 0.112,
+     "difference": 0.0001,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 155,
+     "alleles": 706,
+     "measured": 0.2195,
+     "low": 0.1906,
+     "high": 0.2516,
+     "shipped": 0.22,
+     "difference": 0.0005,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 851,
+     "alleles": 5180,
+     "measured": 0.1643,
+     "low": 0.1544,
+     "high": 0.1746
+    }
+   }
+  },
+  "rs182549": {
+   "gene": "MCM6",
+   "effect_allele": "T",
+   "excluded": 0,
+   "palindromic": false,
+   "selection": true,
+   "ld_block": "LCT_MCM6",
+   "by_superpopulation": {
+    "EUR": {
+     "effect_alleles": 547,
+     "alleles": 1050,
+     "measured": 0.521,
+     "low": 0.4907,
+     "high": 0.551,
+     "shipped": 0.521,
+     "difference": 0.0,
+     "outside_interval": false
+    },
+    "AFR": {
+     "effect_alleles": 36,
+     "alleles": 1372,
+     "measured": 0.0262,
+     "low": 0.019,
+     "high": 0.0361,
+     "shipped": 0.026,
+     "difference": -0.0002,
+     "outside_interval": false
+    },
+    "EAS": {
+     "effect_alleles": 0,
+     "alleles": 1024,
+     "measured": 0.0,
+     "low": 0.0,
+     "high": 0.0037,
+     "shipped": 0.001,
+     "difference": 0.001,
+     "outside_interval": false
+    },
+    "SAS": {
+     "effect_alleles": 125,
+     "alleles": 1028,
+     "measured": 0.1216,
+     "low": 0.103,
+     "high": 0.143,
+     "shipped": 0.122,
+     "difference": 0.0004,
+     "outside_interval": false
+    },
+    "AMR": {
+     "effect_alleles": 157,
+     "alleles": 706,
+     "measured": 0.2224,
+     "low": 0.1933,
+     "high": 0.2545,
+     "shipped": 0.222,
+     "difference": -0.0004,
+     "outside_interval": false
+    },
+    "ALL": {
+     "effect_alleles": 865,
+     "alleles": 5180,
+     "measured": 0.167,
+     "low": 0.1571,
+     "high": 0.1774
+    }
+   }
+  }
+ },
+ "frequencies_outside_interval": [],
+ "with_shipped_frequencies": {
+  "founders_run": 2590,
+  "founders_scored": 2590,
+  "any_call_made": 0,
+  "overall": {
+   "k": 2313,
+   "n": 2590,
+   "rate": 0.8931,
+   "low": 0.8806,
+   "high": 0.9044
+  },
+  "overall_without_AMR": {
+   "k": 2079,
+   "n": 2237,
+   "rate": 0.9294,
+   "low": 0.918,
+   "high": 0.9393
+  },
+  "by_true_superpopulation": {
+   "EUR": {
+    "k": 471,
+    "n": 525,
+    "rate": 0.8971,
+    "low": 0.8682,
+    "high": 0.9203
+   },
+   "AFR": {
+    "k": 666,
+    "n": 686,
+    "rate": 0.9708,
+    "low": 0.9554,
+    "high": 0.981
+   },
+   "EAS": {
+    "k": 504,
+    "n": 512,
+    "rate": 0.9844,
+    "low": 0.9695,
+    "high": 0.9921
+   },
+   "SAS": {
+    "k": 438,
+    "n": 514,
+    "rate": 0.8521,
+    "low": 0.8188,
+    "high": 0.8802
+   },
+   "AMR": {
+    "k": 234,
+    "n": 353,
+    "rate": 0.6629,
+    "low": 0.6121,
+    "high": 0.7102
+   }
+  },
+  "confusion": {
+   "EUR": {
+    "EUR": 471,
+    "AMR": 30,
+    "SAS": 24
+   },
+   "AFR": {
+    "AFR": 666,
+    "AMR": 18,
+    "SAS": 2
+   },
+   "EAS": {
+    "EAS": 504,
+    "AMR": 7,
+    "SAS": 1
+   },
+   "SAS": {
+    "EUR": 31,
+    "SAS": 438,
+    "AMR": 42,
+    "EAS": 3
+   },
+   "AMR": {
+    "SAS": 39,
+    "AMR": 234,
+    "EUR": 55,
+    "AFR": 8,
+    "EAS": 17
+   }
+  },
+  "by_ambiguous_flag": {
+   "ambiguous": {
+    "k": 378,
+    "n": 584,
+    "rate": 0.6473,
+    "low": 0.6077,
+    "high": 0.6849
+   },
+   "not ambiguous": {
+    "k": 1935,
+    "n": 2006,
+    "rate": 0.9646,
+    "low": 0.9556,
+    "high": 0.9718
+   }
+  },
+  "by_evidence_margin_nats": {
+   "0 to 1": {
+    "k": 131,
+    "n": 252,
+    "rate": 0.5198,
+    "low": 0.4583,
+    "high": 0.5808
+   },
+   "1 to 2.3": {
+    "k": 246,
+    "n": 331,
+    "rate": 0.7432,
+    "low": 0.6935,
+    "high": 0.7873
+   },
+   "2.3 to 5": {
+    "k": 611,
+    "n": 674,
+    "rate": 0.9065,
+    "low": 0.8822,
+    "high": 0.9263
+   },
+   "5 to 10": {
+    "k": 1048,
+    "n": 1056,
+    "rate": 0.9924,
+    "low": 0.9851,
+    "high": 0.9962
+   },
+   "10 or more": {
+    "k": 277,
+    "n": 277,
+    "rate": 1.0,
+    "low": 0.9863,
+    "high": 1.0
+   }
+  }
+ },
+ "with_measured_frequencies": {
+  "founders_run": 2590,
+  "founders_scored": 2590,
+  "any_call_made": 0,
+  "overall": {
+   "k": 2311,
+   "n": 2590,
+   "rate": 0.8923,
+   "low": 0.8798,
+   "high": 0.9036
+  },
+  "overall_without_AMR": {
+   "k": 2079,
+   "n": 2237,
+   "rate": 0.9294,
+   "low": 0.918,
+   "high": 0.9393
+  },
+  "by_true_superpopulation": {
+   "EUR": {
+    "k": 471,
+    "n": 525,
+    "rate": 0.8971,
+    "low": 0.8682,
+    "high": 0.9203
+   },
+   "AFR": {
+    "k": 665,
+    "n": 686,
+    "rate": 0.9694,
+    "low": 0.9537,
+    "high": 0.9799
+   },
+   "EAS": {
+    "k": 504,
+    "n": 512,
+    "rate": 0.9844,
+    "low": 0.9695,
+    "high": 0.9921
+   },
+   "SAS": {
+    "k": 439,
+    "n": 514,
+    "rate": 0.8541,
+    "low": 0.8209,
+    "high": 0.882
+   },
+   "AMR": {
+    "k": 232,
+    "n": 353,
+    "rate": 0.6572,
+    "low": 0.6063,
+    "high": 0.7048
+   }
+  },
+  "confusion": {
+   "EUR": {
+    "EUR": 471,
+    "AMR": 30,
+    "SAS": 24
+   },
+   "AFR": {
+    "AFR": 665,
+    "AMR": 19,
+    "SAS": 2
+   },
+   "EAS": {
+    "EAS": 504,
+    "AMR": 7,
+    "SAS": 1
+   },
+   "SAS": {
+    "EUR": 31,
+    "SAS": 439,
+    "AMR": 41,
+    "EAS": 3
+   },
+   "AMR": {
+    "SAS": 41,
+    "AMR": 232,
+    "EUR": 55,
+    "AFR": 8,
+    "EAS": 17
+   }
+  },
+  "by_ambiguous_flag": {
+   "ambiguous": {
+    "k": 373,
+    "n": 580,
+    "rate": 0.6431,
+    "low": 0.6033,
+    "high": 0.681
+   },
+   "not ambiguous": {
+    "k": 1938,
+    "n": 2010,
+    "rate": 0.9642,
+    "low": 0.9551,
+    "high": 0.9715
+   }
+  },
+  "by_evidence_margin_nats": {
+   "0 to 1": {
+    "k": 128,
+    "n": 250,
+    "rate": 0.512,
+    "low": 0.4503,
+    "high": 0.5733
+   },
+   "1 to 2.3": {
+    "k": 245,
+    "n": 330,
+    "rate": 0.7424,
+    "low": 0.6926,
+    "high": 0.7866
+   },
+   "2.3 to 5": {
+    "k": 613,
+    "n": 677,
+    "rate": 0.9055,
+    "low": 0.8811,
+    "high": 0.9253
+   },
+   "5 to 10": {
+    "k": 1048,
+    "n": 1056,
+    "rate": 0.9924,
+    "low": 0.9851,
+    "high": 0.9962
+   },
+   "10 or more": {
+    "k": 277,
+    "n": 277,
+    "rate": 1.0,
+    "low": 0.9863,
+    "high": 1.0
+   }
+  }
+ },
+ "held_out": {
+  "founders_run": 2590,
+  "founders_scored": 2590,
+  "any_call_made": 0,
+  "overall": {
+   "k": 2300,
+   "n": 2590,
+   "rate": 0.888,
+   "low": 0.8753,
+   "high": 0.8996
+  },
+  "overall_without_AMR": {
+   "k": 2077,
+   "n": 2237,
+   "rate": 0.9285,
+   "low": 0.917,
+   "high": 0.9384
+  },
+  "by_true_superpopulation": {
+   "EUR": {
+    "k": 468,
+    "n": 525,
+    "rate": 0.8914,
+    "low": 0.8619,
+    "high": 0.9153
+   },
+   "AFR": {
+    "k": 665,
+    "n": 686,
+    "rate": 0.9694,
+    "low": 0.9537,
+    "high": 0.9799
+   },
+   "EAS": {
+    "k": 507,
+    "n": 512,
+    "rate": 0.9902,
+    "low": 0.9773,
+    "high": 0.9958
+   },
+   "SAS": {
+    "k": 437,
+    "n": 514,
+    "rate": 0.8502,
+    "low": 0.8167,
+    "high": 0.8784
+   },
+   "AMR": {
+    "k": 223,
+    "n": 353,
+    "rate": 0.6317,
+    "low": 0.5802,
+    "high": 0.6804
+   }
+  },
+  "confusion": {
+   "EUR": {
+    "EUR": 468,
+    "AMR": 30,
+    "SAS": 27
+   },
+   "AFR": {
+    "AMR": 18,
+    "AFR": 665,
+    "SAS": 3
+   },
+   "EAS": {
+    "EAS": 507,
+    "AMR": 4,
+    "SAS": 1
+   },
+   "SAS": {
+    "EUR": 31,
+    "SAS": 437,
+    "AMR": 43,
+    "EAS": 3
+   },
+   "AMR": {
+    "SAS": 41,
+    "AMR": 223,
+    "EUR": 56,
+    "AFR": 8,
+    "EAS": 25
+   }
+  },
+  "by_ambiguous_flag": {
+   "ambiguous": {
+    "k": 374,
+    "n": 593,
+    "rate": 0.6307,
+    "low": 0.5911,
+    "high": 0.6686
+   },
+   "not ambiguous": {
+    "k": 1926,
+    "n": 1997,
+    "rate": 0.9644,
+    "low": 0.9554,
+    "high": 0.9717
+   }
+  },
+  "by_evidence_margin_nats": {
+   "0 to 1": {
+    "k": 128,
+    "n": 255,
+    "rate": 0.502,
+    "low": 0.441,
+    "high": 0.5628
+   },
+   "1 to 2.3": {
+    "k": 239,
+    "n": 329,
+    "rate": 0.7264,
+    "low": 0.6759,
+    "high": 0.7718
+   },
+   "2.3 to 5": {
+    "k": 597,
+    "n": 662,
+    "rate": 0.9018,
+    "low": 0.8768,
+    "high": 0.9222
+   },
+   "5 to 10": {
+    "k": 1076,
+    "n": 1084,
+    "rate": 0.9926,
+    "low": 0.9855,
+    "high": 0.9963
+   },
+   "10 or more": {
+    "k": 260,
+    "n": 260,
+    "rate": 1.0,
+    "low": 0.9854,
+    "high": 1.0
+   }
+  }
+ }
+}

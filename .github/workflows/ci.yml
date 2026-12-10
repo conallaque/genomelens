@@ -1,0 +1,221 @@
+# SPDX-FileCopyrightText: 2026 Conall R. Aque
+# SPDX-License-Identifier: LicenseRef-GenomeLens-NCREL-1.0
+# Research use only; not medical advice; provided as is, use at your own risk (LICENSE §§18–19).
+name: CI
+
+# Gates on what actually passes on a clean tree: the test suite, ruff's
+# findings held at or below the record in validation/lint_ratchet.json, and
+# mypy on its configured strict set. It deliberately does NOT run
+# `ruff format --check` — the formatter would reflow 132 files, collapsing the
+# hand-aligned parameter tables and comment blocks that carry most of this
+# codebase's explanation. Lint catches defects; the formatter has an opinion
+# about layout, and here the layout is load-bearing.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    name: tests (py${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Run the test suite
+        run: pytest -q
+
+      # The suite imports modules directly, so a green suite is not proof the
+      # CLI starts. An unused-import autofix once deleted a re-export from
+      # analyze.py and every test still passed while the pipeline would not run.
+      - name: Check the CLI entry point loads
+        run: python -c "import pipeline, analyze; from report import renderers; import ancestry, core, econ, pgx, risk, tools, wellness"
+
+      # End-to-end on the repository's own synthetic genome. No personal data:
+      # data/test_genome.txt is committed, and the report is written to a temporary
+      # directory that is never uploaded. --no-ai: the runner has no local Ollama
+      # model, and without the flag the pipeline stops at its local-model check.
+      - name: Generate a report end-to-end
+        run: |
+          python analyze.py data/test_genome.txt --no-ai --output "${RUNNER_TEMP}/report.html"
+          test -s "${RUNNER_TEMP}/report.html"
+          test -s "${RUNNER_TEMP}/economic_analysis.html"
+          test -s "${RUNNER_TEMP}/emergency_card.html"
+
+  lint:
+    name: lint and types
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+
+      # The count for each rule may only go down, and a rule the record does
+      # not list is held at zero. Most recorded findings are layout and style;
+      # a fix lowers the record (python -m tools.dev.lint_ratchet --write).
+      - name: ruff (no rule's count may rise)
+        run: python -m tools.dev.lint_ratchet --check
+
+      - name: mypy (strict set)
+        run: mypy core/snp_registry.py cli.py
+
+  dna-guard:
+    name: no genotype data in the tree
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # A standing condition of this repository is that no real genome ever
+      # enters it. The .gitignore blanket-ignores *.csv with one path-anchored
+      # exception for the vendored life table; this asserts both halves of that
+      # rule are still in place and that nothing genotype-shaped slipped in
+      # besides the committed synthetic test file.
+      - name: Check the gitignore DNA rules are intact
+        run: |
+          grep -qx '\*\.csv' .gitignore
+          grep -qx '!data/LifeTable_USA_Mx_2015.csv' .gitignore
+          grep -qx '!data/econ/mortality/ssa_period_life_table_2023_TR2026.csv' .gitignore
+          grep -qx '!data/test_genome.txt' .gitignore
+
+      # .gitignore is the list of data files the repository may hold: it ignores
+      # every .csv, .txt and .vcf, then names each allowed file by exact path.
+      # These assert the tree matches it: a data file must be named that way or
+      # sit in the synthetic fixture folder (a wildcard exception names nothing),
+      # and no file may be tracked past an ignore rule with `git add -f`.
+      - name: Check every tracked data file is named in .gitignore
+        run: |
+          named=$(sed -n 's#^!/\{0,1\}\([^*?[]*[^/]\)$#\1#p' .gitignore)
+          unexpected=$(git -c core.quotePath=false ls-files \
+            | grep -iE '\.(csv|txt|vcf|vcf\.gz|23andme)$' \
+            | grep -v '^tests/fixtures/synthetic/' \
+            | grep -vxF -f <(printf '%s\n' "$named") \
+            || true)
+          if [ -n "$unexpected" ]; then
+            echo "Data files tracked but not named in .gitignore:"; echo "$unexpected"; exit 1
+          fi
+
+      - name: Check no file is tracked past an ignore rule
+        run: |
+          forced=$(git -c core.quotePath=false -c core.excludesFile=/dev/null ls-files -ci --exclude-standard)
+          if [ -n "$forced" ]; then
+            echo "Tracked files that .gitignore ignores:"; echo "$forced"; exit 1
+          fi
+
+      # The commit-time privacy guard's structural rules (personal run folders,
+      # provider exports, genomic files outside the fixture folder, generated
+      # report pages), over every tracked file rather than one commit's.
+      - name: Run the privacy guard over every tracked file
+        run: python3 tools/dev/privacy_guard.py --all
+
+  # ── Added by milestone C16 (2026-11-23). GitHub Actions is not available to this project for now, so the gate that is run is
+  #    `python -m tools.dev.gate` (tools/dev/gate.py), which makes the same checks on this machine and keeps a report (and `python -m tools.dev.ci_local JOB` runs one job's shell steps). These
+  #    jobs are kept for the day the account allows them; nothing in them needs a secret or an Apple account.
+  supply-chain:
+    name: lock, licenses, SBOM and vulnerability record agree
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # A wheel whose hash is not in requirements.lock is refused, and nothing is built from source.
+      - name: Install from the hash lock
+        run: |
+          python -m pip install --require-hashes --only-binary :all: -r requirements.lock
+
+      - name: Check the records agree with the lock
+        run: python -m tools.dev.supply_chain check
+
+  docs:
+    name: documentation site (MkDocs strict mode)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the documentation tools from the hash lock
+        run: |
+          python -m pip install --require-hashes --only-binary :all: -r requirements-docs.lock
+
+      # The two npm packages the site ships inside itself, refused unless their SHA-512 is the pinned one.
+      - name: Fetch the pinned KaTeX and iframe-worker
+        run: python -m tools.docs.fetch_vendor
+
+      - name: Build the site
+        run: python -m tools.docs.build_site
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: documentation-site
+          path: build/docs-site/site
+
+  macos-bundle:
+    name: unsigned macOS app (Apple silicon)
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Download the locked wheels (each checked against its hash)
+        run: |
+          python -m pip download --require-hashes --only-binary :all: -r requirements.lock -d wheelhouse
+
+      - name: Build the product wheel
+        run: python -m pip wheel --no-deps --no-build-isolation -w dist .
+
+      # Ad-hoc signed: no Apple Developer account, certificate or secret is used. packaging/macos/build_app.py downloads the
+      # pinned Python and refuses it unless its SHA-256 is the pinned one.
+      - name: Build the app
+        run: python packaging/macos/build_app.py --wheel "$(ls dist/*.whl)" --wheelhouse wheelhouse --out build/app
+
+      - name: Prove it runs the synthetic genome to stage 29 of 29
+        run: python packaging/macos/prove_app.py --app build/app/GenomeLens.app --work build/proof
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GenomeLens-macos-arm64
+          path: |
+            build/app/*.zip
+            build/app/*.sha256
+            build/app/README-FIRST.txt
+            build/proof/proof.json

@@ -1,0 +1,24 @@
+{
+  "benchmark_id": "giab-hg002-carrier",
+  "title": "GIAB HG002 read slice over the carrier-panel loci",
+  "expected_filename": "HG002.carrier.bam",
+  "companion_files": [
+    "HG002.carrier.bam.bai"
+  ],
+  "classification": "optional_external_benchmark",
+  "public_status": "public_reference_material",
+  "reference_build": "GRCh38",
+  "caller": "NIST novoalign 300x alignment; sliced locally",
+  "sample_label": "HG002",
+  "expected_size_bytes": 4147721,
+  "expected_sha256": "3c0e1a164d61b054c1711c6dcdc4bfb14fff859e2ca8a82abbe4d00702c58113",
+  "checksum_provenance": "Measured locally from the file present on this machine, 2026-09-11. Not a publisher-published checksum.",
+  "source_note": "Derived locally from the GIAB HG002 300x BAM by the slice scripts kept alongside the payload. No automatic download is configured.",
+  "auto_download": false,
+  "substitutable": false,
+  "needed_by": [
+    "tests/unit/test_reads_layer.py::test_reads_separate_a_real_negative_from_an_unsequenced_position \u2014 the one test that distinguishes a real reference call from a never-sequenced position, which is what makes 39 of 47 carrier-panel positions reportable rather than silently 'untested'"
+  ],
+  "coverage_status": "SKIPPED_NO_FIXTURE",
+  "coverage_status_note": "The test under `needed_by` does not run on a fresh checkout: this read slice was cut locally from the GIAB HG002 300x alignment on 2026-09-11 and is not shipped (a 4.1 MB derived BAM with a locally measured checksum). It is coverage only on a machine where the slice has been rebuilt with the slice scripts and matches expected_sha256; core.benchmarks.coverage_report() reports ACTIVE there."
+}

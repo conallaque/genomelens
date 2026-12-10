@@ -1,0 +1,51 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_greb1l",
+ "record": {"gene": "GREB1L", "disease": "renal hypodysplasia/aplasia 3"},
+ "name": "Renal hypodysplasia/aplasia 3, GREB1L (kidney and uterus malformation)",
+ "short": "GREB1L kidney and uterus malformation",
+ "description": {
+  "text": "Renal hypodysplasia/aplasia 3 is a condition in which the kidneys form poorly or are missing, and one changed copy of GREB1L can be enough. Fetuses with both kidneys missing were reported, and female fetuses with both kidneys missing also lacked a uterus. The same gene has been linked to a missing uterus in people with Mayer-Rokitansky-Kuster-Hauser syndrome, without a stated kidney finding.",
+  "claims": ["G4-GREB1L-02", "G4-GREB1L-03", "G4-GREB1L-05", "G4-GREB1L-08"]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "trait_gated",
+  "consequence_in": ["frameshift_variant", "stop_gained", "splice_donor_variant", "splice_acceptor_variant"],
+  "trait_any": ["renal hypodysplasia/aplasia 3", "renal agenesis", "mayer.?rokitansky"],
+  "trait_unspecified": false,
+  "why": {
+   "text": "The reports include four loss-of-function variants and a nonsense variant passed through a family. Twelve other variants were missense changes described as damaging, without a stated classification, so they are not counted. The same gene is also linked to a missing uterus, so a variant filed under that condition counts, and one filed under another condition, or with none named, does not.",
+   "claims": ["G4-GREB1L-03", "G4-GREB1L-06", "G4-GREB1L-08"]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "One pathogenic GREB1L variant",
+   "state": "risk",
+   "headline": "A pathogenic GREB1L variant was found, consistent with kidney and uterus malformation (moderate evidence).",
+   "text": "One pathogenic GREB1L variant is consistent with this condition, which can arise from one changed copy of the gene. Not every carrier is affected: one nonsense variant passed from a grandfather through an unaffected mother to two fetuses with both kidneys missing. The sources give no figure for how often a carrier is affected. Reported effects range from both kidneys missing to a missing uterus without a stated kidney problem. A clinician needs to confirm this result.",
+   "claims": ["G4-GREB1L-03", "G4-GREB1L-05", "G4-GREB1L-06", "G4-GREB1L-14"]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see the loss or gain of whole exons or of the whole gene, and a copy-number change that removes the gene's function was among the likely damaging variants found in 16 of 590 people with Mayer-Rokitansky-Kuster-Hauser syndrome. The sources reviewed give no figure for how many cases such changes explain.",
+   "claims": ["G4-GREB1L-08", "G4-GREB1L-03"]
+  },
+  {
+   "text": "Two of the studies recruited people because they already had kidney or uterine malformations, so they cannot show how often a carrier is affected.",
+   "claims": ["G4-GREB1L-14", "G4-GREB1L-05"]
+  },
+  {
+   "text": "In 100 fetuses from 98 families with severe kidney defects, a diagnostic laboratory classed GREB1L variants in three unrelated fetuses with both kidneys missing as uncertain and did not count them as the cause. This screen does not read a variant that ClinVar does not call pathogenic, so a result without one does not rule the condition out.",
+   "claims": ["G4-GREB1L-07"]
+  },
+  {
+   "text": "The Clinical Genome Resource, which rates gene-disease links, has not reviewed this link. The evidence comes from reports by several research groups and is rated moderate.",
+   "claims": ["G4-GREB1L-01", "G4-GREB1L-03", "G4-GREB1L-04", "G4-GREB1L-05", "G4-GREB1L-06"]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER. trait_gated on ClinVar condition names (renal hypodysplasia/aplasia 3, renal agenesis, Mayer-Rokitansky) AND consequence_in frameshift, stop_gained, splice donor, splice acceptor. Preview counts 5 of 5 two-star pathogenic records and leaves none out (c.721C>T, c.2173C>T, c.4576C>T stop-gain; c.2324_2327del, c.2614_2615del frameshift), so the left-out list is empty. Two restrictions, each for a class the rows leave unsettled, so the narrower filter is used. KINDS: rows show four loss-of-function variants (G4-GREB1L-03) and a nonsense variant that passed through an unaffected mother (-06); the 12 damaging missense of -03 have no stated classification and a laboratory classed GREB1L variants in three fetuses as uncertain (-07); no two-star missense exists today, so this changes nothing now. NAMES: of 89 pathogenic or likely pathogenic GREB1L records below two stars, 14 are filed under Hearing loss, autosomal dominant 80 with no kidney or uterus name (10 of them truncating) and 23 under GREB1L-related disorder(s) or not provided; the dossier does not cover hearing loss, so no sentence can cite it. If a snapshot refresh lifts such records to two stars, the name gate keeps them from being headlined as kidney and uterus malformation; they stay in the table. CHECK (clinician): c.4576C>T p.Arg1526Ter (two stars) is filed under Hearing loss, autosomal dominant 80, Mayer Rokitansky Kuster Hauser syndrome type 1 and not provided, with no kidney name; it counts only through the Mayer-Rokitansky name, because the rows put the uterine phenotype inside this spectrum (-03, -05, -08; the -08 caveat says it is not a kidney claim). Delete that regex from trait_any if the reviewer wants kidney names only: the variant is then left out and listed. lof_only with the same consequence_in counts the same 5 today and has no name gate; it was my first choice, replaced because ten hearing-loss-only truncating records could otherwise be headlined after a refresh. COUNTS. 5 of 94 pathogenic or likely pathogenic GREB1L records have two or more stars (66 have one, 23 none). The nonsense variant that documents incomplete penetrance (c.2621G>A p.Trp874Ter, -06 and -11) has one star (single submitter), so it is listed with limited review and cannot fire the reading. STATE. risk, not affected: incomplete penetrance is documented but unquantified (-06 caveat: not a number from one family; -14 caveat: carrier-level frequency unknown). The text says not every carrier is affected and that the sources give no figure; no probability is written. WORDING. No row says bilateral renal agenesis is fatal, so fatal, lethal and usually are not used for this gene. The uterine sentences are limited to -03 (female fetuses lacked a uterus), -05 and -08; the syndrome is spelled out and glossed only as a missing uterus (the rows do not define it). The headline carries the label moderate evidence (PREREGISTRATION 3); the summary table shows the grade too. CNV. cnv_dominant is unknown and variant_mechanism cnv is reported (a CNV null allele inside the MRKH cohort, -08). No row among this record's claims is a NOT_FOUND search for the CNV share: that NOT_FOUND is stated only in mechanism_notes, which has no claim id. The blind spot therefore says the sources give no figure and cites -08 and -03; it does not say has not been studied, because not found is not the same as not studied. The builder prints the clean sentence No pathogenic GREB1L variant detected for this record (deletions_not_assessed needs an established mechanism; cnv is only reported), so this blind spot is the only caution a reader sees. The owner may want this record to read deletions not assessed, because the dossier documents a copy-number null allele (-08); that is a table or code decision and is not made here. RUNTIME. The name gate reads, at run time, the screening table's condition text when the table holds the record (detect._verdict), else the snapshot's. Checked: for every two-star record this reading counts, the table record exists and carries the same names, so each fires at run time exactly as the preview shows. OTHER. The gnomAD constraint row (-13: 17 loss-of-function variants seen against 200.7 expected) supports haploinsufficiency but is not cited, to keep the filter sentence short. frequency null: only ascertained cohort figures exist (16 variants in 183 cases, 2 de novo in 101 fetuses, 4 of 9 families), none a population figure. -10 (Sanna-Cherchi 2017) is title only and not used. The expert-panel sentence rests on the NOT_FOUND ClinGen row (-01); PanelApp green (-02) is cited only for the dominant pattern."
+}

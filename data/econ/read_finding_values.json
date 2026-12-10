@@ -1,0 +1,737 @@
+{
+  "_meta": {
+    "unit": "Inputs for what GenomeLens calculates on each finding of the read-level scans (econ/pathways/read_scan_value.py), decision D-041",
+    "written": "2026-11-08",
+    "owner": "\"i want the calculated results to show up\" (2026-11-08), in reply to decision D-040's \"no benefit is priced, because none has a reviewed anchor\"; the standing rule of 2026-10-21 and 2026-10-31: show the calculated value beside the caveat, never in the evidence-supported total",
+    "rules": "Every input carries its source and, for money, its price year (restated once by econ.parameters.currency.usd, decision D-038). A decision with a missing input raises; nothing falls back to a generic default. The research notes behind each figure are in docs/evidence/read-values/.",
+    "quotes": "No quotation is shipped here (GeneReviews permits noncommercial reuse only, decision D-040); every figure is in this program's own words, and the quotes behind them are in docs/evidence/read-values/."
+  },
+  "chip": {
+    "chd_hr": {
+      "value": 2.2,
+      "source": "Jaiswal 2017, N Engl J Med, PMID 28636844 (clones at 10% of blood cells or more; docs/evidence/chip/CHIP-RISK-FIGURES.json)"
+    },
+    "assumptions": [
+      "a clone at 10% of blood cells or more (coronary hazard ratio 2.2, Jaiswal 2017) treated as a coronary risk enhancer that moves the statin decision as a top-fifth polygenic score does (the CAD polygenic score's statin decision and its MI-GENES uptake increment), transferred",
+      "no guideline names clonal hematopoiesis as a risk enhancer, so acting on it is GenomeLens's scenario, not a recommendation"
+    ],
+    "heme_zero": {
+      "source": "Rhee 2026, American Heart Association scientific statement, PMID 41664921 (abstract); Jaiswal 2014, N Engl J Med, PMID 25426837",
+      "why": "no treatment or surveillance is known to change the risk of a blood cancer in a person with clonal hematopoiesis (about 1% a year with a clone at 10% of blood cells or more, Jaiswal 2014), so acting on it averts nothing in the published evidence"
+    }
+  },
+  "decisions": {
+    "mtrnr1_aminoglycoside": {
+      "label": "MT-RNR1 carrier avoids aminoglycoside antibiotics",
+      "context": "an aminoglycoside antibiotic is about to be prescribed",
+      "why": "No cost-effectiveness analysis of MT-RNR1 genotyping exists (a 2024 NIHR review, PMID 39487741, found none), so no published anchor prices it; the CPIC guideline (PMID 34032273) recommends avoiding the drugs",
+      "inputs": {
+        "p_event": {
+          "value": 0.173,
+          "source": "Göpel 2014, BMC Pediatr, PMID 25155176: 3 of 10 exposed carriers failed hearing screening, against 12.7% of exposed non-carriers; the excess, 0.30 - 0.127",
+          "tier": "derived"
+        },
+        "rrr": {
+          "value": 1.0,
+          "source": "CPIC 2022, McDermott, Clin Pharmacol Ther, PMID 34032273 (strong recommendation to avoid); the avoid-the-drug tier credits the full effect",
+          "tier": "published"
+        },
+        "qaly_per_year": {
+          "value": 0.219,
+          "source": "Fryback 2007, Med Care, PMID 18007166 (US HUI3 norm 0.83 at 35-54) minus Arnoldner 2014, Laryngoscope, PMID 24536018 (HUI3 0.611 after cochlear implantation, Canada)",
+          "tier": "derived"
+        },
+        "cost_one_time": {
+          "value": 57198,
+          "price_year": 2011,
+          "source": "Semenov 2013, Ear Hear, PMID 23558665, Table 3: evaluation, device, surgery and expected complication costs of one cochlear implant",
+          "tier": "derived"
+        },
+        "cost_per_year": {
+          "value": 1523,
+          "price_year": 2011,
+          "source": "Semenov 2013, Ear Hear, PMID 23558665, Table 3: battery, warranty, device insurance and audiology a year",
+          "tier": "derived"
+        },
+        "intervention": {
+          "value": 0,
+          "source": "no published estimate of the alternative antibiotic's extra cost; CPIC notes an equally effective agent is usually available",
+          "tier": "assumption"
+        },
+        "p_context_by_age": {
+          "value": [
+            [
+              0,
+              45,
+              0.018
+            ],
+            [
+              45,
+              65,
+              0.027
+            ],
+            [
+              65,
+              200,
+              0.057
+            ]
+          ],
+          "source": "derived: NHIS 2018 Table P-10a hospital stays by age, times Baggs 2016, JAMA Intern Med, PMID 27653796 (3.9% of US discharges with an aminoglycoside, 2012), times Keino 2026, Open Forum Infect Dis, PMID 42553767 (2015-2023 decline, 0.9/1.5)",
+          "tier": "derived"
+        }
+      },
+      "assumptions": [
+        "the chance of hearing loss in an exposed carrier taken from the only unbiased exposed cohort, ten preterm infants screened at discharge (Göpel 2014); no adult data exist, and family series put it as high as 1.0",
+        "the loss assumed bilateral, permanent and treated with one cochlear implant, priced from its US device, surgery, complication and upkeep costs (Semenov 2013, 2011 dollars; processor upgrades left out) and valued at the utility after implantation",
+        "avoiding the drug credited with its full effect (the avoid-the-drug tier); the alternative antibiotic's extra cost has no published estimate and is taken as zero",
+        "the ten-year chance of an aminoglycoside derived from hospital stays and the share of US discharges given one, carried forward by the 2015-2023 decline"
+      ]
+    },
+    "lhon_not_smoking": {
+      "label": "LHON carrier who does not smoke",
+      "context": "you smoke",
+      "why": "No treatment approved in the US prevents vision loss in Leber hereditary optic neuropathy (the FDA declined idebenone), and no published model prices knowing the variant; the one action with a measured effect is not smoking (Kirkman 2009)",
+      "inputs": {
+        "p_event_by_sex": {
+          "value": {
+            "Male": 0.175,
+            "Female": 0.054
+          },
+          "source": "Lopez Sanchez 2021, Am J Hum Genet, PMID 34670133 (registry penetrance, Australia; an upper bound for a carrier found by sequencing)",
+          "tier": "published"
+        },
+        "rrr": {
+          "value": 0.29,
+          "source": "derived: 1 - 0.66/0.93, Kirkman 2009, Brain, PMID 19525327 (lifetime penetrance of visual failure 66% in non-smoking and 93% in smoking male carriers)",
+          "tier": "derived"
+        },
+        "qaly_per_year": {
+          "value": 0.435,
+          "source": "Lawrence 2025, Orphanet J Rare Dis, PMID 40336090 (time trade-off for LHON vision loss at LogMAR 1.0-1.3, UK and Ireland public)",
+          "tier": "published"
+        },
+        "cost": {
+          "value": 0,
+          "price_year": 2017,
+          "source": "no US health-care cost of LHON vision loss found; the $16,838 a year US vision-loss burden (Rein 2022, Ophthalmology, PMID 34560128) is mostly lost work, so it is left out",
+          "tier": "assumption"
+        },
+        "intervention": {
+          "value": 0,
+          "source": "quitting is advised for everyone; its cost is not charged to this finding",
+          "tier": "assumption"
+        },
+        "onset_share_after_age": {
+          "value": {
+            "age": 50,
+            "share_after": 0.05
+          },
+          "source": "GeneReviews, Leber Hereditary Optic Neuropathy (NBK1174, revised 2021), read directly; the same chapter also says 90%, which would double the share",
+          "tier": "published"
+        }
+      },
+      "assumptions": [
+        "registry penetrance used for a carrier found by sequencing, which overstates it (registry carriers come from affected families)",
+        "the effect of not smoking taken from lifetime penetrance in male non-smokers against smokers and applied to quitting; the effect of quitting itself is unmeasured",
+        "vision loss assumed lifelong from now, valued by the UK and Irish public's time trade-off; its US health-care cost is not found and left out"
+      ]
+    },
+    "dm1_cardiac": {
+      "label": "DM1 carrier gets the consensus cardiac surveillance and, with conduction delay, the electrophysiology-guided pacing strategy",
+      "why": "No published model prices finding a DM1 expansion; the consensus care guideline recommends cardiac surveillance and pacing (GeneReviews DM1; 2022 HRS expert consensus, PMID 35500790)",
+      "horizon": 7.4,
+      "inputs": {
+        "p_event": {
+          "value": 0.0585,
+          "source": "derived: Wahbi 2012, JAMA, PMID 22453570: 486 of 914 adults had conduction delay (0.532), and 16 of 145 of them managed without the invasive strategy died suddenly over a median 7.4 years (0.110)",
+          "tier": "derived"
+        },
+        "rrr": {
+          "value": 0.72,
+          "source": "Wahbi 2012, JAMA, PMID 22453570: adjusted hazard ratios for sudden death of 0.24 to 0.28 with the invasive strategy; the smaller effect used",
+          "tier": "published"
+        },
+        "qaly": {
+          "value": 5.4,
+          "source": "derived: DM1 survival from 53 (de Die-Smulders 1998, Brain, PMID 9712016) times DM1 utility 0.678 to 0.710 (Landfeldt 2019, Patient, PMID 30714084), at the mean age at death of 53 (Mathieu 1999, Neurology, PMID 10331695); 5.3 to 5.5 QALYs",
+          "tier": "derived"
+        },
+        "cost": {
+          "value": 0,
+          "price_year": 2023,
+          "source": "a sudden death's own care costs little; taken as zero",
+          "tier": "assumption"
+        },
+        "intervention": {
+          "value": 5678.04,
+          "price_year": 2023,
+          "source": "derived: Puri 2025, Heart Rhythm, PMID 40953741 (Medicare payment for a dual-chamber pacemaker, CPT 33208, hospital outpatient department, $10,673) for the 53.2% with conduction delay; ECG and Holter follow-up not priced",
+          "tier": "derived"
+        }
+      },
+      "assumptions": [
+        "the cohorts are adults already diagnosed at referral centers; a carrier found by sequencing may have a smaller expansion and fewer events",
+        "the effect of the pacing strategy from one propensity-adjusted French registry (Wahbi 2012), not a randomized trial",
+        "QALYs lost per sudden death at an assumed age of 53 from DM1 survival and utility, a lower bound; ECG and Holter follow-up are not priced"
+      ]
+    },
+    "fa_omaveloxolone": {
+      "label": "Friedreich ataxia found: omaveloxolone started",
+      "why": "No published model prices finding Friedreich ataxia by sequencing; the one cost-effectiveness analysis of its treatment, ICER's draft report of October 2026, finds treatment at today's price far above the threshold",
+      "inputs": {
+        "dqaly": {
+          "value": 1.19,
+          "source": "ICER, Disease-Specific Treatments for Friedreich's Ataxia, draft evidence report, 2026-10-15, Table 4.4 (lifetime, 3%)",
+          "tier": "published"
+        },
+        "dcost": {
+          "value": 2792000,
+          "price_year": 2025,
+          "source": "ICER draft evidence report, 2026-10-15, Table 4.4 (incremental lifetime cost at a net price of about $319,000 a year)",
+          "tier": "published"
+        }
+      },
+      "assumptions": [
+        "ICER's model of diagnosed patients applied to a person found by sequencing, whose diagnosis may already be known; a draft that may change"
+      ],
+      "zero_reason": "at the drug's current net price, treating costs about $2.3 million per QALY gained (ICER's draft evidence report, October 2026), so not treating is the cost-effective choice and knowing the diagnosis adds no net value (the value-of-information convention; owner, 2026-11-08)",
+      "figure_label": "ICER's draft evidence report, 2026-10-15, open for comment until November 11; the final report is due in February 2027"
+    },
+    "repro_hd": {
+      "kind": "reproductive",
+      "label": "Huntington disease carrier uses preimplantation or prenatal testing in a planned pregnancy",
+      "why": "No published model prices a carrier's reproductive decision for Huntington disease; GenomeLens computes it per planned pregnancy",
+      "qaly_source": "Rodriguez Santana 2022, Neurol Clin Pract, PMID 36540140 (utility 0.59 with Huntington disease) against the US norm 0.83 (Fryback 2007, Med Care, PMID 18007166), and the norm for the years the disease takes",
+      "inputs": {
+        "p_transmission": {
+          "value": 0.5,
+          "source": "autosomal dominant (GeneReviews, Huntington Disease, PMID 20301482)",
+          "tier": "published"
+        },
+        "penetrance": {
+          "value": 1.0,
+          "source": "40 or more repeats are fully penetrant (GeneReviews, Huntington Disease)",
+          "tier": "published"
+        },
+        "onset_age": {
+          "value": 45,
+          "source": "mean onset about 40 to 50 (GeneReviews, Huntington Disease); the midpoint",
+          "tier": "derived"
+        },
+        "years_ill": {
+          "value": 16.5,
+          "source": "median survival after onset 15 to 18 years (GeneReviews, Huntington Disease); the midpoint",
+          "tier": "derived"
+        },
+        "utility_ill": {
+          "value": 0.59,
+          "source": "Rodriguez Santana 2022, Neurol Clin Pract, PMID 36540140",
+          "tier": "published"
+        },
+        "utility_norm": {
+          "value": 0.83,
+          "source": "Fryback 2007, Med Care, PMID 18007166 (US HUI3 norm at 35 to 54)",
+          "tier": "published"
+        },
+        "cost_per_year_ill": {
+          "value": 46253,
+          "price_year": 2014,
+          "source": "Patel 2023, J Med Econ, PMID 37285853: Medicaid patients with Huntington disease $73,087 a year against $26,834 for matched patients; price year not printed, the data's last year (2014) assumed",
+          "tier": "derived"
+        },
+        "uptake": {
+          "value": 0.58,
+          "source": "Decruyenaere 2007, Eur J Hum Genet, PMID 17245406: 58% of Belgian carriers who tested partly to plan a family had children with prenatal or preimplantation diagnosis",
+          "tier": "published"
+        },
+        "procedure_cost": {
+          "value": 29609,
+          "price_year": 2021,
+          "source": "Combs 2023, F S Rep, PMID 37719105 (IVF with PGT-M to a live birth, US)",
+          "tier": "published"
+        }
+      },
+      "assumptions": [
+        "onset at 45 and 16.5 years of illness, the midpoints of GeneReviews' ranges, with one US population norm (0.83) for every age",
+        "the share who use testing from Belgian carriers who tested partly to plan a family (Decruyenaere 2007), transferred",
+        "every carrier who acts priced at IVF with PGT-M to a live birth (prenatal diagnosis, cheaper, not priced), and testing assumed to avert every affected birth",
+        "the Medicaid cost's price year is not printed; 2014, the data's last year, assumed"
+      ]
+    },
+    "repro_sca": {
+      "transfer_from": "repro_hd",
+      "label": "Carrier of a dominant ataxia expansion uses preimplantation or prenatal testing in a planned pregnancy",
+      "why": "No published model prices a carrier's reproductive decision for the dominant ataxias; GenomeLens computes it per planned pregnancy with Huntington disease's inputs",
+      "assumptions": [
+        "transferred from Huntington disease, another adult-onset, untreatable, dominant repeat disease: the condition's own onset, course and US costs are not sourced"
+      ]
+    },
+    "repro_c9": {
+      "kind": "reproductive",
+      "label": "C9orf72 carrier uses preimplantation or prenatal testing in a planned pregnancy",
+      "why": "No published model prices a carrier's reproductive decision for C9orf72 disease; GenomeLens computes it per planned pregnancy, as ALS",
+      "qaly_source": "the utility with Huntington disease (Rodriguez Santana 2022, PMID 36540140), transferred to ALS, against the US norm 0.83 (Fryback 2007, PMID 18007166)",
+      "inputs": {
+        "p_transmission": {
+          "value": 0.5,
+          "source": "autosomal dominant (GeneReviews, C9orf72 FTD/ALS, PMID 25577942)",
+          "tier": "published"
+        },
+        "penetrance": {
+          "value": 1.0,
+          "source": "full penetrance assumed; GeneReviews describes age-dependent reduced penetrance without a figure",
+          "tier": "assumption"
+        },
+        "onset_age": {
+          "value": 57,
+          "source": "onset usually 50 to 64 (GeneReviews, C9orf72 FTD/ALS); the midpoint",
+          "tier": "derived"
+        },
+        "years_ill": {
+          "value": 1.67,
+          "source": "Byrne 2012, Lancet Neurol, PMID 22305801: survival 20 months with the expansion",
+          "tier": "published"
+        },
+        "utility_ill": {
+          "value": 0.59,
+          "source": "Rodriguez Santana 2022, PMID 36540140 (Huntington disease), transferred",
+          "tier": "assumption"
+        },
+        "utility_norm": {
+          "value": 0.83,
+          "source": "Fryback 2007, Med Care, PMID 18007166",
+          "tier": "published"
+        },
+        "cost_per_year_ill": {
+          "value": 69475,
+          "price_year": 2015,
+          "source": "Gladman 2015, Expert Rev Pharmacoecon Outcomes Res, PMID 25924979 (total yearly cost of ALS, US, 2015 dollars)",
+          "tier": "published"
+        },
+        "uptake": {
+          "value": 0.58,
+          "source": "Decruyenaere 2007, PMID 17245406 (Huntington disease carriers), transferred",
+          "tier": "assumption"
+        },
+        "procedure_cost": {
+          "value": 29609,
+          "price_year": 2021,
+          "source": "Combs 2023, F S Rep, PMID 37719105",
+          "tier": "published"
+        }
+      },
+      "assumptions": [
+        "full penetrance assumed, as ALS, with Huntington disease's utility and Belgian Huntington carriers' use of testing transferred; frontotemporal dementia is not modeled",
+        "every carrier who acts priced at IVF with PGT-M to a live birth, and testing assumed to avert every affected birth"
+      ]
+    },
+    "repro_fxs": {
+      "kind": "reproductive",
+      "label": "Woman with an FMR1 premutation uses preimplantation or prenatal testing in a planned pregnancy",
+      "why": "No published model prices a premutation carrier's reproductive decision per person; GenomeLens computes it per planned pregnancy from the repeat size",
+      "qaly_source": "Chevreul 2015, J Intellect Disabil Res, PMID 26369667 (utility 0.49 with fragile X syndrome, France) against the US norm 0.83 (Fryback 2007, PMID 18007166), lifelong",
+      "inputs": {
+        "p_full_mutation_by_size": {
+          "value": {
+            "55": 0.005,
+            "60": 0.022,
+            "65": 0.09,
+            "70": 0.3,
+            "75": 0.65,
+            "80": 0.89,
+            "85": 0.972,
+            "90": 0.993,
+            "95": 0.998,
+            "100": 1.0
+          },
+          "source": "Yrigollen 2014, J Neurodev Disord, PMID 25110527, Table 1 (chance a transmitted premutation expands to a full mutation; one AGG, mother aged 30)",
+          "tier": "published"
+        },
+        "p_affected_given_full_mutation_and_inherited": {
+          "value": 0.375,
+          "source": "half of children inherit the allele, all boys and about half of girls with a full mutation are affected (EMQN 2015, Eur J Hum Genet, PMID 25227148)",
+          "tier": "derived"
+        },
+        "onset_age": {
+          "value": 0,
+          "source": "present from birth",
+          "tier": "published"
+        },
+        "years_ill": {
+          "value": 110,
+          "source": "lifelong; a normal life expectancy assumed (none sourced)",
+          "tier": "assumption"
+        },
+        "utility_ill": {
+          "value": 0.49,
+          "source": "Chevreul 2015, PMID 26369667 (France)",
+          "tier": "published"
+        },
+        "utility_norm": {
+          "value": 0.83,
+          "source": "Fryback 2007, PMID 18007166",
+          "tier": "published"
+        },
+        "cost_per_year_ill": {
+          "value": 2955,
+          "price_year": 2011,
+          "source": "Sacco 2013, Am Health Drug Benefits, PMID 24991348 (median yearly health-care cost, commercial and Medicare, the top of its range); price year not printed, 2011 assumed",
+          "tier": "published"
+        },
+        "uptake": {
+          "value": 0.58,
+          "source": "Decruyenaere 2007, PMID 17245406 (Huntington disease carriers), transferred",
+          "tier": "assumption"
+        },
+        "procedure_cost": {
+          "value": 29609,
+          "price_year": 2021,
+          "source": "Combs 2023, F S Rep, PMID 37719105",
+          "tier": "published"
+        }
+      },
+      "assumptions": [
+        "the AGG count is unknown from a repeat count: the one-AGG column used (none raises the chance, two or more lowers it), at a maternal age of 30",
+        "a median yearly cost (means are higher) and a normal life expectancy with fragile X syndrome assumed; Belgian Huntington carriers' use of testing transferred",
+        "every carrier who acts priced at IVF with PGT-M to a live birth, and testing assumed to avert every affected birth"
+      ]
+    }
+  },
+  "mito_variants": {
+    "_default": {
+      "state": "no_model_yet",
+      "why": "No published model prices knowing this variant",
+      "pointer": "no GenomeLens model of this variant yet; research pending, no number invented"
+    },
+    "m.11778G>A": {
+      "decision": "lhon_not_smoking",
+      "why": "No treatment approved in the US prevents vision loss in Leber hereditary optic neuropathy (the FDA declined idebenone), and no published model prices knowing the variant; the one action with a measured effect is not smoking (Kirkman 2009)"
+    },
+    "m.3460G>A": {
+      "decision": "lhon_not_smoking",
+      "why": "No treatment approved in the US prevents vision loss in Leber hereditary optic neuropathy (the FDA declined idebenone), and no published model prices knowing the variant; the one action with a measured effect is not smoking (Kirkman 2009)"
+    },
+    "m.14484T>C": {
+      "decision": "lhon_not_smoking",
+      "why": "No treatment approved in the US prevents vision loss in Leber hereditary optic neuropathy (the FDA declined idebenone), and no published model prices knowing the variant; the one action with a measured effect is not smoking (Kirkman 2009)"
+    },
+    "m.3243A>G": {
+      "why": "No published model prices knowing this variant",
+      "zero_why": "no action for a carrier without symptoms has a measured effect: avoiding metformin rests on a case report (Yee 2018, PMID 30306776), cardiac follow-up stratifies risk without a tested intervention (Wahbi 2015, PMID 26224072), and taurine helps only people already having stroke-like episodes (Ohsawa 2019, PMID 29666206)",
+      "source": "Yee 2018, PMID 30306776; Wahbi 2015, Eur Heart J, PMID 26224072; Ohsawa 2019, J Neurol Neurosurg Psychiatry, PMID 29666206"
+    },
+    "m.8344A>G": {
+      "why": "No published model prices knowing this variant",
+      "zero_why": "no action for a carrier without symptoms has a measured effect, and blood heteroplasmy does not predict onset or severity (Altmann 2016)",
+      "source": "Altmann 2016, J Neurol, PMID 26995359"
+    },
+    "m.8993T>G": {
+      "why": "No published model prices knowing this variant",
+      "zero_why": "no action with a measured effect; the only treatment reports are uncontrolled cases in affected infants (Yan 2026, PMID 41766156)",
+      "source": "White 1999, Am J Hum Genet, PMID 10417290; Yan 2026, PMID 41766156"
+    },
+    "m.1555A>G": {
+      "state": "counted_elsewhere",
+      "why": "MT-RNR1",
+      "pointer": "valued by the MT-RNR1 aminoglycoside row; a second figure would count the same hearing loss twice"
+    },
+    "m.1494C>T": {
+      "state": "counted_elsewhere",
+      "why": "MT-RNR1",
+      "pointer": "valued by the MT-RNR1 aminoglycoside row; a second figure would count the same hearing loss twice"
+    },
+    "m.1095T>C": {
+      "state": "counted_elsewhere",
+      "why": "MT-RNR1",
+      "pointer": "valued by the MT-RNR1 aminoglycoside row; a second figure would count the same hearing loss twice"
+    }
+  },
+  "repeat_loci": {
+    "ATXN1": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "ATXN2": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "ATXN3": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "ATXN7": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "CACNA1A": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "TBP": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "PPP2R2B": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "NOP56": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "ATN1": {
+      "affected": [
+        "zero",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ],
+      "reduced_penetrance": [
+        "pointer:a reduced-penetrance size with no sourced penetrance, so no figure is invented"
+      ]
+    },
+    "ATXN10": {
+      "affected": [
+        "pointer:no source on treatment was read for this condition yet",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ]
+    },
+    "JPH3": {
+      "affected": [
+        "pointer:no source on treatment was read for this condition yet",
+        "repro_sca"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ]
+    },
+    "HTT": {
+      "affected": [
+        "zero",
+        "repro_hd"
+      ],
+      "reduced_penetrance": [
+        "pointer:36 to 39 repeats carry reduced penetrance with no sourced figure, so no figure is invented"
+      ],
+      "intermediate": [
+        "pointer:27 to 35 repeats do not cause Huntington disease in the carrier; the chance of expansion in a child has no sourced figure here"
+      ]
+    },
+    "C9orf72": {
+      "affected": [
+        "zero",
+        "repro_c9"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ]
+    },
+    "DMPK": {
+      "affected": [
+        "dm1_cardiac",
+        "pointer:a child's congenital or childhood myotonic dystrophy has no sourced US cost or utility, so no reproductive figure is invented"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ]
+    },
+    "CNBP": {
+      "affected": [
+        "pointer:DM2 cardiac follow-up is extrapolated from DM1 without a DM2 sudden-death rate or effect (2022 HRS consensus), so no figure is invented"
+      ]
+    },
+    "FMR1": {
+      "premutation_female": [
+        "repro_fxs",
+        "pointer:about 1 in 5 women with a premutation develop premature ovarian insufficiency; no action, egg freezing included, has a measured effect"
+      ],
+      "premutation_male": [
+        "zero",
+        "pointer:his daughters inherit the premutation, not the syndrome; their children's risk has no figure here"
+      ],
+      "affected": [
+        "pointer:a full mutation's effect depends on methylation, which a repeat count cannot measure, so no figure is given"
+      ],
+      "intermediate": [
+        "pointer:45 to 54 repeats; the chance of expansion over generations has no figure here"
+      ]
+    },
+    "AR": {
+      "female_is_carrier": true,
+      "affected": [
+        "zero"
+      ],
+      "carrier": [
+        "pointer:a son's risk of SBMA; SBMA's US cost and utility are not sourced here, so no figure is invented"
+      ],
+      "intermediate": [
+        "pointer:a size below the disease range; the chance it expands in a child has no sourced figure here, so none is invented"
+      ]
+    },
+    "FXN": {
+      "affected": [
+        "voi_zero:fa_omaveloxolone"
+      ],
+      "carrier": [
+        "pointer:a child is at risk only if the partner also carries an expansion (about 1 in 100); Friedreich ataxia's cost and utility for a child are not sourced here"
+      ]
+    },
+    "CSTB": {
+      "affected": [
+        "pointer:avoiding phenytoin, which can speed the disease (GeneReviews, EPM1, PMID 20301321), has no measured effect size, so no figure is invented"
+      ],
+      "carrier": [
+        "pointer:a child is at risk only if the partner also carries an expansion; no partner frequency is sourced here"
+      ]
+    },
+    "NOTCH2NL": {
+      "affected": [
+        "zero"
+      ]
+    },
+    "TCF4": {
+      "affected": [
+        "zero"
+      ]
+    },
+    "PHOX2B": {
+      "affected": [
+        "pointer:adult congenital central hypoventilation: ventilation in sleep and avoiding sedatives prevent harm (GeneReviews, CCHS, PMID 20301600), with no measured effect size, so no figure is invented"
+      ]
+    }
+  },
+  "untreatable": {
+    "HTT": {
+      "why": "no treatment changes the course of Huntington disease; care treats symptoms (a gene therapy, AMT-130, is under FDA review and not approved)",
+      "source": "GeneReviews, Huntington Disease (revised 2026), PMID 20301482"
+    },
+    "ATXN1": {
+      "why": "no treatment changes the course of SCA1; care is supportive",
+      "source": "GeneReviews, SCA1, PMID 20301363"
+    },
+    "ATXN2": {
+      "why": "no treatment changes the course of SCA2; care is supportive",
+      "source": "GeneReviews, SCA2, PMID 20301452"
+    },
+    "ATXN3": {
+      "why": "no treatment changes the course of SCA3; care is supportive",
+      "source": "GeneReviews, SCA3, PMID 20301375"
+    },
+    "ATXN7": {
+      "why": "no treatment changes the course of SCA7; care is supportive",
+      "source": "GeneReviews, SCA7, PMID 20301433"
+    },
+    "TBP": {
+      "why": "no treatment changes the course of SCA17; care is supportive",
+      "source": "GeneReviews, SCA17, PMID 20301611"
+    },
+    "PPP2R2B": {
+      "why": "no treatment changes the course of SCA12; care is supportive",
+      "source": "GeneReviews, SCA12, PMID 20301381"
+    },
+    "NOP56": {
+      "why": "no treatment changes the course of SCA36; care is supportive",
+      "source": "GeneReviews, SCA36, PMID 25101480"
+    },
+    "CACNA1A": {
+      "why": "no treatment changes the course of SCA6; acetazolamide may stop episodes of ataxia",
+      "source": "GeneReviews, SCA6, PMID 20301319"
+    },
+    "ATN1": {
+      "why": "no treatment changes the course of DRPLA; care treats symptoms",
+      "source": "GeneReviews, DRPLA, PMID 20301664"
+    },
+    "C9orf72": {
+      "why": "no treatment changes the course of C9orf72 disease (tofersen treats SOD1 ALS, not C9orf72); riluzole is given on a clinical diagnosis whatever the genotype",
+      "source": "GeneReviews, C9orf72 FTD/ALS, PMID 25577942; Miller 2022, N Engl J Med, PMID 36129998"
+    },
+    "AR": {
+      "why": "no treatment approved in the US changes the course of SBMA (leuprorelin is approved in Japan only)",
+      "source": "GeneReviews, SBMA (revised 2026), PMID 20301508"
+    },
+    "NOTCH2NL": {
+      "why": "no treatment changes the course of neuronal intranuclear inclusion disease",
+      "source": "Zheng 2025, J Neuroinflammation, PMID 41163013"
+    },
+    "TCF4": {
+      "why": "no source shows that knowing the expansion before symptoms changes care for Fuchs corneal dystrophy",
+      "source": "Insawang 2026, Invest Ophthalmol Vis Sci, PMID 42606190; Stunf Pukl 2025, Genes, PMID 41153439"
+    },
+    "FMR1": {
+      "why": "fragile X-associated tremor/ataxia has no treatment that changes its course; care is symptomatic",
+      "source": "GeneReviews, FMR1 Disorders (revised 2024), PMID 20301558"
+    }
+  },
+  "_defaults": {
+    "age": 50,
+    "why": "the age assumed when the run observed none, labeled on every entry that uses it"
+  }
+}

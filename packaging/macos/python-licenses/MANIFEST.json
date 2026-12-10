@@ -1,0 +1,130 @@
+{
+  "_what_this_is": "The licenses of what travels inside the app's own Python besides Python itself, for the archive pinned in `../pins.json`. Derived on 2026-11-24 from the build record (`python/PYTHON.json`) and license folder (`python/licenses/`) of the 'full' archive of the same python-build-standalone release (named below): every library that record marks as statically linked into an extension module, and the Tcl/Tk files the install_only archive carries. Versions are what the built app's own Python reports (`ssl.OPENSSL_VERSION`, `sqlite3.sqlite_version`, `pyexpat.EXPAT_VERSION`, `decimal.__libmpdec_version__`, and the Tcl/Tk library's dylib version); null where the library reports none. `build_app.py` refuses to build if the pinned archive changes without this file being re-derived, and `docs/DISTRIBUTION.md` says how.",
+  "for_python_archive_sha256": "7a2384641584ab9984221fcb0fc9265df465922af71be71410529e2a9c3f0540",
+  "derived_from": {
+    "project": "python-build-standalone",
+    "release": "20261110",
+    "archive": "cpython-3.13.18+20261110-aarch64-apple-darwin-pgo+lto-full.tar.zst",
+    "archive_sha256": "11c316dfa24e1184e91de3c1434ed1d3e986c30b2d7a0273257067efe611a677",
+    "archive_bytes": 61374878,
+    "read": [
+      "python/PYTHON.json",
+      "python/licenses/"
+    ]
+  },
+  "python": {
+    "name": "CPython",
+    "version": "3.13.18",
+    "spdx": "Python-2.0 AND CNRI-Python",
+    "file": "cpython.license",
+    "sha256": "86e61415828a8b5b06ec8d024e6f086ce155a8b85fd0c419c0ba4dc004e74fdd",
+    "note": "python-build-standalone's own file: the PSF license, the CNRI and CWI licenses, and the licenses of software the CPython sources incorporate"
+  },
+  "libraries": [
+    {
+      "name": "OpenSSL",
+      "version": "3.5.9",
+      "spdx": "Apache-2.0",
+      "file": "openssl-3.license",
+      "sha256": "7d5450cb2d142651b8afa315b5f238efc805dad827d91ba367d8516bc9d49e7a",
+      "used_by": [
+        "_ssl",
+        "_hashlib"
+      ],
+      "how": "linked into those two modules"
+    },
+    {
+      "name": "SQLite",
+      "version": "3.53.1",
+      "spdx": "public domain",
+      "file": "sqlite.license",
+      "sha256": "38bef3d28b24f145ea293bd3b6eb4b20396982abc8303128fb493986ea5bc719",
+      "used_by": [
+        "_sqlite3"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "Expat",
+      "version": "2.10.0",
+      "spdx": "MIT",
+      "file": "expat.license",
+      "sha256": "122f2c27000472a201d337b9b31f7eb2b52d091b02857061a8880371612d9534",
+      "used_by": [
+        "pyexpat"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "libffi",
+      "version": null,
+      "spdx": "MIT",
+      "file": "libffi.license",
+      "sha256": "deaf3a42effb551a5b140fa9afefed183a27f1341c6d1bf430d106a5e6931fc0",
+      "used_by": [
+        "_ctypes"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "liblzma (XZ Utils)",
+      "version": null,
+      "spdx": "0BSD",
+      "file": "liblzma.license",
+      "sha256": "9a4062de0a2c388a98cf35a35d348b62fa97c838a71c3c28ee1a2d7d0a565b02",
+      "used_by": [
+        "_lzma"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "libmpdec (mpdecimal)",
+      "version": "4.0.0",
+      "spdx": "BSD-2-Clause",
+      "file": "mpdecimal.license",
+      "sha256": "669512af7219f58be03a398766d7c9da11a3b3df9d3f05cb74c5ceca25c8da3b",
+      "used_by": [
+        "_decimal"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "bzip2",
+      "version": null,
+      "spdx": "bzip2-1.0.6",
+      "file": "bzip2.license",
+      "sha256": "1f38bbc7caacafd65169276d759c0d88c991b753b643ce35d0e45ea1971dd441",
+      "used_by": [
+        "_bz2"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "libuuid",
+      "version": null,
+      "spdx": "BSD-3-Clause",
+      "file": "libuuid.license",
+      "sha256": "122ee1f7e258f2c3c0e538a75c037684f420454bf3850ddc74ce750bbf5fe86b",
+      "used_by": [
+        "_uuid"
+      ],
+      "how": "linked into the module"
+    },
+    {
+      "name": "Tcl/Tk",
+      "version": "9.0.4",
+      "spdx": "TCL (the Tcl/Tk license)",
+      "file": "tcl.license",
+      "sha256": "c0a69a2bfd757361ec7e6143973b103c90409316b49e9c88db26ad6388e79f16",
+      "used_by": [
+        "_tkinter"
+      ],
+      "how": "shipped as files: libtcl9.0.dylib, libtcl9tk9.0.dylib and the folders tcl9, tcl9.0, tk9.0, itcl4.3.8 and thread3.0.6 of the app's Python; python-build-standalone gives one license text for them. GenomeLens does not use tkinter"
+    }
+  ],
+  "not_shipped": [
+    "libedit and ncurses: macOS's own libraries, loaded from /usr/lib (the readline and curses modules link them dynamically)",
+    "zlib: macOS's own libz, loaded from /usr/lib",
+    "libX11, libXau, libxcb, Tix, zlib-ng, zstd, Berkeley DB: in other builds of the same project, not in this one"
+  ]
+}

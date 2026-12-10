@@ -1,0 +1,27 @@
+{
+ "_meta": {
+  "unit": "MT-RNR1 and aminoglycoside antibiotics",
+  "written": "2026-11-07",
+  "basis": "Facts and short statements from the CPIC guideline paper itself (McDermott et al., Clin Pharmacol Ther 2022, PMID 34032273, PMC8613315), put in this program's own words. The ClinPGx annotation text in cpic_data/ is NOT used here: ClinPGx data carries a no-sale term (cpic_data/LICENSE.txt), and this file ships in the commercial build.",
+  "variant_identity": "ClinVar variation IDs read from NCBI ClinVar (public domain) on 2026-11-07; positions are rCRS (NC_012920.1), the mitochondrial contig of GRCh38."
+ },
+ "guideline": {
+  "title": "Clinical Pharmacogenetics Implementation Consortium Guideline for the Use of Aminoglycosides Based on MT-RNR1 Genotype",
+  "first_author": "McDermott JH", "journal": "Clin Pharmacol Ther 2022;111(2):366-372", "pmid": "34032273", "pmcid": "PMC8613315", "doi": "10.1002/cpt.2309",
+  "strength": "Strong"
+ },
+ "increased_risk_variants": [
+  {"hgvs": "m.1555A>G", "pos": 1555, "ref": "A", "alt": "G", "clinvar_variation_id": 9628},
+  {"hgvs": "m.1494C>T", "pos": 1494, "ref": "C", "alt": "T", "clinvar_variation_id": 9632},
+  {"hgvs": "m.1095T>C", "pos": 1095, "ref": "T", "alt": "C", "clinvar_variation_id": 9631}
+ ],
+ "not_predisposing": {"hgvs": "m.827A>G", "pos": 827, "ref": "A", "alt": "G", "clinvar_variation_id": 9634,
+                      "note": "The guideline lists m.827A>G among variants that are not considered predisposing; a carrier is still treated as at ordinary risk, not at no risk."},
+ "uncertain_risk_positions_do_not_trigger": [663, 669, 747, 786, 807, 839, 896, 930, 951, 960, 961, 988, 1189, 1243, 1520, 1537, 1556],
+ "recommendation": "Avoid aminoglycoside antibiotics unless the high risk of permanent hearing loss is outweighed by the severity of the infection and the lack of safe or effective alternatives. If no alternative exists, hearing is checked often during treatment and every available precaution is used.",
+ "heteroplasmy_rule": "The guideline defines no heteroplasmy level at which an aminoglycoside becomes safe, because the level can differ between tissues and by genotyping method. A relevant variant at ANY detected level is handled as homoplasmic. The measured level is printed, and never used to soften the advice.",
+ "negative_caveat": "Finding none of these variants is not proof of normal risk: the guideline says the absence of a variant does not mean no risk of aminoglycoside hearing loss, and that rare variants are often missing from common genotyping tests.",
+ "age": "The advice does not depend on age.",
+ "maternal_note": "The variants are inherited through the mother: they matter to a carrier's maternal relatives and to all of a carrying woman's children.",
+ "drugs": ["amikacin", "dibekacin", "gentamicin", "kanamycin", "neomycin", "netilmicin", "paromomycin", "plazomicin", "ribostamycin", "streptomycin", "tobramycin"]
+}

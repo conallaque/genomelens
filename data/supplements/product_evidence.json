@@ -1,0 +1,2622 @@
+{
+ "_meta": {
+  "built": "2026-10-10",
+  "built_by": "supplement-stack v3 research agent (read-only research; no repo code edited)",
+  "grade_scale": {
+   "A": "measured deficiency treated per a guideline (e.g. vitamin D for measured deficiency)",
+   "B": "benefit shown in RCTs/meta-analyses for a defined outcome in a general or defined population (state the population)",
+   "C": "association/mechanistic only, or RCTs null for hard outcomes",
+   "D": "evidence against / no benefit / harm signal"
+  },
+  "grading_rules": [
+   "A is used only for the two lab-driven products (measured deficiency, guideline dose). No genotype-selected product qualifies for A.",
+   "B needs a benefit on a patient-relevant outcome (symptoms, function, clinical events, or correction of a diagnosed deficiency or anemia) in RCTs or meta-analyses of the same product type at or near the catalog dose. `population` names who it was shown in; `population_scope` says whether that is general adults, a defined non-disease group, or a disease population.",
+   "C covers association or mechanism only, benefit on a surrogate marker only (lipids, blood pressure, glucose, inflammatory markers, laboratory cognitive tests), low-quality or inconclusive RCT evidence, and RCTs null for hard outcomes.",
+   "D is used when a guideline or systematic review recommends against the product for that population at that dose, or when RCTs or meta-analyses show a harm signal at the catalog dose.",
+   "Rare idiosyncratic harms (for example herbal liver injury) are recorded under `safety` and do not move the grade.",
+   "Trial results are not carried across products or doses: prescription icosapent ethyl 4 g/day does not grade 1.5-2 g over-the-counter fish oil, and zinc-lozenge cold trials do not grade 15 mg/day zinc picolinate."
+  ],
+  "price_method": "Monthly cost = shelf price / units per container x units per day at the catalog dose x 30 days. The regular (non-sale) price is used when a sale is shown; subscribe-and-save, member pricing, coupons, shipping and tax are excluded. Units are counted by ACTIVE content (elemental iron/zinc/magnesium, EPA+DHA per softgel, curcuminoids per capsule, SAMe ion per tablet, grams of creatine), never by label weight. units_per_day_at_catalog_dose = [fewest whole units/day that land inside the catalog dose range, most whole units/day that stay inside it]; a product whose unit size cannot land inside the range is not priced. Each source gives monthly_usd_low/high at those two unit counts and monthly_usd at their midpoint; price.monthly_usd_range = [lowest monthly_usd_low, highest monthly_usd_high] across sources; price.monthly_usd_median = median of the sources' monthly_usd. Prices were read live on 2026-10-10 only (Shopify storefront JSON with plain curl for Vitacost and Swanson; WebFetch of public pages for Target); undated search-snippet prices are not used. Every price read is logged in supp-v3/research/price_log.tsv (Shopify reads) or cited by URL.",
+  "verification": "The 'Scholarly Full Text Article Access with LibKey' connector was not available in this session. Every PMID was checked against PubMed through NCBI E-utilities (esummary: title, first author, year, journal must match; log in supp-v3/research/pmid_verification.tsv), and the abstract was read (efetch) before `what_it_shows` was written. `verified: false` marks anything not checked that way. URL sources (NIH ODS, NCCIH, LiverTox/NCBI Bookshelf) are `verified: true` only when the page loaded on 2026-10-10 and the cited claim was read on it.",
+  "price_sources": {
+   "used": [
+    "www.vitacost.com (storefront now labeled 'Vitacost, an iHerb brand'; public Shopify product JSON read with plain curl)",
+    "www.swansonvitamins.com (public Shopify product JSON read with plain curl)",
+    "www.target.com (public search/product pages read with WebFetch)"
+   ],
+   "blocked": [
+    "www.walmart.com: 'Robot or human?' bot check (not attempted further)",
+    "www.iherb.com: HTTP 403",
+    "www.amazon.com: HTTP 503",
+    "www.costco.com: search page rendered no product listings",
+    "www.walgreens.com: 'Challenge Validation' page",
+    "www.cvs.com: HTTP 403"
+   ],
+   "not_used": "vitacostshop.it.com and other look-alike domains (clone sites)."
+  },
+  "notes": [
+   "Catalog doses are as given in the research brief and in wellness/supplements.py PRODUCTS; they were not changed.",
+   "magnesium_glycinate: the brief says 300-400 mg elemental, but wellness/supplements.py PRODUCTS now says 300-350 mg (capped at the 350 mg/day UL for supplemental magnesium). This file records and prices the repo value (300-350 mg) and notes the brief's figure; 400 mg would exceed the UL.",
+   "genotype_guided_trial: 'found' is true only for a trial in which choosing or dosing the product BY the genotype improved an outcome. Post-hoc analyses in which a genotype modified the response to supplementation, and genotype-informed diet-advice trials (e.g. Food4Me), are named in `note` but do not count."
+  ],
+  "form_or_dose_issues": [
+   "curcumin: the catalog's 500-1000 mg curcuminoid dose does not fit the phytosome form it names (Meriva is about 18% curcuminoids); at that dose a phytosome costs about $66-121/month.",
+   "sam_e: the catalog's 200-400 mg is below every dose tested in the depression and OA trials (800 mg/day and up for depression).",
+   "lab_vitamin_d3: 1500-2000 IU/day is the Endocrine Society 2011 maintenance dose, not its repletion dose (50,000 IU/week or 6000 IU/day for 8 weeks).",
+   "magnesium_glycinate: the brief's 300-400 mg would exceed the 350 mg/day UL for supplemental magnesium; the repo's 300-350 mg was used.",
+   "vitamin_d3_k2: most D3+K2 combinations on sale are 5000 IU per unit, above both the catalog maximum and the 4000 IU UL."
+  ],
+  "products_completed": [
+   "vitamin_d3_k2",
+   "methylcobalamin_b12",
+   "iron_bisglycinate",
+   "epa_dha",
+   "zinc_picolinate",
+   "curcumin",
+   "nac",
+   "l_theanine",
+   "creatine",
+   "magnesium_glycinate",
+   "sam_e",
+   "lab_vitamin_d3",
+   "lab_b12_oral"
+  ],
+  "products_pending": [],
+  "summary": {
+   "products_completed": 13,
+   "grades": {
+    "A": [
+     "lab_vitamin_d3",
+     "lab_b12_oral"
+    ],
+    "B": [
+     "iron_bisglycinate",
+     "nac",
+     "creatine"
+    ],
+    "C": [
+     "methylcobalamin_b12",
+     "zinc_picolinate",
+     "curcumin",
+     "l_theanine",
+     "magnesium_glycinate",
+     "sam_e"
+    ],
+    "D": [
+     "vitamin_d3_k2",
+     "epa_dha"
+    ]
+   },
+   "b_grades_resting_on_a_disease_population": {
+    "nac": "Adults with chronic bronchitis or COPD"
+   },
+   "b_grades_resting_on_a_defined_non_disease_population": {
+    "iron_bisglycinate": "Menstruating women (67 trials, 8506 women; any dose, 5+ days/week). Not shown for men or post-menopausal women with normal iron.",
+    "creatine": "Adults doing resistance training (including adults aged about 57-70)"
+   },
+   "genotype_guided_trials_found": 0,
+   "pmids_cited_all_verified_in_pubmed": 76,
+   "url_sources_read_2026_10_10": 19,
+   "prices": {
+    "sourced": 13,
+    "default_catalog_estimate": 0
+   },
+   "catalog_price_gaps_50pct_or_more": {
+    "methylcobalamin_b12": "sourced median $3.24 vs catalog $10",
+    "iron_bisglycinate": "sourced median $3.12 vs catalog $8",
+    "nac": "sourced median $5.07 vs catalog $15",
+    "l_theanine": "sourced median $4.50 vs catalog $9",
+    "lab_vitamin_d3": "sourced median $1.33 vs catalog $12",
+    "lab_b12_oral": "sourced median $2.17 vs catalog $10"
+   }
+  }
+ },
+ "products": {
+  "vitamin_d3_k2": {
+   "name": "Vitamin D3 + K2 (MK-7)",
+   "catalog_dose": "1000-4000 IU vitamin D3 + 100-200 mcg vitamin K2 (MK-7) daily",
+   "catalog_monthly_usd": 12,
+   "genotype_rule": "CYP2R1 rs10741657 / GC rs2282679 (VDR FokI rs2228570 has no 25(OH)D association)",
+   "general_population_evidence": {
+    "grade": "D",
+    "summary": "The Endocrine Society (2024) suggests against vitamin D above the 600-800 IU dietary reference intake for healthy adults under 75 who have not been tested. In VITAL, 2000 IU a day for about 5 years did not lower cancer or major cardiovascular events. Adding K2 (MK-7) has not been shown to prevent any clinical event.",
+    "outcome": "Invasive cancer, major cardiovascular events, fractures (vitamin D); aortic valve calcification (MK-7 + D)",
+    "effect": "VITAL 2000 IU/day: cancer HR 0.96 (0.88-1.06), major CV events HR 0.97 (0.85-1.12). AVADEC MK-7 720 mcg + D 25 mcg: no difference in valve calcification progression over 2 years.",
+    "population": "Healthy adults younger than 75 years without measured deficiency (guideline); US men 50+ and women 55+ not selected for deficiency (VITAL); men about 71 years old with aortic valve calcification (AVADEC)",
+    "population_scope": "general_adults",
+    "grade_rationale": "D: a guideline suggests against this dose (above the DRI) in this population, and the largest RCT was null for hard outcomes. The guideline does suggest empiric vitamin D for adults 75+, pregnancy and high-risk prediabetes; a measured 25(OH)D deficiency is handled by lab_vitamin_d3.",
+    "sources": [
+     {
+      "pmid": "38828931",
+      "citation": "Demay MB et al. Vitamin D for the Prevention of Disease: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab 2024;109(8):1907-1947.",
+      "verified": true,
+      "what_it_shows": "The panel suggests against empiric vitamin D supplementation above the DRI to lower disease risk in healthy adults younger than 75; it suggests empiric vitamin D for ages 1-18, adults 75+, pregnancy and high-risk prediabetes, and against routine 25(OH)D testing."
+     },
+     {
+      "pmid": "30415629",
+      "citation": "Manson JE et al. Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease. N Engl J Med 2019;380(1):33-44 [VITAL].",
+      "verified": true,
+      "what_it_shows": "25,871 adults; vitamin D3 2000 IU/day for a median 5.3 years did not lower invasive cancer (HR 0.96) or major cardiovascular events (HR 0.97); no excess hypercalcemia."
+     },
+     {
+      "pmid": "35465686",
+      "citation": "Diederichsen ACP et al. Vitamin K2 and D in Patients With Aortic Valve Calcification: A Randomized Double-Blinded Clinical Trial. Circulation 2022;145(18):1387-1397 [AVADEC].",
+      "verified": true,
+      "what_it_shows": "365 men with aortic valve calcification; MK-7 720 mcg + vitamin D 25 mcg daily for 24 months did not slow valve calcification (difference 17 AU, P=0.64) or change clinical events."
+     }
+    ],
+    "other_evidence": [
+     {
+      "pmid": "35939577",
+      "citation": "LeBoff MS et al. Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults. N Engl J Med 2022;387(4):299-309.",
+      "verified": true,
+      "what_it_shows": "VITAL ancillary: 2000 IU/day did not lower total (HR 0.98), nonvertebral or hip fractures in adults not selected for deficiency or osteoporosis."
+     },
+     {
+      "pmid": "42268593",
+      "citation": "Vossen LM et al. Two Years of Menaquinone-7 Supplementation and Coronary Artery Calcification: A Randomized Clinical Trial. JAMA Cardiol 2026;11(8):719-726 [VitaK-CAC].",
+      "verified": true,
+      "what_it_shows": "180 symptomatic CAD patients; MK-7 360 mcg/day slowed coronary calcium score progression (P=0.02), a surrogate; clinical significance not established."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "CYP2R1 genotype vitamin D randomized (PubMed, 48 hits, all titles scanned)",
+     "GC genotype vitamin D randomized (PubMed, 56 hits, all titles scanned)",
+     "rs10741657 supplementation randomized (14 hits)",
+     "rs2282679 supplementation randomized (10 hits)",
+     "(genotype-guided OR genotype-based OR genetically guided) vitamin D dosing (10 hits)",
+     "VDR genotype vitamin D randomized (179 hits; top 60 by relevance scanned)"
+    ],
+    "note": "No trial randomized genotype-guided against standard vitamin D dosing with a clinical outcome. Post-hoc RCT analyses found that some CYP2R1/CYP24A1/VDR variants modify the 25(OH)D rise (Barry 2014, PMID 25070320), while GC rs2282679 did not modify response in children (Asghari 2022, PMID 36579074). An uncontrolled 6-month study dosed D3 by genotype and BMI and found baseline 25(OH)D the strongest predictor (Stroia 2026, PMID 41503852); it has no control arm and does not qualify. Two post-hoc RCT analyses found VDR genotype modified the effect on a clinical outcome. In the colorectal adenoma prevention trial, vitamin D3 lowered advanced-adenoma risk in rs7968585 AA carriers (RR 0.36) but tended to raise it in G-allele carriers (RR 1.41); the signal was shared by TaqI rs731236, a SNP the GenomeLens VDR note reads (Barry 2017, PMID 27978548). In D2d (4000 IU/day in prediabetes), diabetes risk fell only in ApaI AC/CC carriers (HR 0.81; Dawson-Hughes 2026, PMID 42024385). Neither trial dosed by genotype, and neither involves FokI rs2228570, CYP2R1 or GC.",
+    "related_pmids_verified": [
+     "25070320",
+     "36579074",
+     "41503852",
+     "27978548",
+     "42024385"
+    ]
+   },
+   "safety": {
+    "summary": "4000 IU a day is the adult upper limit, so the top of the catalog range sits exactly at it. K2 (MK-7) at as little as 10 mcg a day disturbed warfarin-type anticoagulation, so the K2 product should not be used with those drugs. Thiazide diuretics, granulomatous disease (sarcoidosis, TB), lymphoma, primary hyperparathyroidism and CYP24A1 loss of function all raise the risk of high calcium.",
+    "upper_limit": "4000 IU/day vitamin D for ages 9+ (IOM 2011)",
+    "interactions": [
+     {
+      "with": "Warfarin and other vitamin K antagonists (acenocoumarol, phenprocoumon)",
+      "severity": "avoid",
+      "action": "Do not take K2 (MK-7) with a vitamin K antagonist; if it is started or stopped, the prescriber must recheck INR. MK-7 10-20 mcg/day lowered INR to a clinically relevant degree in 40-60% of anticoagulated volunteers.",
+      "source": {
+       "pmid": "23530987",
+       "citation": "Theuwissen E et al. Effect of low-dose supplements of menaquinone-7 (vitamin K2 ) on the stability of oral anticoagulant treatment: dose-response relationship in healthy volunteers. J Thromb Hemost 2013;11(6):1085-92.",
+       "verified": true,
+       "what_it_shows": "MK-7 at doses as low as 10 mcg/day changed anticoagulation sensitivity; the authors conclude MK-7 supplements need to be avoided in patients on VKA therapy."
+      }
+     },
+     {
+      "with": "Thiazide diuretics (e.g. hydrochlorothiazide)",
+      "severity": "monitor",
+      "action": "Check serum calcium after starting vitamin D. HCTZ lowers urinary calcium; with D3 up to 4000 IU/day HCTZ users had higher serum calcium (+0.2 mg/dL), with 1 of 84 hypercalcemic.",
+      "source": {
+       "pmid": "24657333",
+       "citation": "Chandler PD et al. Risk of hypercalcemia in blacks taking hydrochlorothiazide and vitamin D. Am J Med 2014;127(8):772-8.",
+       "verified": true,
+       "what_it_shows": "Post hoc analysis of a 1000-4000 IU D3 RCT: HCTZ use predicted higher serum calcium; hypercalcemia was infrequent."
+      }
+     },
+     {
+      "with": "Conditions: granulomatous disease (sarcoidosis, tuberculosis), lymphoma, primary hyperparathyroidism, CYP24A1 loss of function",
+      "severity": "caution",
+      "action": "Vitamin D only with medical supervision and calcium monitoring (CYP24A1 is also screened by the GenomeLens safety layer).",
+      "source": {
+       "pmid": "27588937",
+       "citation": "Tebben PJ et al. Vitamin D-Mediated Hypercalcemia: Mechanisms, Diagnosis, and Treatment. Endocr Rev 2016;37(5):521-547.",
+       "verified": true,
+       "what_it_shows": "Hypercalcemia follows excess vitamin D intake, ectopic 1-hydroxylase activity in granulomatous disease and lymphoma, and impaired 1,25(OH)2D degradation from CYP24A1 mutations."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "21118827",
+      "citation": "Ross AC et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab 2011;96(1):53-8.",
+      "verified": true,
+      "what_it_shows": "RDA 600 IU/day (ages 1-70) and 800 IU/day (71+); full text (PMC3046611): 'the ULs are now 4000 IU/d for ages 9 and older'."
+     },
+     {
+      "pmid": "23530987",
+      "citation": "Theuwissen E et al. Effect of low-dose supplements of menaquinone-7 (vitamin K2 ) on the stability of oral anticoagulant treatment: dose-response relationship in healthy volunteers. J Thromb Hemost 2013;11(6):1085-92.",
+      "verified": true,
+      "what_it_shows": "Low-dose MK-7 interferes with vitamin K antagonist therapy."
+     },
+     {
+      "pmid": "27588937",
+      "citation": "Tebben PJ et al. Vitamin D-Mediated Hypercalcemia: Mechanisms, Diagnosis, and Treatment. Endocr Rev 2016;37(5):521-547.",
+      "verified": true,
+      "what_it_shows": "Causes of vitamin D-mediated hypercalcemia."
+     }
+    ],
+    "blocked": [
+     "NIH ODS Vitamin D and Vitamin K fact sheets (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 13.0,
+    "monthly_usd_range": [
+     8.34,
+     16.69
+    ],
+    "catalog_monthly_usd": 12,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/sports-research-d3-k2-plant-based-62-5-mcg-100-mcg-60-veggie-softgels-138830",
+      "accessed": "2026-10-10",
+      "product": "Sports Research D3 + K2, Plant-Based, 62.5 mcg/100 mcg, 60 Veggie Softgels",
+      "price_usd": 22.97,
+      "count": 60,
+      "unit": "softgel",
+      "per_unit": "2500 IU D3 + 100 mcg MK-7",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 11.48,
+      "monthly_usd_high": 11.48,
+      "monthly_usd": 11.48,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "2 softgels would be 5000 IU, above the catalog range, so 1/day only."
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/sports-research-d3-k2-plant-based-62-5-mcg-100-mcg-60-veggie-softgels/-/A-1002184363",
+      "accessed": "2026-10-10",
+      "product": "Sports Research D3 + K2, Plant-Based, 62.5 mcg/100 mcg, 60 Veggie Softgels",
+      "price_usd": 26.99,
+      "count": 60,
+      "unit": "softgel",
+      "per_unit": "2500 IU D3 + 100 mcg MK-7",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 13.49,
+      "monthly_usd_high": 13.49,
+      "monthly_usd": 13.49,
+      "read_via": "WebFetch of public product page",
+      "seller": "Sold & shipped by iHerb (Target marketplace)",
+      "note": "Serving size not shown on the Target page; 1 softgel per serving per the same product's label on Vitacost."
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/products/swanson-premium-vitamins-d3-k2-2-in-1-formula-60-veg-caps",
+      "accessed": "2026-10-10",
+      "product": "Swanson Premium Vitamins D3 & K2 - 2,000 IU & 75 mcg, 60 Veg Caps",
+      "price_usd": 15.79,
+      "count": 60,
+      "unit": "capsule",
+      "per_unit": "2000 IU D3 + 75 mcg MK-7",
+      "units_per_day_at_catalog_dose": [
+       2,
+       2
+      ],
+      "monthly_usd_low": 15.79,
+      "monthly_usd_high": 15.79,
+      "monthly_usd": 15.79,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "1 capsule gives 75 mcg K2 (below the 100 mcg floor), so 2/day (4000 IU + 150 mcg)."
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/naturesplus-vitamin-d3-k2-90-capsules-40843",
+      "accessed": "2026-10-10",
+      "product": "NaturesPlus Vitamin D3 & K2, 90 Capsules",
+      "price_usd": 25.03,
+      "count": 90,
+      "unit": "capsule",
+      "per_unit": "1000 IU D3 + 100 mcg MK-7",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 8.34,
+      "monthly_usd_high": 16.69,
+      "monthly_usd": 12.52,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "Same price ($25.03) at Swanson on 2026-10-10."
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10. Most D3+K2 combinations on sale are 5000 IU per unit (above the 4000 IU catalog maximum and the UL) or carry under 100 mcg K2; only products that hit the catalog dose were priced."
+   }
+  },
+  "methylcobalamin_b12": {
+   "name": "Methylcobalamin B12",
+   "catalog_dose": "1000 mcg sublingual daily",
+   "catalog_monthly_usd": 10,
+   "genotype_rule": "FUT2 rs602662 / TCN2 rs1801198",
+   "general_population_evidence": {
+    "grade": "C",
+    "summary": "In adults without a B12 deficiency, trials found that B12 does not improve memory, thinking or mood. Even in people with dementia and low B12, the evidence for a benefit is too thin to judge. B12 is clearly useful only when a blood test shows it is low, which is the lab_b12_oral product.",
+    "outcome": "Cognitive function, depressive symptoms, fatigue",
+    "effect": "Meta-analysis of 16 RCTs (6276 participants): no effect of B12 alone or B complex on any cognitive subdomain or on depression; fatigue could not be pooled (one trial).",
+    "population": "Adults without overt vitamin B12 deficiency or advanced neurological disease",
+    "population_scope": "general_adults",
+    "grade_rationale": "C: RCTs are null for the outcomes B12 is usually taken for, but no guideline recommends against it and no harm signal exists for B12 alone at this dose. Measured deficiency is grade A (lab_b12_oral).",
+    "sources": [
+     {
+      "pmid": "33809274",
+      "citation": "Markun S et al. Effects of Vitamin B12 Supplementation on Cognitive Function, Depressive Symptoms, and Fatigue: A Systematic Review, Meta-Analysis, and Meta-Regression. Nutrients 2021;13(3).",
+      "verified": true,
+      "what_it_shows": "Systematic review and meta-analysis of 16 RCTs (6276 participants) without overt B12 deficiency: no effect of B12 alone or B complex on cognitive function or depressive symptoms; the authors conclude B12 is likely ineffective for these outcomes."
+     },
+     {
+      "pmid": "12918012",
+      "citation": "Malouf R et al. Vitamin B12 for cognition. Cochrane Database Syst Rev 2003(3):CD004326.",
+      "verified": true,
+      "what_it_shows": "Cochrane review: two small RCTs in people with dementia and low serum B12 showed no significant effect on cognition; evidence of efficacy is insufficient, and no trials in people without dementia were found."
+     }
+    ],
+    "other_evidence": [
+     {
+      "pmid": "14616423",
+      "citation": "Sharabi A et al. Replacement therapy for vitamin B12 deficiency: comparison between the sublingual and oral route. Br J Clin Pharmacol 2003;56(6):635-8.",
+      "verified": true,
+      "what_it_shows": "RCT in 30 people with low B12: 500 mcg cobalamin taken sublingually or swallowed raised serum B12 equally; the sublingual route gives no advantage."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "FUT2 genotype vitamin B12 randomized (PubMed, 3 hits, all scanned: Mendelian randomization studies)",
+     "TCN2 genotype vitamin B12 randomized (3 hits, all scanned: association studies)",
+     "rs602662 supplementation (0 hits)",
+     "rs1801198 supplementation (1 hit, unrelated)",
+     "(transcobalamin OR TCN2 OR FUT2) polymorphism vitamin B12 supplementation response (0 hits)",
+     "transcobalamin 776C>G vitamin B12 supplementation (1 hit, unrelated)"
+    ],
+    "note": "No trial in which choosing or dosing B12 by FUT2 or TCN2 genotype improved an outcome, and no trial of response to B12 by these genotypes was found."
+   },
+   "safety": {
+    "summary": "No upper limit has been set for B12: no harm has been linked to high intakes from food or supplements in healthy people. Metformin and long-term acid-suppressing drugs lower B12, which is a reason to test B12, not to take it untested. A high-dose combination of folic acid, B6 and B12 worsened kidney decline in diabetic kidney disease; B12 alone was not tested.",
+    "upper_limit": "None set (IOM 1998: insufficient evidence for a UL; no adverse effects associated with excess B12 intake in healthy individuals)",
+    "interactions": [
+     {
+      "with": "Metformin (long-term)",
+      "severity": "monitor",
+      "action": "Measure serum B12 periodically on long-term metformin. In DPPOS, each year of metformin raised the odds of B12 deficiency (OR 1.13 per year).",
+      "source": {
+       "pmid": "26900641",
+       "citation": "Aroda VR et al. Long-term Metformin Use and Vitamin B12 Deficiency in the Diabetes Prevention Program Outcomes Study. J Clin Endocrinol Metab 2016;101(4):1754-61.",
+       "verified": true,
+       "what_it_shows": "DPP/DPPOS: low B12 was more common with metformin (4.3% vs 2.3% at 5 years); the authors advise considering routine B12 testing in metformin-treated patients."
+      }
+     },
+     {
+      "with": "Proton pump inhibitors and H2-receptor antagonists (2+ years)",
+      "severity": "monitor",
+      "action": "Long-term acid suppression is associated with B12 deficiency (PPI OR 1.65; H2RA OR 1.25); test B12 rather than supplement blind.",
+      "source": {
+       "pmid": "24327038",
+       "citation": "Lam JR et al. Proton pump inhibitor and histamine 2 receptor antagonist use and vitamin B12 deficiency. JAMA 2013;310(22):2435-42.",
+       "verified": true,
+       "what_it_shows": "Case-control study: 2 or more years of PPI or H2RA use was associated with vitamin B12 deficiency, more strongly at higher PPI doses."
+      }
+     },
+     {
+      "with": "Diabetic kidney disease, when B12 is combined with high-dose folic acid and B6",
+      "severity": "caution",
+      "action": "Do not stack B12 with high-dose folic acid (2.5 mg) and B6 (25 mg) in diabetic nephropathy: that combination sped GFR loss and doubled vascular events. B12 alone was not tested.",
+      "source": {
+       "pmid": "20424250",
+       "citation": "House AA et al. Effect of B-vitamin therapy on progression of diabetic nephropathy: a randomized controlled trial. JAMA 2010;303(16):1603-9.",
+       "verified": true,
+       "what_it_shows": "DIVINe RCT (238 patients with diabetic nephropathy): folic acid 2.5 mg + B6 25 mg + B12 1 mg daily caused greater GFR decline (-5.8 mL/min/1.73 m2 vs placebo) and more vascular events (HR 2.0)."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "23193625",
+      "citation": ". Dietary Reference Intakes for Thiamin, Riboflavin, Niacin, Vitamin B(6), Folate, Vitamin B(12), Pantothenic Acid, Biotin, and Choline (1998).",
+      "verified": true,
+      "what_it_shows": "Full text (B12 chapter) read at nationalacademies.org/read/6015/chapter/11 on 2026-10-10: 'No adverse effects have been associated with excess B12 intake from food or supplements in healthy individuals'; 'There is not sufficient scientific evidence to set a Tolerable Upper Intake Level (UL) for vitamin B12'.",
+      "url": "https://www.nationalacademies.org/read/6015/chapter/11"
+     }
+    ],
+    "blocked": [
+     "NIH ODS Vitamin B12 fact sheet (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 3.24,
+    "monthly_usd_range": [
+     2.05,
+     5.0
+    ],
+    "catalog_monthly_usd": 10,
+    "n_sources": 3,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/now-foods-methyl-b-12-1-000-mcg-100-lozenges-449",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Methyl B-12, 1,000 mcg, 100 Lozenges",
+      "price_usd": 6.84,
+      "count": 100,
+      "unit": "lozenge",
+      "per_unit": "1000 mcg methylcobalamin",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.05,
+      "monthly_usd_high": 2.05,
+      "monthly_usd": 2.05,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/jarrow-formulas-inc-methyl-b-12-methylcobalamin-1000-mcg-100-lozenges",
+      "accessed": "2026-10-10",
+      "product": "Jarrow Formulas Methyl B-12 - Lemon, 1,000 mcg, 100 chewable tablets",
+      "price_usd": 10.79,
+      "count": 100,
+      "unit": "chewable tablet",
+      "per_unit": "1000 mcg methylcobalamin",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 3.24,
+      "monthly_usd_high": 3.24,
+      "monthly_usd": 3.24,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/natrol-methyl-b12-1000mg-multivitamin-tablets-60ct/-/A-95056533",
+      "accessed": "2026-10-10",
+      "product": "Natrol Methyl B12 Tablets - 60ct (label: 1000 mcg methylcobalamin per chewable tablet)",
+      "price_usd": 9.99,
+      "count": 60,
+      "unit": "chewable tablet",
+      "per_unit": "1000 mcg methylcobalamin",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 5.0,
+      "monthly_usd_high": 5.0,
+      "monthly_usd": 5.0,
+      "read_via": "WebFetch of public product page",
+      "note": "Title says '1000mg'; the label on the page reads 1000 mcg."
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method). The sourced median is about a third of the $10 catalog figure."
+   }
+  },
+  "iron_bisglycinate": {
+   "name": "Gentle Iron (ferrous bisglycinate)",
+   "catalog_dose": "18-25 mg elemental iron daily",
+   "catalog_monthly_usd": 8,
+   "genotype_rule": "TMPRSS6 rs855791",
+   "general_population_evidence": {
+    "grade": "B",
+    "summary": "In menstruating women, daily iron cut the risk of anemia by about 60% and of iron deficiency by about 40%, raised hemoglobin, improved exercise performance and seemed to reduce fatigue, at the cost of more stomach upset. No such benefit has been shown in men or post-menopausal women whose iron is normal. The bisglycinate form caused fewer stomach side effects than other iron salts in pregnancy trials.",
+    "outcome": "Anemia, iron deficiency, hemoglobin, exercise performance, fatigue",
+    "effect": "Anemia RR 0.39 (0.25-0.60; moderate quality); hemoglobin +5.3 g/L (high quality); iron deficiency RR 0.62; GI side effects RR 1.99. Bisglycinate vs other iron in pregnancy: hemoglobin SMD +0.54, GI adverse events IRR 0.36.",
+    "population": "Menstruating women (67 trials, 8506 women; any dose, 5+ days/week). Not shown for men or post-menopausal women with normal iron.",
+    "population_scope": "defined_population",
+    "grade_rationale": "B: a Cochrane review shows benefit on anemia and iron deficiency in a defined, non-disease group. The TMPRSS6 rule selects people of any sex, and for iron-replete men and post-menopausal women (RDA 8 mg/day) there is no shown benefit. Ferritin, not genotype, is the basis for an iron decision.",
+    "sources": [
+     {
+      "pmid": "27087396",
+      "citation": "Low MS et al. Daily iron supplementation for improving anemia, iron status and health in menstruating women. Cochrane Database Syst Rev 2016;4(4):CD009747.",
+      "verified": true,
+      "what_it_shows": "Cochrane review (67 trials, 8506 menstruating women): daily iron reduced anemia (RR 0.39) and iron deficiency (RR 0.62), raised hemoglobin (+5.3 g/L), improved exercise performance and appeared to reduce fatigue; more GI side effects (RR 1.99), constipation (RR 2.07) and diarrhea (RR 2.13)."
+     },
+     {
+      "pmid": "36728680",
+      "citation": "Fischer JAJ et al. The effects of oral ferrous bisglycinate supplementation on hemoglobin and ferritin concentrations in adults and children: a systematic review and meta-analysis of randomized controlled trials. Nutr Rev 2023;81(8):904-920.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 17 RCTs: ferrous bisglycinate vs other iron supplements for 4-20 weeks gave higher hemoglobin in pregnant women (SMD 0.54 g/dL) and fewer GI adverse events (IRR 0.36); no difference in children; too few trials in men and non-pregnant women."
+     }
+    ],
+    "other_evidence": [
+     {
+      "pmid": "25057538",
+      "citation": ". Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and Zinc (2001).",
+      "verified": true,
+      "what_it_shows": "IOM 2001 iron chapter, read at nationalacademies.org on 2026-10-10: the RDA is 8 mg/day for men and post-menopausal women and 18 mg/day for premenopausal women.",
+      "url": "https://www.nationalacademies.org/read/10026/chapter/11"
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "TMPRSS6 genotype iron randomized (PubMed, 13 hits, all titles scanned)",
+     "rs855791 supplementation (3 hits, scanned)",
+     "TMPRSS6 polymorphism response to oral iron supplementation (1 hit)",
+     "TMPRSS6 iron supplementation trial hemoglobin response genotype (0 hits)"
+    ],
+    "note": "No genotype-guided iron trial. TMPRSS6 V736A (rs855791) was more frequent in people whose iron-deficiency anemia responded only partly to oral iron (Poggiali 2015, PMID 25557470), an association study, not a trial.",
+    "related_pmids_verified": [
+     "25557470"
+    ]
+   },
+   "safety": {
+    "summary": "The adult upper limit is 45 mg/day, so 18-25 mg is within it. Stomach upset and constipation are the common side effects. Iron should be avoided in hemochromatosis, which GenomeLens screens for. It blocks absorption of levothyroxine and of quinolone and tetracycline antibiotics, so doses must be spaced. Accidental iron overdose used to be a leading cause of poisoning deaths in young children.",
+    "upper_limit": "45 mg/day elemental iron for adults (IOM 2001)",
+    "interactions": [
+     {
+      "with": "Hereditary hemochromatosis (HFE) or any iron overload",
+      "severity": "avoid",
+      "action": "Do not take iron supplements; the GenomeLens safety layer reads HFE and removes iron when it applies.",
+      "source": {
+       "pmid": "21452290",
+       "citation": "Bacon BR et al. Diagnosis and management of hemochromatosis: 2011 practice guideline by the American Association for the Study of Liver Diseases. Hepatology 2011;54(1):328-43.",
+       "verified": true,
+       "what_it_shows": "AASLD 2011 hemochromatosis guideline (full text PMC3149125): 'Vitamin C supplements and iron supplements should be avoided.'"
+      }
+     },
+     {
+      "with": "Levothyroxine",
+      "severity": "separate",
+      "action": "Take levothyroxine at least 4 hours before or after iron.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e11ad30-1041-4520-10b0-8f9d30d30fcc",
+       "citation": "SYNTHROID (levothyroxine sodium) tablet label, AbbVie, DailyMed (effective 2024-02-20)",
+       "verified": true,
+       "what_it_shows": "Iron and calcium supplements can decrease levothyroxine absorption; administer at least 4 hours before or after drugs that interfere with absorption."
+      }
+     },
+     {
+      "with": "Ciprofloxacin and other fluoroquinolones",
+      "severity": "separate",
+      "action": "Take ciprofloxacin at least 2 hours before or 6 hours after iron.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b3d22dc-df09-4910-8c9b-1204eeedbd68",
+       "citation": "Ciprofloxacin tablet label, Hikma, DailyMed (effective 2026-10-06)",
+       "verified": true,
+       "what_it_shows": "Ciprofloxacin should be taken at least two hours before or six hours after products containing calcium, iron or zinc."
+      }
+     },
+     {
+      "with": "Tetracyclines (doxycycline, minocycline)",
+      "severity": "separate",
+      "action": "Space iron well away from the antibiotic dose (absorption of tetracyclines is impaired by iron).",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=656ccfe8-dd25-474a-9306-e44e511d7acd",
+       "citation": "Doxycycline hyclate tablet label, PD-Rx, DailyMed (effective 2026-10-06)",
+       "verified": true,
+       "what_it_shows": "Absorption of tetracyclines is impaired by antacids containing aluminum, calcium or magnesium, and iron-containing preparations."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "25057538",
+      "citation": ". Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and Zinc (2001).",
+      "verified": true,
+      "what_it_shows": "IOM 2001 iron chapter, read at nationalacademies.org on 2026-10-10: 'The Tolerable Upper Intake Level (UL) for adults is 45 mg/day of iron, a level based on gastrointestinal distress as an adverse effect.'",
+      "url": "https://www.nationalacademies.org/read/10026/chapter/11"
+     },
+     {
+      "pmid": "15939855",
+      "citation": "Tenenbein M. Unit-dose packaging of iron supplements and reduction of iron poisoning in young children. Arch Pediatr Adolesc Med 2005;159(6):557-60.",
+      "verified": true,
+      "what_it_shows": "US poison-center data: after unit-dose packaging of iron supplements, iron-poisoning deaths in children under 6 fell from 29 to 1; keep iron out of children's reach."
+     },
+     {
+      "pmid": "1443969",
+      "citation": "Campbell NR et al. Ferrous sulfate reduces thyroxine efficacy in patients with hypothyroidism. Ann Intern Med 1992;117(12):1010-3.",
+      "verified": true,
+      "what_it_shows": "Ferrous sulfate taken with thyroxine raised mean TSH from 1.6 to 5.4 mU/L over 12 weeks in 14 hypothyroid patients."
+     },
+     {
+      "pmid": "27087396",
+      "citation": "Low MS et al. Daily iron supplementation for improving anemia, iron status and health in menstruating women. Cochrane Database Syst Rev 2016;4(4):CD009747.",
+      "verified": true,
+      "what_it_shows": "GI side effects of daily iron in menstruating women (RR 1.99), constipation (RR 2.07), diarrhea (RR 2.13)."
+     }
+    ],
+    "blocked": [
+     "NIH ODS Iron fact sheet (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 3.12,
+    "monthly_usd_range": [
+     2.28,
+     8.0
+    ],
+    "catalog_monthly_usd": 8,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/now-foods-iron-18-mg-120-veg-capsules-10481",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Iron 18 mg (Ferrochel ferrous bisglycinate), 120 Veg Capsules",
+      "price_usd": 9.13,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "18 mg elemental iron",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.28,
+      "monthly_usd_high": 2.28,
+      "monthly_usd": 2.28,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/solgar-gentle-iron-25-mg-180-veg-caps",
+      "accessed": "2026-10-10",
+      "product": "Solgar Gentle Iron 25 mg (iron bisglycinate chelate), 180 Veg Caps",
+      "price_usd": 16.44,
+      "count": 180,
+      "unit": "capsule",
+      "per_unit": "25 mg elemental iron",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.74,
+      "monthly_usd_high": 2.74,
+      "monthly_usd": 2.74,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/solgar-gentle-iron-25-mg-180-vegetable-capsules/-/A-1002587524",
+      "accessed": "2026-10-10",
+      "product": "Solgar Gentle Iron, 25 mg, 180 Vegetable Capsules",
+      "price_usd": 20.99,
+      "count": 180,
+      "unit": "capsule",
+      "per_unit": "25 mg elemental iron (as iron bisglycinate chelate)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 3.5,
+      "monthly_usd_high": 3.5,
+      "monthly_usd": 3.5,
+      "read_via": "WebFetch of public product page",
+      "seller": "Sold & shipped by iHerb (Target marketplace)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/thorne-iron-bisglycinate-60-capsules-25-mg-per-capsule-52838",
+      "accessed": "2026-10-10",
+      "product": "Thorne Iron Bisglycinate, 60 Capsules (25 mg per capsule)",
+      "price_usd": 16.0,
+      "count": 60,
+      "unit": "capsule",
+      "per_unit": "25 mg elemental iron (Ferrochel)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 8.0,
+      "monthly_usd_high": 8.0,
+      "monthly_usd": 8.0,
+      "read_via": "public Shopify product JSON (curl)"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method). Three of four products cost $2-4 a month; the premium Thorne product sets the $8 high end, which matches the catalog figure."
+   }
+  },
+  "epa_dha": {
+   "name": "EPA/DHA (fish or algal oil)",
+   "catalog_dose": "1.5-2 g EPA+DHA daily",
+   "catalog_monthly_usd": 22,
+   "genotype_rule": "FADS1 rs174547",
+   "general_population_evidence": {
+    "grade": "D",
+    "summary": "Across 86 trials, extra omega-3 made little or no difference to death, heart attack or stroke, with at most a slight reduction in coronary events. VITAL's 1 g a day did not lower major cardiovascular events or cancer. In cardiovascular trials, doses above 1 g a day raised the risk of atrial fibrillation by about half, and the catalog's 1.5-2 g is in that range. Omega-3 does lower triglycerides by about 15%, but that is a blood marker, not an outcome.",
+    "outcome": "All-cause and cardiovascular mortality, cardiovascular events, coronary events; atrial fibrillation (harm)",
+    "effect": "Cochrane 2020: all-cause mortality RR 0.97 (0.93-1.01), CV events RR 0.96 (0.92-1.01), CHD events RR 0.91 (0.85-0.97, low certainty), triglycerides about -15%. VITAL 1 g/day: major CV events HR 0.92 (0.80-1.06). AF in CV outcome RCTs: HR 1.25 overall, 1.49 (1.04-2.15) for >1 g/day, HR 1.11 per extra 1 g/day.",
+    "population": "Adults at varying cardiovascular risk (Cochrane, 86 RCTs, 162,796 participants); US men 50+ and women 55+ (VITAL); CV outcome trial participants, mean age 65 (AF meta-analysis)",
+    "population_scope": "general_adults",
+    "grade_rationale": "D: hard-outcome RCTs are null or near-null, and there is an RCT harm signal (atrial fibrillation) at doses above 1 g/day, which covers the 1.5-2 g catalog dose. Prescription icosapent ethyl 4 g/day cut MACE in statin-treated patients with high triglycerides (REDUCE-IT, PMID 30415628); that is a different product and dose and does not grade over-the-counter fish oil.",
+    "sources": [
+     {
+      "pmid": "32114706",
+      "citation": "Abdelhamid AS et al. Omega-3 fatty acids for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev 2020;3(3):CD003177.",
+      "verified": true,
+      "what_it_shows": "Cochrane review of 86 RCTs (162,796 participants): increasing long-chain omega-3 has little or no effect on all-cause mortality, cardiovascular mortality, cardiovascular events, stroke or arrhythmia; it may slightly reduce CHD events (low certainty) and lowers triglycerides by about 15%."
+     },
+     {
+      "pmid": "30415637",
+      "citation": "Manson JE et al. Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer. N Engl J Med 2019;380(1):23-32 [VITAL].",
+      "verified": true,
+      "what_it_shows": "VITAL, 25,871 adults: marine n-3 1 g/day for 5.3 years did not lower major cardiovascular events (HR 0.92) or invasive cancer (HR 1.03); no excess bleeding."
+     },
+     {
+      "pmid": "34612056",
+      "citation": "Gencer B et al. Effect of Long-Term Marine ɷ-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis. Circulation 2021;144(25):1981-1990.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 7 cardiovascular-outcome RCTs (81,210 patients): marine omega-3 raised atrial fibrillation risk (HR 1.25); HR 1.49 in trials testing >1 g/day vs 1.12 for <=1 g/day; HR 1.11 per 1 g/day higher dose."
+     }
+    ],
+    "other_evidence": [
+     {
+      "pmid": "30415628",
+      "citation": "Bhatt DL et al. Cardiovascular Risk Reduction with Icosapent Ethyl for Hypertriglyceridemia. N Engl J Med 2019;380(1):11-22 [REDUCE-IT].",
+      "verified": true,
+      "what_it_shows": "REDUCE-IT: prescription icosapent ethyl (pure EPA) 4 g/day reduced the primary MACE composite (HR 0.75) in 8179 statin-treated patients with triglycerides 135-499 mg/dL and CVD or diabetes. A different product and dose; not used to grade this product."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "FADS1 genotype fish oil randomized (PubMed, 18 hits, all scanned)",
+     "FADS1 genotype omega-3 randomized (23 hits, all scanned)",
+     "rs174547 supplementation (2 hits)"
+    ],
+    "note": "No trial dosed fish oil by FADS1 rs174547 and improved an outcome. The closest evidence is two post-hoc analyses of a different FADS-cluster variant (the FADS2 insertion-deletion rs66698963): in the seAFOod trial, I-allele carriers given EPA had fewer colorectal polyps (Sun 2024, PMID 38879016), and in the ADORE pregnancy trial, I-allele carriers given 1000 mg/day DHA had less early preterm birth (Li 2026, PMID 42848825). The authors call these hypotheses for prospective testing. A genotype-recruited trial of plant oils measured only metabolic markers (Lankinen 2021, PMID 33548080), and giving people their FADS1 result changed omega-3 intake only as diet advice (Roke 2017, PMID 28272299).",
+    "related_pmids_verified": [
+     "38879016",
+     "42848825",
+     "33548080",
+     "28272299"
+    ]
+   },
+   "safety": {
+    "summary": "At 1.5-2 g a day the main signal is atrial fibrillation, which is more common in trials above 1 g a day and more frequent in people who already have AF. Omega-3 can prolong bleeding time. Pooled trials show no overall rise in bleeding, except with high-dose purified EPA, so anyone on anticoagulants or antiplatelets should be monitored. Fish oil should be used with caution in fish or shellfish allergy; algal oil avoids this.",
+    "interactions": [
+     {
+      "with": "Anticoagulants and antiplatelet drugs (warfarin, DOACs, clopidogrel, aspirin)",
+      "severity": "monitor",
+      "action": "Tell the prescriber; monitor periodically. Omega-3 may prolong bleeding time. Across 11 RCTs (120,643 patients) bleeding was not increased overall (RR 1.09), but high-dose purified EPA raised it (about +0.6% absolute).",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75",
+       "citation": "LOVAZA (omega-3-acid ethyl esters) capsule label, DailyMed (effective 2026-03-09)",
+       "verified": true,
+       "what_it_shows": "Section 7: omega-3-acids may prolong bleeding time; patients taking LOVAZA with an anticoagulant or other drug affecting coagulation (e.g. anti-platelet agents) should be monitored periodically."
+      }
+     },
+     {
+      "with": "Atrial fibrillation or flutter (history or high risk)",
+      "severity": "caution",
+      "action": "Discuss with a clinician before taking more than 1 g/day. Recurrences may be more frequent in paroxysmal or persistent AF, and new-onset AF risk was higher in RCTs above 1 g/day (HR 1.49, PMID 34612056; mostly high-cardiovascular-risk populations).",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75",
+       "citation": "LOVAZA (omega-3-acid ethyl esters) capsule label, DailyMed (effective 2026-03-09)",
+       "verified": true,
+       "what_it_shows": "There is a possible association between LOVAZA and more frequent recurrences of symptomatic atrial fibrillation or flutter in patients with paroxysmal or persistent atrial fibrillation, particularly within the first months of initiating therapy."
+      }
+     },
+     {
+      "with": "Fish or shellfish allergy",
+      "severity": "caution",
+      "action": "Prefer algal oil; use fish oil with caution.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75",
+       "citation": "LOVAZA (omega-3-acid ethyl esters) capsule label, DailyMed (effective 2026-03-09)",
+       "verified": true,
+       "what_it_shows": "LOVAZA should be used with caution in patients with known hypersensitivity to fish and/or shellfish."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "38742535",
+      "citation": "Javaid M et al. Bleeding Risk in Patients Receiving Omega-3 Polyunsaturated Fatty Acids: A Systematic Review and Meta-Analysis of Randomized Clinical Trials. J Am Heart Assoc 2024;13(10):e032390.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 11 RCTs (120,643 patients): no overall increase in bleeding with omega-3 (RR 1.09, 0.91-1.31); high-dose purified EPA raised relative bleeding risk by about 50% (absolute +0.6%)."
+     },
+     {
+      "pmid": "34612056",
+      "citation": "Gencer B et al. Effect of Long-Term Marine ɷ-3 Fatty Acids Supplementation on the Risk of Atrial Fibrillation in Randomized Controlled Trials of Cardiovascular Outcomes: A Systematic Review and Meta-Analysis. Circulation 2021;144(25):1981-1990.",
+      "verified": true,
+      "what_it_shows": "AF risk rises with omega-3 dose in cardiovascular RCTs."
+     },
+     {
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=21cfa4ce-0b05-47ed-b268-339eb1b83b75",
+      "citation": "LOVAZA (omega-3-acid ethyl esters) capsule label, DailyMed (effective 2026-03-09)",
+      "verified": true,
+      "what_it_shows": "Possible association with more frequent recurrences of symptomatic AF or flutter in patients with paroxysmal or persistent AF; may prolong bleeding time; caution in fish/shellfish hypersensitivity. (Prescription 4 g/day product; used here for class warnings.)"
+     }
+    ],
+    "blocked": [
+     "NIH ODS Omega-3 fact sheet (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 18.89,
+    "monthly_usd_range": [
+     9.65,
+     34.4
+    ],
+    "catalog_monthly_usd": 22,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/now-foods-ultra-omega-3-fish-oil-180-softgels-8341",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Ultra Omega-3 Fish Oil, 180 Softgels",
+      "price_usd": 28.94,
+      "count": 180,
+      "unit": "softgel",
+      "per_unit": "750 mg EPA+DHA (500 EPA / 250 DHA)",
+      "units_per_day_at_catalog_dose": [
+       2,
+       2
+      ],
+      "monthly_usd_low": 9.65,
+      "monthly_usd_high": 9.65,
+      "monthly_usd": 9.65,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "2 softgels = 1.5 g; 3 would be 2.25 g, above the 2 g catalog maximum. Same product $30.59 at Swanson on 2026-10-10."
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/life-extension-mega-epa-dha-120-sgels-le388",
+      "accessed": "2026-10-10",
+      "product": "Life Extension Mega EPA/DHA, 120 Softgels",
+      "price_usd": 23.25,
+      "count": 120,
+      "unit": "softgel",
+      "per_unit": "600 mg EPA+DHA (720 EPA + 480 DHA per 2 softgels)",
+      "units_per_day_at_catalog_dose": [
+       3,
+       3
+      ],
+      "monthly_usd_low": 17.44,
+      "monthly_usd_high": 17.44,
+      "monthly_usd": 17.44,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price",
+      "note": "3 softgels = 1.8 g."
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/sports-research-omega-3-fish-oil-triple-strength-120-softgels-109322",
+      "accessed": "2026-10-10",
+      "product": "Sports Research Omega-3 Fish Oil, Triple Strength, 120 Softgels",
+      "price_usd": 40.67,
+      "count": 120,
+      "unit": "softgel",
+      "per_unit": "1000 mg EPA+DHA (690 EPA / 310 DHA)",
+      "units_per_day_at_catalog_dose": [
+       2,
+       2
+      ],
+      "monthly_usd_low": 20.34,
+      "monthly_usd_high": 20.34,
+      "monthly_usd": 20.34,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/nordic-naturals-ultimate-omega-3-fish-oil-supplement-softgels/-/A-91842166",
+      "accessed": "2026-10-10",
+      "product": "Nordic Naturals Ultimate Omega 3 Fish Oil Supplement Softgels - 120ct",
+      "price_usd": 45.86,
+      "count": 120,
+      "unit": "softgel",
+      "per_unit": "550 mg EPA+DHA (650 EPA + 450 DHA per 2 softgels)",
+      "units_per_day_at_catalog_dose": [
+       3,
+       3
+      ],
+      "monthly_usd_low": 34.4,
+      "monthly_usd_high": 34.4,
+      "monthly_usd": 34.4,
+      "read_via": "WebFetch of public product page",
+      "note": "3 softgels = 1.65 g; seller not shown on page."
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method), counted by EPA+DHA per softgel. A typical '1000 mg fish oil' softgel holds far less: Nature Made Burp Less Ultra Omega 3 1000 mg (Target, $21.99/150) has 500 mg EPA+DHA per 2 softgels, so 6-8 softgels a day would be needed (about $26-35 a month); it is not in the median."
+   }
+  },
+  "zinc_picolinate": {
+   "name": "Zinc Picolinate",
+   "catalog_dose": "15 mg elemental zinc daily",
+   "catalog_monthly_usd": 7,
+   "genotype_rule": "SHBG rs1799941",
+   "general_population_evidence": {
+    "grade": "C",
+    "summary": "Taken daily to prevent colds, zinc made little or no difference to the risk of catching one. Lowered blood sugar markers in pooled trials are biomarkers, not outcomes. No randomized trial was found showing that zinc changes testosterone or SHBG in men with normal zinc, which is the premise of the SHBG rule.",
+    "outcome": "Common cold incidence (prevention); glycemic markers (surrogate); testosterone/SHBG (no trial found)",
+    "effect": "Cold prevention: RR 0.93 (0.85-1.01; 9 trials, 1449 participants; low certainty). Glycemic markers: fasting glucose -14 mg/dL, HbA1c -0.55% across 32 interventions (surrogate).",
+    "population": "Adults and children in zinc cold-prevention trials (mixed doses and forms); people with or at risk of diabetes in the glycemic meta-analysis",
+    "population_scope": "general_adults",
+    "grade_rationale": "C: the patient-relevant outcome tested (cold prevention) is null, other benefits are surrogate markers only, and nothing tests the SHBG/free-testosterone premise. Zinc-lozenge treatment trials (45-276 mg/day for days) are a different use and are not carried across to 15 mg/day.",
+    "sources": [
+     {
+      "pmid": "38719213",
+      "citation": "Nault D et al. Zinc for prevention and treatment of the common cold. Cochrane Database Syst Rev 2024;5(5):CD014914.",
+      "verified": true,
+      "what_it_shows": "Cochrane 2024 (34 trials, 8526 participants): zinc may have little or no effect on preventing colds (RR 0.93, 0.85-1.01, low certainty); it may shorten colds when used as treatment, mostly with high-dose lozenges, with more non-serious adverse events."
+     },
+     {
+      "pmid": "31161192",
+      "citation": "Wang X et al. Zinc supplementation improves glycemic control for diabetes prevention and management: a systematic review and meta-analysis of randomized controlled trials. Am J Clin Nutr 2019;110(1):76-90.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 32 placebo-controlled interventions (1700 participants): zinc lowered fasting glucose, 2-h glucose, insulin, HOMA-IR, HbA1c (-0.55%) and hs-CRP; surrogate markers only."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "SHBG genotype zinc randomized (PubMed, 0 hits)",
+     "rs1799941 zinc (0 hits)",
+     "(SHBG OR sex hormone-binding globulin) polymorphism zinc supplementation (0 hits)",
+     "zinc supplementation sex hormone-binding globulin free testosterone men trial (0 hits)",
+     "zinc supplementation serum testosterone randomized controlled trial[pt] (4 hits, none in men with normal zinc status)"
+    ],
+    "note": "No trial of zinc chosen by SHBG genotype, and no RCT in zinc-replete men showing that zinc changes SHBG or free testosterone, was found."
+   },
+   "safety": {
+    "summary": "The adult upper limit is 40 mg a day, and 15 mg sits well below it. Long-term high zinc lowers copper. Case reports of zinc-induced copper-deficiency anemia and low white-cell counts involve about 50 mg a day or more and recover when the zinc is stopped. Zinc blocks absorption of quinolone and tetracycline antibiotics and of penicillamine, so doses must be spaced.",
+    "upper_limit": "40 mg/day zinc for adults (IOM 2001)",
+    "interactions": [
+     {
+      "with": "Ciprofloxacin and other fluoroquinolones",
+      "severity": "separate",
+      "action": "Take ciprofloxacin at least 2 hours before or 6 hours after zinc.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b3d22dc-df09-4910-8c9b-1204eeedbd68",
+       "citation": "Ciprofloxacin tablet label, Hikma, DailyMed (effective 2026-10-06)",
+       "verified": true,
+       "what_it_shows": "Ciprofloxacin should be taken at least two hours before or six hours after products containing calcium, iron or zinc."
+      }
+     },
+     {
+      "with": "Tetracyclines",
+      "severity": "separate",
+      "action": "Space zinc well away from the antibiotic dose.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=02e88b4a-57ae-4ef6-ba48-97c657202b94",
+       "citation": "Tetracycline hydrochloride capsule label, Bryant Ranch Prepack, DailyMed (effective 2026-08-11)",
+       "verified": true,
+       "what_it_shows": "Absorption of tetracyclines is impaired by antacids containing aluminum, calcium or magnesium and preparations containing iron, zinc, or sodium bicarbonate."
+      }
+     },
+     {
+      "with": "Penicillamine",
+      "severity": "separate",
+      "action": "Take penicillamine at least 1 hour apart from zinc (on an empty stomach).",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1320f46b-e243-4e93-b9c9-ad8eb7828de5",
+       "citation": "Penicillamine capsule label, Breckenridge, DailyMed (effective 2026-08-14)",
+       "verified": true,
+       "what_it_shows": "Penicillamine should be given at least 1 hour apart from any other drug, food, milk, antacid, zinc, or iron-containing preparation."
+      }
+     },
+     {
+      "with": "Copper status (long-term use, other zinc sources, denture creams)",
+      "severity": "monitor",
+      "action": "Keep total zinc under 40 mg/day. If unexplained anemia or neutropenia appears, check copper and zinc.",
+      "source": {
+       "pmid": "42087025",
+       "citation": "Dutta A et al. Zinc-Induced Hematologic Toxicities: A Systematic Review of Descriptive Studies. Biol Trace Elem Res 2026;204(9):6628-6642.",
+       "verified": true,
+       "what_it_shows": "Systematic review of 37 cases: zinc-induced anemia, neutropenia and leukopenia with low serum copper, at about 50 to over 1500 mg/day; mostly reversible after stopping zinc and giving copper."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "25057538",
+      "citation": ". Dietary Reference Intakes for Vitamin A, Vitamin K, Arsenic, Boron, Chromium, Copper, Iodine, Iron, Manganese, Molybdenum, Nickel, Silicon, Vanadium, and Zinc (2001).",
+      "verified": true,
+      "what_it_shows": "IOM 2001 zinc chapter, read at nationalacademies.org on 2026-10-10: adult UL 40 mg/day; adverse effects of chronic supplemental zinc include suppression of immune response, lower HDL cholesterol and reduced copper status; RDA 11 mg/day men, 8 mg/day women.",
+      "url": "https://www.nationalacademies.org/read/10026/chapter/14"
+     },
+     {
+      "pmid": "42087025",
+      "citation": "Dutta A et al. Zinc-Induced Hematologic Toxicities: A Systematic Review of Descriptive Studies. Biol Trace Elem Res 2026;204(9):6628-6642.",
+      "verified": true,
+      "what_it_shows": "Zinc-induced hematologic toxicity is uncommon, dose-related (reported doses about 50 mg/day and up) and largely reversible."
+     }
+    ],
+    "blocked": [
+     "NIH ODS Zinc fact sheet (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 7.5,
+    "monthly_usd_range": [
+     6.75,
+     7.5
+    ],
+    "catalog_monthly_usd": 7,
+    "n_sources": 3,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/thorne-zinc-picolinate-15-mg-60-capsules-18476",
+      "accessed": "2026-10-10",
+      "product": "Thorne Zinc Picolinate, 15 mg, 60 Capsules",
+      "price_usd": 15.0,
+      "count": 60,
+      "unit": "capsule",
+      "per_unit": "15 mg zinc (as picolinate)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 7.5,
+      "monthly_usd_high": 7.5,
+      "monthly_usd": 7.5,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/pure-encapsulations-zinc-15-60-capsules-15-mg-per-capsule-158042",
+      "accessed": "2026-10-10",
+      "product": "Pure Encapsulations Zinc 15, 60 Capsules",
+      "price_usd": 13.5,
+      "count": 60,
+      "unit": "capsule",
+      "per_unit": "15 mg zinc (as picolinate)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 6.75,
+      "monthly_usd_high": 6.75,
+      "monthly_usd": 6.75,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/thorne-zinc-picolinate-15mg-highly-absorbable-zinc-supplement-supports-wellness-immune-system-eye-skin-and-reproductive-health-60-capsules/-/A-89519472",
+      "accessed": "2026-10-10",
+      "product": "THORNE Zinc Picolinate 15mg - 60 Capsules",
+      "price_usd": 15.0,
+      "count": 60,
+      "unit": "capsule",
+      "per_unit": "15 mg zinc (as picolinate)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 7.5,
+      "monthly_usd_high": 7.5,
+      "monthly_usd": 7.5,
+      "read_via": "WebFetch of public product page",
+      "seller": "Sold & shipped by Pattern (Target marketplace)"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method). Swanson sells zinc picolinate only at 22 mg and 50 mg (from $4.90-$9.79 for 60), so no 15 mg Swanson product could be priced. Picolinate at 15 mg is a premium-brand format, and a 50 mg tablet is never priced as if it were 15 mg."
+   }
+  },
+  "curcumin": {
+   "name": "Curcumin (with piperine or phytosome)",
+   "catalog_dose": "500-1000 mg curcuminoids daily",
+   "catalog_monthly_usd": 20,
+   "genotype_rule": "IL6 rs1800795",
+   "general_population_evidence": {
+    "grade": "C",
+    "certainty": "low",
+    "summary": "In knee osteoarthritis, short trials of turmeric or curcumin extracts reduced pain and improved function more than placebo, about as much as NSAIDs, but the trials are small, short (up to 16 weeks) and very inconsistent. NCCIH calls the evidence positive but preliminary. For general 'inflammation', curcumin lowers CRP and IL-6 in blood tests, but no clinical outcome has been shown.",
+    "outcome": "Knee osteoarthritis pain and physical function (up to 16 weeks)",
+    "effect": "Pain SMD -0.82 (-1.17 to -0.47) and function SMD -0.75 vs placebo across 16 RCTs (1810 adults), I2 86-90%; similar to NSAIDs. Inflammatory markers: CRP -0.58 mg/L, IL-6 -1.31 pg/mL (surrogates).",
+    "population": "Adults with knee osteoarthritis",
+    "population_scope": "disease_population",
+    "grade_rationale": "C under this file's rules (low-quality or inconclusive RCT evidence): the knee-OA pain benefit is consistent across meta-analyses but low certainty, short-term (up to 16 weeks), highly heterogeneous (I2 86-90%) and at moderate risk of bias, and NCCIH calls it initial evidence needing higher-quality trials. It is the strongest C in this file: higher-certainty knee-OA trials would make it B for that population. The IL6 rule selects people without OA, for whom the evidence is surrogate markers only. Trial products varied (95% curcuminoid extracts with or without piperine, and some non-standardized Curcuma longa extracts).",
+    "sources": [
+     {
+      "pmid": "33511486",
+      "citation": "Wang Z et al. Efficacy and Safety of Turmeric Extracts for the Treatment of Knee Osteoarthritis: a Systematic Review and Meta-analysis of Randomized Controlled Trials. Curr Rheumatol Rep 2021;23(2):11.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 16 RCTs (1810 adults with knee OA, up to 16 weeks): turmeric extracts reduced knee pain (SMD -0.82) and improved function (SMD -0.75) vs placebo, with effects similar to NSAIDs; very high heterogeneity and moderate risk of bias."
+     },
+     {
+      "pmid": "28470851",
+      "citation": "Onakpoya IJ et al. Effectiveness of curcuminoids in the treatment of knee osteoarthritis: a systematic review and meta-analysis of randomized clinical trials. Int J Rheum Dis 2017;20(4):420-433.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of curcuminoid RCTs in knee OA: some benefit on pain and quality of life, less pain relief than ibuprofen; trials small, variable in reporting quality and all conducted in Asia."
+     },
+     {
+      "url": "https://www.nccih.nih.gov/health/turmeric",
+      "citation": "NCCIH. Turmeric (last updated April 2025), read 2026-10-10.",
+      "verified": true,
+      "what_it_shows": "For osteoarthritis 'The initial evidence is positive; higher-quality evidence is needed to reach definitive conclusions'; overall 'We don't know enough to definitively conclude if turmeric or curcumin is beneficial for any health purposes.'"
+     }
+    ],
+    "other_evidence": [
+     {
+      "pmid": "36804260",
+      "citation": "Dehzad MJ et al. Antioxidant and anti-inflammatory effects of curcumin/turmeric supplementation in adults: A GRADE-assessed systematic review and dose-response meta-analysis of randomized controlled trials. Cytokine 2023;164:156144.",
+      "verified": true,
+      "what_it_shows": "GRADE-assessed meta-analysis of 66 RCTs: turmeric/curcumin lowered CRP (-0.58 mg/L), TNF-alpha and IL-6 (-1.31 pg/mL); biomarkers only."
+     },
+     {
+      "pmid": "32926799",
+      "citation": "Wang Z et al. Effectiveness of Curcuma longa Extract for the Treatment of Symptoms and Effusion-Synovitis of Knee Osteoarthritis : A Randomized Trial. Ann Intern Med 2020;173(11):861-869.",
+      "verified": true,
+      "what_it_shows": "RCT, 70 adults with knee OA and effusion-synovitis: a Curcuma longa extract (not standardized to curcuminoids), 2 capsules/day for 12 weeks, lowered VAS knee pain by 9.1 mm vs placebo but did not change effusion-synovitis or cartilage."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "IL6 genotype curcumin randomized (PubMed, 0 hits)",
+     "rs1800795 curcumin (0 hits)",
+     "(interleukin-6 OR IL-6) polymorphism curcumin supplementation (0 hits)"
+    ],
+    "note": "No trial of curcumin chosen by IL6 genotype (or by a genetic CRP prediction), and no study of curcumin response by IL6 -174G/C, was found."
+   },
+   "safety": {
+    "summary": "Turmeric and curcumin products, especially high-absorption ones and those with black pepper (piperine), have been linked to rare but sometimes severe liver injury, usually 1-4 months after starting. In a US case series most patients carried HLA-B*35:01, and one patient died. Piperine blocks the CYP3A4 enzyme and the P-gp transporter, which can raise blood levels of some prescription drugs. NCCIH says turmeric supplements may be unsafe in pregnancy.",
+    "interactions": [
+     {
+      "with": "Narrow-therapeutic-index CYP3A4 or P-glycoprotein substrates (e.g. cyclosporine, tacrolimus, digoxin), when the product contains piperine",
+      "severity": "caution",
+      "action": "Avoid piperine-containing curcumin with these drugs unless the prescriber monitors levels; prefer a piperine-free form.",
+      "source": {
+       "pmid": "12130727",
+       "citation": "Bhardwaj RK et al. Piperine, a major constituent of black pepper, inhibits human P-glycoprotein and CYP3A4. J Pharmacol Exp Ther 2002;302(2):645-50.",
+       "verified": true,
+       "what_it_shows": "In vitro: piperine inhibited P-glycoprotein (digoxin and cyclosporine transport) and CYP3A4-mediated verapamil metabolism; the authors conclude dietary piperine could raise plasma levels of P-gp and CYP3A4 substrates."
+      }
+     },
+     {
+      "with": "Anticoagulants and antiplatelet drugs (warfarin, dabigatran, aspirin, clopidogrel)",
+      "severity": "monitor",
+      "action": "Tell the prescriber; recheck INR after starting. A 10-day study of a phytosome curcumin found no change in INR or bleeding time; long-term data are lacking.",
+      "source": {
+       "pmid": "30070343",
+       "citation": "Hu S et al. Interaction study between antiplatelet agents, anticoagulants, thyroid replacement therapy and a bioavailable formulation of curcumin (Meriva®). Eur Rev Med Pharmacol Sci 2018;22(15):5042-5046.",
+       "verified": true,
+       "what_it_shows": "Open non-interaction study of Meriva for 10 days: no significant change in bleeding time with aspirin, ticlopidine or clopidogrel, or in INR with warfarin or dabigatran."
+      }
+     },
+     {
+      "with": "Liver disease, prior herbal liver injury, or HLA-B*35:01 carriage",
+      "severity": "caution",
+      "action": "Avoid turmeric/curcumin; for anyone taking it, stop at once and seek care if dark urine, jaundice, fatigue or abdominal pain appear (latency 1-4 months).",
+      "source": {
+       "pmid": "36252717",
+       "citation": "Halegoua-DeMarzio D et al. Liver Injury Associated with Turmeric-A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN]. Am J Med 2023;136(2):200-206.",
+       "verified": true,
+       "what_it_shows": "DILIN: 10 cases of turmeric-associated liver injury (5 hospitalized, 1 death), latency 1-4 months; 7 of 10 carried HLA-B*35:01 (allele frequency 0.45 vs 0.056-0.069 in controls); 3 of 7 products tested also contained piperine."
+      }
+     },
+     {
+      "with": "Pregnancy",
+      "severity": "avoid",
+      "action": "Do not use turmeric/curcumin supplements in pregnancy.",
+      "source": {
+       "url": "https://www.nccih.nih.gov/health/turmeric",
+       "citation": "NCCIH. Turmeric (last updated April 2025), read 2026-10-10.",
+       "verified": true,
+       "what_it_shows": "'The use of turmeric supplements during pregnancy may be unsafe.'"
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "31643876",
+      "citation": "Turmeric. LiverTox: Clinical and Research Information on Drug-Induced Liver Injury (2012) [LiverTox entry updated 2025-06-16].",
+      "verified": true,
+      "what_it_shows": "LiverTox (NIDDK; entry updated 2025-06-16): turmeric and curcumin have a low rate of transient enzyme elevations, and some turmeric products have been implicated in several dozen cases of clinically apparent acute liver injury."
+     },
+     {
+      "pmid": "36252717",
+      "citation": "Halegoua-DeMarzio D et al. Liver Injury Associated with Turmeric-A Growing Problem: Ten Cases from the Drug-Induced Liver Injury Network [DILIN]. Am J Med 2023;136(2):200-206.",
+      "verified": true,
+      "what_it_shows": "Turmeric liver injury is increasing in the US, typically hepatocellular, with strong linkage to HLA-B*35:01."
+     },
+     {
+      "url": "https://www.nccih.nih.gov/health/turmeric",
+      "citation": "NCCIH. Turmeric (last updated April 2025), read 2026-10-10.",
+      "verified": true,
+      "what_it_shows": "'Highly bioavailable formulations of curcumin... may harm your liver'; stop consuming turmeric or curcumin products immediately if symptoms of liver injury appear."
+     }
+    ],
+    "blocked": [
+     "LiverTox full entry on NCBI Bookshelf (www.ncbi.nlm.nih.gov/books): reCAPTCHA challenge, 2026-10-10; the PubMed record of the entry (PMID 31643876) was read instead"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 17.73,
+    "monthly_usd_range": [
+     12.99,
+     19.5
+    ],
+    "catalog_monthly_usd": 20,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/doctor-s-best-high-absorption-curcumin-120-veggie-caps-13",
+      "accessed": "2026-10-10",
+      "product": "Doctor's Best High Absorption Curcumin (Curcumin C3 Complex + BioPerine), 120 Veggie Caps",
+      "price_usd": 35.99,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "475 mg curcuminoids (500 mg extract, 95%) + 3 mg piperine",
+      "units_per_day_at_catalog_dose": [
+       2,
+       2
+      ],
+      "monthly_usd_low": 18.0,
+      "monthly_usd_high": 18.0,
+      "monthly_usd": 18.0,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "2 capsules = 950 mg curcuminoids; 1 capsule (475 mg) is just under the 500 mg floor."
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/swanson-superior-herbs-curcumin-complex-350-mg-120-veg-caps",
+      "accessed": "2026-10-10",
+      "product": "Swanson Curcumin Complex - Standardized with BioPerine, 120 Vegan Caps",
+      "price_usd": 25.99,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "332.5 mg curcuminoids (350 mg extract, 95%) + 2.5 mg piperine",
+      "units_per_day_at_catalog_dose": [
+       2,
+       3
+      ],
+      "monthly_usd_low": 12.99,
+      "monthly_usd_high": 19.49,
+      "monthly_usd": 16.24,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price",
+      "note": "2 capsules = 665 mg, 3 capsules = 998 mg curcuminoids."
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/doctor-s-best-high-absorption-curcumin-1-000-mg-120-veggie-caps-500-mg-per-capsule/-/A-82515884",
+      "accessed": "2026-10-10",
+      "product": "Doctor's Best High Absorption Curcumin, 120 Veggie Caps",
+      "price_usd": 38.99,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "475 mg curcuminoids (1000 mg C3 extract per 2 capsules)",
+      "units_per_day_at_catalog_dose": [
+       2,
+       2
+      ],
+      "monthly_usd_low": 19.5,
+      "monthly_usd_high": 19.5,
+      "monthly_usd": 19.5,
+      "read_via": "WebFetch of public product page",
+      "seller": "Sold & shipped by iHerb (Target marketplace)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/california-gold-nutrition-curcumin-c3-complex-with-bioperine-120-veggie-capsules-60047",
+      "accessed": "2026-10-10",
+      "product": "California Gold Nutrition Curcumin C3 Complex with BioPerine, 120 Veggie Capsules",
+      "price_usd": 34.9,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "475 mg curcuminoids (500 mg extract, 95%) + 5 mg BioPerine",
+      "units_per_day_at_catalog_dose": [
+       2,
+       2
+      ],
+      "monthly_usd_low": 17.45,
+      "monthly_usd_high": 17.45,
+      "monthly_usd": 17.45,
+      "read_via": "public Shopify product JSON (curl)"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method), counted by curcuminoids, not turmeric or phytosome weight. Two formats would cost far more or need many units at the catalog dose. Phytosome: NOW Turmeric Curcumin Phytosome with Meriva (Vitacost, $22.03/60) has 90 mg curcuminoids per 500 mg capsule, so 500-1000 mg curcuminoids takes 6-11 capsules a day (about $66-121 a month). Phytosome trials use about 1 g of phytosome a day (roughly 180-200 mg curcuminoids), so the catalog's curcuminoid dose does not fit the phytosome form. Turmeric powder: Nature Made Turmeric Curcumin 500 mg (Target, $11.99/60) has 47.5 mg curcuminoids per capsule. Neither is in the median."
+   }
+  },
+  "nac": {
+   "name": "N-Acetyl Cysteine (NAC)",
+   "catalog_dose": "600-1200 mg daily",
+   "catalog_monthly_usd": 15,
+   "genotype_rule": "GSTP1 rs1695 / NRF2 (NFE2L2) rs6721961",
+   "general_population_evidence": {
+    "grade": "B",
+    "certainty": "moderate",
+    "summary": "In chronic bronchitis and COPD, mucolytics including NAC made people more likely to stay free of flare-ups (about 1 extra person flare-up-free for every 8 treated for 9 months). NAC 600 mg twice a day cut flare-ups by 22% in moderate-to-severe COPD. Newer and longer trials show less benefit, and a 2-year trial in mild-to-moderate COPD found no significant reduction. No benefit has been shown in people without lung disease.",
+    "outcome": "COPD / chronic bronchitis exacerbations",
+    "effect": "Cochrane 2019: exacerbation-free Peto OR 1.73 (1.56-1.91), NNTB 8 over about 9 months (moderate certainty; I2 62%). PANTHEON: exacerbations RR 0.78 (0.67-0.90) with 1200 mg/day. Zhou 2024 (mild-moderate COPD, 1200 mg/day, 2 years): RR 0.90 (0.80-1.02), not significant.",
+    "population": "Adults with chronic bronchitis or COPD",
+    "population_scope": "disease_population",
+    "grade_rationale": "B: benefit on exacerbations in RCT meta-analyses in a disease population, at the catalog dose (600-1200 mg/day), but the effect shrinks in longer and newer trials. The GSTP1/NRF2 rule selects people without COPD, for whom there is no outcome evidence.",
+    "sources": [
+     {
+      "pmid": "31107966",
+      "citation": "Poole P et al. Mucolytic agents versus placebo for chronic bronchitis or chronic obstructive pulmonary disease. Cochrane Database Syst Rev 2019;5(5):CD001287.",
+      "verified": true,
+      "what_it_shows": "Cochrane 2019 (38 trials, 10,377 participants; NAC, carbocysteine, erdosteine, ambroxol): mucolytics raised the chance of being exacerbation-free (Peto OR 1.73, NNTB 8) and cut days of disability; recent and longer studies show smaller benefits."
+     },
+     {
+      "pmid": "24621680",
+      "citation": "Zheng JP et al. Twice daily N-acetylcysteine 600 mg for exacerbations of chronic obstructive pulmonary disease (PANTHEON): a randomized, double-blind placebo-controlled trial. Lancet Respir Med 2014;2(3):187-94 [PANTHEON].",
+      "verified": true,
+      "what_it_shows": "PANTHEON RCT, 1006 Chinese patients with moderate-to-severe COPD: NAC 600 mg twice daily for 1 year reduced exacerbations (1.16 vs 1.49 per patient-year; RR 0.78); adverse events similar to placebo."
+     },
+     {
+      "pmid": "39349461",
+      "citation": "Zhou Y et al. Effect of high-dose N-acetylcysteine on exacerbations and lung function in patients with mild-to-moderate COPD: a double-blind, parallel group, multicenter randomized clinical trial. Nat Commun 2024;15(1):8468.",
+      "verified": true,
+      "what_it_shows": "RCT, 968 patients with mild-to-moderate COPD: NAC 600 mg twice daily for 2 years did not significantly reduce exacerbations (RR 0.90, 0.80-1.02) or improve FEV1."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "GSTP1 genotype N-acetylcysteine randomized (PubMed, 2 hits, scanned)",
+     "NRF2 genotype N-acetylcysteine randomized (1 hit, a narrative review)",
+     "NFE2L2 genotype N-acetylcysteine randomized (0 hits)",
+     "rs1695 acetylcysteine (0 hits)",
+     "rs6721961 acetylcysteine (0 hits)",
+     "(GSTP1 OR glutathione S-transferase) polymorphism N-acetylcysteine (33 hits; top 15 scanned, mostly benzene/acrylamide biomonitoring)"
+    ],
+    "note": "No trial chose or dosed NAC by GSTP1 or NRF2 genotype. In a 2026 RCT in endurance-trained adults there was no interaction between NAC and GSTP1 genotype on homocysteine, glutathione, lipids or liver enzymes (Sadowski 2026, PMID 42506456). A small ICU study of IV NAC in ARDS looked at GSTM1/GSTT1, not GSTP1 (Moradi 2009, PMID 18993042).",
+    "related_pmids_verified": [
+     "42506456",
+     "18993042"
+    ]
+   },
+   "safety": {
+    "summary": "Oral NAC at 600-1200 mg was tolerated like placebo in COPD trials. The main problems are stomach upset and a sulfur smell. Combined with nitroglycerin, NAC caused intolerable headache in about a third of patients and symptomatic low blood pressure, so the two should not be combined without the cardiologist.",
+    "interactions": [
+     {
+      "with": "Nitroglycerin and other nitrates",
+      "severity": "avoid",
+      "action": "Do not combine without the prescribing cardiologist. With oral NAC plus a nitroglycerin patch, about a third of patients had side effects, mostly intolerable headache. With IV NAC plus IV nitroglycerin, symptomatic hypotension occurred in 7 of 24 patients (PMID 3127076).",
+      "source": {
+       "pmid": "9120179",
+       "citation": "Ardissino D et al. Effect of transdermal nitroglycerin or N-acetylcysteine, or both, in the long-term treatment of unstable angina pectoris. J Am Coll Cardiol 1997;29(5):941-7.",
+       "verified": true,
+       "what_it_shows": "RCT in 200 patients with unstable angina: oral NAC plus transdermal nitroglycerin caused side effects in 35%, mainly intolerable headache, almost twice as often as nitroglycerin alone."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "24621680",
+      "citation": "Zheng JP et al. Twice daily N-acetylcysteine 600 mg for exacerbations of chronic obstructive pulmonary disease (PANTHEON): a randomized, double-blind placebo-controlled trial. Lancet Respir Med 2014;2(3):187-94.",
+      "verified": true,
+      "what_it_shows": "PANTHEON: adverse events 29% on NAC 1200 mg/day vs 26% on placebo over 1 year."
+     },
+     {
+      "pmid": "9120179",
+      "citation": "Ardissino D et al. Effect of transdermal nitroglycerin or N-acetylcysteine, or both, in the long-term treatment of unstable angina pectoris. J Am Coll Cardiol 1997;29(5):941-7.",
+      "verified": true,
+      "what_it_shows": "NAC + nitroglycerin: high incidence of intolerable headache."
+     },
+     {
+      "pmid": "3127076",
+      "citation": "Horowitz JD et al. Combined use of nitroglycerin and N-acetylcysteine in the management of unstable angina pectoris. Circulation 1988;77(4):787-94.",
+      "verified": true,
+      "what_it_shows": "NAC + nitroglycerin: symptomatic hypotension."
+     }
+    ],
+    "blocked": [
+     "NIH ODS (ods.od.nih.gov): Cloudflare block, HTTP 403, so whether ODS has an NAC page was not checked; NCBI Bookshelf (StatPearls): reCAPTCHA challenge, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 5.07,
+    "monthly_usd_range": [
+     3.0,
+     12.95
+    ],
+    "catalog_monthly_usd": 15,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/nutricost-nac-600-mg-180-capsules-139431",
+      "accessed": "2026-10-10",
+      "product": "Nutricost NAC, 600 mg, 180 Capsules",
+      "price_usd": 18.95,
+      "count": 180,
+      "unit": "capsule",
+      "per_unit": "600 mg NAC",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 3.16,
+      "monthly_usd_high": 6.32,
+      "monthly_usd": 4.74,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/now-foods-nac-n-acetyl-cysteine-600-mg-250-vcaps",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods NAC 600 mg, 250 Caps",
+      "price_usd": 29.99,
+      "count": 250,
+      "unit": "capsule",
+      "per_unit": "600 mg NAC (+25 mcg selenium)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 3.6,
+      "monthly_usd_high": 7.2,
+      "monthly_usd": 5.4,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/swanson-premium-nac-n-acetyl-cysteine-600-mg-100-caps",
+      "accessed": "2026-10-10",
+      "product": "Swanson Vitamins NAC N-Acetyl Cysteine 600 mg, 100 Vegan Caps",
+      "price_usd": 21.59,
+      "count": 100,
+      "unit": "capsule",
+      "per_unit": "600 mg NAC",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 6.48,
+      "monthly_usd_high": 12.95,
+      "monthly_usd": 9.72,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/nutricost-n-acetyl-l-cysteine-nac-600mg-capsules-180ct/-/A-1010767434",
+      "accessed": "2026-10-10",
+      "product": "Nutricost N-Acetyl L-Cysteine (NAC) 600mg Capsules - 180ct",
+      "price_usd": 17.99,
+      "count": 180,
+      "unit": "capsule",
+      "per_unit": "600 mg NAC",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 3.0,
+      "monthly_usd_high": 6.0,
+      "monthly_usd": 4.5,
+      "read_via": "WebFetch of public product page (600 mg per capsule; package quantity 180)"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method). The sourced median is about a third of the $15 catalog figure."
+   }
+  },
+  "l_theanine": {
+   "name": "L-Theanine",
+   "catalog_dose": "100-200 mg with caffeine",
+   "catalog_monthly_usd": 9,
+   "genotype_rule": "CYP1A2 rs762551",
+   "general_population_evidence": {
+    "grade": "C",
+    "summary": "In healthy adults, a single 200 mg dose, alone or with caffeine, sharpened attention and reaction time on lab tests for 1-2 hours. Effects on stress and anxiety are small, inconsistent or rest on high-risk-of-bias studies. In the combination studies, the caffeine dose explained more of the effect than the theanine dose. There is no long-term or clinical outcome.",
+    "outcome": "Attention, reaction time and alertness on laboratory tests (acute); self-rated stress and anxiety",
+    "effect": "Single 200 mg dose: choice reaction time SMD 0.51 (0.25-0.77); acute stress SMD 0.31 (high risk of bias); anxiety not significant overall. Caffeine + theanine: moderate effect sizes for alertness and attention-switching accuracy in the first 2 hours.",
+    "population": "Healthy adults (mostly young) in acute laboratory studies",
+    "population_scope": "general_adults",
+    "grade_rationale": "C: benefits are confined to laboratory cognitive tests over hours (a surrogate under this file's rules); clinical outcomes are inconsistent or high-risk-of-bias.",
+    "sources": [
+     {
+      "pmid": "42410082",
+      "citation": "Gerolymos C et al. Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials. Mol Psychiatry 2026.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 31 RCTs: a single 200 mg dose 30-60 min before testing improved choice reaction time (SMD 0.51); acute stress reduction modest (SMD 0.31) and driven by high-risk-of-bias studies; no effect on fatigue; anxiety inconsistent; no serious adverse events."
+     },
+     {
+      "pmid": "24946991",
+      "citation": "Camfield DA et al. Acute effects of tea constituents L-theanine, caffeine, and epigallocatechin gallate on cognitive function and mood: a systematic review and meta-analysis. Nutr Rev 2014;72(8):507-22.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of acute studies: combined caffeine and L-theanine gave moderate improvements in alertness and attention-switching accuracy in the first 2 hours; effect sizes tracked caffeine dose more than L-theanine dose."
+     }
+    ],
+    "other_evidence": [
+     {
+      "pmid": "18681988",
+      "citation": "Owen GN et al. The combined effects of L-theanine and caffeine on cognitive performance and mood. Nutr Neurosci 2008;11(4):193-8.",
+      "verified": true,
+      "what_it_shows": "Crossover study in 27 healthy volunteers: 100 mg L-theanine + 50 mg caffeine improved speed and accuracy of attention switching at 60 min and reduced susceptibility to distracting information vs placebo."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "CYP1A2 genotype L-theanine randomized (PubMed, 0 hits)",
+     "rs762551 theanine (0 hits)",
+     "CYP1A2 polymorphism theanine (0 hits)"
+    ],
+    "note": "No trial paired L-theanine with caffeine by CYP1A2 genotype. CYP1A2 metabolizes caffeine, not theanine, so the genotype bears on the caffeine half of the pairing."
+   },
+   "safety": {
+    "summary": "No serious adverse events were reported for L-theanine across 31 RCTs. The safety questions belong to the caffeine it is paired with: the FDA cites 400 mg of caffeine a day as an amount not generally linked to harm in most adults. Strong CYP1A2 inhibitors such as fluvoxamine can stretch caffeine's half-life from about 5 to 31 hours.",
+    "interactions": [
+     {
+      "with": "Fluvoxamine and other strong CYP1A2 inhibitors (caffeine part of the pairing)",
+      "severity": "caution",
+      "action": "Cut caffeine sharply while on fluvoxamine; caffeine intoxication is possible.",
+      "source": {
+       "pmid": "8807660",
+       "citation": "Jeppesen U et al. A fluvoxamine-caffeine interaction study. Pharmacogenetics 1996;6(3):213-22.",
+       "verified": true,
+       "what_it_shows": "During fluvoxamine, caffeine clearance fell from 107 to 21 mL/min and half-life rose from 5 to 31 h; the authors warn caffeine intake may lead to caffeine intoxication."
+      }
+     },
+     {
+      "with": "Total caffeine intake",
+      "severity": "monitor",
+      "action": "Keep total caffeine at or below about 400 mg/day (lower in pregnancy or with heart rhythm problems).",
+      "source": {
+       "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+       "citation": "US FDA. Spilling the Beans: How Much Caffeine is Too Much? (content current as of 2024-08-28), read 2026-10-10.",
+       "verified": true,
+       "what_it_shows": "For most adults the FDA has cited 400 mg a day (about two to three 12-oz cups of coffee) as an amount not generally associated with negative effects."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "42410082",
+      "citation": "Gerolymos C et al. Cognitive and affective effects of L-Theanine: a systematic review and meta-analysis of 31 randomized trials. Mol Psychiatry 2026.",
+      "verified": true,
+      "what_it_shows": "No serious adverse events reported for L-theanine; dropout rates compared with placebo."
+     },
+     {
+      "url": "https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much",
+      "citation": "US FDA. Spilling the Beans: How Much Caffeine is Too Much? (content current as of 2024-08-28), read 2026-10-10.",
+      "verified": true,
+      "what_it_shows": "400 mg/day caffeine is not generally associated with negative effects in most adults."
+     }
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 4.5,
+    "monthly_usd_range": [
+     1.98,
+     8.0
+    ],
+    "catalog_monthly_usd": 9,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/nutricost-l-theanine-200-mg-120-capsules-140230",
+      "accessed": "2026-10-10",
+      "product": "Nutricost L-Theanine, 200 mg, 120 Capsules",
+      "price_usd": 11.95,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "200 mg L-theanine",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.99,
+      "monthly_usd_high": 2.99,
+      "monthly_usd": 2.99,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "A 200 mg capsule cannot be split, so 1/day covers the catalog range."
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/now-foods-double-strength-l-theanine-200-mg-120-veg-caps",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Double Strength L-Theanine 200 mg, 120 Veg Caps",
+      "price_usd": 24.09,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "200 mg L-theanine (+100 mg inositol)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 6.02,
+      "monthly_usd_high": 6.02,
+      "monthly_usd": 6.02,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/l-theanine-100mg-capsules-100ct-up-38-up-8482/-/A-90430369",
+      "accessed": "2026-10-10",
+      "product": "up&up L-Theanine 100mg Capsules - 100ct",
+      "price_usd": 6.59,
+      "count": 100,
+      "unit": "capsule",
+      "per_unit": "100 mg L-theanine",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 1.98,
+      "monthly_usd_high": 3.95,
+      "monthly_usd": 2.97,
+      "read_via": "WebFetch of public product page (100 mg per capsule; package quantity 100)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/doctor-s-best-l-theanine-alphawave-200-mg-60-veggie-caps-142211",
+      "accessed": "2026-10-10",
+      "product": "Doctor's Best L-Theanine (AlphaWave), 200 mg, 60 Veggie Caps",
+      "price_usd": 15.99,
+      "count": 60,
+      "unit": "capsule",
+      "per_unit": "200 mg L-theanine",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 8.0,
+      "monthly_usd_high": 8.0,
+      "monthly_usd": 8.0,
+      "read_via": "public Shopify product JSON (curl)"
+     }
+    ],
+    "basis": "Retail shelf prices for L-theanine only, read live on 2026-10-10 (see _meta.price_method). The caffeine (coffee) the catalog pairs it with is not priced."
+   }
+  },
+  "creatine": {
+   "name": "Creatine Monohydrate",
+   "catalog_dose": "3-5 g daily",
+   "catalog_monthly_usd": 8,
+   "genotype_rule": "ACTN3 rs1815739",
+   "general_population_evidence": {
+    "grade": "B",
+    "certainty": "moderate",
+    "summary": "Taken during resistance training, creatine adds lean mass and strength: about 1.4 kg more lean tissue in older adults, with small-to-moderate strength gains. It is among the best-supported sports supplements, but the benefit depends on doing the training; there is no shown benefit for people who do not exercise.",
+    "outcome": "Lean tissue mass and muscle strength during resistance training",
+    "effect": "Older adults (22 RCTs, 721 participants, 7-52 weeks): lean mass +1.37 kg (0.97-1.76), chest press SMD 0.35, leg press SMD 0.24.",
+    "population": "Adults doing resistance training (including adults aged about 57-70)",
+    "population_scope": "defined_population",
+    "grade_rationale": "B: RCT meta-analyses show gains in strength and lean mass, functional outcomes, in a defined, non-disease group (people doing resistance training). Trial doses in the older-adult meta-analysis were mostly 3-5 g/day or about 0.07-0.1 g/kg/day, some after a 5-7 day loading phase of about 20 g/day (Chilibeck 2017 full text, PMC5679696).",
+    "sources": [
+     {
+      "pmid": "28615996",
+      "citation": "Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr 2017;14:18 [ISSN position stand].",
+      "verified": true,
+      "what_it_shows": "ISSN position stand: creatine monohydrate is the most effective ergogenic supplement for increasing high-intensity exercise capacity and lean mass during training; short- and long-term use (up to 30 g/day for 5 years) is safe and well tolerated in healthy people."
+     },
+     {
+      "pmid": "29138605",
+      "citation": "Chilibeck PD et al. Effect of creatine supplementation during resistance training on lean tissue mass and muscular strength in older adults: a meta-analysis. Open Access J Sports Med 2017;8:213-226.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 22 RCTs (721 adults, mean age 57-70) of creatine during resistance training for 7-52 weeks: greater gains in lean tissue mass (+1.37 kg), chest press strength (SMD 0.35) and leg press strength (SMD 0.24) than placebo."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "ACTN3 genotype creatine randomized (PubMed, 2 hits: eccentric-exercise studies, no creatine supplementation)",
+     "rs1815739 creatine (6 hits: all creatine kinase / muscle-damage studies)",
+     "ACTN3 R577X creatine supplementation (1 hit, an antioxidant oil study)",
+     "ACTN3 genotype creatine monohydrate response strength (0 hits)"
+    ],
+    "note": "No trial found that tested whether creatine response depends on ACTN3 genotype, let alone dosed by it. The rs1815739 hits concern creatine kinase (a muscle-damage marker), not creatine supplementation."
+   },
+   "safety": {
+    "summary": "Weight gain (mostly water) is the only consistently reported side effect. Creatine raises serum creatinine by about 0.13 mg/dL without changing measured kidney function, so a creatinine-based eGFR can look worse than it is. Clinicians should be told before kidney blood tests. People with kidney disease should use it only with their nephrologist, because case reports of high creatinine and renal dysfunction exist.",
+    "interactions": [
+     {
+      "with": "Kidney function blood tests (serum creatinine, creatinine-based eGFR)",
+      "severity": "monitor",
+      "action": "Tell the clinician you take creatine before kidney tests: it raises serum creatinine (about +0.13 mg/dL) without a change in urea or eGFR in RCTs, so a low creatinine-based eGFR may be an artifact.",
+      "source": {
+       "pmid": "42035842",
+       "citation": "Tsiaras A et al. The Effect of Creatine Supplementation on Kidney Function: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Ren Nutr 2026.",
+       "verified": true,
+       "what_it_shows": "Meta-analysis of 20 randomized studies: creatine raised serum creatinine (MD +0.13 mg/dL) with no difference in urea or eGFR; longer (>1 year) RCTs are needed."
+      }
+     },
+     {
+      "with": "Chronic kidney disease",
+      "severity": "caution",
+      "action": "Use only with the nephrologist's agreement.",
+      "source": {
+       "pmid": "28615996",
+       "citation": "Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr 2017;14:18 [ISSN position stand].",
+       "verified": true,
+       "what_it_shows": "Full text (PMC5469049): no evidence that creatine promotes renal dysfunction in healthy people, but a few case studies reported high creatinine and/or renal dysfunction in people purportedly taking creatine with or without other supplements."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "28615996",
+      "citation": "Kreider RB et al. International Society of Sports Nutrition position stand: safety and efficacy of creatine supplementation in exercise, sport, and medicine. J Int Soc Sports Nutr 2017;14:18 [ISSN position stand].",
+      "verified": true,
+      "what_it_shows": "Full text (PMC5469049): 'The only consistently reported side effect from creatine supplementation that has been described in the literature has been weight gain.'"
+     },
+     {
+      "pmid": "42035842",
+      "citation": "Tsiaras A et al. The Effect of Creatine Supplementation on Kidney Function: A Systematic Review and Meta-Analysis of Randomized Controlled Trials. J Ren Nutr 2026.",
+      "verified": true,
+      "what_it_shows": "Serum creatinine rises with creatine supplementation without a change in eGFR."
+     }
+    ],
+    "blocked": [
+     "NIH ODS 'Dietary Supplements for Exercise and Athletic Performance' fact sheet (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 5.31,
+    "monthly_usd_range": [
+     3.46,
+     7.2
+    ],
+    "catalog_monthly_usd": 8,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/now-foods-sports-creatine-monohydrate-2-2-lbs-1-kg-535",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Sports Creatine Monohydrate, 2.2 lbs (1 kg)",
+      "price_usd": 38.46,
+      "count": 1000,
+      "unit": "gram",
+      "per_unit": "1 g creatine monohydrate",
+      "units_per_day_at_catalog_dose": [
+       3,
+       5
+      ],
+      "monthly_usd_low": 3.46,
+      "monthly_usd_high": 5.77,
+      "monthly_usd": 4.62,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/now-foods-creatine-monohydrate-2-2-lbs-pwdr",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Creatine Monohydrate 2.2 lbs Powder (about 200 x 5 g servings)",
+      "price_usd": 47.99,
+      "count": 1000,
+      "unit": "gram",
+      "per_unit": "1 g creatine monohydrate",
+      "units_per_day_at_catalog_dose": [
+       3,
+       5
+      ],
+      "monthly_usd_low": 4.32,
+      "monthly_usd_high": 7.2,
+      "monthly_usd": 5.76,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/optimum-nutrition-creatine-powder-600g/-/A-89319298",
+      "accessed": "2026-10-10",
+      "product": "Optimum Nutrition Creatine Monohydrate Powder - Unflavored - 600g - 120 Servings",
+      "price_usd": 27.99,
+      "count": 600,
+      "unit": "gram",
+      "per_unit": "1 g creatine monohydrate",
+      "units_per_day_at_catalog_dose": [
+       3,
+       5
+      ],
+      "monthly_usd_low": 4.2,
+      "monthly_usd_high": 7.0,
+      "monthly_usd": 5.6,
+      "read_via": "WebFetch of public product page (5 g creatine monohydrate per serving, 120 servings)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/nutricost-performance-creatine-monohydrate-unflavored-2-2-lb-1-kg-145287",
+      "accessed": "2026-10-10",
+      "product": "Nutricost Performance Creatine Monohydrate, Unflavored, 2.2 lb (1 kg)",
+      "price_usd": 41.95,
+      "count": 1000,
+      "unit": "gram",
+      "per_unit": "1 g creatine monohydrate",
+      "units_per_day_at_catalog_dose": [
+       3,
+       5
+      ],
+      "monthly_usd_low": 3.78,
+      "monthly_usd_high": 6.29,
+      "monthly_usd": 5.03,
+      "read_via": "public Shopify product JSON (curl)"
+     }
+    ],
+    "basis": "Retail shelf prices for unflavored monohydrate powder, read live on 2026-10-10 and priced per gram (see _meta.price_method). Capsules and gummies cost several times more per gram and are not in the median."
+   }
+  },
+  "magnesium_glycinate": {
+   "name": "Magnesium Glycinate",
+   "catalog_dose": "300-350 mg elemental",
+   "catalog_dose_note": "Repo string from wellness/supplements.py PRODUCTS, capped at the supplemental UL. The research brief gave 300-400 mg; 400 mg would exceed the 350 mg/day tolerable upper intake level for supplemental magnesium. Priced at 300-350 mg.",
+   "catalog_monthly_usd": 14,
+   "genotype_rule": "COMT rs4680 Met/Met",
+   "general_population_evidence": {
+    "grade": "C",
+    "summary": "Magnesium at about 368 mg/day lowered blood pressure by about 2 mmHg in pooled trials, a small effect on a blood marker. For insomnia in older adults, three small, biased trials suggest falling asleep about 17 minutes faster, on low to very low quality evidence. A Cochrane review found it unlikely to prevent muscle cramps in older adults. No trial tests the 'calming' rationale behind the COMT rule.",
+    "outcome": "Blood pressure (surrogate); sleep onset (insomnia, older adults); muscle cramps",
+    "effect": "BP: systolic -2.00 mmHg (0.43-3.58), diastolic -1.78 mmHg (34 trials, 2028 adults, median 368 mg/day for 3 months). Insomnia: sleep onset latency -17.4 min (3 RCTs, 151 older adults; low to very low quality). Cramps: unlikely to give clinically meaningful prophylaxis (Cochrane 2020).",
+    "population": "Normotensive and hypertensive adults (BP); older adults with insomnia; older adults with idiopathic cramps",
+    "population_scope": "general_adults",
+    "grade_rationale": "C: the only consistent benefit is on a surrogate (blood pressure). Patient-relevant outcomes are low-quality (sleep) or null (cramps). Migraine-prevention trials used higher doses (about 600 mg/day) and are not carried across.",
+    "sources": [
+     {
+      "pmid": "27402922",
+      "citation": "Zhang X et al. Effects of Magnesium Supplementation on Blood Pressure: A Meta-Analysis of Randomized Double-Blind Placebo-Controlled Trials. Hypertension 2016;68(2):324-33.",
+      "verified": true,
+      "what_it_shows": "Meta-analysis of 34 double-blind RCTs (2028 adults): magnesium at a median 368 mg/day for 3 months lowered systolic BP by 2.00 mmHg and diastolic by 1.78 mmHg; 300 mg/day for 1 month was enough to raise serum magnesium and lower BP."
+     },
+     {
+      "pmid": "33865376",
+      "citation": "Mah J et al. Oral magnesium supplementation for insomnia in older adults: a Systematic Review & Meta-Analysis. BMC Complement Med Ther 2021;21(1):125.",
+      "verified": true,
+      "what_it_shows": "Systematic review of 3 RCTs (151 older adults with insomnia): sleep onset latency 17.4 min shorter with magnesium; total sleep time not significantly changed; moderate-to-high risk of bias and low to very low quality evidence."
+     },
+     {
+      "pmid": "32956536",
+      "citation": "Garrison SR et al. Magnesium for skeletal muscle cramps. Cochrane Database Syst Rev 2020;9(9):CD009402.",
+      "verified": true,
+      "what_it_shows": "Cochrane 2020: magnesium is unlikely to provide clinically meaningful cramp prophylaxis to older adults with skeletal muscle cramps; evidence for pregnancy-associated cramps is conflicting."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "COMT genotype magnesium randomized (PubMed, 0 hits)",
+     "rs4680 magnesium (0 hits)",
+     "COMT Val158Met magnesium supplementation (0 hits)"
+    ],
+    "note": "No trial chose or dosed magnesium by COMT genotype, and no study of magnesium response by COMT genotype was found."
+   },
+   "safety": {
+    "summary": "The upper limit for supplemental magnesium is 350 mg/day, set by diarrhea, so the repo's 300-350 mg range reaches the limit and the brief's 400 mg would exceed it. People with kidney disease should ask a doctor first, because the kidneys clear magnesium. Magnesium blocks absorption of tetracycline and quinolone antibiotics and of bisphosphonates, so doses must be spaced.",
+    "upper_limit": "350 mg/day supplemental (non-food) magnesium for adolescents and adults (IOM 1997)",
+    "interactions": [
+     {
+      "with": "Kidney disease",
+      "severity": "caution",
+      "action": "Ask a doctor before use: the kidneys clear magnesium.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=52eeac0e-94bb-48c3-81dc-578e96406c01",
+       "citation": "Magnesium oxide tablet (OTC antacid) label, Westminster, DailyMed (effective 2026-07-06)",
+       "verified": true,
+       "what_it_shows": "'Ask a doctor before use if you have kidney disease' and if 'you are taking a prescription drug (antacids may interact with certain prescription drugs)'."
+      }
+     },
+     {
+      "with": "Ciprofloxacin and other fluoroquinolones",
+      "severity": "separate",
+      "action": "Take ciprofloxacin at least 2 hours before or 6 hours after magnesium.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3b3d22dc-df09-4910-8c9b-1204eeedbd68",
+       "citation": "Ciprofloxacin tablet label, Hikma, DailyMed (effective 2026-10-06)",
+       "verified": true,
+       "what_it_shows": "Ciprofloxacin should be taken at least two hours before or six hours after multivalent cation-containing products (including magnesium/aluminum antacids and products containing calcium, iron or zinc)."
+      }
+     },
+     {
+      "with": "Tetracyclines (doxycycline, tetracycline)",
+      "severity": "separate",
+      "action": "Space magnesium well away from the antibiotic dose.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=656ccfe8-dd25-474a-9306-e44e511d7acd",
+       "citation": "Doxycycline hyclate tablet label, PD-Rx, DailyMed (effective 2026-10-06)",
+       "verified": true,
+       "what_it_shows": "Absorption of tetracyclines is impaired by antacids containing aluminum, calcium, or magnesium, and iron-containing preparations."
+      }
+     },
+     {
+      "with": "Oral bisphosphonates (alendronate)",
+      "severity": "separate",
+      "action": "Take alendronate with plain water at least 30 minutes before any other medication or supplement of the day, magnesium included.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4323d3aa-cbb0-41e2-aba7-7a94a0516993",
+       "citation": "Alendronate sodium tablet label, Northstar, DailyMed (effective 2026-06-12)",
+       "verified": true,
+       "what_it_shows": "Calcium supplements, antacids, or oral medications containing multivalent cations interfere with absorption of alendronate; take it at least one-half hour before the first food, beverage, or medication of the day."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "23115811",
+      "citation": ". Dietary Reference Intakes for Calcium, Phosphorus, Magnesium, Vitamin D, and Fluoride (1997).",
+      "verified": true,
+      "what_it_shows": "IOM 1997 magnesium chapter, read at nationalacademies.org on 2026-10-10: 'The UL for magnesium for adolescents and adults is established at 350 mg (14.6 mmol)/day' of supplementary magnesium, based on mild, reversible osmotic diarrhea; magnesium from food does not cause it.",
+      "url": "https://www.nationalacademies.org/read/5776/chapter/8"
+     }
+    ],
+    "blocked": [
+     "NIH ODS Magnesium fact sheet (ods.od.nih.gov): Cloudflare block, HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 13.5,
+    "monthly_usd_range": [
+     10.49,
+     18.0
+    ],
+    "catalog_monthly_usd": 14,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/doctor-s-best-high-absorption-magnesium-lysinate-glycinate-chelated-albion-traacs-120-tablets-100-mg-per-tablet-15",
+      "accessed": "2026-10-10",
+      "product": "Doctor's Best High Absorption Magnesium Lysinate Glycinate (Albion TRAACS), 120 Tablets",
+      "price_usd": 13.99,
+      "count": 120,
+      "unit": "tablet",
+      "per_unit": "100 mg elemental magnesium",
+      "units_per_day_at_catalog_dose": [
+       3,
+       3
+      ],
+      "monthly_usd_low": 10.49,
+      "monthly_usd_high": 10.49,
+      "monthly_usd": 10.49,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "3 tablets = 300 mg; 4 would be 400 mg, above the 350 mg cap."
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/solaray-magnesium-glycinate-350-mg-240-veg-caps",
+      "accessed": "2026-10-10",
+      "product": "Solaray Magnesium Glycinate 350 mg, 240 Veg Caps",
+      "price_usd": 31.99,
+      "count": 240,
+      "unit": "capsule",
+      "per_unit": "87.5 mg elemental magnesium (350 mg per 4 capsules)",
+      "units_per_day_at_catalog_dose": [
+       4,
+       4
+      ],
+      "monthly_usd_low": 16.0,
+      "monthly_usd_high": 16.0,
+      "monthly_usd": 16.0,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/now-foods-magnesium-glycinate-180-tablets-100-mg-per-tablet/-/A-1010139884",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Magnesium Glycinate, 180 Tablets (100 mg per Tablet)",
+      "price_usd": 21.99,
+      "count": 180,
+      "unit": "tablet",
+      "per_unit": "100 mg elemental magnesium (Albion bisglycinate)",
+      "units_per_day_at_catalog_dose": [
+       3,
+       3
+      ],
+      "monthly_usd_low": 10.99,
+      "monthly_usd_high": 10.99,
+      "monthly_usd": 10.99,
+      "read_via": "WebFetch of public product page",
+      "seller": "Sold & shipped by iHerb (Target marketplace)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/life-extension-magnesium-glycinate-90-vegetarian-capsules-105-mg-per-capsule-148916",
+      "accessed": "2026-10-10",
+      "product": "Life Extension Magnesium Glycinate, 90 Vegetarian Capsules (105 mg per capsule)",
+      "price_usd": 18.0,
+      "count": 90,
+      "unit": "capsule",
+      "per_unit": "105 mg elemental magnesium",
+      "units_per_day_at_catalog_dose": [
+       3,
+       3
+      ],
+      "monthly_usd_low": 18.0,
+      "monthly_usd_high": 18.0,
+      "monthly_usd": 18.0,
+      "read_via": "public Shopify product JSON (curl)",
+      "note": "3 capsules = 315 mg."
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method), counted by elemental magnesium at the repo's 300-350 mg dose. Products whose unit size cannot land in 300-350 mg (for example 120 mg, 133 mg or 200 mg units) were not priced."
+   }
+  },
+  "sam_e": {
+   "name": "SAM-e (S-adenosyl-L-methionine)",
+   "catalog_dose": "200-400 mg daily",
+   "catalog_monthly_usd": 28,
+   "genotype_rule": "COMT rs4680 Val/Val",
+   "general_population_evidence": {
+    "grade": "C",
+    "summary": "For depression, a Cochrane review found no high-quality evidence: SAMe alone was no better than placebo in pooled trials (very low quality), and the reviewers could draw no firm conclusions. A later 8-week trial of 800 mg/day added to antidepressants found no benefit. For knee and hip osteoarthritis, Cochrane advises against routine use. The catalog's 200-400 mg is below the doses tested in these trials (800 mg/day and up for depression), so at this dose there is no evidence at all.",
+    "outcome": "Depressive symptoms; osteoarthritis pain and function",
+    "effect": "Depression, SAMe vs placebo as monotherapy: SMD -0.54 (-1.54 to 0.46; 2 trials, 142 participants; very low quality). Adjunctive 800 mg/day: response 54.3% vs 50.0% (NS). OA: pain SMD -0.17 (-0.34 to 0.01; about 0.4 cm on a 10 cm VAS).",
+    "population": "Adults with depression; adults with knee or hip osteoarthritis",
+    "population_scope": "disease_population",
+    "grade_rationale": "C: the RCT evidence is low or very low quality and inconclusive for depression, and null for adjunctive use. Cochrane advises against routine use in osteoarthritis, a disease population the COMT rule does not target. No trial tested the catalog dose. A harm signal (mania) exists but is small and confined to bipolar-spectrum risk.",
+    "sources": [
+     {
+      "pmid": "27727432",
+      "citation": "Galizia I et al. S-adenosyl methionine (SAMe) for depression in adults. Cochrane Database Syst Rev 2016;10(10):CD011286.",
+      "verified": true,
+      "what_it_shows": "Cochrane 2016 (8 trials, 934 adults): no strong evidence of a difference between SAMe and placebo as monotherapy (very low quality); similar to imipramine and escitalopram (low quality); low-quality evidence of benefit as add-on to SSRIs in 1 trial; 2 reports of mania/hypomania among 441 SAMe participants; no firm conclusions possible."
+     },
+     {
+      "pmid": "30115553",
+      "citation": "Sarris J et al. Adjunctive S-adenosylmethionine (SAMe) in treating non-remittent major depressive disorder: An 8-week double-blind, randomized, controlled trial<sup/>. Eur Neuropsychopharmacol 2018;28(10):1126-1136.",
+      "verified": true,
+      "what_it_shows": "8-week double-blind RCT in non-remitted major depression: adjunctive SAMe 800 mg/day was not better than placebo (response 54.3% vs 50.0%); response was not modified by COMT or other genotypes; one serotonin-syndrome-like case on SAMe."
+     },
+     {
+      "pmid": "19821403",
+      "citation": "Rutjes AW et al. S-Adenosylmethionine for osteoarthritis of the knee or hip. Cochrane Database Syst Rev 2009;2009(4):CD007321.",
+      "verified": true,
+      "what_it_shows": "Cochrane 2009 (4 trials, 656 patients with knee/hip OA, all vs placebo): small, poor-quality trials, pain SMD -0.17 and function SMD 0.02, both non-significant; 'routine use of SAMe should not be advised'."
+     }
+    ],
+    "other_evidence": [
+     {
+      "url": "https://www.nccih.nih.gov/health/sadenosyllmethionine-same-in-depth",
+      "citation": "NCCIH. S-Adenosyl-L-Methionine (SAMe): In Depth (last updated January 2017), read 2026-10-10.",
+      "verified": true,
+      "what_it_shows": "'Overall, the evidence that oral SAMe may be helpful for depression is not conclusive'; for osteoarthritis, studies comparing SAMe with placebo 'did not consistently show SAMe to be beneficial.'"
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "searched": [
+     "COMT genotype S-adenosylmethionine randomized (PubMed, 3 hits, all scanned)",
+     "rs4680 S-adenosylmethionine (3 hits, scanned)",
+     "COMT polymorphism SAMe supplementation depression (0 hits)"
+    ],
+    "note": "No trial chose SAMe by COMT Val/Val. In the one adjunctive depression RCT that tested it, COMT genotype did not modify response (Sarris 2018, PMID 30115553). The only genotype-selected SAMe trial, an 18-patient schizophrenia pilot, enrolled the opposite genotype (low-activity COMT, i.e. Met) and reported some reduction in aggression (Strous 2009, PMID 18824331). That is the reverse of the catalog rule, which gives SAMe to high-activity Val/Val.",
+    "related_pmids_verified": [
+     "30115553",
+     "18824331"
+    ]
+   },
+   "safety": {
+    "summary": "SAMe may trigger mania in bipolar disorder and should not be used for low mood there without medical supervision. Combined with serotonergic antidepressants it may cause serotonin-syndrome-like reactions. It may reduce the effect of levodopa. Its safety in pregnancy is not established, and long-term safety data are limited.",
+    "interactions": [
+     {
+      "with": "SSRIs, SNRIs, MAOIs, tricyclics and other serotonergic drugs or supplements (tramadol, triptans, St John's wort, L-tryptophan)",
+      "severity": "avoid",
+      "action": "Do not combine unless the prescriber supervises: risk of serotonin-syndrome-like reactions.",
+      "source": {
+       "pmid": "30115553",
+       "citation": "Sarris J et al. Adjunctive S-adenosylmethionine (SAMe) in treating non-remittent major depressive disorder: An 8-week double-blind, randomized, controlled trial<sup/>. Eur Neuropsychopharmacol 2018;28(10):1126-1136.",
+       "verified": true,
+       "what_it_shows": "One case of serotonin-syndrome-like symptoms when SAMe 800 mg/day was added to antidepressants; NCCIH also warns SAMe might interact with drugs and supplements that raise serotonin."
+      }
+     },
+     {
+      "with": "Bipolar disorder (or a family history of it)",
+      "severity": "avoid",
+      "action": "Avoid SAMe for depressive symptoms except under a clinician's supervision; it may worsen mania.",
+      "source": {
+       "url": "https://www.nccih.nih.gov/health/sadenosyllmethionine-same-in-depth",
+       "citation": "NCCIH. S-Adenosyl-L-Methionine (SAMe): In Depth (last updated January 2017), read 2026-10-10.",
+       "verified": true,
+       "what_it_shows": "'SAMe may not be safe for people with bipolar disorder'; 'SAMe may worsen symptoms of mania.'"
+      }
+     },
+     {
+      "with": "Levodopa (Parkinson's disease)",
+      "severity": "caution",
+      "action": "Tell the neurologist; SAMe may decrease levodopa's effect.",
+      "source": {
+       "url": "https://www.nccih.nih.gov/health/sadenosyllmethionine-same-in-depth",
+       "citation": "NCCIH. S-Adenosyl-L-Methionine (SAMe): In Depth (last updated January 2017), read 2026-10-10.",
+       "verified": true,
+       "what_it_shows": "'SAMe may decrease the effects of levodopa (L-dopa), a drug used to treat Parkinson's disease.'"
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "27727432",
+      "citation": "Galizia I et al. S-adenosyl methionine (SAMe) for depression in adults. Cochrane Database Syst Rev 2016;10(10):CD011286.",
+      "verified": true,
+      "what_it_shows": "Two reports of mania/hypomania among 441 participants on SAMe; adverse effects poorly reported in most trials."
+     },
+     {
+      "url": "https://www.nccih.nih.gov/health/sadenosyllmethionine-same-in-depth",
+      "citation": "NCCIH. S-Adenosyl-L-Methionine (SAMe): In Depth (last updated January 2017), read 2026-10-10.",
+      "verified": true,
+      "what_it_shows": "Side effects uncommon and usually minor; long-term safety information limited; safety in pregnancy not established."
+     },
+     {
+      "pmid": "8434674",
+      "citation": "Iruela LM et al. Toxic interaction of S-adenosylmethionine and clomipramine. Am J Psychiatry 1993;150(3):522.",
+      "verified": true,
+      "what_it_shows": "Letter titled 'Toxic interaction of S-adenosylmethionine and clomipramine' (title read; no abstract available)."
+     }
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 24.37,
+    "monthly_usd_range": [
+     9.19,
+     46.79
+    ],
+    "catalog_monthly_usd": 28,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/now-foods-same-200-mg-120-veg-capsules-85314",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods SAMe, 200 mg, 120 Veg Capsules",
+      "price_usd": 36.74,
+      "count": 120,
+      "unit": "capsule",
+      "per_unit": "200 mg SAMe ion (from SAMe disulfate tosylate)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 9.19,
+      "monthly_usd_high": 18.37,
+      "monthly_usd": 13.78,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/swanson-ultra-same-200-mg-60-tabs",
+      "accessed": "2026-10-10",
+      "product": "Swanson Vitamins SAMe 200 mg, 60 Tabs",
+      "price_usd": 26.99,
+      "count": 60,
+      "unit": "tablet",
+      "per_unit": "200 mg SAMe ion (400 mg from 800 mg tosylate disulfate per 2 tablets)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 13.49,
+      "monthly_usd_high": 26.99,
+      "monthly_usd": 20.24,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/life-extension-same-s-adenosyl-methionine-400-mg-30-enteric-coated-vegetarian-tablets-83554",
+      "accessed": "2026-10-10",
+      "product": "Life Extension SAMe (S-Adenosyl-Methionine), 400 mg, 30 Enteric Coated Vegetarian Tablets",
+      "price_usd": 28.5,
+      "count": 30,
+      "unit": "tablet",
+      "per_unit": "400 mg S-adenosyl-methionine",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 28.5,
+      "monthly_usd_high": 28.5,
+      "monthly_usd": 28.5,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/nature-made-sam-e-complete-200-mg-60-enteric-coated-tablets-157879",
+      "accessed": "2026-10-10",
+      "product": "Nature Made SAM-e Complete, 200 mg, 60 Enteric Coated Tablets",
+      "price_usd": 46.79,
+      "count": 60,
+      "unit": "tablet",
+      "per_unit": "200 mg SAMe (400 mg per 2 tablets)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       2
+      ],
+      "monthly_usd_low": 23.39,
+      "monthly_usd_high": 46.79,
+      "monthly_usd": 35.09,
+      "read_via": "public Shopify product JSON (curl)"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method), counted by SAMe ion where the label separates it from the tosylate salt. Target's first results page showed no SAMe product, so only Vitacost and Swanson are priced."
+   }
+  },
+  "lab_vitamin_d3": {
+   "name": "Vitamin D3 (cholecalciferol), lab-driven",
+   "catalog_dose": "Cholecalciferol 1,500-2,000 IU daily when measured 25(OH)D < 20 ng/mL",
+   "catalog_monthly_usd": 12,
+   "catalog_monthly_usd_source": "wellness/supplements.py LAB_RULES['vitamin_d'] (catalog estimate for the vitamin D family)",
+   "trigger": "Measured serum 25(OH)D < 20 ng/mL (50 nmol/L)",
+   "general_population_evidence": {
+    "grade": "A",
+    "summary": "A 25(OH)D below 20 ng/mL is vitamin D deficiency in the Endocrine Society's deficiency guideline. That guideline treats it with 50,000 IU weekly (or 6,000 IU daily) for 8 weeks, then 1,500-2,000 IU a day. The catalog dose matches the maintenance step, not the loading step, so levels will rise more slowly. A UK guideline says loading is unnecessary when correction is not urgent. Note that large RCTs have not shown fewer fractures from correcting mild deficiency.",
+    "outcome": "Correction of measured vitamin D deficiency (25(OH)D); bone health",
+    "effect": "Guideline-directed treatment of a measured deficiency; dose = guideline maintenance (1,500-2,000 IU/day).",
+    "population": "Adults with measured serum 25(OH)D < 20 ng/mL",
+    "population_scope": "defined_population",
+    "dose_vs_guideline": "Below the guideline's initial repletion regimen (50,000 IU/week or 6,000 IU/day for 8 weeks, then 1,500-2,000 IU/day); equal to its maintenance dose. Under the UK NOS guideline (deficiency <30 nmol/L, about 12 ng/mL), loading doses are needed when rapid correction is required.",
+    "grade_rationale": "A: measured deficiency treated with vitamin D per a guideline. Caveats: the Endocrine Society says its 2024 guideline 'updates and replaces' the 2011 deficiency guideline, but the 2024 guideline covers only people without established indications for vitamin D treatment, so the 2011 dosing remains the most specific Endocrine Society dosing for deficiency. In VITAL, the fracture effect of 2000 IU/day did not differ by baseline 25(OH)D (PMID 35939577).",
+    "sources": [
+     {
+      "pmid": "21646368",
+      "citation": "Holick MF et al. Evaluation, treatment, and prevention of vitamin D deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96(7):1911-30.",
+      "verified": true,
+      "what_it_shows": "Full text read at academic.oup.com on 2026-10-10. Rec 1.2: vitamin D deficiency is 25(OH)D below 20 ng/mL (50 nmol/L). Rec 3.4: deficient adults get 50,000 IU of D2 or D3 once a week for 8 weeks, or 6,000 IU daily, followed by maintenance therapy of 1,500-2,000 IU/day. Rec 2.2: raising 25(OH)D consistently above 30 ng/mL may require at least 1,500-2,000 IU/day.",
+      "url": "https://academic.oup.com/jcem/article/96/7/1911/2833671"
+     },
+     {
+      "pmid": "25074538",
+      "citation": "Aspray TJ et al. National Osteoporosis Society vitamin D guideline summary. Age Aging 2014;43(5):592-5.",
+      "verified": true,
+      "what_it_shows": "UK National Osteoporosis Society guideline: 25(OH)D <30 nmol/L is deficient, 30-50 nmol/L may be inadequate in some people, >50 nmol/L is sufficient for almost everyone; oral D3 with loading doses when rapid correction is needed, but loading is not necessary when correction is less urgent; check serum calcium 1 month after starting."
+     },
+     {
+      "pmid": "21118827",
+      "citation": "Ross AC et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab 2011;96(1):53-8.",
+      "verified": true,
+      "what_it_shows": "IOM 2011: RDAs of 600 IU/day (ages 1-70) and 800 IU/day (71+) correspond to a serum 25(OH)D of at least 20 ng/mL, which meets the needs of at least 97.5% of the population."
+     }
+    ],
+    "other_evidence": [
+     {
+      "url": "https://www.endocrine.org/clinical-practice-guidelines/vitamin-d-for-prevention-of-disease",
+      "citation": "Endocrine Society. Vitamin D for the Prevention of Disease guideline page, read 2026-10-10.",
+      "verified": true,
+      "what_it_shows": "The 2024 guideline 'Updates and replaces the 2011 Evaluation, Treatment, and Prevention of Vitamin D Deficiency guideline' and is for 'individuals without established indications for vitamin D treatment or 25(OH)D testing'."
+     },
+     {
+      "pmid": "35939577",
+      "citation": "LeBoff MS et al. Supplemental Vitamin D and Incident Fractures in Midlife and Older Adults. N Engl J Med 2022;387(4):299-309.",
+      "verified": true,
+      "what_it_shows": "VITAL fractures: no modification of the (null) effect of 2000 IU/day by baseline serum 25(OH)D."
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "applicable": false,
+    "searched": [],
+    "note": "Lab-driven product: chosen by a measured 25(OH)D, not by genotype."
+   },
+   "safety": {
+    "summary": "1,500-2,000 IU a day is well under the 4,000 IU adult upper limit. Serum calcium should be checked about 1 month after starting, in case an underlying primary hyperparathyroidism is unmasked. Thiazide diuretics, granulomatous disease, lymphoma and CYP24A1 loss of function raise the risk of high calcium. Unlike the D3+K2 product, plain D3 carries no vitamin K, so there is no warfarin interaction.",
+    "upper_limit": "4000 IU/day for ages 9+ (IOM 2011)",
+    "interactions": [
+     {
+      "with": "Thiazide diuretics (e.g. hydrochlorothiazide)",
+      "severity": "monitor",
+      "action": "Check serum calcium after starting vitamin D.",
+      "source": {
+       "pmid": "24657333",
+       "citation": "Chandler PD et al. Risk of hypercalcemia in blacks taking hydrochlorothiazide and vitamin D. Am J Med 2014;127(8):772-8.",
+       "verified": true,
+       "what_it_shows": "With D3 up to 4000 IU/day, HCTZ users had higher serum calcium (+0.2 mg/dL); hypercalcemia infrequent (1 of 84)."
+      }
+     },
+     {
+      "with": "Primary hyperparathyroidism (possibly undiagnosed)",
+      "severity": "monitor",
+      "action": "Check serum calcium (albumin-adjusted) about 1 month after starting.",
+      "source": {
+       "pmid": "25074538",
+       "citation": "Aspray TJ et al. National Osteoporosis Society vitamin D guideline summary. Age Aging 2014;43(5):592-5.",
+       "verified": true,
+       "what_it_shows": "Serum calcium should be checked 1 month after completing a loading regimen, or after starting vitamin D supplementation, in case primary hyperparathyroidism has been unmasked."
+      }
+     },
+     {
+      "with": "Conditions: granulomatous disease (sarcoidosis, tuberculosis), lymphoma, CYP24A1 loss of function",
+      "severity": "caution",
+      "action": "Treat deficiency only under medical supervision with calcium monitoring.",
+      "source": {
+       "pmid": "27588937",
+       "citation": "Tebben PJ et al. Vitamin D-Mediated Hypercalcemia: Mechanisms, Diagnosis, and Treatment. Endocr Rev 2016;37(5):521-547.",
+       "verified": true,
+       "what_it_shows": "Ectopic 1-hydroxylase activity and impaired 1,25(OH)2D degradation cause vitamin D-mediated hypercalcemia."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "21118827",
+      "citation": "Ross AC et al. The 2011 report on dietary reference intakes for calcium and vitamin D from the Institute of Medicine: what clinicians need to know. J Clin Endocrinol Metab 2011;96(1):53-8.",
+      "verified": true,
+      "what_it_shows": "Full text (PMC3046611): 'the ULs are now 4000 IU/d for ages 9 and older'."
+     },
+     {
+      "pmid": "25074538",
+      "citation": "Aspray TJ et al. National Osteoporosis Society vitamin D guideline summary. Age Aging 2014;43(5):592-5.",
+      "verified": true,
+      "what_it_shows": "Calcium check 1 month after starting vitamin D."
+     }
+    ],
+    "blocked": [
+     "NIH ODS Vitamin D fact sheet: Cloudflare 403; NICE CKS vitamin D deficiency (cks.nice.org.uk): HTTP 403, 2026-10-10"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 1.33,
+    "monthly_usd_range": [
+     1.25,
+     2.06
+    ],
+    "catalog_monthly_usd": 12,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/now-foods-vitamin-d3-2-000-iu-120-softgels-8229",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods Vitamin D3, 2,000 IU, 120 Softgels",
+      "price_usd": 5.18,
+      "count": 120,
+      "unit": "softgel",
+      "per_unit": "2000 IU D3",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 1.29,
+      "monthly_usd_high": 1.29,
+      "monthly_usd": 1.29,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/now-foods-vitamin-d-3-2000-iu-2000-iu-240-sgels",
+      "accessed": "2026-10-10",
+      "product": "NOW Foods High Potency Vitamin D-3 2,000 IU, 240 Softgels",
+      "price_usd": 10.99,
+      "count": 240,
+      "unit": "softgel",
+      "per_unit": "2000 IU D3",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 1.37,
+      "monthly_usd_high": 1.37,
+      "monthly_usd": 1.37,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/nature-39-s-bounty-vitamin-d3-2000iu-softgels-350ct/-/A-94911187",
+      "accessed": "2026-10-10",
+      "product": "Nature's Bounty Vitamin D3 2000IU Softgels - 350ct",
+      "price_usd": 14.59,
+      "count": 350,
+      "unit": "softgel",
+      "per_unit": "2000 IU D3",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 1.25,
+      "monthly_usd_high": 1.25,
+      "monthly_usd": 1.25,
+      "read_via": "WebFetch of public product page (2000 IU per serving; 350ct)",
+      "note": "Target Circle $1 coupon not applied."
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/nature-made-vitamin-d3-50-mcg-2-000-iu-250-softgels-40422",
+      "accessed": "2026-10-10",
+      "product": "Nature Made Vitamin D3, 50 mcg (2,000 IU), 250 Softgels",
+      "price_usd": 17.2,
+      "count": 250,
+      "unit": "softgel",
+      "per_unit": "2000 IU D3",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.06,
+      "monthly_usd_high": 2.06,
+      "monthly_usd": 2.06,
+      "read_via": "public Shopify product JSON (curl)"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method). With 2,000 IU units, 1 a day covers the 1,500-2,000 IU range. Plain D3 costs about a tenth of the $12 catalog figure, which was carried over from the D3+K2 family."
+   }
+  },
+  "lab_b12_oral": {
+   "name": "Vitamin B12 (oral), lab-driven",
+   "catalog_dose": "1,000 mcg oral daily when measured serum B12 < 200 pg/mL",
+   "catalog_monthly_usd": 10,
+   "catalog_monthly_usd_source": "wellness/supplements.py LAB_RULES['vitamin_b12'] (catalog estimate for the B12 family)",
+   "trigger": "Measured serum vitamin B12 < 200 pg/mL",
+   "general_population_evidence": {
+    "grade": "A",
+    "summary": "For a measured low B12, oral B12 at 1,000-2,000 mcg a day normalized blood levels about as well as injections, at lower cost (Cochrane, low-quality evidence). The British hematology guideline accepts oral treatment when doses are adequate and taken reliably. Injections are still preferred for severe deficiency or severe nerve symptoms. The cause (diet, absorption, pernicious anemia, drugs) should be found.",
+    "outcome": "Normalization of serum B12 in measured deficiency",
+    "effect": "Two RCTs of 1000 mcg/day oral vs IM: no clinically relevant difference in serum B12; one RCT of 2000 mcg/day oral: +680 pg/mL vs IM.",
+    "population": "Adults with measured vitamin B12 deficiency",
+    "population_scope": "defined_population",
+    "threshold_note": "AFP 2017 calls a serum B12 below 150 pg/mL diagnostic; values in the low-normal range warrant a methylmalonic acid test. The catalog's 200 pg/mL trigger therefore includes some borderline results, which the repo already flags (MMA if borderline).",
+    "grade_rationale": "A: measured deficiency treated with oral B12 at a dose the evidence supports, per a guideline that accepts oral therapy. The Cochrane evidence is low quality, from 3 small RCTs, and measured blood levels, not symptoms.",
+    "sources": [
+     {
+      "pmid": "29543316",
+      "citation": "Wang H et al. Oral vitamin B(12) versus intramuscular vitamin B(12) for vitamin B(12) deficiency. Cochrane Database Syst Rev 2018;3(3):CD004655.",
+      "verified": true,
+      "what_it_shows": "Cochrane 2018 (3 RCTs, 153 participants): oral and IM B12 similarly normalized serum B12 (1000 mcg/day: no clinically relevant difference; 2000 mcg/day: +680 pg/mL favoring oral); oral costs less; low-quality evidence."
+     },
+     {
+      "pmid": "24942828",
+      "citation": "Devalia V et al. Guidelines for the diagnosis and treatment of cobalamin and folate disorders. Br J Hematol 2014;166(4):496-513.",
+      "verified": true,
+      "what_it_shows": "BSH guideline: serum cobalamin is the first-line test, with methylmalonic acid to resolve uncertainty; treatment should not be delayed when clinical features are strong; oral therapy may be suitable provided appropriate doses are taken and compliance is not an issue."
+     },
+     {
+      "pmid": "28925645",
+      "citation": "Langan RC et al. Vitamin B12 Deficiency: Recognition and Management. Am Fam Physician 2017;96(6):384-389.",
+      "verified": true,
+      "what_it_shows": "Full text read at aafp.org on 2026-10-10: oral high-dose B12 (1 to 2 mg daily) is as effective as IM for correcting anemia and neurologic symptoms; injection gives faster improvement and should be considered in severe deficiency or severe neurologic symptoms; a level below 150 pg/mL is diagnostic for deficiency.",
+      "url": "https://www.aafp.org/pubs/afp/issues/2017/0915/p384.html"
+     }
+    ]
+   },
+   "genotype_guided_trial": {
+    "found": false,
+    "applicable": false,
+    "searched": [],
+    "note": "Lab-driven product: chosen by a measured serum B12, not by genotype."
+   },
+   "safety": {
+    "summary": "No upper limit has been set for B12. The safety risks are clinical rather than toxic. Folic acid can correct the anemia of B12 deficiency while nerve damage progresses, so B12 must be replaced first. Nerve symptoms or anemia need a clinician and usually injections. The cyanocobalamin form should be avoided in Leber hereditary optic neuropathy.",
+    "upper_limit": "None set (IOM 1998)",
+    "interactions": [
+     {
+      "with": "Folic acid taken instead of, or before, B12",
+      "severity": "caution",
+      "action": "Replace B12 first (or together); do not treat with folic acid alone when B12 is low.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1e35c97-2157-454e-967f-53a4300827de",
+       "citation": "Cyanocobalamin injection label, Lifestar, DailyMed (effective 2026-08-06)",
+       "verified": true,
+       "what_it_shows": "Patients should be warned about the danger of taking folic acid in place of vitamin B12, because the former may prevent anemia but allow progression of subacute combined degeneration."
+      }
+     },
+     {
+      "with": "Leber hereditary optic neuropathy (cyanocobalamin form)",
+      "severity": "avoid",
+      "action": "Use a non-cyano form (methyl- or hydroxocobalamin) and involve the ophthalmologist.",
+      "source": {
+       "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b1e35c97-2157-454e-967f-53a4300827de",
+       "citation": "Cyanocobalamin injection label, Lifestar, DailyMed (effective 2026-08-06)",
+       "verified": true,
+       "what_it_shows": "Patients with early Leber's disease (hereditary optic nerve atrophy) who were treated with cyanocobalamin suffered severe and swift optic atrophy."
+      }
+     },
+     {
+      "with": "Metformin, PPIs, H2 blockers (causes of low B12)",
+      "severity": "monitor",
+      "action": "These drugs are a common cause of the low B12; keep testing B12 periodically while the drug continues.",
+      "source": {
+       "pmid": "26900641",
+       "citation": "Aroda VR et al. Long-term Metformin Use and Vitamin B12 Deficiency in the Diabetes Prevention Program Outcomes Study. J Clin Endocrinol Metab 2016;101(4):1754-61.",
+       "verified": true,
+       "what_it_shows": "Long-term metformin raised the odds of B12 deficiency (OR 1.13 per year of use); routine B12 testing should be considered."
+      }
+     }
+    ],
+    "sources": [
+     {
+      "pmid": "23193625",
+      "citation": ". Dietary Reference Intakes for Thiamin, Riboflavin, Niacin, Vitamin B(6), Folate, Vitamin B(12), Pantothenic Acid, Biotin, and Choline (1998).",
+      "verified": true,
+      "what_it_shows": "IOM 1998 B12 chapter, read at nationalacademies.org on 2026-10-10: no adverse effects associated with excess B12 intake from food or supplements in healthy individuals; no UL set.",
+      "url": "https://www.nationalacademies.org/read/6015/chapter/11"
+     },
+     {
+      "pmid": "28925645",
+      "citation": "Langan RC et al. Vitamin B12 Deficiency: Recognition and Management. Am Fam Physician 2017;96(6):384-389.",
+      "verified": true,
+      "what_it_shows": "If B12 deficiency coexists with folate deficiency, B12 should be replaced first to prevent subacute combined degeneration of the spinal cord.",
+      "url": "https://www.aafp.org/pubs/afp/issues/2017/0915/p384.html"
+     }
+    ],
+    "blocked": [
+     "NICE NG239 (nice.org.uk) and the BSH guideline full text (onlinelibrary.wiley.com): HTTP 403, 2026-10-10; NIH ODS B12 fact sheet: Cloudflare 403"
+    ]
+   },
+   "price": {
+    "sourced": true,
+    "monthly_usd_median": 2.17,
+    "monthly_usd_range": [
+     1.5,
+     4.39
+    ],
+    "catalog_monthly_usd": 10,
+    "n_sources": 4,
+    "sources": [
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/natural-factors-vitamin-b12-1-000-mcg-60-tablets-2522",
+      "accessed": "2026-10-10",
+      "product": "Natural Factors Vitamin B12, 1,000 mcg, 60 Tablets (cyanocobalamin)",
+      "price_usd": 8.79,
+      "count": 60,
+      "unit": "tablet",
+      "per_unit": "1000 mcg cyanocobalamin",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 4.39,
+      "monthly_usd_high": 4.39,
+      "monthly_usd": 4.39,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Vitacost",
+      "url": "https://www.vitacost.com/products/nature-s-truth-vitamin-b-12-1-000-mcg-220-tablets-122763",
+      "accessed": "2026-10-10",
+      "product": "Nature's Truth Vitamin B-12, 1,000 mcg, 220 Tablets (cyanocobalamin)",
+      "price_usd": 16.96,
+      "count": 220,
+      "unit": "tablet",
+      "per_unit": "1000 mcg cyanocobalamin",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.31,
+      "monthly_usd_high": 2.31,
+      "monthly_usd": 2.31,
+      "read_via": "public Shopify product JSON (curl)"
+     },
+     {
+      "retailer": "Swanson",
+      "url": "https://www.swansonvitamins.com/p/21st-century-prolonged-release-vitamin-b-12-1000-mcg-110-tabs",
+      "accessed": "2026-10-10",
+      "product": "21st Century Prolonged Release Vitamin B-12 1,000 mcg, 110 Tabs (cyanocobalamin)",
+      "price_usd": 7.49,
+      "count": 110,
+      "unit": "tablet",
+      "per_unit": "1000 mcg cyanocobalamin",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 2.04,
+      "monthly_usd_high": 2.04,
+      "monthly_usd": 2.04,
+      "read_via": "product page HTML (curl): Supplement Facts + one-time price"
+     },
+     {
+      "retailer": "Target",
+      "url": "https://www.target.com/p/nature-39-s-bounty-vitamin-b-12-1000mcg-tablets-200ct/-/A-94911192",
+      "accessed": "2026-10-10",
+      "product": "Nature's Bounty Vitamin B-12 1000mcg Tablets - 200ct",
+      "price_usd": 9.99,
+      "count": 200,
+      "unit": "tablet",
+      "per_unit": "1000 mcg vitamin B12 (form not stated on the page)",
+      "units_per_day_at_catalog_dose": [
+       1,
+       1
+      ],
+      "monthly_usd_low": 1.5,
+      "monthly_usd_high": 1.5,
+      "monthly_usd": 1.5,
+      "read_via": "WebFetch of public product page"
+     }
+    ],
+    "basis": "Retail shelf prices read live on 2026-10-10 (see _meta.price_method). Priced as cyanocobalamin, the form used in the oral-vs-IM trials; the repo allows cyanocobalamin or methylcobalamin, and methylcobalamin 1000 mcg costs about the same ($2-5 a month; see methylcobalamin_b12)."
+   }
+  }
+ }
+}

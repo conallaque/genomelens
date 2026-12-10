@@ -1,0 +1,17 @@
+# Dev-only dependencies — testing, linting, type-checking, formatting.
+# Install via:  pip install -r requirements.txt -r requirements-dev.txt
+
+-r requirements.txt
+
+pytest==8.4.2        # the version the suite passed on (final audit, 2026-10-21)
+jsonschema==4.25.0   # checks the partner contract's JSON Schema (tests/unit/test_adapters_partner.py); installed in the audited environment
+pytest-cov==5.0.0     # not installed in the audited environment: unverified pin
+pytest-xdist==3.8.0   # the version tools/dev/fast_suite.py was proved with (2026-11-23). Not in the shared environment: install it
+                      # into a folder of its own and put that on PYTHONPATH (tests/README.md, "Running in parallel")
+ruff==0.12.0         # installed in the audited environment
+mypy==1.17.1         # installed in the audited environment
+pre-commit==4.0.1     # not installed in the audited environment: unverified pin
+
+# Type stubs for our runtime deps so mypy can do its job
+types-requests==2.32.0.20241016
+pandas-stubs==2.2.3.241009

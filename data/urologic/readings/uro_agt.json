@@ -1,0 +1,89 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_agt",
+ "record": {
+  "gene": "AGT",
+  "disease": "renal tubular dysgenesis, autosomal recessive"
+ },
+ "name": "Renal tubular dysgenesis, AGT (poorly formed kidney tubules; recessive)",
+ "short": "AGT renal tubular dysgenesis",
+ "description": {
+  "text": "Renal tubular dysgenesis is a recessive condition, which needs a variant on both copies of the gene, in which the kidneys' small tubes form poorly. In the reported families the fetus made no urine and the baby died around birth. Variants in any of four genes of the renin-angiotensin system can cause it, including angiotensinogen (AGT). A milder illness in a survivor has been reported with AGT.",
+  "claims": [
+   "G4-AGT-03",
+   "G4-AGT-10",
+   "G4-AGT-07"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "trait_gated",
+  "trait_any": [
+   "renal tubular dysgenesis"
+  ],
+  "trait_unspecified": false,
+  "why": {
+   "text": "This gene is also linked, through common variants, to high blood pressure and to pre-eclampsia risk, which are not this condition, so a variant filed only under those is not counted.",
+   "claims": [
+    "G4-AGT-09"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic AGT variant",
+   "state": "risk",
+   "headline": "Two copies of the same pathogenic AGT variant were found, consistent with renal tubular dysgenesis (moderate evidence).",
+   "text": "Two copies of one pathogenic AGT variant fit the recessive pattern of renal tubular dysgenesis. In the reported families the fetus made no urine and the baby died around birth. One adolescent with two copies of one AGT variant survived with long-term kidney disease. A clinician needs to confirm this result and what it means for this person.",
+   "claims": [
+    "G4-AGT-03",
+    "G4-AGT-10",
+    "G4-AGT-04",
+    "G4-AGT-07"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic AGT variants",
+   "state": "risk",
+   "headline": "Two different pathogenic AGT variants were found; they may lie on different copies of the gene (moderate evidence).",
+   "text": "Renal tubular dysgenesis caused by AGT needs a pathogenic variant on both copies of the gene. Reported families with this condition had the same variant on both copies or two different variants, one on each copy. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "G4-AGT-03"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic AGT variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic AGT variant was found (carrier state).",
+   "text": "One copy of a pathogenic AGT variant is not enough to establish renal tubular dysgenesis, which needs variants on both copies. In a study of a deletion-and-insertion variant common in Taiwan, 20 carriers had higher blood levels of angiotensinogen but no difference in blood pressure from nine people without it. That finding is for one variant in one population and should not be generalized.",
+   "claims": [
+    "G4-AGT-03",
+    "G4-AGT-08"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "A deletion-and-insertion variant of AGT is frequent in Taiwan: 1% of 5000 healthy people carried one copy. The source does not say whether a standard sequencing file shows it, so this screen may miss it.",
+   "claims": [
+    "G4-AGT-08"
+   ]
+  },
+  {
+   "text": "This screen cannot see deletions or duplications of whole exons or of the whole gene. The report summaries available pool four genes and give no counts for AGT alone, so the share of cases such changes explain is not known from them, and a result with no pathogenic variant does not rule the condition out.",
+   "claims": [
+    "G4-AGT-03",
+    "G4-AGT-04"
+   ]
+  },
+  {
+   "text": "The condition has been described in 48 unrelated families in one review, but that review pools four genes, and the Clinical Genome Resource, which rates gene-disease links, has not reviewed this gene's link. The evidence for AGT is therefore rated moderate.",
+   "claims": [
+    "G4-AGT-01",
+    "G4-AGT-04"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER. trait_gated on the ClinVar name renal tubular dysgenesis (matches Renal tubular dysgenesis and the 'of genetic origin' form); NO restriction by variant kind. Preview counts 3 of 3 two-star pathogenic records and leaves none out: c.1060C>T p.Gln354Ter (stop), c.829+1G>T (splice donor), c.1097G>A p.Arg366Gln (missense). Why no kind restriction: no AGT row names a variant class except the homozygous missense p.Arg375Gln (-07) and the Taiwanese founder indel (-08); the pooled reports say mutations without kinds (-03, -04), so no sentence can source a loss-of-function-only class, although the record marks loss of function and missense as reported (variant_mechanism, not a row). To narrow, a reviewer who reads Gribouval 2005 and 2012 can add consequence_in. The name gate is there because ClinVar merges Essential hypertension, genetic onto two of the three records and the gene is listed for hypertension and pre-eclampsia susceptibility (-09, category E, not this pair); all three still carry the renal tubular dysgenesis name, so nothing is left out today. Of 17 pathogenic or likely pathogenic AGT records, 11 have one star and 3 none; they are listed, never headlined. NUMBERING (clinician must check). The two-star missense record is p.Arg366Gln on the transcript this screen uses (NM_001384479.1); the dossier's missense is p.Arg375Gln (-07). They are nine residues apart and may be the same residue under another transcript's numbering, but no row says so, and the text does not equate them. Confirm before relying on the milder-survivor wording for a person with c.1097G>A. FOUNDER ALLELE. The Taiwanese deletion-and-insertion variant (c.1365_c.1777delinsTTGCCTTGC, -08) has no record in the AGT snapshot, so it cannot count even if the file shows it. The record says its genomic span and its detectability by short reads are unverified (mechanism_notes; the row itself is silent), and the first blind spot says the source does not say whether a standard sequencing file shows it; no size is written, because none is verified. STATE. risk for two copies and two variants: no row gives a penetrance; the pooled families had fetal anuria and perinatal death (-10, -04) and one adolescent survived with chronic kidney disease (-07). Two copies in a living adult would be unusual; the text ends with a clinician confirming the result and what it means. Carrier is state carrier, not risk: the cited carrier finding (-08) is biochemical (higher serum angiotensinogen) with no blood-pressure difference, for one founder allele in one population (row caveat: do not generalize); the text says exactly that. frequency null: the 1% is that one allele's carrier frequency, not the condition's. CNV. cnv_dominant is unknown; structural_variant is not_established. No row among this record's claims is a NOT_FOUND search for the CNV share (stated only in mechanism_notes); the second blind spot says the pooled reports give no AGT-only counts (-03 and -04 caveats) and does not say has not been studied. The builder prints the clean sentence No pathogenic AGT variant detected, so the blind spots are the only caution a reader sees. RUNTIME. The name gate reads, at run time, the screening table's condition text when the table holds the record (detect._verdict), else the snapshot's. Checked: for every two-star record this reading counts, the table record exists and carries the same names, so each fires at run time exactly as the preview shows. OPEN FOR THE OWNER. Whether this neonatal-lethal pair belongs in the urologic table or only in reproductive carrier reporting (record note). The carrier reading says nothing about children. The headline carries the label moderate evidence (PREREGISTRATION 3). The expert-panel sentence rests on the NOT_FOUND ClinGen row (-01). The word usually is not written (no row gives a proportion)."
+}

@@ -1,0 +1,54 @@
+{
+  "gene": "GIPC1",
+  "disease_names": [
+    "Oculopharyngodistal myopathy type 2 (OPDM2)"
+  ],
+  "inheritance": "AD or AR pattern reported (the paper: 'putative autosomal-dominant or autosomal-recessive')",
+  "catalog_motif": "(CCG)*",
+  "source_motif_and_strand": "Deng 2020 counts GGC repeats in the 5' UTR of GIPC1; the catalog writes CCG (the reverse complement strand, GGC reversed is GCC, a frame of CCG), so one catalog unit = one paper unit. Catalog reference tract is 11 units (33 bp), just below the smallest control allele the paper reports (12): a possible one-unit offset, unresolved.",
+  "band_basis": "OBSERVED RANGES from one discovery paper, not a guideline cutoff. The 73 boundary is the smallest affected allele the paper reports.",
+  "bands": [
+    [
+      0,
+      11,
+      "indeterminate"
+    ],
+    [
+      12,
+      32,
+      "normal"
+    ],
+    [
+      33,
+      72,
+      "indeterminate"
+    ],
+    [
+      73,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Am J Hum Genet 2020, 'Expansion of GGC Repeat in GIPC1 Is Associated with Oculopharyngodistal Myopathy' (title checked)",
+      "pmid_or_url": "PMID 32413282 (PMC7273532)",
+      "quote": "The GGC repeat sizes in the GIPC1 gene ranged from 12 to 32 in 550 unaffected control subjects",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Another sentence: repeat counts were between 13 and 32 in healthy individuals in the sequencing set."
+    },
+    {
+      "source": "Am J Hum Genet 2020 (same paper)",
+      "pmid_or_url": "PMID 32413282 (PMC7273532)",
+      "quote": "the numbers of GGC repeat units ranging from 88 to 164 in our cohort and 73 to 161 in the Japanese cohort",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Measured by AL-PCR in affected individuals. None of 1,000 unaffected Chinese controls showed an expansion."
+    }
+  ],
+  "caveats": "No cutoff is stated in the paper: bands are observed ranges (controls 12-32; affected 73-164). The paper reports one unaffected family member (F1-5) who carried an expansion of more than 500 repeats in one allele that RP-PCR and AL-PCR missed and long-read sequencing found, so penetrance may be incomplete or age-dependent and PCR sizing misses very long alleles. Inheritance pattern is not settled (AD or AR). Counts 33-72 are unobserved in either group.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Affected alleles (73-164 repeats = 219-492 bp, and over 500 in one person) exceed a 150 bp read and mostly a typical fragment, so short reads give only an estimate or lower bound; the paper itself found one very long allele only by long-read sequencing. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "No consensus cutoff was read. Later papers (Ann Neurol 2022, GIPC1 in ALS and movement disorders) exist but were not read.",
+    "Is a 'pathogenic' label at 73 and above acceptable given one unaffected carrier with more than 500 repeats?",
+    "Possible one-unit offset (catalog reference 11 vs paper control minimum 12)."
+  ]
+}

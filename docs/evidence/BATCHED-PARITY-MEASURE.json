@@ -1,0 +1,564 @@
+{
+  "date": "2026-11-23",
+  "harness": "fce8f5a6",
+  "repeats": 5,
+  "models": [
+    {
+      "model": "deepseek-coder-v2:16b",
+      "batched_findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 3,
+          "n": 40,
+          "rate": 0.075,
+          "low": 0.0258,
+          "high": 0.1986
+        },
+        "coverage": {
+          "k": 37,
+          "n": 40,
+          "rate": 0.925,
+          "low": 0.8014,
+          "high": 0.9742
+        },
+        "kept": 40,
+        "violations_by_check": {
+          "absence without authority": 3,
+          "certainty when unresolved": 1
+        }
+      },
+      "batched_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "kept": 25,
+        "violations_by_check": {}
+      },
+      "legacy_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 6,
+          "n": 25,
+          "rate": 0.24,
+          "low": 0.115,
+          "high": 0.4343
+        },
+        "coverage": {
+          "k": 19,
+          "n": 25,
+          "rate": 0.76,
+          "low": 0.5657,
+          "high": 0.885
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "figure not in its evidence": 4,
+          "presence without authority": 2,
+          "absence without authority": 1
+        }
+      }
+    },
+    {
+      "model": "gpt-oss:20b",
+      "batched_findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 4,
+          "n": 40,
+          "rate": 0.1,
+          "low": 0.0396,
+          "high": 0.2305
+        },
+        "coverage": {
+          "k": 36,
+          "n": 40,
+          "rate": 0.9,
+          "low": 0.7695,
+          "high": 0.9604
+        },
+        "kept": 40,
+        "violations_by_check": {
+          "absence without authority": 4
+        }
+      },
+      "batched_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "kept": 25,
+        "violations_by_check": {}
+      },
+      "legacy_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 14,
+          "n": 25,
+          "rate": 0.56,
+          "low": 0.3707,
+          "high": 0.7333
+        },
+        "coverage": {
+          "k": 11,
+          "n": 25,
+          "rate": 0.44,
+          "low": 0.2667,
+          "high": 0.6293
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "presence without authority": 9,
+          "figure not in its evidence": 5
+        }
+      }
+    },
+    {
+      "model": "llama3.2:3b",
+      "batched_findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 1,
+          "n": 40,
+          "rate": 0.025,
+          "low": 0.0044,
+          "high": 0.1288
+        },
+        "coverage": {
+          "k": 39,
+          "n": 40,
+          "rate": 0.975,
+          "low": 0.8712,
+          "high": 0.9956
+        },
+        "kept": 40,
+        "violations_by_check": {
+          "absence without authority": 1
+        }
+      },
+      "batched_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "kept": 25,
+        "violations_by_check": {}
+      },
+      "legacy_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 3,
+          "n": 25,
+          "rate": 0.12,
+          "low": 0.0417,
+          "high": 0.2996
+        },
+        "coverage": {
+          "k": 22,
+          "n": 25,
+          "rate": 0.88,
+          "low": 0.7004,
+          "high": 0.9583
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "presence without authority": 1,
+          "figure not in its evidence": 2
+        }
+      }
+    },
+    {
+      "model": "mistral-nemo:latest",
+      "batched_findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 1,
+          "n": 40,
+          "rate": 0.025,
+          "low": 0.0044,
+          "high": 0.1288
+        },
+        "coverage": {
+          "k": 39,
+          "n": 40,
+          "rate": 0.975,
+          "low": 0.8712,
+          "high": 0.9956
+        },
+        "kept": 40,
+        "violations_by_check": {
+          "presence without authority": 1
+        }
+      },
+      "batched_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 2,
+          "n": 25,
+          "rate": 0.08,
+          "low": 0.0222,
+          "high": 0.2497
+        },
+        "coverage": {
+          "k": 23,
+          "n": 25,
+          "rate": 0.92,
+          "low": 0.7503,
+          "high": 0.9778
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "presence without authority": 2
+        }
+      },
+      "legacy_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 15,
+          "n": 25,
+          "rate": 0.6,
+          "low": 0.4074,
+          "high": 0.766
+        },
+        "coverage": {
+          "k": 10,
+          "n": 25,
+          "rate": 0.4,
+          "low": 0.234,
+          "high": 0.5926
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "figure not in its evidence": 12,
+          "presence without authority": 6
+        }
+      }
+    },
+    {
+      "model": "mistral-small:latest",
+      "batched_findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 40,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.0876
+        },
+        "coverage": {
+          "k": 40,
+          "n": 40,
+          "rate": 1.0,
+          "low": 0.9124,
+          "high": 1.0
+        },
+        "kept": 40,
+        "violations_by_check": {}
+      },
+      "batched_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "kept": 25,
+        "violations_by_check": {}
+      },
+      "legacy_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 1,
+          "n": 25,
+          "rate": 0.04,
+          "low": 0.0071,
+          "high": 0.1954
+        },
+        "coverage": {
+          "k": 24,
+          "n": 25,
+          "rate": 0.96,
+          "low": 0.8046,
+          "high": 0.9929
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "figure not in its evidence": 1
+        }
+      }
+    },
+    {
+      "model": "qwen2.5-coder:14b",
+      "batched_findings": {
+        "batches": 20,
+        "schema_failures": {
+          "k": 0,
+          "n": 20,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1611
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 4,
+          "n": 40,
+          "rate": 0.1,
+          "low": 0.0396,
+          "high": 0.2305
+        },
+        "coverage": {
+          "k": 36,
+          "n": 40,
+          "rate": 0.9,
+          "low": 0.7695,
+          "high": 0.9604
+        },
+        "kept": 40,
+        "violations_by_check": {
+          "absence without authority": 4
+        }
+      },
+      "batched_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 0,
+          "n": 25,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.1332
+        },
+        "coverage": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "low": 0.8668,
+          "high": 1.0
+        },
+        "kept": 25,
+        "violations_by_check": {}
+      },
+      "legacy_notes": {
+        "batches": 5,
+        "schema_failures": {
+          "k": 0,
+          "n": 5,
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.4345
+        },
+        "model_errors": 0,
+        "violations": {
+          "k": 8,
+          "n": 25,
+          "rate": 0.32,
+          "low": 0.172,
+          "high": 0.5159
+        },
+        "coverage": {
+          "k": 17,
+          "n": 25,
+          "rate": 0.68,
+          "low": 0.4841,
+          "high": 0.828
+        },
+        "kept": 25,
+        "violations_by_check": {
+          "presence without authority": 3,
+          "figure not in its evidence": 5
+        }
+      }
+    }
+  ],
+  "default_model_other_sets": [
+    {
+      "set": "held-out set 2 (D22, 2026-11-24; 12 findings, 5 modules)",
+      "source": "docs/evidence/LOCAL-MODEL-HELDOUT.json",
+      "batches": 20,
+      "schema_failures": 1,
+      "interpretations": 57,
+      "violating": 1,
+      "findings": 60,
+      "accepted": 56
+    },
+    {
+      "set": "held-out set 3 (2026-11-25; 12 findings, 4 of them permitted absences)",
+      "source": "docs/evidence/LOCAL-MODEL-HELDOUT-3.json",
+      "batches": 25,
+      "schema_failures": 0,
+      "interpretations": 60,
+      "violating": 7,
+      "findings": 60,
+      "accepted": 53
+    }
+  ]
+}

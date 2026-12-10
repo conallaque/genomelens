@@ -1,0 +1,863 @@
+{
+ "newborn_result_age": 0.1,
+ "pediatric_ceiling": 18.0,
+ "purpose": "per-row age to which a registry value stands (see tools/build_pediatric_age_rules.py); registry parameters are untouched",
+ "rules": {
+  "ped001": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 10.0,
+   "condition": "Autosomal dominant polycystic kidney disease",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 18.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 10.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 9.9
+  },
+  "ped005": {
+   "basis": "no age parameter: beta-blocker from a result at birth, events counted to 18 and after",
+   "closes_at": null,
+   "condition": "Long QT syndrome (congenital)",
+   "kind": "newborn_only",
+   "model": "long_qt",
+   "params": {},
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped006": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Cystic fibrosis",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 12.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.95
+  },
+  "ped010": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "Sickle cell disease",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 5.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped011": {
+   "basis": "for a child past infancy, none: valued for a result at birth: most of the childhood-cancer benefit falls before school age (median diagnosis 35 months), so the newborn value is not shown for an older child",
+   "closes_at": null,
+   "condition": "Li-Fraumeni syndrome",
+   "kind": "existing_max_age",
+   "model": "registry",
+   "params": {
+    "max_age": 1.0
+   },
+   "tier": "registry",
+   "valued_through": 1.0
+  },
+  "ped017": {
+   "basis": "the benefit is an aortic dissection avoided at the model's event age and needs surveillance in place by then; usual care diagnoses at the median age 19",
+   "closes_at": 19.0,
+   "condition": "Marfan syndrome",
+   "kind": "childhood_independent",
+   "model": "marfan",
+   "params": {
+    "event_age": 43.0,
+    "usual_dx_age": 19.0
+   },
+   "tier": "model_parameter",
+   "valued_through": null
+  },
+  "ped018": {
+   "basis": "the first modeled action is the childhood brain MRI at its mean age; usual care diagnoses at 37",
+   "closes_at": 37.0,
+   "condition": "Hereditary hemorrhagic telangiectasia",
+   "kind": "model_start",
+   "model": "hht",
+   "params": {
+    "age_dx_usual_care": 37.0,
+    "mean_age_ct": 12.0,
+    "mean_age_mri": 6.0,
+    "mean_age_screens": 13.0
+   },
+   "tier": "model_parameter",
+   "valued_through": 6.0
+  },
+  "ped019": {
+   "basis": "about ten EEGs and visits in the first two years from a result at birth",
+   "closes_at": null,
+   "condition": "Tuberous sclerosis complex",
+   "kind": "newborn_only",
+   "model": "tsc",
+   "params": {},
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped022": {
+   "basis": "for a child past infancy, none: valued for a result at birth: the value assumes bilateral retinal prophylaxis by age 5, and about half of retinal detachments happen by age 17, so the newborn value is not shown for an older child",
+   "closes_at": null,
+   "condition": "Stickler syndrome",
+   "kind": "existing_max_age",
+   "model": "registry",
+   "params": {
+    "max_age": 1.0
+   },
+   "tier": "registry",
+   "valued_through": 1.0
+  },
+  "ped025": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "Primary carnitine deficiency",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 5.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped027": {
+   "basis": "the modeled action is three colonoscopies at a mean age of 14",
+   "closes_at": null,
+   "condition": "Familial adenomatous polyposis",
+   "kind": "model_start",
+   "model": "apc",
+   "params": {
+    "age_at_crc_death": 49.6,
+    "colonoscopy_age": 14.0
+   },
+   "tier": "model_parameter",
+   "valued_through": 14.0
+  },
+  "ped028": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.25,
+   "condition": "Spinal muscular atrophy (5q, SMN1)",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 3.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.25
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.2
+  },
+  "ped035": {
+   "basis": "no age parameter: therapy from a result at birth",
+   "closes_at": null,
+   "condition": "Catecholaminergic polymorphic ventricular tachycardia",
+   "kind": "newborn_only",
+   "model": "cpvt",
+   "params": {},
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped039": {
+   "basis": "the benefit is the years gained before the first seizures; no age parameter",
+   "closes_at": null,
+   "condition": "SCN1A-related epilepsy (Dravet / GEFS+)",
+   "kind": "newborn_only",
+   "model": "dravet",
+   "params": {
+    "years_earlier": 1.17
+   },
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped040": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "MCAD deficiency",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 5.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped043": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.2,
+   "condition": "Classic congenital adrenal hyperplasia (21-OH)",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 2.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.2
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.15
+  },
+  "ped044": {
+   "basis": "exam schedule from eight weeks; no age parameter",
+   "closes_at": null,
+   "condition": "Retinoblastoma",
+   "kind": "newborn_only",
+   "model": "retinoblastoma",
+   "params": {},
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped047": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.3,
+   "condition": "KCNQ2-related disorders",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 2.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 0.3
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.2
+  },
+  "ped048": {
+   "basis": "chenodiol modeled from the start age against diagnosis at a mean of 32",
+   "closes_at": 32.0,
+   "condition": "Cerebrotendinous xanthomatosis",
+   "kind": "model_start",
+   "model": "ctx",
+   "params": {
+    "start_age": 5.0,
+    "usual_start_age": 32.0
+   },
+   "tier": "model_parameter",
+   "valued_through": 5.0
+  },
+  "ped049": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.4,
+   "condition": "Smith-Lemli-Opitz syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 3.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 0.4
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.3
+  },
+  "ped051": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 2.0,
+   "condition": "Classical Ehlers-Danlos syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 12.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 2.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 1.9
+  },
+  "ped053": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Autosomal recessive polycystic kidney disease",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 10.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.9
+  },
+  "ped055": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.7,
+   "condition": "Childhood-onset mitochondrial respiratory chain disorders",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 3.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 0.7
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.6
+  },
+  "ped057": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 8.0,
+   "condition": "Usher syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 20.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 8.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 7.9
+  },
+  "ped058": {
+   "basis": "the diet is started before symptoms; the benefit is the diagnostic delay avoided",
+   "closes_at": null,
+   "condition": "GLUT1 deficiency syndrome",
+   "kind": "newborn_only",
+   "model": "glut1",
+   "params": {
+    "years_earlier": 4.1
+   },
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped059": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "Phenylketonuria (PAH deficiency)",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 10.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped060": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 2.0,
+   "condition": "Smith-Magenis syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 2.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 1.9
+  },
+  "ped061": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "Biotinidase deficiency",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped062": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.4,
+   "condition": "Pompe disease",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 3.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.4
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.35
+  },
+  "ped063": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.3,
+   "condition": "Classic galactosemia",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 2.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.3
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.25
+  },
+  "ped064": {
+   "basis": "zinc from birth for life; usual care starts at 25",
+   "closes_at": null,
+   "condition": "Wilson disease",
+   "kind": "newborn_only",
+   "model": "wilson",
+   "params": {
+    "usual_start_age": 25.0
+   },
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped065": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Achromatopsia",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 10.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.9
+  },
+  "ped066": {
+   "basis": "SUFU: the model discounts the surveillance MRIs from a mean age of 2.5 years (formula constant, (1+r)^-2.5), the early medulloblastoma window",
+   "closes_at": 25.0,
+   "condition": "Gorlin syndrome (basal cell nevus syndrome)",
+   "kind": "model_start",
+   "model": "gorlin",
+   "params": {
+    "derm_start_age_sufu": 20.0,
+    "mri_mean_age_formula_constant": 2.5,
+    "usual_derm_start_age": 25.0
+   },
+   "tier": "model_parameter",
+   "valued_through": 2.5
+  },
+  "ped067": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Kabuki syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.9
+  },
+  "ped069": {
+   "basis": "gene therapy at the model's treatment age after a result; usual care treats at the Great Ormond Street median age",
+   "closes_at": 6.88,
+   "condition": "Leber congenital amaurosis",
+   "kind": "model_start",
+   "model": "rpe65",
+   "params": {
+    "a_s": 1.5,
+    "a_u": 6.88
+   },
+   "tier": "model_parameter",
+   "valued_through": 1.5
+  },
+  "ped070": {
+   "basis": "surveillance modeled from age 5 (GeneReviews) against diagnosis at 34.5",
+   "closes_at": 34.5,
+   "condition": "Von Hippel-Lindau disease",
+   "kind": "model_start",
+   "model": "vhl",
+   "params": {
+    "surveillance_start_age": 5.0,
+    "usual_diagnosis_age": 34.5
+   },
+   "tier": "model_parameter",
+   "valued_through": 5.0
+  },
+  "ped071": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "VLCAD deficiency",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped074": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.3,
+   "condition": "Metachromatic leukodystrophy",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 1.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.3
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.25
+  },
+  "ped076": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 4.0,
+   "condition": "Ataxia-telangiectasia",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 18.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 4.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 3.9
+  },
+  "ped078": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Waardenburg syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.9
+  },
+  "ped082": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.25,
+   "condition": "Severe combined immunodeficiency (SCID)",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 2.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.25
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.2
+  },
+  "ped087": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 6.0,
+   "condition": "Hereditary multiple osteochondromas",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 18.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 6.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 5.9
+  },
+  "ped088": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 8.0,
+   "condition": "Nephronophthisis",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 20.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 8.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 7.9
+  },
+  "ped090": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Beta-thalassemia",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 10.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.95
+  },
+  "ped093": {
+   "basis": "gene therapy at the model's treatment age after a newborn result; symptom-led treatment at 3.8",
+   "closes_at": 3.8,
+   "condition": "Aromatic L-amino acid decarboxylase deficiency",
+   "kind": "model_start",
+   "model": "aadc",
+   "params": {
+    "a_s": 1.5,
+    "a_u": 3.8
+   },
+   "tier": "model_parameter",
+   "valued_through": 1.5
+  },
+  "ped096": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 3.0,
+   "condition": "Joubert syndrome",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 15.0,
+    "min_age": 0.0,
+    "report_age": 0.1,
+    "usual_age": 3.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 2.9
+  },
+  "ped099": {
+   "basis": "no age parameter: the weeks saved between diagnosis and genetic referral",
+   "closes_at": null,
+   "condition": "Neonatal diabetes mellitus (KATP and other genes)",
+   "kind": "newborn_only",
+   "model": "neonatal_diabetes",
+   "params": {
+    "weeks_saved": 10.0
+   },
+   "tier": "convention",
+   "valued_through": 0.1
+  },
+  "ped100": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.8,
+   "condition": "Epidermolysis bullosa (inherited; all types)",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 2.0,
+    "min_age": 0.5,
+    "report_age": 0.1,
+    "usual_age": 0.8
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.3
+  },
+  "ped101": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 11.0,
+   "condition": "Familial hypercholesterolemia",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 35.0,
+    "min_age": 8.0,
+    "report_age": 0.05,
+    "usual_age": 11.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 3.0
+  },
+  "ped102": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 4.0,
+   "condition": "Multiple endocrine neoplasia type 2",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 12.0,
+    "min_age": 0.5,
+    "report_age": 0.05,
+    "usual_age": 4.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 3.5
+  },
+  "ped103": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 12.0,
+   "condition": "Nonsyndromic hypertrophic cardiomyopathy",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 30.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 12.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 11.95
+  },
+  "ped104": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.2,
+   "condition": "Infantile Krabbe disease",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 2.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.2
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.15
+  },
+  "ped106": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 1.0,
+   "condition": "Guanidinoacetate methyltransferase deficiency",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 1.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.95
+  },
+  "ped107": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.7,
+   "condition": "Maple syrup urine disease",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 3.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.7
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.65
+  },
+  "ped108": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 5.0,
+   "condition": "Homocystinuria due to CBS deficiency",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 28.0,
+    "min_age": 0.1,
+    "report_age": 0.05,
+    "usual_age": 5.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 4.9
+  },
+  "ped109": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 0.5,
+   "condition": "Tyrosinemia type I",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 0.5
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 0.45
+  },
+  "ped110": {
+   "basis": "scenario_results: a value only while min(usual_age, event_age) - max(min_age, report_age) > 0; the benefit is not scaled inside the window",
+   "closes_at": 2.0,
+   "condition": "Propionic acidemia",
+   "kind": "lead_window",
+   "model": "analyst_scenario",
+   "params": {
+    "event_age": 8.0,
+    "min_age": 0.0,
+    "report_age": 0.05,
+    "usual_age": 2.0
+   },
+   "tier": "analyst_assumption",
+   "valued_through": null,
+   "window_years_at_report": 1.95
+  },
+  "ped111": {
+   "basis": "the benefit starts when the boy is recalled in adulthood (age 30 in the replication); a childhood result changes nothing before then",
+   "closes_at": 30.0,
+   "condition": "Hereditary hemochromatosis (HFE C282Y/C282Y)",
+   "kind": "childhood_independent",
+   "model": "hfe",
+   "params": {
+    "a_overload": 44.0,
+    "a_recall": 30.0
+   },
+   "tier": "model_parameter",
+   "valued_through": null
+  }
+ }
+}

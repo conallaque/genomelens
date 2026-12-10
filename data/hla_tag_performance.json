@@ -1,0 +1,219 @@
+{
+ "alleles": {
+  "HLA-B*27": {
+   "by_ancestry": {
+    "AFR": {
+     "fn": 4,
+     "fp": 3,
+     "ppv": 0.4,
+     "sensitivity": 0.3333,
+     "tn": 221,
+     "tp": 2
+    },
+    "ALL": {
+     "fn": 5,
+     "fp": 94,
+     "ppv": 0.1826,
+     "sensitivity": 0.8077,
+     "tn": 745,
+     "tp": 21
+    },
+    "AMR": {
+     "fn": 1,
+     "fp": 17,
+     "ppv": 0.1053,
+     "sensitivity": 0.6667,
+     "tn": 99,
+     "tp": 2
+    },
+    "EAS": {
+     "fn": 0,
+     "fp": 20,
+     "ppv": 0.1667,
+     "sensitivity": 1.0,
+     "tn": 144,
+     "tp": 4
+    },
+    "EUR": {
+     "fn": 0,
+     "fp": 8,
+     "ppv": 0.5,
+     "sensitivity": 1.0,
+     "tn": 157,
+     "tp": 8
+    },
+    "SAS": {
+     "fn": 0,
+     "fp": 46,
+     "ppv": 0.098,
+     "sensitivity": 1.0,
+     "tn": 124,
+     "tp": 5
+    }
+   },
+   "label": "Most positive calls are not B*27 carriers; read a positive as a screen, not a result."
+  },
+  "HLA-B*51": {
+   "by_ancestry": {
+    "AFR": {
+     "fn": 5,
+     "fp": 1,
+     "ppv": 0.5,
+     "sensitivity": 0.1667,
+     "tn": 223,
+     "tp": 1
+    },
+    "ALL": {
+     "fn": 7,
+     "fp": 25,
+     "ppv": 0.7706,
+     "sensitivity": 0.9231,
+     "tn": 749,
+     "tp": 84
+    },
+    "AMR": {
+     "fn": 0,
+     "fp": 5,
+     "ppv": 0.7368,
+     "sensitivity": 1.0,
+     "tn": 100,
+     "tp": 14
+    },
+    "EAS": {
+     "fn": 1,
+     "fp": 0,
+     "ppv": 1.0,
+     "sensitivity": 0.9412,
+     "tn": 151,
+     "tp": 16
+    },
+    "EUR": {
+     "fn": 1,
+     "fp": 5,
+     "ppv": 0.8,
+     "sensitivity": 0.9524,
+     "tn": 147,
+     "tp": 20
+    },
+    "SAS": {
+     "fn": 0,
+     "fp": 14,
+     "ppv": 0.7021,
+     "sensitivity": 1.0,
+     "tn": 128,
+     "tp": 33
+    }
+   },
+   "label": "A negative does not rule out carriage in African ancestry, where the tag finds few carriers."
+  },
+  "HLA-DQB1*06:02": {
+   "by_ancestry": {
+    "AFR": {
+     "fn": 3,
+     "fp": 13,
+     "ppv": 0.8267,
+     "sensitivity": 0.9538,
+     "tn": 150,
+     "tp": 62
+    },
+    "ALL": {
+     "fn": 3,
+     "fp": 53,
+     "ppv": 0.6667,
+     "sensitivity": 0.9725,
+     "tn": 602,
+     "tp": 106
+    },
+    "AMR": {
+     "fn": 0,
+     "fp": 3,
+     "ppv": 0.7273,
+     "sensitivity": 1.0,
+     "tn": 100,
+     "tp": 8
+    },
+    "EAS": {
+     "fn": 0,
+     "fp": 11,
+     "ppv": 0.5217,
+     "sensitivity": 1.0,
+     "tn": 91,
+     "tp": 12
+    },
+    "EUR": {
+     "fn": 0,
+     "fp": 2,
+     "ppv": 0.9091,
+     "sensitivity": 1.0,
+     "tn": 114,
+     "tp": 20
+    },
+    "SAS": {
+     "fn": 0,
+     "fp": 24,
+     "ppv": 0.1429,
+     "sensitivity": 1.0,
+     "tn": 147,
+     "tp": 4
+    }
+   },
+   "label": "A positive is a screen, not a typing: the tag also marks some people who do not carry the allele, more often in some ancestries than in others."
+  },
+  "HLA-DRB1*15:01": {
+   "by_ancestry": {
+    "AFR": {
+     "fn": 0,
+     "fp": 11,
+     "ppv": 0.2667,
+     "sensitivity": 1.0,
+     "tn": 215,
+     "tp": 4
+    },
+    "ALL": {
+     "fn": 63,
+     "fp": 12,
+     "ppv": 0.8065,
+     "sensitivity": 0.4425,
+     "tn": 740,
+     "tp": 50
+    },
+    "AMR": {
+     "fn": 0,
+     "fp": 0,
+     "ppv": 1.0,
+     "sensitivity": 1.0,
+     "tn": 110,
+     "tp": 9
+    },
+    "EAS": {
+     "fn": 29,
+     "fp": 0,
+     "ppv": 1.0,
+     "sensitivity": 0.0938,
+     "tn": 136,
+     "tp": 3
+    },
+    "EUR": {
+     "fn": 0,
+     "fp": 1,
+     "ppv": 0.9688,
+     "sensitivity": 1.0,
+     "tn": 141,
+     "tp": 31
+    },
+    "SAS": {
+     "fn": 34,
+     "fp": 0,
+     "ppv": 1.0,
+     "sensitivity": 0.0811,
+     "tn": 138,
+     "tp": 3
+    }
+   },
+   "label": "Tag validated in European ancestry; a negative does not rule out carriage in East or South Asian ancestry."
+  }
+ },
+ "measured_on": "2026-12-04",
+ "people_scored": 865,
+ "truth": "1000 Genomes HLA types (Abi-Rached 2018), computed by PolyPheMe from exomes, not laboratory-typed"
+}

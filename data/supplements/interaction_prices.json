@@ -1,0 +1,1154 @@
+{
+ "schema": "supplement interaction prices v1 (RC2, 2026-12-01)",
+ "about": "One entry per interaction in interactions.json (drug_interactions, nutrient_interactions, pgx_rules), so every decision row carries a labeled figure instead of NOT CALCULATED. Read by wellness/supplement_economics.py. Kinds: 'expected' = E x P(event per exposed course) x cost per event, less the cost of acting; 'if_event' = E x cost per event, the value IF the event occurs (no event rate is printed), less the cost of acting; 'null' = a trial measured no harm, so the value is zero (the cost of any monitoring shown beside it); 'benefit' = the combination helped in a trial, so no harm is priced. Every cost is restated from its price year to the report's year by CPI-U medical care. Sources were read 2026-12-01; the extracts are supplement-interactions-priced-a/b-2026-12-01.md in the GenomeLens papers folder.",
+ "costs": {
+  "visit_99213": {
+   "usd": 95.19,
+   "year": 2026,
+   "label": "Published",
+   "source": "CPT 99213 established-patient visit, CY2026 PFS non-facility national (registry web:cms-pfs-2026-rvu)"
+  },
+  "tsh_84443": {
+   "usd": 16.44,
+   "year": 2026,
+   "label": "Estimated",
+   "source": "CPT 84443 TSH, CY2026 CLFS as read from a secondary site, not checked against the CMS file"
+  },
+  "inr_85610": {
+   "usd": 4.29,
+   "year": 2025,
+   "label": "Published",
+   "source": "CPT 85610, CY2025 CLFS (economics.json tests)"
+  },
+  "draw_36415": {
+   "usd": 9.09,
+   "year": 2025,
+   "label": "Published",
+   "source": "CPT 36415, CY2025 CLFS (economics.json tests)"
+  },
+  "mg_83735": {
+   "usd": 6.55,
+   "year": 2024,
+   "label": "Published",
+   "source": "CPT 83735, CMS 2024 national allowed amount, office"
+  },
+  "ca_82310": {
+   "usd": 5.02,
+   "year": 2024,
+   "label": "Published",
+   "source": "CPT 82310, CMS 2024 national allowed amount, office"
+  },
+  "folate_82746": {
+   "usd": 14.39,
+   "year": 2024,
+   "label": "Published",
+   "source": "CPT 82746, CMS 2024 national allowed amount, office"
+  },
+  "b12_82607": {
+   "usd": 15.08,
+   "year": 2025,
+   "label": "Published",
+   "source": "CPT 82607, CY2025 CLFS (economics.json tests)"
+  },
+  "ferritin_82728": {
+   "usd": 13.63,
+   "year": 2025,
+   "label": "Published",
+   "source": "CPT 82728, CY2025 CLFS (economics.json tests)"
+  },
+  "phenytoin_80185": {
+   "usd": 12.97,
+   "year": 2024,
+   "label": "Published",
+   "source": "CPT 80185, CMS 2024 national allowed amount, office"
+  },
+  "tacrolimus_80197": {
+   "usd": 13.4,
+   "year": 2024,
+   "label": "Published",
+   "source": "CPT 80197, CMS 2024 national allowed amount, office"
+  },
+  "gi_bleed_drg378": {
+   "usd": 9388.78,
+   "year": 2024,
+   "label": "Published",
+   "source": "DRG 378 GI hemorrhage with CC, Medicare total payment per discharge, CMS 2024"
+  },
+  "renal_drg683": {
+   "usd": 8658.1,
+   "year": 2024,
+   "label": "Estimated",
+   "source": "DRG 683 renal failure with CC, Medicare total payment per discharge, CMS 2024: a proxy for tacrolimus nephrotoxicity"
+  },
+  "poisoning_drg918": {
+   "usd": 9135.33,
+   "year": 2024,
+   "label": "Estimated",
+   "source": "DRG 918 poisoning and toxic effects of drugs, Medicare total payment, CMS 2024: a proxy for serotonin toxicity (coding varies)"
+  },
+  "ed_facility": {
+   "usd": 750.0,
+   "year": 2021,
+   "label": "Published",
+   "source": "HCUP Statistical Brief #311, Table 1: treat-and-release ED visit facility cost, 2021"
+  },
+  "ed_99285": {
+   "usd": 169.6,
+   "year": 2024,
+   "label": "Published",
+   "source": "CPT 99285 ED visit professional fee, CMS 2024"
+  },
+  "electrolyte_drg641": {
+   "usd": 7789.26,
+   "year": 2024,
+   "label": "Estimated",
+   "source": "DRG 641 nutrition, metabolic, fluid and electrolyte disorders without MCC, CMS 2024: a proxy for a hypomagnesemia or hypercalcemia admission"
+  },
+  "syncope_drg312": {
+   "usd": 8562.72,
+   "year": 2024,
+   "label": "Estimated",
+   "source": "DRG 312 syncope and collapse, CMS 2024: a proxy for symptomatic hypotension"
+  },
+  "seizure_drg101": {
+   "usd": 9598.4,
+   "year": 2024,
+   "label": "Estimated",
+   "source": "DRG 101 seizures without MCC, CMS 2024: a proxy for a breakthrough seizure"
+  },
+  "stone_episode": {
+   "usd": 986.5,
+   "year": 2012,
+   "label": "Published",
+   "source": "kidney-stone ED episode, $959 to $1,014 in 2012 Medicare dollars (PMID 26759975), midpoint"
+  }
+ },
+ "events": {
+  "treatment_failure_visit": {
+   "items": [
+    [
+     "visit_99213",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "one return visit to assess and change the antibiotic or drug: an assumed event, no treatment-failure rate is printed"
+  },
+  "dose_retitration": {
+   "items": [
+    [
+     "visit_99213",
+     1
+    ],
+    [
+     "tsh_84443",
+     2
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "one visit and two TSH tests to detect and confirm a re-titrated dose (the test count is assumed)"
+  },
+  "reduced_effect_visit": {
+   "items": [
+    [
+     "visit_99213",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "one visit to re-assess a drug whose effect fell: an assumed event"
+  },
+  "inr_check": {
+   "items": [
+    [
+     "inr_85610",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "label": "Published",
+   "basis": "one extra INR test and blood draw"
+  },
+  "gi_bleed": {
+   "items": [
+    [
+     "gi_bleed_drg378",
+     1
+    ]
+   ],
+   "label": "Published",
+   "basis": "a GI hemorrhage admission with CC"
+  },
+  "tacrolimus_toxicity": {
+   "items": [
+    [
+     "renal_drg683",
+     1
+    ],
+    [
+     "tacrolimus_80197",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "an admission for tacrolimus toxicity with kidney injury (renal-failure DRG proxy) and a level"
+  },
+  "serotonin_toxicity": {
+   "items": [
+    [
+     "poisoning_drg918",
+     1
+    ],
+    [
+     "ed_facility",
+     1
+    ],
+    [
+     "ed_99285",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "an ED visit and an admission for serotonin toxicity (toxic-effects DRG proxy)"
+  },
+  "hypotension_ed": {
+   "items": [
+    [
+     "ed_facility",
+     1
+    ],
+    [
+     "ed_99285",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "an ED visit for symptomatic hypotension"
+  },
+  "seizure_admission": {
+   "items": [
+    [
+     "seizure_drg101",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "an admission for a breakthrough seizure"
+  },
+  "electrolyte_admission": {
+   "items": [
+    [
+     "electrolyte_drg641",
+     1
+    ]
+   ],
+   "label": "Estimated",
+   "basis": "an electrolyte-disorder admission"
+  },
+  "kidney_stone": {
+   "items": [
+    [
+     "stone_episode",
+     1
+    ]
+   ],
+   "label": "Published",
+   "basis": "a kidney-stone ED episode"
+  }
+ },
+ "acts": {
+  "none": {
+   "items": [],
+   "basis": "separating or leaving out the supplement costs nothing"
+  },
+  "inr_check": {
+   "items": [
+    [
+     "inr_85610",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one INR check after starting or stopping the supplement"
+  },
+  "mg_check": {
+   "items": [
+    [
+     "mg_83735",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one serum magnesium check"
+  },
+  "b12_check": {
+   "items": [
+    [
+     "b12_82607",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one vitamin B12 check"
+  },
+  "ferritin_check": {
+   "items": [
+    [
+     "ferritin_82728",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one ferritin check"
+  },
+  "ca_check": {
+   "items": [
+    [
+     "ca_82310",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one calcium check"
+  },
+  "folate_check": {
+   "items": [
+    [
+     "folate_82746",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one folate check"
+  },
+  "phenytoin_check": {
+   "items": [
+    [
+     "phenytoin_80185",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one phenytoin level"
+  },
+  "tsh_check": {
+   "items": [
+    [
+     "tsh_84443",
+     1
+    ],
+    [
+     "draw_36415",
+     1
+    ]
+   ],
+   "basis": "one TSH check"
+  }
+ },
+ "prices": {
+  "omega3_vka": {
+   "kind": "null",
+   "act": "inr_check",
+   "label": "Published",
+   "basis": "Bender 1998 (PMID 10767122): no INR difference at 3 or 6 g/day against placebo (n=16, 4 weeks); one bruising episode, no major bleeding",
+   "sources": [
+    "PMID 10767122"
+   ]
+  },
+  "omega3_doac": {
+   "kind": "expected",
+   "p": 0.002,
+   "event": "gi_bleed",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "omega-3 trials in all comers (not DOAC users): any bleeding 2.6% vs 2.4%, RR 1.09 (0.91-1.31), not significant (Javaid 2024), so 0.2 points over trial follow-up, an upper bound on a null; E = 1 if the supplement is left out",
+   "sources": [
+    "Javaid 2024"
+   ]
+  },
+  "omega3_heparin": {
+   "kind": "expected",
+   "p": 0.002,
+   "event": "gi_bleed",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "as omega3_doac: the all-comer omega-3 bleeding difference, 0.2 points, not significant",
+   "sources": [
+    "Javaid 2024"
+   ]
+  },
+  "omega3_antiplatelet": {
+   "kind": "null",
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "trial-level meta-regression: no added bleeding with an antiplatelet background (risk difference -0.01, -0.02 to 0, P = 0.056; Javaid 2024)",
+   "sources": [
+    "Javaid 2024"
+   ]
+  },
+  "curcumin_vka": {
+   "kind": "if_event",
+   "event": "inr_check",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "one pharmacovigilance case of a raised INR; no rate. Value if the INR moves: one extra INR check avoided (a bleed would add a GI-bleed admission)",
+   "sources": [
+    "pharmacovigilance case (extract A)"
+   ]
+  },
+  "curcumin_doac": {
+   "kind": "if_event",
+   "event": "gi_bleed",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "in-vitro platelet inhibition only (Srivastava 1995, PMID 7784468); no rate. Value if a bleed occurs and leaving curcumin out removes it",
+   "sources": [
+    "PMID 7784468"
+   ]
+  },
+  "curcumin_antiplatelet": {
+   "kind": "if_event",
+   "event": "gi_bleed",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "in-vitro platelet inhibition only (PMID 7784468); value if a bleed occurs",
+   "sources": [
+    "PMID 7784468"
+   ]
+  },
+  "curcumin_heparin": {
+   "kind": "if_event",
+   "event": "gi_bleed",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "in-vitro platelet inhibition only (PMID 7784468); value if a bleed occurs",
+   "sources": [
+    "PMID 7784468"
+   ]
+  },
+  "curcumin_tacrolimus": {
+   "kind": "if_event",
+   "event": "tacrolimus_toxicity",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "one case (liver-transplant recipient, tacrolimus 29.9 ng/mL, creatinine 4.2 mg/dL, discharged day 4); no rate. AVOID takes E = 1 (owner's linked-evidence rule)",
+   "sources": [
+    "case report (extract A)"
+   ]
+  },
+  "same_maoi": {
+   "kind": "if_event",
+   "event": "serotonin_toxicity",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "one case with clomipramine; no rate. AVOID takes E = 1",
+   "sources": [
+    "case letter (extract A)"
+   ]
+  },
+  "same_ssri": {
+   "kind": "if_event",
+   "event": "serotonin_toxicity",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "mechanism and the MAOI case only; no rate. Value if serotonin toxicity occurs",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "same_snri": {
+   "kind": "if_event",
+   "event": "serotonin_toxicity",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "mechanism only; no rate. Value if serotonin toxicity occurs",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "same_tca": {
+   "kind": "if_event",
+   "event": "serotonin_toxicity",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "mechanism and one clomipramine case; no rate. Value if serotonin toxicity occurs",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "same_levodopa": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "the counteracting effect is from animal data (Muller 2005 measured SAM only); value if levodopa's effect falls",
+   "sources": [
+    "Muller 2005"
+   ]
+  },
+  "nac_nitrate": {
+   "kind": "benefit",
+   "act": "none",
+   "label": "Published",
+   "basis": "the combination raised side effects (IV: symptomatic hypotension 7/24 vs 0/22, in hospital) but cut outcome events (MI 3 vs 10, Horowitz; death, MI or refractory angina 13% vs 31%, Ardissino), so no harm is priced",
+   "sources": [
+    "Horowitz",
+    "Ardissino"
+   ]
+  },
+  "iron_ppi": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "ferritin_check",
+   "label": "Derived from published",
+   "basis": "a PPI for 2 years or more raises iron deficiency, adjusted OR 2.49 (2.35-2.64), case-control with no baseline rate; the blunted response to oral iron was not measured. Value if it occurs, less one ferritin check",
+   "sources": [
+    "case-control (extract A)"
+   ]
+  },
+  "magnesium_ppi": {
+   "kind": "expected",
+   "p": 5.22e-05,
+   "event": "electrolyte_admission",
+   "e": 0.75,
+   "act": "mg_check",
+   "label": "Derived from published",
+   "basis": "PPI alone, age 66 and older: one excess hypomagnesemia admission per 76,591 treated 90 days (Zipursky), about 1 in 19,148 a year; E 0.75 because supplements did not correct about a quarter of cases (FDA 2011); one magnesium check is the cost of acting",
+   "sources": [
+    "Zipursky",
+    "fda_ppi_2011"
+   ]
+  },
+  "b12_ppi": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "b12_check",
+   "label": "Derived from published",
+   "basis": "a PPI for 2 years or more raises B12 deficiency, OR 1.65 (1.58-1.73), case-control with no baseline rate; the supplement is protective. Value if deficiency occurs, less one B12 check",
+   "sources": [
+    "case-control (extract A)"
+   ]
+  },
+  "b12_h2ra": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "b12_check",
+   "label": "Derived from published",
+   "basis": "as b12_ppi, H2 blockers (lower odds than a PPI); value if deficiency occurs, less one B12 check",
+   "sources": [
+    "case-control (extract A)"
+   ]
+  },
+  "b12_metformin": {
+   "kind": "expected",
+   "p": 0.02,
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "b12_check",
+   "label": "Derived from published",
+   "basis": "metformin against placebo: low B12 4.3% vs 2.3% at 5 years (DPPOS, P = 0.02), so 2.0 points over 5 years; one B12 check is the cost of acting",
+   "sources": [
+    "DPPOS (extract A)"
+   ]
+  },
+  "vitd_thiazide": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 0.3,
+   "act": "ca_check",
+   "label": "Derived from published",
+   "basis": "thiazide-associated hypercalcemia, 12 per 100,000 residents a year (not per user; Griebeler 2016), mild; it persisted in 64-71% after the thiazide was stopped, so E about 0.3; value if it occurs, less one calcium check",
+   "sources": [
+    "Wermers 2007",
+    "Griebeler 2016"
+   ]
+  },
+  "vitd_statin": {
+   "kind": "benefit",
+   "act": "none",
+   "label": "Published",
+   "basis": "vitamin D lowered atorvastatin levels but LDL fell from 97 to 83 mg/dL (crossover, n=16), so no harm is priced",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "vite_vka": {
+   "kind": "null",
+   "act": "inr_check",
+   "label": "Published",
+   "basis": "randomized, n=21 on warfarin: no significant INR change with vitamin E",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "vite_antiplatelet": {
+   "kind": "benefit",
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "vitamin E adds one hemorrhagic stroke per 1,250 but prevents one ischemic stroke per 476 (general populations); the net is a saving, so no harm is priced (gingival bleeding 33.4% vs 25.8% is a surrogate)",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "calcium_lithium": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "lithium alone: hypercalcemia in 15.6-26% of users; the added risk from calcium supplements is not printed; calcium is already in lithium monitoring. Value if it occurs",
+   "sources": [
+    "Meehan",
+    "Twigt"
+   ]
+  },
+  "folate_methotrexate": {
+   "kind": "benefit",
+   "act": "none",
+   "label": "Published",
+   "basis": "low-dose methotrexate: folate cut GI side effects (RR 0.74), transaminase rises (RR 0.23) and withdrawal (RR 0.39) in 6 RCTs (n=624); no harm priced (an oncology loss of effect is not found)",
+   "sources": [
+    "Cochrane (extract A)"
+   ]
+  },
+  "folate_antiepileptic": {
+   "kind": "if_event",
+   "event": "seizure_admission",
+   "e": 1.0,
+   "act": "phenytoin_check",
+   "label": "Estimated",
+   "basis": "folate can lower phenytoin levels (n=6 crossover, similar levels; review: possible seizures); no rate. Value if a breakthrough seizure occurs, less one phenytoin level",
+   "sources": [
+    "Berg 1995",
+    "Lewis"
+   ]
+  },
+  "folate_sulfasalazine": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "folate_check",
+   "label": "Derived from published",
+   "basis": "lower red-cell folate at 2 g/day or more (221 vs 330 ng/mL), clinical deficiency rare (n=45); value if deficiency occurs, less one folate check",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "zinc_thiazide": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "thiazides raise urinary zinc only; no clinical rate; value if deficiency occurs",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "magnesium_thiazide": {
+   "kind": "if_event",
+   "event": "electrolyte_admission",
+   "e": 1.0,
+   "act": "mg_check",
+   "label": "Derived from published",
+   "basis": "thiazides alone: hypomagnesemia OR 2.74-3.14 (Rotterdam, n=9,820), no admission rate; the supplement is protective. Value if an admission occurs, less one magnesium check",
+   "sources": [
+    "Rotterdam (extract A)"
+   ]
+  },
+  "magnesium_loop": {
+   "kind": "if_event",
+   "event": "electrolyte_admission",
+   "e": 1.0,
+   "act": "mg_check",
+   "label": "Estimated",
+   "basis": "as magnesium_thiazide for a loop diuretic; no rate; value if an admission occurs, less one magnesium check",
+   "sources": [
+    "extract A"
+   ]
+  },
+  "iron_cipro": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "iron cuts ciprofloxacin AUC 57% (Lehto 1994, PMID 8148225); treatment failure is one case report only; value if the antibiotic fails, separation (2 h before or 6 h after) taken to remove it (antacid study, Nix 1989, PMID 2598571)",
+   "sources": [
+    "PMID 8148225",
+    "PMID 2598571"
+   ]
+  },
+  "zinc_cipro": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "a zinc multivitamin cut ciprofloxacin AUC 22% (Polk 1989, PMID 2610494); value if the antibiotic fails",
+   "sources": [
+    "PMID 2610494"
+   ]
+  },
+  "magnesium_cipro": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "Maalox (aluminum and magnesium, likely an overstatement for magnesium alone) left ciprofloxacin bioavailability at 0.15; dosing 2 h after or 6 h before removed it (Nix 1989, PMID 2598571); value if the antibiotic fails",
+   "sources": [
+    "PMID 2598571"
+   ]
+  },
+  "calcium_cipro": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 0.81,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "calcium leaves ciprofloxacin bioavailability about 0.60 (Frost 1992, PMID 1503446); with calcium 2 h earlier 0.87-0.98 (Lomaestro), so separating recovers 0.68-0.95 of the lost exposure (midpoint 0.81); value if the antibiotic fails",
+   "sources": [
+    "PMID 1503446",
+    "PMID 8471407",
+    "Lomaestro"
+   ]
+  },
+  "iron_levofloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "ofloxacin as a proxy (no levofloxacin study found); value if the antibiotic fails",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "zinc_levofloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "no direct study; polyvalent-cation chelation as for ciprofloxacin; value if the antibiotic fails",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "magnesium_levofloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "levofloxacin absorption 'significantly decreased' with magnesium (no number); value if the antibiotic fails",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "calcium_levofloxacin": {
+   "kind": "null",
+   "act": "none",
+   "label": "Published",
+   "basis": "calcium 2 h apart: no interaction with levofloxacin in healthy adults (Pai 2006); separating as advised leaves nothing to price",
+   "sources": [
+    "Pai 2006"
+   ]
+  },
+  "iron_moxifloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "iron: moxifloxacin relative bioavailability 61%, Cmax ratio 41% (Stass 2001, PMID 11352443); value if the antibiotic fails",
+   "sources": [
+    "PMID 11352443"
+   ]
+  },
+  "zinc_moxifloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "no direct study; chelation as for iron; value if the antibiotic fails",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "magnesium_moxifloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "no direct study; chelation as for iron; value if the antibiotic fails",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "calcium_moxifloxacin": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "no direct study; chelation as for iron; value if the antibiotic fails",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "iron_fluoroquinolone": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "class row: iron cuts fluoroquinolone AUC about 57-63% (ciprofloxacin studies); value if the antibiotic fails",
+   "sources": [
+    "PMID 8148225",
+    "PMID 2610494"
+   ]
+  },
+  "zinc_fluoroquinolone": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "class row: zinc chelation (22% AUC fall with ciprofloxacin); value if the antibiotic fails",
+   "sources": [
+    "PMID 2610494"
+   ]
+  },
+  "magnesium_fluoroquinolone": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "class row: magnesium-aluminum antacid chelation (Nix 1989); value if the antibiotic fails",
+   "sources": [
+    "PMID 2598571"
+   ]
+  },
+  "calcium_fluoroquinolone": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 0.81,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "class row: calcium chelation, separating recovers 0.68-0.95 of the lost exposure (ciprofloxacin studies); value if the antibiotic fails",
+   "sources": [
+    "PMID 1503446",
+    "Lomaestro"
+   ]
+  },
+  "iron_tetracycline": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "polyvalent cations cut tetracycline absorption 50-90%, and a 3-hour gap prevents it (Neuvonen 1976 review, PMID 946598); value if the antibiotic fails",
+   "sources": [
+    "PMID 946598"
+   ]
+  },
+  "zinc_tetracycline": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "as iron_tetracycline (PMID 946598)",
+   "sources": [
+    "PMID 946598"
+   ]
+  },
+  "magnesium_tetracycline": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "as iron_tetracycline (PMID 946598)",
+   "sources": [
+    "PMID 946598"
+   ]
+  },
+  "calcium_tetracycline": {
+   "kind": "if_event",
+   "event": "treatment_failure_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "as iron_tetracycline (PMID 946598)",
+   "sources": [
+    "PMID 946598"
+   ]
+  },
+  "iron_levothyroxine": {
+   "kind": "expected",
+   "p": 0.643,
+   "event": "dose_retitration",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "iron raised TSH from 1.6 to 5.4 and 9 of 14 had more symptoms over 12 weeks (Campbell 1992, PMID 1443969): the symptom share stands in for the unprinted share needing a dose change; separation itself was never tested, so E = 1 is an upper bound",
+   "sources": [
+    "PMID 1443969"
+   ]
+  },
+  "calcium_levothyroxine": {
+   "kind": "expected",
+   "p": 0.2,
+   "event": "dose_retitration",
+   "e": 1.0,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "calcium: 20% had TSH above range after 3 months (Singh 2000, PMID 10838651), reversed on stopping calcium; separation was never tested, so E = 1 is an upper bound",
+   "sources": [
+    "PMID 10838651"
+   ]
+  },
+  "magnesium_levothyroxine": {
+   "kind": "if_event",
+   "event": "dose_retitration",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "no study found for magnesium; value if a dose change is needed",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "any_alendronate": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 0.53,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "alendronate absorption falls more than 85% with breakfast and 40% under the 30-minute rule (Gertz 1995, PMID 7554702), so waiting avoids at least 53% of the loss; value if its effect falls",
+   "sources": [
+    "PMID 7554702"
+   ]
+  },
+  "any_ibandronate": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 0.53,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "alendronate's figures as a proxy (PMID 7554702); value if its effect falls",
+   "sources": [
+    "PMID 7554702"
+   ]
+  },
+  "iron_levodopa": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "iron cut levodopa AUC 51% (PMID 2920496); value if its effect falls",
+   "sources": [
+    "PMID 2920496"
+   ]
+  },
+  "vitd_orlistat": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "orlistat lowers fat-soluble vitamin absorption (vitamin E AUC down about 60%, PMID 8844448); value if deficiency follows",
+   "sources": [
+    "PMID 8844448"
+   ]
+  },
+  "vitk_orlistat": {
+   "kind": "null",
+   "act": "none",
+   "label": "Published",
+   "basis": "vitamin K status unchanged over 16 days of orlistat (Zhi 1996)",
+   "sources": [
+    "Zhi 1996"
+   ]
+  },
+  "vite_orlistat": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "orlistat cut vitamin E AUC about 60% (PMID 8844448); value if deficiency follows",
+   "sources": [
+    "PMID 8844448"
+   ]
+  },
+  "zinc_penicillamine": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "iron and antacids cut penicillamine absorption (Osman 1983) as a proxy for zinc; value if its effect falls",
+   "sources": [
+    "Osman 1983"
+   ]
+  },
+  "zinc_copper": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "zinc at 25 mg/day or more upsets copper balance (Brewer 1990); copper-deficiency anemia in a three-case series (Willis 2005); no rate; value if deficiency occurs",
+   "sources": [
+    "Brewer 1990",
+    "Willis 2005"
+   ]
+  },
+  "iron_calcium": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "calcium lowers non-heme iron absorption (extract B); no clinical rate; value if iron deficiency persists",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "iron_zinc": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "iron and zinc compete for absorption at high doses (extract B); no clinical rate",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "vitd_k2": {
+   "kind": "null",
+   "act": "none",
+   "label": "Estimated",
+   "basis": "a pairing note, no adverse event to price (extract B)",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "vitd_calcium": {
+   "kind": "if_event",
+   "event": "kidney_stone",
+   "e": 1.0,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "calcium plus vitamin D raised kidney stones, HR 1.17 (WHI, PMID 16481635); the absolute rates are not in the abstract, so the value is shown if a stone episode occurs",
+   "sources": [
+    "PMID 16481635"
+   ]
+  },
+  "folate_b12": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "b12_check",
+   "label": "Estimated",
+   "basis": "high-dose folate can mask B12 deficiency; no rate found; value if a deficiency is missed, less one B12 check",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "vitc_iron": {
+   "kind": "benefit",
+   "act": "none",
+   "label": "Estimated",
+   "basis": "vitamin C raises iron absorption: a pairing to use, not a harm",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "iron_magnesium": {
+   "kind": "if_event",
+   "event": "reduced_effect_visit",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "a timing note with no clinical rate found",
+   "sources": [
+    "extract B"
+   ]
+  },
+  "warfarin_sensitive_vitamin_k": {
+   "kind": "if_event",
+   "event": "inr_check",
+   "e": 1.0,
+   "act": "none",
+   "label": "Derived from published",
+   "basis": "vitamin K2 LOWERS the INR (Theuwissen 2013: 45 ug cut it about 40%, PMID 23530987); for a warfarin-sensitive genotype, value if warfarin is started and the INR moves: one extra INR check (no bleeding cost applies)",
+   "sources": [
+    "PMID 23530987"
+   ]
+  },
+  "warfarin_sensitive_bleeding": {
+   "kind": "if_event",
+   "event": "gi_bleed",
+   "e": 1.0,
+   "act": "none",
+   "label": "Estimated",
+   "basis": "nothing printed shows omega-3, curcumin or vitamin E raise bleeding on warfarin; value if warfarin is started and a GI bleed occurs that leaving the supplements out removes",
+   "sources": [
+    "extract B"
+   ]
+  }
+ }
+}

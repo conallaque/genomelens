@@ -1,0 +1,303 @@
+{
+ "schema": "genomelens.supplement_economics/1",
+ "about": "Inputs for wellness/supplement_economics.py: confirming-test prices (Medicare Clinical Laboratory Fee Schedule, derived), the share of US adults below each product's need line, and the decision inputs. Every PMID was resolved with NCBI E-utilities on 2026-10-11. A source read as abstract only (full text paywalled or behind a bot check, never bypassed) is marked owner-attested. A figure with no source is a default assumption and is labeled so; one that could not be found is absent and its row is NOT CALCULATED. Research notes: side-session-notes/.../supp-econ-sources.md.",
+ "checked": "2026-10-11",
+ "tests": {
+  "82306": {
+   "name": "Vitamin D, 25 hydroxy",
+   "code_system": "CPT",
+   "price_usd": 29.6,
+   "price_year": 2025,
+   "basis": "derived from published estimates",
+   "source": "CPT 82306: WV Bureau for Medical Services, CY 2025 Clinical Lab Fee Schedule, effective 04/01/2025-03/31/2026 (rev 8.30.2025), https://bms.wv.gov/media/40517/download, read 2026-10-11; WV Medicaid rate $26.64 / 0.90 (WV pays 90% of the Medicare CLFS rate: the file's 36415 note 'Exception to 90% of Medicare, pay 100%', and the same publisher's 'Rates CLAB Codes EFF 1.1.25' lists both, e.g. 82233 $128.92 Medicare vs $116.03 WV)",
+   "note": "Medicare CLFS national rate derived from the WV Medicaid rate; the CMS CLFS file itself was not opened (zip download). A payer rate: a self-pay price is usually higher."
+  },
+  "82607": {
+   "name": "Vitamin B12 (cyanocobalamin)",
+   "code_system": "CPT",
+   "price_usd": 15.08,
+   "price_year": 2025,
+   "basis": "derived from published estimates",
+   "source": "CPT 82607: WV Bureau for Medical Services, CY 2025 Clinical Lab Fee Schedule, effective 04/01/2025-03/31/2026 (rev 8.30.2025), https://bms.wv.gov/media/40517/download, read 2026-10-11; WV Medicaid rate $13.57 / 0.90 (WV pays 90% of the Medicare CLFS rate: the file's 36415 note 'Exception to 90% of Medicare, pay 100%', and the same publisher's 'Rates CLAB Codes EFF 1.1.25' lists both, e.g. 82233 $128.92 Medicare vs $116.03 WV)",
+   "note": "Medicare CLFS national rate derived from the WV Medicaid rate; the CMS CLFS file itself was not opened (zip download). A payer rate: a self-pay price is usually higher."
+  },
+  "83921": {
+   "name": "Organic acid, single, quantitative (methylmalonic acid)",
+   "code_system": "CPT",
+   "price_usd": 21.21,
+   "price_year": 2025,
+   "basis": "derived from published estimates",
+   "source": "CPT 83921: WV Bureau for Medical Services, CY 2025 Clinical Lab Fee Schedule, effective 04/01/2025-03/31/2026 (rev 8.30.2025), https://bms.wv.gov/media/40517/download, read 2026-10-11; WV Medicaid rate $19.09 / 0.90 (WV pays 90% of the Medicare CLFS rate: the file's 36415 note 'Exception to 90% of Medicare, pay 100%', and the same publisher's 'Rates CLAB Codes EFF 1.1.25' lists both, e.g. 82233 $128.92 Medicare vs $116.03 WV)",
+   "note": "Medicare CLFS national rate derived from the WV Medicaid rate; the CMS CLFS file itself was not opened (zip download). A payer rate: a self-pay price is usually higher. MMA is billed as 83921: Indiana University Genetic Testing Laboratories directory, 'Methylmalonic Acid Analysis, Plasma or Serum (Test 5010) CPT Code(s): 83921' (read 2026-10-11)."
+  },
+  "82728": {
+   "name": "Ferritin",
+   "code_system": "CPT",
+   "price_usd": 13.63,
+   "price_year": 2025,
+   "basis": "derived from published estimates",
+   "source": "CPT 82728: WV Bureau for Medical Services, CY 2025 Clinical Lab Fee Schedule, effective 04/01/2025-03/31/2026 (rev 8.30.2025), https://bms.wv.gov/media/40517/download, read 2026-10-11; WV Medicaid rate $12.27 / 0.90 (WV pays 90% of the Medicare CLFS rate: the file's 36415 note 'Exception to 90% of Medicare, pay 100%', and the same publisher's 'Rates CLAB Codes EFF 1.1.25' lists both, e.g. 82233 $128.92 Medicare vs $116.03 WV)",
+   "note": "Medicare CLFS national rate derived from the WV Medicaid rate; the CMS CLFS file itself was not opened (zip download). A payer rate: a self-pay price is usually higher. Equals econ/hfe_iron_pathways.IRON_PANEL_CLFS_2025['82728']."
+  },
+  "85610": {
+   "name": "Prothrombin time (PT/INR)",
+   "code_system": "CPT",
+   "price_usd": 4.29,
+   "price_year": 2025,
+   "basis": "derived from published estimates",
+   "source": "CPT 85610: WV Bureau for Medical Services, CY 2025 Clinical Lab Fee Schedule, effective 04/01/2025-03/31/2026 (rev 8.30.2025), https://bms.wv.gov/media/40517/download, read 2026-10-11; WV Medicaid rate $3.86 / 0.90 (WV pays 90% of the Medicare CLFS rate: the file's 36415 note 'Exception to 90% of Medicare, pay 100%', and the same publisher's 'Rates CLAB Codes EFF 1.1.25' lists both, e.g. 82233 $128.92 Medicare vs $116.03 WV)",
+   "note": "Medicare CLFS national rate derived from the WV Medicaid rate; the CMS CLFS file itself was not opened (zip download). A payer rate: a self-pay price is usually higher."
+  },
+  "36415": {
+   "name": "Routine venipuncture (blood draw)",
+   "code_system": "CPT",
+   "price_usd": 9.09,
+   "price_year": 2025,
+   "basis": "default assumption",
+   "source": "",
+   "note": "DEFAULT ASSUMPTION, NOT SOURCED as a Medicare rate: the WV file pays $9.09 for 36415 with the note 'Exception to 90% of Medicare, pay 100%', which does not say which Medicare amount it is (P9612 at $8.18 = 0.9 x 9.09 suggests a specimen-collection fee). WV CY2025 file, https://bms.wv.gov/media/40517/download. Used only as a sensitivity (does adding a blood-draw fee change the verdict?), never in the figure."
+  },
+  "O3I-RETAIL": {
+   "name": "Omega-3 Index Basic, at-home blood-spot kit (OmegaQuant)",
+   "code_system": "retail",
+   "price_usd": 54.95,
+   "price_year": 2026,
+   "basis": "sourced",
+   "source": "O3I-RETAIL: https://omegaquant.com/shop/omega-3-index-basic/ offer line '$54.95 $46.71 per test' (regular price $54.95 a test; $46.71 each when buying 2 or more), read 2026-10-11",
+   "note": "A consumer retail price: no CPT code or CLFS rate exists for an omega-3 index (the former Category III code 0111T is deleted). Includes the kit, so no blood-draw fee is added."
+  }
+ },
+ "iron_panel": {
+  "price_usd": 28.84,
+  "price_year": 2025,
+  "source": "econ/hfe_iron_pathways.IRON_SURVEILLANCE_LAB_COST: CPT 82728 + 83540 + 83550 ($13.63 + $6.47 + $8.74), the same WV CLFS 2025 file; each equals the WV Medicaid rate / 0.90 (re-checked 2026-10-11)"
+ },
+ "test_first": {
+  "vitamin_d": {
+   "test_codes": [
+    "82306"
+   ],
+   "need_rule": "25(OH)D below 20 ng/mL: the lab rule replaces the genotype product with D3 alone (20-50 ng/mL keeps it as optional and is counted as not bought; 50 or more removes it)",
+   "if_need_product": "lab_vitamin_d3",
+   "if_need_label": "D3 alone, 2,000 IU (the lab card's product)",
+   "if_need_note": "Priced at the lab card's guideline dose; a dose computed from the level and BMI can be higher.",
+   "prevalence": {
+    "by_age": [
+     {
+      "min": 20,
+      "max": 39,
+      "value": 0.314,
+      "basis": "derived from published estimates",
+      "population": "US, NHANES 2011-2014, ages 20-39: 25(OH)D <50 nmol/L (<20 ng/mL)",
+      "source": "Herrick KA et al. Vitamin D status in the United States, 2011-2014. Am J Clin Nutr 2019, PMID 31076739, Table 1 (full text): <30 nmol/L 7.6% + 30-49 nmol/L 23.8% (the sum is mine; the CIs do not add)"
+     },
+     {
+      "min": 40,
+      "max": 59,
+      "value": 0.243,
+      "basis": "derived from published estimates",
+      "population": "US, NHANES 2011-2014, ages 40-59: 25(OH)D <50 nmol/L (<20 ng/mL)",
+      "source": "Herrick KA et al. Vitamin D status in the United States, 2011-2014. Am J Clin Nutr 2019, PMID 31076739, Table 1 (full text): <30 nmol/L 5.7% + 30-49 nmol/L 18.6% (the sum is mine; the CIs do not add)"
+     },
+     {
+      "min": 60,
+      "max": 200,
+      "value": 0.152,
+      "basis": "derived from published estimates",
+      "population": "US, NHANES 2011-2014, ages 60+: 25(OH)D <50 nmol/L (<20 ng/mL)",
+      "source": "Herrick KA et al. Vitamin D status in the United States, 2011-2014. Am J Clin Nutr 2019, PMID 31076739, Table 1 (full text): <30 nmol/L 2.9% + 30-49 nmol/L 12.3% (the sum is mine; the CIs do not add)"
+     }
+    ],
+    "age_unknown": {
+     "value": 0.233,
+     "basis": "derived from published estimates",
+     "population": "US, NHANES 2011-2014, all ages 1 and over (no adult-only total is reported): 25(OH)D <50 nmol/L",
+     "source": "Herrick KA et al. Vitamin D status in the United States, 2011-2014. Am J Clin Nutr 2019, PMID 31076739, Table 1 (full text): 'All' <30 nmol/L 5.0% + 30-49 nmol/L 18.3%",
+     "note": "Includes children; adult bands run 15.2% (60+) to 31.4% (20-39)."
+    }
+   },
+   "sensitivity_tests": [
+    "36415"
+   ]
+  },
+  "vitamin_b12": {
+   "test_codes": [
+    "82607"
+   ],
+   "need_rule": "serum B12 below 200 pg/mL (148 pmol/L): the lab rule replaces the genotype product with oral B12; 200-300 pg/mL asks for an MMA test first",
+   "if_need_product": "lab_b12_oral",
+   "if_need_label": "oral B12 1,000 mcg (the lab card's product)",
+   "extra_tests": [
+    {
+     "code": "83921",
+     "label": "Methylmalonic acid, for a 200-300 pg/mL result (CPT 83921)",
+     "then_product": true,
+     "probability": 0.13,
+     "probability_name": "P(B12 148-222 pmol/L, about 200-300 pg/mL): US adults 20+",
+     "probability_basis": "sourced",
+     "probability_source": "Mineva EM et al. Am J Clin Nutr 2021, PMID 33963731, abstract: '2.2% and 13% for B12 < 148 and 148-222 pmol/L' (NHANES 1999-2004, 20+ y). Owner-attested: abstract only, full text not retrievable",
+     "probability_note": "Everyone in the band is counted as having the MMA test AND then buying the product: an upper bound on the cost of testing first."
+    }
+   ],
+   "prevalence": {
+    "value": 0.022,
+    "basis": "sourced",
+    "population": "US adults 20+, NHANES 1999-2004: serum B12 <148 pmol/L (<200 pg/mL)",
+    "source": "Mineva EM et al. Am J Clin Nutr 2021, PMID 33963731, abstract. Owner-attested: abstract only",
+    "note": "NHANES III 1991-94 gave 3.2% of adults 18+ below the same line (Evatt 2010, PMID 19519972, full text)."
+   },
+   "sensitivity_tests": [
+    "36415"
+   ]
+  },
+  "ferritin": {
+   "test_codes": [
+    "82728"
+   ],
+   "need_rule": "ferritin below the product's own line: 50 ng/mL for a woman, 30 for a man (below 30 the page sends the person to a clinician instead; the product cost is still counted, an upper bound)",
+   "if_need_product": "same",
+   "if_need_label": "the same iron product",
+   "prevalence": {
+    "by_sex": {
+     "male": {
+      "by_age": [
+       {
+        "min": 18,
+        "max": 49,
+        "value": 0.03,
+        "basis": "sourced",
+        "population": "US men 18-49, NHANES 2017-2020: ferritin <30 ng/mL",
+        "source": "Tawfik YMK et al. Absolute and functional iron deficiency in the US, 2017-2020. JAMA Netw Open 2024, PMID 39316402, Table 2 (full text)"
+       },
+       {
+        "min": 50,
+        "max": 64,
+        "value": 0.04,
+        "basis": "sourced",
+        "population": "US men 50-64, NHANES 2017-2020: ferritin <30 ng/mL",
+        "source": "Tawfik YMK et al. Absolute and functional iron deficiency in the US, 2017-2020. JAMA Netw Open 2024, PMID 39316402, Table 2 (full text)"
+       },
+       {
+        "min": 65,
+        "max": 200,
+        "value": 0.07,
+        "basis": "sourced",
+        "population": "US men 65+, NHANES 2017-2020: ferritin <30 ng/mL",
+        "source": "Tawfik YMK et al. Absolute and functional iron deficiency in the US, 2017-2020. JAMA Netw Open 2024, PMID 39316402, Table 2 (full text)"
+       }
+      ],
+      "age_unknown": {
+       "value": 0.04,
+       "basis": "derived from published estimates",
+       "population": "US men 18+, NHANES 2017-2020: ferritin <30 ng/mL (age not stated)",
+       "source": "Tawfik YMK et al. JAMA Netw Open 2024, PMID 39316402, Table 2: 3% / 4% / 7% by age, weighted by the Table 1 age shares (54% / 27% / 19%) = about 4.0% (rounded cells, so approximate)"
+      }
+     },
+     "female": {
+      "value": 0.775,
+      "basis": "default assumption",
+      "population": "US women: ferritin <50 ng/mL",
+      "missing_reason": "",
+      "note": "DEFAULT ASSUMPTION, NOT SOURCED for adult women: no US adult-women prevalence of ferritin <50 ng/mL was found. 77.5% is the <50 figure for non-pregnant females aged 12-21 (Weyand AC et al. JAMA 2023, PMID 37367984, sensitivity analysis; read through a summarizer). The adult figure below a LOWER line, ferritin <30, is 34% at 18-49 and 10% at 50+ (Tawfik 2024, PMID 39316402). The verdict turns on this: the break-even sits between the two."
+     }
+    }
+   },
+   "sensitivity_tests": [
+    "36415"
+   ]
+  },
+  "omega3_index": {
+   "test_codes": [
+    "O3I-RETAIL"
+   ],
+   "need_rule": "omega-3 index below 4%: the lab rule's high-risk band",
+   "if_need_product": "same",
+   "if_need_label": "the same EPA/DHA product",
+   "if_need_note": "The lab card would give 1 g/day at the catalog's unsourced $22; the genotype card's sourced price at 1.5-2 g/day is used instead.",
+   "prevalence": {
+    "value": 0.887,
+    "basis": "derived from published estimates",
+    "population": "US adults 20+, NHANES 2011-2012: omega-3 index in the high-risk band (<4%), modeled from serum EPA+DHA",
+    "source": "Murphy RA et al. BMJ Open 2021, PMID 33972333 (full text): '88.7% of the population had an Omega-3 Index in the high cardiovascular risk category'",
+    "note": "Estimated by an equation from serum, not a measured red-cell index (the authors note it may introduce bias); the paper's high-risk cut-point is 3.11% on its scale. The <4% high-risk zone is Harris's (background, not read in Murphy's refs 32-33); Murphy's 6.23 / 3.11 cut-points keep the 8 / 4 ratio."
+   }
+  }
+ },
+ "k2_vka": {
+  "p_inr_change": {
+   "name": "P(a clinically relevant INR fall | MK-7 on a VKA)",
+   "value": 0.6,
+   "basis": "sourced",
+   "source": "Theuwissen E et al. J Thromb Hemost 2013, PMID 23530987, abstract: MK-7 at 20 ug/day caused a clinically relevant lowering of the INR in 'at least' 60% of 15 anticoagulated volunteers. Owner-attested: abstract only",
+   "note": "A LOWER BOUND carried up in dose: the product gives 100-200 ug/day, above every dose studied (10-45 ug/day; 45 ug lowered the group INR by about 40%). Healthy volunteers on acenocoumarol, not patients on warfarin. Schurgers 2007 (PMID 17158229, abstract): 50 ug/day or more may interfere."
+  },
+  "inr_test_codes": [
+   "85610",
+   "36415"
+  ],
+  "extra_inr_tests_per_event": {
+   "default": 1.0,
+   "missing_reason": "DEFAULT ASSUMPTION, NOT SOURCED: one extra INR check per INR change. The warfarin label asks for 'more frequent INR monitoring' when a botanical is started or stopped but gives no number; CHEST 2012 (PMID 22315259) was read as abstract only and gives none either."
+  },
+  "clot_reason": "not priced: the trial measured the INR, not clotting or bleeding events, and the searches for MK-7 in VKA users (PubMed, 2026-10-11) found no per-exposure event rate",
+  "qaly_reason": "no measured utility for anticoagulation-monitoring attendance (econ/shared_cost_registry.UNMEASURED_UTILITIES)",
+  "source_ids": [
+   "theuwissen2013",
+   "coumadin_label"
+  ]
+ },
+ "withheld": {
+  "HFE": {
+   "decision_id": "benefit:supplement:safety:hfe",
+   "alternative": "no iron product (AASLD: iron supplements should be avoided)",
+   "alternative_source": "Bacon BR et al. AASLD hemochromatosis guideline. Hepatology 2011, PMID 21452290 (full text): 'Vitamin C supplements and iron supplements should be avoided.'",
+   "econ_model": "econ/hfe_iron_pathways.py and econ/hfe_degraaff2017.py (the HFE genotype's own value)",
+   "harm": "iron loading avoided: no published event rate of organ injury per exposure to an iron supplement in C282Y homozygotes (PubMed searched 2026-10-11)",
+   "absorption": {
+    "value": 0.169,
+    "source": "Buerkli S et al. Eur J Nutr 2022, PMID 35320401: 16.9% of 10 mg FeSO4 in water absorbed by 14 phlebotomy-treated C282Y homozygotes (fractional absorption falls as the dose rises and these patients were iron-depleted, so this is an upper-side figure for a 25 mg tablet)"
+   },
+   "iron_per_unit_mg": {
+    "value": 225,
+    "source": "AASLD 2011, PMID 21452290: 200-250 mg per unit, midpoint"
+   },
+   "unit_price_reason": "therapeutic phlebotomy (CPT 99195) has no sourced Medicare unit price in this repository (econ/hfe_iron_pathways.py)",
+   "source_ids": [
+    "PMID 21452290"
+   ]
+  },
+  "CYP24A1": {
+   "alternative": "no self-started vitamin D supplement",
+   "harm": "hypercalcemia avoided: not priced; an event rate per exposure to a vitamin D supplement in biallelic CYP24A1 carriers was not researched in this pass"
+  },
+  "G6PD": {
+   "alternative": "no gram-dose vitamin C",
+   "harm": "hemolysis avoided: not priced; an event rate per exposure to gram-dose vitamin C in G6PD deficiency was not researched in this pass",
+   "econ_model": "econ/health_economics.py PGX_ECONOMICS['G6PD'] (oxidative-drug avoidance)"
+  },
+  "BTD": {
+   "alternative": "the clinician-directed biotin on the card",
+   "alternative_priced": false
+  },
+  "ALDH7A1": {
+   "econ_model": "econ/pediatric_models.py MODELS['pde'] (pyridoxine-dependent epilepsy)"
+  }
+ },
+ "interaction_reasons": {},
+ "sources": {
+  "PMID 31076739": "Herrick KA et al. Am J Clin Nutr 2019 (full text)",
+  "PMID 33963731": "Mineva EM et al. Am J Clin Nutr 2021 (abstract only: owner-attested)",
+  "PMID 19519972": "Evatt ML et al. Public Health Nutr 2010 (full text)",
+  "PMID 39316402": "Tawfik YMK et al. JAMA Netw Open 2024 (full text)",
+  "PMID 37367984": "Weyand AC et al. JAMA 2023 (read through a summarizer; used only in a default assumption)",
+  "PMID 33972333": "Murphy RA et al. BMJ Open 2021 (full text)",
+  "PMID 23530987": "Theuwissen E et al. J Thromb Hemost 2013 (abstract only: owner-attested)",
+  "PMID 17158229": "Schurgers LJ et al. Blood 2007 (abstract only)",
+  "PMID 21452290": "Bacon BR et al. Hepatology 2011 (full text)",
+  "PMID 35320401": "Buerkli S et al. Eur J Nutr 2022 (full text)",
+  "PMID 22315259": "Holbrook A et al. Chest 2012 (abstract only)",
+  "WV CLFS 2025": "WV Bureau for Medical Services, CY 2025 Clinical Lab Fee Schedule, effective 04/01/2025-03/31/2026 (rev 8.30.2025), https://bms.wv.gov/media/40517/download, read 2026-10-11",
+  "OmegaQuant": "https://omegaquant.com/shop/omega-3-index-basic/ (read 2026-10-11)",
+  "IU GTL directory": "Indiana University Genetic Testing Laboratories test directory, MMA Test 5010, CPT 83921 (read 2026-10-11)"
+ }
+}

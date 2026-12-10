@@ -1,0 +1,61 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_pax2_fsgs7",
+ "record": {
+  "gene": "PAX2",
+  "disease": "Focal segmental glomerulosclerosis 7"
+ },
+ "name": "Focal segmental glomerulosclerosis 7 (scarring of the kidney filters), PAX2",
+ "short": "PAX2 focal segmental glomerulosclerosis",
+ "description": {
+  "text": "Focal segmental glomerulosclerosis 7 is a dominant kidney condition in which parts of the kidney's tiny filters become scarred. Protein leaks into the urine, and kidney function can decline, sometimes to kidney failure. It can begin in childhood or in adulthood. In the families studied, adults with it had no obvious problems outside the kidneys.",
+  "claims": [
+   "g3-pax2-17",
+   "g3-pax2-18",
+   "g3-pax2-22",
+   "g3-pax2-39"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "missense_only",
+  "consequence_in": [
+   "missense_variant"
+  ],
+  "why": {
+   "text": "A missense variant is a single-letter change that alters one building block of the protein. It is the best-documented cause: in a study of people with inherited kidney-filter scarring, 4% carried a PAX2 variant, each unique to one family, and laboratory data showed that such changes can weaken the protein or interfere with the working copy. Truncating variants of PAX2 are read under renal coloboma syndrome.",
+   "claims": [
+    "g3-pax2-17"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic PAX2 missense variant",
+   "state": "risk",
+   "headline": "A pathogenic PAX2 variant that changes one building block of the protein was found, consistent with focal segmental glomerulosclerosis, a scarring disease of the kidney filters.",
+   "text": "One pathogenic variant that changes a building block of the protein fits the dominant pattern of this condition. The same gene also causes renal coloboma syndrome, which affects the eyes as well, and some people with a variant have only kidney scarring in adulthood, with no obvious problems outside the kidneys. A clinician needs to confirm the result against symptoms and tests.",
+   "claims": [
+    "g3-pax2-17",
+    "g3-pax2-19"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "PAX2 explains only a small share of this condition. Variants were found in 4% of people with the inherited form in one study, and in 1.3% of 215 families of children with steroid-resistant nephrotic syndrome, a severe form of protein loss through the kidneys, in another. A result with no PAX2 variant therefore says little about this condition.",
+   "claims": [
+    "g3-pax2-17",
+    "g3-pax2-18"
+   ]
+  },
+  {
+   "text": "The same kind of PAX2 variant has been found both in people whose main problem was scarring of the kidney filters and in people whose main problem was a malformed kidney or urinary tract, so the file cannot show which picture a variant will cause.",
+   "claims": [
+    "g3-pax2-17"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER: missense_only with consequence_in [missense_variant] only (single-letter changes: Barua's 'private heterozygous' variants in familial FSGS and CAKUT, g3-pax2-17; the in-frame class is not named by any row). Preview counts 9 of 26 two-star P/LP records: c.71G>T, c.74G>A, c.206T>C, c.226G>A, c.226G>C, c.239C>A, c.239C>T, c.250G>A, c.418C>T. LEFT OUT (17): all 14 truncating and splice records (read under renal coloboma syndrome), the in-frame duplication c.221_226dup (p.Glu74_Thr75dup) and the intronic c.213-8C>A and c.616+5648T>C; those three are read by neither PAX2 record. The set is disjoint from the renal coloboma filter by design. This is NARROWER than this record's own rows: it lists loss of function as reported, and its rows show truncating carriers presenting with FSGS (parents with albuminuria or FSGS and adult-onset kidney failure, g3-pax2-39; three of five PAX2-mutant patients with biopsy FSGS in a renal coloboma cohort, g3-pax2-19). The why-text says truncating variants are 'read under renal coloboma syndrome' (not that they do not cause FSGS), and the albuminuria or adult-FSGS presentation of truncating carriers is carried in the renal coloboma reading. ClinVar condition names cannot be the filter here: by regex the FSGS7 name counts 23 of 26 records including every truncating one. TWO VARIANTS FOR A CLINICIAN: (1) c.226G>A p.Gly76Ser is filed in ClinVar only under Renal coloboma syndrome (plus 'not provided') yet is counted here as FSGS7, because the class is what the rows support; to drop it use basis trait_gated with consequence_in [missense_variant] and trait_any ['focal segmental glomerulosclerosis'] (8 counted; this combination is not on the brief's menu, though the checker and engine accept it). (2) c.71G>T p.Gly24Val is a different substitution at Gly24, the residue where the record's negative evidence flags Gly24Glu (c.71G>A) and Gly24Ala (c.71G>C) as ClinVar-conflicting; Gly24Val itself is Likely pathogenic at two stars and is counted. NOT WRITTEN: not_an_explanation_for is null because none of this record's six claims carries lower-urinary-tract data (its own urinary_phenotype says 'no lower-urinary-tract data'); the NOT_FOUND row on functional urinary symptoms (g3-pax2-33) belongs to the renal coloboma record's claims, so it cannot be cited here; adding it to this record's claim list in the table would allow the same one-sentence statement. No deletion statement: cnv_dominant is false and the PAX2 deletion rows (g3-pax2-06, -07, -27) are not among this record's claims. STATE risk: penetrance has no numeric estimate. 'Steroid-resistant nephrotic syndrome' expands the row's abbreviation SRNS; 'tiny filters' and 'scarred' are the plain meaning of glomerulosclerosis and are not stated in a row. The 4% (g3-pax2-17) and 1.3% of 215 (g3-pax2-18) are proportions of referral cohorts, printed as such to show PAX2 is a minor cause. ClinGen Definitive dates from 2021-09-13, older than five years. The table's category D for this record is a placement for lack of a better fit (record note)."
+}

@@ -1,0 +1,32 @@
+# Citation File Format 1.2.0 (https://citation-file-format.github.io/).
+# This file states how the author asks to be CITED in scholarly work. Under LICENSE Section 14.2,
+# scholarly citation is encouraged; it is not a condition imposed on independent findings or facts.
+# It is separate from the notice and attribution conditions for copies in LICENSE Section 8.1, which a
+# citation does not satisfy or replace.
+#
+# The `license` key is left out on purpose: CFF 1.2.0 accepts only SPDX License List identifiers there,
+# and GL-NCREL 1.0 uses the custom identifier LicenseRef-GenomeLens-NCREL-1.0. Use `license-url`.
+cff-version: 1.2.0
+message: >-
+  If you use GenomeLens in research, teaching or publications, please cite it as below.
+  This is a citation request. The license terms and required notices are in LICENSE
+  (GL-NCREL 1.0, LicenseRef-GenomeLens-NCREL-1.0). For Research Use Only — Not for Clinical Decision-Making. Research-grade software, not clinically validated. Nothing here is medical advice: take any result to a practicing physician or a certified genetic counselor or clinical geneticist before acting on it. Provided as is and used at your own risk; the author accepts no liability for decisions made from these results (see LICENSE Sections 18–19).
+type: software
+title: "GenomeLens"
+version: "2.0"
+date-released: "2026-12-10"
+repository-code: "https://github.com/conallaque/genomelens"
+url: "https://github.com/conallaque/genomelens"
+license-url: "https://github.com/conallaque/genomelens/blob/main/LICENSE"
+abstract: >-
+  GenomeLens is source-available research and education software that links genomic findings
+  to health-economic models. For Research Use Only — Not for Clinical Decision-Making.
+authors:
+  - family-names: "Aque"
+    given-names: "Conall R."
+keywords:
+  - genomics
+  - pharmacogenomics
+  - health economics
+  - outcomes research
+  - cost-effectiveness

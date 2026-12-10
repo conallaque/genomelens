@@ -1,0 +1,90 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_spg11",
+ "record": {
+  "gene": "SPG11",
+  "disease": "Hereditary spastic paraplegia 11 (SPG11; autosomal recessive spastic paraplegia with thin corpus callosum)"
+ },
+ "name": "Hereditary spastic paraplegia 11 (recessive), SPG11",
+ "short": "SPG11 spastic paraplegia",
+ "description": {
+  "text": "Hereditary spastic paraplegia 11 is a condition in which the legs become stiff, usually starting in childhood or adolescence. It is recessive, meaning both copies of the SPG11 gene must be altered. Many people also have problems with thinking and speech, nerve damage, and a thin corpus callosum (the band of fibers joining the two halves of the brain). Bladder or bowel control problems can occur.",
+  "claims": [
+   "g6-spg11-02",
+   "g6-spg11-03",
+   "g6-spg11-08",
+   "g6-spg11-09",
+   "g6-spg11-11"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "Loss of function of the spatacsin protein on both copies causes this condition. Frameshift variants are the most common cause, followed by nonsense variants, and there is no single spot where variants cluster. The reviewed studies do not settle other classes, so this screen counts only variants that truncate the protein or disrupt a core splice site; missense changes and changes near splice sites are listed but not counted.",
+   "claims": [
+    "g6-spg11-03",
+    "g6-spg11-06"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic SPG11 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic SPG11 variant were found, consistent with hereditary spastic paraplegia 11, a nervous system condition that can affect bladder or bowel control.",
+   "text": "Two copies of one pathogenic SPG11 variant fit the recessive pattern of this condition. Bladder or bowel control problems are one part of this nervous system condition, reported in 60 of 130 patients with data (46.15%) in a review of published cases, which did not separate bladder from bowel. In one family, none of five affected people had such problems. No figure was found for how often two copies lead to symptoms. A clinician needs to confirm this result.",
+   "claims": [
+    "g6-spg11-02",
+    "g6-spg11-03",
+    "g6-spg11-11",
+    "g6-spg11-14",
+    "g6-spg11-15"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic SPG11 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic SPG11 variants were found; they may lie on different copies of the gene.",
+   "text": "Hereditary spastic paraplegia 11 needs a pathogenic variant on both copies of SPG11. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "g6-spg11-02",
+    "g6-spg11-03"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic SPG11 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic SPG11 variant was found (carrier state).",
+   "text": "One copy of a pathogenic SPG11 variant is not enough to cause this recessive condition. What happens in people with one copy has not been studied in the sources reviewed. This screen cannot see a second variant that is a large deletion, so one variant found here does not exclude the condition.",
+   "claims": [
+    "g6-spg11-02",
+    "g6-spg11-03",
+    "g6-spg11-04",
+    "g6-spg11-17"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see deletions or other large rearrangements of the gene, which make up about 19% of disease-causing SPG11 variants once published cases are added to three groups of patients. In those three groups alone, 83 disease-causing variants were small changes and 13 were large rearrangements. A person shown here with one variant may therefore carry a second, unseen deletion.",
+   "claims": [
+    "g6-spg11-04"
+   ]
+  },
+  {
+   "text": "Changes on both copies of SPG11 can also cause amyotrophic lateral sclerosis (a motor neuron disease) and Charcot-Marie-Tooth disease (a nerve disease), and this screen cannot tell which condition a genotype would cause.",
+   "claims": [
+    "g6-spg11-03"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER lof_only (frameshift, stop gain, splice donor, splice acceptor). Probe: 170 pathogenic two-star records (frameshift 84, stop 50, splice donor 15, splice acceptor 8, intronic 6, missense 6, synonymous 1); preview counts 157 of 170. LEFT OUT (13, all still listed in the table, none headlined): missense p.Ala2334Pro (c.7000G>C), p.Leu2300Pro (c.6899T>C), p.Leu1794Pro (c.5381T>C), p.Val1270Asp (c.3809T>A), p.Arg945Gly (c.2833A>G), p.Arg815Lys (c.2444G>A); intronic splice-region c.7151+4_7151+7del, c.7000-3_7000-2insGGA, c.4162-10T>G, c.3039-5T>G, c.2317-13C>G, c.1735+3_1735+6del; synonymous c.6204A>G (p.Thr2068=). Four of these sit at exon edges next to core splice records of the same probe (c.2444G>A beside c.2444+1G>A and c.2444+1G>C; c.2833A>G beside c.2834+1G>T; c.6204A>G beside c.6205+1G>A; c.7000G>C beside c.6999+1G>C and c.7000-3_7000-2insGGA) and may act through splicing, so some may be true loss-of-function records. WHY NARROW: rows g6-spg11-03 and -06 establish biallelic loss of function with frameshift then nonsense and no hotspot; no row addresses missense, splice-region or synonymous classes (the record's mechanism notes name none either; variant_mechanism lists missense and splice only as 'reported'), so per the brief I took the narrower class. WARNING: narrowing is not free in a recessive gene. A person with one truncating variant plus one of these 13 pathogenic records is read as a carrier (one counted variant), not as 'two different variants, phase unknown'. All 13 carry the hereditary spastic paraplegia 11 name in ClinVar; if the clinician accepts them, widen to any_plp. ClinVar also files SPG11 records under amyotrophic lateral sclerosis type 5 (66 of 170) and Charcot-Marie-Tooth type 2X (70 of 170) besides the spastic paraplegia name; trait gating cannot separate them (it would leave out only c.4235C>G, whose names are 'SPG11-related disorder' and 'not provided'), so the related-conditions blind spot rests on row -03 alone. STATE affected for the same variant twice, as in the exemplar, although penetrance is unknown (NOT_FOUND row -15); the text says so. URINARY: 46.15% (60 of 130 with data, out of 339 reported patients) is a literature reanalysis, not a cohort; 'sphincter disturbance' is not split into bladder and bowel (said in the text); reporting bias is possible; the bin common rests on it. The Egyptian family (row -14: none of five affected had sphincter symptoms) is the cited negative. CARRIER: no heterozygous phenotype was found (NOT_FOUND row -17), so state carrier; the text says it has not been studied in the sources reviewed, not that carriers are healthy. CNV: cnv_dominant true; about 19% of pathogenic alleles are CNV (row -04, includes published data); the printed cohort counts (83 small, 13 large) are used and the derived 13.5% is not. An apparently homozygous genotype could be one variant plus a deletion on the other copy; one detected variant cannot exclude a second unseen deletion. Onset 13.10 years (339 reanalysis) and median 16.5 (Korea, six patients) support 'childhood or adolescence'; urinary onset after motor onset in the bladder-complaint cohort (n=7) is not used. No economics. STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

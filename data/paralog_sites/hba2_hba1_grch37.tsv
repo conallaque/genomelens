@@ -1,0 +1,32 @@
+# HBA2 versus HBA1: the single-base differences in the 1,741 bp block the two genes share (HBA2 chr16:171,989-173,729, HBA1 chr16:175,795-177,541; same strand; 98.45% identity), from the product's GRCh38
+# (tools/builders/build_paralog_sites.py, bwa mem). The gene is HBA2, the paralog HBA1: gene_allele is the base an HBA2 copy carries. stable: judged on the B21 panel of 52 public 1000 Genomes genomes (two per population
+# of 26), over the 43 whose total copy number read 3.6 to 4.7: the median pooled fraction lies in 0.38-0.62 and at most 15% of the genomes lie beyond +-0.2 of 0.5; the five sites with stable=0 are never used.
+# GRCh37 (hs37d5) positions, lifted by tools/builders/build_grch37_paralog_sites.py (ledger E-946): 27 of 27 sites lifted; the comments above describe the GRCh38 table they come from.
+site_id	gene_pos	paralog_pos	gene_allele	paralog_allele	par_gene_like	par_own	stable	origin	note
+HBA2_171997	221996	225802	T	C	T	C	1	reference difference	
+HBA2_172240	222239	226043	G	A	G	A	0	reference difference	the pooled fraction is polymorphic across genomes (19% of the normal-like genomes lie beyond +-0.2 of 0.5)
+HBA2_172417	222416	226220	C	T	C	T	0	reference difference	the gene-like base is never seen in the panel: the GRCh38 HBA2 carries a rare base here, so the site does not tell the two loci apart in people
+HBA2_172418	222417	226221	T	C	T	C	0	reference difference	the gene-like base is never seen in the panel (as at 172,417)
+HBA2_172870	222869	226673	G	C	G	C	0	reference difference	the gene-like base is never seen in the panel (as at 172,417)
+HBA2_173384	223383	227187	T	G	T	G	1	reference difference	
+HBA2_173448	223447	227258	G	C	G	C	1	reference difference	
+HBA2_173615	223614	227425	A	G	A	G	1	reference difference	
+HBA2_173619	223618	227429	G	A	G	A	1	reference difference	
+HBA2_173621	223620	227431	T	G	T	G	1	reference difference	
+HBA2_173623	223622	227433	C	T	C	T	1	reference difference	
+HBA2_173626	223625	227436	C	T	C	T	1	reference difference	
+HBA2_173632	223631	227442	G	C	G	C	1	reference difference	
+HBA2_173633	223632	227443	C	T	C	T	1	reference difference	
+HBA2_173644	223643	227454	A	C	A	C	1	reference difference	
+HBA2_173645	223644	227455	A	C	A	C	1	reference difference	
+HBA2_173647	223646	227457	G	A	G	A	1	reference difference	
+HBA2_173649	223648	227459	G	C	G	C	1	reference difference	
+HBA2_173662	223661	227472	C	T	C	T	1	reference difference	
+HBA2_173664	223663	227474	T	C	T	C	1	reference difference	
+HBA2_173672	223671	227483	G	T	G	T	1	reference difference	
+HBA2_173673	223672	227484	C	A	C	A	1	reference difference	
+HBA2_173676	223675	227487	T	C	T	C	1	reference difference	
+HBA2_173677	223676	227488	T	C	T	C	1	reference difference	
+HBA2_173679	223678	227490	C	G	C	G	1	reference difference	
+HBA2_173707	223706	227518	A	G	A	G	0	reference difference	the gene-like base is never seen in the panel (as at 172,417)
+HBA2_173726	223725	227537	G	A	G	A	1	reference difference	

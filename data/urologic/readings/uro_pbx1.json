@@ -1,0 +1,57 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_pbx1",
+ "record": {
+  "gene": "PBX1",
+  "disease": "CAKUT syndrome with or without hearing loss, abnormal ears, or developmental delay (PBX1)"
+ },
+ "name": "Kidney and urinary-tract malformation syndrome (PBX1), with other features in some people",
+ "short": "PBX1 kidney and urinary-tract syndrome",
+ "description": {
+  "text": "This dominant syndrome centers on malformation of the kidneys and urinary tract. Other features vary and can include ear anomalies, hearing loss, developmental delay, heart and diaphragm malformations and genital anomalies. Severity ranges widely, from two affected pregnancies in one family to mild kidney hypoplasia (underdevelopment) found in a 20-year-old man.",
+  "claims": [
+   "g5-pbx1-01",
+   "g5-pbx1-06",
+   "g5-pbx1-08",
+   "g5-pbx1-09"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic PBX1 variant",
+   "state": "risk",
+   "headline": "A pathogenic PBX1 variant was found, consistent with a syndrome of kidney and urinary-tract malformation with other features in some people.",
+   "text": "Both protein-shortening variants and missense variants (one swapped building block) in or near a key region are reported to cause the syndrome. In eight people with a PBX1 deletion, found by testing people who already had kidney or urinary-tract malformations, 75% had underdeveloped kidneys on both sides; this does not show how often a variant causes them. Most variants arose new, but some were inherited from a mildly affected parent. The sources give no figure for how often a carrier is affected. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-pbx1-06",
+    "g5-pbx1-03",
+    "g5-pbx1-05",
+    "g5-pbx1-08",
+    "g5-pbx1-10"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions. A deletion of a small region containing only PBX1 was found in eight people with kidney and urinary-tract malformations, and one family inherited a deletion inside the gene. In one study of 204 such people, five had a new protein-shortening variant or a deletion of PBX1; the share that were deletions is not reported, so a result with no variant found does not rule the syndrome out.",
+   "claims": [
+    "g5-pbx1-04",
+    "g5-pbx1-10",
+    "g5-pbx1-05"
+   ]
+  },
+  {
+   "text": "A variant carried in only some cells (mosaicism) may be missed by this screen. One variant was present at only 10% in a father's blood, and another in 26% of reads in one patient's blood.",
+   "claims": [
+    "g5-pbx1-08",
+    "g5-pbx1-09"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS any_plp: rows document both truncating variants (g5-pbx1-05, -06, -09) and missense variants in or next to the homeodomain or at Arg107 (g5-pbx1-06, -08) as causing the syndrome, so no class can be dropped without dropping a documented one, and the schema cannot express 'truncating plus missense but not splice' except as a nine-name allowlist. All 10 two-star records (missense 4, stop 3, frameshift 2, splice donor 1) carry the CAKUT-syndrome label or 'not provided'. Nothing is left out. EXPOSURE TO CHECK: one canonical splice-donor record, c.191+1G>A (Pathogenic, two stars, this syndrome as its only named condition), is counted although the record marks splice as not_established and no row names a PBX1 splice variant; it is a loss-of-function class and the established mechanism is haploinsufficiency. If the reviewer wants it out, the only way is an allowlist of the other nine c. names (c.277C>T, c.320G>A, c.388del, c.616del, c.660C>A, c.703C>T, c.862C>T, c.863G>A, c.868C>T). Missense records p.Arg107Gln, p.Arg235Trp, p.Arg288Gln, p.Arg290Trp sit at residues the rows name with a different amino acid or a stop (Arg107Trp, Arg235Gln, Arg288*); p.Arg290Trp is not named in any row. STATE risk: penetrance unknown, mosaic or mildly affected relatives reported (g5-pbx1-08, -09, -10). The 75% bilateral renal hypoplasia is from eight microdeletion patients ascertained by array testing for CAKUT (every patient has CAKUT by design; g5-pbx1-03 caveat), so the text says so and never uses 8 of 8. The ClinGen label calls the syndrome 'CAKUT syndrome' and the urinary bin is 'defining', but the other features are named so that the urinary tract reads as one part of a syndrome. FREQUENCY null (g5-gata3-07 pools six genes). Deletions: cnv_dominant is 'unknown' with cnv established, so the builder's deletions_not_assessed rule applies; the blind spot gives the printed figures (eight people, a small region containing only PBX1, five of 204 where the report does not split deletions from point variants). 'Mild kidney hypoplasia in a 20-year-old' is a single mosaic case (g5-pbx1-09). The mosaic blind spot is an inference from the allele fractions in g5-pbx1-08 and -09 about what a genotype-call screen may miss; no row tests the screen."
+}

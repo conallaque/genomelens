@@ -1,0 +1,82 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_pax2_rcs",
+ "record": {
+  "gene": "PAX2",
+  "disease": "Renal coloboma syndrome (papillorenal syndrome)"
+ },
+ "name": "Renal coloboma syndrome (papillorenal syndrome), PAX2",
+ "short": "PAX2 renal coloboma syndrome",
+ "description": {
+  "text": "Renal coloboma syndrome, also called papillorenal syndrome, is a dominant condition that affects the kidneys and the eyes. The kidneys are often small or underdeveloped, and the optic nerve at the back of the eye can be malformed. Some people also have hearing loss. Kidney function can decline, and some people reach kidney failure.",
+  "claims": [
+   "g3-pax2-01",
+   "g3-pax2-03",
+   "g3-pax2-08"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "Variants that cut the protein short are the best-documented cause: in a review of published cases, they were strongly linked to renal coloboma syndrome. Splice-site variants are reported in affected people too. The evidence for missense variants is thinner, and some have conflicting classifications in ClinVar, so they are not read as this syndrome.",
+   "claims": [
+    "g3-pax2-08",
+    "g3-pax2-40",
+    "g3-hnf1b-41",
+    "g3-pax2-26"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic truncating or splice-site PAX2 variant",
+   "state": "risk",
+   "headline": "A pathogenic PAX2 variant was found, consistent with renal coloboma syndrome.",
+   "text": "One pathogenic variant that cuts the protein short or stops it being made properly fits the dominant pattern of renal coloboma syndrome. People with the same variant can differ greatly, even within one family: some have severe kidney and eye disease, some only kidney differences, and some only protein in the urine or kidney scarring in adulthood. A clinician needs to confirm the result against symptoms and tests.",
+   "claims": [
+    "g3-pax2-31",
+    "g3-pax2-09",
+    "g3-pax2-15",
+    "g3-pax2-39",
+    "g3-pax2-10"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions of the whole gene or of single parts of it. They are uncommon in this syndrome: 3 of 90 known families (about 3%) in one study, and none among 46 people in whom no variant had been found.",
+   "claims": [
+    "g3-pax2-06",
+    "g3-pax2-27"
+   ]
+  },
+  {
+   "text": "PAX2 variants are found in only about half of people with the classic syndrome, so a result with no PAX2 variant does not rule it out.",
+   "claims": [
+    "g3-pax2-02",
+    "g3-pax2-01"
+   ]
+  },
+  {
+   "text": "No estimate was found of how many people with a PAX2 variant develop kidney disease when they are not picked because of symptoms. The one figure available comes from ten carriers found through children with kidney malformations, which is too small and selected to give a personal chance.",
+   "claims": [
+    "g3-pax2-34",
+    "g3-pax2-39"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "No study was found showing that PAX2 variants cause overactive bladder, bed-wetting or other voiding problems on their own, without a structural difference in the kidneys or urinary tract. The urinary findings that are reported are kidney and urinary-tract malformations, such as small or malformed kidneys and urine reflux, and protein in the urine.",
+  "claims": [
+   "g3-pax2-33"
+  ]
+ },
+ "reviewer_notes": "FILTER: lof_only (frameshift, stop_gained, splice_donor, splice_acceptor), not trait_gated. ClinVar condition names do not separate the two PAX2 conditions: by regex the renal coloboma name counts 20 of 26 two-star P/LP records (including 6 missense) and the FSGS7 name counts 23 of 26 (including nearly all truncating ones). The class split is the evidence-based one: truncating variants are the best-documented cause of renal coloboma syndrome (g3-pax2-08), private missense variants of FSGS7 (Barua, g3-pax2-17, FSGS7 record). Preview counts 14 of 26: c.69del, c.76dup, c.76del (the exon-2 hotspot, all frameshifts, counted), c.212+1G>T, c.792+2T>C (splice donors), stops c.219C>G, c.310C>T, c.343C>T, c.685C>T, c.890C>G, c.906C>A, frameshifts c.483del, c.791del, c.869del. LEFT OUT: 9 missense (the FSGS7 record reads them), the in-frame duplication c.221_226dup (p.Glu74_Thr75dup) and two intronic records (c.213-8C>A, c.616+5648T>C); those three are read by neither PAX2 record because no row decides their disease. Two counted records need a glance: c.869del is filed in ClinVar under FSGS7 only (Likely pathogenic) and c.890C>G under no named condition; both are truncating, and the reading text covers the adult albuminuria or FSGS presentation of truncating carriers (g3-pax2-39, -10) because the FSGS7 filter does not read truncating variants. DIRECTION OF g3-pax2-08 (a reviewer should check the Kim 2025 abstract): the row's unit field says '% of pLoF patients with RCS' (of 171 people with a truncating variant, 140 had the syndrome), but the record's mechanism_notes states the same figure the other way round (truncating variants dominate RCS) and the row's statement is direction-ambiguous. The why-text therefore says only that truncating variants were 'strongly linked' to the syndrome (140 of 171, or 82%), which is true in either direction, instead of choosing one. SPLICE: the two canonical splice-donor records are counted on the reading of pLoF as including canonical splice and on rows that show splice variants in affected people (g3-pax2-40 c.496+4A>G in a PAX2 loss-of-function series, g3-hnf1b-41 'PAX2: splice' in the CKiD cohort); no row names either snapshot splice variant. To narrow, drop splice_donor_variant and splice_acceptor_variant from consequence_in (2 records change). STATE risk: penetrance is NOT_FOUND at population level (g3-pax2-34); the 100% kidney penetrance (10 carriers, g3-pax2-39) and the 92% renal abnormality (173 reported individuals, g3-pax2-03) are referral or case-ascertained figures, so no number is printed; if the reviewer accepts them as near-complete, change state to affected. NOT USED IN PERSON TEXT: the exon-2 hotspot association with more severe kidney anomalies (46% vs 15%, g3-pax2-38), because a reading cannot branch on the variant; the dominant-negative hypothesis for c.76dup (no functional test, g3-pax2-37); germline mosaicism in a familial exon-2 case (g3-pax2-13), which matters for recurrence counseling but not for a screen reading. DELETION blind spot is included although cnv_dominant is false (about 3% of families, 0 of 46 tested). FREQUENCY null: the cohort figures (2.3% of 301 children with CAKUT, 6.5% of 457 Japanese patients) are referral-ascertained. 'PAX2 variants found in about half of classic cases' is a locus-database review figure with a selection bias the authors note (g3-pax2-01)."
+}

@@ -1,0 +1,76 @@
+{
+  "gene": "ATXN1",
+  "disease_names": [
+    "Spinocerebellar ataxia type 1 (SCA1)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(TGC)*",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in ATXN1 (coding strand). ATXN1 lies on the minus strand, so the catalog's hg38-forward TGC is the reverse complement of the GCA frame of CAG; one catalog unit = one CAG-frame triplet. The catalog reference tract is 30 triplets (90 bp) and contains two CAT interruptions (reverse-complement reads ...CAGCATCAGCATCAG...), so catalog counts include interrupting triplets.",
+  "bands": [
+    [
+      0,
+      5,
+      "indeterminate"
+    ],
+    [
+      6,
+      35,
+      "normal"
+    ],
+    [
+      36,
+      null,
+      "indeterminate"
+    ]
+  ],
+  "conditional_bands": {
+    "applies_when": "the CAG tract is known to be UNINTERRUPTED by CAT (needs sequencing; a repeat count does not provide it)",
+    "uninterrupted": [
+      [
+        36,
+        38,
+        "intermediate"
+      ],
+      [
+        39,
+        null,
+        "pathogenic"
+      ]
+    ],
+    "CAT_interrupted_36_to_44": "normal (non-mutable, per chapter)",
+    "interrupted_45_plus": "no rule in the chapter: pathogenicity then follows the length of the uninterrupted CAG stretch, which the chapter does not threshold"
+  },
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 1 (Last Update: February 2, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1184/",
+      "quote": "Normal alleles 6-35 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter adds these normal alleles carry CAT interruption(s) and are considered non-mutable."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 1 (Last Update: February 2, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1184/",
+      "quote": "Alleles in the 36-44 CAG repeat range are considered normal if they have CAT interruptions",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. So 36-44 cannot be categorized from a count alone; top-level bands mark 36+ indeterminate and the interruption-aware reading is in conditional_bands."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 1 (Last Update: February 2, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1184/",
+      "quote": "36-38 CAG repeats without CAT interruptions",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter calls these mutable normal (intermediate): no symptoms but can expand on transmission."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 1 (Last Update: February 2, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1184/",
+      "quote": "39-44 CAG repeat alleles must be uninterrupted by CAT repeats to be considered abnormal",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Also states affected individuals usually have 39 or more CAG repeats."
+    }
+  ],
+  "caveats": "Count alone cannot classify 36 or more repeats: CAT interruptions decide normal versus pathogenic in the 36-44 range, and complex alleles (for example a 58-repeat allele interrupted by two CAT with a 45-CAT stretch; 46-70 CAG alleles with CAT interruptions and additional CAGs) are reported, where the uninterrupted CAG stretch, not total length, tracks onset. Mutable-normal alleles (36-38 uninterrupted) are a REPRODUCTIVE finding, not a personal-risk one. Reduced penetrance is described (a woman with 44 interrupted CAG, asymptomatic at 66). Infantile-onset alleles can reach the hundreds of repeats.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (6-35 = 18-105 bp) fit inside a read, but interruptions (CAT) are not visible in a count, and expansions of 45+ (135+ bp) reach read length so are estimated, not sized exactly. EH alignment to a pure (TGC)* graph treats CAT interruptions as mismatches; how it counts interrupted units here was not verified. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "No program can apply the 36-44 rule without interruption status; does GenomeLens want to report 'needs interruption-aware testing' for 36+?",
+    "How does EH count a CAT-interrupted tract against a pure (TGC)* graph? Not verified."
+  ]
+}

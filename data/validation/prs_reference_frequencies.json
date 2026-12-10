@@ -1,0 +1,2295 @@
+{
+ "_about": "The polygenic panels' allele frequencies against an independent European reference (E-105): per variant the panel's `af`, the observed frequency in the 503 European 1000 Genomes samples and the effect-allele frequency of gnomAD v2.1.1's non-Finnish European group; per panel the European fit (mean and SD of z, the shares at or above the 80th and 95th percentile of the normal curve and of the exact model distribution, with Wilson 95% intervals, and the two fit decisions of prs_panel_fit.json) when each reference replaces the panel's `af`. Built by tools/research/build_prs_reference_frequencies.py. Aggregate only: no sample, no genotype, no raw response.",
+ "readings": {
+  "as_they_stand": "the panel's own frequencies (after E-104)",
+  "gnomad_exomes_genomes": "gnomAD v2.1.1 non-Finnish European frequencies, exomes and genomes together (out of sample)",
+  "gnomad_genomes_only": "gnomAD v2.1.1 non-Finnish European frequencies, genomes only (out of sample; smaller, and no exome coverage differences)",
+  "1000g_in_sample": "the observed frequency in the 503 European samples the check is made on (in sample: a calibration, centers every panel by construction)"
+ },
+ "rule": {
+  "fit": "the rules of tools/research/build_prs_panel_fit.py, unchanged",
+  "listed (post-hoc)": "a panel frequency more than 0.05 from the gnomAD exomes-and-genomes frequency"
+ },
+ "source": {
+  "gnomad": {
+   "release": "v2.1.1",
+   "build": "GRCh37",
+   "group": "nfe",
+   "api": "https://gnomad.broadinstitute.org/api",
+   "dataset": "gnomad_r2_1",
+   "queries": "variant_search by rsID, then variant by the variant ID whose alleles are the 1000 Genomes record's",
+   "retrieved": "2026-11-26",
+   "responses": {
+    "files": 143,
+    "bytes": 122921,
+    "sha256": "de94049541b4e78b1b6f633dbda63f54be1e5bd3d738ccd2f0121272514d87f4"
+   }
+  },
+  "1000g": {
+   "samples": "IGSR 1000 Genomes phase 3, release 20130502, 2,504 samples (Nature 2015, PMID 26432245); GRCh37",
+   "cad_sites": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz (the CAD panel's sites; A5)",
+   "other_sites": "sites read by region with `bcftools query -r CHR:POS-POS -f '<rsid>\\t%CHROM\\t%POS\\t%REF\\t%ALT[\\t%GT]\\n'` from https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chr{N}.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz; positions are `original_pos` (GRCh37) in data/rsid_grch38_coordinates.tsv; retrieved 2026-11-25 (A28) and again 2026-11-26 (A32: the same sites; the genotypes are unchanged, the record is recomputed after the panel frequencies were corrected); not committed"
+  }
+ },
+ "variants": [
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs10455872",
+   "gene": "LPA",
+   "effect_allele": "G",
+   "log_or": 0.378,
+   "af_panel": 0.07,
+   "af_1000g_eur": 0.0736,
+   "af_gnomad_nfe": {
+    "variant_id": "6-161010118-A-G",
+    "an_exomes_genomes": 15420,
+    "exomes_genomes": 0.0705,
+    "exomes": null,
+    "genomes": 0.0705,
+    "an_genomes": 15420
+   },
+   "difference_panel_minus_gnomad": -0.0005,
+   "difference_1000g_minus_gnomad": 0.0031
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs3798220",
+   "gene": "LPA",
+   "effect_allele": "C",
+   "log_or": 0.531,
+   "af_panel": 0.02,
+   "af_1000g_eur": 0.0099,
+   "af_gnomad_nfe": {
+    "variant_id": "6-160961137-T-C",
+    "an_exomes_genomes": 129178,
+    "exomes_genomes": 0.0178,
+    "exomes": 0.0174,
+    "genomes": 0.0211,
+    "an_genomes": 15428
+   },
+   "difference_panel_minus_gnomad": 0.0022,
+   "difference_1000g_minus_gnomad": -0.0079
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs10757278",
+   "gene": "9p21",
+   "effect_allele": "G",
+   "log_or": 0.262,
+   "af_panel": 0.5,
+   "af_1000g_eur": 0.4742,
+   "af_gnomad_nfe": {
+    "variant_id": "9-22124477-A-G",
+    "an_exomes_genomes": 15330,
+    "exomes_genomes": 0.4821,
+    "exomes": null,
+    "genomes": 0.4821,
+    "an_genomes": 15330
+   },
+   "difference_panel_minus_gnomad": 0.0179,
+   "difference_1000g_minus_gnomad": -0.0079
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs12740374",
+   "gene": "CELSR2",
+   "effect_allele": "G",
+   "log_or": 0.148,
+   "af_panel": 0.78,
+   "af_1000g_eur": 0.7873,
+   "af_gnomad_nfe": {
+    "variant_id": "1-109817590-G-T",
+    "an_exomes_genomes": 15360,
+    "exomes_genomes": 0.7797,
+    "exomes": null,
+    "genomes": 0.7797,
+    "an_genomes": 15360
+   },
+   "difference_panel_minus_gnomad": 0.0003,
+   "difference_1000g_minus_gnomad": 0.0076
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs11591147",
+   "gene": "PCSK9 R46L",
+   "effect_allele": "T",
+   "log_or": -0.598,
+   "af_panel": 0.02,
+   "af_1000g_eur": 0.0209,
+   "af_gnomad_nfe": {
+    "variant_id": "1-55505647-G-T",
+    "an_exomes_genomes": 99592,
+    "exomes_genomes": 0.0151,
+    "exomes": 0.0151,
+    "genomes": 0.015,
+    "an_genomes": 15430
+   },
+   "difference_panel_minus_gnomad": 0.0049,
+   "difference_1000g_minus_gnomad": 0.0058
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs11206510",
+   "gene": "PCSK9",
+   "effect_allele": "T",
+   "log_or": 0.14,
+   "af_panel": 0.81,
+   "af_1000g_eur": 0.828,
+   "af_gnomad_nfe": {
+    "variant_id": "1-55496039-T-C",
+    "an_exomes_genomes": 15414,
+    "exomes_genomes": 0.8327,
+    "exomes": null,
+    "genomes": 0.8327,
+    "an_genomes": 15414
+   },
+   "difference_panel_minus_gnomad": -0.0227,
+   "difference_1000g_minus_gnomad": -0.0047
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs6511720",
+   "gene": "LDLR",
+   "effect_allele": "T",
+   "log_or": -0.163,
+   "af_panel": 0.1,
+   "af_1000g_eur": 0.1103,
+   "af_gnomad_nfe": {
+    "variant_id": "19-11202306-G-T",
+    "an_exomes_genomes": 15416,
+    "exomes_genomes": 0.1094,
+    "exomes": null,
+    "genomes": 0.1094,
+    "an_genomes": 15416
+   },
+   "difference_panel_minus_gnomad": -0.0094,
+   "difference_1000g_minus_gnomad": 0.0009
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs693",
+   "gene": "APOB",
+   "effect_allele": "A",
+   "log_or": 0.075,
+   "af_panel": 0.51,
+   "af_1000g_eur": 0.4423,
+   "af_gnomad_nfe": {
+    "variant_id": "2-21232195-G-A",
+    "an_exomes_genomes": 128910,
+    "exomes_genomes": 0.4997,
+    "exomes": 0.5009,
+    "genomes": 0.4909,
+    "an_genomes": 15378
+   },
+   "difference_panel_minus_gnomad": 0.0103,
+   "difference_1000g_minus_gnomad": -0.0574
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs17465637",
+   "gene": "MIA3",
+   "effect_allele": "C",
+   "log_or": 0.11,
+   "af_panel": 0.74,
+   "af_1000g_eur": 0.7376,
+   "af_gnomad_nfe": {
+    "variant_id": "1-222823529-A-C",
+    "an_exomes_genomes": 76124,
+    "exomes_genomes": 0.7255,
+    "exomes": 0.7252,
+    "genomes": 0.7268,
+    "an_genomes": 15404
+   },
+   "difference_panel_minus_gnomad": 0.0145,
+   "difference_1000g_minus_gnomad": 0.0121
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs7173743",
+   "gene": "MORF4L1",
+   "effect_allele": "C",
+   "log_or": -0.085,
+   "af_panel": 0.42,
+   "af_1000g_eur": 0.4652,
+   "af_gnomad_nfe": {
+    "variant_id": "15-79141784-T-C",
+    "an_exomes_genomes": 15324,
+    "exomes_genomes": 0.4332,
+    "exomes": null,
+    "genomes": 0.4332,
+    "an_genomes": 15324
+   },
+   "difference_panel_minus_gnomad": -0.0132,
+   "difference_1000g_minus_gnomad": 0.032
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs17228212",
+   "gene": "SMAD3",
+   "effect_allele": "C",
+   "log_or": 0.06,
+   "af_panel": 0.3,
+   "af_1000g_eur": 0.2903,
+   "af_gnomad_nfe": {
+    "variant_id": "15-67458639-T-C",
+    "an_exomes_genomes": 15408,
+    "exomes_genomes": 0.2731,
+    "exomes": null,
+    "genomes": 0.2731,
+    "an_genomes": 15408
+   },
+   "difference_panel_minus_gnomad": 0.0269,
+   "difference_1000g_minus_gnomad": 0.0172
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs5882",
+   "gene": "CETP I405V",
+   "effect_allele": "G",
+   "log_or": -0.08,
+   "af_panel": 0.32,
+   "af_1000g_eur": 0.331,
+   "af_gnomad_nfe": {
+    "variant_id": "16-57016092-G-A",
+    "an_exomes_genomes": 129096,
+    "exomes_genomes": 0.3159,
+    "exomes": 0.3164,
+    "genomes": 0.3122,
+    "an_genomes": 15384
+   },
+   "difference_panel_minus_gnomad": 0.0041,
+   "difference_1000g_minus_gnomad": 0.0151
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs7903146",
+   "gene": "TCF7L2",
+   "effect_allele": "T",
+   "log_or": 0.336,
+   "af_panel": 0.3,
+   "af_1000g_eur": 0.3171,
+   "af_gnomad_nfe": {
+    "variant_id": "10-114758349-C-T",
+    "an_exomes_genomes": 15390,
+    "exomes_genomes": 0.2693,
+    "exomes": null,
+    "genomes": 0.2693,
+    "an_genomes": 15390
+   },
+   "difference_panel_minus_gnomad": 0.0307,
+   "difference_1000g_minus_gnomad": 0.0478
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs9939609",
+   "gene": "FTO",
+   "effect_allele": "A",
+   "log_or": 0.166,
+   "af_panel": 0.42,
+   "af_1000g_eur": 0.4135,
+   "af_gnomad_nfe": {
+    "variant_id": "16-53820527-T-A",
+    "an_exomes_genomes": 15388,
+    "exomes_genomes": 0.4216,
+    "exomes": null,
+    "genomes": 0.4216,
+    "an_genomes": 15388
+   },
+   "difference_panel_minus_gnomad": -0.0016,
+   "difference_1000g_minus_gnomad": -0.0081
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10830963",
+   "gene": "MTNR1B",
+   "effect_allele": "G",
+   "log_or": 0.105,
+   "af_panel": 0.3,
+   "af_1000g_eur": 0.2883,
+   "af_gnomad_nfe": {
+    "variant_id": "11-92708710-C-G",
+    "an_exomes_genomes": 15416,
+    "exomes_genomes": 0.2891,
+    "exomes": null,
+    "genomes": 0.2891,
+    "an_genomes": 15416
+   },
+   "difference_panel_minus_gnomad": 0.0109,
+   "difference_1000g_minus_gnomad": -0.0008
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs13266634",
+   "gene": "SLC30A8",
+   "effect_allele": "C",
+   "log_or": 0.14,
+   "af_panel": 0.72,
+   "af_1000g_eur": 0.7167,
+   "af_gnomad_nfe": {
+    "variant_id": "8-118184783-C-T",
+    "an_exomes_genomes": 127246,
+    "exomes_genomes": 0.6962,
+    "exomes": 0.698,
+    "genomes": 0.6826,
+    "an_genomes": 15412
+   },
+   "difference_panel_minus_gnomad": 0.0238,
+   "difference_1000g_minus_gnomad": 0.0205
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs5219",
+   "gene": "KCNJ11",
+   "effect_allele": "T",
+   "log_or": 0.122,
+   "af_panel": 0.4,
+   "af_1000g_eur": 0.3529,
+   "af_gnomad_nfe": {
+    "variant_id": "11-17409572-T-C",
+    "an_exomes_genomes": 128564,
+    "exomes_genomes": 0.3688,
+    "exomes": 0.3696,
+    "genomes": 0.3631,
+    "an_genomes": 15380
+   },
+   "difference_panel_minus_gnomad": 0.0312,
+   "difference_1000g_minus_gnomad": -0.0159
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs7754840",
+   "gene": "CDKAL1",
+   "effect_allele": "C",
+   "log_or": 0.14,
+   "af_panel": 0.3,
+   "af_1000g_eur": 0.3181,
+   "af_gnomad_nfe": {
+    "variant_id": "6-20661250-G-C",
+    "an_exomes_genomes": 15376,
+    "exomes_genomes": 0.3299,
+    "exomes": null,
+    "genomes": 0.3299,
+    "an_genomes": 15376
+   },
+   "difference_panel_minus_gnomad": -0.0299,
+   "difference_1000g_minus_gnomad": -0.0118
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs1111875",
+   "gene": "HHEX",
+   "effect_allele": "C",
+   "log_or": 0.14,
+   "af_panel": 0.55,
+   "af_1000g_eur": 0.5755,
+   "af_gnomad_nfe": {
+    "variant_id": "10-94462882-C-T",
+    "an_exomes_genomes": 15398,
+    "exomes_genomes": 0.5902,
+    "exomes": null,
+    "genomes": 0.5902,
+    "an_genomes": 15398
+   },
+   "difference_panel_minus_gnomad": -0.0402,
+   "difference_1000g_minus_gnomad": -0.0147
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10811661",
+   "gene": "CDKN2A/B",
+   "effect_allele": "T",
+   "log_or": 0.182,
+   "af_panel": 0.83,
+   "af_1000g_eur": 0.832,
+   "af_gnomad_nfe": {
+    "variant_id": "9-22134094-T-C",
+    "an_exomes_genomes": 15428,
+    "exomes_genomes": 0.8391,
+    "exomes": null,
+    "genomes": 0.8391,
+    "an_genomes": 15428
+   },
+   "difference_panel_minus_gnomad": -0.0091,
+   "difference_1000g_minus_gnomad": -0.0071
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs2241766",
+   "gene": "ADIPOQ",
+   "effect_allele": "G",
+   "log_or": 0.122,
+   "af_panel": 0.13,
+   "af_1000g_eur": 0.1322,
+   "af_gnomad_nfe": {
+    "variant_id": "3-186570892-T-G",
+    "an_exomes_genomes": 128824,
+    "exomes_genomes": 0.113,
+    "exomes": 0.1152,
+    "genomes": 0.0968,
+    "an_genomes": 15386
+   },
+   "difference_panel_minus_gnomad": 0.017,
+   "difference_1000g_minus_gnomad": 0.0192
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs1501299",
+   "gene": "ADIPOQ",
+   "effect_allele": "T",
+   "log_or": 0.075,
+   "af_panel": 0.32,
+   "af_1000g_eur": 0.2793,
+   "af_gnomad_nfe": {
+    "variant_id": "3-186571123-G-T",
+    "an_exomes_genomes": 15394,
+    "exomes_genomes": 0.2716,
+    "exomes": null,
+    "genomes": 0.2716,
+    "an_genomes": 15394
+   },
+   "difference_panel_minus_gnomad": 0.0484,
+   "difference_1000g_minus_gnomad": 0.0077
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs864745",
+   "gene": "JAZF1",
+   "effect_allele": "T",
+   "log_or": 0.092,
+   "af_panel": 0.5,
+   "af_1000g_eur": 0.4801,
+   "af_gnomad_nfe": {
+    "variant_id": "7-28180556-T-C",
+    "an_exomes_genomes": 15414,
+    "exomes_genomes": 0.4916,
+    "exomes": null,
+    "genomes": 0.4916,
+    "an_genomes": 15414
+   },
+   "difference_panel_minus_gnomad": 0.0084,
+   "difference_1000g_minus_gnomad": -0.0115
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs2943641",
+   "gene": "IRS1",
+   "effect_allele": "C",
+   "log_or": 0.11,
+   "af_panel": 0.62,
+   "af_1000g_eur": 0.6262,
+   "af_gnomad_nfe": {
+    "variant_id": "2-227093745-T-C",
+    "an_exomes_genomes": 15358,
+    "exomes_genomes": 0.6427,
+    "exomes": null,
+    "genomes": 0.6427,
+    "an_genomes": 15358
+   },
+   "difference_panel_minus_gnomad": -0.0227,
+   "difference_1000g_minus_gnomad": -0.0165
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs2287019",
+   "gene": "GIPR",
+   "effect_allele": "C",
+   "log_or": 0.08,
+   "af_panel": 0.83,
+   "af_1000g_eur": 0.8032,
+   "af_gnomad_nfe": {
+    "variant_id": "19-46202172-C-T",
+    "an_exomes_genomes": 128546,
+    "exomes_genomes": 0.8048,
+    "exomes": 0.8053,
+    "genomes": 0.801,
+    "an_genomes": 15314
+   },
+   "difference_panel_minus_gnomad": 0.0252,
+   "difference_1000g_minus_gnomad": -0.0016
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10010131",
+   "gene": "WFS1",
+   "effect_allele": "G",
+   "log_or": 0.075,
+   "af_panel": 0.6,
+   "af_1000g_eur": 0.6312,
+   "af_gnomad_nfe": {
+    "variant_id": "4-6292915-A-G",
+    "an_exomes_genomes": 127920,
+    "exomes_genomes": 0.5949,
+    "exomes": 0.5945,
+    "genomes": 0.598,
+    "an_genomes": 15260
+   },
+   "difference_panel_minus_gnomad": 0.0051,
+   "difference_1000g_minus_gnomad": 0.0363
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10885122",
+   "gene": "ADRA2A",
+   "effect_allele": "G",
+   "log_or": 0.058,
+   "af_panel": 0.86,
+   "af_1000g_eur": 0.8837,
+   "af_gnomad_nfe": {
+    "variant_id": "10-113042093-T-G",
+    "an_exomes_genomes": 15404,
+    "exomes_genomes": 0.8693,
+    "exomes": null,
+    "genomes": 0.8693,
+    "an_genomes": 15404
+   },
+   "difference_panel_minus_gnomad": -0.0093,
+   "difference_1000g_minus_gnomad": 0.0144
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs2981582",
+   "gene": "FGFR2",
+   "effect_allele": "A",
+   "log_or": 0.236,
+   "af_panel": 0.38,
+   "af_1000g_eur": 0.4205,
+   "af_gnomad_nfe": {
+    "variant_id": "10-123352317-A-G",
+    "an_exomes_genomes": 15374,
+    "exomes_genomes": 0.3795,
+    "exomes": null,
+    "genomes": 0.3795,
+    "an_genomes": 15374
+   },
+   "difference_panel_minus_gnomad": 0.0005,
+   "difference_1000g_minus_gnomad": 0.041
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs3803662",
+   "gene": "TOX3",
+   "effect_allele": "A",
+   "log_or": 0.182,
+   "af_panel": 0.26,
+   "af_1000g_eur": 0.2913,
+   "af_gnomad_nfe": {
+    "variant_id": "16-52586341-A-G",
+    "an_exomes_genomes": 15396,
+    "exomes_genomes": 0.2796,
+    "exomes": null,
+    "genomes": 0.2796,
+    "an_genomes": 15396
+   },
+   "difference_panel_minus_gnomad": -0.0196,
+   "difference_1000g_minus_gnomad": 0.0117
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs17879961",
+   "gene": "CHEK2 I157T",
+   "effect_allele": "G",
+   "log_or": 0.47,
+   "af_panel": 0.005,
+   "af_1000g_eur": 0.005,
+   "af_gnomad_nfe": {
+    "variant_id": "22-29121087-A-G",
+    "an_exomes_genomes": 129140,
+    "exomes_genomes": 0.0053,
+    "exomes": 0.0039,
+    "genomes": 0.0155,
+    "an_genomes": 15432
+   },
+   "difference_panel_minus_gnomad": -0.0003,
+   "difference_1000g_minus_gnomad": -0.0003
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1799966",
+   "gene": "BRCA1 common",
+   "effect_allele": "C",
+   "log_or": 0.04,
+   "af_panel": 0.4,
+   "af_1000g_eur": 0.3598,
+   "af_gnomad_nfe": {
+    "variant_id": "17-41223094-T-C",
+    "an_exomes_genomes": 129084,
+    "exomes_genomes": 0.3277,
+    "exomes": 0.3259,
+    "genomes": 0.341,
+    "an_genomes": 15406
+   },
+   "difference_panel_minus_gnomad": 0.0723,
+   "difference_1000g_minus_gnomad": 0.0321
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1801516",
+   "gene": "ATM D1853N",
+   "effect_allele": "A",
+   "log_or": 0.09,
+   "af_panel": 0.16,
+   "af_1000g_eur": 0.162,
+   "af_gnomad_nfe": {
+    "variant_id": "11-108175462-G-A",
+    "an_exomes_genomes": 128766,
+    "exomes_genomes": 0.1439,
+    "exomes": 0.1435,
+    "genomes": 0.1467,
+    "an_genomes": 15424
+   },
+   "difference_panel_minus_gnomad": 0.0161,
+   "difference_1000g_minus_gnomad": 0.0181
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1042522",
+   "gene": "TP53 P72R",
+   "effect_allele": "G",
+   "log_or": 0.05,
+   "af_panel": 0.29,
+   "af_1000g_eur": 0.2853,
+   "af_gnomad_nfe": {
+    "variant_id": "17-7579472-G-C",
+    "an_exomes_genomes": 128822,
+    "exomes_genomes": 0.2634,
+    "exomes": 0.2622,
+    "genomes": 0.2724,
+    "an_genomes": 15388
+   },
+   "difference_panel_minus_gnomad": 0.0266,
+   "difference_1000g_minus_gnomad": 0.0219
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1801320",
+   "gene": "RAD51 G135C",
+   "effect_allele": "C",
+   "log_or": 0.08,
+   "af_panel": 0.05,
+   "af_1000g_eur": 0.0765,
+   "af_gnomad_nfe": {
+    "variant_id": "15-40987528-G-C",
+    "an_exomes_genomes": 15424,
+    "exomes_genomes": 0.0825,
+    "exomes": null,
+    "genomes": 0.0825,
+    "an_genomes": 15424
+   },
+   "difference_panel_minus_gnomad": -0.0325,
+   "difference_1000g_minus_gnomad": -0.006
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs861539",
+   "gene": "XRCC3 T241M",
+   "effect_allele": "A",
+   "log_or": 0.06,
+   "af_panel": 0.35,
+   "af_1000g_eur": 0.3936,
+   "af_gnomad_nfe": {
+    "variant_id": "14-104165753-G-A",
+    "an_exomes_genomes": 126264,
+    "exomes_genomes": 0.3753,
+    "exomes": 0.3767,
+    "genomes": 0.3646,
+    "an_genomes": 15282
+   },
+   "difference_panel_minus_gnomad": -0.0253,
+   "difference_1000g_minus_gnomad": 0.0183
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs1447295",
+   "gene": "8q24",
+   "effect_allele": "A",
+   "log_or": 0.262,
+   "af_panel": 0.1,
+   "af_1000g_eur": 0.1024,
+   "af_gnomad_nfe": {
+    "variant_id": "8-128485038-A-C",
+    "an_exomes_genomes": 15358,
+    "exomes_genomes": 0.1094,
+    "exomes": null,
+    "genomes": 0.1094,
+    "an_genomes": 15358
+   },
+   "difference_panel_minus_gnomad": -0.0094,
+   "difference_1000g_minus_gnomad": -0.007
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs6983267",
+   "gene": "8q24",
+   "effect_allele": "G",
+   "log_or": 0.182,
+   "af_panel": 0.5,
+   "af_1000g_eur": 0.499,
+   "af_gnomad_nfe": {
+    "variant_id": "8-128413305-G-T",
+    "an_exomes_genomes": 15398,
+    "exomes_genomes": 0.5106,
+    "exomes": null,
+    "genomes": 0.5106,
+    "an_genomes": 15398
+   },
+   "difference_panel_minus_gnomad": -0.0106,
+   "difference_1000g_minus_gnomad": -0.0116
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs10993994",
+   "gene": "MSMB",
+   "effect_allele": "T",
+   "log_or": 0.182,
+   "af_panel": 0.39,
+   "af_1000g_eur": 0.3867,
+   "af_gnomad_nfe": {
+    "variant_id": "10-51549496-T-C",
+    "an_exomes_genomes": 15400,
+    "exomes_genomes": 0.3712,
+    "exomes": null,
+    "genomes": 0.3712,
+    "an_genomes": 15400
+   },
+   "difference_panel_minus_gnomad": 0.0188,
+   "difference_1000g_minus_gnomad": 0.0155
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs2735839",
+   "gene": "KLK3 (PSA)",
+   "effect_allele": "G",
+   "log_or": 0.095,
+   "af_panel": 0.85,
+   "af_1000g_eur": 0.8598,
+   "af_gnomad_nfe": {
+    "variant_id": "19-51364623-A-G",
+    "an_exomes_genomes": 15408,
+    "exomes_genomes": 0.8658,
+    "exomes": null,
+    "genomes": 0.8658,
+    "an_genomes": 15408
+   },
+   "difference_panel_minus_gnomad": -0.0158,
+   "difference_1000g_minus_gnomad": -0.006
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs401681",
+   "gene": "CLPTM1L/TERT",
+   "effect_allele": "C",
+   "log_or": 0.07,
+   "af_panel": 0.55,
+   "af_1000g_eur": 0.5586,
+   "af_gnomad_nfe": {
+    "variant_id": "5-1322087-C-T",
+    "an_exomes_genomes": 15380,
+    "exomes_genomes": 0.5717,
+    "exomes": null,
+    "genomes": 0.5717,
+    "an_genomes": 15380
+   },
+   "difference_panel_minus_gnomad": -0.0217,
+   "difference_1000g_minus_gnomad": -0.0131
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs2736098",
+   "gene": "TERT",
+   "effect_allele": "T",
+   "log_or": 0.075,
+   "af_panel": 0.3,
+   "af_1000g_eur": 0.2346,
+   "af_gnomad_nfe": {
+    "variant_id": "5-1294086-C-T",
+    "an_exomes_genomes": 84692,
+    "exomes_genomes": 0.2729,
+    "exomes": 0.2759,
+    "genomes": 0.2591,
+    "an_genomes": 15360
+   },
+   "difference_panel_minus_gnomad": 0.0271,
+   "difference_1000g_minus_gnomad": -0.0383
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs10086908",
+   "gene": "8q24",
+   "effect_allele": "T",
+   "log_or": 0.08,
+   "af_panel": 0.72,
+   "af_1000g_eur": 0.6839,
+   "af_gnomad_nfe": {
+    "variant_id": "8-128011937-T-C",
+    "an_exomes_genomes": 15400,
+    "exomes_genomes": 0.7085,
+    "exomes": null,
+    "genomes": 0.7085,
+    "an_genomes": 15400
+   },
+   "difference_panel_minus_gnomad": 0.0115,
+   "difference_1000g_minus_gnomad": -0.0246
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs429358",
+   "gene": "APOE ε4",
+   "effect_allele": "C",
+   "log_or": 1.099,
+   "af_panel": 0.14,
+   "af_1000g_eur": 0.1551,
+   "af_gnomad_nfe": {
+    "variant_id": "19-45411941-T-C",
+    "an_exomes_genomes": 83842,
+    "exomes_genomes": 0.1486,
+    "exomes": 0.1501,
+    "genomes": 0.1418,
+    "an_genomes": 15346
+   },
+   "difference_panel_minus_gnomad": -0.0086,
+   "difference_1000g_minus_gnomad": 0.0065
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs7412",
+   "gene": "APOE ε2",
+   "effect_allele": "T",
+   "log_or": -0.511,
+   "af_panel": 0.08,
+   "af_1000g_eur": 0.0626,
+   "af_gnomad_nfe": {
+    "variant_id": "19-45412079-C-T",
+    "an_exomes_genomes": 67810,
+    "exomes_genomes": 0.0767,
+    "exomes": 0.0751,
+    "genomes": 0.0821,
+    "an_genomes": 15314
+   },
+   "difference_panel_minus_gnomad": 0.0033,
+   "difference_1000g_minus_gnomad": -0.0141
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs75932628",
+   "gene": "TREM2 R47H",
+   "effect_allele": "T",
+   "log_or": 1.099,
+   "af_panel": 0.003,
+   "af_1000g_eur": 0.005,
+   "af_gnomad_nfe": {
+    "variant_id": "6-41129252-C-T",
+    "an_exomes_genomes": 127748,
+    "exomes_genomes": 0.0025,
+    "exomes": 0.0025,
+    "genomes": 0.0021,
+    "an_genomes": 15432
+   },
+   "difference_panel_minus_gnomad": 0.0005,
+   "difference_1000g_minus_gnomad": 0.0025
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs744373",
+   "gene": "BIN1",
+   "effect_allele": "G",
+   "log_or": 0.14,
+   "af_panel": 0.27,
+   "af_1000g_eur": 0.2724,
+   "af_gnomad_nfe": {
+    "variant_id": "2-127894615-A-G",
+    "an_exomes_genomes": 15326,
+    "exomes_genomes": 0.2909,
+    "exomes": null,
+    "genomes": 0.2909,
+    "an_genomes": 15326
+   },
+   "difference_panel_minus_gnomad": -0.0209,
+   "difference_1000g_minus_gnomad": -0.0185
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs3851179",
+   "gene": "PICALM",
+   "effect_allele": "T",
+   "log_or": -0.095,
+   "af_panel": 0.36,
+   "af_1000g_eur": 0.3708,
+   "af_gnomad_nfe": {
+    "variant_id": "11-85868640-T-C",
+    "an_exomes_genomes": 15396,
+    "exomes_genomes": 0.3542,
+    "exomes": null,
+    "genomes": 0.3542,
+    "an_genomes": 15396
+   },
+   "difference_panel_minus_gnomad": 0.0058,
+   "difference_1000g_minus_gnomad": 0.0166
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs6656401",
+   "gene": "CR1",
+   "effect_allele": "A",
+   "log_or": 0.14,
+   "af_panel": 0.2,
+   "af_1000g_eur": 0.174,
+   "af_gnomad_nfe": {
+    "variant_id": "1-207692049-A-G",
+    "an_exomes_genomes": 15416,
+    "exomes_genomes": 0.1965,
+    "exomes": null,
+    "genomes": 0.1965,
+    "an_genomes": 15416
+   },
+   "difference_panel_minus_gnomad": 0.0035,
+   "difference_1000g_minus_gnomad": -0.0225
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs9331896",
+   "gene": "CLU",
+   "effect_allele": "T",
+   "log_or": 0.095,
+   "af_panel": 0.6,
+   "af_1000g_eur": 0.6044,
+   "af_gnomad_nfe": {
+    "variant_id": "8-27467686-C-T",
+    "an_exomes_genomes": 15372,
+    "exomes_genomes": 0.602,
+    "exomes": null,
+    "genomes": 0.602,
+    "an_genomes": 15372
+   },
+   "difference_panel_minus_gnomad": -0.002,
+   "difference_1000g_minus_gnomad": 0.0024
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs3764650",
+   "gene": "ABCA7",
+   "effect_allele": "G",
+   "log_or": 0.182,
+   "af_panel": 0.1,
+   "af_1000g_eur": 0.1054,
+   "af_gnomad_nfe": {
+    "variant_id": "19-1046520-T-G",
+    "an_exomes_genomes": 15388,
+    "exomes_genomes": 0.0841,
+    "exomes": null,
+    "genomes": 0.0841,
+    "an_genomes": 15388
+   },
+   "difference_panel_minus_gnomad": 0.0159,
+   "difference_1000g_minus_gnomad": 0.0213
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs610932",
+   "gene": "MS4A6A",
+   "effect_allele": "T",
+   "log_or": 0.06,
+   "af_panel": 0.4,
+   "af_1000g_eur": 0.4364,
+   "af_gnomad_nfe": {
+    "variant_id": "11-59939307-T-G",
+    "an_exomes_genomes": 15378,
+    "exomes_genomes": 0.3995,
+    "exomes": null,
+    "genomes": 0.3995,
+    "an_genomes": 15378
+   },
+   "difference_panel_minus_gnomad": 0.0005,
+   "difference_1000g_minus_gnomad": 0.0369
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs11218343",
+   "gene": "SORL1",
+   "effect_allele": "C",
+   "log_or": -0.182,
+   "af_panel": 0.04,
+   "af_1000g_eur": 0.0427,
+   "af_gnomad_nfe": {
+    "variant_id": "11-121435587-T-C",
+    "an_exomes_genomes": 15414,
+    "exomes_genomes": 0.0389,
+    "exomes": null,
+    "genomes": 0.0389,
+    "an_genomes": 15414
+   },
+   "difference_panel_minus_gnomad": 0.0011,
+   "difference_1000g_minus_gnomad": 0.0038
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs10498633",
+   "gene": "SLC24A4",
+   "effect_allele": "T",
+   "log_or": -0.08,
+   "af_panel": 0.2,
+   "af_1000g_eur": 0.2147,
+   "af_gnomad_nfe": {
+    "variant_id": "14-92926952-G-T",
+    "an_exomes_genomes": 15390,
+    "exomes_genomes": 0.2253,
+    "exomes": null,
+    "genomes": 0.2253,
+    "an_genomes": 15390
+   },
+   "difference_panel_minus_gnomad": -0.0253,
+   "difference_1000g_minus_gnomad": -0.0106
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs1476679",
+   "gene": "ZCWPW1",
+   "effect_allele": "T",
+   "log_or": 0.06,
+   "af_panel": 0.78,
+   "af_1000g_eur": 0.7008,
+   "af_gnomad_nfe": {
+    "variant_id": "7-100004446-C-T",
+    "an_exomes_genomes": 127618,
+    "exomes_genomes": 0.7035,
+    "exomes": 0.7027,
+    "genomes": 0.7097,
+    "an_genomes": 15380
+   },
+   "difference_panel_minus_gnomad": 0.0765,
+   "difference_1000g_minus_gnomad": -0.0027
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs28834970",
+   "gene": "PTK2B",
+   "effect_allele": "C",
+   "log_or": 0.09,
+   "af_panel": 0.36,
+   "af_1000g_eur": 0.3439,
+   "af_gnomad_nfe": {
+    "variant_id": "8-27195121-T-C",
+    "an_exomes_genomes": 15398,
+    "exomes_genomes": 0.335,
+    "exomes": null,
+    "genomes": 0.335,
+    "an_genomes": 15398
+   },
+   "difference_panel_minus_gnomad": 0.025,
+   "difference_1000g_minus_gnomad": 0.0089
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs7274581",
+   "gene": "CASS4",
+   "effect_allele": "C",
+   "log_or": -0.06,
+   "af_panel": 0.08,
+   "af_1000g_eur": 0.0795,
+   "af_gnomad_nfe": {
+    "variant_id": "20-55018260-T-C",
+    "an_exomes_genomes": 15366,
+    "exomes_genomes": 0.0879,
+    "exomes": null,
+    "genomes": 0.0879,
+    "an_genomes": 15366
+   },
+   "difference_panel_minus_gnomad": -0.0079,
+   "difference_1000g_minus_gnomad": -0.0084
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs9275595",
+   "gene": "HLA-DRB1",
+   "effect_allele": "C",
+   "log_or": 0.06,
+   "af_panel": 0.2,
+   "af_1000g_eur": 0.2406,
+   "af_gnomad_nfe": {
+    "variant_id": "6-32681355-T-C",
+    "an_exomes_genomes": 15386,
+    "exomes_genomes": 0.2161,
+    "exomes": null,
+    "genomes": 0.2161,
+    "an_genomes": 15386
+   },
+   "difference_panel_minus_gnomad": -0.0161,
+   "difference_1000g_minus_gnomad": 0.0245
+  },
+  {
+   "panel": "Atrial Fibrillation",
+   "rsid": "rs2200733",
+   "gene": "PITX2 (4q25)",
+   "effect_allele": "T",
+   "log_or": 0.531,
+   "af_panel": 0.12,
+   "af_1000g_eur": 0.1551,
+   "af_gnomad_nfe": {
+    "variant_id": "4-111710169-C-T",
+    "an_exomes_genomes": 15426,
+    "exomes_genomes": 0.1547,
+    "exomes": null,
+    "genomes": 0.1547,
+    "an_genomes": 15426
+   },
+   "difference_panel_minus_gnomad": -0.0347,
+   "difference_1000g_minus_gnomad": 0.0004
+  },
+  {
+   "panel": "Atrial Fibrillation",
+   "rsid": "rs2106261",
+   "gene": "ZFHX3",
+   "effect_allele": "T",
+   "log_or": 0.182,
+   "af_panel": 0.18,
+   "af_1000g_eur": 0.1789,
+   "af_gnomad_nfe": {
+    "variant_id": "16-73051620-C-T",
+    "an_exomes_genomes": 15350,
+    "exomes_genomes": 0.1838,
+    "exomes": null,
+    "genomes": 0.1838,
+    "an_genomes": 15350
+   },
+   "difference_panel_minus_gnomad": -0.0038,
+   "difference_1000g_minus_gnomad": -0.0049
+  },
+  {
+   "panel": "Atrial Fibrillation",
+   "rsid": "rs10033464",
+   "gene": "KCNN3",
+   "effect_allele": "T",
+   "log_or": 0.14,
+   "af_panel": 0.13,
+   "af_1000g_eur": 0.0974,
+   "af_gnomad_nfe": {
+    "variant_id": "4-111720761-T-G",
+    "an_exomes_genomes": 15424,
+    "exomes_genomes": 0.1009,
+    "exomes": null,
+    "genomes": 0.1009,
+    "an_genomes": 15424
+   },
+   "difference_panel_minus_gnomad": 0.0291,
+   "difference_1000g_minus_gnomad": -0.0035
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs9939609",
+   "gene": "FTO",
+   "effect_allele": "A",
+   "log_or": 0.166,
+   "af_panel": 0.42,
+   "af_1000g_eur": 0.4135,
+   "af_gnomad_nfe": {
+    "variant_id": "16-53820527-T-A",
+    "an_exomes_genomes": 15388,
+    "exomes_genomes": 0.4216,
+    "exomes": null,
+    "genomes": 0.4216,
+    "an_genomes": 15388
+   },
+   "difference_panel_minus_gnomad": -0.0016,
+   "difference_1000g_minus_gnomad": -0.0081
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs17782313",
+   "gene": "MC4R",
+   "effect_allele": "C",
+   "log_or": 0.11,
+   "af_panel": 0.24,
+   "af_1000g_eur": 0.2396,
+   "af_gnomad_nfe": {
+    "variant_id": "18-57851097-T-C",
+    "an_exomes_genomes": 15422,
+    "exomes_genomes": 0.2228,
+    "exomes": null,
+    "genomes": 0.2228,
+    "an_genomes": 15422
+   },
+   "difference_panel_minus_gnomad": 0.0172,
+   "difference_1000g_minus_gnomad": 0.0168
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs2229616",
+   "gene": "MC4R V103I",
+   "effect_allele": "T",
+   "log_or": -0.14,
+   "af_panel": 0.02,
+   "af_1000g_eur": 0.007,
+   "af_gnomad_nfe": {
+    "variant_id": "18-58039276-C-T",
+    "an_exomes_genomes": 129158,
+    "exomes_genomes": 0.0198,
+    "exomes": 0.02,
+    "genomes": 0.0183,
+    "an_genomes": 15426
+   },
+   "difference_panel_minus_gnomad": 0.0002,
+   "difference_1000g_minus_gnomad": -0.0128
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs7799039",
+   "gene": "LEP",
+   "effect_allele": "A",
+   "log_or": 0.06,
+   "af_panel": 0.5,
+   "af_1000g_eur": 0.4423,
+   "af_gnomad_nfe": {
+    "variant_id": "7-127878783-G-A",
+    "an_exomes_genomes": 15378,
+    "exomes_genomes": 0.4511,
+    "exomes": null,
+    "genomes": 0.4511,
+    "an_genomes": 15378
+   },
+   "difference_panel_minus_gnomad": 0.0489,
+   "difference_1000g_minus_gnomad": -0.0088
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs1137101",
+   "gene": "LEPR Q223R",
+   "effect_allele": "G",
+   "log_or": 0.06,
+   "af_panel": 0.55,
+   "af_1000g_eur": 0.4692,
+   "af_gnomad_nfe": {
+    "variant_id": "1-66058513-A-G",
+    "an_exomes_genomes": 128464,
+    "exomes_genomes": 0.4556,
+    "exomes": 0.4524,
+    "genomes": 0.4792,
+    "an_genomes": 15364
+   },
+   "difference_panel_minus_gnomad": 0.0944,
+   "difference_1000g_minus_gnomad": 0.0136
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs5082",
+   "gene": "APOA2",
+   "effect_allele": "G",
+   "log_or": 0.085,
+   "af_panel": 0.39,
+   "af_1000g_eur": 0.3867,
+   "af_gnomad_nfe": {
+    "variant_id": "1-161193683-G-A",
+    "an_exomes_genomes": 15364,
+    "exomes_genomes": 0.4063,
+    "exomes": null,
+    "genomes": 0.4063,
+    "an_genomes": 15364
+   },
+   "difference_panel_minus_gnomad": -0.0163,
+   "difference_1000g_minus_gnomad": -0.0196
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs6232",
+   "gene": "PCSK1",
+   "effect_allele": "C",
+   "log_or": 0.08,
+   "af_panel": 0.07,
+   "af_1000g_eur": 0.0328,
+   "af_gnomad_nfe": {
+    "variant_id": "5-95751785-T-C",
+    "an_exomes_genomes": 129162,
+    "exomes_genomes": 0.0526,
+    "exomes": 0.0525,
+    "genomes": 0.0537,
+    "an_genomes": 15428
+   },
+   "difference_panel_minus_gnomad": 0.0174,
+   "difference_1000g_minus_gnomad": -0.0198
+  }
+ ],
+ "panels": {
+  "Coronary Artery Disease": {
+   "n_variants": 12,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": -0.1199,
+      "sd_z": 1.0155,
+      "share_ge_80": 0.161,
+      "wilson_80": [
+       0.1315,
+       0.1957
+      ],
+      "share_ge_95": 0.0338,
+      "wilson_95": [
+       0.0212,
+       0.0535
+      ],
+      "exact_share_ge_80": 0.173,
+      "exact_wilson_80": [
+       0.1424,
+       0.2085
+      ],
+      "exact_share_ge_95": 0.0318,
+      "exact_wilson_95": [
+       0.0197,
+       0.051
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": -0.0863,
+      "sd_z": 1.0369,
+      "share_ge_80": 0.1789,
+      "wilson_80": [
+       0.1479,
+       0.2148
+      ],
+      "share_ge_95": 0.0378,
+      "wilson_95": [
+       0.0243,
+       0.0582
+      ],
+      "exact_share_ge_80": 0.1928,
+      "exact_wilson_80": [
+       0.1607,
+       0.2296
+      ],
+      "exact_share_ge_95": 0.0378,
+      "exact_wilson_95": [
+       0.0243,
+       0.0582
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": -0.0952,
+      "sd_z": 1.0289,
+      "share_ge_80": 0.171,
+      "wilson_80": [
+       0.1406,
+       0.2063
+      ],
+      "share_ge_95": 0.0378,
+      "wilson_95": [
+       0.0243,
+       0.0582
+      ],
+      "exact_share_ge_80": 0.1889,
+      "exact_wilson_80": [
+       0.1571,
+       0.2254
+      ],
+      "exact_share_ge_95": 0.0378,
+      "exact_wilson_95": [
+       0.0243,
+       0.0582
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": 0.0,
+      "sd_z": 1.0353,
+      "share_ge_80": 0.1988,
+      "wilson_80": [
+       0.1663,
+       0.2359
+      ],
+      "share_ge_95": 0.0537,
+      "wilson_95": [
+       0.0371,
+       0.077
+      ],
+      "exact_share_ge_80": 0.2068,
+      "exact_wilson_80": [
+       0.1737,
+       0.2443
+      ],
+      "exact_share_ge_95": 0.0577,
+      "exact_wilson_95": [
+       0.0404,
+       0.0816
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    }
+   }
+  },
+  "Type 2 Diabetes": {
+   "n_variants": 15,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": 0.0075,
+      "sd_z": 0.9817,
+      "share_ge_80": 0.1948,
+      "wilson_80": [
+       0.1626,
+       0.2317
+      ],
+      "share_ge_95": 0.0417,
+      "wilson_95": [
+       0.0275,
+       0.063
+      ],
+      "exact_share_ge_80": 0.1948,
+      "exact_wilson_80": [
+       0.1626,
+       0.2317
+      ],
+      "exact_share_ge_95": 0.0378,
+      "exact_wilson_95": [
+       0.0243,
+       0.0582
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": 0.0794,
+      "sd_z": 0.9959,
+      "share_ge_80": 0.2167,
+      "wilson_80": [
+       0.1829,
+       0.2548
+      ],
+      "share_ge_95": 0.0577,
+      "wilson_95": [
+       0.0404,
+       0.0816
+      ],
+      "exact_share_ge_80": 0.2167,
+      "exact_wilson_80": [
+       0.1829,
+       0.2548
+      ],
+      "exact_share_ge_95": 0.0477,
+      "exact_wilson_95": [
+       0.0323,
+       0.07
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": 0.1058,
+      "sd_z": 0.9967,
+      "share_ge_80": 0.2346,
+      "wilson_80": [
+       0.1997,
+       0.2736
+      ],
+      "share_ge_95": 0.0616,
+      "wilson_95": [
+       0.0438,
+       0.0862
+      ],
+      "exact_share_ge_80": 0.2346,
+      "exact_wilson_80": [
+       0.1997,
+       0.2736
+      ],
+      "exact_share_ge_95": 0.0537,
+      "exact_wilson_95": [
+       0.0371,
+       0.077
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": 0.0001,
+      "sd_z": 0.9782,
+      "share_ge_80": 0.1948,
+      "wilson_80": [
+       0.1626,
+       0.2317
+      ],
+      "share_ge_95": 0.0417,
+      "wilson_95": [
+       0.0275,
+       0.063
+      ],
+      "exact_share_ge_80": 0.1928,
+      "exact_wilson_80": [
+       0.1607,
+       0.2296
+      ],
+      "exact_share_ge_95": 0.0378,
+      "exact_wilson_95": [
+       0.0243,
+       0.0582
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    }
+   }
+  },
+  "Breast Cancer": {
+   "n_variants": 8,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": 0.1682,
+      "sd_z": 1.0668,
+      "share_ge_80": 0.2584,
+      "wilson_80": [
+       0.2221,
+       0.2984
+      ],
+      "share_ge_95": 0.0954,
+      "wilson_95": [
+       0.0727,
+       0.1243
+      ],
+      "exact_share_ge_80": 0.2505,
+      "exact_wilson_80": [
+       0.2146,
+       0.2902
+      ],
+      "exact_share_ge_95": 0.0795,
+      "exact_wilson_95": [
+       0.0589,
+       0.1065
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": false
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": 0.1482,
+      "sd_z": 1.0576,
+      "share_ge_80": 0.2505,
+      "wilson_80": [
+       0.2146,
+       0.2902
+      ],
+      "share_ge_95": 0.0934,
+      "wilson_95": [
+       0.071,
+       0.122
+      ],
+      "exact_share_ge_80": 0.2505,
+      "exact_wilson_80": [
+       0.2146,
+       0.2902
+      ],
+      "exact_share_ge_95": 0.0755,
+      "exact_wilson_95": [
+       0.0555,
+       0.102
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": false
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": 0.0948,
+      "sd_z": 1.0119,
+      "share_ge_80": 0.2187,
+      "wilson_80": [
+       0.1848,
+       0.2569
+      ],
+      "share_ge_95": 0.0596,
+      "wilson_95": [
+       0.0421,
+       0.0839
+      ],
+      "exact_share_ge_80": 0.2227,
+      "exact_wilson_80": [
+       0.1885,
+       0.261
+      ],
+      "exact_share_ge_95": 0.0497,
+      "exact_wilson_95": [
+       0.0339,
+       0.0723
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": -0.0002,
+      "sd_z": 1.043,
+      "share_ge_80": 0.2028,
+      "wilson_80": [
+       0.17,
+       0.2401
+      ],
+      "share_ge_95": 0.0537,
+      "wilson_95": [
+       0.0371,
+       0.077
+      ],
+      "exact_share_ge_80": 0.2028,
+      "exact_wilson_80": [
+       0.17,
+       0.2401
+      ],
+      "exact_share_ge_95": 0.0497,
+      "exact_wilson_95": [
+       0.0339,
+       0.0723
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    }
+   }
+  },
+  "Prostate Cancer": {
+   "n_variants": 7,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": -0.055,
+      "sd_z": 0.9704,
+      "share_ge_80": 0.1491,
+      "wilson_80": [
+       0.1206,
+       0.1829
+      ],
+      "share_ge_95": 0.0457,
+      "wilson_95": [
+       0.0307,
+       0.0677
+      ],
+      "exact_share_ge_80": 0.169,
+      "exact_wilson_80": [
+       0.1388,
+       0.2042
+      ],
+      "exact_share_ge_95": 0.0457,
+      "exact_wilson_95": [
+       0.0307,
+       0.0677
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": -0.0637,
+      "sd_z": 0.9667,
+      "share_ge_80": 0.1471,
+      "wilson_80": [
+       0.1188,
+       0.1807
+      ],
+      "share_ge_95": 0.0457,
+      "wilson_95": [
+       0.0307,
+       0.0677
+      ],
+      "exact_share_ge_80": 0.169,
+      "exact_wilson_80": [
+       0.1388,
+       0.2042
+      ],
+      "exact_share_ge_95": 0.0398,
+      "exact_wilson_95": [
+       0.0259,
+       0.0606
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": -0.0549,
+      "sd_z": 0.9673,
+      "share_ge_80": 0.1491,
+      "wilson_80": [
+       0.1206,
+       0.1829
+      ],
+      "share_ge_95": 0.0457,
+      "wilson_95": [
+       0.0307,
+       0.0677
+      ],
+      "exact_share_ge_80": 0.169,
+      "exact_wilson_80": [
+       0.1388,
+       0.2042
+      ],
+      "exact_share_ge_95": 0.0398,
+      "exact_wilson_95": [
+       0.0259,
+       0.0606
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": 0.0,
+      "sd_z": 0.9711,
+      "share_ge_80": 0.1769,
+      "wilson_80": [
+       0.1461,
+       0.2127
+      ],
+      "share_ge_95": 0.0517,
+      "wilson_95": [
+       0.0355,
+       0.0747
+      ],
+      "exact_share_ge_80": 0.1769,
+      "exact_wilson_80": [
+       0.1461,
+       0.2127
+      ],
+      "exact_share_ge_95": 0.0477,
+      "exact_wilson_95": [
+       0.0323,
+       0.07
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    }
+   }
+  },
+  "Alzheimer's Disease (Late-onset)": {
+   "n_variants": 15,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": 0.0697,
+      "sd_z": 1.0454,
+      "share_ge_80": 0.2684,
+      "wilson_80": [
+       0.2315,
+       0.3088
+      ],
+      "share_ge_95": 0.0795,
+      "wilson_95": [
+       0.0589,
+       0.1065
+      ],
+      "exact_share_ge_80": 0.2207,
+      "exact_wilson_80": [
+       0.1866,
+       0.259
+      ],
+      "exact_share_ge_95": 0.0497,
+      "exact_wilson_95": [
+       0.0339,
+       0.0723
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": 0.0601,
+      "sd_z": 1.0293,
+      "share_ge_80": 0.2684,
+      "wilson_80": [
+       0.2315,
+       0.3088
+      ],
+      "share_ge_95": 0.0716,
+      "wilson_95": [
+       0.0521,
+       0.0975
+      ],
+      "exact_share_ge_80": 0.2107,
+      "exact_wilson_80": [
+       0.1774,
+       0.2485
+      ],
+      "exact_share_ge_95": 0.0497,
+      "exact_wilson_95": [
+       0.0339,
+       0.0723
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": 0.0943,
+      "sd_z": 1.0432,
+      "share_ge_80": 0.2744,
+      "wilson_80": [
+       0.2372,
+       0.3149
+      ],
+      "share_ge_95": 0.0835,
+      "wilson_95": [
+       0.0624,
+       0.1109
+      ],
+      "exact_share_ge_80": 0.2247,
+      "exact_wilson_80": [
+       0.1903,
+       0.2631
+      ],
+      "exact_share_ge_95": 0.0557,
+      "exact_wilson_95": [
+       0.0388,
+       0.0793
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": -0.0003,
+      "sd_z": 1.0148,
+      "share_ge_80": 0.2545,
+      "wilson_80": [
+       0.2184,
+       0.2943
+      ],
+      "share_ge_95": 0.0497,
+      "wilson_95": [
+       0.0339,
+       0.0723
+      ],
+      "exact_share_ge_80": 0.2008,
+      "exact_wilson_80": [
+       0.1681,
+       0.238
+      ],
+      "exact_share_ge_95": 0.0417,
+      "exact_wilson_95": [
+       0.0275,
+       0.063
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": true
+     }
+    }
+   }
+  },
+  "Atrial Fibrillation": {
+   "n_variants": 3,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": 0.1021,
+      "sd_z": 1.0766,
+      "share_ge_80": 0.2883,
+      "wilson_80": [
+       0.2504,
+       0.3293
+      ],
+      "share_ge_95": 0.0895,
+      "wilson_95": [
+       0.0675,
+       0.1176
+      ],
+      "exact_share_ge_80": 0.2783,
+      "exact_wilson_80": [
+       0.241,
+       0.3191
+      ],
+      "exact_share_ge_95": 0.0517,
+      "exact_wilson_95": [
+       0.0355,
+       0.0747
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": false
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": -0.008,
+      "sd_z": 0.99,
+      "share_ge_80": 0.2783,
+      "wilson_80": [
+       0.241,
+       0.3191
+      ],
+      "share_ge_95": 0.0517,
+      "wilson_95": [
+       0.0355,
+       0.0747
+      ],
+      "exact_share_ge_80": 0.1133,
+      "exact_wilson_80": [
+       0.0885,
+       0.144
+      ],
+      "exact_share_ge_95": 0.0517,
+      "exact_wilson_95": [
+       0.0355,
+       0.0747
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": false
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": -0.008,
+      "sd_z": 0.99,
+      "share_ge_80": 0.2783,
+      "wilson_80": [
+       0.241,
+       0.3191
+      ],
+      "share_ge_95": 0.0517,
+      "wilson_95": [
+       0.0355,
+       0.0747
+      ],
+      "exact_share_ge_80": 0.1133,
+      "exact_wilson_80": [
+       0.0885,
+       0.144
+      ],
+      "exact_share_ge_95": 0.0517,
+      "exact_wilson_95": [
+       0.0355,
+       0.0747
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": false
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": -0.0001,
+      "sd_z": 0.9909,
+      "share_ge_80": 0.2783,
+      "wilson_80": [
+       0.241,
+       0.3191
+      ],
+      "share_ge_95": 0.0517,
+      "wilson_95": [
+       0.0355,
+       0.0747
+      ],
+      "exact_share_ge_80": 0.1133,
+      "exact_wilson_80": [
+       0.0885,
+       0.144
+      ],
+      "exact_share_ge_95": 0.0517,
+      "exact_wilson_95": [
+       0.0355,
+       0.0747
+      ]
+     },
+     "flags": {
+      "fits_europeans": false,
+      "exact_model_fills_europeans": false
+     }
+    }
+   }
+  },
+  "BMI / Obesity Tendency": {
+   "n_variants": 7,
+   "unscorable": [],
+   "readings": {
+    "as_they_stand": {
+     "eur": {
+      "mean_z": -0.1336,
+      "sd_z": 1.0154,
+      "share_ge_80": 0.1789,
+      "wilson_80": [
+       0.1479,
+       0.2148
+      ],
+      "share_ge_95": 0.0378,
+      "wilson_95": [
+       0.0243,
+       0.0582
+      ],
+      "exact_share_ge_80": 0.173,
+      "exact_wilson_80": [
+       0.1424,
+       0.2085
+      ],
+      "exact_share_ge_95": 0.0358,
+      "exact_wilson_95": [
+       0.0228,
+       0.0559
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_exomes_genomes": {
+     "eur": {
+      "mean_z": -0.0082,
+      "sd_z": 1.0227,
+      "share_ge_80": 0.2167,
+      "wilson_80": [
+       0.1829,
+       0.2548
+      ],
+      "share_ge_95": 0.0596,
+      "wilson_95": [
+       0.0421,
+       0.0839
+      ],
+      "exact_share_ge_80": 0.2068,
+      "exact_wilson_80": [
+       0.1737,
+       0.2443
+      ],
+      "exact_share_ge_95": 0.0577,
+      "exact_wilson_95": [
+       0.0404,
+       0.0816
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "gnomad_genomes_only": {
+     "eur": {
+      "mean_z": -0.0294,
+      "sd_z": 1.0233,
+      "share_ge_80": 0.2068,
+      "wilson_80": [
+       0.1737,
+       0.2443
+      ],
+      "share_ge_95": 0.0596,
+      "wilson_95": [
+       0.0421,
+       0.0839
+      ],
+      "exact_share_ge_80": 0.2068,
+      "exact_wilson_80": [
+       0.1737,
+       0.2443
+      ],
+      "exact_share_ge_95": 0.0577,
+      "exact_wilson_95": [
+       0.0404,
+       0.0816
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    },
+    "1000g_in_sample": {
+     "eur": {
+      "mean_z": 0.0001,
+      "sd_z": 1.0353,
+      "share_ge_80": 0.2167,
+      "wilson_80": [
+       0.1829,
+       0.2548
+      ],
+      "share_ge_95": 0.0596,
+      "wilson_95": [
+       0.0421,
+       0.0839
+      ],
+      "exact_share_ge_80": 0.2068,
+      "exact_wilson_80": [
+       0.1737,
+       0.2443
+      ],
+      "exact_share_ge_95": 0.0577,
+      "exact_wilson_95": [
+       0.0404,
+       0.0816
+      ]
+     },
+     "flags": {
+      "fits_europeans": true,
+      "exact_model_fills_europeans": true
+     }
+    }
+   }
+  }
+ },
+ "summary": {
+  "listed_threshold": 0.05,
+  "variants": 67,
+  "variants_without_a_gnomad_record": [],
+  "variants_more_than_the_threshold_from_gnomad": [
+   "Breast Cancer|rs1799966",
+   "Alzheimer's Disease (Late-onset)|rs1476679",
+   "BMI / Obesity Tendency|rs1137101"
+  ],
+  "by_reading": {
+   "as_they_stand": {
+    "panels_that_fit_europeans_on_the_normal_curve": 2,
+    "panels_that_fill_europeans_on_the_exact_percentile": 5,
+    "flags_that_differ_from_as_they_stand": [],
+    "exact_percentile_decisions_that_differ": [],
+    "normal_curve_decisions_that_differ": [],
+    "largest_abs_european_mean_z": 0.1682,
+    "european_mean_z": {
+     "Coronary Artery Disease": -0.1199,
+     "Type 2 Diabetes": 0.0075,
+     "Breast Cancer": 0.1682,
+     "Prostate Cancer": -0.055,
+     "Alzheimer's Disease (Late-onset)": 0.0697,
+     "Atrial Fibrillation": 0.1021,
+     "BMI / Obesity Tendency": -0.1336
+    }
+   },
+   "gnomad_exomes_genomes": {
+    "panels_that_fit_europeans_on_the_normal_curve": 3,
+    "panels_that_fill_europeans_on_the_exact_percentile": 5,
+    "flags_that_differ_from_as_they_stand": [
+     "Coronary Artery Disease"
+    ],
+    "exact_percentile_decisions_that_differ": [],
+    "normal_curve_decisions_that_differ": [
+     "Coronary Artery Disease"
+    ],
+    "largest_abs_european_mean_z": 0.1482,
+    "european_mean_z": {
+     "Coronary Artery Disease": -0.0863,
+     "Type 2 Diabetes": 0.0794,
+     "Breast Cancer": 0.1482,
+     "Prostate Cancer": -0.0637,
+     "Alzheimer's Disease (Late-onset)": 0.0601,
+     "Atrial Fibrillation": -0.008,
+     "BMI / Obesity Tendency": -0.0082
+    }
+   },
+   "gnomad_genomes_only": {
+    "panels_that_fit_europeans_on_the_normal_curve": 4,
+    "panels_that_fill_europeans_on_the_exact_percentile": 6,
+    "flags_that_differ_from_as_they_stand": [
+     "Breast Cancer",
+     "Coronary Artery Disease"
+    ],
+    "exact_percentile_decisions_that_differ": [
+     "Breast Cancer"
+    ],
+    "normal_curve_decisions_that_differ": [
+     "Breast Cancer",
+     "Coronary Artery Disease"
+    ],
+    "largest_abs_european_mean_z": 0.1058,
+    "european_mean_z": {
+     "Coronary Artery Disease": -0.0952,
+     "Type 2 Diabetes": 0.1058,
+     "Breast Cancer": 0.0948,
+     "Prostate Cancer": -0.0549,
+     "Alzheimer's Disease (Late-onset)": 0.0943,
+     "Atrial Fibrillation": -0.008,
+     "BMI / Obesity Tendency": -0.0294
+    }
+   },
+   "1000g_in_sample": {
+    "panels_that_fit_europeans_on_the_normal_curve": 5,
+    "panels_that_fill_europeans_on_the_exact_percentile": 6,
+    "flags_that_differ_from_as_they_stand": [
+     "Breast Cancer",
+     "Coronary Artery Disease",
+     "Prostate Cancer"
+    ],
+    "exact_percentile_decisions_that_differ": [
+     "Breast Cancer"
+    ],
+    "normal_curve_decisions_that_differ": [
+     "Breast Cancer",
+     "Coronary Artery Disease",
+     "Prostate Cancer"
+    ],
+    "largest_abs_european_mean_z": 0.0003,
+    "european_mean_z": {
+     "Coronary Artery Disease": 0.0,
+     "Type 2 Diabetes": 0.0001,
+     "Breast Cancer": -0.0002,
+     "Prostate Cancer": 0.0,
+     "Alzheimer's Disease (Late-onset)": -0.0003,
+     "Atrial Fibrillation": -0.0001,
+     "BMI / Obesity Tendency": 0.0001
+    }
+   }
+  }
+ }
+}

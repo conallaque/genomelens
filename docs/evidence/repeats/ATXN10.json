@@ -1,0 +1,81 @@
+{
+  "gene": "ATXN10",
+  "disease_names": [
+    "Spinocerebellar ataxia type 10 (SCA10)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(ATTCT)*",
+  "source_motif_and_strand": "GeneReviews counts ATTCT pentanucleotide repeats (intron 9 of ATXN10). The catalog writes ATTCT too (hg38-forward string identical), so unit counts map 1:1 whichever strand the gene is on. Catalog reference tract is 14 pure ATTCT units, inside the chapter's normal range (10-32).",
+  "bands": [
+    [
+      0,
+      9,
+      "indeterminate"
+    ],
+    [
+      10,
+      32,
+      "normal"
+    ],
+    [
+      33,
+      279,
+      "indeterminate"
+    ],
+    [
+      280,
+      799,
+      "reduced_penetrance"
+    ],
+    [
+      800,
+      850,
+      "no_consensus"
+    ],
+    [
+      851,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 10 (Last Update: September 19, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1175/",
+      "quote": "Normal alleles. 10-32 ATTCT repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: no mutable normal alleles identified."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 10 (Last Update: September 19, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1175/",
+      "quote": "Alleles between 33 and 280 ATTCT repeats have not been observed",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Listed under alleles of questionable significance, so 33-279 is banded indeterminate."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 10 (Last Update: September 19, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1175/",
+      "quote": "intermediate alleles (280 to 850 repeats) may show reduced penetrance",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Summary sentence. In the body the chapter says the range that gives reduced penetrance between 33 and 850 needs more study, so 280-799 is reduced_penetrance only in the sense 'may show reduced penetrance', not a defined band."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 10 (Last Update: September 19, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1175/",
+      "quote": "Overlap of full- and reduced-penetrance alleles in 800-850 ATTCT repeat range needs to be clarified by further studies.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Hence 800-850 is no_consensus."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 10 (Last Update: September 19, 2019)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1175/",
+      "quote": "Full-penetrance alleles. 800 to 4,500 ATTCT repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter adds the lower end of 800 is not well defined; a 1,400 pure-repeat allele was symptomatic only at age 83 and 'could be classified as reduced penetrance', so even large alleles are not uniformly penetrant."
+    }
+  ],
+  "caveats": "Reduced versus full penetrance is NOT defined by the chapter between about 280 and 850 repeats, and large alleles can still be reduced-penetrance (1,400 pure repeats, onset at 83). Repeat purity matters: the chapter notes a 'pure' 1,400-ATTCT allele; literature reports interruption motifs (for example ATCCT) that modify phenotype, but that was NOT read in this session and is unverified here. Counts in the 33-279 range have not been observed in people and cannot be classed.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 5-bp motif, a 150 bp read holds at most about 30 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (10-32 = 50-160 bp) top out at about one read. Every non-normal band (280 or more = 1.4 kb and up; full penetrance up to 4,500 = 22 kb) is far beyond both read and fragment length, so a short-read run can at most say 'expanded, size unknown', and cannot separate reduced from full penetrance. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Only normal (10-32) is firm. Is the owner content with reduced_penetrance for 280-799 given the chapter's 'may show'?",
+    "Open-ended top band (4,500 is the largest reported).",
+    "Interruption (ATCCT) literature not read."
+  ]
+}

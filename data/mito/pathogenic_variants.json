@@ -1,0 +1,4139 @@
+{
+ "_meta": {
+  "unit": "chrM pathogenic / likely pathogenic variants a 30x WGS BAM could report",
+  "date_read": "2026-11-07",
+  "n_entries": 52,
+  "data_source": "NCBI ClinVar (public domain), E-utilities esearch/esummary/efetch (db=clinvar, rettype=vcv). Fetched with curl against eutils.ncbi.nlm.nih.gov rather than the WebFetch tool, because WebFetch passes pages through a summarizing model that can paraphrase; the E-utilities endpoint and records are the same.",
+  "mitomap": "MITOMAP was NOT used as a data source (its reuse terms are unchecked). It may be used only to cross-check; no MITOMAP content is in this file.",
+  "selection_rule": "ClinVar germline classification Pathogenic or Likely pathogenic AND review status reviewed by expert panel AND SNV or small variant AND at least 4 ClinVar submissions (the 16 variants on the owner list are kept regardless). Starting set: all 513 chrM ClinVar records with a P/LP submission, retrieved 2026-11-07.",
+  "coordinates": "rCRS positions (NC_012920.1), 1-based; same numbering as GRCh38 chrM and the b37 MT contig. NOT valid for the old UCSC hg19 chrM sequence (NC_001807), which differs from rCRS. Position = ClinVar canonical SPDI offset + 1.",
+  "evidence_strength_rule": "tier field is rule-based on ClinVar classification and submission count; it is not a clinical-validity score.",
+  "expert_panel_paper": "McCormick EM et al., Specifications of the ACMG/AMP standards and guidelines for mitochondrial DNA variant interpretation, Hum Mutat 2020;41:2028-2057, PMID 32906214, DOI 10.1002/humu.24107 (title verified by esummary).",
+  "heteroplasmy_and_penetrance_fields": "Variant-specific statements from a source read directly are stored with their quote; the report prints only the `text` field, written in this program's own words. 2026-11-07: the GeneReviews mitochondrial chapters were read from NCBI's literature-archive package of GeneReviews (gene_NBK1116.tar.gz, owner-approved download) and added as `heteroplasmy_note`: variant-specific where a chapter states a level (m.8993T>G, m.8993T>C, the three LHON variants, m.1555A>G), otherwise the chapters' general statement. GeneReviews text is licensed for noncommercial use only, so only paraphrases ship.",
+  "pmid_rule": "Every PMID is paired with the title returned by NCBI esummary for that PMID (no swap possible). PMIDs come from the citations on each ClinVar record; for entries marked RELEVANCE UNCONFIRMED no title names the position, so the owner should judge.",
+  "scope_notes": [
+   "SNVs only. ClinVar also holds large chrM deletions (for example the record titled NC_012920.1(MT-TS2):m.8483_13459del, variation 430680, Pathogenic, criteria provided single submitter, condition Mitochondrial disease). Calling these needs a structural-variant method, not an SNV caller; they are not in this list.",
+   "Blood heteroplasmy does not bound the level in muscle or brain (McCormick 2020: \"the heteroplasmy observed in a readily sampled tissue source (such as blood or urine) may not always represent the heteroplasmy load in a symptomatic tissue (such as brain, gastrointestinal tract, or muscle)\").",
+   "McCormick 2020 on thresholds in general: \"The exact heteroplasmic threshold is not usually known for novel or uncommon pathogenic variants and may vary greatly based on the functional impact of a given variant.\"",
+   "m.1555A>G and m.1494C>T are in ClinVar both as disease variants and as drug-response (aminoglycoside) variants; see aminoglycoside.json. m.1095T>C is drug response only and is not in this list."
+  ]
+ },
+ "variants": [
+  {
+   "id": "chrM:1494:C>T",
+   "gene": "MT-RNR1",
+   "genes_in_clinvar_record": [
+    "MT-RNR1",
+    "MT-TS1",
+    "RNR1"
+   ],
+   "hgvs_m": "m.1494C>T",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 1494,
+   "ref": "C",
+   "alt": "T",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:1493:C:T",
+   "disease": "Aminoglycoside-induced deafness (ClinVar likely pathogenic plus drug response)",
+   "clinvar_conditions_as_submitted": [
+    "DEAFNESS, AMINOGLYCOSIDE-INDUCED",
+    "Aminoglycoside Ototoxicity",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": {
+    "quote": "99% of infants with an m.1555A>G or m.1494C>T variant passed routine newborn hearing screening",
+    "source": "Dai P et al., Am J Hum Genet 2019, PMID 31564438 (abstract); 409 of 180,469 screened infants carried one of the two variants",
+    "also": "CPIC guideline: \"a population-based cohort study found that hearing in individuals with the m.1555A>G, identified from a birth cohort study, was not significantly different from those without the variant at the age of 45 years.\"",
+    "text": "In a newborn study about 99% of infants carrying m.1555A>G or m.1494C>T passed the routine hearing screen, so a normal newborn screen does not rule either variant out."
+   },
+   "clinvar": {
+    "variation_id": 9632,
+    "accession_version": "VCV000009632.22",
+    "germline_classification_as_read": "Likely pathogenic; drug response",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-07-11",
+    "n_submissions": 15,
+    "dbsnp": [
+     "267606619"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-07-11",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002583531"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "15722487",
+     "title": "Functional characterization of the mitochondrial 12S rRNA C1494T mutation associated with aminoglycoside-induced and non-syndromic hearing loss.",
+     "first_author": "Zhao H",
+     "year": "2005"
+    },
+    {
+     "pmid": "17434445",
+     "title": "The mitochondrial tRNA(Ala) T5628C variant may have a modifying role in the phenotypic manifestation of the 12S rRNA C1494T mutation in a large Chinese family with hearing loss.",
+     "first_author": "Han D",
+     "year": "2007"
+    },
+    {
+     "pmid": "17698030",
+     "title": "Coexistence of mitochondrial 12S rRNA C1494T and CO1/tRNA(Ser(UCN)) G7444A mutations in two Han Chinese pedigrees with aminoglycoside-induced and non-syndromic hearing loss.",
+     "first_author": "Yuan H",
+     "year": "2007"
+    },
+    {
+     "pmid": "14681830",
+     "title": "Maternally inherited aminoglycoside-induced and nonsyndromic deafness is associated with the novel C1494T mutation in the mitochondrial 12S rRNA gene in a large Chinese family.",
+     "first_author": "Zhao H",
+     "year": "2004"
+    },
+    {
+     "pmid": "34032273",
+     "title": "Clinical Pharmacogenetics Implementation Consortium Guideline for the Use of Aminoglycosides Based on MT-RNR1 Genotype.",
+     "first_author": "McDermott JH",
+     "year": "2022"
+    },
+    {
+     "pmid": "31564438",
+     "title": "Concurrent Hearing and Genetic Screening of 180,469 Neonates with Follow-up in Beijing, China.",
+     "first_author": "Dai P",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:1555:A>G",
+   "gene": "MT-RNR1",
+   "genes_in_clinvar_record": [
+    "MT-ND1",
+    "MT-RNR1",
+    "RNR1"
+   ],
+   "hgvs_m": "m.1555A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 1555,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:1554:A:G",
+   "disease": "Aminoglycoside-induced deafness; maternally inherited nonsyndromic sensorineural hearing loss",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "DEAFNESS, AMINOGLYCOSIDE-INDUCED",
+    "Mitochondrial nonsyndromic hearing loss and deafness",
+    "Aminoglycoside induced ototoxicity",
+    "primary mitochondrial disorders",
+    "Aminoglycoside ototoxicity"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": {
+    "quote": "99% of infants with an m.1555A>G or m.1494C>T variant passed routine newborn hearing screening",
+    "source": "Dai P et al., Am J Hum Genet 2019, PMID 31564438 (abstract); 409 of 180,469 screened infants carried one of the two variants",
+    "also": "CPIC guideline: \"a population-based cohort study found that hearing in individuals with the m.1555A>G, identified from a birth cohort study, was not significantly different from those without the variant at the age of 45 years.\"",
+    "text": "In a newborn study about 99% of infants carrying m.1555A>G or m.1494C>T passed the routine hearing screen, so a normal newborn screen does not rule either variant out."
+   },
+   "clinvar": {
+    "variation_id": 9628,
+    "accession_version": "VCV000009628.28",
+    "germline_classification_as_read": "Pathogenic; drug response",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-12-15",
+    "n_submissions": 28,
+    "dbsnp": [
+     "267606617"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-12-15",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003842278"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10521300",
+     "title": "The A1555G mutation in the 12S rRNA gene of human mtDNA: recurrent origins and founder events in families affected by sensorineural deafness.",
+     "first_author": "Torroni A",
+     "year": "1999"
+    },
+    {
+     "pmid": "12054632",
+     "title": "Pathogenesis of the deafness-associated A1555G mitochondrial DNA mutation.",
+     "first_author": "Giordano C",
+     "year": "2002"
+    },
+    {
+     "pmid": "12372057",
+     "title": "The A1555G mtDNA mutation in Danish hearing-impaired patients: frequency and clinical signs.",
+     "first_author": "ØStergaard E",
+     "year": "2002"
+    },
+    {
+     "pmid": "10577941",
+     "title": "Heterogenous point mutations in the mitochondrial tRNA Ser(UCN) precursor coexisting with the A1555G mutation in deaf students from Mongolia.",
+     "first_author": "Pandya A",
+     "year": "1999"
+    },
+    {
+     "pmid": "34032273",
+     "title": "Clinical Pharmacogenetics Implementation Consortium Guideline for the Use of Aminoglycosides Based on MT-RNR1 Genotype.",
+     "first_author": "McDermott JH",
+     "year": "2022"
+    },
+    {
+     "pmid": "31564438",
+     "title": "Concurrent Hearing and Genetic Screening of 180,469 Neonates with Follow-up in Beijing, China.",
+     "first_author": "Dai P",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "In one family study the risk of hearing loss rose with the heteroplasmy level; for aminoglycosides any detected level counts (CPIC).",
+    "source": "GeneReviews, Nonsyndromic Hearing Loss and Deafness, Mitochondrial (updated 2018-06-14)",
+    "kind": "specific",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:1624:C>T",
+   "gene": "MT-TV",
+   "genes_in_clinvar_record": [
+    "MT-TV"
+   ],
+   "hgvs_m": "m.1624C>T",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 1624,
+   "ref": "C",
+   "alt": "T",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:1623:C:T",
+   "disease": "LEIGH SYNDROME, MITOCHONDRIAL (1 family) (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "LEIGH SYNDROME, MITOCHONDRIAL (1 family)"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9549,
+    "accession_version": "VCV000009549.11",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2024-09-24",
+    "n_submissions": 5,
+    "dbsnp": [
+     "199476144"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2024-09-24",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV006082468"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11799391",
+     "title": "Multiple neonatal deaths due to a homoplasmic mitochondrial DNA mutation.",
+     "first_author": "McFarland R",
+     "year": "2002"
+    },
+    {
+     "pmid": "17886296",
+     "title": "Prevalence of mitochondrial DNA disease in adults.",
+     "first_author": "Schaefer AM",
+     "year": "2008"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "Outside levels near 0% or near 100%, the level does not predict whether or how this variant causes disease.",
+    "source": "GeneReviews, Mitochondrial DNA-Associated Leigh Syndrome Spectrum (updated 2024-05-09)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:1644:G>A",
+   "gene": "MT-TV",
+   "genes_in_clinvar_record": [
+    "MT-TV"
+   ],
+   "hgvs_m": "m.1644G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 1644,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:1643:G:A",
+   "disease": "Mitochondrial disease (ClinVar conditions are generic only)",
+   "clinvar_conditions_as_submitted": [
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 689846,
+    "accession_version": "VCV000689846.5",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-12-10",
+    "n_submissions": 5,
+    "dbsnp": [
+     "587776441"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2021-12-10",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002037595"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "24691472",
+     "title": "Phenotypic diversity associated with the MT-TV gene m.1644G>A mutation, a matter of quantity.",
+     "first_author": "Fraidakis MJ",
+     "year": "2014"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3243:A>G",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3243A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3243,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3242:A:G",
+   "disease": "MELAS syndrome; also MIDD and other phenotypes (see heteroplasmy quote)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "MELAS SYNDROME",
+    "not specified",
+    "Not Provided",
+    "Mitochondrial disease",
+    "MT-TL1-related disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": {
+    "text": "MELAS at 50-70%; Leigh syndrome above 90%; maternally inherited diabetes and deafness (MIDD) below 40%",
+    "quote": "such as the common MT-TL1 m.3243A>G pathogenic variant that leads to MELAS at 50–70% heteroplasmy levels, Leigh syndrome at levels above 90%, and maternally-inherited diabetes and deafness (MIDD) at levels below 40%",
+    "source": "McCormick EM et al., Hum Mutat 2020;41:2028-2057, PMID 32906214 (PMC7717623, read in full via NCBI PMC efetch XML 2026-11-07)"
+   },
+   "penetrance": {
+    "quote": "Only 10% of individuals that carry the m.3243A>G mtDNA pathogenic variant ever present with classical symptoms of MELAS",
+    "source": "McCormick EM et al., Hum Mutat 2020;41:2028-2057, PMID 32906214 (PMC7717623, read in full via NCBI PMC efetch XML 2026-11-07)",
+    "text": "Only about one carrier in ten ever develops the classic MELAS picture; the same variant also causes diabetes with deafness and other, milder presentations."
+   },
+   "clinvar": {
+    "variation_id": 9589,
+    "accession_version": "VCV000009589.86",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2020-08-20",
+    "n_submissions": 52,
+    "dbsnp": [
+     "199474657"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2020-08-20",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV006557556"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10356136",
+     "title": "Infantile encephalopathy associated with the MELAS A3243G mutation.",
+     "first_author": "Sue CM",
+     "year": "1999"
+    },
+    {
+     "pmid": "10514449",
+     "title": "The diabetes-associated 3243 mutation in the mitochondrial tRNA(Leu(UUR)) gene causes severe mitochondrial dysfunction without a strong decrease in protein synthesis rate.",
+     "first_author": "Janssen GM",
+     "year": "1999"
+    },
+    {
+     "pmid": "10482110",
+     "title": "Mitochondrial maculopathy: geographic atrophy of the macula in the MELAS associated A to G 3243 mitochondrial DNA point mutation.",
+     "first_author": "Latkany P",
+     "year": "1999"
+    },
+    {
+     "pmid": "11175302",
+     "title": "Relative fitness of carriers of the mitochondrial DNA mutation 3243A > G.",
+     "first_author": "Moilanen JS",
+     "year": "2001"
+    },
+    {
+     "pmid": "32906214",
+     "title": "Specifications of the ACMG/AMP standards and guidelines for mitochondrial DNA variant interpretation.",
+     "first_author": "McCormick EM",
+     "year": "2020"
+    },
+    {
+     "pmid": "29735722",
+     "title": "mtDNA heteroplasmy level and copy number indicate disease burden in m.3243A>G mitochondrial disease.",
+     "first_author": "Grady JP",
+     "year": "2018"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "blood_vs_tissue": {
+    "quote": "levels in blood decrease significantly over time",
+    "source": "Grady JP et al., EMBO Mol Med 2018, PMID 29735722 (PMC5991564)",
+    "note": "Blood m.3243A>G heteroplasmy falls with age; the same paper proposes an age-correction formula for blood levels."
+   }
+  },
+  {
+   "id": "chrM:3251:A>G",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3251A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3251,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3250:A:G",
+   "disease": "Progressive external ophthalmoplegia, proximal myopathy, and sudden death (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "PROGRESSIVE EXTERNAL OPHTHALMOPLEGIA, PROXIMAL MYOPATHY, AND SUDDEN DEATH"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9595,
+    "accession_version": "VCV000009595.4",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2024-04-22",
+    "n_submissions": 4,
+    "dbsnp": [
+     "199474662"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2024-04-22",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV005407788"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "8786060",
+     "title": "Fatal mitochondrial myopathy, lactic acidosis, and complex I deficiency associated with a heteroplasmic A --> G mutation at position 3251 in the mitochondrial tRNALeu(UUR) gne.",
+     "first_author": "Houshmand M",
+     "year": "1996"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3252:A>G",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3252A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3252,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3251:A:G",
+   "disease": "Encephalomyopathy, mitochondrial (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "ENCEPHALOMYOPATHY, MITOCHONDRIAL"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9594,
+    "accession_version": "VCV000009594.10",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2024-09-09",
+    "n_submissions": 4,
+    "dbsnp": [
+     "199474661"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2024-09-09",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV006079577"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "31965079",
+     "title": "Interpretation of mitochondrial tRNA variants.",
+     "first_author": "Wong LC",
+     "year": "2020"
+    },
+    {
+     "pmid": "8111377",
+     "title": "A new point mutation associated with mitochondrial encephalomyopathy.",
+     "first_author": "Morten KJ",
+     "year": "1993"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3256:C>T",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3256C>T",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3256,
+   "ref": "C",
+   "alt": "T",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3255:C:T",
+   "disease": "MERRF syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MERRF SYNDROME"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9591,
+    "accession_version": "VCV000009591.9",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-08-08",
+    "n_submissions": 5,
+    "dbsnp": [
+     "199474659"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-08-08",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003842284"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "9506761",
+     "title": "Mitochondrial deoxyribonucleic acid 3256C-T mutation in a Japanese family with noninsulin-dependent diabetes mellitus.",
+     "first_author": "Hirai M",
+     "year": "1998"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3260:A>G",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3260A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3260,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3259:A:G",
+   "disease": "Mitochondrial cardiomyopathy with or without skeletal myopathy (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MITOCHONDRIAL CARDIOMYOPATHY WITH OR WITHOUT SKELETAL MYOPATHY"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9596,
+    "accession_version": "VCV000009596.9",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-05-22",
+    "n_submissions": 4,
+    "dbsnp": [
+     "199474663"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2023-05-22",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV005088556"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "8210299",
+     "title": "Mitochondrial DNA transfer RNA mutation Leu(UUR)A-->G 3260: a second family with myopathy and cardiomyopathy.",
+     "first_author": "Sweeney MG",
+     "year": "1993"
+    },
+    {
+     "pmid": "8941275",
+     "title": "The 3260 mutation in mitochondrial DNA can cause mitochondrial myopathy, encephalopathy, lactic acidosis, and strokelike episodes (MELAS).",
+     "first_author": "Nishino I",
+     "year": "1996"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3271:T>C",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3271T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3271,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3270:T:C",
+   "disease": "MELAS syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MELAS SYNDROME",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9590,
+    "accession_version": "VCV000009590.20",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-04-25",
+    "n_submissions": 8,
+    "dbsnp": [
+     "199474658"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2023-04-25",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV004023271"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "12527767",
+     "title": "The pathogenic U3271C human mitochondrial tRNA(Leu(UUR)) mutation disrupts a fragile anticodon stem.",
+     "first_author": "Wittenhagen LM",
+     "year": "2003"
+    },
+    {
+     "pmid": "16006433",
+     "title": "A juvenile case of MELAS with T3271C mitochondrial DNA mutation.",
+     "first_author": "Stenqvist L",
+     "year": "2005"
+    },
+    {
+     "pmid": "8280119",
+     "title": "Accumulation of mtDNA with a mutation at position 3271 in tRNA(Leu)(UUR) gene introduced from a MELAS patient to HeLa cells lacking mtDNA results in progressive inhibition of mitochondrial respiratory function.",
+     "first_author": "Hayashi J",
+     "year": "1993"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3302:A>G",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3302A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3302,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3301:A:G",
+   "disease": "Mitochondrial skeletal myopathy (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MITOCHONDRIAL SKELETAL MYOPATHY",
+    "MT-TL1-related disorder"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 689871,
+    "accession_version": "VCV000689871.6",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-11-14",
+    "n_submissions": 7,
+    "dbsnp": [
+     "1603218878"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-11-14",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003842287"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "28716227",
+     "title": "Mitochondrial tRNA genes are hotspots for mutations in a cohort of patients with exercise intolerance and mitochondrial myopathy.",
+     "first_author": "Lu Y",
+     "year": "2017"
+    },
+    {
+     "pmid": "31965079",
+     "title": "Interpretation of mitochondrial tRNA variants.",
+     "first_author": "Wong LC",
+     "year": "2020"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3303:C>T",
+   "gene": "MT-TL1",
+   "genes_in_clinvar_record": [
+    "MT-TL1"
+   ],
+   "hgvs_m": "m.3303C>T",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3303,
+   "ref": "C",
+   "alt": "T",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3302:C:T",
+   "disease": "Mitochondrial cardiomyopathy with or without skeletal myopathy (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "mitochondrial disorders",
+    "MITOCHONDRIAL CARDIOMYOPATHY WITH OR WITHOUT SKELETAL MYOPATHY"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9592,
+    "accession_version": "VCV000009592.6",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-01-09",
+    "n_submissions": 5,
+    "dbsnp": [
+     "199474660"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-01-09",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915442"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "10431114",
+     "title": "The mitochondrial DNA C3303T mutation can cause cardiomyopathy and/or skeletal myopathy.",
+     "first_author": "Bruno C",
+     "year": "1999"
+    },
+    {
+     "pmid": "9841711",
+     "title": "Maternally inherited mitochondrial cardiomyopathy associated with a C-to-T transition at nucleotide 3303 of mitochondrial DNA in the tRNA(Leu(UUR)) gene.",
+     "first_author": "Goldstein JD",
+     "year": "1999"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3460:G>A",
+   "gene": "MT-ND1",
+   "genes_in_clinvar_record": [
+    "MT-ND1"
+   ],
+   "hgvs_m": "m.3460G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3460,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3459:G:A",
+   "disease": "Leber hereditary optic neuropathy (ClinVar: Leber optic atrophy)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "LEBER OPTIC ATROPHY",
+    "Optic atrophy",
+    "Not Provided",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": {
+    "quote": "LHON shows marked incomplete penetrance with only ∼50% of male and ∼10% of female carriers developing the optic neuropathy in their lifetime",
+    "source": "Kirkman MA et al., Brain 2009, PMID 19525327 (PMC2732267)",
+    "scope": "LHON carriers in general (pooled primary mutations); not specific to one variant; Meyerson 2015 gives the same 50% / 10% figures",
+    "text": "Penetrance is incomplete: about half of male and one in ten female carriers lose vision over a lifetime."
+   },
+   "clinvar": {
+    "variation_id": 9722,
+    "accession_version": "VCV000009722.31",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-04-25",
+    "n_submissions": 16,
+    "dbsnp": [
+     "199476118"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2023-04-25",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV004023282"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10976107",
+     "title": "Functional analysis of lymphoblast and cybrid mitochondria containing the 3460, 11778, or 14484 Leber's hereditary optic neuropathy mitochondrial DNA mutation.",
+     "first_author": "Brown MD",
+     "year": "2000"
+    },
+    {
+     "pmid": "1959619",
+     "title": "Electron transfer properties of NADH:ubiquinone reductase in the ND1/3460 and the ND4/11778 mutations of the Leber hereditary optic neuroretinopathy (LHON).",
+     "first_author": "Majander A",
+     "year": "1991"
+    },
+    {
+     "pmid": "20232220",
+     "title": "Molecular characterization of six Chinese families with m.3460G>A and Leber hereditary optic neuropathy.",
+     "first_author": "Yu D",
+     "year": "2010"
+    },
+    {
+     "pmid": "30053855",
+     "title": "Leber's hereditary optic neuropathy, intellectual disability and epilepsy presenting with variable penetrance associated to the m.3460G >A mutation and a heteroplasmic expansion of the microsatellite in MTRNR1 gene - case report.",
+     "first_author": "Bianco A",
+     "year": "2018"
+    },
+    {
+     "pmid": "26170609",
+     "title": "Leber hereditary optic neuropathy: current perspectives.",
+     "first_author": "Meyerson C",
+     "year": "2015"
+    },
+    {
+     "pmid": "19525327",
+     "title": "Gene-environment interactions in Leber hereditary optic neuropathy.",
+     "first_author": "Kirkman MA",
+     "year": "2009"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "Affected people generally carry more than 70% in blood cells; about 10-15% of carriers are heteroplasmic (carry a mix).",
+    "source": "GeneReviews, Leber Hereditary Optic Neuropathy (updated 2021-03-11)",
+    "kind": "specific",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3697:G>A",
+   "gene": "MT-ND1",
+   "genes_in_clinvar_record": [
+    "MT-ND1"
+   ],
+   "hgvs_m": "m.3697G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3697,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3696:G:A",
+   "disease": "MELAS syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MELAS SYNDROME",
+    "primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9733,
+    "accession_version": "VCV000009733.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-03-24",
+    "n_submissions": 9,
+    "dbsnp": [
+     "199476122"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-03-24",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002498785"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "24830958",
+     "title": "Homoplasmy of a mitochondrial 3697G>A mutation causes Leigh syndrome.",
+     "first_author": "Negishi Y",
+     "year": "2014"
+    },
+    {
+     "pmid": "30623604",
+     "title": "Bilateral striatal necrosis due to homoplasmic mitochondrial 3697G>A mutation presents with incomplete penetrance and sex bias.",
+     "first_author": "Zhong S",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:3890:G>A",
+   "gene": "MT-ND1",
+   "genes_in_clinvar_record": [
+    "MT-ND1"
+   ],
+   "hgvs_m": "m.3890G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 3890,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:3889:G:A",
+   "disease": "Mitochondrial disease (ClinVar conditions are generic only)",
+   "clinvar_conditions_as_submitted": [
+    "not specified",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 155881,
+    "accession_version": "VCV000155881.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 4,
+    "dbsnp": [
+     "587776434"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540744"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "23246842",
+     "title": "Cybrid studies establish the causal link between the mtDNA m.3890G>A/MT-ND1 mutation and optic atrophy with bilateral brainstem lesions.",
+     "first_author": "Caporali L",
+     "year": "2013"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:4300:A>G",
+   "gene": "MT-TI",
+   "genes_in_clinvar_record": [
+    "MT-TI"
+   ],
+   "hgvs_m": "m.4300A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 4300,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:4299:A:G",
+   "disease": "Cardiomyopathy, familial hypertrophic (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MT-TI-related disorder",
+    "CARDIOMYOPATHY, FAMILIAL HYPERTROPHIC"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9606,
+    "accession_version": "VCV000009606.7",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-09-12",
+    "n_submissions": 5,
+    "dbsnp": [
+     "121434470"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-09-12",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002583532"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "12767666",
+     "title": "A homoplasmic mitochondrial transfer ribonucleic acid mutation as a cause of maternally inherited hypertrophic cardiomyopathy.",
+     "first_author": "Taylor RW",
+     "year": "2003"
+    },
+    {
+     "pmid": "20301486",
+     "title": "Dilated Cardiomyopathy Overview.",
+     "first_author": "Adam MP",
+     "year": "1993"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:5703:G>A",
+   "gene": "MT-TN",
+   "genes_in_clinvar_record": [
+    "MT-TN"
+   ],
+   "hgvs_m": "m.5703G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 5703,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:5702:G:A",
+   "disease": "Ophthalmoplegia, isolated (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "OPHTHALMOPLEGIA, ISOLATED",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9620,
+    "accession_version": "VCV000009620.4",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-02-13",
+    "n_submissions": 4,
+    "dbsnp": [
+     "199476130"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2023-02-13",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915440"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "14518831",
+     "title": "Genotype-phenotype correlation in the 5703G>A mutation in the tRNA(ASN) gene of mitochondrial DNA.",
+     "first_author": "Vives-Bauza C",
+     "year": "2003"
+    },
+    {
+     "pmid": "9372914",
+     "title": "A disease-associated G5703A mutation in human mitochondrial DNA causes a conformational change and a marked decrease in steady-state levels of mitochondrial tRNA(Asn).",
+     "first_author": "Hao H",
+     "year": "1997"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:5728:T>C",
+   "gene": "MT-TN",
+   "genes_in_clinvar_record": [
+    "MT-TN"
+   ],
+   "hgvs_m": "m.5728T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 5728,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:5727:T:C",
+   "disease": "Mitochondrial complex I deficiency, mitochondrial type 2 (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MITOCHONDRIAL COMPLEX I DEFICIENCY, MITOCHONDRIAL TYPE 2",
+    "primary mitochondrial disorders",
+    "not provided"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9622,
+    "accession_version": "VCV000009622.5",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-02-13",
+    "n_submissions": 7,
+    "dbsnp": [
+     "199476132"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-02-13",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915439"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "31026515",
+     "title": "Myasthenia graves-like symptoms associated with rare mitochondrial mutation (m.5728T>C).",
+     "first_author": "Tarnopolsky M",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:7445:A>G",
+   "gene": "MT-TS1",
+   "genes_in_clinvar_record": [
+    "MT-CO1",
+    "MT-TS1"
+   ],
+   "hgvs_m": "m.7445A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 7445,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:7444:A:G",
+   "disease": "Palmoplantar keratoderma with deafness / maternally inherited sensorineural hearing loss (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "KERATODERMA, PALMOPLANTAR, WITH DEAFNESS"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9563,
+    "accession_version": "VCV000009563.11",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-08-08",
+    "n_submissions": 6,
+    "dbsnp": [
+     "199474818"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-08-08",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915443"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "11175301",
+     "title": "Maternally inherited hearing impairment in a family with the mitochondrial DNA A7445G mutation.",
+     "first_author": "Hutchin TP",
+     "year": "2001"
+    },
+    {
+     "pmid": "11069477",
+     "title": "Inherited palmoplantar keratoderma and sensorineural deafness associated with A7445G point mutation in the mitochondrial genome.",
+     "first_author": "Martin L",
+     "year": "2000"
+    },
+    {
+     "pmid": "9450881",
+     "title": "Mitochondrial A7445G mutation in two pedigrees with palmoplantar keratoderma and deafness.",
+     "first_author": "Sevior KB",
+     "year": "1998"
+    },
+    {
+     "pmid": "9742104",
+     "title": "The deafness-associated mitochondrial DNA mutation at position 7445, which affects tRNASer(UCN) precursor processing, has long-range effects on NADH dehydrogenase subunit ND6 gene expression.",
+     "first_author": "Guan MX",
+     "year": "1998"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:7497:G>A",
+   "gene": "MT-TS1",
+   "genes_in_clinvar_record": [
+    "MT-TS1"
+   ],
+   "hgvs_m": "m.7497G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 7497,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:7496:G:A",
+   "disease": "Exercise intolerance, muscle pain, and lactic acidemia (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "EXERCISE INTOLERANCE, MUSCLE PAIN, AND LACTIC ACIDEMIA",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9569,
+    "accession_version": "VCV000009569.6",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-04-17",
+    "n_submissions": 5,
+    "dbsnp": [
+     "387906419"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-04-17",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV004023279"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "14605505",
+     "title": "Exercise intolerance, muscle pain and lactic acidaemia associated with a 7497G>A mutation in the tRNASer(UCN) gene.",
+     "first_author": "Grafakou O",
+     "year": "2003"
+    },
+    {
+     "pmid": "16199753",
+     "title": "A new mechanism for mtDNA pathogenesis: impairment of post-transcriptional maturation leads to severe depletion of mitochondrial tRNASer(UCN) caused by T7512C and G7497A point mutations.",
+     "first_author": "Möllers M",
+     "year": "2005"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:7511:T>C",
+   "gene": "MT-TS1",
+   "genes_in_clinvar_record": [
+    "MT-TS1"
+   ],
+   "hgvs_m": "m.7511T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 7511,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:7510:T:C",
+   "disease": "Deafness, nonsyndromic sensorineural, mitochondrial (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "DEAFNESS, NONSYNDROMIC SENSORINEURAL, MITOCHONDRIAL"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9566,
+    "accession_version": "VCV000009566.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-11-30",
+    "n_submissions": 5,
+    "dbsnp": [
+     "199474821"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-11-30",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003842292"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "10371545",
+     "title": "Maternally inherited hearing loss in a large kindred with a novel T7511C mutation in the mitochondrial DNA tRNA(Ser(UCN)) gene.",
+     "first_author": "Sue CM",
+     "year": "1999"
+    },
+    {
+     "pmid": "12461693",
+     "title": "Two large French pedigrees with non syndromic sensorineural deafness and the mitochondrial DNA T7511C mutation: evidence for a modulatory factor.",
+     "first_author": "Chapiro E",
+     "year": "2002"
+    },
+    {
+     "pmid": "14960712",
+     "title": "Biochemical characterization of the mitochondrial tRNASer(UCN) T7511C mutation associated with nonsyndromic deafness.",
+     "first_author": "Li X",
+     "year": "2004"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:7512:T>C",
+   "gene": "MT-TS1",
+   "genes_in_clinvar_record": [
+    "MT-TS1"
+   ],
+   "hgvs_m": "m.7512T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 7512,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:7511:T:C",
+   "disease": "MERRF/MELAS overlap syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MERRF/MELAS OVERLAP SYNDROME"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9562,
+    "accession_version": "VCV000009562.7",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2024-07-08",
+    "n_submissions": 8,
+    "dbsnp": [
+     "199474817"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2024-07-08",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV006079587"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "17894844",
+     "title": "MELAS syndrome in a patient with a point mutation in MTTS1.",
+     "first_author": "Lindberg C",
+     "year": "2008"
+    },
+    {
+     "pmid": "31965079",
+     "title": "Interpretation of mitochondrial tRNA variants.",
+     "first_author": "Wong LC",
+     "year": "2020"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:8344:A>G",
+   "gene": "MT-TK",
+   "genes_in_clinvar_record": [
+    "MT-TK"
+   ],
+   "hgvs_m": "m.8344A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 8344,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:8343:A:G",
+   "disease": "MERRF syndrome (myoclonic epilepsy with ragged-red fibers)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "MT-TK Related Disorder",
+    "MERRF SYNDROME",
+    "MT-TK-related mitochondrial disorder",
+    "Not Provided",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9579,
+    "accession_version": "VCV000009579.41",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-11-03",
+    "n_submissions": 23,
+    "dbsnp": [
+     "118192098"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2021-11-03",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002037594"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "16551460",
+     "title": "Bilateral putaminal necrosis associated with the mitochondrial DNA A8344G myoclonus epilepsy with ragged red fibers (MERRF) mutation: an infantile case.",
+     "first_author": "Orcesi S",
+     "year": "2006"
+    },
+    {
+     "pmid": "12784281",
+     "title": "Spasmodic dysphonia in a patient with the A to G transition at nucleotide 8344 in mitochondrial DNA.",
+     "first_author": "Peng Y",
+     "year": "2003"
+    },
+    {
+     "pmid": "18657354",
+     "title": "Unusual presentations of patients with the mitochondrial MERRF mutation A8344G.",
+     "first_author": "Wiedemann FR",
+     "year": "2008"
+    },
+    {
+     "pmid": "1678125",
+     "title": "Clinical spectrum of mitochondrial DNA mutation at base pair 8344.",
+     "first_author": "Berkovic SF",
+     "year": "1991"
+    },
+    {
+     "pmid": "32906214",
+     "title": "Specifications of the ACMG/AMP standards and guidelines for mitochondrial DNA variant interpretation.",
+     "first_author": "McCormick EM",
+     "year": "2020"
+    },
+    {
+     "pmid": "33718511",
+     "title": "Leigh Syndrome as a Phenotype of Near-Homoplasmic m.8344 A>G Variant in Children.",
+     "first_author": "Russo SN",
+     "year": "2021"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   },
+   "case_level_observation": {
+    "quote": "familial targeted testing revealed m.8344A>G mutation at 97% heteroplasmy in her blood",
+    "source": "Russo SN et al., Child Neurol Open 2021, PMID 33718511 (PMC7930645); a single pediatric case with Leigh syndrome, not a threshold"
+   }
+  },
+  {
+   "id": "chrM:8356:T>C",
+   "gene": "MT-TK",
+   "genes_in_clinvar_record": [
+    "MT-TK"
+   ],
+   "hgvs_m": "m.8356T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 8356,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:8355:T:C",
+   "disease": "MERRF syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MERRF SYNDROME"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9580,
+    "accession_version": "VCV000009580.10",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-03-13",
+    "n_submissions": 6,
+    "dbsnp": [
+     "118192099"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-03-13",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915448"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "1361099",
+     "title": "A new mtDNA mutation in the tRNA(Lys) gene associated with myoclonic epilepsy and ragged-red fibers (MERRF).",
+     "first_author": "Silvestri G",
+     "year": "1992"
+    },
+    {
+     "pmid": "20610441",
+     "title": "MERRF/MELAS overlap syndrome: a double pathogenic mutation in mitochondrial tRNA genes.",
+     "first_author": "Nakamura M",
+     "year": "2010"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:8363:G>A",
+   "gene": "MT-TK",
+   "genes_in_clinvar_record": [
+    "MT-TK"
+   ],
+   "hgvs_m": "m.8363G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 8363,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:8362:G:A",
+   "disease": "Cardiomyopathy and deafness (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "CARDIOMYOPATHY AND DEAFNESS",
+    "MT-TK-related disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9581,
+    "accession_version": "VCV000009581.13",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-03-13",
+    "n_submissions": 7,
+    "dbsnp": [
+     "118192100"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-03-13",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915454"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "8651277",
+     "title": "Maternally inherited cardiomyopathy and hearing loss associated with a novel mutation in the mitochondrial tRNA(Lys) gene (G8363A).",
+     "first_author": "Santorelli FM",
+     "year": "1996"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:8528:T>C",
+   "gene": "MT-ATP8",
+   "genes_in_clinvar_record": [
+    "MT-ATP6",
+    "MT-ATP8"
+   ],
+   "hgvs_m": "m.8528T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 8528,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:8527:T:C",
+   "disease": "Cardiomyopathy, infantile hypertrophic (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "CARDIOMYOPATHY, INFANTILE HYPERTROPHIC",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9640,
+    "accession_version": "VCV000009640.4",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 4,
+    "dbsnp": [
+     "387906422"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540738"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "19188198",
+     "title": "Infantile cardiomyopathy caused by a mutation in the overlapping region of mitochondrial ATPase 6 and 8 genes.",
+     "first_author": "Ware SM",
+     "year": "2009"
+    },
+    {
+     "pmid": "26803244",
+     "title": "Rapidly progressive infantile cardiomyopathy with mitochondrial respiratory chain complex V deficiency due to loss of ATPase 6 and 8 protein.",
+     "first_author": "Imai A",
+     "year": "2016"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:8993:T>C",
+   "gene": "MT-ATP6",
+   "genes_in_clinvar_record": [
+    "MT-ATP6"
+   ],
+   "hgvs_m": "m.8993T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 8993,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:8992:T:C",
+   "disease": "MT-ATP6-related disease (ClinVar: mitochondrial complex V deficiency type 1)",
+   "clinvar_conditions_as_submitted": [
+    "MT-ATP6-related disorder",
+    "MT-ATP6-associated disorder",
+    "MITOCHONDRIAL COMPLEX V (ATP SYNTHASE) DEFICIENCY, MITOCHONDRIAL TYPE 1",
+    "not provided"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": {
+    "text": "typically disease only above 90% in blood",
+    "quote": "the MT-ATP6 m.8993T>C pathogenic variant which typically only causes disease manifestations in individuals with variant heteroplasmy levels in blood that exceed 90%",
+    "source": "McCormick EM et al., Hum Mutat 2020;41:2028-2057, PMID 32906214 (PMC7717623, read in full via NCBI PMC efetch XML 2026-11-07)"
+   },
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9642,
+    "accession_version": "VCV000009642.45",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-02-17",
+    "n_submissions": 14,
+    "dbsnp": [
+     "199476133"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2021-02-17",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV001736752"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "11916326",
+     "title": "Clinical and molecular findings in four new patients harbouring the mtDNA 8993T>C mutation.",
+     "first_author": "Vilarinho L",
+     "year": "2001"
+    },
+    {
+     "pmid": "16049925",
+     "title": "Adult-onset ataxia and polyneuropathy caused by mitochondrial 8993T-->C mutation.",
+     "first_author": "Rantamäki MT",
+     "year": "2005"
+    },
+    {
+     "pmid": "16532470",
+     "title": "Clinical and biochemical characteristics in patients with a high mutant load of the mitochondrial T8993G/C mutations.",
+     "first_author": "Morava E",
+     "year": "2006"
+    },
+    {
+     "pmid": "19046652",
+     "title": "Unusual findings in Leigh syndrome caused by T8993C mutation.",
+     "first_author": "Yiş U",
+     "year": "2009"
+    },
+    {
+     "pmid": "32906214",
+     "title": "Specifications of the ACMG/AMP standards and guidelines for mitochondrial DNA variant interpretation.",
+     "first_author": "McCormick EM",
+     "year": "2020"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID"
+  },
+  {
+   "id": "chrM:8993:T>G",
+   "gene": "MT-ATP6",
+   "genes_in_clinvar_record": [
+    "MT-ATP6",
+    "MT-ATP8",
+    "MT-CO1",
+    "MT-CO2",
+    "MT-CO3",
+    "MT-ND1",
+    "MT-ND2",
+    "MT-ND3",
+    "MT-ND4",
+    "MT-ND4L",
+    "MT-ND5",
+    "MT-TA",
+    "MT-TC",
+    "MT-TD",
+    "MT-TG",
+    "MT-TH",
+    "MT-TI",
+    "MT-TK",
+    "MT-TM",
+    "MT-TN",
+    "MT-TQ",
+    "MT-TR",
+    "MT-TS1",
+    "MT-TS2",
+    "MT-TW",
+    "MT-TY"
+   ],
+   "hgvs_m": "m.8993T>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 8993,
+   "ref": "T",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:8992:T:G",
+   "disease": "Leigh syndrome / NARP-MILS spectrum (ClinVar: Leigh syndrome; Licchetta 2021 title: MT-ATP6-related MILS/NARP)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "Leigh syndrome",
+    "primary mitochondrial disorders",
+    "MT-ATP6-related disorder",
+    "MITOCHONDRIAL COMPLEX V (ATP SYNTHASE) DEFICIENCY, MITOCHONDRIAL TYPE 1",
+    "Not Provided",
+    "not specified"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9641,
+    "accession_version": "VCV000009641.36",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-03-22",
+    "n_submissions": 27,
+    "dbsnp": [
+     "199476133"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2021-03-22",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV001736753"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10208283",
+     "title": "Adult Leigh syndrome with mitochondrial DNA mutation at 8993.",
+     "first_author": "Nagashima T",
+     "year": "1999"
+    },
+    {
+     "pmid": "10590437",
+     "title": "Two cases of prenatal analysis for the pathogenic T to G substitution at nucleotide 8993 in mitochondrial DNA.",
+     "first_author": "White SL",
+     "year": "1999"
+    },
+    {
+     "pmid": "10660580",
+     "title": "Catalytic activities of mitochondrial ATP synthase in patients with mitochondrial DNA T8993G mutation in the ATPase 6 gene encoding subunit a.",
+     "first_author": "Baracca A",
+     "year": "2000"
+    },
+    {
+     "pmid": "10889120",
+     "title": "Ocular histopathologic study of a patient with the T 8993-G point mutation in Leigh's syndrome.",
+     "first_author": "Hayashi N",
+     "year": "2000"
+    },
+    {
+     "pmid": "33476484",
+     "title": "Epilepsy in MT-ATP6 - related mils/NARP: correlation of elettroclinical features with heteroplasmy.",
+     "first_author": "Licchetta L",
+     "year": "2021"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "At about 70-90% of mtDNA the usual picture is NARP, above about 90% Leigh syndrome; carriers below about 60% usually have no symptoms or mild ones.",
+    "source": "GeneReviews, Mitochondrial DNA-Associated Leigh Syndrome Spectrum (updated 2024-05-09)",
+    "kind": "specific",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:9176:T>C",
+   "gene": "MT-ATP6",
+   "genes_in_clinvar_record": [
+    "MT-ATP6"
+   ],
+   "hgvs_m": "m.9176T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 9176,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:9175:T:C",
+   "disease": "Bilateral striatal necrosis, infantile, mitochondrial (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "Primary mitochondrial disorders",
+    "MT-ATP6-related disorder",
+    "BILATERAL STRIATAL NECROSIS, INFANTILE, MITOCHONDRIAL",
+    "Mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9644,
+    "accession_version": "VCV000009644.53",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 20,
+    "dbsnp": [
+     "199476135"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540733"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "11198506",
+     "title": "Mitochondrial DNA point mutation T9176C in Leigh syndrome.",
+     "first_author": "Wilson CJ",
+     "year": "2000"
+    },
+    {
+     "pmid": "15709156",
+     "title": "Transmission and prenatal diagnosis of the T9176C mitochondrial DNA mutation.",
+     "first_author": "Jacobs LJ",
+     "year": "2005"
+    },
+    {
+     "pmid": "17209980",
+     "title": "A previously undescribed leukodystrophy in Leigh syndrome associated with T9176C mutation of the mitochondrial ATPase 6 gene.",
+     "first_author": "Hung PC",
+     "year": "2007"
+    },
+    {
+     "pmid": "20056103",
+     "title": "Consequences of the pathogenic T9176C mutation of human mitochondrial DNA on yeast mitochondrial ATP synthase.",
+     "first_author": "Kucharczyk R",
+     "year": "2010"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:9176:T>G",
+   "gene": "MT-ATP6",
+   "genes_in_clinvar_record": [
+    "MT-ATP6"
+   ],
+   "hgvs_m": "m.9176T>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 9176,
+   "ref": "T",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:9175:T:G",
+   "disease": "Mitochondrial complex V (ATP synthase) deficiency, mitochondrial type 1 (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MITOCHONDRIAL COMPLEX V (ATP SYNTHASE) DEFICIENCY, MITOCHONDRIAL TYPE 1",
+    "not provided"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9650,
+    "accession_version": "VCV000009650.13",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-03-24",
+    "n_submissions": 6,
+    "dbsnp": [
+     "199476135"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-03-24",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002498783"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "11119722",
+     "title": "The T9176G mutation of human mtDNA gives a fully assembled but inactive ATP synthase when modeled in Escherichia coli.",
+     "first_author": "Carrozzo R",
+     "year": "2000"
+    },
+    {
+     "pmid": "11245730",
+     "title": "The T9176G mtDNA mutation severely affects ATP production and results in Leigh syndrome.",
+     "first_author": "Carrozzo R",
+     "year": "2001"
+    },
+    {
+     "pmid": "19454486",
+     "title": "Introducing the human Leigh syndrome mutation T9176G into Saccharomyces cerevisiae mitochondrial DNA leads to severe defects in the incorporation of Atp6p into the ATP synthase and in the mitochondrial morphology.",
+     "first_author": "Kucharczyk R",
+     "year": "2009"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:9185:T>C",
+   "gene": "MT-ATP6",
+   "genes_in_clinvar_record": [
+    "MT-ATP6"
+   ],
+   "hgvs_m": "m.9185T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 9185,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:9184:T:C",
+   "disease": "Mitochondrial complex V (ATP synthase) deficiency, mitochondrial type 1 (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "Primary mitochondrial disorders",
+    "MT-ATP6-related disorder",
+    "MITOCHONDRIAL COMPLEX V (ATP SYNTHASE) DEFICIENCY, MITOCHONDRIAL TYPE 1",
+    "MT-ATP6-related mitochondrial disease"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9647,
+    "accession_version": "VCV000009647.30",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 21,
+    "dbsnp": [
+     "199476138"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540722"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "18461509",
+     "title": "Variable phenotype including Leigh syndrome with a 9185T>C mutation in the MTATP6 gene.",
+     "first_author": "Childs AM",
+     "year": "2007"
+    },
+    {
+     "pmid": "20546952",
+     "title": "Illness-induced exacerbation of Leigh syndrome in a patient with the MTATP6 mutation, m. 9185 T>C.",
+     "first_author": "Saneto RP",
+     "year": "2010"
+    },
+    {
+     "pmid": "25548692",
+     "title": "Motor Neuron Syndrome as a New Phenotypic Manifestation of Mutation 9185T>C in Gene MTATP6.",
+     "first_author": "Brum M",
+     "year": "2014"
+    },
+    {
+     "pmid": "29116603",
+     "title": "Leigh syndrome in individuals bearing m.9185T>C MTATP6 variant. Is hyperventilation a factor which starts its development?",
+     "first_author": "Piekutowska-Abramczuk D",
+     "year": "2018"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:10158:T>C",
+   "gene": "MT-ND3",
+   "genes_in_clinvar_record": [
+    "MT-ND3"
+   ],
+   "hgvs_m": "m.10158T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 10158,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:10157:T:C",
+   "disease": "Mitochondrial complex I deficiency, mitochondrial type 1 (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "primary mitochondrial disorders",
+    "not provided",
+    "Not Provided",
+    "MITOCHONDRIAL COMPLEX I DEFICIENCY, MITOCHONDRIAL TYPE 1"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9714,
+    "accession_version": "VCV000009714.17",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-10-26",
+    "n_submissions": 8,
+    "dbsnp": [
+     "199476117"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2021-10-26",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002037589"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "27348141",
+     "title": "Mitochondrial Encephalopathy and Optic Neuropathy Due to m.10158 MT-ND3 Complex I Mutation Presenting in an Adult Patient: Case Report and Review of the Literature.",
+     "first_author": "Vodopivec I",
+     "year": "2016"
+    },
+    {
+     "pmid": "27742419",
+     "title": "Complex I deficiency related to T10158C mutation ND3 gene: A further definition of the clinical spectrum.",
+     "first_author": "Grosso S",
+     "year": "2017"
+    },
+    {
+     "pmid": "29237403",
+     "title": "Isolated and repeated stroke-like episodes in a middle-aged man with a mitochondrial ND3 T10158C mutation: a case report.",
+     "first_author": "Mezuki S",
+     "year": "2017"
+    },
+    {
+     "pmid": "31178082",
+     "title": "Transition from Leigh syndrome to MELAS syndrome in a patient with heteroplasmic MT-ND3 m.10158T>C.",
+     "first_author": "Kori A",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:10191:T>C",
+   "gene": "MT-ND3",
+   "genes_in_clinvar_record": [
+    "MT-ND3"
+   ],
+   "hgvs_m": "m.10191T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 10191,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:10190:T:C",
+   "disease": "Mitochondrial complex I deficiency, mitochondrial type 1 (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MITOCHONDRIAL COMPLEX I DEFICIENCY, MITOCHONDRIAL TYPE 1",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9712,
+    "accession_version": "VCV000009712.9",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-08-23",
+    "n_submissions": 6,
+    "dbsnp": [
+     "267606890"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-08-23",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002583521"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11456298",
+     "title": "Progressive mitochondrial disease resulting from a novel missense mutation in the mitochondrial DNA ND3 gene.",
+     "first_author": "Taylor RW",
+     "year": "2001"
+    },
+    {
+     "pmid": "14705112",
+     "title": "De novo mutations in the mitochondrial ND3 gene as a cause of infantile mitochondrial encephalopathy and complex I deficiency.",
+     "first_author": "McFarland R",
+     "year": "2004"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:10197:G>A",
+   "gene": "MT-ND3",
+   "genes_in_clinvar_record": [
+    "MT-ND3"
+   ],
+   "hgvs_m": "m.10197G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 10197,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:10196:G:A",
+   "disease": "Mitochondrial complex I deficiency, mitochondrial type 1 (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "Primary mitochondrial disorders",
+    "MITOCHONDRIAL COMPLEX I DEFICIENCY, MITOCHONDRIAL TYPE 1",
+    "Not Provided",
+    "not specified"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9715,
+    "accession_version": "VCV000009715.45",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-07-25",
+    "n_submissions": 13,
+    "dbsnp": [
+     "267606891"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-07-25",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002583527"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "24708134",
+     "title": "The mitochondrial DNA 10197 G > A mutation causes MELAS/Leigh overlap syndrome presenting with acute auditory agnosia.",
+     "first_author": "Leng Y",
+     "year": "2015"
+    },
+    {
+     "pmid": "30199507",
+     "title": "Leber Hereditary Optic Neuropathy in a Mother and Daughter Associated With m.10197G>A Mutation.",
+     "first_author": "Solyman O",
+     "year": "2019"
+    },
+    {
+     "pmid": "30776730",
+     "title": "Clinical and neuroimaging features of the m.10197G>A mtDNA mutation: New case reports and expansion of the phenotype variability.",
+     "first_author": "Tolomeo D",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:10663:T>C",
+   "gene": "MT-ND4L",
+   "genes_in_clinvar_record": [
+    "MT-ND4L"
+   ],
+   "hgvs_m": "m.10663T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 10663,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:10662:T:C",
+   "disease": "Leber optic atrophy (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "LEBER OPTIC ATROPHY"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9707,
+    "accession_version": "VCV000009707.6",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-13",
+    "n_submissions": 5,
+    "dbsnp": [
+     "1556423844"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-13",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003842283"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11935318",
+     "title": "The role of mtDNA background in disease expression: a new primary LHON mutation associated with Western Eurasian haplogroup J.",
+     "first_author": "Brown MD",
+     "year": "2002"
+    },
+    {
+     "pmid": "30143805",
+     "title": "Clinical utility gene card for: inherited optic neuropathies including next-generation sequencing-based approaches.",
+     "first_author": "Jurkute N",
+     "year": "2019"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:11777:C>A",
+   "gene": "MT-ND4",
+   "genes_in_clinvar_record": [
+    "MT-ND4"
+   ],
+   "hgvs_m": "m.11777C>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 11777,
+   "ref": "C",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:11776:C:A",
+   "disease": "Mitochondrial complex I deficiency (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MITOCHONDRIAL COMPLEX I DEFICIENCY"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9711,
+    "accession_version": "VCV000009711.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 5,
+    "dbsnp": [
+     "28384199"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540728"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "12707444",
+     "title": "Late-onset encephalopathy associated with a C11777A mutation of mitochondrial DNA.",
+     "first_author": "Deschauer M",
+     "year": "2003"
+    },
+    {
+     "pmid": "16120329",
+     "title": "A novel mtDNA C11777A mutation in Leigh syndrome.",
+     "first_author": "Komaki H",
+     "year": "2003"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:11778:G>A",
+   "gene": "MT-ND4",
+   "genes_in_clinvar_record": [
+    "MT-ND4"
+   ],
+   "hgvs_m": "m.11778G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 11778,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:11777:G:A",
+   "disease": "Leber hereditary optic neuropathy (ClinVar: Leber optic atrophy)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "Primary mitochondrial disorders",
+    "MT-ND4-related disorders",
+    "Not Provided",
+    "LEBER OPTIC ATROPHY",
+    "not specified",
+    "Retinal dystrophy",
+    "Optic atrophy"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": {
+    "quote": "LHON shows marked incomplete penetrance with only ∼50% of male and ∼10% of female carriers developing the optic neuropathy in their lifetime",
+    "source": "Kirkman MA et al., Brain 2009, PMID 19525327 (PMC2732267)",
+    "scope": "LHON carriers in general (pooled primary mutations); not specific to one variant; Meyerson 2015 gives the same 50% / 10% figures",
+    "text": "Penetrance is incomplete: about half of male and one in ten female carriers lose vision over a lifetime."
+   },
+   "clinvar": {
+    "variation_id": 9708,
+    "accession_version": "VCV000009708.66",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 26,
+    "dbsnp": [
+     "199476112"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540737"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10976107",
+     "title": "Functional analysis of lymphoblast and cybrid mitochondria containing the 3460, 11778, or 14484 Leber's hereditary optic neuropathy mitochondrial DNA mutation.",
+     "first_author": "Brown MD",
+     "year": "2000"
+    },
+    {
+     "pmid": "11169561",
+     "title": "Leber hereditary optic neuropathy: Does heteroplasmy influence the inheritance and expression of the G11778A mitochondrial DNA mutation?",
+     "first_author": "Chinnery PF",
+     "year": "2001"
+    },
+    {
+     "pmid": "12560876",
+     "title": "A double mutation (G11778A and G12192A) in mitochondrial DNA associated with Leber's hereditary optic neuropathy and cardiomyopathy.",
+     "first_author": "Mimaki M",
+     "year": "2003"
+    },
+    {
+     "pmid": "16431939",
+     "title": "The novel A4435G mutation in the mitochondrial tRNAMet may modulate the phenotypic expression of the LHON-associated ND4 G11778A mutation.",
+     "first_author": "Qu J",
+     "year": "2006"
+    },
+    {
+     "pmid": "26170609",
+     "title": "Leber hereditary optic neuropathy: current perspectives.",
+     "first_author": "Meyerson C",
+     "year": "2015"
+    },
+    {
+     "pmid": "19525327",
+     "title": "Gene-environment interactions in Leber hereditary optic neuropathy.",
+     "first_author": "Kirkman MA",
+     "year": "2009"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "Affected people generally carry more than 70% in blood cells; about 10-15% of carriers are heteroplasmic (carry a mix).",
+    "source": "GeneReviews, Leber Hereditary Optic Neuropathy (updated 2021-03-11)",
+    "kind": "specific",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:12315:G>A",
+   "gene": "MT-TL2",
+   "genes_in_clinvar_record": [
+    "MT-TL2"
+   ],
+   "hgvs_m": "m.12315G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 12315,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:12314:G:A",
+   "disease": "Encephalomyopathy, mitochondrial (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "ENCEPHALOMYOPATHY, MITOCHONDRIAL",
+    "primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9586,
+    "accession_version": "VCV000009586.3",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-11-30",
+    "n_submissions": 4,
+    "dbsnp": [
+     "121434462"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-11-30",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003842285"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "12398839",
+     "title": "Mitochondrial myopathy and ophthalmoplegia in a sporadic patient with the G12315A mutation in mitochondrial DNA.",
+     "first_author": "Karadimas CL",
+     "year": "2002"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:12706:T>C",
+   "gene": "MT-ND5",
+   "genes_in_clinvar_record": [
+    "MT-ND5"
+   ],
+   "hgvs_m": "m.12706T>C (p.Phe124Leu)",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 12706,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:12705:T:C",
+   "disease": "Leigh syndrome due to mitochondrial complex I deficiency (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "LEIGH SYNDROME DUE TO MITOCHONDRIAL COMPLEX I DEFICIENCY"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9698,
+    "accession_version": "VCV000009698.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 5,
+    "dbsnp": [
+     "267606893"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540745"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11938446",
+     "title": "Leigh disease associated with a novel mitochondrial DNA ND5 mutation.",
+     "first_author": "Taylor RW",
+     "year": "2002"
+    },
+    {
+     "pmid": "17317336",
+     "title": "Fatal manifestation of a de novo ND5 mutation: Insights into the pathogenetic mechanisms of mtDNA ND5 gene defects.",
+     "first_author": "Zhadanov SI",
+     "year": "2007"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "Outside levels near 0% or near 100%, the level does not predict whether or how this variant causes disease.",
+    "source": "GeneReviews, Mitochondrial DNA-Associated Leigh Syndrome Spectrum (updated 2024-05-09)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:13042:G>A",
+   "gene": "MT-ND5",
+   "genes_in_clinvar_record": [
+    "MT-ND5"
+   ],
+   "hgvs_m": "m.13042G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 13042,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:13041:G:A",
+   "disease": "MELAS syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "Primary mitochondrial disorders",
+    "MELAS SYNDROME"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9703,
+    "accession_version": "VCV000009703.7",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 8,
+    "dbsnp": [
+     "267606898"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540735"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "16816025",
+     "title": "The 13042G --> A/ND5 mutation in mtDNA is pathogenic and can be associated also with a prevalent ocular phenotype.",
+     "first_author": "Valentino ML",
+     "year": "2006"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:13094:T>C",
+   "gene": "MT-ND5",
+   "genes_in_clinvar_record": [
+    "MT-ND5"
+   ],
+   "hgvs_m": "m.13094T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 13094,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:13093:T:C",
+   "disease": "Mitochondrial disease (ClinVar conditions are generic only)",
+   "clinvar_conditions_as_submitted": [
+    "Primary mitochondrial disorders",
+    "MT-ND5-related disorders",
+    "MT-ND5-related disorder"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 693516,
+    "accession_version": "VCV000693516.7",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-07-25",
+    "n_submissions": 8,
+    "dbsnp": [
+     "1603224029"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-07-25",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002583526"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "18977334",
+     "title": "Identification of novel mutations in five patients with mitochondrial encephalomyopathy.",
+     "first_author": "Valente L",
+     "year": "2009"
+    },
+    {
+     "pmid": "20818383",
+     "title": "High-throughput, pooled sequencing identifies mutations in NUBPL and FOXRED1 in human complex I deficiency.",
+     "first_author": "Calvo SE",
+     "year": "2010"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:13513:G>A",
+   "gene": "MT-ND5",
+   "genes_in_clinvar_record": [
+    "MT-ND5"
+   ],
+   "hgvs_m": "m.13513G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 13513,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:13512:G:A",
+   "disease": "MELAS syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "Primary mitochondrial disorders",
+    "MELAS SYNDROME"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9702,
+    "accession_version": "VCV000009702.22",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-10-26",
+    "n_submissions": 15,
+    "dbsnp": [
+     "267606897"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2021-10-26",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002037590"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10589546",
+     "title": "The mitochondrial DNA G13513A transition in ND5 is associated with a LHON/MELAS overlap syndrome and may be a frequent cause of MELAS.",
+     "first_author": "Pulkes T",
+     "year": "1999"
+    },
+    {
+     "pmid": "12624137",
+     "title": "The mitochondrial DNA G13513A MELAS mutation in the NADH dehydrogenase 5 gene is a frequent cause of Leigh-like syndrome with isolated complex I deficiency.",
+     "first_author": "Chol M",
+     "year": "2003"
+    },
+    {
+     "pmid": "14520659",
+     "title": "Low mutant load of mitochondrial DNA G13513A mutation can cause Leigh's disease.",
+     "first_author": "Kirby DM",
+     "year": "2003"
+    },
+    {
+     "pmid": "14730434",
+     "title": "Leigh syndrome caused by mitochondrial DNA G13513A mutation: frequency and clinical features in Japan.",
+     "first_author": "Sudo A",
+     "year": "2004"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:13514:A>G",
+   "gene": "MT-ND5",
+   "genes_in_clinvar_record": [
+    "MT-ND5"
+   ],
+   "hgvs_m": "m.13514A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 13514,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:13513:A:G",
+   "disease": "Mitochondrial disease (ClinVar conditions are generic only)",
+   "clinvar_conditions_as_submitted": [],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 155889,
+    "accession_version": "VCV000155889.12",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 4,
+    "dbsnp": [
+     "587776440"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540726"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11198278",
+     "title": "A novel mtDNA mutation in the ND5 subunit of complex I in two MELAS patients.",
+     "first_author": "Corona P",
+     "year": "2001"
+    },
+    {
+     "pmid": "15521990",
+     "title": "Mitochondrial A135149 mutation without MELAS but in association with papillary thyroid carcinoma.",
+     "first_author": "Abu-Amero K",
+     "year": "2004"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:14453:G>A",
+   "gene": "MT-ND6",
+   "genes_in_clinvar_record": [
+    "MT-ND6"
+   ],
+   "hgvs_m": "m.14453G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 14453,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:14452:G:A",
+   "disease": "MELAS syndrome (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "Primary mitochondrial disorders",
+    "MELAS SYNDROME"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9692,
+    "accession_version": "VCV000009692.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-06-30",
+    "n_submissions": 6,
+    "dbsnp": [
+     "199476107"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2022-06-30",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002540730"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11781695",
+     "title": "An mtDNA mutation, 14453G-->A, in the NADH dehydrogenase subunit 6 associated with severe MELAS syndrome.",
+     "first_author": "Ravn K",
+     "year": "2001"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:14459:G>A",
+   "gene": "MT-ND6",
+   "genes_in_clinvar_record": [
+    "MT-ND5",
+    "MT-ND6"
+   ],
+   "hgvs_m": "m.14459G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 14459,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:14458:G:A",
+   "disease": "Leber optic atrophy and dystonia (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "LEBER OPTIC ATROPHY AND DYSTONIA",
+    "Leigh syndrome",
+    "Primary mitochondrial disorders",
+    "MT-ND6-related disorder"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9689,
+    "accession_version": "VCV000009689.20",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2021-11-01",
+    "n_submissions": 15,
+    "dbsnp": [
+     "199476105"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2021-11-01",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV002037593"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "10894222",
+     "title": "Leigh disease caused by the mitochondrial DNA G14459A mutation in unrelated families.",
+     "first_author": "Kirby DM",
+     "year": "2000"
+    },
+    {
+     "pmid": "14735585",
+     "title": "Variable clinical manifestation of homoplasmic G14459A mitochondrial DNA mutation.",
+     "first_author": "Gropman A",
+     "year": "2004"
+    },
+    {
+     "pmid": "21749722",
+     "title": "Clinical and molecular features of an infant patient affected by Leigh Disease associated to m.14459G>A mitochondrial DNA mutation: a case report.",
+     "first_author": "Ronchi D",
+     "year": "2011"
+    },
+    {
+     "pmid": "8016139",
+     "title": "A mitochondrial DNA mutation at nucleotide pair 14459 of the NADH dehydrogenase subunit 6 gene associated with maternally inherited Leber hereditary optic neuropathy and dystonia.",
+     "first_author": "Jun AS",
+     "year": "1994"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:14484:T>C",
+   "gene": "MT-ND6",
+   "genes_in_clinvar_record": [
+    "MT-ND6"
+   ],
+   "hgvs_m": "m.14484T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 14484,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:14483:T:C",
+   "disease": "Leber hereditary optic neuropathy (ClinVar: Leber optic atrophy)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "LEBER OPTIC ATROPHY",
+    "Retinal dystrophy",
+    "Optic atrophy",
+    "Not Provided",
+    "Leber optic atrophy",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": {
+    "quote": "LHON shows marked incomplete penetrance with only ∼50% of male and ∼10% of female carriers developing the optic neuropathy in their lifetime",
+    "source": "Kirkman MA et al., Brain 2009, PMID 19525327 (PMC2732267)",
+    "scope": "LHON carriers in general (pooled primary mutations); not specific to one variant; Meyerson 2015 gives the same 50% / 10% figures",
+    "text": "Penetrance is incomplete: about half of male and one in ten female carriers lose vision over a lifetime."
+   },
+   "clinvar": {
+    "variation_id": 9688,
+    "accession_version": "VCV000009688.36",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-09-12",
+    "n_submissions": 19,
+    "dbsnp": [
+     "199476104"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-09-12",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915445"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "A",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "12827453",
+     "title": "Leber's hereditary optic neuropathy with 14484 mutation in Central Java, Indonesia.",
+     "first_author": "Nishioka T",
+     "year": "2003"
+    },
+    {
+     "pmid": "8470982",
+     "title": "Leber's hereditary optic neuropathy. Clinical manifestations of the 14484 mutation.",
+     "first_author": "Johns DR",
+     "year": "1993"
+    },
+    {
+     "pmid": "9012411",
+     "title": "Clustering of Caucasian Leber hereditary optic neuropathy patients containing the 11778 or 14484 mutations on an mtDNA lineage.",
+     "first_author": "Brown MD",
+     "year": "1997"
+    },
+    {
+     "pmid": "9484365",
+     "title": "Pedigree analysis of French Canadian families with T14484C Leber's hereditary optic neuropathy.",
+     "first_author": "Macmillan C",
+     "year": "1998"
+    },
+    {
+     "pmid": "26170609",
+     "title": "Leber hereditary optic neuropathy: current perspectives.",
+     "first_author": "Meyerson C",
+     "year": "2015"
+    },
+    {
+     "pmid": "19525327",
+     "title": "Gene-environment interactions in Leber hereditary optic neuropathy.",
+     "first_author": "Kirkman MA",
+     "year": "2009"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "Affected people generally carry more than 70% in blood cells; about 10-15% of carriers are heteroplasmic (carry a mix).",
+    "source": "GeneReviews, Leber Hereditary Optic Neuropathy (updated 2021-03-11)",
+    "kind": "specific",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:14487:T>C",
+   "gene": "MT-ND6",
+   "genes_in_clinvar_record": [
+    "MT-ND6"
+   ],
+   "hgvs_m": "m.14487T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 14487,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:14486:T:C",
+   "disease": "Leigh syndrome due to mitochondrial complex I deficiency (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "MT-ND6-related disorder",
+    "LEIGH SYNDROME DUE TO MITOCHONDRIAL COMPLEX I DEFICIENCY"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9694,
+    "accession_version": "VCV000009694.10",
+    "germline_classification_as_read": "Pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2022-08-08",
+    "n_submissions": 7,
+    "dbsnp": [
+     "199476109"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Pathogenic",
+     "date": "2022-08-08",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915437"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "B",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "16337195",
+     "title": "Free radicals-mediated damage in transmitochondrial cells harboring the T14487C mutation in the ND6 gene of mtDNA.",
+     "first_author": "Gonzalo R",
+     "year": "2005"
+    },
+    {
+     "pmid": "20019223",
+     "title": "Progressive myoclonic epilepsy as an adult-onset manifestation of Leigh syndrome due to m.14487T>C.",
+     "first_author": "Dermaut B",
+     "year": "2010"
+    },
+    {
+     "pmid": "26530508",
+     "title": "Mitochondrial DNA mutation 14487T>C manifesting as Leber's hereditary optic neuropathy.",
+     "first_author": "Eckenweiler M",
+     "year": "2015"
+    },
+    {
+     "pmid": "28122886",
+     "title": "PGD for the m.14487 T>C mitochondrial DNA mutation resulted in the birth of a healthy boy.",
+     "first_author": "Sallevelt SC",
+     "year": "2017"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "Outside levels near 0% or near 100%, the level does not predict whether or how this variant causes disease.",
+    "source": "GeneReviews, Mitochondrial DNA-Associated Leigh Syndrome Spectrum (updated 2024-05-09)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:14674:T>C",
+   "gene": "MT-TE",
+   "genes_in_clinvar_record": [
+    "MT-TE"
+   ],
+   "hgvs_m": "m.14674T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 14674,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:14673:T:C",
+   "disease": "Mitochondrial myopathy, infantile, transient (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "not provided",
+    "primary mitochondrial disorders",
+    "MITOCHONDRIAL MYOPATHY, INFANTILE, TRANSIENT"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9618,
+    "accession_version": "VCV000009618.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-01-23",
+    "n_submissions": 9,
+    "dbsnp": [
+     "387906421"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-01-23",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915433"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "34806237",
+     "title": "Expression pattern of mitochondrial respiratory chain enzymes in skeletal muscle of patients with mitochondrial myopathy associated with the homoplasmic m.14674T>C variant.",
+     "first_author": "Roos S",
+     "year": "2022"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:14709:T>C",
+   "gene": "MT-TE",
+   "genes_in_clinvar_record": [
+    "MT-TE"
+   ],
+   "hgvs_m": "m.14709T>C",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 14709,
+   "ref": "T",
+   "alt": "C",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:14708:T:C",
+   "disease": "Myopathy, mitochondrial, with diabetes mellitus (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "Primary mitochondrial disorders",
+    "MT-TE-associated disorder",
+    "MYOPATHY, MITOCHONDRIAL, WITH DIABETES MELLITUS",
+    "MT-TE-related disorder"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9617,
+    "accession_version": "VCV000009617.8",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-01-23",
+    "n_submissions": 9,
+    "dbsnp": [
+     "121434453"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely pathogenic",
+     "date": "2023-01-23",
+     "method": [
+      "McCormick et al. (Hum Mutat. 2020)"
+     ],
+     "scv": "SCV003915451"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": true
+   },
+   "pmids": [
+    {
+     "pmid": "10392369",
+     "title": "Early onset of diabetes mellitus associated with the mitochondrial DNA T14709C point mutation: patient report and literature review.",
+     "first_author": "Damore ME",
+     "year": "1999"
+    },
+    {
+     "pmid": "12393175",
+     "title": "Molecular and functional effects of the T14709C point mutation in the mitochondrial DNA of a patient with maternally inherited diabetes and deafness.",
+     "first_author": "Perucca-Lostanlen D",
+     "year": "2002"
+    },
+    {
+     "pmid": "9353617",
+     "title": "Phenotypic expression of diabetes secondary to a T14709C mutation of mitochondrial DNA. Comparison with MIDD syndrome (A3243G mutation): a case report.",
+     "first_author": "Vialettes BH",
+     "year": "1997"
+    },
+    {
+     "pmid": "11437868",
+     "title": "Association of the T14709C mutation of mitochondrial DNA with maternally inherited diabetes mellitus and/or deafness in an Italian family.",
+     "first_author": "Rigoli L",
+     "year": "2001"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:15150:G>A",
+   "gene": "MT-CYB",
+   "genes_in_clinvar_record": [
+    "MT-CYB"
+   ],
+   "hgvs_m": "m.15150G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 15150,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:15149:G:A",
+   "disease": "Exercise intolerance (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "EXERCISE INTOLERANCE"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9681,
+    "accession_version": "VCV000009681.5",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2024-01-08",
+    "n_submissions": 4,
+    "dbsnp": [
+     "207460000"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2024-01-08",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV005407800"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11464242",
+     "title": "Functional characterization of novel mutations in the human cytochrome b gene.",
+     "first_author": "Legros F",
+     "year": "2001"
+    },
+    {
+     "pmid": "20301403",
+     "title": "Primary Mitochondrial Disorders Overview.",
+     "first_author": "Adam MP",
+     "year": "1993"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:15242:G>A",
+   "gene": "MT-CYB",
+   "genes_in_clinvar_record": [
+    "MT-CYB"
+   ],
+   "hgvs_m": "m.15242G>A",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 15242,
+   "ref": "G",
+   "alt": "A",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:15241:G:A",
+   "disease": "Encephalomyopathy, mitochondrial (ClinVar condition name)",
+   "clinvar_conditions_as_submitted": [
+    "ENCEPHALOMYOPATHY, MITOCHONDRIAL",
+    "Primary mitochondrial disorders"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 9680,
+    "accession_version": "VCV000009680.5",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2024-01-08",
+    "n_submissions": 4,
+    "dbsnp": [
+     "207459999"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2024-01-08",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV005187327"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "11047755",
+     "title": "Mitochondrial encephalomyopathy and complex III deficiency associated with a stop-codon mutation in the cytochrome b gene.",
+     "first_author": "Keightley JA",
+     "year": "2000"
+    },
+    {
+     "pmid": "20301403",
+     "title": "Primary Mitochondrial Disorders Overview.",
+     "first_author": "Adam MP",
+     "year": "1993"
+    }
+   ],
+   "pmid_note": "RELEVANCE UNCONFIRMED: ClinVar-cited PMIDs, but no title names this position; titles stored so the owner can judge",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  },
+  {
+   "id": "chrM:15923:A>G",
+   "gene": "MT-TT",
+   "genes_in_clinvar_record": [
+    "MT-TT"
+   ],
+   "hgvs_m": "m.15923A>G",
+   "hgvs_ref": "NC_012920.1",
+   "pos_rCRS": 15923,
+   "ref": "A",
+   "alt": "G",
+   "variant_type": "SNV",
+   "spdi": "NC_012920.1:15922:A:G",
+   "disease": "Mitochondrial disease (ClinVar conditions are generic only)",
+   "clinvar_conditions_as_submitted": [
+    "VARIANT OF UNKNOWN SIGNIFICANCE",
+    "Primary mitochondrial disorders",
+    "Mitochondrial disease"
+   ],
+   "inheritance": "mitochondrial (maternal)",
+   "inheritance_source": "McCormick 2020 (PMID 32906214): lists \"cytoplasmic maternal inheritance\" as a defining feature of mtDNA variant interpretation",
+   "heteroplasmy_disease_level": null,
+   "penetrance": null,
+   "clinvar": {
+    "variation_id": 39575,
+    "accession_version": "VCV000039575.7",
+    "germline_classification_as_read": "Likely pathogenic",
+    "review_status": "reviewed by expert panel",
+    "date_last_evaluated": "2023-06-26",
+    "n_submissions": 5,
+    "dbsnp": [
+     "1556424691"
+    ],
+    "expert_panel": {
+     "submitter": "ClinGen Mitochondrial Disease Nuclear and Mitochondrial  Variant Curation Expert Panel, ClinGen",
+     "classification": "Likely Pathogenic",
+     "date": "2023-06-26",
+     "method": [
+      "clingen mito disease acmg specifications v1-1"
+     ],
+     "scv": "SCV005187324"
+    },
+    "read_on": "2026-11-07"
+   },
+   "evidence": {
+    "tier": "C",
+    "basis": "ClinVar review status \"reviewed by expert panel\" (ClinGen Mitochondrial Disease Nuclear and Mitochondrial Variant Curation Expert Panel); tier A = Pathogenic with 10+ submissions, B = Pathogenic with fewer or Likely pathogenic with 10+, C = Likely pathogenic with fewer than 10",
+    "required_by_owner_list": false
+   },
+   "pmids": [
+    {
+     "pmid": "30236074",
+     "title": "Mutation m.15923A>G in the MT-TT gene causes mild myopathy - case report of an adult-onset phenotype.",
+     "first_author": "Kärppä M",
+     "year": "2018"
+    }
+   ],
+   "pmid_note": "ClinVar-cited PMIDs whose titles name this position; title stored beside each PMID",
+   "heteroplasmy_note": {
+    "text": "The sources read here give no level for this variant. Disease depends on the share in each tissue and on a threshold effect, and the share differs between tissues and between relatives, so a blood level does not predict symptoms.",
+    "source": "GeneReviews, Primary Mitochondrial Disorders Overview (updated 2021-07-29)",
+    "kind": "general",
+    "added": "2026-11-07; quoted in docs/evidence/mito/GENEREVIEWS-HETEROPLASMY.md"
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "hgvs": "m.4269A>G",
+   "gene": "MT-TI",
+   "clinvar_variation_id": 9602,
+   "accession_version": "VCV000009602.3",
+   "germline_classification_as_read": "Uncertain significance",
+   "review_status": "reviewed by expert panel",
+   "date_last_evaluated": "2025-02-04",
+   "conditions": [
+    "CARDIOMYOPATHY, FATAL"
+   ],
+   "reason": "Owner said include only if ClinVar supports it. ClinVar (expert panel) reads Uncertain significance, so it is NOT included as pathogenic."
+  },
+  {
+   "hgvs": "m.7444G>A",
+   "gene": "MT-CO1",
+   "clinvar_variation_id": 9663,
+   "accession_version": "VCV000009663.13",
+   "germline_classification_as_read": "Likely benign",
+   "review_status": "reviewed by expert panel",
+   "date_last_evaluated": "2023/06/26",
+   "reason": "A frequently listed LHON-secondary position; ClinVar expert panel reads Likely benign. Do not report as pathogenic (read from the esummary on 2026-11-07)."
+  }
+ ],
+ "dropped_low_support": [
+  {
+   "variation_id": 986454,
+   "hgvs": "m.3258T>C",
+   "gene": "MT-TL1",
+   "classification": "Likely pathogenic",
+   "n_submissions": 3,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 9662,
+   "hgvs": "m.7896G>A",
+   "gene": "MT-CO2",
+   "classification": "Pathogenic",
+   "n_submissions": 2,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 9583,
+   "hgvs": "m.8313G>A",
+   "gene": "MT-TK",
+   "classification": "Likely pathogenic",
+   "n_submissions": 3,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 40153,
+   "hgvs": "m.9191T>C",
+   "gene": "MT-ATP6",
+   "classification": "Likely pathogenic",
+   "n_submissions": 2,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 155887,
+   "hgvs": "m.10254G>A",
+   "gene": "MT-ND3",
+   "classification": "Likely pathogenic",
+   "n_submissions": 2,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 9691,
+   "hgvs": "m.14495A>G",
+   "gene": "MT-ND6",
+   "classification": "Likely pathogenic",
+   "n_submissions": 3,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 9693,
+   "hgvs": "m.14482C>A",
+   "gene": "MT-ND6",
+   "classification": "Likely pathogenic",
+   "n_submissions": 3,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 65513,
+   "hgvs": "m.14482C>G",
+   "gene": "MT-ND6",
+   "classification": "Likely pathogenic",
+   "n_submissions": 2,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 9565,
+   "hgvs": "m.7510T>C",
+   "gene": "MT-TS1",
+   "classification": "Likely pathogenic",
+   "n_submissions": 3,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 9560,
+   "hgvs": "m.12258C>A",
+   "gene": "MT-TS2",
+   "classification": "Likely pathogenic",
+   "n_submissions": 3,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  },
+  {
+   "variation_id": 986440,
+   "hgvs": "m.4450G>A",
+   "gene": "MT-TM",
+   "classification": "Likely pathogenic",
+   "n_submissions": 2,
+   "reason": "fewer than 4 ClinVar submissions; kept out to hold the list to the best-established variants"
+  }
+ ]
+}

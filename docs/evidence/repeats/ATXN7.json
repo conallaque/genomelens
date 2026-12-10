@@ -1,0 +1,69 @@
+{
+  "gene": "ATXN7",
+  "disease_names": [
+    "Spinocerebellar ataxia type 7 (SCA7)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(GCA)*(GCC)+",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in ATXN7. ATXN7 lies on the plus strand; in the hg38-forward reference the catalog's first segment GCA is the CAG tract read in a shifted frame, followed by a short GCC (CCG) segment (reference reads GCAx10 then GCCx4 then TCC). Apply the bands ONLY to the catalog's GCA segment (variant id ATXN7); the GCC segment (variant id ATXN7_GCC) is the adjacent CCG repeat and has no threshold. Reference GCA count is 10, consistent with the chapter's normal range.",
+  "bands": [
+    [
+      0,
+      6,
+      "indeterminate"
+    ],
+    [
+      7,
+      27,
+      "normal"
+    ],
+    [
+      28,
+      33,
+      "intermediate"
+    ],
+    [
+      34,
+      36,
+      "reduced_penetrance"
+    ],
+    [
+      37,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 7 (Last Update: July 23, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1256/",
+      "quote": "Normal. 7-27 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 7 (Last Update: July 23, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1256/",
+      "quote": "Mutable normal. 28-33 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: meiotically unstable, not associated with an abnormal phenotype, can expand into the pathogenic range in one generation. A reproductive finding, not personal risk."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 7 (Last Update: July 23, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1256/",
+      "quote": "Pathogenic reduced penetrance. 34-36 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter says manifestations, when they occur, are later and milder, and that the reduced versus full penetrance boundary 'is likely to remain unclear'; all should be considered unstable and pathogenic."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 7 (Last Update: July 23, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1256/",
+      "quote": "Pathogenic full penetrance. 37-460 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. 460 is the largest reported; top band open-ended."
+    }
+  ],
+  "caveats": "SCA7 is described as the most unstable CAG disorder: marked expansion on transmission, especially from affected fathers, with dramatic anticipation (a child may present years before the transmitting parent). Within the classic adult-onset range of 38 to 50 repeats the chapter says repeat size cannot give sufficient predictive value for prognosis. PCR often underestimates very large alleles (a true 200-400 may report under 150).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal and mutable-normal alleles (7-33 = 21-99 bp) fit in a read; alleles from about 50 repeats up exceed 150 bp, and the infantile-onset range (200-400 repeats = 600-1200 bp) is beyond a typical fragment, so only a lower bound is possible there. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Confirm EH reports the GCA segment as the CAG count with no offset from the adjacent CCG segment.",
+    "Open-ended top band."
+  ]
+}

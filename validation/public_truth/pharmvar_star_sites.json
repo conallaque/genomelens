@@ -1,0 +1,2052 @@
+{
+ "engine_sites": {
+  "CYP2C19": {
+   "rs12248560": "T",
+   "rs4244285": "A"
+  },
+  "CYP2C9": {
+   "rs1057910": "C",
+   "rs1799853": "T",
+   "rs28371686": "G"
+  },
+  "CYP2D6": {
+   "rs1065852": "A",
+   "rs1135840": "G",
+   "rs16947": "A",
+   "rs28371725": "T",
+   "rs35742686": "del",
+   "rs3892097": "T",
+   "rs5030655": "del"
+  },
+  "CYP3A5": {
+   "rs776746": "C"
+  },
+  "NUDT15": {
+   "rs116855232": "T"
+  },
+  "SLCO1B1": {
+   "rs2306283": "G",
+   "rs4149056": "C"
+  }
+ },
+ "provenance": {
+  "attribution": "PharmVar, www.pharmvar.org",
+  "builder": "tools/benchmark/public_truth_build.py",
+  "built": "2026-12-04",
+  "files": [
+   {
+    "bytes": 8746446,
+    "file": "pharmvar_CYP2C9.zip",
+    "retrieved": "2026-12-04",
+    "sha256": "fb0c3ba829ac6ade2a4bc35bb33a7b8f7d08c7bb62dc2e28b0e2d1d9be0d0349",
+    "url": "https://www.pharmvar.org/get-download-file?name=CYP2C9&refSeq=ALL&fileType=zip&version=current"
+   },
+   {
+    "bytes": 7788602,
+    "file": "pharmvar_CYP2C19.zip",
+    "retrieved": "2026-12-04",
+    "sha256": "6a908be979dc22fe634a1e836aee2d0b7071ea41cd5e13bb7663362ef6a30e4f",
+    "url": "https://www.pharmvar.org/get-download-file?name=CYP2C19&refSeq=ALL&fileType=zip&version=current"
+   },
+   {
+    "bytes": 13598851,
+    "file": "pharmvar_CYP2D6.zip",
+    "retrieved": "2026-12-04",
+    "sha256": "806d20245ec19a99048ee0023bed90a7521ef5c611f5b404c7fa36284ace0484",
+    "url": "https://www.pharmvar.org/get-download-file?name=CYP2D6&refSeq=ALL&fileType=zip&version=current"
+   },
+   {
+    "bytes": 1582955,
+    "file": "pharmvar_CYP3A5.zip",
+    "retrieved": "2026-12-04",
+    "sha256": "c66f4dab79ca11197e02de395217b3bc3f801abf73ad920029a40baf485b02ba",
+    "url": "https://www.pharmvar.org/get-download-file?name=CYP3A5&refSeq=ALL&fileType=zip&version=current"
+   },
+   {
+    "bytes": 1359093,
+    "file": "pharmvar_NUDT15.zip",
+    "retrieved": "2026-12-04",
+    "sha256": "5040c44769c6500a58afbcd9d8f1df32a77224f75203aa07ee1200a55e2bebe9",
+    "url": "https://www.pharmvar.org/get-download-file?name=NUDT15&refSeq=ALL&fileType=zip&version=current"
+   },
+   {
+    "bytes": 7056049,
+    "file": "pharmvar_SLCO1B1.zip",
+    "retrieved": "2026-12-04",
+    "sha256": "1cff1346c3600bb564291feeb0044a033f47450171936e7d122a6abc496baf40",
+    "url": "https://www.pharmvar.org/get-download-file?name=SLCO1B1&refSeq=ALL&fileType=zip&version=current"
+   }
+  ],
+  "license": "no license stated on the download; only star-to-site membership for the program's own sites is kept",
+  "release": "6.2.29",
+  "source": "PharmVar public download (GRCh38 haplotype tables)"
+ },
+ "stars": {
+  "CYP2C19": {
+   "*1": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*10": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*11": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*12": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*13": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*14": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*15": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*16": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*17": {
+    "core": [
+     "rs12248560:T"
+    ],
+    "some_suballeles": []
+   },
+   "*18": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*19": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*2": {
+    "core": [
+     "rs4244285:A"
+    ],
+    "some_suballeles": []
+   },
+   "*22": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*23": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*24": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*25": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*26": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*28": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*29": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*3": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*30": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*31": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*32": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*33": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*34": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*35": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*38": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*39": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*4": {
+    "core": [],
+    "some_suballeles": [
+     "rs12248560:T"
+    ]
+   },
+   "*40": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*41": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*43": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*44": {
+    "core": [
+     "rs12248560:T"
+    ],
+    "some_suballeles": []
+   },
+   "*45": {
+    "core": [
+     "rs12248560:T"
+    ],
+    "some_suballeles": []
+   },
+   "*46": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*47": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*48": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*49": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*5": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*50": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*51": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*52": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*6": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*7": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*8": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*9": {
+    "core": [],
+    "some_suballeles": []
+   }
+  },
+  "CYP2C9": {
+   "*1": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*10": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*11": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*12": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*13": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*14": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*15": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*16": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*17": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*18": {
+    "core": [
+     "rs1057910:C"
+    ],
+    "some_suballeles": []
+   },
+   "*19": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*2": {
+    "core": [
+     "rs1799853:T"
+    ],
+    "some_suballeles": []
+   },
+   "*20": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*21": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*22": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*23": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*24": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*25": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*26": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*27": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*28": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*29": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*3": {
+    "core": [
+     "rs1057910:C"
+    ],
+    "some_suballeles": []
+   },
+   "*30": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*31": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*32": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*33": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*34": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*35": {
+    "core": [
+     "rs1799853:T"
+    ],
+    "some_suballeles": []
+   },
+   "*36": {
+    "core": [],
+    "some_suballeles": [
+     "rs28371686:G"
+    ]
+   },
+   "*37": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*38": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*39": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*4": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*40": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*41": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*42": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*43": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*44": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*45": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*46": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*47": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*48": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*49": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*5": {
+    "core": [
+     "rs28371686:G"
+    ],
+    "some_suballeles": []
+   },
+   "*50": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*51": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*52": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*53": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*54": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*55": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*56": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*57": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*58": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*59": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*6": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*60": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*61": {
+    "core": [
+     "rs1799853:T"
+    ],
+    "some_suballeles": []
+   },
+   "*62": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*63": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*64": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*65": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*66": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*67": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*68": {
+    "core": [
+     "rs1057910:C"
+    ],
+    "some_suballeles": []
+   },
+   "*69": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*7": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*70": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*71": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*72": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*73": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*74": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*75": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*76": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*77": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*78": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*79": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*8": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*80": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*81": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*82": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*83": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*84": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*85": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*86": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*87": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*88": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*89": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*9": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*90": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*91": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*92": {
+    "core": [
+     "rs1799853:T"
+    ],
+    "some_suballeles": []
+   },
+   "*93": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*94": {
+    "core": [],
+    "some_suballeles": []
+   }
+  },
+  "CYP2D6": {
+   "*1": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*10": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*100": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*101": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*102": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*103": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*104": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*105": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*106": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*107": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*108": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*109": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*11": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*110": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*111": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*112": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*113": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*114": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*115": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*116": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*117": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*118": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*119": {
+    "core": [
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*12": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*120": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*121": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*122": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*123": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*124": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*125": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*126": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*127": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*128": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*129": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*130": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*131": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*132": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*133": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*134": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*135": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*136": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*137": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*138": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*139": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*14": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*140": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*141": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*142": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*143": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*144": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*145": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*146": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*147": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*148": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*149": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*15": {
+    "core": [],
+    "some_suballeles": [
+     "rs1135840:G",
+     "rs16947:A"
+    ]
+   },
+   "*150": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": [
+     "rs1065852:A",
+     "rs16947:A"
+    ]
+   },
+   "*151": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*152": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*153": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*154": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*155": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*156": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*157": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*158": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*159": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*160": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*161": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*162": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*163": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*164": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*165": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*166": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*167": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*168": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*169": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*17": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*170": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*171": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*172": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*173": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*174": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*175": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*176": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*177": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*178": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*179": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*18": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*180": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*181": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*182": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*183": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*184": {
+    "core": [
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*185": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*186": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*19": {
+    "core": [],
+    "some_suballeles": [
+     "rs1135840:G",
+     "rs16947:A"
+    ]
+   },
+   "*2": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*20": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*21": {
+    "core": [],
+    "some_suballeles": [
+     "rs1135840:G",
+     "rs16947:A"
+    ]
+   },
+   "*22": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*23": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*24": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*25": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*26": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*27": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*28": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*29": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*3": {
+    "core": [
+     "rs35742686:del"
+    ],
+    "some_suballeles": []
+   },
+   "*30": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*31": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*32": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*33": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*34": {
+    "core": [
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*35": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*36": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*37": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*38": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*39": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*4": {
+    "core": [
+     "rs3892097:T"
+    ],
+    "some_suballeles": [
+     "rs1065852:A",
+     "rs1135840:G",
+     "rs16947:A"
+    ]
+   },
+   "*40": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*41": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*42": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*43": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*44": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*45": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*46": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*47": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*48": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*49": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*50": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*51": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*52": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*53": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*54": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*55": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*56": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": [
+     "rs1065852:A",
+     "rs16947:A"
+    ]
+   },
+   "*58": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*59": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*6": {
+    "core": [
+     "rs5030655:del"
+    ],
+    "some_suballeles": [
+     "rs1135840:G"
+    ]
+   },
+   "*60": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*62": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*64": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*65": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*69": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G",
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*7": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*70": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*71": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*72": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*73": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*74": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*75": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*8": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*81": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*82": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*83": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*84": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*85": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*86": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*87": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*88": {
+    "core": [
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*89": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*9": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*90": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*91": {
+    "core": [
+     "rs16947:A",
+     "rs28371725:T"
+    ],
+    "some_suballeles": []
+   },
+   "*92": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*93": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*94": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*95": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   },
+   "*96": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*97": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*98": {
+    "core": [
+     "rs1135840:G",
+     "rs16947:A"
+    ],
+    "some_suballeles": []
+   },
+   "*99": {
+    "core": [
+     "rs1065852:A",
+     "rs1135840:G"
+    ],
+    "some_suballeles": []
+   }
+  },
+  "CYP3A5": {
+   "*1": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*10": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*11": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*3": {
+    "core": [
+     "rs776746:C"
+    ],
+    "some_suballeles": []
+   },
+   "*6": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*7": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*8": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*9": {
+    "core": [],
+    "some_suballeles": []
+   }
+  },
+  "NUDT15": {
+   "*1": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*10": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*11": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*12": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*13": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*14": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*15": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*16": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*17": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*18": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*19": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*20": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*21": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*22": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*23": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*3": {
+    "core": [
+     "rs116855232:T"
+    ],
+    "some_suballeles": []
+   },
+   "*4": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*5": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*6": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*7": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*8": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*9": {
+    "core": [],
+    "some_suballeles": []
+   }
+  },
+  "SLCO1B1": {
+   "*1": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*10": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*11": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*14": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*15": {
+    "core": [
+     "rs2306283:G",
+     "rs4149056:C"
+    ],
+    "some_suballeles": []
+   },
+   "*16": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*19": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*2": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*20": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*23": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*24": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*25": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*26": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*27": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*28": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*29": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*30": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*31": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*32": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*33": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*34": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*36": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*37": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*39": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*4": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*40": {
+    "core": [
+     "rs4149056:C"
+    ],
+    "some_suballeles": []
+   },
+   "*41": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*42": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*43": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*44": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*45": {
+    "core": [],
+    "some_suballeles": [
+     "rs2306283:G",
+     "rs4149056:C"
+    ]
+   },
+   "*47": {
+    "core": [
+     "rs2306283:G",
+     "rs4149056:C"
+    ],
+    "some_suballeles": []
+   },
+   "*5": {
+    "core": [
+     "rs4149056:C"
+    ],
+    "some_suballeles": []
+   },
+   "*50": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*51": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*52": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*53": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*54": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*55": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*56": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*57": {
+    "core": [
+     "rs2306283:G"
+    ],
+    "some_suballeles": []
+   },
+   "*58": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*6": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*8": {
+    "core": [],
+    "some_suballeles": []
+   },
+   "*9": {
+    "core": [],
+    "some_suballeles": []
+   }
+  }
+ }
+}

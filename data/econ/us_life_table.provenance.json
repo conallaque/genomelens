@@ -1,0 +1,59 @@
+{
+  "artifact": "data/LifeTable_USA_Mx_2015.csv",
+  "sha256": "b6599a1521081ae7630ef79d81f93c01d8884153fdbba045566f8c9dd6802390",
+  "bytes": 3984,
+  "row_count": 111,
+  "age_min": 0,
+  "age_max": 110,
+  "ages_unique": true,
+  "ages_ordered": true,
+  "data_year": [
+    "2015"
+  ],
+  "columns": [
+    "Year",
+    "Age",
+    "Female",
+    "Male",
+    "Total"
+  ],
+  "sex_columns": [
+    "Female",
+    "Male",
+    "Total"
+  ],
+  "quantity": "m_x",
+  "quantity_long": "central death rate (deaths per person-year of exposure)",
+  "NOT_quantity": "q_x",
+  "unit_note": "THIS IS A RATE, NOT A PROBABILITY, and the distinction decides whether a conversion is required. m_x must be converted with p = 1 - exp(-m_x) before use as an annual transition probability. econ/engine.py does exactly this. The OTHER mortality record in this repository -- cost_utility_registry.MORTALITY_* -- cites the Arias period life table, whose second column IS q_x and therefore needs NO conversion, and it correctly sets MORTALITY_NEEDS_RATE_CONVERSION = False. Two authoritative tables with OPPOSITE conversion semantics coexist in this codebase. Neither is wrong; applying one's rule to the other's numbers would be, and it would be silent.",
+  "needs_rate_conversion": true,
+  "conversion": "p_annual = 1 - exp(-m_x)",
+  "table_type": "period",
+  "table_type_note": "A PERIOD table: it asks what would happen to a cohort experiencing one calendar year's mortality forever. It is not a cohort projection, so lifetime life-years computed from it are biased DOWNWARD against a cohort table that allows for future mortality improvement.",
+  "origin_status": "VERIFIED_SECONDARY_SOURCE",
+  "origin_hypothesis": "The column layout (Year, Age, Female, Male, Total) over single years of age 0-110 is the structural signature of a Human Mortality Database Mx_1x1 extract for USA. THIS IS A STRUCTURAL INFERENCE, NOT A VERIFIED PROVENANCE. No source URL, retrieval date, licence or extraction script was recorded when the file was committed.",
+  "origin_committed_in": "ea81d16",
+  "source_url": "",
+  "retrieval_date": "2026-08-19",
+  "licence": "",
+  "extraction_script": "",
+  "gaps_blocking_highest_tier": [
+    "Primary source not independently reproduced (secondary via DARTH).",
+    "HMD redistribution terms unretrieved; licence position unresolved for commercial use.",
+    "Data year 2015 against an available 2023 alternative."
+  ],
+  "provenance_recorded_on": "2026-09-15",
+  "provenance_recorded_by": "tools/pin_life_table.py",
+  "origin_correction": "An earlier version of this record said no source URL, retrieval date or licence had been captured. THAT WAS WRONG: data/PROVENANCE.md recorded all of it at commit time. The structural inference that this is a Human Mortality Database extract was correct, and it did not need to be an inference.",
+  "immediate_source_url": "https://raw.githubusercontent.com/DARTH-git/cohort-modeling-tutorial-timedep/main/data/LifeTable_USA_Mx_2015.csv",
+  "vendored_unmodified": true,
+  "primary_source_claimed": "Human Mortality Database, via the DARTH tutorial",
+  "method_reference": "Alarid-Escudero F, Krijkamp EM, Enns EA, et al. A Tutorial on Time-Dependent Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making 2023;43(1):21-41. PMID 36112849",
+  "population_basis": "US_RESIDENT_POPULATION_HMD_2015",
+  "semantics_status": "VERIFIED_VIA_METHOD_REFERENCE",
+  "semantics_note": "Mx is the central death rate, and the peer-reviewed tutorial this file ships with applies it as a RATE via 1-exp(-mx) -- which is exactly what econ/engine.py does. So the conversion is not merely defensible in principle, it matches the published method the data was distributed with.",
+  "why_not_verified_primary": [
+    "The immediate source is a GitHub tutorial repository, not the Human Mortality Database itself, so the HMD-to-CSV derivation is the tutorial authors' and has not been independently reproduced here.",
+    "The Human Mortality Database sits behind a registration wall and its redistribution terms were not retrieved, so the licence position for an HMD-derived table redistributed via a third-party repository is UNRESOLVED for commercial use. This is the same class of open question already recorded against y_phylogeny.tsv."
+  ]
+}

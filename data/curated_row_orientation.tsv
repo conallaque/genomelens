@@ -1,0 +1,549 @@
+# Strand of each curated row's letters against dbSNP's GRCh38 plus-strand record (P1.1, 2026-11-30): one line per row of data/snp_database.json.
+# Built by tools/builders/build_curated_row_orientation.py from data/rsid_grch38_coordinates.tsv (dbSNP alleles), data/curated_site_frequencies.tsv (1000 Genomes phase 3 or gnomAD) and,
+# where the rule needs the gene's strand, the NCBI Variation API refsnp record (https://api.ncbi.nlm.nih.gov/variation/v0/refsnp/, read 2026-11-30; bytes and SHA-256 per record).
+# Statuses: verified_plus_letters = the risk letter is a plus-strand allele of the site and its complement is not, so the row can only be written on the plus strand; verified_plus_frequency = the risk letter and its complement are both registered alleles, but only the risk letter is carried (1% or more, its complement under 1%; or observed while its complement never is); verified_plus_gene = the gene is on the plus strand in dbSNP, where its transcript letters are the plus-strand letters; verified_named_allele = the gene is on the minus strand and the allele the row names (protein change or sentence) gives the plus-strand letter the row holds; complemented = the row was written in the transcript's letters at a minus-strand gene; both letters were complemented to the plus strand (2026-11-30); read_as_plus_unconfirmed = palindromic or doubly registered letters that tier 1 reads as plus strand; nothing in dbSNP or the row confirms it; estimated_held = the strand cannot be settled and the owner holds the decision; tier 1 shows the frequency-weighted expected count, labeled Estimated; needs_recuration = the row's rsID, gene or letters do not fit dbSNP's record; tier 1 shows an estimate, or a calculated 0, with the reason; not_assessable = no single-letter site to orient (dbSNP places no site, the site is an insertion/deletion, or the row's letters are not single bases)
+rsid	gene	risk_allele	normal_allele	site	status	basis	gene_orientation	refsnp_bytes	refsnp_sha256
+rs1801133	MTHFR	A	G	G>A/C/T	verified_plus_frequency	A at 0.245 and T at 0.000			
+rs1801131	MTHFR	G	T	T>A/C/G	verified_plus_frequency	G at 0.249 and C at 0.000			
+rs1805087	MTR	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs1801394	MTRR	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs2236225	MTHFD1	A	G	G>A/C/T	verified_plus_frequency	A at 0.342 and T at 0.000			
+rs492602	FUT2	A	G	A>C/G/T	verified_plus_frequency	A at 0.678 and T at 0.000			
+rs1801198	TCN2	G	C	G>A/C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	94528	3739014b1dba0e6411d8c35fee13ec12cd78826f49df2b891aa1f527e578ec58
+rs429358	APOE	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs7412	APOE	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs6265	BDNF	T	C	C>A/G/T	verified_plus_frequency	T at 0.201 and A at 0.000			
+rs3851179	PICALM	C	T	T>A/C/G	verified_plus_frequency	C at 0.685 and G at 0.000			
+rs9331896	CLU	T	C	C>A/G/T	verified_plus_frequency	T at 0.617 and A at 0.000			
+rs6656401	CR1	A	G	A>G/T	verified_plus_frequency	A at 0.067 and T at 0.000			
+rs744373	BIN1	G	A	A>C/G/T	verified_plus_frequency	G at 0.358 and C at 0.000			
+rs3764650	ABCA7	G	T	T>A/C/G	verified_plus_frequency	G at 0.202 and C at 0.000			
+rs6025	F5	T	C	C>A/G/T	verified_plus_frequency	T is observed (0.006) and A never is			
+rs1799963	F2	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs5918	ITGB3	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs2289252	F11	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1800562	HFE	A	G	G>A/T	verified_plus_frequency	A at 0.013 and T at 0.000			
+rs1799945	HFE	G	C	C>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	148143	0845768c23bc3027fde27b910a72fee07b5e071806fc67ba05a9ef8198eaeace
+rs855791	TMPRSS6	A	G	A>C/G/T	verified_plus_frequency	A at 0.395 and T at 0.000			
+rs7385804	TFR2	A	C	C>A/G	verified_plus_letters	A is an allele of C>A/G and T is not			
+rs7903146	TCF7L2	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs12255372	TCF7L2	T	G	G>A/T	verified_plus_frequency	T at 0.214 and A at 0.000			
+rs5219	KCNJ11	T	C	T>A/C/G	verified_plus_frequency	T at 0.263 and A at 0.000			
+rs1801282	PPARG	C	G	C>A/G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	111615	feb6d92856c91a743673a67b565703f9e9cfffdde781e12db174fd363e51df3b
+rs9939609	FTO	A	T	T>A	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	70404	6e34d2ddde75226264b23871da34367f359019323a228e3a0abdf141b2e84ceb
+rs1387153	MTNR1B	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs13266634	SLC30A8	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs3892097	CYP2D6	T	C	C>A/G/T	verified_plus_frequency	T at 0.093 and A at 0.000			
+rs4244285	CYP2C19	A	G	G>A/C/T	verified_plus_frequency	A at 0.221 and T at 0.000			
+rs4986893	CYP2C19	A	G	G>A/T	verified_plus_frequency	A at 0.014 and T at 0.000			
+rs762551	CYP1A2	A	C	C>A/G	verified_plus_letters	A is an allele of C>A/G and T is not			
+rs1799853	CYP2C9	T	C	C>A/T	verified_plus_frequency	T at 0.048 and A at 0.000			
+rs1057910	CYP2C9	C	A	A>C/G	verified_plus_frequency	C at 0.049 and G at 0.000			
+rs4149056	SLCO1B1	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs9923231	VKORC1	T	C	C>A/G/T	verified_plus_frequency	T at 0.356 and A at 0.000			
+rs2108622	CYP4F2	T	C	C>A/G/T	verified_plus_frequency	T at 0.237 and A at 0.000			
+rs1045642	ABCB1	A	G	A>C/G/T	verified_plus_frequency	A at 0.395 and T at 0.000			
+rs1142345	TPMT	C	T	T>A/C/G	verified_plus_frequency	C at 0.039 and G at 0.000			
+rs1800460	TPMT	T	C	C>A/G/T	verified_plus_frequency	T at 0.013 and A at 0.000			
+rs4148323	UGT1A1	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs3745274	CYP2B6	T	G	G>A/C/T	verified_plus_frequency	T at 0.316 and A at 0.000			
+rs1815739	ACTN3	T	C	C>A/T	verified_plus_frequency	T at 0.401 and A at 0.000			
+rs1799752	ACE	D	I		not_assessable	no single-letter site or no single-letter risk allele			
+rs8192678	PPARGC1A	T	C	C>A/G/T	verified_plus_frequency	T at 0.266 and A at 0.000			
+rs174537	FADS1	T	G	G>C/T	verified_plus_letters	T is an allele of G>C/T and A is not			
+rs174547	FADS1	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs4988235	LCT	G	A	G>A/C/T	verified_plus_frequency	G at 0.839 and C at 0.000			
+rs2228570	VDR	A	G	A>C/G/T	verified_plus_frequency	A at 0.328 and T at 0.000			
+rs731236	VDR	A	G	A>C/G/T	verified_plus_frequency	A at 0.723 and T at 0.000			
+rs7041	GC	A	C	A>C/G/T	verified_plus_frequency	A at 0.618 and T at 0.000			
+rs12934922	BCMO1	T	A	A>G/T	verified_plus_gene	BCO1 (the current symbol of BCMO1) is on the plus strand in dbSNP; MANE NM_017429.3:c.801A>T p.Arg267Ser is plus T, the row's risk letter	other gene: BCO1 plus	105403	d73c3fd920f8bf8fa7b8085050855a069729a3d1e8591e1a40578461c95537d8
+rs7501331	BCMO1	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs17782313	MC4R	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs1761667	CD36	A	G	G>A/T	verified_plus_frequency	A at 0.390 and T at 0.000			
+rs4680	COMT	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs1800497	ANKK1/DRD2	A	G	G>A/C/T	verified_plus_frequency	A at 0.326 and T at 0.000			
+rs25531	SLC6A4	C	T	T>C/G	verified_plus_frequency	C at 0.138 and G at 0.000			
+rs4570625	TPH2	G	T	G>A/T	verified_plus_letters	G is an allele of G>A/T and C is not			
+rs6323	MAOA	T	C	G>T	verified_plus_letters	T is an allele of G>T and A is not			
+rs1799971	OPRM1	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs1800955	DRD4	T	C	T>C/G	verified_plus_letters	T is an allele of T>C/G and A is not			
+rs1495741	NAT2	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs1801280	NAT2	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs671	ALDH2	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs1229984	ADH1B	T	C	T>A/C/G	verified_plus_frequency	T at 0.159 and A at 0.000			
+rs4880	SOD2	A	G	A>C/G/T	verified_plus_frequency	A at 0.589 and T at 0.000			
+rs1695	GSTP1	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs1800566	NQO1	A	G	G>A/C/T	verified_plus_frequency	A at 0.289 and T at 0.000			
+rs1800629	TNF	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs1800795	IL6	C	G	C>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	73875	2451ba8f58325e9580598320860c177356ab80b385fc54f5fd9d413b3db0d8a9
+rs16944	IL1B	A	G	A>G	verified_plus_letters	A is an allele of A>G and T is not			
+rs1143634	IL1B	A	G	G>A/C/T	verified_plus_frequency	A at 0.133 and T at 0.000			
+rs1800896	IL10	T	C	T>A/C/G	verified_plus_frequency	T at 0.728 and A at 0.000			
+rs4073	IL8	T	A	A>C/G/T	verified_plus_gene	CXCL8 (the current symbol of IL8) is on the plus strand in dbSNP	other gene: CXCL8 plus	59905	76bcc57ff1de85bd4da727fd96d93d62aa4a015940e6dd99517ed50b128e3e2f
+rs2430561	IFNG	A	T	T>A/G	read_as_plus_unconfirmed	IFNG +874A/T, a palindromic pair at a minus-strand gene; the literature's +874 letters are not tied to a strand in the row	minus	42085	f50691b07d8c15665143f7e2207d147fa0f2ed1d5c4f5bc3fec02b6c19172ccc
+rs7574865	STAT4	T	G	T>A/G	verified_plus_frequency	T at 0.255 and A at 0.000			
+rs2476601	PTPN22	A	G	A>G/T	verified_plus_frequency	A at 0.027 and T at 0.000			
+rs2187668	HLA-DQA1	T	C	C>A/G/T	verified_plus_frequency	T at 0.078 and A at 0.000			
+rs7775228	HLA-DQB1	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs3184504	SH2B3	T	C	T>A/C/G	verified_plus_frequency	T at 0.147 and A at 0.000			
+rs333	CCR5	DEL	INS		not_assessable	no single-letter site or no single-letter risk allele			
+rs80338939	GJB2	A	G		not_assessable	no single-letter site or no single-letter risk allele			
+rs1801260	CLOCK	G	A	A>C/G/T	verified_plus_frequency	G at 0.230 and C at 0.000			
+rs228697	PER3	G	A	C>A/G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	348726	d1b27357da7ac98af50ba5c404f7f8e78c539916055dfdaa1a988ec68317b163
+rs5751876	ADORA2A	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs1805007	MC1R	T	C	C>A/G/T	verified_plus_frequency	T at 0.019 and A at 0.000			
+rs1805008	MC1R	T	C	C>A/T	verified_plus_frequency	T at 0.015 and A at 0.000			
+rs1805009	MC1R	C	G	G>A/C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	59015	4445be4e535f10547abe41e05d9d7eb5240a517134776499880875ac17cd5c92
+rs1110400	MC1R	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs12913832	HERC2	A	G	A>C/G	verified_plus_letters	A is an allele of A>C/G and T is not			
+rs1042602	TYR	A	G	C>A	verified_plus_letters	A is an allele of C>A and T is not			
+rs1393350	TYR	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs2981582	FGFR2	A	G	A>C/G/T	verified_plus_frequency	A at 0.404 and T at 0.000			
+rs1219648	FGFR2	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs80357906	BRCA1	INS	C		not_assessable	no single-letter site or no single-letter risk allele			
+rs1042522	TP53	C	G	G>A/C/T	verified_named_allele	TP53 Pro72Arg: the Arg allele is plus C (E-182, 2026-11-29)	minus	204895	a1c4571f91cc6789fbadebe6dfbe6ebcf93aedb031060decdd14c09a14915574
+rs1801155	APC	A	G	T>A/C/G	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	205032	6b13a57b936a49f82cd0ee06d4f436c1bf0bf5dd1a59d89ac8edef55c5167d83
+rs17879961	CHEK2	G	A	A>C/G/T	verified_plus_frequency	G is observed (0.001) and C never is			
+rs3803662	TOX3	A	G	A>C/G/T	verified_plus_frequency	A at 0.440 and T at 0.000			
+rs6983267	8q24 (MYC enhancer region)	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs4939827	SMAD7	T	C	T>A/C	verified_plus_frequency	T at 0.353 and A at 0.000			
+rs1061170	CFH	C	T	C>A/G/T	verified_plus_frequency	C at 0.267 and G at 0.000			
+rs10490924	ARMS2	T	G	G>C/T	verified_plus_letters	T is an allele of G>C/T and A is not			
+rs943080	VEGFA	T	C	C>A/G/T	verified_plus_frequency	T at 0.674 and A at 0.000			
+rs2284665	HTRA1	T	G	G>A/C/T	verified_plus_frequency	T at 0.290 and A at 0.000			
+rs2066844	NOD2	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs2066845	NOD2	C	G	G>C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	121309	012a986a1bf9159537dcc129caa232683cfa08e4c063777c6601ec37ad71aa84
+rs838133	FGF21	A	G	A>C/G/T	verified_plus_frequency	A at 0.228 and T at 0.000			
+rs10811661	CDKN2A/B	T	C	T>A/C	verified_plus_frequency	T at 0.824 and A at 0.000			
+rs4977574	CDKN2B-AS1	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs11206510	PCSK9	T	C	T>A/C/G	verified_plus_frequency	T at 0.898 and A at 0.000			
+rs2228671	LDLR	C	T	C>A/G/T	verified_plus_frequency	C at 0.943 and G at 0.000			
+rs1800775	CETP	A	C	C>A/G/T	verified_plus_frequency	A at 0.547 and T at 0.000			
+rs328	LPL	C	G	C>A/G	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	79128	95e1c6abacfe91a3f40962f529b5a3fa8c35a720dfcb4a0af090503b8b8dd775
+rs4516035	VDR	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs7975232	VDR	C	A	C>A	verified_plus_letters	C is an allele of C>A and G is not			
+rs1800468	TGFB1	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs1137101	LEPR	A	G	A>C/G/T	verified_plus_frequency	A at 0.416 and T at 0.000			
+rs6313	HTR2A	G	A	G>A/C/T	verified_plus_frequency	G at 0.559 and C at 0.000			
+rs2304672	PER2	C	G	G>C	needs_recuration	dbSNP places rs2304672 in PER2 (NM_022817.3:c.-12C>G), not PER3	minus	62326	0f2b2afdb6f3b4347f7b74a3dd963dfc37ba730562e6a9af39acf97c2dcd0581
+rs10757274	CDKN2B-AS1	G	A	A>C/G/T	verified_plus_frequency	G at 0.404 and C at 0.000			
+rs1800734	MLH1	A	G	G>A/C/T	verified_plus_frequency	A at 0.320 and T at 0.000			
+rs4343	ACE	G	A	G>A/T	verified_plus_letters	G is an allele of G>A/T and C is not			
+rs693	APOB	A	G	G>A/C/T	verified_plus_frequency	A at 0.251 and T at 0.000			
+rs1333049	CDKN2B-AS1	C	G	G>A/C	read_as_plus_unconfirmed	9p21 CDKN2B-AS1 region, a palindromic pair with no gene in dbSNP; read as GWAS plus-strand letters	none	59971	b0e4e68c24b8e010ef798b604f01c3c32b054ae8365dc817c1a5dba8bada5138
+rs2036914	F11	C	T	T>A/C/G	verified_plus_frequency	C at 0.606 and G at 0.000			
+rs4778138	OCA2	G	A	A>C/G/T	verified_plus_frequency	G at 0.502 and C at 0.000			
+rs1799977	MLH1	A	G	A>C/G/T	verified_plus_frequency	A at 0.870 and T at 0.000			
+rs10830963	MTNR1B	G	C	C>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	64525	c6d71e7ff780f647f3419e1e3cef21e09d4efb09b3d11922f61084cafeac13e4
+rs601338	FUT2	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs4820268	TMPRSS6	G	A	G>A/C/T	verified_plus_frequency	G at 0.456 and C at 0.000			
+rs3027178	PER1	G	T	T>G	verified_plus_letters	G is an allele of T>G and C is not			
+rs1042026	ADH1C	T	C	T>A/C/G	verified_plus_frequency	T at 0.633 and A at 0.000			
+rs5186	AGTR1	C	A	A>C	verified_plus_letters	C is an allele of A>C and G is not			
+rs10954213	IRF5	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs3918242	MMP9	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs6311	HTR2A	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs6152	AR	A	G	G>A/T	verified_plus_frequency	A at 0.239 and T at 0.000			
+rs523349	SRD5A2	G	C	G>A/C/T	complemented	MANE NM_000348.4:c.265C>G p.Leu89Val: the row's sentence counts the Leu allele ("L variant"), the transcript's C, which is plus G; the row held C (the Val allele) and now holds risk G, normal C (`core/snp_registry.py` already said Leu89 = G)	minus	76704	a99d467ad196fc61d4f78118540fb4c5ca122f7125bdc378e9418fed5e0c1667
+rs6259	SHBG	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs1799941	SHBG	A	G	G>A/T	verified_plus_frequency	A at 0.099 and T at 0.000			
+rs12150660	SHBG	T	G	G>T	verified_plus_letters	T is an allele of G>T and A is not			
+rs4646	CYP19A1	A	C	A>C/G	verified_plus_letters	A is an allele of A>C/G and T is not			
+rs10046	CYP19A1	A	G	G>A/C/T	verified_plus_frequency	A at 0.363 and T at 0.000			
+rs2234693	ESR1	C	T	T>C/G	verified_plus_frequency	C at 0.446 and G at 0.000			
+rs9340799	ESR1	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs7436962	UGT2B17	T	C	T>A/C	verified_plus_frequency	T at 0.470 and A at 0.000			
+rs2066479	HSD17B3	T	C	C>A/G/T	verified_plus_frequency	T at 0.119 and A at 0.000			
+rs6166	FSHR	C	T	C>A/G/T	verified_plus_frequency	C at 0.407 and G at 0.000			
+rs2845570	CATSPER1	T	C	G>T	verified_plus_letters	T is an allele of G>T and A is not			
+rs1050450	GPX1	A	G	G>A/C/T	verified_plus_frequency	A at 0.217 and T at 0.000			
+rs1065852	CYP2D6	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs16947	CYP2D6	A	G	G>A/C/T	verified_plus_frequency	A at 0.359 and T at 0.000			
+rs1135840	CYP2D6	G	C	C>A/G/T	verified_named_allele	MANE NM_000106.6:c.1457G>C p.Ser486Thr: the Thr allele is plus G, the row's risk letter	minus	79763	b321f3fe2c07efc34324a80fa75f30b25c2463ff5e20883d6094e2b2a89df6c1
+rs2740574	CYP3A4	C	T	C>A/G/T	verified_plus_frequency	C at 0.231 and G at 0.000			
+rs27072	DAT1/SLC6A3	T	C	C>A/T	verified_plus_frequency	T at 0.205 and A at 0.000			
+rs2652511	SLC6A3	A	G	A>C/G/T	verified_plus_frequency	A at 0.620 and T at 0.000			
+rs1800544	ADRA2A	G	C	G>A/C	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	45998	b704b9196f9498664aacb50419ab2d40978f254e414d5d419379b964b537f604
+rs36017	SLC6A2	C	G	G>A/C	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	55548	1b0ec99610a36cbecffb70ffb93e9c4ae1b97800c63377f850433b25798bbd8d
+rs363050	SNAP25	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs6551665	LPHN3/ADGRL3	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs366631	GSTM1	INS	DEL	A>G	not_assessable	no single-letter site or no single-letter risk allele			
+rs8052394	MT1A	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs10636	MT2A	C	G	G>C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	55037	26abb05e09802a929c53636f697b9d83c89e7f5c73945fbd2d95423ef1f4fd2f
+rs2071746	HMOX1	T	A	A>T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	47896	ccc4cdbe3f7614977bdcea6f031a1423fdc70f3e08a5aba1827e4a56ce27c7f4
+rs4646903	CYP1A1	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs1056836	CYP1B1	C	G	G>A/C	verified_named_allele	CYP1B1 L432V: corrected to the plus strand (E-182, 2026-11-29)	minus	85120	2a53928adc7688462587fbb62397bc1a6be19e40d7dc5646d779f1122ea8a5ee
+rs2066853	AHR	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs2802292	FOXO3	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs5882	CETP	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs2736100	TERT	C	A	C>A/G/T	verified_plus_frequency	C at 0.485 and G at 0.000			
+rs1360780	FKBP5	T	C	T>A/C	verified_plus_frequency	T at 0.327 and A at 0.000			
+rs1006737	CACNA1C	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs53576	OXTR	A	G	A>G/T	verified_plus_frequency	A at 0.389 and T at 0.000			
+rs7454108	HLA-DQB1	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs4349859	HLA-B27 region	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs61816761	FLG	A	G	G>A/C/T	verified_plus_frequency	A is observed (0.0034) and T never is			
+rs10484554	HLA-C	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs3827760	EDAR	G	A	A>C/G	verified_plus_frequency	G at 0.236 and C at 0.000			
+rs16891982	SLC45A2	G	C	C>A/G	verified_named_allele	SLC45A2 L374F: corrected to the plus strand (E-182, 2026-11-29)	minus	90708	a62600af00fbae83279b90d5e2b272036941885989c9c1662d66f3a95051de26
+rs10455872	LPA	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs3798220	LPA	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs646776	SORT1	T	C	C>A/G/T	verified_plus_frequency	T at 0.762 and A at 0.000			
+rs2383206	9p21	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs1801252	ADRB1	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs1801253	ADRB1	C	G	G>A/C	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	71458	ea5db8f4dd43ed34bd4a0ae78c4494f857fc73ab8dc1af7725adb0c71c59ee0b
+rs5443	GNB3	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs699	AGT	G	A	A>C/G/T	verified_plus_frequency	G at 0.705 and C at 0.000			
+rs2735940	TERT	A	G	A>G/T	verified_plus_frequency	A at 0.527 and T at 0.000			
+rs10993994	MSMB	A	G	A>G	verified_plus_letters	A is an allele of A>G and T is not			
+rs1447295	8q24	A	C	A>C/G/T	verified_plus_frequency	A at 0.181 and T at 0.000			
+rs10505477	CASC8/8q24	A	G	A>C/G/T	verified_plus_frequency	A at 0.577 and T at 0.000			
+rs2735839	KLK3 (PSA)	G	A	A>C/G/T	verified_plus_frequency	G at 0.676 and C at 0.000			
+rs1801516	ATM	A	G	G>A/C/T	verified_plus_frequency	A at 0.067 and T at 0.000			
+rs861539	XRCC3	A	G	G>A/C/T	verified_plus_frequency	A at 0.217 and T at 0.000			
+rs1799782	XRCC1	A	G	G>A/C/T	verified_plus_frequency	A at 0.124 and T at 0.000			
+rs75932628	TREM2	T	C	C>A/T	verified_plus_frequency	T is observed (0.002) and A never is			
+rs7274581	CASS4	T	C	T>A/C	verified_plus_frequency	T at 0.906 and A at 0.000			
+rs610932	MS4A6A	T	G	T>A/C/G	verified_plus_frequency	T at 0.453 and A at 0.000			
+rs11218343	SORL1	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs9275595	HLA-DRB1	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs10498633	SLC24A4	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs11136000	CLU	T	C	T>A/C	verified_plus_frequency	T at 0.378 and A at 0.000			
+rs1111875	HHEX	C	T	C>G/T	verified_plus_frequency	C at 0.544 and G at 0.000			
+rs10010131	WFS1	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs8050136	FTO	A	C	C>A	verified_plus_letters	A is an allele of C>A and T is not			
+rs1799884	GCK	T	C	C>A/G/T	verified_plus_frequency	T at 0.167 and A at 0.000			
+rs1799983	NOS3	T	G	T>A/G	verified_plus_frequency	T at 0.176 and A at 0.000			
+rs602662	FUT2	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs2282679	GC	G	T	T>A/C/G	verified_plus_frequency	G at 0.202 and C at 0.000			
+rs10741657	CYP2R1	G	A	A>C/G	verified_plus_frequency	G at 0.692 and C at 0.000			
+rs4994	ADRB3	G	A	A>C/G/T	verified_plus_frequency	G at 0.115 and C at 0.000			
+rs1572312	NFIA	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs1042713	ADRB2	G	A	G>A/C	verified_plus_frequency	G at 0.524 and C at 0.000			
+rs17602729	AMPD1	A	G	G>A/C/T	verified_plus_frequency	A at 0.038 and T at 0.000			
+rs12248560	CYP2C19	T	C	C>A/T	verified_plus_frequency	T at 0.153 and A at 0.000			
+rs776746	CYP3A5	C	T	T>A/C/G	verified_plus_frequency	C at 0.621 and G at 0.000			
+rs2032582	ABCB1	A	C	A>C/T	verified_named_allele	ABCB1 G2677T/A at a minus-strand gene: the row's normal C is the transcript's common G only on the plus strand, so the row is plus; risk A is 2677T (MANE NM_001348946.2:c.2677T, p.Ser893)	minus	113878	74a596089f68ae274ee5b113f22ae187c15c74b3a559afaa029e86c099457863
+rs887829	UGT1A1	T	C	C>A/G/T	verified_plus_frequency	T at 0.354 and A at 0.000			
+rs2306283	SLCO1B1	G	A	A>C/G/T	verified_plus_frequency	G at 0.622 and C at 0.000			
+rs1979277	SHMT1	A	G	G>A/T	verified_plus_frequency	A at 0.228 and T at 0.000			
+rs7946	PEMT	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs20417	PTGS2 (COX2)	G	C	C>G/T	verified_named_allele	PTGS2 -765G>C: corrected to the plus strand (E-182, 2026-11-29); the direction of its claim is held for the owner	minus	58824	3a6a085e1239c25e7e757d06d76464f7674cc01d59de3c6be71ad3a571314df9
+rs2228145	IL6R	C	A	A>C/T	verified_plus_letters	C is an allele of A>C/T and G is not			
+rs2104286	IL2RA	T	C	T>A/C/G	verified_plus_frequency	T at 0.869 and A at 0.000			
+rs73598374	ADA	T	C	C>A/G/T	verified_plus_frequency	T at 0.051 and A at 0.000			
+rs12649507	ARNTL/BMAL1	G	A	G>A/T	verified_plus_letters	G is an allele of G>A/T and C is not			
+rs2200733	PITX2 (4q25)	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs3135388	HLA-DRB1	A	G	A>C/G/T	verified_plus_frequency	A at 0.043 and T at 0.000			
+rs2542151	PTPN2	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs2241880	ATG16L1	G	A	A>C/G/T	verified_plus_frequency	G at 0.396 and C at 0.000			
+rs1990760	IFIH1	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1800872	IL10	T	G	T>G	verified_plus_letters	T is an allele of T>G and A is not			
+rs78378222	TP53	G	T	T>A/G	verified_plus_letters	G is an allele of T>A/G and C is not			
+rs1056827	CYP1B1	A	C	C>A	verified_plus_letters	A is an allele of C>A and T is not			
+rs6413432	CYP2E1	A	T	T>A	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	39327	9053bd1e0d65e2ffeb6c5f221c76d77395556c1f0cb67f445f64dd15d402d075
+rs8176719	ABO	INS	DEL		not_assessable	no single-letter site or no single-letter risk allele			
+rs6046	F7	A	G	G>A/C/T	verified_plus_frequency	A at 0.138 and T at 0.000			
+rs6275	DRD2	G	A	A>C/G/T	verified_plus_frequency	G at 0.527 and C at 0.000			
+rs1611115	DBH	T	C	T>A/C/G	verified_plus_frequency	T at 0.213 and A at 0.000			
+rs11591147	PCSK9	G	T	G>A/T	verified_plus_letters	G is an allele of G>A/T and C is not			
+rs6511720	LDLR	T	G	G>T	verified_plus_letters	T is an allele of G>T and A is not			
+rs2943641	IRS1	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs17228212	SMAD3	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs599839	PSRC1/1p13	A	G	G>A/C/T	verified_plus_frequency	A at 0.639 and T at 0.000			
+rs17465637	MIA3	C	A	A>C/G/T	verified_plus_frequency	C at 0.504 and G at 0.000			
+rs10757278	9p21	G	A	A>C/G/T	verified_plus_frequency	G at 0.408 and C at 0.000			
+rs401681	CLPTM1L/TERT	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs4779584	SCG5/GREM1	T	C	T>C/G	verified_plus_letters	T is an allele of T>C/G and A is not			
+rs2981579	FGFR2	A	G	A>C/G/T	verified_plus_frequency	A at 0.491 and T at 0.000			
+rs1801320	RAD51	C	G	G>C	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	55962	307e92fe3c97e3bc0da703892b7e70c8704c96871ebf9004a6dee7f3407dc9e5
+rs1052133	OGG1	G	C	C>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	121163	a181140f075ac513c60cc6013f17270c361a65174595080e79ba8aad41125b40
+rs713598	TAS2R38	G	C	C>A/G/T	verified_named_allele	TAS2R38 A49P: corrected to the plus strand (E-182, 2026-11-29)	minus	84952	9086f89ebf9da974b80289b383c5eb92d4dbe15f519808957a7fd0965386f41d
+rs1726866	TAS2R38	G	A	G>A/C/T	verified_plus_frequency	G at 0.574 and C at 0.000			
+rs10246939	TAS2R38	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs182549	MCM6	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs5400	GLUT2/SLC2A2	A	G	G>A/C/T	verified_plus_frequency	A at 0.215 and T at 0.000			
+rs1057868	POR	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs2070676	CYP2E1	C	G	G>A/C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	71057	46567f26d37e3c3b74950e8162729704f5c219325f1d1acfdb11e77c4d87c310
+rs2231142	ABCG2	T	G	G>A/C/T	verified_plus_frequency	T at 0.119 and A at 0.000			
+rs864745	JAZF1	T	C	T>A/C/G	verified_plus_frequency	T at 0.697 and A at 0.000			
+rs1801214	WFS1	T	C	C>A/G/T	verified_plus_frequency	T at 0.729 and A at 0.000			
+rs6280	DRD3	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1799978	DRD2	C	T	T>A/C/G	verified_plus_frequency	C at 0.119 and G at 0.000			
+rs7517847	IL23R	T	G	T>A/C/G	verified_plus_frequency	T at 0.644 and A at 0.000			
+rs11209026	IL23R	A	G	G>A/T	verified_plus_frequency	A at 0.023 and T at 0.000			
+rs3957357	GSTA1	A	G	A>G/T	verified_plus_frequency	A at 0.307 and T at 0.000			
+rs11046205	ABCC9	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs3825942	LOXL1	G	A	G>A/C/T	verified_plus_frequency	G at 0.752 and C at 0.000			
+rs9272346	HLA-DQA1	G	A	G>A/T	verified_plus_letters	G is an allele of G>A/T and C is not			
+rs1265181	PSORS1C3	C	G	G>C	verified_named_allele	PSORS1C3 (renamed from CCHCR1), a palindromic pair at a minus-strand gene: the owner chose the replication's risk C (PMID 27073425; 0.064 in controls, the plus-strand minor allele); flagged uncertain on the row (P1.1c)	minus	67228	994207dbf744cd1f1a4faf9da3494012e07ca4eddb81fd7c61bd58b55a671635
+rs12203592	IRF4	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs1799990	PRNP	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs3818361	CR1	A	G	A>C/G/T	verified_plus_frequency	A at 0.249 and T at 0.000			
+rs1525892	TF	A	G	G>A/T	verified_plus_frequency	A at 0.360 and T at 0.000			
+rs1051266	SLC19A1	T	C	T>A/C/G	verified_plus_frequency	T at 0.511 and A at 0.000			
+rs10380	MTRR	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs2811712	CDKN2B-AS1 (ANRIL)	A	G	G>A/C/T	verified_plus_frequency	A at 0.840 and T at 0.000			
+rs28371725	CYP2D6	T	C	C>A/G/T	verified_plus_frequency	T at 0.063 and A at 0.000			
+rs2814778	DARC/ACKR1	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs17822931	ABCC11	T	C	C>A/G/T	verified_plus_frequency	T at 0.301 and A at 0.000			
+rs1129038	HERC2	T	C	C>A/G/T	verified_plus_frequency	T at 0.177 and A at 0.000			
+rs6905288	VEGFA	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs12740374	CELSR2/SORT1	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs602633	SORT1/CELSR2	G	T	T>A/C/G	verified_plus_frequency	G at 0.648 and C at 0.000			
+rs7173743	MORF4L1	T	C	T>A/C	verified_plus_frequency	T at 0.530 and A at 0.000			
+rs2736098	TERT	T	C	C>A/G/T	verified_plus_frequency	T at 0.266 and A at 0.000			
+rs1011970	CDKN2A/B	T	G	G>T	verified_plus_letters	T is an allele of G>T and A is not			
+rs2274223	PLCE1	G	A	A>C/G/T	verified_plus_frequency	G at 0.299 and C at 0.000			
+rs2853669	TERT promoter	G	A	A>C/G/T	verified_plus_frequency	G at 0.298 and C at 0.000			
+rs1799966	BRCA1	C	T	T>A/C/G	verified_plus_frequency	C at 0.356 and G at 0.000			
+rs3218536	XRCC2	T	C	C>A/G/T	verified_plus_frequency	T at 0.053 and A at 0.000			
+rs6232	PCSK1	C	T	T>A/C/G	verified_plus_frequency	C at 0.021 and G at 0.000			
+rs2287019	GIPR	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs41423247	NR3C1	C	G	G>C	verified_named_allele	NR3C1 BclI: corrected to the plus strand (E-182, 2026-11-29)	minus	46718	de377a59b9225d643d30d8a28cc75465ad5d27f043cc7c16c209f5fb9d68d553
+rs6295	HTR1A	G	C	C>A/G	read_as_plus_unconfirmed	HTR1A C(-1019)G, a palindromic pair at a minus-strand gene; promoter position with no MANE letter	minus	52380	7430affe2d8709f87d3d0e7f643ea749e99a88b7b2014034c90017d841fe6430
+rs2230912	P2RX7	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs2070874	IL4	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs20541	IL13	A	G	A>C/G/T	verified_plus_frequency	A at 0.270 and T at 0.000			
+rs2069837	IL6	G	A	A>C/G	verified_plus_frequency	G at 0.120 and C at 0.000			
+rs231775	CTLA4	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs7997012	HTR2A	G	A	A>C/G/T	verified_plus_frequency	G at 0.727 and C at 0.000			
+rs1801028	DRD2	C	G	G>C	verified_named_allele	DRD2 S311C: corrected to the plus strand (E-182, 2026-11-29)	minus	65153	b4aa92aa45f83a6443faa71754dd8c835480483ead7d359149a46021a9f79821
+rs116855232	NUDT15	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs10885122	ADRA2A	G	T	T>C/G	verified_plus_frequency	G at 0.697 and C at 0.000			
+rs2191349	DGKB-TMEM195	T	G	G>C/T	verified_plus_letters	T is an allele of G>C/T and A is not			
+rs17561	IL1A	A	C	C>A/G/T	verified_plus_frequency	A at 0.217 and T at 0.000			
+rs1800469	TGFB1	A	G	A>C/G/T	verified_plus_frequency	A at 0.368 and T at 0.000			
+rs2243250	IL4	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs2854464	ACVR1B	A	C	A>C/G	verified_plus_letters	A is an allele of A>C/G and T is not			
+rs1408799	TYRP1	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs2733831	TYRP1	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs1476679	ZCWPW1	T	C	C>A/T	verified_plus_frequency	T at 0.789 and A at 0.000			
+rs10792832	PICALM	G	A	A>C/G/T	verified_plus_frequency	G at 0.687 and C at 0.000			
+rs28834970	PTK2B	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs2070744	NOS3	C	T	C>G/T	verified_plus_frequency	C at 0.234 and G at 0.000			
+rs2070951	NR3C2	C	G	G>A/C/T	complemented	NR3C2 c.-2G>C: the source paper's G allele (van Leeuwen 2010, PMID 20855654) is coding-strand G, plus-strand C; letters complemented (owner, P1.1c)	minus	103364	e506f09b8474d2515bfd6094faab13b404a670936393bda5e535de2929840701
+rs6347	SLC6A3	C	T	T>A/C/G	verified_plus_frequency	C at 0.299 and G at 0.000			
+rs2287780	MTRR	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs2010963	VEGFA	C	G	C>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	128921	db9e6d69d1221870a563e3a83a1a454fa71fccd7a3f18b5adaa7da6960ace1f0
+rs738409	PNPLA3	G	C	C>A/G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	84985	c71e0f8e04c4f820230ee9de6bca3a68d36a1edf1db624c86902e047c3900930
+rs5082	APOA2	G	A	G>A/C/T	verified_plus_frequency	G at 0.237 and C at 0.000			
+rs2106261	ZFHX3	T	C	C>A/G/T	verified_plus_frequency	T at 0.248 and A at 0.000			
+rs10033464	PITX2	T	G	T>G	verified_plus_letters	T is an allele of T>G and A is not			
+rs3093024	CCR6	A	G	A>G/T	verified_plus_frequency	A at 0.382 and T at 0.000			
+rs9268839	HLA-DRB1	G	C	A>C/G	read_as_plus_unconfirmed	HLA-DRB1 region, a palindromic pair with no gene in dbSNP	none	74745	2c9222dccf8dc8cda51d9551f8f0a5d040bb980105aec7015d0f79696d6ef820
+rs2074158	DHX58	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs1799864	CCR2	A	G	G>A/T	verified_plus_frequency	A at 0.154 and T at 0.000			
+rs909253	LTA/TNF	G	A	A>C/G/T	verified_plus_frequency	G at 0.390 and C at 0.000			
+rs1801270	CDKN1A (p21)	C	A	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs1058808	ERBB2 (HER2)	G	C	C>A/G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	238762	10d80201879203eb322af4ffdb73465dad467f88ff49a1267d2ed9612cb38cfd
+rs1799929	NAT2	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1041981	LTA	A	C	C>A	verified_plus_letters	A is an allele of C>A and T is not			
+rs1051730	CHRNA3	A	G	G>A/C/T	verified_plus_frequency	A at 0.168 and T at 0.000			
+rs16969968	CHRNA5	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs5746136	SOD2	T	C	C>A/G/T	verified_plus_frequency	T at 0.306 and A at 0.000			
+rs2275913	IL17A	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs763780	IL17F	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs3024505	IL10	A	G	G>A/C/T	verified_plus_frequency	A at 0.086 and T at 0.000			
+rs1004819	IL23R	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs2241766	ADIPOQ	G	T	T>A/C/G	verified_plus_frequency	G at 0.151 and C at 0.000			
+rs1501299	ADIPOQ	T	G	G>A/C/T	verified_plus_frequency	T at 0.300 and A at 0.000			
+rs7754840	CDKAL1	C	G	G>A/C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	81773	8466d9879466d3a795f6ace57a5a060a142983f6f123c18ca22000f02ae15dea
+rs6815464	MAEA	C	G	C>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	46506	b8fb93e81fb9c18e6bed4c3a08590f61cd247201111da635dc0407b9367687a8
+rs391300	SRR	C	T	T>A/C/G	verified_plus_frequency	C at 0.554 and G at 0.000			
+rs1024611	CCL2	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs4253778	PPARA	C	G	G>C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	59735	23675b4c590b8b8c4dcea687ac3111a710f64b55aefcafcbf3e4e2609ad84fe1
+rs2070673	CYP2E1	A	T	A>T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	61575	4334f2f0a559898b07d78ff7c930315de1858c2f185b6606ee22bd9d65b5a05f
+rs1801197	CALCR	G	A	A>C/G/T	verified_plus_frequency	G at 0.544 and C at 0.000			
+rs2229616	MC4R	T	C	C>A/G/T	verified_plus_frequency	T at 0.016 and A at 0.000			
+rs6857	TOMM40	T	C	C>A/G/T	verified_plus_frequency	T at 0.110 and A at 0.000			
+rs8176746	ABO	T	G	G>A/C/T	verified_plus_frequency	T at 0.153 and A at 0.000			
+rs9379832	MICA	A	G	A>C/G/T	verified_plus_frequency	A at 0.621 and T at 0.000			
+rs113993960	CFTR	DEL	INS		not_assessable	no single-letter site or no single-letter risk allele			
+rs75961395	CFTR	A	G	G>A/T	verified_plus_frequency	A is observed (5.3e-05) and T never is			
+rs78655421	CFTR	A	G	G>A/C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	109969	6853fb61cacb7b48ab3c67898a41afa31edc62c6ee7eea08c323104394ceba1a
+rs121908769	CFTR	A	G		not_assessable	no single-letter site or no single-letter risk allele			
+rs121909001	CFTR	G	C		not_assessable	no single-letter site or no single-letter risk allele			
+rs334	HBB	A	T	T>A/C/G	verified_named_allele	MANE NM_000518.5:c.20A>T p.Glu7Val (HbS): the T of the transcript is plus A, the row's risk letter	minus	99481	c19b02b9906fea8cb94e7e1e7f5a280bb06e9efed3aebbb1116d5c515e80b849
+rs11549407	HBB	A	G	G>A/C/T	verified_plus_frequency	A is observed (0.0002) and T never is			
+rs33930165	HBB	T	C	C>A/G/T	verified_plus_frequency	T is observed (0.0034) and A never is			
+rs28929474	SERPINA1	T	C	C>A/G/T	verified_plus_frequency	T is observed (0.004) and A never is			
+rs17580	SERPINA1	A	T	T>A	verified_named_allele	MANE NM_000295.5:c.863A>T p.Glu288Val (the S allele, legacy Glu264Val): plus A, the row's risk letter	minus	113817	f56270c540c37bc8e3257a6d532cddf555b3f36479cf554f59a5f8a1873acf02
+rs5030858	PAH	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs5030849	PAH	T	C	C>A/G/T	verified_plus_frequency	T is observed (0.0002) and A never is			
+rs76763715	GBA	C	T	T>C/G	verified_plus_frequency	C is observed (0.0006) and G never is			
+rs421016	GBA	G	A	A>C/G	verified_plus_frequency	G is observed (0.0034) and C never is			
+rs61752717	MEFV	C	T	T>A/C/G	verified_plus_frequency	C is observed (0.0002) and G never is			
+rs28940579	MEFV	G	A	A>C/G/T	verified_plus_frequency	G is observed (0.0002) and C never is			
+rs3743930	MEFV	G	C	C>A/G/T	verified_named_allele	MANE NM_000243.3:c.442G>C p.Glu148Gln: plus G, the row's risk letter	minus	83889	02a209f36d41dfb2f9004050c7afd108ec96bf38535ae1117354e6c1ee73e763
+rs76151636	ATP7B	T	G	G>A/T	verified_plus_frequency	T is observed (0.0002) and A never is			
+rs1061472	ATP7B	C	T	T>A/C/G	verified_plus_frequency	C at 0.502 and G at 0.000			
+rs1800546	ALDOB	G	C	C>G/T	verified_named_allele	MANE NM_000035.4:c.448G>C p.Ala150Pro (legacy A149P): plus G, the row's risk letter	minus	45755	ea308b6f9f38b73c871110e0e5b90a3a1a56b02ed5b7d6b3007d8d1bb22de7c1
+rs75391579	GALT	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs28940279	ASPA	C	T	A>C	verified_plus_letters	C is an allele of A>C and G is not			
+rs1050828	G6PD	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1050829	G6PD	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs80359550	BRCA2	DEL	INS		not_assessable	no single-letter site or no single-letter risk allele			
+rs121912745	SLC4A1	A	G	G>A/C/T	read_as_plus_unconfirmed	SLC4A1 (re-keyed in RC4a from rs121912747, which dbSNP merged into it, with the carrier panel): the risk letter A and its complement T are both registered ALTs and no frequency is committed	minus	54638	d76affde0a74380ef1fa9f7f651947eaf2533c4ae890cc572c6646b98bc30f89
+rs120074118	SMPD1	DEL	INS		not_assessable	no single-letter site or no single-letter risk allele			
+rs77931234	ACADM	G	A	A>C/G	verified_plus_frequency	G is observed (0.001) and C never is			
+rs111033313	SLC26A4	G	A	A>C/G	verified_plus_frequency	G is observed (0.00019) and C never is			
+rs5742904	APOB	T	C	C>A/G/T	verified_plus_frequency	T is observed (0.00069) and A never is			
+rs688	LDLR	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs6467	CYP21A2	G	C	C>A/G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	94452	ccf972120bf06237a4f35e88d22d5c2f5882b473551bade336b15e0e71420f59
+rs34637584	LRRK2	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs356219	SNCA	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs823118	RAB7L1/PARK16	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs121912442	SOD1	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs3923809	BTBD9	A	G	A>G	verified_plus_letters	A is an allele of A>G and T is not			
+rs2651899	PRDM16	C	T	T>A/C/G	verified_plus_frequency	C at 0.529 and G at 0.000			
+rs1143679	ITGAM	A	G	G>A/T	verified_plus_frequency	A at 0.085 and T at 0.000			
+rs6897932	IL7R	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs10488631	TNPO3 / IRF5	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs12498742	SLC2A9	A	G	A>C/G	verified_plus_letters	A is an allele of A>C/G and T is not			
+rs965513	FOXE1	A	G	A>C/G/T	verified_plus_frequency	A at 0.200 and T at 0.000			
+rs179247	TSHR	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs11887534	ABCG8	C	G	G>A/C	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	87186	5f1f92fd98f9ca1f4de988c967045d5836e24373d143b91b6f58ae888a34ed7b
+rs505922	ABO	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs11614913	MIR196A2	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs4773144	COL4A1	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs17042171	PITX2	A	C	C>A	verified_plus_letters	A is an allele of C>A and T is not			
+rs10911021	GLUL	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs2237892	KCNQ1	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs2237895	KCNQ1	C	A	A>C/T	verified_plus_letters	C is an allele of A>C/T and G is not			
+rs5215	KCNJ11	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs10994336	ANK3	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1344706	ZNF804A	A	C	A>C/G/T	verified_plus_frequency	A at 0.695 and T at 0.000			
+rs110402	CRHR1	A	G	G>A/C/T	verified_plus_frequency	A at 0.561 and T at 0.000			
+rs6557168	ESR1	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs747650	DDB2	C	T	C>A/G/T	verified_plus_frequency	C at 0.605 and G at 0.000			
+rs77036831	HLA-DR4 region	A	G		not_assessable	no single-letter site or no single-letter risk allele			
+rs524952	GJD2	A	T	T>A/C	read_as_plus_unconfirmed	GJD2 region, a palindromic pair with no gene in dbSNP	none	48650	19efe5ece9a963ce01e1af08f49c27d365df046b89cda364c8db98e1795c3099
+rs3939286	IL33	T	C	T>A/C	verified_plus_frequency	T at 0.267 and A at 0.000			
+rs1837253	TSLP	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs13118928	HHIP	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs6017342	HNF4A	C	A	A>C/G/T	verified_plus_frequency	C at 0.722 and G at 0.000			
+rs3736228	LRP5	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs143383	GDF5	A	G	G>A/C/T	verified_plus_frequency	A at 0.453 and T at 0.000			
+rs1800012	COL1A1	A	C	C>A/G	verified_plus_letters	A is an allele of C>A/G and T is not			
+rs12722	COL5A1	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs219780	CLDN14	C	T	C>A/G/T	verified_plus_frequency	C at 0.865 and G at 0.000			
+rs77924615	UMOD	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs7521902	WNT4	A	C	C>A/G/T	verified_plus_frequency	A at 0.276 and T at 0.000			
+rs7574	PCOS-associated	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs3918290	DPYD	T	C	C>A/G/T	verified_plus_frequency	T is observed (0.003) and A never is			
+rs55886062	DPYD	C	A	A>C/T	verified_plus_letters	C is an allele of A>C/T and G is not			
+rs67376798	DPYD	A	T	T>A	verified_named_allele	MANE NM_000110.4:c.2846A>T p.Asp949Val: plus A, the row's risk letter	minus	67464	42484cc1a361db7e016d861c0da2ccd9b3fdace38e0389bd93843735e38a78a4
+rs1799807	BCHE	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs2395029	HLA-B*57:01	G	T	T>G	verified_plus_letters	G is an allele of T>G and C is not			
+rs2395185	HLA-DRB1*03:01 tag	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs2244613	CES1	G	T	G>A/C/T	verified_plus_frequency	G at 0.333 and C at 0.000			
+rs10427255	TGFBR2 region	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs72921001	OR6A2	C	A	C>A/G	verified_plus_frequency	C at 0.676 and G at 0.000			
+rs4481887	OR2M7	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs1801222	CUBN	A	G	A>C/G/T	verified_plus_frequency	A at 0.201 and T at 0.000			
+rs4588	GC	G	T	G>A/C/T	verified_plus_frequency	G at 0.792 and C at 0.000			
+rs174546	FADS1	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs10462020	PER3	G	A	T>G	verified_plus_letters	G is an allele of T>G and C is not			
+rs9349379	PHACTR1	G	A	A>C/G/T	verified_plus_frequency	G at 0.377 and C at 0.000			
+rs6725887	WDR12	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs17249754	ATP2B1	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs2249105	CEP68	A	G	A>G	verified_plus_letters	A is an allele of A>G and T is not			
+rs1378942	CSK	C	A	C>A/G/T	verified_plus_frequency	C at 0.755 and G at 0.000			
+rs1530440	CABCOCO1	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs2107595	HDAC9	A	G	G>A/C/T	verified_plus_frequency	A at 0.253 and T at 0.000			
+rs17609940	ANKS1A	G	C	G>A/C	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	49209	2ea9c46686d52f8a72e7652178d28d88f9358d0c80f54005a106af0ccf08e477
+rs1746048	CXCL12	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs2972146	IRS1	G	T	G>A/C/T	verified_plus_frequency	G at 0.194 and C at 0.000			
+rs10440833	CDKAL1	T	A	T>A/G	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	55096	c3299b6e65768a559bc05287f7f5167be5dfc3080bdff66796502c30c1f32d2d
+rs17036101	PPARG	G	A	G>A/T	verified_plus_letters	G is an allele of G>A/T and C is not			
+rs9300039	11p12 region	C	A	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs9472138	VEGFA	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1421085	FTO	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs10936599	MYNN/TERC	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs10069690	TERT-CLPTM1L	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs889312	MAP3K1	C	A	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs13387042	TNRC9 region	A	G	A>C/G/T	verified_plus_frequency	A at 0.474 and T at 0.000			
+rs3817198	LSP1	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs9344026	TERT/CLPTM1L	C	G	G>A/T	needs_recuration	TERT/CLPTM1L: the risk letter C is not an allele of the site; its complement is the reference	other gene: LOC112267962 plus	13394	7b33c0debeff450614f22f880231d9eeacef6cfefc91da42a6756a41c17708c2
+rs910873	PIGU	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs2284063	PVT1/8q24	A	G	A>C/G	verified_plus_letters	A is an allele of A>C/G and T is not			
+rs9271192	HLA-DRB5/DRB1	C	A	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs190982	MEF2C	A	G	G>A/C	verified_plus_letters	A is an allele of G>A/C and T is not			
+rs1893592	UBASH3A	A	C	A>C/G	verified_plus_letters	A is an allele of A>C/G and T is not			
+rs763361	CD226	T	C	T>A/C/G	verified_plus_frequency	T at 0.531 and A at 0.000			
+rs17716942	KCNH7	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs6822844	KIAA1109	T	G	G>C/T	verified_plus_letters	T is an allele of G>C/T and A is not			
+rs6457617	HLA-DQB1	T	C	C>A/T	verified_plus_frequency	T at 0.535 and A at 0.000			
+rs3129934	HLA-DRB1	T	C	T>A/C/G	verified_plus_frequency	T at 0.139 and A at 0.000			
+rs2858331	HLA-DQA1	G	A	A>C/G/T	verified_plus_frequency	G at 0.490 and C at 0.000			
+rs7619173	ITIH3	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs7902091	18q22 region	C	T	C>A/T	verified_plus_letters	C is an allele of C>A/T and G is not			
+rs1545843	SLC6A15	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs12552	OLFM4	A	G	A>C/G/T	verified_plus_frequency	A at 0.382 and T at 0.000			
+rs9530139	B3GLCT	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs2522833	PCLO	C	T	A>C	verified_plus_letters	C is an allele of A>C and G is not			
+rs10994337	ANK3	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs885479	MC1R	A	G	G>A/C/T	verified_plus_frequency	A at 0.191 and T at 0.000			
+rs12821256	KITLG	T	C	T>A/C/G	verified_plus_frequency	T at 0.968 and A at 0.000			
+rs7170869	OCA2-HERC2	A	G	A>G	verified_plus_letters	A is an allele of A>G and T is not			
+rs4778232	OCA2	C	T	C>A/G/T	verified_plus_frequency	C at 0.411 and G at 0.000			
+rs11932595	CLOCK	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs1042714	ADRB2	G	C	G>A/C/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	95559	21f34a39fb9a1e8575811a4ee00626a530dbb6feddd994a51daac4962d036019
+rs2059807	INSR/AR	A	G	A>C/G/T	verified_plus_frequency	A at 0.385 and T at 0.000			
+rs10822873	HK1	T	C	C>G/T	verified_plus_letters	T is an allele of C>G/T and A is not			
+rs4654748	NBPF3	C	T	C>A/G/T	verified_plus_frequency	C at 0.625 and G at 0.000			
+rs9420907	OBFC1	C	A	C>A/G/T	verified_plus_frequency	C at 0.223 and G at 0.000			
+rs1799750	MMP1	INS	DEL		not_assessable	no single-letter site or no single-letter risk allele			
+rs4805834	CEP89	C	T	T>A/C	verified_plus_letters	C is an allele of T>A/C and G is not			
+rs675209	RNF186 region	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs7216389	ORMDL3	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs2284033	IL2RB	G	A	G>A/C	verified_plus_frequency	G at 0.571 and C at 0.000			
+rs7639618	DVL3	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs2230806	ABCA1	C	T	C>A/G/T	verified_plus_frequency	C at 0.560 and G at 0.000			
+rs1042031	APOB	T	C	C>A/G/T	verified_plus_frequency	T at 0.128 and A at 0.000			
+rs17321515	TRIB1	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			
+rs10468017	LIPC	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1864163	CETP	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs7178572	HMG20A	G	A	A>C/G	verified_plus_frequency	G at 0.526 and C at 0.000			
+rs4506565	TCF7L2	T	A	A>G/T	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	69586	c3d51208cfdfdbc32c4d2b0c3b7b9945c4529f74073161d9747a14e570e4a569
+rs9402576	CDKAL1	G	A	A>G	verified_plus_letters	G is an allele of A>G and C is not			
+rs4848534	ALS2CR12	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs2363956	ANKLE1	T	G	T>G	verified_plus_letters	T is an allele of T>G and A is not			
+rs17632542	KLK3	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs4444235	BMP4	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs9929218	CDH1	G	A	G>A/C	verified_plus_frequency	G at 0.742 and C at 0.000			
+rs10411210	RHPN2	C	T	C>T	verified_plus_letters	C is an allele of C>T and G is not			
+rs3802842	11q23.1	C	A	C>A	verified_plus_letters	C is an allele of C>A and G is not			
+rs7086803	VTI1A	A	G	G>A	verified_plus_letters	A is an allele of G>A and T is not			
+rs2853677	TERT	G	A	G>A/C/T	verified_plus_frequency	G at 0.388 and C at 0.000			
+rs9543325	13q22.1 region	C	T	C>G/T	verified_plus_frequency	C at 0.541 and G at 0.000			
+rs2251219	PBRM1	T	C	T>A/C/G	verified_plus_frequency	T at 0.677 and A at 0.000			
+rs6498169	CLEC16A	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs9657904	CBLB	T	C	T>A/C/G	verified_plus_frequency	T at 0.701 and A at 0.000			
+rs7522462	KIF21B	G	A	G>A	verified_plus_letters	G is an allele of G>A and C is not			
+rs4915077	VAV3	C	T	T>C/G	verified_plus_frequency	C at 0.133 and G at 0.000			
+rs2235544	DIO1	A	C	C>A/G/T	verified_plus_frequency	A at 0.460 and T at 0.000			
+rs3771166	IL1RL1	G	A	G>A/C/T	verified_plus_frequency	G at 0.639 and C at 0.000			
+rs2305480	GSDMB	G	A	G>A/C/T	verified_plus_frequency	G at 0.713 and C at 0.000			
+rs1426654	SLC24A5	A	G	A>C/G/T	verified_plus_frequency	A at 0.438 and T at 0.000			
+rs6058017	ASIP	A	G	A>C/G/T	verified_plus_frequency	A at 0.676 and T at 0.000			
+rs2733832	TYRP1	C	T	C>A/G/T	verified_plus_frequency	C at 0.779 and G at 0.000			
+rs1800462	TPMT	G	C	C>G	verified_named_allele	MANE NM_000367.5:c.238G>C p.Ala80Pro (TPMT*2): plus G, the row's risk letter	minus	53076	878b5ad80661fceb9e7623d42598f88e42f48e1a828cf412b9864cc2b9d4216c
+rs225014	DIO2	C	T	T>C	verified_plus_letters	C is an allele of T>C and G is not			
+rs1041983	NAT2	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs1208	NAT2	G	A	G>A/C/T	verified_plus_frequency	G at 0.323 and C at 0.000			
+rs1799724	TNFA	T	C	C>T	verified_plus_letters	T is an allele of C>T and A is not			
+rs12896399	SLC24A4	T	G	G>A/T	verified_plus_frequency	T at 0.261 and A at 0.000			
+rs916977	HERC2	T	C	T>A/C/G	verified_plus_frequency	T at 0.611 and A at 0.000			
+rs4988300	LRP5	G	T	G>T	verified_plus_letters	G is an allele of G>T and C is not			
+rs1544410	VDR	C	T	C>A/G/T	verified_plus_frequency	C at 0.704 and G at 0.000			
+rs1131665	IRF7	T	C	T>C	verified_plus_letters	T is an allele of T>C and A is not			
+rs744166	STAT3	G	A	A>C/G/T	verified_plus_frequency	G at 0.493 and C at 0.000			
+rs555607708	CHEK2	DEL	INS		not_assessable	no single-letter site or no single-letter risk allele			
+rs2066847	NOD2	INS	DEL		not_assessable	no single-letter site or no single-letter risk allele			
+rs1800206	PPARA	G	C	C>G	verified_plus_gene	the gene is on the plus strand in dbSNP	plus	140199	a9334ec4eb43f44183d7f1e8f9244c5c42ea678211aeb6efa2fe1b0c5c29da90
+rs80338942	GJB2	DEL	INS		not_assessable	no single-letter site or no single-letter risk allele			
+rs20455	KIF6	G	A	A>C/G/T	verified_plus_frequency	G at 0.540 and C at 0.000			
+rs1902023	UGT2B15	A	C	A>C	verified_plus_letters	A is an allele of A>C and T is not			
+rs743572	CYP17A1	G	A	A>G/T	verified_plus_letters	G is an allele of A>G/T and C is not			

@@ -1,0 +1,48 @@
+{
+  "gene": "DIP2B",
+  "disease_names": [
+    "FRA12A fragile site (rare folate-sensitive), associated with neurodevelopmental impairment"
+  ],
+  "inheritance": "Unclear; expanded alleles were found in affected people and in unaffected carriers",
+  "catalog_motif": "(GGC)*",
+  "source_motif_and_strand": "Winnepenninckx 2007 counts CGG repeat units in the 5' UTR of DIP2B; CGG and GGC are frames of the same strand, so catalog units map 1:1. Catalog reference tract is 7 units (21 bp), inside the paper's control range (6-23, most common allele 6).",
+  "band_basis": "OBSERVED RANGE from one paper; the paper defines no intermediate or pathogenic range.",
+  "bands": [
+    [
+      0,
+      5,
+      "indeterminate"
+    ],
+    [
+      6,
+      23,
+      "normal"
+    ],
+    [
+      24,
+      null,
+      "indeterminate"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Winnepenninckx B et al., Am J Hum Genet 2007, 'CGG-repeat expansion in the DIP2B gene is associated with the fragile site FRA12A on chromosome 12q13.1' (title checked)",
+      "pmid_or_url": "PMID 17236128 (PMC1785358)",
+      "quote": "revealed 13 different alleles, with a range of 6-23 CGG-repeat units; the most common allele contained 6 repeats",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. In 70 controls (140 chromosomes)."
+    },
+    {
+      "source": "Winnepenninckx B et al., Am J Hum Genet 2007 (same paper)",
+      "pmid_or_url": "PMID 17236128 (PMC1785358)",
+      "quote": "exceeded that in control individuals (250 bp) by at least 400-600 bp",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Applies to the expanded allele in unaffected FRA12A carriers; in the two patients the expansion exceeded the normal length by about 800-900 bp. So expansions are hundreds of units, in both affected people and unaffected carriers."
+    }
+  ],
+  "caveats": "The only source defines a control range and states that expanded alleles are hundreds of base pairs longer; it defines no intermediate or pathogenic count, and expanded alleles also occur in unaffected carriers (methylated or unmethylated), so a count cannot predict disease. Methylation status of the expansion differed between people (methylated in the two patients; one unmethylated carrier had increased DIP2B expression), and methylation is invisible to a repeat count. The cohort survey (Sci Rep 2021) lists a population minimum-maximum of 8-120 units at this locus, wider than the 6-23 control range, which was recorded as context only.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Control alleles (6-23 = up to 69 bp) fit in a read. Expanded alleles are at least about 650-1,150 bp in total (a 250 bp control allele plus 400-900 bp), well beyond a read and likely beyond the fragment, so short reads can only flag 'expanded, lower bound'. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "No source defines a pathogenic count; do not label expansions pathogenic.",
+    "Sci Rep 2021 cohort range (8-120) versus 2007 control range (6-23): different cohorts and methods; unresolved."
+  ]
+}

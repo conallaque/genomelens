@@ -1,0 +1,382 @@
+genetic_id	period	country	group_id	date_mean_bp	publication
+Hum1.SG	Mesolithic	Norway	Norway_Mesolithic	9364	GüntherJakobssonPLoSBiol2018
+Hum2.SG	Mesolithic	Norway	Norway_Mesolithic	9364	GüntherJakobssonPLoSBiol2018
+I0011.AG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7564	MathiesonReichNature2015
+I0012.AG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7598	MathiesonReichNature2015
+I0013.AG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7722	MathiesonReichNature2015
+I0014.AG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7686	MathiesonReichNature2015
+I0015.AG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7710	MathiesonReichNature2015
+I0017.AG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7624	MathiesonReichNature2015
+I0017.SG	Mesolithic	Sweden	Sweden_Mesolithic_HG	7624	LazaridisKrauseNature2014
+MotalaAA.AG	Mesolithic	Sweden	Sweden_Mesolithic	7599	MittnikKrauseNatComm2018
+NEO1.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6934	AllentoftWillerslevNature2024
+NEO122.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	8160	AllentoftWillerslevNature2024
+NEO123.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	8249	AllentoftWillerslevNature2024
+NEO13.SG	Mesolithic	Denmark	Denmark_EarlyMesolithic_Maglemose	9604	AllentoftWillerslevNature2024
+NEO17.SG	Mesolithic	Norway	Norway_Mesolithic	9384	AllentoftWillerslevNature2024
+NEO18.SG	Mesolithic	Sweden	Sweden_Mesolithic	9830	AllentoftWillerslevNature2024
+NEO19.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	8268	AllentoftWillerslevNature2024
+NEO254.SG	Mesolithic	Denmark	Denmark_EarlyMesolithic_Maglemose	10420	AllentoftWillerslevNature2024
+NEO260.SG	Mesolithic	Sweden	Sweden_EN_LateMesolithic	6012	AllentoftWillerslevNature2024
+NEO27.SG	Mesolithic	Sweden	Sweden_Mesolithic	9648	AllentoftWillerslevNature2024
+NEO3.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6300	AllentoftWillerslevNature2024
+NEO568.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6457	AllentoftWillerslevNature2024
+NEO569.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6351	AllentoftWillerslevNature2024
+NEO570.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6701	AllentoftWillerslevNature2024
+NEO583.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7297	AllentoftWillerslevNature2024
+NEO586.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7307	AllentoftWillerslevNature2024
+NEO587.SG	Mesolithic	Denmark	Denmark_EarlyMesolithic_Maglemose	7575	AllentoftWillerslevNature2024
+NEO589.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	7548	AllentoftWillerslevNature2024
+NEO598.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6316	AllentoftWillerslevNature2024
+NEO600.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	7868	AllentoftWillerslevNature2024
+NEO645.SG	Mesolithic	Denmark	Denmark_EN-oWHG	6056	AllentoftWillerslevNature2024
+NEO679.SG	Mesolithic	Sweden	Sweden_LateMesolithic_Ertebolle	6862	AllentoftWillerslevNature2024
+NEO683.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	7724	AllentoftWillerslevNature2024
+NEO732.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7086	AllentoftWillerslevNature2024
+NEO733.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7086	AllentoftWillerslevNature2024
+NEO745.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6983	AllentoftWillerslevNature2024
+NEO746.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7171	AllentoftWillerslevNature2024
+NEO747.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6908	AllentoftWillerslevNature2024
+NEO748.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7274	AllentoftWillerslevNature2024
+NEO749.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7096	AllentoftWillerslevNature2024
+NEO751.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6563	AllentoftWillerslevNature2024
+NEO759.SG	Mesolithic	Denmark	Denmark_EarlyMesolithic_Maglemose	9167	AllentoftWillerslevNature2024
+NEO791.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	7100	AllentoftWillerslevNature2024
+NEO814.SG	Mesolithic	Denmark	Denmark_Mesolithic	7305	AllentoftWillerslevNature2024
+NEO822.SG	Mesolithic	Denmark	Denmark_Mesolithic	7176	AllentoftWillerslevNature2024
+NEO852.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6564	AllentoftWillerslevNature2024
+NEO853.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6253	AllentoftWillerslevNature2024
+NEO855.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6574	AllentoftWillerslevNature2024
+NEO856.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7128	AllentoftWillerslevNature2024
+NEO91.SG	Mesolithic	Denmark	Denmark_EarlyMesolithic_Maglemose	9112	AllentoftWillerslevNature2024
+NEO930.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	7253	AllentoftWillerslevNature2024
+NEO932.SG	Mesolithic	Denmark	Denmark_MM_Kongemose	7575	AllentoftWillerslevNature2024
+NEO941.SG	Mesolithic	Denmark	Denmark_LateMesolithic_Ertebolle	6733	AllentoftWillerslevNature2024
+NEO960.SG	Mesolithic	Denmark	Denmark_EN_N_TRB	6060	AllentoftWillerslevNature2024
+SF12.SG	Mesolithic	Sweden	Sweden_Mesolithic	8895	GüntherJakobssonPLoSBiol2018
+AVL001.SG	Neolithic	Denmark	Denmark_N	5165	SeersholmSikoraNature2024
+Ajvide52.SG	Neolithic	Sweden	Sweden_PittedWare	4700	SkoglundJakobssonScience2014
+Ajvide53.SG	Neolithic	Sweden	Sweden_PittedWare	4700	SkoglundJakobssonScience2014
+Ajvide58.SG	Neolithic	Sweden	Sweden_PittedWare	4700	SkoglundJakobssonScience2014
+Ajvide70.SG	Neolithic	Sweden	Sweden_PittedWare	4700	SkoglundJakobssonScience2014
+CGG106001.SG	Neolithic	Sweden	Sweden_N	4958	SeersholmSikoraNature2024
+FRA002.SG	Neolithic	Sweden	Sweden_N	5173	SeersholmSikoraNature2024
+FRA003.SG	Neolithic	Sweden	Sweden_N	4928	SeersholmSikoraNature2024
+FRA005.SG	Neolithic	Sweden	Sweden_N	4958	SeersholmSikoraNature2024
+FRA006.SG	Neolithic	Sweden	Sweden_N	4966	SeersholmSikoraNature2024
+FRA007.SG	Neolithic	Sweden	Sweden_N	5084	SeersholmSikoraNature2024
+FRA010.SG	Neolithic	Sweden	Sweden_N	5153	SeersholmSikoraNature2024
+FRA011.SG	Neolithic	Sweden	Sweden_N	5081	SeersholmSikoraNature2024
+FRA012.SG	Neolithic	Sweden	Sweden_N	5133	SeersholmSikoraNature2024
+FRA013.SG	Neolithic	Sweden	Sweden_N	4966	SeersholmSikoraNature2024
+FRA014.SG	Neolithic	Sweden	Sweden_N	4932	SeersholmSikoraNature2024
+FRA015.SG	Neolithic	Sweden	Sweden_N	4991	SeersholmSikoraNature2024
+FRA020.SG	Neolithic	Sweden	Sweden_N	4918	SeersholmSikoraNature2024
+FRA021.SG	Neolithic	Sweden	Sweden_N	5046	SeersholmSikoraNature2024
+FRA022.SG	Neolithic	Sweden	Sweden_N	5014	SeersholmSikoraNature2024
+FRA023.SG	Neolithic	Sweden	Sweden_N	5050	SeersholmSikoraNature2024
+FRA024.SG	Neolithic	Sweden	Sweden_N	4933	SeersholmSikoraNature2024
+FRA025.SG	Neolithic	Sweden	Sweden_N	4959	SeersholmSikoraNature2024
+FRA026.SG	Neolithic	Sweden	Sweden_N	4958	SeersholmSikoraNature2024
+FRA027.SG	Neolithic	Sweden	Sweden_N	4919	SeersholmSikoraNature2024
+FRA028.SG	Neolithic	Sweden	Sweden_N	4955	SeersholmSikoraNature2024
+FRA029.SG	Neolithic	Sweden	Sweden_N	4955	SeersholmSikoraNature2024
+FRA030.SG	Neolithic	Sweden	Sweden_N	4939	SeersholmSikoraNature2024
+FRA031.SG	Neolithic	Sweden	Sweden_N	4950	SeersholmSikoraNature2024
+FRA032.SG	Neolithic	Sweden	Sweden_N	4937	SeersholmSikoraNature2024
+FRA035.SG	Neolithic	Sweden	Sweden_N	4950	SeersholmSikoraNature2024
+FRA037.SG	Neolithic	Sweden	Sweden_N	4925	SeersholmSikoraNature2024
+FRA038.SG	Neolithic	Sweden	Sweden_N	4925	SeersholmSikoraNature2024
+FRA039.SG	Neolithic	Sweden	Sweden_N	4933	SeersholmSikoraNature2024
+FRA040.SG	Neolithic	Sweden	Sweden_N	4991	SeersholmSikoraNature2024
+FRA041.SG	Neolithic	Sweden	Sweden_N	4955	SeersholmSikoraNature2024
+FRA042.SG	Neolithic	Sweden	Sweden_N	4932	SeersholmSikoraNature2024
+FRA043.SG	Neolithic	Sweden	Sweden_N	4866	SeersholmSikoraNature2024
+FRA101.SG	Neolithic	Sweden	Sweden_N	4921	SeersholmSikoraNature2024
+FRA102.SG	Neolithic	Sweden	Sweden_N	5165	SeersholmSikoraNature2024
+FRA103.SG	Neolithic	Sweden	Sweden_N	5000	SeersholmSikoraNature2024
+FRA104.SG	Neolithic	Sweden	Sweden_N	4928	SeersholmSikoraNature2024
+FRA105.SG	Neolithic	Sweden	Sweden_N	4755	SeersholmSikoraNature2024
+FRA106.SG	Neolithic	Sweden	Sweden_N	5113	SeersholmSikoraNature2024
+FRA107.SG	Neolithic	Sweden	Sweden_N	5000	SeersholmSikoraNature2024
+FRA108.SG	Neolithic	Sweden	Sweden_N	4844	SeersholmSikoraNature2024
+FRA201.SG	Neolithic	Sweden	Sweden_Fralsegarden_EBA-oSteppe1	4322	SeersholmSikoraNature2024
+FRA202.SG	Neolithic	Sweden	Sweden_Fralsegarden_EBA-oSteppe1	4348	SeersholmSikoraNature2024
+Gok4.SG	Neolithic	Sweden	Sweden_N	4950	SeersholmSikoraNature2024
+Gokhem4.SG	Neolithic	Sweden	Sweden_MN	4924	SkoglundJakobssonScience2014
+Gokhem5.SG	Neolithic	Sweden	Sweden_MN	5084	SkoglundJakobssonScience2014
+Gokhem7.SG	Neolithic	Sweden	Sweden_MN_TRB	4755	SkoglundJakobssonScience2014
+HJE002.SG	Neolithic	Sweden	Sweden_N	5162	SeersholmSikoraNature2024
+HJE003.SG	Neolithic	Sweden	Sweden_N	4950	SeersholmSikoraNature2024
+HJE004.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE005.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE006.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE007.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE008.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE009.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE010.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE011.SG	Neolithic	Sweden	Sweden_N	5075	SeersholmSikoraNature2024
+HJE012.SG	Neolithic	Sweden	Sweden_N	5160	SeersholmSikoraNature2024
+HJE014.SG	Neolithic	Sweden	Sweden_N	5000	SeersholmSikoraNature2024
+HOL001_Sweden.SG	Neolithic	Sweden	Sweden_N	4730	SeersholmSikoraNature2024
+HUN001_Sweden.SG	Neolithic	Sweden	Sweden_N	5175	SeersholmSikoraNature2024
+Ire8.SG	Neolithic	Sweden	Sweden_PittedWare-o	4575	SkoglundJakobssonScience2014
+Kvarlov5164.AG	Neolithic	Sweden	Sweden_MN	5746	MittnikKrauseNatComm2018
+LAN001_Sweden.SG	Neolithic	Sweden	Sweden_N	4929	SeersholmSikoraNature2024
+LAN002.SG	Neolithic	Sweden	Sweden_N	4967	SeersholmSikoraNature2024
+LAN003.SG	Neolithic	Sweden	Sweden_N	4966	SeersholmSikoraNature2024
+LAN004.SG	Neolithic	Sweden	Sweden_N	4977	SeersholmSikoraNature2024
+LAN005.SG	Neolithic	Sweden	Sweden_N	4939	SeersholmSikoraNature2024
+LAN006.SG	Neolithic	Sweden	Sweden_N	4928	SeersholmSikoraNature2024
+LAN007.SG	Neolithic	Sweden	Sweden_N	4950	SeersholmSikoraNature2024
+LAN008.SG	Neolithic	Sweden	Sweden_N	4950	SeersholmSikoraNature2024
+NAS003.SG	Neolithic	Sweden	Sweden_Nastegarden_Steppe-oSteppe2	4022	SeersholmSikoraNature2024
+NEO23.SG	Neolithic	Denmark	Denmark_EN	5492	AllentoftWillerslevNature2024
+NEO25.SG	Neolithic	Denmark	Denmark_MN	5085	AllentoftWillerslevNature2024
+NEO259.SG	Neolithic	Sweden	Sweden_N_MN_TRB	4915	AllentoftWillerslevNature2024
+NEO28.SG	Neolithic	Denmark	Denmark_EN	5485	AllentoftWillerslevNature2024
+NEO29.SG	Neolithic	Denmark	Denmark_EN	5521	AllentoftWillerslevNature2024
+NEO33.SG	Neolithic	Denmark	Denmark_MN-oWHG	5133	AllentoftWillerslevNature2024
+NEO36.SG	Neolithic	Sweden	Sweden_N_MN_TRB	5161	AllentoftWillerslevNature2024
+NEO38.SG	Neolithic	Sweden	Sweden_N_MN_TRB	5037	AllentoftWillerslevNature2024
+NEO39.SG	Neolithic	Sweden	Sweden_N_MN_TRB	5039	AllentoftWillerslevNature2024
+NEO41.SG	Neolithic	Denmark	Denmark_EN	5519	AllentoftWillerslevNature2024
+NEO43.SG	Neolithic	Denmark	Denmark_EN	5608	AllentoftWillerslevNature2024
+NEO44.SG	Neolithic	Sweden	Sweden_MN_C_BA	4391	AllentoftWillerslevNature2024
+NEO46.SG	Neolithic	Sweden	Sweden_EN	5609	AllentoftWillerslevNature2024
+NEO51.SG	Neolithic	Sweden	Sweden_MN_C_BA	4364	AllentoftWillerslevNature2024
+NEO564.SG	Neolithic	Denmark	Denmark_EN	5519	AllentoftWillerslevNature2024
+NEO566.SG	Neolithic	Denmark	Denmark_EN	5340	AllentoftWillerslevNature2024
+NEO571.SG	Neolithic	Denmark	Denmark_EN	5495	AllentoftWillerslevNature2024
+NEO580.SG	Neolithic	Denmark	Denmark_MN_possible	4584	AllentoftWillerslevNature2024
+NEO594.SG	Neolithic	Denmark	Denmark_MN	5138	AllentoftWillerslevNature2024
+NEO595.SG	Neolithic	Denmark	Denmark_EN	5581	AllentoftWillerslevNature2024
+NEO597.SG	Neolithic	Denmark	Denmark_EN	5183	AllentoftWillerslevNature2024
+NEO599.SG	Neolithic	Denmark	Denmark_N_MN_TRB	5096	AllentoftWillerslevNature2024
+NEO601.SG	Neolithic	Denmark	Denmark_EN	5768	AllentoftWillerslevNature2024
+NEO602.SG	Neolithic	Denmark	Denmark_EN	5136	AllentoftWillerslevNature2024
+NEO7.SG	Neolithic	Denmark	Denmark_EN_N_TRB	5223	AllentoftWillerslevNature2024
+NEO702.SG	Neolithic	Denmark	Denmark_EN	5262	AllentoftWillerslevNature2024
+NEO737.SG	Neolithic	Denmark	Denmark_LN	4124	AllentoftWillerslevNature2024
+NEO738.SG	Neolithic	Denmark	Denmark_LN	4201	AllentoftWillerslevNature2024
+NEO744.SG	Neolithic	Denmark	Denmark_EN	5406	AllentoftWillerslevNature2024
+NEO753.SG	Neolithic	Denmark	Denmark_EN	5523	AllentoftWillerslevNature2024
+NEO757.SG	Neolithic	Denmark	Denmark_EN	5412	AllentoftWillerslevNature2024
+NEO790.SG	Neolithic	Denmark	Denmark_EN	5693	AllentoftWillerslevNature2024
+NEO792.SG	Neolithic	Denmark	Denmark_N_MN_TRB	4451	AllentoftWillerslevNature2024
+NEO795.SG	Neolithic	Denmark	Denmark_EN	5315	AllentoftWillerslevNature2024
+NEO861.SG	Neolithic	Denmark	Denmark_LN	4068	AllentoftWillerslevNature2024
+NEO865.SG	Neolithic	Denmark	Denmark_EN	5392	AllentoftWillerslevNature2024
+NEO866.SG	Neolithic	Denmark	Denmark_EN	5412	AllentoftWillerslevNature2024
+NEO870.SG	Neolithic	Denmark	Denmark_LN	4210	AllentoftWillerslevNature2024
+NEO875.SG	Neolithic	Denmark	Denmark_N_TRB	4156	AllentoftWillerslevNature2024
+NEO876.SG	Neolithic	Denmark	Denmark_LN	4340	AllentoftWillerslevNature2024
+NEO886.SG	Neolithic	Denmark	Denmark_EN	5417	AllentoftWillerslevNature2024
+NEO888.SG	Neolithic	Denmark	Denmark_EN	5345	AllentoftWillerslevNature2024
+NEO891.SG	Neolithic	Denmark	Denmark_EN	5674	AllentoftWillerslevNature2024
+NEO896.SG	Neolithic	Denmark	Denmark_EN	5402	AllentoftWillerslevNature2024
+NEO898.SG	Neolithic	Denmark	Denmark_MN-oWHG	5167	AllentoftWillerslevNature2024
+NEO92.SG	Neolithic	Denmark	Denmark_LN	4173	AllentoftWillerslevNature2024
+NEO925.SG	Neolithic	Denmark	Denmark_EN_N_TRB	5175	AllentoftWillerslevNature2024
+NEO933.SG	Neolithic	Denmark	Denmark_EN	5402	AllentoftWillerslevNature2024
+NEO935.SG	Neolithic	Denmark	Denmark_EN	5204	AllentoftWillerslevNature2024
+NEO942.SG	Neolithic	Denmark	Denmark_EN	5547	AllentoftWillerslevNature2024
+NEO943.SG	Neolithic	Denmark	Denmark_N_TRB	4574	AllentoftWillerslevNature2024
+NEO945.SG	Neolithic	Denmark	Denmark_EN	5399	AllentoftWillerslevNature2024
+NEO961.SG	Neolithic	Denmark	Denmark_MN	5132	AllentoftWillerslevNature2024
+NEO962.SG	Neolithic	Denmark	Denmark_EN-oWHG	5792	AllentoftWillerslevNature2024
+RISE1280.SG	Neolithic	Denmark	Denmark_SingleGraveCulture	4226	EgfjordAllentoftPLoSOne2021
+RISE1283.SG	Neolithic	Denmark	Denmark_Djursland_SingleGraveCulture	4383	EgfjordAllentoftPLoSOne2021
+RISE42.SG	Neolithic	Denmark	Denmark_LN-o	4021	AllentoftWillerslevNature2015
+RISE61.SG	Neolithic	Denmark	Denmark_MN-2	4569	AllentoftWillerslevNature2015
+RISE71.SG	Neolithic	Denmark	Denmark_LN	4040	AllentoftWillerslevNature2015
+RISE94.SG	Neolithic	Sweden	Sweden_BattleAxe	4487	AllentoftWillerslevNature2015
+RISE98.SG	Neolithic	Sweden	Sweden_LN	4082	AllentoftWillerslevNature2015
+ROS001.SG	Neolithic	Sweden	Sweden_Rossberga_N	5053	SeersholmSikoraNature2024
+ROS002.SG	Neolithic	Sweden	Sweden_Rossberga_N	5146	SeersholmSikoraNature2024
+ROS003.SG	Neolithic	Sweden	Sweden_Rossberga_N	5084	SeersholmSikoraNature2024
+ROS004.SG	Neolithic	Sweden	Sweden_Rossberga_N	4994	SeersholmSikoraNature2024
+ROS007.SG	Neolithic	Sweden	Sweden_Rossberga_N	5053	SeersholmSikoraNature2024
+ROS008_Sweden.SG	Neolithic	Sweden	Sweden_Rossberga_N	4955	SeersholmSikoraNature2024
+ROS014.SG	Neolithic	Sweden	Sweden_Rossberga_N	5017	SeersholmSikoraNature2024
+ROS016.SG	Neolithic	Sweden	Sweden_Rossberga_N	4915	SeersholmSikoraNature2024
+ROS018.SG	Neolithic	Sweden	Sweden_Rossberga_N	5148	SeersholmSikoraNature2024
+ROS021.SG	Neolithic	Sweden	Sweden_Rossberga_N	5156	SeersholmSikoraNature2024
+ROS023.SG	Neolithic	Sweden	Sweden_Rossberga_N	5115	SeersholmSikoraNature2024
+ROS024.SG	Neolithic	Sweden	Sweden_Rossberga_N	5052	SeersholmSikoraNature2024
+ROS025_Sweden.SG	Neolithic	Sweden	Sweden_Rossberga_N	5131	SeersholmSikoraNature2024
+ROS026.SG	Neolithic	Sweden	Sweden_Rossberga_N	4729	SeersholmSikoraNature2024
+ROS027.SG	Neolithic	Sweden	Sweden_Rossberga_N_HG	4698	SeersholmSikoraNature2024
+ROS029.SG	Neolithic	Sweden	Sweden_Rossberga_N	5178	SeersholmSikoraNature2024
+ROS030.SG	Neolithic	Sweden	Sweden_Rossberga_N	5075	SeersholmSikoraNature2024
+ROS032.SG	Neolithic	Sweden	Sweden_Rossberga_N	4950	SeersholmSikoraNature2024
+ROS033.SG	Neolithic	Sweden	Sweden_Rossberga_N	5135	SeersholmSikoraNature2024
+ROS036.SG	Neolithic	Sweden	Sweden_Rossberga_N	5122	SeersholmSikoraNature2024
+ROS038.SG	Neolithic	Sweden	Sweden_Rossberga_N	5138	SeersholmSikoraNature2024
+ROS039.SG	Neolithic	Sweden	Sweden_Rossberga_N	5182	SeersholmSikoraNature2024
+Steigen.SG	Neolithic	Norway	Norway_N	5857	GüntherJakobssonPLoSBiol2018
+Syltholm1.SG	Neolithic	Denmark	Denmark_EN_LateMesolithic	5746	JensenSchroederNatComm2019
+VK531.SG	Neolithic	Norway	Norway_LN_BA	4347	MargaryanWillerslevNature2020
+ajv28.SG	Neolithic	Sweden	Sweden_PittedWare	4829	CoutinhoJakobssonAJBA2020
+ajv36.SG	Neolithic	Sweden	Sweden_PittedWare	4924	CoutinhoJakobssonAJBA2020
+ajv54.SG	Neolithic	Sweden	Sweden_PittedWare	4849	MalmströmJakobssonProcBiolSci2019
+ans003.SG	Neolithic	Sweden	Sweden_Megalithic	5282	Sánchez-QuintoJakobssonPNAS2019
+ans005.SG	Neolithic	Sweden	Sweden_Megalithic	5367	Sánchez-QuintoJakobssonPNAS2019
+ans014.SG	Neolithic	Sweden	Sweden_Megalithic	5111	Sánchez-QuintoJakobssonPNAS2019
+ans016.SG	Neolithic	Sweden	Sweden_Megalithic	4705	Sánchez-QuintoJakobssonPNAS2019
+ans017.SG	Neolithic	Sweden	Sweden_Megalithic	5053	Sánchez-QuintoJakobssonPNAS2019
+ber1.SG	Neolithic	Sweden	Sweden_C_BA	4483	MalmströmJakobssonProcBiolSci2019
+ber2.SG	Neolithic	Sweden	Sweden_C_BA	4492	MalmströmJakobssonProcBiolSci2019
+fra001.SG	Neolithic	Sweden	Sweden_N	5038	SeersholmSikoraNature2024
+fra004.SG	Neolithic	Sweden	Sweden_N	5144	SeersholmSikoraNature2024
+fra009.SG	Neolithic	Sweden	Sweden_N	5091	SeersholmSikoraNature2024
+gok020.SG	Neolithic	Sweden	Sweden_N_possible	4925	SeersholmSikoraNature2024
+hem005.SG	Neolithic	Sweden	Sweden_PittedWare	5178	CoutinhoJakobssonAJBA2020
+oll007.SG	Neolithic	Sweden	Sweden_C_BA	4617	MalmströmJakobssonProcBiolSci2019
+ros005_renamed.SG	Neolithic	Sweden	Sweden_TRB	4955	MalmströmJakobssonProcBiolSci2019
+ros012.SG	Neolithic	Sweden	Sweden_Rossberga_N_possible	4950	SeersholmSikoraNature2024
+ros3.SG	Neolithic	Sweden	Sweden_TRB	5084	MalmströmJakobssonProcBiolSci2019
+vbj001.SG	Neolithic	Sweden	Sweden_PittedWare	4675	CoutinhoJakobssonAJBA2020
+vbj002.SG	Neolithic	Sweden	Sweden_PittedWare	4780	CoutinhoJakobssonAJBA2020
+vbj003.SG	Neolithic	Sweden	Sweden_PittedWare	4879	CoutinhoJakobssonAJBA2020
+vbj004.SG	Neolithic	Sweden	Sweden_PittedWare	4702	CoutinhoJakobssonAJBA2020
+vbj008_d.SG	Neolithic	Sweden	Sweden_PittedWare	4663	CoutinhoJakobssonAJBA2020
+vbj014.SG	Neolithic	Sweden	Sweden_PittedWare	4802	CoutinhoJakobssonAJBA2020
+vbj015.SG	Neolithic	Sweden	Sweden_PittedWare	4865	CoutinhoJakobssonAJBA2020
+vbj017.SG	Neolithic	Sweden	Sweden_PittedWare	4864	CoutinhoJakobssonAJBA2020
+FIR001.SG	Bronze Age	Sweden	Sweden_Firsesten_Steppe-oSteppe2	3031	SeersholmSikoraNature2024
+FRA301.SG	Bronze Age	Sweden	Sweden_Fralsegarden_EBA-oSteppe2	3966	SeersholmSikoraNature2024
+FRA302.SG	Bronze Age	Sweden	Sweden_Fralsegarden_EBA-oSteppe2	3937	SeersholmSikoraNature2024
+NAS001.SG	Bronze Age	Sweden	Sweden_Nastegarden_Steppe-oSteppe2	3766	SeersholmSikoraNature2024
+NAS002.SG	Bronze Age	Sweden	Sweden_Nastegarden_Steppe-oSteppe2	3960	SeersholmSikoraNature2024
+NAS004.SG	Bronze Age	Sweden	Sweden_Nastegarden_Steppe-oSteppe2	3644	SeersholmSikoraNature2024
+NAS005.SG	Bronze Age	Sweden	Sweden_Nastegarden_Steppe-oSteppe2	3688	SeersholmSikoraNature2024
+NEO220.SG	Bronze Age	Sweden	Sweden_LN_EBA	3941	AllentoftWillerslevNature2024
+NEO221.SG	Bronze Age	Sweden	Sweden_LN_EBA	3653	AllentoftWillerslevNature2024
+NEO223.SG	Bronze Age	Sweden	Sweden_LN_EBA-o	3923	AllentoftWillerslevNature2024
+NEO224.SG	Bronze Age	Sweden	Sweden_LN_EBA	3874	AllentoftWillerslevNature2024
+NEO225.SG	Bronze Age	Sweden	Sweden_LN_EBA	3703	AllentoftWillerslevNature2024
+NEO226.SG	Bronze Age	Sweden	Sweden_LN_EBA	3716	AllentoftWillerslevNature2024
+NEO227.SG	Bronze Age	Sweden	Sweden_LN_EBA	3879	AllentoftWillerslevNature2024
+NEO228.SG	Bronze Age	Sweden	Sweden_LN_EBA	3796	AllentoftWillerslevNature2024
+NEO261.SG	Bronze Age	Sweden	Sweden_LN	3966	AllentoftWillerslevNature2024
+NEO52.SG	Bronze Age	Sweden	Sweden_LN	3783	AllentoftWillerslevNature2024
+NEO563.SG	Bronze Age	Denmark	Denmark_EBA	3380	AllentoftWillerslevNature2024
+NEO590.SG	Bronze Age	Denmark	Denmark_EBA	3271	AllentoftWillerslevNature2024
+NEO735.SG	Bronze Age	Denmark	Denmark_LN	3973	AllentoftWillerslevNature2024
+NEO739.SG	Bronze Age	Denmark	Denmark_LN	3983	AllentoftWillerslevNature2024
+NEO752.SG	Bronze Age	Denmark	Denmark_LN	3759	AllentoftWillerslevNature2024
+NEO815.SG	Bronze Age	Denmark	Denmark_EBA	3430	AllentoftWillerslevNature2024
+NEO857.SG	Bronze Age	Denmark	Denmark_LN	3661	AllentoftWillerslevNature2024
+NEO860.SG	Bronze Age	Denmark	Denmark_LN	3836	AllentoftWillerslevNature2024
+NEO872.SG	Bronze Age	Denmark	Denmark_N_TRB	3993	AllentoftWillerslevNature2024
+NEO878.SG	Bronze Age	Denmark	Denmark_LN	3997	AllentoftWillerslevNature2024
+NEO93.SG	Bronze Age	Denmark	Denmark_LN	3743	AllentoftWillerslevNature2024
+NEO934.SG	Bronze Age	Denmark	Denmark_LN	3808	AllentoftWillerslevNature2024
+NEO946.SG	Bronze Age	Denmark	Denmark_BA	3123	AllentoftWillerslevNature2024
+NEO951.SG	Bronze Age	Denmark	Denmark_EBA	3271	AllentoftWillerslevNature2024
+RISE175.SG	Bronze Age	Sweden	Sweden_BA	3233	AllentoftWillerslevNature2015
+RISE179.SG	Bronze Age	Sweden	Sweden_LN	3843	AllentoftWillerslevNature2015
+RISE207.SG	Bronze Age	Sweden	Sweden_BA	3344	AllentoftWillerslevNature2015
+RISE21.SG	Bronze Age	Denmark	Denmark_BA	3301	AllentoftWillerslevNature2015
+RISE210.SG	Bronze Age	Sweden	Sweden_BA	3312	AllentoftWillerslevNature2015
+RISE276.SG	Bronze Age	Denmark	Denmark_LBA	2612	AllentoftWillerslevNature2015
+RISE47.SG	Bronze Age	Denmark	Denmark_BA	3380	AllentoftWillerslevNature2015
+RISE97.SG	Bronze Age	Sweden	Sweden_LN	3895	AllentoftWillerslevNature2015
+VK214.SG	Bronze Age	Denmark	Denmark_LN_BA	3838	MargaryanWillerslevNature2020
+oll009.SG	Bronze Age	Sweden	Sweden_N_LN	3787	MalmströmJakobssonProcBiolSci2019
+oll010.SG	Bronze Age	Sweden	Sweden_N_LN	3704	MalmströmJakobssonProcBiolSci2019
+VK213.SG	Iron Age	Denmark	Denmark_IA	1561	MargaryanWillerslevNature2020
+VK390.SG	Iron Age	Norway	Norway_IA	1450	MargaryanWillerslevNature2020
+VK391.SG	Iron Age	Norway	Norway_IA	1450	MargaryanWillerslevNature2020
+VK418.SG	Iron Age	Norway	Norway_IA	1600	MargaryanWillerslevNature2020
+VK521.SG	Iron Age	Denmark	Denmark_IA	1650	MargaryanWillerslevNature2020
+VK522.SG	Iron Age	Sweden	Sweden_IA-2	1550	MargaryanWillerslevNature2020
+VK523.SG	Iron Age	Norway	Norway_IA	1450	MargaryanWillerslevNature2020
+VK532.SG	Iron Age	Denmark	Denmark_IA	1850	MargaryanWillerslevNature2020
+VK579.SG	Iron Age	Sweden	Sweden_IA-1	1650	MargaryanWillerslevNature2020
+VK582.SG	Iron Age	Denmark	Denmark_IA	1900	MargaryanWillerslevNature2020
+hvr009.SG	Iron Age	Norway	Norway_PreViking	1813	Rodríguez-VarelaGötherströmCell2023
+lov001.SG	Iron Age	Sweden	Sweden_Viking	1450	Rodríguez-VarelaGötherströmCell2023
+rtp003.SG	Iron Age	Sweden	Sweden_Viking	1475	Rodríguez-VarelaGötherströmCell2023
+snb018.SG	Iron Age	Sweden	Sweden_IA	1475	Rodríguez-VarelaGötherströmCell2023
+ven001_viking.SG	Iron Age	Sweden	Sweden_PreViking	1350	Rodríguez-VarelaGötherströmCell2023
+CGG100415.SG	Medieval	Denmark	Denmark_Medieval	525	BarrieWillerslevNature2024
+CGG100441.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG100442.SG	Medieval	Denmark	Denmark_Medieval	600	BarrieWillerslevNature2024
+CGG100445.SG	Medieval	Denmark	Denmark_EarlyModern	400	BarrieWillerslevNature2024
+CGG100481.SG	Medieval	Denmark	Denmark_Medieval	525	BarrieWillerslevNature2024
+CGG100493.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100497.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG100498.SG	Medieval	Denmark	Denmark_Medieval	525	BarrieWillerslevNature2024
+CGG100501.SG	Medieval	Denmark	Denmark_Medieval	825	BarrieWillerslevNature2024
+CGG100507.SG	Medieval	Denmark	Denmark_Medieval	775	BarrieWillerslevNature2024
+CGG100512.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100513.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100539.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100545.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100651.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100653.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100678.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100679.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100682.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100683.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100686.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100687.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100689.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100691.SG	Medieval	Denmark	Denmark_Medieval	600	BarrieWillerslevNature2024
+CGG100692.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100700.SG	Medieval	Denmark	Denmark_Medieval	600	BarrieWillerslevNature2024
+CGG100747.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100748.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100749.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100750.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100751.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100759.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100802.SG	Medieval	Denmark	Denmark_Medieval	600	BarrieWillerslevNature2024
+CGG100820.SG	Medieval	Denmark	Denmark_Medieval	600	BarrieWillerslevNature2024
+CGG100908.SG	Medieval	Denmark	Denmark_Medieval	600	BarrieWillerslevNature2024
+CGG100914.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG100918.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100920.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG100921.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100926.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG100951.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG101680.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101689.SG	Medieval	Denmark	Denmark_Medieval	475	BarrieWillerslevNature2024
+CGG101691.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101808.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101809.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101811.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101813.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101822.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101825.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG101827.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101829.SG	Medieval	Denmark	Denmark_Medieval	550	BarrieWillerslevNature2024
+CGG101833.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101835.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101837.SG	Medieval	Denmark	Denmark_Medieval	550	BarrieWillerslevNature2024
+CGG101838.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101839.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101842.SG	Medieval	Denmark	Denmark_Medieval	550	BarrieWillerslevNature2024
+CGG101843.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101845.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101850.SG	Medieval	Denmark	Denmark_Medieval	575	BarrieWillerslevNature2024
+CGG101854.SG	Medieval	Denmark	Denmark_Medieval	475	BarrieWillerslevNature2024
+CGG101855.SG	Medieval	Denmark	Denmark_Medieval	800	BarrieWillerslevNature2024
+CGG101857.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101864.SG	Medieval	Denmark	Denmark_Medieval	625	BarrieWillerslevNature2024
+CGG101873.SG	Medieval	Denmark	Denmark_Medieval	550	BarrieWillerslevNature2024
+VK113.SG	Medieval	Norway	Norway_Medieval-o	750	MargaryanWillerslevNature2020
+VK114.SG	Medieval	Norway	Norway_Medieval	750	MargaryanWillerslevNature2020
+VK116.SG	Medieval	Norway	Norway_Medieval	750	MargaryanWillerslevNature2020
+VK117.SG	Medieval	Norway	Norway_Medieval	750	MargaryanWillerslevNature2020
+VK118.SG	Medieval	Norway	Norway_Medieval	750	MargaryanWillerslevNature2020
+VK124.SG	Medieval	Norway	Norway_Medieval	750	MargaryanWillerslevNature2020
+VK388.SG	Medieval	Norway	Norway_Viking	800	MargaryanWillerslevNature2020
+vik_urm160.SG	Medieval	Sweden	Sweden_Viking	798	KrzewińskaGötherströmCurrBiol2018
+wes001.SG	Medieval	Sweden	Sweden_Medieval	800	Rodríguez-VarelaGötherströmCell2023
+wes003.SG	Medieval	Sweden	Sweden_Medieval	800	Rodríguez-VarelaGötherströmCell2023
+wes004.SG	Medieval	Sweden	Sweden_Medieval	800	Rodríguez-VarelaGötherströmCell2023
+wes005.SG	Medieval	Sweden	Sweden_Medieval	800	Rodríguez-VarelaGötherströmCell2023
+wes007.SG	Medieval	Sweden	Sweden_Medieval	738	Rodríguez-VarelaGötherströmCell2023

@@ -1,0 +1,26 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_wt1_wagr",
+ "record": {"gene": "WT1", "disease": "WAGR spectrum disorder (11p13 deletion including WT1 and PAX6)"},
+ "name": "WAGR spectrum disorder (deletion of the 11p13 region including WT1 and PAX6)",
+ "short": "WAGR spectrum disorder (11p13 deletion)",
+ "description": {
+  "text": "WAGR spectrum disorder is caused by a deletion of part of chromosome 11, in the region called 11p13, that removes the WT1 gene and the neighboring PAX6 gene, and sometimes other genes. In a registry, families reported kidney and urinary tract malformations in 30 of 78 people (38.5%) and kidney failure in 17 of 68 (25.0%).",
+  "claims": ["g5-wt1wagr-02", "g5-wt1wagr-03"]
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see the larger deletion of part of chromosome 11 that causes this condition, so it cannot say whether the deletion is present or absent.",
+   "claims": ["g5-wt1wagr-02"]
+  },
+  {
+   "text": "Every person with this condition has the deletion, so a result with no WT1 variant found says nothing about it.",
+   "claims": ["g5-wt1wagr-02"]
+  },
+  {
+   "text": "The urinary figures come from a registry in which families reported the findings themselves, and they were not checked against medical records. A later combined study of 114 patients reports that such frequencies are in line with those of a medically validated group.",
+   "claims": ["g5-wt1wagr-03", "g5-wt1wagr-02"]
+  }
+ ],
+ "reviewer_notes": "DOSAGE not-assessed entry: no readings and no variant_filter (the checker enforces both). No ClinGen row exists for this pair (g5-wt1wagr-01 is a NOT_FOUND search, 'ClinGen rows exist only for Wilms tumor 1 and Denys-Drash'); the STRONG grade is derived from the 114-patient combined study (g5-wt1wagr-02) and the 91-person registry (g5-wt1wagr-03). The two urinary figures printed, malformations of the kidneys and urinary tract 30 of 78 (38.5%) and kidney failure 17 of 68 (25.0%), are caregiver-reported (g5-wt1wagr-03 caveat) and the third blind spot says so, with the caveat's own note that the combined study found them in line with a medically validated cohort. Not used: the registry's sex-split percentages (53.1% and 28.3%), because the column order is the dossier's reading of a flattened table; the Potocki-Shaffer dual diagnosis (6.1%) and the LMO2 finding in g5-wt1wagr-02; the cryptorchidism and hypospadias counts. 'CAKUT' is spelled out as malformations of the kidneys and urinary tract; 'WAGR' is the condition's name and no row expands it, so it is not expanded. 'Every person with this condition has the deletion' is the definitional statement of g5-wt1wagr-02's caveat ('by definition 100% deletion'). A person can carry a small WT1 variant (uro_wt1_dds) or this deletion; the screen reads only the first, so a clean WT1 result never excludes this entry."
+}

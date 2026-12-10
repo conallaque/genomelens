@@ -1,0 +1,64 @@
+{
+  "gene": "C9ORF72",
+  "disease_names": [
+    "C9orf72-related frontotemporal dementia and/or amyotrophic lateral sclerosis (C9orf72-FTD/ALS)"
+  ],
+  "inheritance": "AD, with age-dependent reduced penetrance",
+  "catalog_motif": "(GGCCCC)*",
+  "source_motif_and_strand": "GeneReviews counts G4C2 = GGGGCC repeats (the disease/sense strand motif). C9orf72 lies on the minus strand, so the catalog's hg38-forward string GGCCCC is the reverse complement of GGGGCC and one catalog unit = one G4C2 unit; counts map 1:1. Catalog reference tract is 3 units (18 bp), inside the chapter's normal range (2-24). Catalog variant type is RareRepeat.",
+  "bands": [
+    [
+      0,
+      1,
+      "indeterminate"
+    ],
+    [
+      2,
+      24,
+      "normal"
+    ],
+    [
+      25,
+      60,
+      "indeterminate"
+    ],
+    [
+      61,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, C9orf72 Frontotemporal Dementia and/or Amyotrophic Lateral Sclerosis (Last Update: Last Update: December 17, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK268647/",
+      "quote": "Normal. Range from 2 to 24 G4C2 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, C9orf72 Frontotemporal Dementia and/or Amyotrophic Lateral Sclerosis (Last Update: Last Update: December 17, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK268647/",
+      "quote": "Uncertain significance. Range from 25 to 60 G4C2 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: repeats in this range are rare and typically do not segregate in families; the shortest reported to cosegregate in white blood cells was 47, and in that person brain regions showed a pool of short and long (over 1100) expansions, pointing to somatic mosaicism."
+    },
+    {
+      "source": "GeneReviews, C9orf72 Frontotemporal Dementia and/or Amyotrophic Lateral Sclerosis (Last Update: Last Update: December 17, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK268647/",
+      "quote": "Pathogenic. Range from 61 to >4000 of G4C2 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: expansions over 60 show age-dependent reduced penetrance."
+    },
+    {
+      "source": "Genome Res 2017, ExpansionHunter validation on C9orf72 (PMID 28887402; title checked via Europe PMC)",
+      "pmid_or_url": "PMID 28887402 (PMC5668946)",
+      "quote": "the lower bound was less than 30 repeats and the upper bound was greater than 30 repeats",
+      "how_read": "Read directly (Europe PMC full text). This is the EH validation's own pathogenic cutoff of 30 repeats, used to define 'gray' calls. It is NOT the chapter's cutoff and is recorded only to show a different convention exists; it is not used in the bands."
+    }
+  ],
+  "caveats": "GeneReviews: repeat size measured in leukocyte DNA does not provide prognostic information (presence of disease, age of onset or severity). Expansions show somatic instability and marked between-tissue differences, so blood is not neuronal length; size also drifts with age. Short expansions can be tissue mosaics of short and very long alleles. Pure-G4C2 versus interrupted structure has not been demonstrated for expansions. The chapter notes that sequence-based panels, exome and genome sequencing cannot detect the expansion.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 6-bp motif, a 150 bp read holds at most about 25 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. A 150 bp read holds about 25 G4C2 units, so even the 25-60 'uncertain' range exceeds a read; every pathogenic allele (61 and up = 366 bp and up, typically hundreds to thousands) is beyond the fragment, so the honest output is 'at least this many', never an exact count (the program's OUTSIDE_CALLER_RANGE). The EH paper itself validated against RP-PCR and Southern blot and treated calls whose interval straddled 30 repeats as gray. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Chapter treats 25-60 as uncertain; the EH validation paper used 30 as the pathogenic cutoff. Which convention should the report show? Bands follow the chapter.",
+    "Is 'indeterminate' for 25-60 right, or does the owner want no_consensus given the two conventions?"
+  ]
+}

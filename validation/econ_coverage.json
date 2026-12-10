@@ -1,0 +1,1272 @@
+{
+ "_what_this_is": "Executable lines of each real econ/ module, and how many the golden synthetic run and the test suite run (python -m tools.dev.econ_coverage). The total that neither runs may only fall; --check enforces it.",
+ "python": "3.13",
+ "total": {
+  "executable": 51784,
+  "golden": 33144,
+  "suite": 50158,
+  "unrun": 1611
+ },
+ "modules": {
+  "econ/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/adapters/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/adapters/audit_coverage.py": {
+   "executable": 298,
+   "golden": 250,
+   "suite": 294,
+   "unrun": 3
+  },
+  "econ/adapters/audit_models.py": {
+   "executable": 260,
+   "golden": 254,
+   "suite": 258,
+   "unrun": 2
+  },
+  "econ/adapters/audit_pgx.py": {
+   "executable": 133,
+   "golden": 118,
+   "suite": 128,
+   "unrun": 5
+  },
+  "econ/adapters/audit_validation_ledger.py": {
+   "executable": 60,
+   "golden": 60,
+   "suite": 60,
+   "unrun": 0
+  },
+  "econ/adapters/facts.py": {
+   "executable": 57,
+   "golden": 57,
+   "suite": 57,
+   "unrun": 0
+  },
+  "econ/adapters/partner.py": {
+   "executable": 123,
+   "golden": 112,
+   "suite": 123,
+   "unrun": 0
+  },
+  "econ/adapters/registry.py": {
+   "executable": 216,
+   "golden": 151,
+   "suite": 214,
+   "unrun": 2
+  },
+  "econ/adapters/research_alport.py": {
+   "executable": 264,
+   "golden": 101,
+   "suite": 254,
+   "unrun": 10
+  },
+  "econ/adapters/research_dpyd.py": {
+   "executable": 71,
+   "golden": 27,
+   "suite": 71,
+   "unrun": 0
+  },
+  "econ/adapters/research_iron_cvd.py": {
+   "executable": 316,
+   "golden": 120,
+   "suite": 313,
+   "unrun": 3
+  },
+  "econ/adapters/research_lifetime_timing.py": {
+   "executable": 338,
+   "golden": 217,
+   "suite": 337,
+   "unrun": 1
+  },
+  "econ/adapters/research_pediatric.py": {
+   "executable": 136,
+   "golden": 58,
+   "suite": 136,
+   "unrun": 0
+  },
+  "econ/adapters/research_pgx.py": {
+   "executable": 800,
+   "golden": 632,
+   "suite": 800,
+   "unrun": 0
+  },
+  "econ/adapters/rows.py": {
+   "executable": 294,
+   "golden": 250,
+   "suite": 294,
+   "unrun": 0
+  },
+  "econ/attribution/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/attribution/attribution_status.py": {
+   "executable": 44,
+   "golden": 36,
+   "suite": 43,
+   "unrun": 1
+  },
+  "econ/attribution/economic_attribution.py": {
+   "executable": 250,
+   "golden": 139,
+   "suite": 250,
+   "unrun": 0
+  },
+  "econ/attribution/producer_attribution.py": {
+   "executable": 504,
+   "golden": 429,
+   "suite": 483,
+   "unrun": 21
+  },
+  "econ/audit/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/audit/attribution_decision.py": {
+   "executable": 141,
+   "golden": 134,
+   "suite": 138,
+   "unrun": 3
+  },
+  "econ/audit/attribution_model.py": {
+   "executable": 220,
+   "golden": 194,
+   "suite": 212,
+   "unrun": 8
+  },
+  "econ/audit/attribution_v2.py": {
+   "executable": 200,
+   "golden": 84,
+   "suite": 197,
+   "unrun": 3
+  },
+  "econ/audit/cohort_contract.py": {
+   "executable": 179,
+   "golden": 138,
+   "suite": 162,
+   "unrun": 17
+  },
+  "econ/audit/cohort_pilot.py": {
+   "executable": 338,
+   "golden": 124,
+   "suite": 308,
+   "unrun": 30
+  },
+  "econ/audit/comparator_admissibility.py": {
+   "executable": 121,
+   "golden": 114,
+   "suite": 115,
+   "unrun": 6
+  },
+  "econ/audit/coverage_ledger.py": {
+   "executable": 109,
+   "golden": 56,
+   "suite": 108,
+   "unrun": 1
+  },
+  "econ/audit/eligibility_surfaces.py": {
+   "executable": 81,
+   "golden": 75,
+   "suite": 75,
+   "unrun": 6
+  },
+  "econ/audit/evidence_grade.py": {
+   "executable": 118,
+   "golden": 105,
+   "suite": 118,
+   "unrun": 0
+  },
+  "econ/audit/finding_disposition.py": {
+   "executable": 117,
+   "golden": 110,
+   "suite": 113,
+   "unrun": 4
+  },
+  "econ/audit/frontier_ledger.py": {
+   "executable": 170,
+   "golden": 166,
+   "suite": 166,
+   "unrun": 4
+  },
+  "econ/audit/model_coverage.py": {
+   "executable": 221,
+   "golden": 109,
+   "suite": 205,
+   "unrun": 16
+  },
+  "econ/audit/monetization.py": {
+   "executable": 152,
+   "golden": 146,
+   "suite": 150,
+   "unrun": 2
+  },
+  "econ/audit/no_value_reasons.py": {
+   "executable": 58,
+   "golden": 53,
+   "suite": 58,
+   "unrun": 0
+  },
+  "econ/audit/numeric_coverage.py": {
+   "executable": 227,
+   "golden": 216,
+   "suite": 219,
+   "unrun": 8
+  },
+  "econ/audit/pgx_evidence.py": {
+   "executable": 112,
+   "golden": 79,
+   "suite": 112,
+   "unrun": 0
+  },
+  "econ/audit/pgx_value.py": {
+   "executable": 59,
+   "golden": 44,
+   "suite": 59,
+   "unrun": 0
+  },
+  "econ/audit/portfolio_closure.py": {
+   "executable": 462,
+   "golden": 421,
+   "suite": 434,
+   "unrun": 28
+  },
+  "econ/audit/precision_gate.py": {
+   "executable": 104,
+   "golden": 96,
+   "suite": 101,
+   "unrun": 3
+  },
+  "econ/audit/psa_eligibility.py": {
+   "executable": 111,
+   "golden": 75,
+   "suite": 108,
+   "unrun": 3
+  },
+  "econ/audit/report_checks.py": {
+   "executable": 83,
+   "golden": 72,
+   "suite": 75,
+   "unrun": 8
+  },
+  "econ/audit/report_payload.py": {
+   "executable": 408,
+   "golden": 373,
+   "suite": 401,
+   "unrun": 7
+  },
+  "econ/audit/research_grade.py": {
+   "executable": 209,
+   "golden": 197,
+   "suite": 202,
+   "unrun": 7
+  },
+  "econ/audit/rrr_audit.py": {
+   "executable": 172,
+   "golden": 172,
+   "suite": 172,
+   "unrun": 0
+  },
+  "econ/audit/validation_ledger.py": {
+   "executable": 91,
+   "golden": 90,
+   "suite": 90,
+   "unrun": 1
+  },
+  "econ/audit/validation_matrix.py": {
+   "executable": 283,
+   "golden": 283,
+   "suite": 283,
+   "unrun": 0
+  },
+  "econ/audit/validation_profile.py": {
+   "executable": 145,
+   "golden": 144,
+   "suite": 144,
+   "unrun": 1
+  },
+  "econ/audit/value_transition.py": {
+   "executable": 130,
+   "golden": 0,
+   "suite": 117,
+   "unrun": 13
+  },
+  "econ/contracts.py": {
+   "executable": 204,
+   "golden": 204,
+   "suite": 204,
+   "unrun": 0
+  },
+  "econ/decisions/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/decisions/decision_economics.py": {
+   "executable": 281,
+   "golden": 259,
+   "suite": 273,
+   "unrun": 8
+  },
+  "econ/decisions/decision_registry.py": {
+   "executable": 175,
+   "golden": 151,
+   "suite": 175,
+   "unrun": 0
+  },
+  "econ/lifecourse/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/lifecourse/case_input.py": {
+   "executable": 115,
+   "golden": 0,
+   "suite": 109,
+   "unrun": 6
+  },
+  "econ/lifecourse/claims.py": {
+   "executable": 89,
+   "golden": 50,
+   "suite": 81,
+   "unrun": 8
+  },
+  "econ/lifecourse/confirmatory.py": {
+   "executable": 35,
+   "golden": 0,
+   "suite": 33,
+   "unrun": 2
+  },
+  "econ/lifecourse/counterfactual.py": {
+   "executable": 52,
+   "golden": 0,
+   "suite": 50,
+   "unrun": 2
+  },
+  "econ/lifecourse/diagnosis_timing.py": {
+   "executable": 87,
+   "golden": 0,
+   "suite": 79,
+   "unrun": 8
+  },
+  "econ/lifecourse/exposure_tree.py": {
+   "executable": 73,
+   "golden": 59,
+   "suite": 69,
+   "unrun": 4
+  },
+  "econ/lifecourse/family_ledger.py": {
+   "executable": 61,
+   "golden": 0,
+   "suite": 57,
+   "unrun": 4
+  },
+  "econ/lifecourse/option_value.py": {
+   "executable": 33,
+   "golden": 0,
+   "suite": 31,
+   "unrun": 2
+  },
+  "econ/lifecourse/population.py": {
+   "executable": 108,
+   "golden": 43,
+   "suite": 101,
+   "unrun": 7
+  },
+  "econ/lifecourse/status.py": {
+   "executable": 76,
+   "golden": 61,
+   "suite": 73,
+   "unrun": 3
+  },
+  "econ/lifecourse/streams.py": {
+   "executable": 154,
+   "golden": 0,
+   "suite": 137,
+   "unrun": 17
+  },
+  "econ/lifecourse/uncertainty.py": {
+   "executable": 81,
+   "golden": 0,
+   "suite": 70,
+   "unrun": 11
+  },
+  "econ/lifetime/__init__.py": {
+   "executable": 0,
+   "golden": 0,
+   "suite": 0,
+   "unrun": 0
+  },
+  "econ/lifetime/archetype_scorecard.py": {
+   "executable": 321,
+   "golden": 309,
+   "suite": 320,
+   "unrun": 1
+  },
+  "econ/lifetime/brca1/__init__.py": {
+   "executable": 0,
+   "golden": 0,
+   "suite": 0,
+   "unrun": 0
+  },
+  "econ/lifetime/brca1/decision_problem.py": {
+   "executable": 138,
+   "golden": 87,
+   "suite": 132,
+   "unrun": 6
+  },
+  "econ/lifetime/brca1/mortality_hr_audit.py": {
+   "executable": 108,
+   "golden": 85,
+   "suite": 98,
+   "unrun": 10
+  },
+  "econ/lifetime/brca1/penetrance.py": {
+   "executable": 132,
+   "golden": 0,
+   "suite": 117,
+   "unrun": 15
+  },
+  "econ/lifetime/brca1/states.py": {
+   "executable": 141,
+   "golden": 64,
+   "suite": 139,
+   "unrun": 2
+  },
+  "econ/lifetime/composed_mortality.py": {
+   "executable": 110,
+   "golden": 0,
+   "suite": 107,
+   "unrun": 3
+  },
+  "econ/lifetime/dataset_registry.py": {
+   "executable": 141,
+   "golden": 0,
+   "suite": 129,
+   "unrun": 12
+  },
+  "econ/lifetime/integration.py": {
+   "executable": 108,
+   "golden": 69,
+   "suite": 103,
+   "unrun": 5
+  },
+  "econ/lifetime/mortality.py": {
+   "executable": 78,
+   "golden": 0,
+   "suite": 69,
+   "unrun": 9
+  },
+  "econ/lifetime/outputs.py": {
+   "executable": 198,
+   "golden": 122,
+   "suite": 193,
+   "unrun": 5
+  },
+  "econ/lifetime/survival.py": {
+   "executable": 81,
+   "golden": 0,
+   "suite": 69,
+   "unrun": 12
+  },
+  "econ/methods/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/methods/cohort_simulator.py": {
+   "executable": 376,
+   "golden": 72,
+   "suite": 360,
+   "unrun": 16
+  },
+  "econ/methods/decision.py": {
+   "executable": 381,
+   "golden": 343,
+   "suite": 375,
+   "unrun": 6
+  },
+  "econ/methods/engine.py": {
+   "executable": 901,
+   "golden": 574,
+   "suite": 878,
+   "unrun": 23
+  },
+  "econ/methods/exposure_semantics.py": {
+   "executable": 202,
+   "golden": 179,
+   "suite": 201,
+   "unrun": 1
+  },
+  "econ/methods/expression_state.py": {
+   "executable": 139,
+   "golden": 71,
+   "suite": 125,
+   "unrun": 14
+  },
+  "econ/methods/frontier.py": {
+   "executable": 376,
+   "golden": 86,
+   "suite": 356,
+   "unrun": 20
+  },
+  "econ/methods/hema.py": {
+   "executable": 375,
+   "golden": 58,
+   "suite": 361,
+   "unrun": 14
+  },
+  "econ/methods/incremental_information.py": {
+   "executable": 111,
+   "golden": 55,
+   "suite": 92,
+   "unrun": 19
+  },
+  "econ/methods/intervention_effect.py": {
+   "executable": 168,
+   "golden": 147,
+   "suite": 166,
+   "unrun": 2
+  },
+  "econ/methods/markov.py": {
+   "executable": 216,
+   "golden": 201,
+   "suite": 209,
+   "unrun": 7
+  },
+  "econ/methods/modeled_uncertainty.py": {
+   "executable": 273,
+   "golden": 211,
+   "suite": 268,
+   "unrun": 5
+  },
+  "econ/methods/pce.py": {
+   "executable": 80,
+   "golden": 40,
+   "suite": 79,
+   "unrun": 1
+  },
+  "econ/methods/penetrance_horizon.py": {
+   "executable": 85,
+   "golden": 53,
+   "suite": 84,
+   "unrun": 1
+  },
+  "econ/methods/pool_inputs.py": {
+   "executable": 157,
+   "golden": 29,
+   "suite": 137,
+   "unrun": 20
+  },
+  "econ/methods/survival_evidence.py": {
+   "executable": 232,
+   "golden": 123,
+   "suite": 198,
+   "unrun": 34
+  },
+  "econ/methods/uncertainty_register.py": {
+   "executable": 161,
+   "golden": 24,
+   "suite": 148,
+   "unrun": 13
+  },
+  "econ/output/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/output/literature_draft.py": {
+   "executable": 63,
+   "golden": 0,
+   "suite": 57,
+   "unrun": 6
+  },
+  "econ/output/plain.py": {
+   "executable": 220,
+   "golden": 34,
+   "suite": 211,
+   "unrun": 9
+  },
+  "econ/parameters/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/parameters/cost_utility_registry.py": {
+   "executable": 314,
+   "golden": 280,
+   "suite": 313,
+   "unrun": 1
+  },
+  "econ/parameters/currency.py": {
+   "executable": 130,
+   "golden": 109,
+   "suite": 126,
+   "unrun": 4
+  },
+  "econ/parameters/external_cea.py": {
+   "executable": 178,
+   "golden": 160,
+   "suite": 177,
+   "unrun": 1
+  },
+  "econ/parameters/gene_anchors.py": {
+   "executable": 162,
+   "golden": 159,
+   "suite": 162,
+   "unrun": 0
+  },
+  "econ/parameters/params.py": {
+   "executable": 771,
+   "golden": 671,
+   "suite": 722,
+   "unrun": 49
+  },
+  "econ/parameters/pediatric_registry_values.py": {
+   "executable": 191,
+   "golden": 157,
+   "suite": 190,
+   "unrun": 1
+  },
+  "econ/parameters/reference_versions.py": {
+   "executable": 55,
+   "golden": 52,
+   "suite": 52,
+   "unrun": 3
+  },
+  "econ/parameters/shared_test_cost.py": {
+   "executable": 68,
+   "golden": 58,
+   "suite": 68,
+   "unrun": 0
+  },
+  "econ/parameters/voi_priors.py": {
+   "executable": 87,
+   "golden": 76,
+   "suite": 82,
+   "unrun": 5
+  },
+  "econ/partner/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/partner/partner_export.py": {
+   "executable": 139,
+   "golden": 117,
+   "suite": 133,
+   "unrun": 6
+  },
+  "econ/partner/partner_summary.py": {
+   "executable": 317,
+   "golden": 284,
+   "suite": 304,
+   "unrun": 13
+  },
+  "econ/pathways/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/cancer/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/cancer/brca2_male_prostate.py": {
+   "executable": 18,
+   "golden": 13,
+   "suite": 17,
+   "unrun": 1
+  },
+  "econ/pathways/cancer/brca_men.py": {
+   "executable": 25,
+   "golden": 17,
+   "suite": 25,
+   "unrun": 0
+  },
+  "econ/pathways/cancer/lynch_surveillance.py": {
+   "executable": 264,
+   "golden": 232,
+   "suite": 261,
+   "unrun": 3
+  },
+  "econ/pathways/cancer/monogenic_comparator.py": {
+   "executable": 89,
+   "golden": 79,
+   "suite": 87,
+   "unrun": 2
+  },
+  "econ/pathways/cancer/palb2_surveillance.py": {
+   "executable": 129,
+   "golden": 93,
+   "suite": 128,
+   "unrun": 1
+  },
+  "econ/pathways/cardio/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/cardio/lipid_evsi.py": {
+   "executable": 141,
+   "golden": 46,
+   "suite": 137,
+   "unrun": 4
+  },
+  "econ/pathways/cross_modal.py": {
+   "executable": 100,
+   "golden": 43,
+   "suite": 99,
+   "unrun": 1
+  },
+  "econ/pathways/eye/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/eye/keratoconus_wgs.py": {
+   "executable": 211,
+   "golden": 103,
+   "suite": 209,
+   "unrun": 2
+  },
+  "econ/pathways/gene_to_pathway.py": {
+   "executable": 32,
+   "golden": 30,
+   "suite": 32,
+   "unrun": 0
+  },
+  "econ/pathways/iron/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/iron/hfe_degraaff2017.py": {
+   "executable": 145,
+   "golden": 139,
+   "suite": 145,
+   "unrun": 0
+  },
+  "econ/pathways/iron/hfe_iron_pathways.py": {
+   "executable": 271,
+   "golden": 192,
+   "suite": 262,
+   "unrun": 9
+  },
+  "econ/pathways/iron/hfe_joint_decision.py": {
+   "executable": 164,
+   "golden": 81,
+   "suite": 162,
+   "unrun": 2
+  },
+  "econ/pathways/kidney/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/kidney/alport_pathway.py": {
+   "executable": 298,
+   "golden": 194,
+   "suite": 291,
+   "unrun": 7
+  },
+  "econ/pathways/mendelian_pathways.py": {
+   "executable": 138,
+   "golden": 0,
+   "suite": 138,
+   "unrun": 0
+  },
+  "econ/pathways/open_pathway_adjudication.py": {
+   "executable": 168,
+   "golden": 134,
+   "suite": 167,
+   "unrun": 1
+  },
+  "econ/pathways/pathway.py": {
+   "executable": 655,
+   "golden": 324,
+   "suite": 600,
+   "unrun": 55
+  },
+  "econ/pathways/pgx/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/pgx/pgx_cea_resolution.py": {
+   "executable": 177,
+   "golden": 118,
+   "suite": 173,
+   "unrun": 4
+  },
+  "econ/pathways/pgx/pgx_pathways.py": {
+   "executable": 396,
+   "golden": 268,
+   "suite": 357,
+   "unrun": 39
+  },
+  "econ/pathways/pgx/pgx_value_qualification.py": {
+   "executable": 232,
+   "golden": 204,
+   "suite": 231,
+   "unrun": 1
+  },
+  "econ/pathways/pgx/usual_care_comparator.py": {
+   "executable": 122,
+   "golden": 88,
+   "suite": 92,
+   "unrun": 30
+  },
+  "econ/pathways/read_scan_value.py": {
+   "executable": 308,
+   "golden": 33,
+   "suite": 304,
+   "unrun": 4
+  },
+  "econ/pathways/reproductive/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/reproductive/cascade_value.py": {
+   "executable": 132,
+   "golden": 96,
+   "suite": 127,
+   "unrun": 5
+  },
+  "econ/pathways/reproductive/reproductive_canonical.py": {
+   "executable": 575,
+   "golden": 381,
+   "suite": 574,
+   "unrun": 1
+  },
+  "econ/pathways/reproductive/reproductive_information.py": {
+   "executable": 110,
+   "golden": 68,
+   "suite": 110,
+   "unrun": 0
+  },
+  "econ/pathways/reproductive/reproductive_risk_costs.py": {
+   "executable": 246,
+   "golden": 129,
+   "suite": 236,
+   "unrun": 10
+  },
+  "econ/pathways/reproductive/reproductive_value.py": {
+   "executable": 338,
+   "golden": 278,
+   "suite": 328,
+   "unrun": 7
+  },
+  "econ/pathways/reproductive/roh_panel_value.py": {
+   "executable": 125,
+   "golden": 124,
+   "suite": 125,
+   "unrun": 0
+  },
+  "econ/pathways/testing/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/pathways/testing/test_substitution.py": {
+   "executable": 118,
+   "golden": 87,
+   "suite": 118,
+   "unrun": 0
+  },
+  "econ/qualification/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/qualification/additivity.py": {
+   "executable": 364,
+   "golden": 258,
+   "suite": 357,
+   "unrun": 7
+  },
+  "econ/qualification/benefit_identity.py": {
+   "executable": 186,
+   "golden": 82,
+   "suite": 171,
+   "unrun": 15
+  },
+  "econ/qualification/double_counting.py": {
+   "executable": 452,
+   "golden": 346,
+   "suite": 442,
+   "unrun": 10
+  },
+  "econ/qualification/economic_result.py": {
+   "executable": 378,
+   "golden": 341,
+   "suite": 370,
+   "unrun": 8
+  },
+  "econ/qualification/finding_provenance.py": {
+   "executable": 68,
+   "golden": 35,
+   "suite": 68,
+   "unrun": 0
+  },
+  "econ/qualification/finding_routing.py": {
+   "executable": 189,
+   "golden": 180,
+   "suite": 183,
+   "unrun": 6
+  },
+  "econ/qualification/gateway.py": {
+   "executable": 604,
+   "golden": 331,
+   "suite": 602,
+   "unrun": 2
+  },
+  "econ/qualification/grade_labels.py": {
+   "executable": 146,
+   "golden": 127,
+   "suite": 146,
+   "unrun": 0
+  },
+  "econ/qualification/identity.py": {
+   "executable": 72,
+   "golden": 64,
+   "suite": 69,
+   "unrun": 3
+  },
+  "econ/qualification/modeled_identity.py": {
+   "executable": 310,
+   "golden": 281,
+   "suite": 306,
+   "unrun": 4
+  },
+  "econ/qualification/monetization_state.py": {
+   "executable": 363,
+   "golden": 278,
+   "suite": 363,
+   "unrun": 0
+  },
+  "econ/qualification/per_finding_reconcile.py": {
+   "executable": 143,
+   "golden": 93,
+   "suite": 134,
+   "unrun": 9
+  },
+  "econ/qualification/qualification_reasons.py": {
+   "executable": 92,
+   "golden": 89,
+   "suite": 92,
+   "unrun": 0
+  },
+  "econ/qualification/qualified_surface.py": {
+   "executable": 967,
+   "golden": 710,
+   "suite": 931,
+   "unrun": 36
+  },
+  "econ/qualification/quantity_contract.py": {
+   "executable": 132,
+   "golden": 110,
+   "suite": 131,
+   "unrun": 1
+  },
+  "econ/qualification/result_qualification.py": {
+   "executable": 162,
+   "golden": 94,
+   "suite": 158,
+   "unrun": 4
+  },
+  "econ/qualification/validation_record.py": {
+   "executable": 139,
+   "golden": 139,
+   "suite": 139,
+   "unrun": 0
+  },
+  "econ/qualification/value_kind.py": {
+   "executable": 122,
+   "golden": 86,
+   "suite": 122,
+   "unrun": 0
+  },
+  "econ/qualification/value_mechanism.py": {
+   "executable": 269,
+   "golden": 160,
+   "suite": 247,
+   "unrun": 22
+  },
+  "econ/research/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/research/absolute_risk_bridge.py": {
+   "executable": 869,
+   "golden": 0,
+   "suite": 869,
+   "unrun": 0
+  },
+  "econ/research/acmg_secondary_findings.py": {
+   "executable": 109,
+   "golden": 79,
+   "suite": 109,
+   "unrun": 0
+  },
+  "econ/research/alport_lifecourse.py": {
+   "executable": 248,
+   "golden": 0,
+   "suite": 243,
+   "unrun": 5
+  },
+  "econ/research/blocked_pathway_research.py": {
+   "executable": 673,
+   "golden": 626,
+   "suite": 651,
+   "unrun": 22
+  },
+  "econ/research/case_result.py": {
+   "executable": 635,
+   "golden": 0,
+   "suite": 624,
+   "unrun": 11
+  },
+  "econ/research/conditional_pgx_model.py": {
+   "executable": 180,
+   "golden": 106,
+   "suite": 175,
+   "unrun": 5
+  },
+  "econ/research/discovery_modifiers.py": {
+   "executable": 742,
+   "golden": 345,
+   "suite": 712,
+   "unrun": 30
+  },
+  "econ/research/dual_run.py": {
+   "executable": 164,
+   "golden": 92,
+   "suite": 160,
+   "unrun": 4
+  },
+  "econ/research/exposure_reconstruction.py": {
+   "executable": 76,
+   "golden": 60,
+   "suite": 76,
+   "unrun": 0
+  },
+  "econ/research/genome_bloodwork_view.py": {
+   "executable": 56,
+   "golden": 56,
+   "suite": 56,
+   "unrun": 0
+  },
+  "econ/research/hfe_induction_course.py": {
+   "executable": 101,
+   "golden": 0,
+   "suite": 101,
+   "unrun": 0
+  },
+  "econ/research/linked_evidence.py": {
+   "executable": 81,
+   "golden": 71,
+   "suite": 78,
+   "unrun": 3
+  },
+  "econ/research/lipid_pathways.py": {
+   "executable": 50,
+   "golden": 0,
+   "suite": 50,
+   "unrun": 0
+  },
+  "econ/research/mortality_semantics.py": {
+   "executable": 116,
+   "golden": 76,
+   "suite": 102,
+   "unrun": 14
+  },
+  "econ/research/multi_outcome.py": {
+   "executable": 146,
+   "golden": 132,
+   "suite": 145,
+   "unrun": 1
+  },
+  "econ/research/pathway_decisions.py": {
+   "executable": 92,
+   "golden": 86,
+   "suite": 89,
+   "unrun": 3
+  },
+  "econ/research/pathway_model_selection.py": {
+   "executable": 95,
+   "golden": 44,
+   "suite": 92,
+   "unrun": 3
+  },
+  "econ/research/pediatric_models.py": {
+   "executable": 3282,
+   "golden": 2571,
+   "suite": 3260,
+   "unrun": 22
+  },
+  "econ/research/pediatric_models_base.py": {
+   "executable": 17,
+   "golden": 13,
+   "suite": 17,
+   "unrun": 0
+  },
+  "econ/research/pediatric_models_hh.py": {
+   "executable": 102,
+   "golden": 76,
+   "suite": 101,
+   "unrun": 1
+  },
+  "econ/research/pediatric_models_wave1.py": {
+   "executable": 829,
+   "golden": 539,
+   "suite": 826,
+   "unrun": 3
+  },
+  "econ/research/pediatric_research_2026_10_30.py": {
+   "executable": 161,
+   "golden": 159,
+   "suite": 159,
+   "unrun": 2
+  },
+  "econ/research/pgx_medication_context.py": {
+   "executable": 487,
+   "golden": 315,
+   "suite": 461,
+   "unrun": 26
+  },
+  "econ/research/pgx_triggers.py": {
+   "executable": 203,
+   "golden": 196,
+   "suite": 201,
+   "unrun": 2
+  },
+  "econ/research/phenotype_frequency.py": {
+   "executable": 74,
+   "golden": 0,
+   "suite": 73,
+   "unrun": 1
+  },
+  "econ/research/prevent_chain.py": {
+   "executable": 136,
+   "golden": 0,
+   "suite": 135,
+   "unrun": 1
+  },
+  "econ/research/prevent_chain_evidence.py": {
+   "executable": 97,
+   "golden": 0,
+   "suite": 97,
+   "unrun": 0
+  },
+  "econ/research/psa.py": {
+   "executable": 103,
+   "golden": 98,
+   "suite": 102,
+   "unrun": 1
+  },
+  "econ/research/replacement_testing.py": {
+   "executable": 149,
+   "golden": 117,
+   "suite": 134,
+   "unrun": 15
+  },
+  "econ/research/reproductive_state.py": {
+   "executable": 541,
+   "golden": 0,
+   "suite": 512,
+   "unrun": 29
+  },
+  "econ/research/shared_cost_registry.py": {
+   "executable": 172,
+   "golden": 0,
+   "suite": 172,
+   "unrun": 0
+  },
+  "econ/research/value_ledger.py": {
+   "executable": 396,
+   "golden": 280,
+   "suite": 363,
+   "unrun": 33
+  },
+  "econ/research/value_of_knowing_earlier.py": {
+   "executable": 230,
+   "golden": 105,
+   "suite": 227,
+   "unrun": 3
+  },
+  "econ/research/vha_antiplatelet_model.py": {
+   "executable": 148,
+   "golden": 107,
+   "suite": 128,
+   "unrun": 20
+  },
+  "econ/totals/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/totals/health_economics.py": {
+   "executable": 3104,
+   "golden": 2061,
+   "suite": 2985,
+   "unrun": 109
+  },
+  "econ/totals/modeled_total.py": {
+   "executable": 4742,
+   "golden": 2931,
+   "suite": 4634,
+   "unrun": 108
+  },
+  "econ/totals/projected_value.py": {
+   "executable": 258,
+   "golden": 182,
+   "suite": 248,
+   "unrun": 10
+  },
+  "econ/voi/__init__.py": {
+   "executable": 1,
+   "golden": 1,
+   "suite": 1,
+   "unrun": 0
+  },
+  "econ/voi/value_of_information.py": {
+   "executable": 2119,
+   "golden": 1333,
+   "suite": 1993,
+   "unrun": 125
+  }
+ }
+}

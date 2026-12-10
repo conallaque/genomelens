@@ -1,0 +1,8 @@
+# Curated insertion/deletion rows with a canonical, left-aligned GRCh38 coordinate for counting from the reads (core/tier1_reads.py), beyond data/carrier_coordinates.tsv.
+# Each REF is verified against the assembly and left-aligned by core/variant_norm.normalize (2026-12-03). Left out on purpose, with the reason:
+#   rs80338939 GJB2 35delG and rs2066847 NOD2 1007fs sit in a run of six and three identical bases, rs1799750 MMP1 1G/2G in a run of two: a read cannot place a one-base change in a run, so they stay no-calls;
+#   rs1799752 ACE I/D is a 287-base Alu insertion that short-read alignments soft-clip, and rs333 CCR5 delta32 is a 32-base deletion that they under-call (on public HG00097, 6 of 34 reads, a fraction of 0.18, carried it: a
+#   carrier read as between the bands), so neither is counted from the reads.
+rsid	chrom	pos	ref	alt	label
+rs555607708	22	28695868	AG	A	CHEK2 1100delC
+rs80338942	13	20189414	CA	C	GJB2 167delT

@@ -1,0 +1,2612 @@
+{
+ "folds": 10,
+ "group_sizes": {
+  "AFR": 681,
+  "AMR": 351,
+  "EAS": 507,
+  "EUR": 525,
+  "SAS": 511
+ },
+ "groups": [
+  "AFR",
+  "AMR",
+  "EAS",
+  "EUR",
+  "SAS"
+ ],
+ "n_samples": 2575,
+ "n_snps": 30000,
+ "panel_meta": {
+  "built": "2026-11-28",
+  "chain": {
+   "file": "hg38ToHg19.over.chain.gz",
+   "sha256": "14a712e8e147d9fc8e9d87d51977b46f6f8ddb93efbe5d0843d86b6205f587b1"
+  },
+  "n_samples": 2575,
+  "n_snps": 30000,
+  "name": "kgp_pca_panel",
+  "plink2": "PLINK v2.0.0-a.7.8 M1 (19 Sep 2026)",
+  "rules": {
+   "geno": 0.01,
+   "high_ld": "Price 2008 + 17q21.31, GRCh37",
+   "maf": 0.05,
+   "palindromic": "dropped",
+   "prune": "--indep-pairwise 200 50 0.1"
+  },
+  "source": {
+   "bytes": 7434464202,
+   "genotypes": "GRCh38_1000G_ALL (3,202 samples; the KING list's related samples removed)",
+   "samples_file_sha256": "d837572c2f9eef2cbccbf9bb76e7bf93ac78c6a1a22462532adb4384080db532",
+   "sha256": "a3749573b7f2bdbafbe724a13bf111d7fe0ba4c9daa18db0b8a68bb95094fca9",
+   "url": "https://ftp.ebi.ac.uk/pub/databases/spot/pgs/resources/pgsc_1000G_v1.tar.zst"
+  }
+ },
+ "results": [
+  {
+   "accuracy": 0.8781,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 1
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 169,
+     "EAS": 1,
+     "EUR": 49,
+     "SAS": 130
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 129,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 382
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.7163,
+     "from_nats": 0.0,
+     "n": 624,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.5829,
+     "from_nats": 1.0,
+     "n": 175,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.1148,
+     "from_nats": 2.3,
+     "n": 61,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9942,
+     "from_nats": 5.0,
+     "n": 1715,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 2,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.4815
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.7476
+    }
+   },
+   "population_accuracy": 0.5235
+  },
+  {
+   "accuracy": 0.979,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 300,
+     "EAS": 0,
+     "EUR": 49,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.6,
+     "from_nats": 0.0,
+     "n": 25,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6842,
+     "from_nats": 1.0,
+     "n": 38,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7463,
+     "from_nats": 2.3,
+     "n": 67,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9939,
+     "from_nats": 5.0,
+     "n": 2445,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 4,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8547
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6124
+  },
+  {
+   "accuracy": 0.9845,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 314,
+     "EAS": 0,
+     "EUR": 35,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.25,
+     "from_nats": 0.0,
+     "n": 16,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.7083,
+     "from_nats": 1.0,
+     "n": 24,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8421,
+     "from_nats": 2.3,
+     "n": 57,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9952,
+     "from_nats": 5.0,
+     "n": 2478,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 6,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8946
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6722
+  },
+  {
+   "accuracy": 0.9849,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 315,
+     "EAS": 0,
+     "EUR": 34,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.3125,
+     "from_nats": 0.0,
+     "n": 16,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.7083,
+     "from_nats": 1.0,
+     "n": 24,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8421,
+     "from_nats": 2.3,
+     "n": 57,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9952,
+     "from_nats": 5.0,
+     "n": 2478,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 8,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8974
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6854
+  },
+  {
+   "accuracy": 0.986,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 318,
+     "EAS": 0,
+     "EUR": 31,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.2857,
+     "from_nats": 0.0,
+     "n": 14,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6842,
+     "from_nats": 1.0,
+     "n": 19,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8293,
+     "from_nats": 2.3,
+     "n": 41,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9948,
+     "from_nats": 5.0,
+     "n": 2501,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 10,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.906
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.7083
+  },
+  {
+   "accuracy": 0.9895,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 327,
+     "EAS": 0,
+     "EUR": 21,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.5,
+     "from_nats": 0.0,
+     "n": 6,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.5,
+     "from_nats": 1.0,
+     "n": 14,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7727,
+     "from_nats": 2.3,
+     "n": 22,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9953,
+     "from_nats": 5.0,
+     "n": 2533,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 12,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9316
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.7041
+  },
+  {
+   "accuracy": 0.9903,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 329,
+     "EAS": 0,
+     "EUR": 19,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 1.0,
+   "margin_bands": [
+    {
+     "accuracy": 0.5,
+     "from_nats": 0.0,
+     "n": 6,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.2857,
+     "from_nats": 1.0,
+     "n": 7,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7368,
+     "from_nats": 2.3,
+     "n": 19,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9953,
+     "from_nats": 5.0,
+     "n": 2543,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 16,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9373
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.7414
+  },
+  {
+   "accuracy": 0.8777,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 1
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 168,
+     "EAS": 2,
+     "EUR": 51,
+     "SAS": 128
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 129,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 382
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.7095,
+     "from_nats": 0.0,
+     "n": 630,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.5917,
+     "from_nats": 1.0,
+     "n": 169,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.1613,
+     "from_nats": 2.3,
+     "n": 62,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9936,
+     "from_nats": 5.0,
+     "n": 1714,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 2,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.4786
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.7476
+    }
+   },
+   "population_accuracy": 0.4788
+  },
+  {
+   "accuracy": 0.9786,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 299,
+     "EAS": 0,
+     "EUR": 50,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.6957,
+     "from_nats": 0.0,
+     "n": 23,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.641,
+     "from_nats": 1.0,
+     "n": 39,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7385,
+     "from_nats": 2.3,
+     "n": 65,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9931,
+     "from_nats": 5.0,
+     "n": 2448,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 4,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8519
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.567
+  },
+  {
+   "accuracy": 0.9833,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 311,
+     "EAS": 0,
+     "EUR": 38,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.2222,
+     "from_nats": 0.0,
+     "n": 18,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6471,
+     "from_nats": 1.0,
+     "n": 17,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8254,
+     "from_nats": 2.3,
+     "n": 63,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9952,
+     "from_nats": 5.0,
+     "n": 2477,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 6,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.886
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6517
+  },
+  {
+   "accuracy": 0.9833,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 311,
+     "EAS": 0,
+     "EUR": 38,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.2222,
+     "from_nats": 0.0,
+     "n": 18,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6471,
+     "from_nats": 1.0,
+     "n": 17,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8254,
+     "from_nats": 2.3,
+     "n": 63,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9952,
+     "from_nats": 5.0,
+     "n": 2477,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 8,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.886
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6827
+  },
+  {
+   "accuracy": 0.9856,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 317,
+     "EAS": 0,
+     "EUR": 31,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.2727,
+     "from_nats": 0.0,
+     "n": 11,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6923,
+     "from_nats": 1.0,
+     "n": 13,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8036,
+     "from_nats": 2.3,
+     "n": 56,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9944,
+     "from_nats": 5.0,
+     "n": 2495,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 10,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9031
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.7033
+  },
+  {
+   "accuracy": 0.988,
+   "confusion": {
+    "AFR": {
+     "AFR": 679,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 322,
+     "EAS": 0,
+     "EUR": 26,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.5,
+     "from_nats": 0.0,
+     "n": 12,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.2857,
+     "from_nats": 1.0,
+     "n": 7,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8182,
+     "from_nats": 2.3,
+     "n": 22,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9937,
+     "from_nats": 5.0,
+     "n": 2534,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 12,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9971
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9174
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.7045
+  },
+  {
+   "accuracy": 0.9887,
+   "confusion": {
+    "AFR": {
+     "AFR": 679,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 324,
+     "EAS": 0,
+     "EUR": 24,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.5,
+   "margin_bands": [
+    {
+     "accuracy": 0.0,
+     "from_nats": 0.0,
+     "n": 6,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6,
+     "from_nats": 1.0,
+     "n": 5,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7273,
+     "from_nats": 2.3,
+     "n": 22,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9941,
+     "from_nats": 5.0,
+     "n": 2542,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 16,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9971
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9231
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.7379
+  },
+  {
+   "accuracy": 0.866,
+   "confusion": {
+    "AFR": {
+     "AFR": 677,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 1
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 159,
+     "EAS": 4,
+     "EUR": 55,
+     "SAS": 131
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 148,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 362
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.6753,
+     "from_nats": 0.0,
+     "n": 616,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.5722,
+     "from_nats": 1.0,
+     "n": 180,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.3165,
+     "from_nats": 2.3,
+     "n": 79,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9918,
+     "from_nats": 5.0,
+     "n": 1700,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 2,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9941
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.453
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.7084
+    }
+   },
+   "population_accuracy": 0.3794
+  },
+  {
+   "accuracy": 0.9751,
+   "confusion": {
+    "AFR": {
+     "AFR": 677,
+     "AMR": 4,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 291,
+     "EAS": 0,
+     "EUR": 58,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.3871,
+     "from_nats": 0.0,
+     "n": 31,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6429,
+     "from_nats": 1.0,
+     "n": 28,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7286,
+     "from_nats": 2.3,
+     "n": 70,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9935,
+     "from_nats": 5.0,
+     "n": 2446,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 4,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9941
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8291
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.4365
+  },
+  {
+   "accuracy": 0.9841,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 313,
+     "EAS": 0,
+     "EUR": 36,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.5,
+     "from_nats": 0.0,
+     "n": 18,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.7143,
+     "from_nats": 1.0,
+     "n": 21,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7544,
+     "from_nats": 2.3,
+     "n": 57,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9952,
+     "from_nats": 5.0,
+     "n": 2479,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 6,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8917
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.5534
+  },
+  {
+   "accuracy": 0.9845,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 2,
+     "AMR": 314,
+     "EAS": 0,
+     "EUR": 35,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.5294,
+     "from_nats": 0.0,
+     "n": 17,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6818,
+     "from_nats": 1.0,
+     "n": 22,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7719,
+     "from_nats": 2.3,
+     "n": 57,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9952,
+     "from_nats": 5.0,
+     "n": 2479,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 8,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8946
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6202
+  },
+  {
+   "accuracy": 0.9849,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 315,
+     "EAS": 0,
+     "EUR": 33,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.3846,
+     "from_nats": 0.0,
+     "n": 13,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.7143,
+     "from_nats": 1.0,
+     "n": 14,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7551,
+     "from_nats": 2.3,
+     "n": 49,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.994,
+     "from_nats": 5.0,
+     "n": 2499,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 10,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8974
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6528
+  },
+  {
+   "accuracy": 0.9887,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 325,
+     "EAS": 0,
+     "EUR": 23,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.7143,
+     "from_nats": 0.0,
+     "n": 7,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.8333,
+     "from_nats": 1.0,
+     "n": 12,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7273,
+     "from_nats": 2.3,
+     "n": 33,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9937,
+     "from_nats": 5.0,
+     "n": 2523,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 12,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9259
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6583
+  },
+  {
+   "accuracy": 0.9872,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 321,
+     "EAS": 0,
+     "EUR": 27,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 525,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 511
+    }
+   },
+   "coverage": 0.1,
+   "margin_bands": [
+    {
+     "accuracy": 0.5714,
+     "from_nats": 0.0,
+     "n": 7,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.4545,
+     "from_nats": 1.0,
+     "n": 11,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8095,
+     "from_nats": 2.3,
+     "n": 21,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9921,
+     "from_nats": 5.0,
+     "n": 2536,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 16,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.9145
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 1.0
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 1.0
+    }
+   },
+   "population_accuracy": 0.6858
+  },
+  {
+   "accuracy": 0.8373,
+   "confusion": {
+    "AFR": {
+     "AFR": 677,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 1
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 141,
+     "EAS": 12,
+     "EUR": 66,
+     "SAS": 129
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 12,
+     "EAS": 0,
+     "EUR": 513,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 176,
+     "EAS": 0,
+     "EUR": 17,
+     "SAS": 318
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.5657,
+     "from_nats": 0.0,
+     "n": 578,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6416,
+     "from_nats": 1.0,
+     "n": 226,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.5242,
+     "from_nats": 2.3,
+     "n": 124,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.983,
+     "from_nats": 5.0,
+     "n": 1647,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 2,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9941
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.4017
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9771
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.6223
+    }
+   },
+   "population_accuracy": 0.2629
+  },
+  {
+   "accuracy": 0.9736,
+   "confusion": {
+    "AFR": {
+     "AFR": 677,
+     "AMR": 4,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 291,
+     "EAS": 0,
+     "EUR": 57,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 3,
+     "EAS": 0,
+     "EUR": 522,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 510
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.6316,
+     "from_nats": 0.0,
+     "n": 38,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6071,
+     "from_nats": 1.0,
+     "n": 28,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.8023,
+     "from_nats": 2.3,
+     "n": 86,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9893,
+     "from_nats": 5.0,
+     "n": 2423,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 4,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9941
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8291
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9943
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.998
+    }
+   },
+   "population_accuracy": 0.3212
+  },
+  {
+   "accuracy": 0.9728,
+   "confusion": {
+    "AFR": {
+     "AFR": 677,
+     "AMR": 4,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 292,
+     "EAS": 0,
+     "EUR": 56,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 6,
+     "EAS": 0,
+     "EUR": 519,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 510
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.4706,
+     "from_nats": 0.0,
+     "n": 17,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6,
+     "from_nats": 1.0,
+     "n": 35,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.6806,
+     "from_nats": 2.3,
+     "n": 72,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9902,
+     "from_nats": 5.0,
+     "n": 2451,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 6,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9941
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8319
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9886
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.998
+    }
+   },
+   "population_accuracy": 0.4074
+  },
+  {
+   "accuracy": 0.9717,
+   "confusion": {
+    "AFR": {
+     "AFR": 677,
+     "AMR": 4,
+     "EAS": 0,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 290,
+     "EAS": 0,
+     "EUR": 58,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 7,
+     "EAS": 0,
+     "EUR": 518,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 510
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.2941,
+     "from_nats": 0.0,
+     "n": 17,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.5758,
+     "from_nats": 1.0,
+     "n": 33,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.6944,
+     "from_nats": 2.3,
+     "n": 72,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9898,
+     "from_nats": 5.0,
+     "n": 2453,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 8,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9941
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8262
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9867
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.998
+    }
+   },
+   "population_accuracy": 0.4672
+  },
+  {
+   "accuracy": 0.9701,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 297,
+     "EAS": 0,
+     "EUR": 51,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 18,
+     "EAS": 0,
+     "EUR": 507,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 2,
+     "SAS": 509
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.44,
+     "from_nats": 0.0,
+     "n": 25,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.6216,
+     "from_nats": 1.0,
+     "n": 37,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.7833,
+     "from_nats": 2.3,
+     "n": 60,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9853,
+     "from_nats": 5.0,
+     "n": 2453,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 10,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8462
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9657
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.9961
+    }
+   },
+   "population_accuracy": 0.4808
+  },
+  {
+   "accuracy": 0.9678,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 293,
+     "EAS": 0,
+     "EUR": 55,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 20,
+     "EAS": 0,
+     "EUR": 505,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 2,
+     "SAS": 509
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.6154,
+     "from_nats": 0.0,
+     "n": 13,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.5938,
+     "from_nats": 1.0,
+     "n": 32,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.6275,
+     "from_nats": 2.3,
+     "n": 51,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9814,
+     "from_nats": 5.0,
+     "n": 2479,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 12,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8348
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9619
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.9961
+    }
+   },
+   "population_accuracy": 0.494
+  },
+  {
+   "accuracy": 0.9654,
+   "confusion": {
+    "AFR": {
+     "AFR": 678,
+     "AMR": 2,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 0
+    },
+    "AMR": {
+     "AFR": 3,
+     "AMR": 291,
+     "EAS": 0,
+     "EUR": 57,
+     "SAS": 0
+    },
+    "EAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 507,
+     "EUR": 0,
+     "SAS": 0
+    },
+    "EUR": {
+     "AFR": 0,
+     "AMR": 25,
+     "EAS": 0,
+     "EUR": 500,
+     "SAS": 0
+    },
+    "SAS": {
+     "AFR": 0,
+     "AMR": 0,
+     "EAS": 0,
+     "EUR": 1,
+     "SAS": 510
+    }
+   },
+   "coverage": 0.02,
+   "margin_bands": [
+    {
+     "accuracy": 0.2941,
+     "from_nats": 0.0,
+     "n": 17,
+     "to_nats": 1.0
+    },
+    {
+     "accuracy": 0.48,
+     "from_nats": 1.0,
+     "n": 25,
+     "to_nats": 2.3
+    },
+    {
+     "accuracy": 0.5897,
+     "from_nats": 2.3,
+     "n": 39,
+     "to_nats": 5.0
+    },
+    {
+     "accuracy": 0.9808,
+     "from_nats": 5.0,
+     "n": 2494,
+     "to_nats": null
+    }
+   ],
+   "n_pcs": 16,
+   "per_group": {
+    "AFR": {
+     "n": 681,
+     "recall": 0.9956
+    },
+    "AMR": {
+     "n": 351,
+     "recall": 0.8291
+    },
+    "EAS": {
+     "n": 507,
+     "recall": 1.0
+    },
+    "EUR": {
+     "n": 525,
+     "recall": 0.9524
+    },
+    "SAS": {
+     "n": 511,
+     "recall": 0.998
+    }
+   },
+   "population_accuracy": 0.5103
+  }
+ ],
+ "shrinkage_by_component": [
+  0.9962,
+  0.9915,
+  0.9696,
+  0.9603,
+  0.8007,
+  0.7506,
+  0.7065,
+  0.639,
+  0.5456,
+  0.4911,
+  0.4869,
+  0.4676,
+  0.4316,
+  0.4031,
+  0.4084,
+  0.3773
+ ]
+}

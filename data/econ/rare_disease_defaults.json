@@ -1,0 +1,65 @@
+{
+ "schema": "rare-disease defaults v1 (RC2b, 2026-12-01)",
+ "about": "Three labeled constants for an expected-burden figure on a ClinVar pathogenic finding in a gene with no model (econ/totals/unanchored_variants.py). Each carries its source, range and label. Extract: rare-disease-defaults-2026-12-01.md in the GenomeLens papers folder; every quoted string was verified against the primary text on 2026-12-01 (extract rare-disease-defaults-verification-2026-12-01.md).",
+ "discount_rate": 0.03,
+ "sources": "Yang 2022 (PMID 35414039) cost; Forrest 2022 (PMID 35076666) and Goodrich 2021 (PMID 34108472) penetrance; Jiang 2021 (PMID 33025373) and Xu 2023 (PMID 37906229) utilities; Payan-Gomez 2021 (PMID 34262328) Fragile X",
+ "annual_medical_cost_usd": {
+  "value": 28913.0,
+  "year": 2019,
+  "range": [
+   8484.0,
+   32037.0
+  ],
+  "label": "Published",
+  "source": "Yang 2022 (PMID 35414039): per-person excess direct medical cost $28,913 across 379 rare diseases and 15.5 million US patients, 2019 dollars (children $32,037); the low end is the IDeaS NCATS analysis, almost exclusively Medicaid (Tisdale 2021, PMID 34674728: $10,695 against $2,211 for controls), about $8,484 excess",
+  "weak": "a mean over a mixed set of diseases, a lower bound by the authors' own account"
+ },
+ "years_of_illness": {
+  "value": 30.0,
+  "range": [
+   15.0,
+   50.0
+  ],
+  "label": "Estimated",
+  "source": "an assumption (as for the multiple sclerosis cost row): onset to the end of the model's horizon; no published average applies to genes with no model"
+ },
+ "utility_decrement": {
+  "value": 0.2,
+  "range": [
+   0.1,
+   0.35
+  ],
+  "label": "Estimated",
+  "source": "US general-population EQ-5D-5L mean 0.851, SD 0.205 (Jiang 2021, PMID 33025373) against rare-disease patient means of 0.46 to 0.69 (Xu 2023, PMID 37906229, China, 0.691 self-completed and 0.590 proxy; others secondhand); a judgment inside that spread",
+  "weak": "no US rare-disease utility mean was found"
+ },
+ "penetrance": {
+  "dominant": {
+   "value": 0.3,
+   "range": [
+    0.07,
+    0.6
+   ],
+   "label": "Estimated",
+   "source": "Forrest 2022 (JAMA, PMID 35076666): mean penetrance 6.9% (median 0%) of ClinVar pathogenic or loss-of-function variants, genes with an exclusively recessive mode in OMIM excluded; the BioMe cohort is health-system recruited (biased up) and UK Biobank healthy-volunteer (biased down); Goodrich 2021 (Nat Commun, PMID 34108472): penetrance estimates average 60% or lower for most conditions, a ceiling, in 77,184 exomes (half from type 2 diabetes case-control studies); the default sits between"
+  },
+  "x_linked_male": {
+   "value": 0.9,
+   "range": [
+    0.6,
+    1.0
+   ],
+   "label": "Estimated",
+   "source": "hemizygous males: Fragile X intellectual disability in 100% of males and 60% of females (Payan-Gomez 2021, PMID 34262328, a review figure for one locus); no population-scale X-linked figure was found"
+  },
+  "recessive_two_copies": {
+   "value": 0.9,
+   "range": [
+    0.5,
+    1.0
+   ],
+   "label": "Estimated",
+   "source": "a convention: no published population penetrance for two pathogenic copies of a recessive gene was found"
+  }
+ }
+}

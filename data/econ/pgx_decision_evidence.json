@@ -1,0 +1,2053 @@
+{
+  "provenance": {
+    "purpose": "One row per pharmacogenomic decision (drug x gene x actionable phenotype x indication): what the published evidence supports, and what blocks a price. Research input for the economic layer; no pricing code reads it yet.",
+    "estimand": "Value if prescribed = incremental net monetary benefit per CARRIER of the actionable genotype, test cost removed (the genome is already sequenced), USD 100,000 per QALY, US healthcare-sector perspective, 3% discount. Expected value = value if prescribed x probability of a NEW start; annual prevalence is never used as a start probability.",
+    "built": "2026-10-01",
+    "engine_reference": "v1 frozen benchmark, commit 4eaf729",
+    "method": "Five literature-research passes (cardiometabolic; pain and psychiatry; oncology and transplant; hypersensitivity, infection and anesthesia; exposure and panel value). Identifiers checked through Europe PMC. Every priceable verdict and every claimed v1 defect re-checked against the primary record before entry.",
+    "check_levels": {
+      "claude": "re-checked against the primary record during synthesis",
+      "agent": "checked through Europe PMC by the research pass",
+      "engine": "already cited by the v1 engine",
+      "lead": "not verified; never sufficient for a price"
+    },
+    "verdicts": {
+      "PRICEABLE_ALL_SOURCED": "every input sourced",
+      "PRICEABLE_ONE_NAMED_ASSUMPTION": "one named input is assumed",
+      "ZERO_BY_EVIDENCE": "a guideline says care does not change, or a trial found no effect",
+      "NOT_PRICEABLE": "a specific missing piece, stated in reason",
+      "NEEDS_CALLER": "the genotype call itself is not available in this engine"
+    }
+  },
+  "decisions": [
+    {
+      "id": "statin_simvastatin_slco1b1",
+      "drug": "simvastatin, lovastatin",
+      "gene": "SLCO1B1",
+      "phenotype": "decreased or poor function",
+      "indication": "statin start for ASCVD prevention",
+      "engine_decision": "statin_slco1b1",
+      "v1_state": "measured null; a carrier is routed to actionable, unquantified",
+      "value_if_prescribed": {
+        "usd": 25,
+        "price_year": 2016,
+        "basis": "derived",
+        "note": "per carrier: excess myalgia 0.0142 and myopathy 0.00037 over 30 days (Dong 2020, SLCO1B1-attributable minus non-attributable) x 0.017 QALYs per episode x $100,000, about $25; cost side assumed zero because the VA study's costs include its test over one month. The per-carrier myopathy risks in the genomewide study are for simvastatin 80 mg, restricted by the FDA in 2011, and are not used"
+      },
+      "value_pending": "the QALY term awaits the named utility",
+      "exposure": {
+        "measure": "initiation",
+        "figure": "simvastatin new starts 8.17% over 4 years (ages 40-64, commercial); 6.9% over 6 years (VHA)",
+        "sources": [
+          "PMID:27764192",
+          "PMID:31173123"
+        ]
+      },
+      "grade": "LOW-MODERATE",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "named_assumption": "QALYs lost per muscle-symptom episode (0.017), clinical judgment at source; and no sourced cost side",
+      "named_assumption_kind": "parameter",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:34834475",
+          "role": "economics",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:35152405",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:33270123",
+          "role": "effect",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:18650507",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:31952675",
+          "role": "economics",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:27927162",
+          "role": "economics",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:38549731",
+          "role": "economics",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:39045127",
+          "role": "effect",
+          "check": "agent"
+        }
+      ],
+      "next_step": "owner decision: main keeps the measured null (I-PICC, PMID 33270123) and lists a carrier as actionable, unquantified. The research-tier carrier value above (about $25, the utility labeled as assumed) was built on 2026-10-01 outside main (branch v1-pgx-evidence) and is not wired; it cannot reach the evidence tier. TRACED TO ITS ROOT, the utility is judgment, not measurement: Lazar 2011 (Circulation) assumed a 30-day recovery at utility 0.8 'on the basis of clinical judgment' (0.2 x 30/365 = 0.016), and Dong 2020's 0.017 over 12 months is the same QALY loss per episode, not a contradiction. Lee 2010 (Circulation) contains no myalgia utility, so the 0.005 attributed to it does not hold. The only empirical anchor is a German statin-intolerance registry (EQ-5D-5L 0.79), the severe end and a ceiling. An expected value would also need the chance of starting simvastatin (8.2% over 4 years in commercial claims), which is not wired"
+    },
+    {
+      "id": "statin_atorvastatin_slco1b1",
+      "drug": "atorvastatin",
+      "gene": "SLCO1B1",
+      "phenotype": "poor (dose cap 20 mg) or decreased (dose cap 40 mg) function",
+      "indication": "statin start for ASCVD prevention",
+      "engine_decision": "statin_slco1b1",
+      "v1_state": "routed to the simvastatin row",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "no model of a dose cap exists"
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "only a prescribing share (14% over 5 years, one medical home), not initiation",
+        "sources": [
+          "PMID:22739144"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no outcome effect in atorvastatin initiators and no economic model of the dose cap",
+      "sources": [
+        {
+          "id": "PMID:35152405",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:37490620",
+          "role": "effect",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none until an outcome study of the dose cap exists"
+    },
+    {
+      "id": "statin_rosuvastatin_abcg2",
+      "drug": "rosuvastatin",
+      "gene": "ABCG2",
+      "phenotype": "poor function",
+      "indication": "statin start for ASCVD prevention",
+      "engine_decision": null,
+      "v1_state": "absent: ABCG2 is not routed anywhere",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "pharmacokinetic basis only"
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "no initiation figure; prevalence only",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": "ABCG2 is not called by the PGx module",
+      "reason": "no outcome or economic study",
+      "sources": [
+        {
+          "id": "PMID:35152405",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "record the CPIC action; no price"
+    },
+    {
+      "id": "statin_fluvastatin_cyp2c9",
+      "drug": "fluvastatin",
+      "gene": "CYP2C9",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "statin start for ASCVD prevention",
+      "engine_decision": null,
+      "v1_state": "CYP2C9 routes only to warfarin",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "no outcome or economic study"
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "fluvastatin absent from US initiation tables",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "negligible US use and only a non-significant cohort estimate",
+      "sources": [
+        {
+          "id": "PMID:35152405",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "statin_rosuvastatin_pravastatin_slco1b1",
+      "drug": "rosuvastatin, pravastatin",
+      "gene": "SLCO1B1",
+      "phenotype": "decreased or possibly decreased function",
+      "indication": "statin start for ASCVD prevention",
+      "engine_decision": "statin_slco1b1",
+      "v1_state": "routed to the undifferentiated statin row",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "CPIC gives the desired starting dose for these drugs and phenotypes"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "HIGH",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "guideline: no change in care",
+      "sources": [
+        {
+          "id": "PMID:35152405",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "add as a sourced zero distinct from the simvastatin row"
+    },
+    {
+      "id": "warfarin_cyp2c9_vkorc1",
+      "drug": "warfarin",
+      "gene": "CYP2C9, VKORC1, CYP4F2",
+      "phenotype": "any actionable genotype",
+      "indication": "warfarin start for AF or VTE",
+      "engine_decision": "warfarin",
+      "v1_state": "effect refused on the effect gate; row kept but unquantified for a person",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "v1 arithmetic gives about $638 per start per tested (2019); no per-carrier event effect"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "2.0% start warfarin within 12 months of incident AF",
+        "sources": [
+          "PMID:36399339"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "refusal stands: new trials report INR surrogates only, and no source prices an INR excursion as a clinical event",
+      "sources": [
+        {
+          "id": "PMID:20014877",
+          "role": "economics",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:33346393",
+          "role": "effect",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:38634917",
+          "role": "effect",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:41484425",
+          "role": "effect",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:37596504",
+          "role": "economics",
+          "check": "agent"
+        }
+      ],
+      "next_step": "reopen only with an event-endpoint trial against clinically adjusted dosing"
+    },
+    {
+      "id": "clopidogrel_acs_pci_cyp2c19",
+      "drug": "clopidogrel",
+      "gene": "CYP2C19",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "acute coronary syndrome treated with a stent",
+      "engine_decision": "clopidogrel",
+      "v1_state": "priced",
+      "value_if_prescribed": {
+        "usd": 2104,
+        "price_year": 2019,
+        "basis": "engine",
+        "note": "Limdi 2020 per-patient result divided by the 32% who change treatment; VERIFIED 2026-10-01 against the full text: ICER $42,365/QALY and the 32% loss-of-function carrier share both confirm. The engine derives its QALY gain from that ICER because the printed QALYs are rounded, so the ICER is the load-bearing figure"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "new clopidogrel starts after PCI 0.658% over 6 years (VHA); about 1.3% over 10 years from age 55 for ACS (MarketScan)",
+        "sources": [
+          "PMID:31173123",
+          "PMID:35365779"
+        ]
+      },
+      "grade": "HIGH",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "named_assumption": "P(stent | heart attack) = 1 in the 10- and 20-year exposure",
+      "named_assumption_kind": "exposure",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:32042096",
+          "role": "economics",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:31173123",
+          "role": "exposure",
+          "check": "agent"
+        }
+      ],
+      "next_step": "replace the stent assumption with the post-PCI new-start figure; it implies about 40% lower exposure"
+    },
+    {
+      "id": "clopidogrel_minor_stroke_tia_cyp2c19",
+      "drug": "clopidogrel",
+      "gene": "CYP2C19",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "minor ischemic stroke or high-risk TIA",
+      "engine_decision": "clopidogrel_stroke",
+      "v1_state": "priced, research tier; main uses 3.4 QALYs per recurrent stroke since 2026-10-30, and the row stays research because its 0.01 QALY per extra minor bleed is assumed",
+      "value_if_prescribed": {
+        "usd": 4109,
+        "price_year": 2019,
+        "basis": "derived",
+        "range_usd": [
+          2628,
+          5273
+        ],
+        "note": "the engine's earlier 1.9 QALYs lost per recurrent stroke was too low: every US-parameterized construction gives 2.8-4.3; 3.4 (range 2.0-4.5) is built from the POINT severity mix with US tariff utilities and US life tables, and cross-checked at 3.3 against a published trial evaluation. The low published values (about 1.1) come from Chinese models that assign ZERO loss to the ~62% of recurrences ending with little or no disability. In main since 2026-10-30: $4,108.77 per carrier if prescribed at 3.4 ($2,627.57 at 2.0, $5,272.57 at 4.5), against $2,521.77 at 1.9; the research's rough estimate was $4,600. CASE FATALITY IS INSIDE 3.4 (about 6.7%); a separate stroke-death term would double count, so use the survivors-only 2.9 if mortality is modeled separately"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "minor stroke on dual antiplatelet therapy 14.5 to 390 per 100,000 a year by age (engine chain)",
+        "sources": [
+          "PMID:22445684",
+          "PMID:38533952"
+        ]
+      },
+      "grade": "HIGH",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "named_assumption": "QALYs lost per extra minor bleed = 0.01 (the 3.4 QALYs per recurrent stroke is derived and cited since 2026-10-30)",
+      "named_assumption_kind": "parameter",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:41450128",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:34708996",
+          "role": "effect",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:38533952",
+          "role": "baseline",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:39269241",
+          "role": "economics",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:35656996",
+          "role": "effect",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:31676160",
+          "role": "baseline",
+          "check": "claude"
+        }
+      ],
+      "next_step": "DONE in main 2026-10-30 (owner: take it): the QALY input is 3.4, derived and cited. The NIHR Health Technology Assessment 2024 (doi:10.3310/pwcb4016) models this exact decision and concludes CYP2C19 testing with tailored treatment is likely effective and cost-effective, which is independent support for pricing the row at all. Do not up-weight for disabling strokes: dual antiplatelet therapy did not reduce overall 90-day disability. Exclude caregiver disutility from a payer row"
+    },
+    {
+      "id": "clopidogrel_pad_cyp2c19_im",
+      "drug": "clopidogrel",
+      "gene": "CYP2C19",
+      "phenotype": "intermediate metabolizer",
+      "indication": "peripheral artery disease",
+      "engine_decision": null,
+      "v1_state": "not modeled",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "the zero rests on the trial, not on the guideline wording, which means insufficient evidence"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "MODERATE",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "trial null: no excess events in carriers",
+      "sources": [
+        {
+          "id": "PMID:32950849",
+          "role": "effect",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:39235670",
+          "role": "effect",
+          "check": "agent"
+        }
+      ],
+      "next_step": "add as a sourced zero"
+    },
+    {
+      "id": "clopidogrel_pad_cyp2c19_pm",
+      "drug": "clopidogrel",
+      "gene": "CYP2C19",
+      "phenotype": "poor metabolizer",
+      "indication": "peripheral artery disease",
+      "engine_decision": null,
+      "v1_state": "not modeled",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no economic evaluation of CYP2C19 testing in PAD exists",
+      "sources": [
+        {
+          "id": "PMID:41338248",
+          "role": "economics",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "opioids_codeine_tramadol_cyp2d6_pm_im",
+      "drug": "codeine, tramadol",
+      "gene": "CYP2D6",
+      "phenotype": "poor or intermediate metabolizer",
+      "indication": "acute or chronic pain",
+      "engine_decision": "opioid_analgesia",
+      "v1_state": "measured null",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "a randomized trial in actionable carriers found no pain benefit"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "codeine 9.5% and tramadol 6.2% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "HIGH",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "trial null in carriers",
+      "sources": [
+        {
+          "id": "PMID:41719044",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:39921243",
+          "role": "effect",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:33387367",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "keep the zero"
+    },
+    {
+      "id": "opioids_codeine_tramadol_cyp2d6_um",
+      "drug": "codeine, tramadol",
+      "gene": "CYP2D6",
+      "phenotype": "ultrarapid metabolizer",
+      "indication": "pain (toxicity avoidance)",
+      "engine_decision": "opioid_analgesia",
+      "v1_state": "folded into the null row, whose trials did not enroll ultrarapid metabolizers",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "only non-QALY economics exist"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "as the poor/intermediate row",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "the CYP2D6 copy-number caller (Cyrius, in a run with reads) now exists; only non-QALY economics exist for the ultrarapid limb, so no value can be priced",
+      "sources": [
+        {
+          "id": "PMID:33387367",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "an economic evaluation of the ultrarapid limb"
+    },
+    {
+      "id": "opioids_hydrocodone_cyp2d6",
+      "drug": "hydrocodone",
+      "gene": "CYP2D6",
+      "phenotype": "poor or intermediate metabolizer",
+      "indication": "pain",
+      "engine_decision": null,
+      "v1_state": "not routed",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "CPIC: label-recommended dosing"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "MODERATE",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "guideline: no change in care",
+      "sources": [
+        {
+          "id": "PMID:33387367",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "add as a sourced zero"
+    },
+    {
+      "id": "opioids_oxycodone_cyp2d6",
+      "drug": "oxycodone",
+      "gene": "CYP2D6",
+      "phenotype": "any",
+      "indication": "pain",
+      "engine_decision": null,
+      "v1_state": "not routed",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "CPIC makes no recommendation (insufficient evidence); the zero rests on the guided-management trial null"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "MODERATE",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "trial null for CYP2D6-guided opioid management",
+      "sources": [
+        {
+          "id": "PMID:41719044",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:33387367",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "add as a sourced zero"
+    },
+    {
+      "id": "antiemetics_ondansetron_cyp2d6_um",
+      "drug": "ondansetron, tropisetron",
+      "gene": "CYP2D6",
+      "phenotype": "ultrarapid metabolizer",
+      "indication": "postoperative or chemotherapy-induced nausea",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "no economic evaluation in any country"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "7.8% new recipients over 6 years (VHA)",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "the CYP2D6 copy-number caller (Cyrius, in a run with reads) now exists; no economic evaluation prices the ultrarapid limb",
+      "sources": [
+        {
+          "id": "PMID:31173123",
+          "role": "exposure",
+          "check": "agent"
+        }
+      ],
+      "next_step": "an economic evaluation"
+    },
+    {
+      "id": "nsaids_cyp2c9_pm_or_im_as1",
+      "drug": "celecoxib, flurbiprofen, ibuprofen, lornoxicam, meloxicam, piroxicam, tenoxicam",
+      "gene": "CYP2C9",
+      "phenotype": "poor metabolizer, or intermediate with activity score 1.0",
+      "indication": "pain or inflammation",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "only a celecoxib prescribing share",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no economic evaluation in any country, and the effect itself is not established for the poor-metabolizer allele: in the one case-control study the CYP2C9*3 odds ratio is 1.3 (0.5-3.1, p=0.58); the significant signal is a two-gene CYP2C8*3 + CYP2C9*2 combination. CPIC grades the evidence weak and recommends on pharmacokinetics, not outcomes",
+      "sources": [
+        {
+          "id": "PMID:32189324",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:18216720",
+          "role": "effect",
+          "check": "claude"
+        }
+      ],
+      "next_step": "none. WARNING for any future avoid-the-drug row here: celecoxib is in the LOWEST gastrointestinal-risk band, so switching a poor metabolizer off it onto naproxen or ibuprofen raises their bleeding risk. An avoid-the-drug chain built without the alternative's own harm would book a harm as a benefit"
+    },
+    {
+      "id": "nsaids_cyp2c9_nm_or_im_as15",
+      "drug": "CPIC NSAIDs",
+      "gene": "CYP2C9",
+      "phenotype": "normal, or intermediate with activity score 1.5",
+      "indication": "pain or inflammation",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "CPIC: recommended starting dose"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "HIGH",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "guideline: no change in care",
+      "sources": [
+        {
+          "id": "PMID:32189324",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "add as a sourced zero"
+    },
+    {
+      "id": "ssri_cyp2c19_pm_um",
+      "drug": "citalopram, escitalopram, sertraline",
+      "gene": "CYP2C19",
+      "phenotype": "poor or ultrarapid metabolizer",
+      "indication": "major depressive disorder",
+      "engine_decision": [
+        "antidepressant_selection",
+        "antidepressant_long_horizon"
+      ],
+      "v1_state": "per tested only; the antidepressant model's effect is refused",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "a non-US derivation gives about $741 + EUR 110 per carrier; no US CEA"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "citalopram 3.3%, escitalopram 2.3%, sertraline 2.9% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "v1's effect refusal is not answered: recent guided-prescribing trials missed their primary endpoints",
+      "sources": [
+        {
+          "id": "PMID:37032427",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:35930170",
+          "role": "economics",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:41277612",
+          "role": "effect",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:42090156",
+          "role": "effect",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none until an effect answers the refusal"
+    },
+    {
+      "id": "ssri_cyp2c19_im",
+      "drug": "citalopram, escitalopram, sertraline",
+      "gene": "CYP2C19",
+      "phenotype": "intermediate metabolizer",
+      "indication": "major depressive disorder",
+      "engine_decision": [
+        "antidepressant_selection",
+        "antidepressant_long_horizon"
+      ],
+      "v1_state": "priced at $0 as no change in care",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "not a sourced zero: CPIC recommends a slower titration and lower maintenance dose (Moderate)"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "as the poor/ultrarapid row",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "actionable but unquantified; v1's zero misreads the guideline",
+      "sources": [
+        {
+          "id": "PMID:37032427",
+          "role": "guideline",
+          "check": "claude"
+        }
+      ],
+      "next_step": "relabel v1's row from sourced zero to actionable, unquantified"
+    },
+    {
+      "id": "ssri_paroxetine_cyp2d6",
+      "drug": "paroxetine",
+      "gene": "CYP2D6",
+      "phenotype": "ultrarapid (alternative drug) or poor (lower dose) metabolizer",
+      "indication": "major depressive disorder",
+      "engine_decision": null,
+      "v1_state": "unquantified",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "a non-US derivation gives about $500 + EUR 105 per poor/intermediate carrier"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "1.8% over 6 years (VHA)",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "the CYP2D6 copy-number caller (Cyrius, in a run with reads) now exists; the poor-metabolizer limb has no US economics either",
+      "sources": [
+        {
+          "id": "PMID:37032427",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "an economic evaluation"
+    },
+    {
+      "id": "ssri_fluvoxamine_cyp2d6_pm",
+      "drug": "fluvoxamine",
+      "gene": "CYP2D6",
+      "phenotype": "poor metabolizer",
+      "indication": "depression or OCD",
+      "engine_decision": null,
+      "v1_state": "unquantified",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:37032427",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "tca_cyp2d6_pm_um",
+      "drug": "amitriptyline, nortriptyline",
+      "gene": "CYP2D6",
+      "phenotype": "poor or ultrarapid metabolizer",
+      "indication": "depression or neuropathic pain",
+      "engine_decision": "antidepressant_selection",
+      "v1_state": "amitriptyline routed to the antidepressant row",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "the only trial-based CEA is null per tested; no per-carrier decomposition"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "amitriptyline 1.4% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no per-carrier economics; ultrarapid status also needs copy number",
+      "sources": [
+        {
+          "id": "PMID:27997040",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:40769295",
+          "role": "economics",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:28033366",
+          "role": "economics",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "tca_amitriptyline_cyp2c19_im",
+      "drug": "amitriptyline",
+      "gene": "CYP2C19",
+      "phenotype": "intermediate metabolizer",
+      "indication": "depression or neuropathic pain",
+      "engine_decision": "antidepressant_selection",
+      "v1_state": "sourced zero",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "CPIC: recommended starting dose (Strong)"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "HIGH",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "guideline: no change in care",
+      "sources": [
+        {
+          "id": "PMID:27997040",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "keep the zero"
+    },
+    {
+      "id": "adhd_atomoxetine_cyp2d6_pm",
+      "drug": "atomoxetine",
+      "gene": "CYP2D6",
+      "phenotype": "poor metabolizer",
+      "indication": "ADHD",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.11% over 4 years (ages 40-64); 0.54% (ages 0-13)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:30801677",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "antipsychotic_aripiprazole_cyp2d6_pm",
+      "drug": "aripiprazole, brexpiprazole",
+      "gene": "CYP2D6",
+      "phenotype": "poor metabolizer",
+      "indication": "schizophrenia or adjunct in depression",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "aripiprazole 0.55% over 4 years (ages 40-64, commercial)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "DPWG dose cap with no economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:37002327",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "antipsychotic_pimozide_cyp2d6",
+      "drug": "pimozide",
+      "gene": "CYP2D6",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "Tourette syndrome or tics",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "testing is label-mandated, so the value would be a confirmatory-test saving"
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:37002327",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "aud_naltrexone_oprm1",
+      "drug": "naltrexone",
+      "gene": "OPRM1",
+      "phenotype": "Asp40 carrier",
+      "indication": "alcohol use disorder",
+      "engine_decision": "naltrexone",
+      "v1_state": "measured null",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "trial null"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "HIGH",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "trial null",
+      "sources": [
+        {
+          "id": "PMID:25760804",
+          "role": "effect",
+          "check": "engine"
+        }
+      ],
+      "next_step": "keep the zero"
+    },
+    {
+      "id": "dpyd_fluoropyrimidine_colon_stage3",
+      "drug": "fluorouracil, capecitabine",
+      "gene": "DPYD",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "adjuvant chemotherapy, stage III colon cancer",
+      "engine_decision": "dpyd",
+      "v1_state": "priced",
+      "value_if_prescribed": {
+        "usd": 7502,
+        "price_year": 2019,
+        "basis": "engine",
+        "note": "reproduces Brooks 2022 at a 6.3% carrier share; the CPIC 2026 HapB3 dose change postdates both US models; VERIFIED against Brooks 2022: test $174.42, +$78, +0.0038 QALYs, ICER $20,506, 2020 USD, 5-year horizon. Henricks 2018 (n=1,103, 85 carriers): severe toxicity 39% vs 23%; RR 1.31 against 2.87 historically for DPYD*2A, but 1.69 against 1.72 for c.1236G>A, i.e. NO improvement for that variant at a 25% dose cut. The 73%->28% figure in the engine's note comes from an earlier study, not from Henricks"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "colorectal cancer incidence x fluoropyrimidine share: 0.39% over 10 years at 55",
+        "sources": [
+          "PMID:35668003"
+        ]
+      },
+      "grade": "HIGH",
+      "verdict": "PRICEABLE_ALL_SOURCED",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:35668003",
+          "role": "economics",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:30348537",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:29152729",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "keep; recheck when a model uses the HapB3 change",
+      "guideline_state": "VERIFIED 2026-10-02 against the CPIC text in cpic_data (note dated 2026-07-09): the HapB3 causal allele c.1129-5923C>G is assigned allele value 0.75, so a heterozygote scores 1.75 and starts at 75% of the intended dose (a 25% reduction); c.2846A>T and DPYD*2A heterozygotes are still dosed at 50%. The engine's pgx/dpyd.py already states 75% for c.1236 heterozygotes. HapB3 is not called by the engine and is economically blocked, so the 50%-dosing values here apply only to the variants that are called. Henricks 2018 found no toxicity improvement for c.1236G>A at a 25% reduction (RR 1.69 vs 1.72), which the guideline now accepts as its recommendation: the guideline governs the dose shown"
+    },
+    {
+      "id": "dpyd_capecitabine_metastatic_breast",
+      "drug": "capecitabine",
+      "gene": "DPYD",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "metastatic breast cancer",
+      "engine_decision": "dpyd_breast",
+      "v1_state": "added to main 2026-10-30 as its own decision key (first built 2026-10-01 on the v1 evidence branch): women only, not calculated for an unresolved sex, yields to a stated start; research tier",
+      "value_if_prescribed": {
+        "usd": 19326,
+        "price_year": 2019,
+        "basis": "derived",
+        "note": "Chiddarwar 2026 per tested +0.012 QALY and +$155 with a $174.81 test, 6.3% carriers, 2024 USD; per carrier with the test removed"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "DERIVED 7.0 capecitabine starts for metastatic breast cancer per 100,000 US adult women a year, from incident metastatic breast cancer (31.0 per 100,000, a floor built from SEER deaths over Census population) x ever-capecitabine 0.226 (claims, transferred from a triple-negative cohort). The share bracket is 1.6-12.3 per 100,000, both ends sourced, so this is an ~8-fold range and the net bias direction is NOT established",
+        "sources": [
+          "PMID:42554864",
+          "SEER Cancer Stat Facts",
+          "US Census nc-est2024-agesex-res"
+        ]
+      },
+      "grade": "HIGH",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "named_assumption": "capecitabine starts are counted at any line of metastatic therapy but valued as the first-line use the source models, which overstates",
+      "named_assumption_kind": "exposure",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:41902937",
+          "role": "economics",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:42554864",
+          "role": "exposure",
+          "check": "agent"
+        }
+      ],
+      "next_step": "wired in research tier: the start probability is DERIVED with an 8-fold bracket and the line-of-therapy mismatch. The source prints no QALY interval (only a 3-8% carrier-share range and 99% cost-effective in simulations), so the row is listed as unranged rather than given an invented one; WIRED in main 2026-10-30 as decision dpyd_breast: women only, not calculated for an unresolved sex, yields to a stated fluoropyrimidine start, per-carrier value $19,326 (2019 USD)",
+      "guideline_state": "VERIFIED 2026-10-02 against the CPIC text in cpic_data (note dated 2026-07-09): the HapB3 causal allele c.1129-5923C>G is assigned allele value 0.75, so a heterozygote scores 1.75 and starts at 75% of the intended dose (a 25% reduction); c.2846A>T and DPYD*2A heterozygotes are still dosed at 50%. The engine's pgx/dpyd.py already states 75% for c.1236 heterozygotes. HapB3 is not called by the engine and is economically blocked, so the 50%-dosing values here apply only to the variants that are called. Henricks 2018 found no toxicity improvement for c.1236G>A at a 25% reduction (RR 1.69 vs 1.72), which the guideline now accepts as its recommendation: the guideline governs the dose shown"
+    },
+    {
+      "id": "irinotecan_ugt1a1_pm",
+      "drug": "irinotecan",
+      "gene": "UGT1A1",
+      "phenotype": "poor metabolizer (*28/*28, *6/*6)",
+      "indication": "metastatic colorectal cancer",
+      "engine_decision": "irinotecan",
+      "v1_state": "effect refused on the effect gate",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "sources are per tested only"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.052% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "refusal stands: the one guided-versus-unguided study with the required design is underpowered (p = 0.086); survival at a 70% dose is not worse",
+      "sources": [
+        {
+          "id": "PMID:42266018",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:41777427",
+          "role": "effect",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:26098842",
+          "role": "economics",
+          "check": "engine"
+        }
+      ],
+      "next_step": "reopen when an adequately powered controlled study reports"
+    },
+    {
+      "id": "thiopurine_tpmt_im",
+      "drug": "azathioprine, mercaptopurine, thioguanine",
+      "gene": "TPMT",
+      "phenotype": "intermediate metabolizer",
+      "indication": "immunosuppression (TOPIC enrolled IBD)",
+      "engine_decision": "thiopurine",
+      "v1_state": "priced per carrier but removed from the personal ledger",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "the engine computes $828 (2019) but the trial QALY interval spans zero with no carrier split"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "any thiopurine 0.13% to 0.16% over 4 years (ages 40-64), any indication",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no US evaluation in any population and no carrier-level QALY estimate",
+      "sources": [
+        {
+          "id": "PMID:26072396",
+          "role": "effect",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:30698675",
+          "role": "economics",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:41618934",
+          "role": "guideline",
+          "check": "claude"
+        }
+      ],
+      "next_step": "none until a carrier-level estimate exists"
+    },
+    {
+      "id": "thiopurine_nudt15_im",
+      "drug": "azathioprine, mercaptopurine, thioguanine",
+      "gene": "NUDT15",
+      "phenotype": "intermediate metabolizer",
+      "indication": "immunosuppression",
+      "engine_decision": "thiopurine",
+      "v1_state": "not established for the gene",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "health term only, about $50 over one year; the published cost table is internally inconsistent"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "as the TPMT row",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "CPIC 2025 now doses NUDT15 like TPMT (Strong), but the economics are missing",
+      "sources": [
+        {
+          "id": "PMID:41618934",
+          "role": "guideline",
+          "check": "claude"
+        },
+        {
+          "id": "PMID:40548539",
+          "role": "economics",
+          "check": "agent"
+        }
+      ],
+      "next_step": "update v1's note on the guideline; no price"
+    },
+    {
+      "id": "tacrolimus_cyp3a5",
+      "drug": "tacrolimus",
+      "gene": "CYP3A5",
+      "phenotype": "expresser (*1 carrier)",
+      "indication": "solid-organ transplant",
+      "engine_decision": "tacrolimus",
+      "v1_state": "measured null",
+      "value_if_prescribed": {
+        "usd": 0,
+        "price_year": null,
+        "basis": "zero",
+        "note": "rejection risk unchanged under genotype-guided dosing"
+      },
+      "exposure": {
+        "measure": "not_applicable",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "HIGH",
+      "verdict": "ZERO_BY_EVIDENCE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "trial null",
+      "sources": [
+        {
+          "id": "PMID:33751414",
+          "role": "effect",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:26714287",
+          "role": "effect",
+          "check": "engine"
+        }
+      ],
+      "next_step": "keep the zero"
+    },
+    {
+      "id": "tamoxifen_cyp2d6_pm",
+      "drug": "tamoxifen",
+      "gene": "CYP2D6",
+      "phenotype": "poor metabolizer",
+      "indication": "adjuvant therapy, HR-positive early breast cancer",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "no eligible CEA in any country"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.12% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "contested effect and no economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:29385237",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "tamoxifen_cyp2d6_im",
+      "drug": "tamoxifen",
+      "gene": "CYP2D6",
+      "phenotype": "intermediate metabolizer",
+      "indication": "adjuvant therapy, HR-positive early breast cancer",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "as the poor-metabolizer row",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "the CYP2D6 copy-number caller (Cyrius, in a run with reads) now exists; the actionable call is an activity score that needs copy number, which exists for runs with reads; the effect is contested and no economic evaluation exists",
+      "sources": [
+        {
+          "id": "PMID:29385237",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "an economic evaluation"
+    },
+    {
+      "id": "antifungal_voriconazole_cyp2c19",
+      "drug": "voriconazole",
+      "gene": "CYP2C19",
+      "phenotype": "ultrarapid, rapid or poor metabolizer",
+      "indication": "invasive aspergillosis",
+      "engine_decision": null,
+      "v1_state": "absent; the gene-level actionable list treats ultrarapid as non-actionable, which is wrong for this drug",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "only a non-significant cost-consequence study"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.019% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no cost-utility analysis anywhere",
+      "sources": [
+        {
+          "id": "PMID:27981572",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "key actionability by gene and drug before any voriconazole decision is added"
+    },
+    {
+      "id": "g6pd_rasburicase_pegloticase",
+      "drug": "rasburicase, pegloticase",
+      "gene": "G6PD",
+      "phenotype": "deficient",
+      "indication": "tumor lysis or refractory gout",
+      "engine_decision": null,
+      "v1_state": "actionable, no economic anchor",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "rasburicase 0.019% over 6 years (VHA)",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "NONE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no CEA and no cost-of-illness study; and the risk per carrier is not derivable in principle: because rasburicase is contraindicated in G6PD deficiency, no cohort was ever exposed, so the evidence base is spontaneous case reports with no denominator",
+      "sources": [
+        {
+          "id": "PMID:36049896",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:37468669",
+          "role": "effect",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none: a numerator without a denominator cannot be divided. Reopen only if a registry reports exposed-patient denominators"
+    },
+    {
+      "id": "hiv_abacavir_hlab5701",
+      "drug": "abacavir",
+      "gene": "HLA-B*57:01",
+      "phenotype": "positive",
+      "indication": "HIV, treatment-naive",
+      "engine_decision": "abacavir",
+      "v1_state": "priced per tested with no carrier share; person applicability set to no change",
+      "value_if_prescribed": {
+        "usd": 5228,
+        "price_year": 2006,
+        "basis": "derived",
+        "note": "per carrier if prescribed; likely higher at today's prices, because abacavir now costs more than the alternative"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.081% over 6 years (VHA), an upper bound for the general population",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "HIGH",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "agent_verdict": "ZERO_BY_EVIDENCE",
+      "reconciliation": "the research found the per-carrier value still computable; what expired is the strategy comparison, which lowers the start probability rather than the value",
+      "named_assumption": "the 2006 cost basis still applies",
+      "named_assumption_kind": "parameter",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:18784465",
+          "role": "economics",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:24561393",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "add the missing carrier share; restate the cost side at current prices"
+    },
+    {
+      "id": "gout_allopurinol_hlab5801",
+      "drug": "allopurinol",
+      "gene": "HLA-B*58:01",
+      "phenotype": "positive",
+      "indication": "gout, urate-lowering therapy start",
+      "engine_decision": "allopurinol",
+      "v1_state": "priced on the White/Hispanic group only",
+      "value_if_prescribed": {
+        "usd": 6125,
+        "price_year": 2016,
+        "basis": "derived",
+        "by_ancestry_usd": {
+          "white_hispanic": 6125,
+          "african_american": 5764,
+          "asian": 7397
+        },
+        "note": "v1's $5,714 uses the rounded QALY gain; removing the sunk test puts every group under the source's threshold"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "461 new recipients per 100,000 a year (VHA), about 6x v1's modeled figure",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "named_assumption": "the allele is called from the reads (T1K, a run with a BAM or CRAM); the value is derived on the White/Hispanic group and restated by ancestry from the source's own figures",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:27916277",
+          "role": "economics",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:29527974",
+          "role": "harm",
+          "check": "agent"
+        }
+      ],
+      "next_step": "route the avoid-the-drug value onto the row (build as M-30); a VCF-only run cannot call the allele",
+      "named_assumption_kind": "parameter"
+    },
+    {
+      "id": "epilepsy_carbamazepine_hlab1502",
+      "drug": "carbamazepine",
+      "gene": "HLA-B*15:02",
+      "phenotype": "positive",
+      "indication": "epilepsy, carbamazepine-naive",
+      "engine_decision": "carbamazepine_b1502",
+      "v1_state": "priced per carrier; allele not callable",
+      "value_if_prescribed": {
+        "usd": 5186,
+        "price_year": null,
+        "basis": "derived",
+        "note": "$5,186 at 45 and $4,515 at 55 from US costs (source prints no price year); an independent Australian model gives at least US$5,264; VERIFIED 2026-10-01: weighting Hsu 2016's three severity bands (SJS 9.2, SJS/TEN 1.6, TEN 1.9 per million a year) by incidence reproduces the engine's 8.14% mortality and $30,990 per case EXACTLY, so these two derived inputs are a correct calculation from a published source"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "70.5 per 100,000 a year (VHA)",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "MODERATE",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "the allele is now called from the reads (T1K); the derived value carries no price year (its source prints none), so it cannot be restated to 2026 dollars and is shown as an estimate, not priced; mainly relevant to East and Southeast Asian ancestry",
+      "sources": [
+        {
+          "id": "PMID:29392710",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:21428768",
+          "role": "effect",
+          "check": "engine"
+        },
+        {
+          "id": "PMID:38717780",
+          "role": "economics",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:27039263",
+          "role": "economics",
+          "check": "claude"
+        }
+      ],
+      "next_step": "find the source's price year, then price it (M-31)"
+    },
+    {
+      "id": "epilepsy_oxcarbazepine_hlab1502",
+      "drug": "oxcarbazepine",
+      "gene": "HLA-B*15:02",
+      "phenotype": "positive",
+      "indication": "epilepsy",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.196% over 6 years (VHA)",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": "HLA-B*15:02 typing from sequence",
+      "reason": "no economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:29392710",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "epilepsy_phenytoin_hlab1502",
+      "drug": "phenytoin, fosphenytoin",
+      "gene": "HLA-B*15:02",
+      "phenotype": "positive",
+      "indication": "epilepsy or status epilepticus",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "one published model finds extending testing to phenytoin not cost-effective"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "0.14% over 4 years (ages 40-64)",
+        "sources": [
+          "PMID:27764192"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": "HLA-B*15:02 typing from sequence",
+      "reason": "no supportive economic evaluation",
+      "sources": [
+        {
+          "id": "PMID:32779747",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "epilepsy_carbamazepine_hlaa3101",
+      "drug": "carbamazepine",
+      "gene": "HLA-A*31:01",
+      "phenotype": "positive",
+      "indication": "epilepsy, carbamazepine-naive",
+      "engine_decision": null,
+      "v1_state": "actionable but unvalued",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "the outcome is DRESS, not SJS/TEN, so SJS/TEN costs do not apply; no US DRESS cost-of-illness study"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "70.5 per 100,000 a year (VHA)",
+        "sources": [
+          "PMID:31173123"
+        ]
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "the allele is now called from the reads (T1K); the outcome is DRESS, not SJS/TEN, and no DRESS cost source is registered, so the row carries a flagged estimate on SJS/TEN costs (mixed jurisdictions), not a priced value",
+      "sources": [
+        {
+          "id": "PMID:26046144",
+          "role": "economics",
+          "check": "agent"
+        }
+      ],
+      "next_step": "a DRESS cost source"
+    },
+    {
+      "id": "tb_isoniazid_nat2_active",
+      "drug": "isoniazid",
+      "gene": "NAT2",
+      "phenotype": "slow or rapid acetylator",
+      "indication": "active pulmonary tuberculosis",
+      "engine_decision": "isoniazid",
+      "v1_state": "priced; NAT2 not called, so never reached",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": "about $2,290 per tested (2018); per carrier needs the model's acetylator mix"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "2.9 per 100,000 a year (US TB incidence, 2023)",
+        "sources": []
+      },
+      "grade": "MODERATE",
+      "verdict": "NEEDS_CALLER",
+      "named_assumption": null,
+      "caller_needed": "NAT2 acetylator calling",
+      "reason": "NAT2 is not called; CPIC rates the pair level C with no guideline action",
+      "sources": [
+        {
+          "id": "PMID:31905381",
+          "role": "economics",
+          "check": "engine"
+        }
+      ],
+      "next_step": "caller first; reconsider whether a level C pair should be priced at all"
+    },
+    {
+      "id": "tb_isoniazid_nat2_latent",
+      "drug": "isoniazid",
+      "gene": "NAT2",
+      "phenotype": "slow acetylator",
+      "indication": "latent tuberculosis",
+      "engine_decision": "isoniazid",
+      "v1_state": "v1 transfers the active-TB value here with a flagged assumption",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "US latent-TB starts are counted only in 2002 data",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": "NAT2 acetylator calling",
+      "reason": "no economic evaluation for latent TB",
+      "sources": [
+        {
+          "id": "PMID:31905381",
+          "role": "economics",
+          "check": "engine"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "hiv_efavirenz_cyp2b6",
+      "drug": "efavirenz",
+      "gene": "CYP2B6",
+      "phenotype": "intermediate or poor metabolizer",
+      "indication": "HIV",
+      "engine_decision": null,
+      "v1_state": "absent; refused in the PGx scan",
+      "value_if_prescribed": {
+        "usd": 13216,
+        "price_year": 2014,
+        "basis": "derived",
+        "note": "generic scenario ($31,292 brand); 99.9% of the value is drug-price saving at 2014 prices"
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "efavirenz has left first-line US treatment",
+        "sources": []
+      },
+      "grade": "MODERATE",
+      "verdict": "NEEDS_CALLER",
+      "agent_verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "reconciliation": "CYP2B6 is not among the genes the PGx module calls, and the start probability is also missing, so one named assumption does not cover it",
+      "named_assumption": null,
+      "caller_needed": "CYP2B6 calling",
+      "reason": "no caller, no start probability, and a value that is almost entirely 2014 drug prices",
+      "sources": [
+        {
+          "id": "PMID:26607811",
+          "role": "economics",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:31006110",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:26044067",
+          "role": "effect",
+          "check": "agent"
+        }
+      ],
+      "next_step": "do not total"
+    },
+    {
+      "id": "g6pd_primaquine_dapsone_nitrofurantoin",
+      "drug": "primaquine, tafenoquine, dapsone, nitrofurantoin, methylene blue",
+      "gene": "G6PD",
+      "phenotype": "deficient",
+      "indication": "malaria, dermatology, infection",
+      "engine_decision": null,
+      "v1_state": "actionable, no economic anchor",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "no QALY-based estimate anywhere",
+      "sources": [
+        {
+          "id": "PMID:36049896",
+          "role": "guideline",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "aminoglycosides_mtrnr1",
+      "drug": "aminoglycosides",
+      "gene": "MT-RNR1",
+      "phenotype": "m.1555A>G, m.1494C>T or m.1095T>C",
+      "indication": "bacterial infection",
+      "engine_decision": null,
+      "v1_state": "absent",
+      "value_if_prescribed": {
+        "usd": null,
+        "price_year": null,
+        "basis": null,
+        "note": ""
+      },
+      "exposure": {
+        "measure": "none_found",
+        "figure": "",
+        "sources": []
+      },
+      "grade": "LOW",
+      "verdict": "NOT_PRICEABLE",
+      "named_assumption": null,
+      "caller_needed": null,
+      "reason": "a 2024 NIHR review found no cost-effectiveness analyses",
+      "sources": [
+        {
+          "id": "PMID:34032273",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:39487741",
+          "role": "economics",
+          "check": "agent"
+        }
+      ],
+      "next_step": "none"
+    },
+    {
+      "id": "anesthesia_volatiles_ryr1_cacna1s",
+      "drug": "volatile anesthetics, succinylcholine",
+      "gene": "RYR1, CACNA1S",
+      "phenotype": "EMHG diagnostic variant",
+      "indication": "general anesthesia",
+      "engine_decision": "ryr1_anesthesia",
+      "v1_state": "priced per anesthetic, gated to EMHG diagnostic variants",
+      "value_if_prescribed": {
+        "usd": 93,
+        "price_year": 2013,
+        "basis": "derived",
+        "note": "$92.88 at 45 and $67.08 at 55, per general anesthetic"
+      },
+      "exposure": {
+        "measure": "initiation",
+        "figure": "about 0.054 general anesthetics a year at 45-64 (each one a start)",
+        "sources": []
+      },
+      "grade": "MODERATE",
+      "verdict": "PRICEABLE_ONE_NAMED_ASSUMPTION",
+      "named_assumption": "share of malignant-hyperthermia episodes that occur in identifiable carriers",
+      "named_assumption_kind": "parameter",
+      "caller_needed": null,
+      "reason": null,
+      "sources": [
+        {
+          "id": "PMID:30499100",
+          "role": "guideline",
+          "check": "agent"
+        },
+        {
+          "id": "PMID:29672336",
+          "role": "economics",
+          "check": "engine"
+        }
+      ],
+      "next_step": "source the carrier share of episodes from a North American MH registry"
+    }
+  ],
+  "panel": {
+    "id": "panel_prepare",
+    "study": "Fragoulakis 2026, multinational cost-utility analysis of the PREPARE trial",
+    "per_patient": {
+      "delta_cost_eur": 21.4,
+      "delta_qaly": 0.00178,
+      "test_cost_eur_included": 124,
+      "note": "about EUR 103.6 saved per patient with the test removed; no price year stated"
+    },
+    "actionable_carriers": {
+      "cost_guided_eur": 491,
+      "cost_control_eur": 767,
+      "delta_qaly": 0.007
+    },
+    "population": "patients starting a first covered drug",
+    "never_add_to_per_drug_rows": true,
+    "sources": [
+      {
+        "id": "PMID:41502919",
+        "role": "economics",
+        "check": "claude"
+      },
+      {
+        "id": "PMID:36739136",
+        "role": "effect",
+        "check": "agent"
+      }
+    ]
+  },
+  "v1_corrections": [
+    {
+      "id": "ssri_im_zero",
+      "finding": "CYP2C19 intermediate metabolizers on citalopram, escitalopram or sertraline are labeled a sourced zero; CPIC recommends slower titration and a lower maintenance dose",
+      "status": "verified",
+      "where": "econ/modeled_total.py, antidepressant exclusion reasons"
+    },
+    {
+      "id": "clopidogrel_stent_assumption",
+      "finding": "the 10- and 20-year clopidogrel exposure assumes every heart attack gets a stent; the post-PCI new-start figure implies about 40% lower exposure",
+      "status": "verified",
+      "where": "econ/modeled_total.py, DECISIONS['clopidogrel'].exposure_inputs"
+    },
+    {
+      "id": "abacavir_carrier_share",
+      "finding": "the abacavir decision carries no carrier_share while comparable decisions do",
+      "status": "verified",
+      "where": "econ/modeled_total.py, DECISIONS['abacavir']"
+    },
+    {
+      "id": "nudt15_guideline",
+      "finding": "NUDT15 is recorded as not established; CPIC 2025 now doses NUDT15 intermediate metabolizers like TPMT",
+      "status": "verified",
+      "where": "econ/modeled_total.py, NOT_ESTABLISHED_FOR_GENE"
+    },
+    {
+      "id": "abcg2_absent",
+      "finding": "ABCG2 with rosuvastatin (CPIC level A) is not routed",
+      "status": "agent",
+      "where": "econ/modeled_total.py, GENE_DECISIONS"
+    },
+    {
+      "id": "actionable_phenotype_keying",
+      "finding": "the actionable-phenotype table is keyed by gene, so CYP2C19 ultrarapid reads as non-actionable, wrong for voriconazole; latent",
+      "status": "agent",
+      "where": "econ/modeled_total.py, _ACTIONABLE_PHENOTYPE"
+    },
+    {
+      "id": "nat2_level_c",
+      "finding": "NAT2 with isoniazid is priced although CPIC rates it level C with no guideline",
+      "status": "agent",
+      "where": "econ/modeled_total.py, DECISIONS['isoniazid']"
+    },
+    {
+      "id": "prepare_price_year",
+      "finding": "the evidence registry gives PREPARE's test a 2017-20 price year; the source states none",
+      "status": "agent",
+      "where": "docs/evidence/ECONOMIC-EVIDENCE-REGISTRY.md"
+    },
+    {
+      "id": "allopurinol_exposure",
+      "finding": "allopurinol new starts in VHA data are about 6x v1's modeled figure",
+      "status": "agent",
+      "where": "econ/modeled_total.py, DECISIONS['allopurinol'].exposure_at"
+    }
+  ]
+}

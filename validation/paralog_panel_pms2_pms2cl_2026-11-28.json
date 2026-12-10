@@ -1,0 +1,5423 @@
+{
+ "record": "paralog_panel_pms2_pms2cl",
+ "date": "2026-11-28",
+ "module": "core/pms2_reads.py on core/paralog_pooled.py",
+ "engine_constants": {
+  "MIN_CONTROL_DEPTH": 15.0,
+  "MIN_LOCUS_DEPTH": 10.0,
+  "CN_TOLERANCE": 0.3,
+  "MIN_SITE_READS": 15,
+  "OVERDISPERSION": 1.3,
+  "MIN_SHIFT": 0.15,
+  "Z_SHIFT": 3.5,
+  "MIN_TRACT_SITES": 3,
+  "MIN_TRACT_GAP": 0.12,
+  "TRACT_Z": 4.5,
+  "MAX_BASELINE_GAP": 0.12,
+  "JOINT_CN_SIGMA": 0.06,
+  "JOINT_BASELINE_SIGMA": 0.05,
+  "JOINT_MARGIN": 2.0,
+  "JOINT_MAX_DEVIATION": 0.4,
+  "JOINT_STRONG_MARGIN": 6.0,
+  "JOINT_MAX_DEVIATION_STRONG": 0.55
+ },
+ "pair": {
+  "key": "PMS2_PMS2CL",
+  "sites_total": 236,
+  "sites_used": 194,
+  "gene_window": [
+   5969000,
+   5990400
+  ],
+  "paralog_window": [
+   6733000,
+   6758000
+  ],
+  "gene_unique": [
+   5990500,
+   6009500
+  ],
+  "paralog_unique": null,
+  "gene_block": [
+   5969000,
+   5989052
+  ],
+  "paralog_block": [
+   6735638,
+   6755793
+  ],
+  "controls": [
+   [
+    6200000,
+    6210000
+   ],
+   [
+    6500000,
+    6510000
+   ]
+  ]
+ },
+ "data": {
+  "samples": "the first 2 genomes by name of each of 26 populations from the unrelated 2,504 of the NYGC 1000 Genomes 30x collection (BWA-MEM, GRCh38; AWS mirror)",
+  "index_sha256": "0eef89e1d7e00b7864d9aa421e4d06f618560f830c5c298837643eec6fa64f78",
+  "hg002_alignment": "https://storage.googleapis.com/deepvariant/case-study-testdata/HG002.novaseq.pcr-free.35x.dedup.grch38_no_alt.bam"
+ },
+ "summary": {
+  "genomes_read": 52,
+  "called": 52,
+  "no_call": 0,
+  "not_assessed": 0,
+  "states_gene_paralog": {
+   "2/2": 52
+  },
+  "modal_state": [
+   2,
+   2
+  ],
+  "genomes_in_other_states": {},
+  "genomes_with_a_tract": 49,
+  "genomes_with_shifted_sites_outside_a_tract": 42,
+  "bytes_received_as_slices": 75733082
+ },
+ "per_sample": [
+  {
+   "sample": "HG01879",
+   "population": "ACB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 2.25,
+   "total_copies_estimate": 4.13,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.529,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978479,
+     "sites": 6,
+     "mean_fraction": 0.685,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5981719,
+     "last_gene_pos": 5981727,
+     "sites": 4,
+     "mean_fraction": 0.708,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5983714,
+     "last_gene_pos": 5984161,
+     "sites": 10,
+     "mean_fraction": 0.396,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5976068",
+    "PMS2_5977892"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,978,155-5,978,479) reads 0.69 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,981,719-5,981,727) reads 0.71 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 10 consecutive sites (chr7:5,983,714-5,984,161) reads 0.40 PMS2-like against a usual 0.53: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1390038,
+   "seconds": 12.6,
+   "depth": {
+    "gene_unique": 33.1,
+    "paralog_unique": null,
+    "block_gene": 35.5,
+    "block_paralog": 37.2,
+    "controls": 35.2
+   }
+  },
+  {
+   "sample": "HG01880",
+   "population": "ACB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.91,
+   "paralog_copies_estimate": 2.19,
+   "total_copies_estimate": 4.1,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.449,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977418,
+     "last_gene_pos": 5979021,
+     "sites": 19,
+     "mean_fraction": 0.236,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5973085"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 19 consecutive sites (chr7:5,977,418-5,979,021) reads 0.24 PMS2-like against a usual 0.45: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1233098,
+   "seconds": 14.1,
+   "depth": {
+    "gene_unique": 30.4,
+    "paralog_unique": null,
+    "block_gene": 28.0,
+    "block_paralog": 37.4,
+    "controls": 31.9
+   }
+  },
+  {
+   "sample": "NA19625",
+   "population": "ASW",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 2.13,
+   "total_copies_estimate": 4.11,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5972260,
+     "last_gene_pos": 5976068,
+     "sites": 3,
+     "mean_fraction": 0.716,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5977892"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,972,260-5,976,068) reads 0.72 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1420249,
+   "seconds": 14.4,
+   "depth": {
+    "gene_unique": 36.0,
+    "paralog_unique": null,
+    "block_gene": 36.0,
+    "block_paralog": 38.7,
+    "controls": 36.4
+   }
+  },
+  {
+   "sample": "NA19700",
+   "population": "ASW",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 2.07,
+   "total_copies_estimate": 4.05,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5972260,
+     "last_gene_pos": 5978479,
+     "sites": 11,
+     "mean_fraction": 0.724,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 0.859,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5987527,
+     "last_gene_pos": 5987790,
+     "sites": 3,
+     "mean_fraction": 0.714,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5982354",
+    "PMS2_5983142",
+    "PMS2_5983947"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 11 consecutive sites (chr7:5,972,260-5,978,479) reads 0.72 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.86 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,987,527-5,987,790) reads 0.71 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1422385,
+   "seconds": 12.5,
+   "depth": {
+    "gene_unique": 35.0,
+    "paralog_unique": null,
+    "block_gene": 36.9,
+    "block_paralog": 34.9,
+    "controls": 35.5
+   }
+  },
+  {
+   "sample": "HG03006",
+   "population": "BEB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.97,
+   "paralog_copies_estimate": 2.02,
+   "total_copies_estimate": 3.99,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.494,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5972260,
+     "sites": 3,
+     "mean_fraction": 0.215,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,455-5,972,260) reads 0.21 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1644753,
+   "seconds": 14.2,
+   "depth": {
+    "gene_unique": 42.6,
+    "paralog_unique": null,
+    "block_gene": 38.1,
+    "block_paralog": 48.2,
+    "controls": 43.2
+   }
+  },
+  {
+   "sample": "HG03007",
+   "population": "BEB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.83,
+   "paralog_copies_estimate": 2.19,
+   "total_copies_estimate": 4.02,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.489,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978479,
+     "sites": 6,
+     "mean_fraction": 0.817,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5973085"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,978,155-5,978,479) reads 0.82 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1411941,
+   "seconds": 7.9,
+   "depth": {
+    "gene_unique": 31.6,
+    "paralog_unique": null,
+    "block_gene": 32.6,
+    "block_paralog": 36.9,
+    "controls": 34.6
+   }
+  },
+  {
+   "sample": "HG00759",
+   "population": "CDX",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 2.11,
+   "total_copies_estimate": 4.05,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.492,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977418,
+     "last_gene_pos": 5979021,
+     "sites": 19,
+     "mean_fraction": 0.228,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.0,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5982629,
+     "last_gene_pos": 5983714,
+     "sites": 14,
+     "mean_fraction": 0.657,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5984999,
+     "last_gene_pos": 5985400,
+     "sites": 11,
+     "mean_fraction": 0.667,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5983947",
+    "PMS2_5987790"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 19 consecutive sites (chr7:5,977,418-5,979,021) reads 0.23 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.00 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 14 consecutive sites (chr7:5,982,629-5,983,714) reads 0.66 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,984,999-5,985,400) reads 0.67 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1328592,
+   "seconds": 11.1,
+   "depth": {
+    "gene_unique": 32.7,
+    "paralog_unique": null,
+    "block_gene": 30.9,
+    "block_paralog": 37.6,
+    "controls": 33.8
+   }
+  },
+  {
+   "sample": "HG00766",
+   "population": "CDX",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.03,
+   "paralog_copies_estimate": 2.0,
+   "total_copies_estimate": 4.03,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.476,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977418,
+     "last_gene_pos": 5979021,
+     "sites": 19,
+     "mean_fraction": 0.222,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5970591"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 19 consecutive sites (chr7:5,977,418-5,979,021) reads 0.22 PMS2-like against a usual 0.48: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1329003,
+   "seconds": 14.5,
+   "depth": {
+    "gene_unique": 35.5,
+    "paralog_unique": null,
+    "block_gene": 29.5,
+    "block_paralog": 41.1,
+    "controls": 35.1
+   }
+  },
+  {
+   "sample": "NA06984",
+   "population": "CEU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.96,
+   "paralog_copies_estimate": 2.03,
+   "total_copies_estimate": 3.99,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.523,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977892,
+     "last_gene_pos": 5979013,
+     "sites": 17,
+     "mean_fraction": 0.759,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.0,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5982354,
+     "last_gene_pos": 5982645,
+     "sites": 4,
+     "mean_fraction": 0.725,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970591",
+    "PMS2_5977418",
+    "PMS2_5981391",
+    "PMS2_5981399",
+    "PMS2_5984498"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 17 consecutive sites (chr7:5,977,892-5,979,013) reads 0.76 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.00 PMS2-like against a usual 0.52: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 4 consecutive sites (chr7:5,982,354-5,982,645) reads 0.72 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1353290,
+   "seconds": 11.5,
+   "depth": {
+    "gene_unique": 35.6,
+    "paralog_unique": null,
+    "block_gene": 35.6,
+    "block_paralog": 36.8,
+    "controls": 36.4
+   }
+  },
+  {
+   "sample": "NA06985",
+   "population": "CEU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 1.98,
+   "total_copies_estimate": 3.96,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.531,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5979013,
+     "sites": 16,
+     "mean_fraction": 0.798,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5985622,
+     "last_gene_pos": 5986595,
+     "sites": 11,
+     "mean_fraction": 0.678,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5982354",
+    "PMS2_5986959"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 16 consecutive sites (chr7:5,978,155-5,979,013) reads 0.80 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,985,622-5,986,595) reads 0.68 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1450950,
+   "seconds": 14.8,
+   "depth": {
+    "gene_unique": 36.7,
+    "paralog_unique": null,
+    "block_gene": 36.7,
+    "block_paralog": 36.9,
+    "controls": 37.2
+   }
+  },
+  {
+   "sample": "NA18525",
+   "population": "CHB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.9,
+   "paralog_copies_estimate": 2.04,
+   "total_copies_estimate": 3.94,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5973085,
+     "last_gene_pos": 5979666,
+     "sites": 25,
+     "mean_fraction": 0.24,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5983947"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 25 consecutive sites (chr7:5,973,085-5,979,666) reads 0.24 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1437559,
+   "seconds": 7.3,
+   "depth": {
+    "gene_unique": 34.9,
+    "paralog_unique": null,
+    "block_gene": 30.0,
+    "block_paralog": 42.5,
+    "controls": 36.8
+   }
+  },
+  {
+   "sample": "NA18526",
+   "population": "CHB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 1.96,
+   "total_copies_estimate": 3.85,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.511,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5973085,
+     "sites": 3,
+     "mean_fraction": 0.787,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978824,
+     "last_gene_pos": 5979013,
+     "sites": 9,
+     "mean_fraction": 0.835,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5985270,
+     "last_gene_pos": 5985400,
+     "sites": 3,
+     "mean_fraction": 0.743,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5985622,
+     "last_gene_pos": 5986359,
+     "sites": 7,
+     "mean_fraction": 0.687,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 0.799,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5976068",
+    "PMS2_5977418",
+    "PMS2_5982354",
+    "PMS2_5982629",
+    "PMS2_5982645",
+    "PMS2_5987742"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,591-5,973,085) reads 0.79 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 9 consecutive sites (chr7:5,978,824-5,979,013) reads 0.83 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,985,270-5,985,400) reads 0.74 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 7 consecutive sites (chr7:5,985,622-5,986,359) reads 0.69 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.80 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1508063,
+   "seconds": 8.1,
+   "depth": {
+    "gene_unique": 38.0,
+    "paralog_unique": null,
+    "block_gene": 39.2,
+    "block_paralog": 38.4,
+    "controls": 40.3
+   }
+  },
+  {
+   "sample": "HG00403",
+   "population": "CHS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.95,
+   "paralog_copies_estimate": 2.25,
+   "total_copies_estimate": 4.21,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.497,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5979021,
+     "sites": 23,
+     "mean_fraction": 0.265,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.0,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 23 consecutive sites (chr7:5,970,591-5,979,021) reads 0.27 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.00 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1320282,
+   "seconds": 13.2,
+   "depth": {
+    "gene_unique": 33.2,
+    "paralog_unique": null,
+    "block_gene": 29.5,
+    "block_paralog": 42.2,
+    "controls": 34.0
+   }
+  },
+  {
+   "sample": "HG00404",
+   "population": "CHS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 2.19,
+   "total_copies_estimate": 4.13,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.504,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5979013,
+     "sites": 22,
+     "mean_fraction": 0.727,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5983278",
+    "PMS2_5984498"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 22 consecutive sites (chr7:5,970,591-5,979,013) reads 0.73 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1273055,
+   "seconds": 11.0,
+   "depth": {
+    "gene_unique": 31.9,
+    "paralog_unique": null,
+    "block_gene": 34.0,
+    "block_paralog": 34.0,
+    "controls": 32.9
+   }
+  },
+  {
+   "sample": "HG01112",
+   "population": "CLM",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 2.18,
+   "total_copies_estimate": 4.07,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.509,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5977418,
+     "sites": 6,
+     "mean_fraction": 0.357,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.226,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5986569,
+     "last_gene_pos": 5987076,
+     "sites": 23,
+     "mean_fraction": 0.63,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,970,455-5,977,418) reads 0.36 PMS2-like against a usual 0.51: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.23 PMS2-like against a usual 0.51: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 23 consecutive sites (chr7:5,986,569-5,987,076) reads 0.63 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1353255,
+   "seconds": 10.8,
+   "depth": {
+    "gene_unique": 34.2,
+    "paralog_unique": null,
+    "block_gene": 32.9,
+    "block_paralog": 41.0,
+    "controls": 36.4
+   }
+  },
+  {
+   "sample": "HG01113",
+   "population": "CLM",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 2.19,
+   "total_copies_estimate": 4.13,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.535,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5978202,
+     "sites": 11,
+     "mean_fraction": 0.794,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978479,
+     "last_gene_pos": 5979013,
+     "sites": 11,
+     "mean_fraction": 0.791,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5982629,
+     "last_gene_pos": 5982721,
+     "sites": 3,
+     "mean_fraction": 0.727,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5985622,
+     "last_gene_pos": 5986595,
+     "sites": 11,
+     "mean_fraction": 0.657,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5981042",
+    "PMS2_5983278",
+    "PMS2_5984498"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 11 consecutive sites (chr7:5,970,455-5,978,202) reads 0.79 PMS2-like against a usual 0.54: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,978,479-5,979,013) reads 0.79 PMS2-like against a usual 0.54: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,982,629-5,982,721) reads 0.73 PMS2-like against a usual 0.54: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,985,622-5,986,595) reads 0.66 PMS2-like against a usual 0.54: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1405692,
+   "seconds": 10.4,
+   "depth": {
+    "gene_unique": 35.2,
+    "paralog_unique": null,
+    "block_gene": 43.0,
+    "block_paralog": 31.9,
+    "controls": 36.3
+   }
+  },
+  {
+   "sample": "HG02922",
+   "population": "ESN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.91,
+   "paralog_copies_estimate": 1.91,
+   "total_copies_estimate": 3.82,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.516,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5973085,
+     "last_gene_pos": 5977418,
+     "sites": 3,
+     "mean_fraction": 0.768,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5979013,
+     "sites": 16,
+     "mean_fraction": 0.804,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5981391,
+     "last_gene_pos": 5983142,
+     "sites": 18,
+     "mean_fraction": 0.641,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5984498"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,973,085-5,977,418) reads 0.77 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 16 consecutive sites (chr7:5,978,155-5,979,013) reads 0.80 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 18 consecutive sites (chr7:5,981,391-5,983,142) reads 0.64 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1390348,
+   "seconds": 14.1,
+   "depth": {
+    "gene_unique": 34.0,
+    "paralog_unique": null,
+    "block_gene": 35.0,
+    "block_paralog": 33.1,
+    "controls": 35.7
+   }
+  },
+  {
+   "sample": "HG02923",
+   "population": "ESN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.98,
+   "paralog_copies_estimate": 2.17,
+   "total_copies_estimate": 4.15,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.515,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5976068,
+     "last_gene_pos": 5979666,
+     "sites": 24,
+     "mean_fraction": 0.88,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 24 consecutive sites (chr7:5,976,068-5,979,666) reads 0.88 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1390841,
+   "seconds": 10.9,
+   "depth": {
+    "gene_unique": 34.9,
+    "paralog_unique": null,
+    "block_gene": 38.7,
+    "block_paralog": 34.6,
+    "controls": 35.3
+   }
+  },
+  {
+   "sample": "HG00171",
+   "population": "FIN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.96,
+   "paralog_copies_estimate": 2.16,
+   "total_copies_estimate": 4.12,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.486,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5988779,
+     "last_gene_pos": 5988939,
+     "sites": 13,
+     "mean_fraction": 0.364,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 13 consecutive sites (chr7:5,988,779-5,988,939) reads 0.36 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1502927,
+   "seconds": 14.9,
+   "depth": {
+    "gene_unique": 34.8,
+    "paralog_unique": null,
+    "block_gene": 32.3,
+    "block_paralog": 40.9,
+    "controls": 35.6
+   }
+  },
+  {
+   "sample": "HG00173",
+   "population": "FIN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.81,
+   "paralog_copies_estimate": 2.17,
+   "total_copies_estimate": 3.97,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5984138,
+     "last_gene_pos": 5984161,
+     "sites": 3,
+     "mean_fraction": 0.269,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5985039,
+     "last_gene_pos": 5985500,
+     "sites": 13,
+     "mean_fraction": 0.373,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5988919,
+     "last_gene_pos": 5989048,
+     "sites": 13,
+     "mean_fraction": 0.622,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5983278"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,984,138-5,984,161) reads 0.27 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 13 consecutive sites (chr7:5,985,039-5,985,500) reads 0.37 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 13 consecutive sites (chr7:5,988,919-5,989,048) reads 0.62 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1254856,
+   "seconds": 9.8,
+   "depth": {
+    "gene_unique": 30.8,
+    "paralog_unique": null,
+    "block_gene": 31.8,
+    "block_paralog": 36.0,
+    "controls": 34.1
+   }
+  },
+  {
+   "sample": "HG00096",
+   "population": "GBR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 2.24,
+   "total_copies_estimate": 4.16,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5985147,
+     "last_gene_pos": 5985447,
+     "sites": 8,
+     "mean_fraction": 0.629,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5988887,
+     "last_gene_pos": 5989000,
+     "sites": 12,
+     "mean_fraction": 0.38,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970591"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 8 consecutive sites (chr7:5,985,147-5,985,447) reads 0.63 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 12 consecutive sites (chr7:5,988,887-5,989,000) reads 0.38 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1356296,
+   "seconds": 11.2,
+   "depth": {
+    "gene_unique": 35.2,
+    "paralog_unique": null,
+    "block_gene": 38.1,
+    "block_paralog": 37.9,
+    "controls": 36.6
+   }
+  },
+  {
+   "sample": "HG00097",
+   "population": "GBR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.82,
+   "paralog_copies_estimate": 2.02,
+   "total_copies_estimate": 3.85,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [],
+   "shifted_sites": [
+    "PMS2_5976068",
+    "PMS2_5977892"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1369227,
+   "seconds": 14.8,
+   "depth": {
+    "gene_unique": 34.2,
+    "paralog_unique": null,
+    "block_gene": 34.5,
+    "block_paralog": 37.7,
+    "controls": 37.5
+   }
+  },
+  {
+   "sample": "NA20845",
+   "population": "GIH",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.95,
+   "paralog_copies_estimate": 1.99,
+   "total_copies_estimate": 3.95,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.508,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.163,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5987526,
+     "last_gene_pos": 5987790,
+     "sites": 4,
+     "mean_fraction": 0.703,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5986959"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.16 PMS2-like against a usual 0.51: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 4 consecutive sites (chr7:5,987,526-5,987,790) reads 0.70 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1446249,
+   "seconds": 12.1,
+   "depth": {
+    "gene_unique": 36.5,
+    "paralog_unique": null,
+    "block_gene": 35.0,
+    "block_paralog": 38.7,
+    "controls": 37.3
+   }
+  },
+  {
+   "sample": "NA20846",
+   "population": "GIH",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.97,
+   "paralog_copies_estimate": 2.18,
+   "total_copies_estimate": 4.15,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.534,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5972260,
+     "sites": 3,
+     "mean_fraction": 0.331,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5976068"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,455-5,972,260) reads 0.33 PMS2-like against a usual 0.53: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1367735,
+   "seconds": 13.6,
+   "depth": {
+    "gene_unique": 36.0,
+    "paralog_unique": null,
+    "block_gene": 38.0,
+    "block_paralog": 37.8,
+    "controls": 36.6
+   }
+  },
+  {
+   "sample": "HG02461",
+   "population": "GWD",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.86,
+   "paralog_copies_estimate": 2.06,
+   "total_copies_estimate": 3.91,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.494,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978479,
+     "sites": 6,
+     "mean_fraction": 0.778,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979409,
+     "last_gene_pos": 5979666,
+     "sites": 4,
+     "mean_fraction": 0.773,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986733,
+     "sites": 12,
+     "mean_fraction": 0.356,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5983278",
+    "PMS2_5987277"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,978,155-5,978,479) reads 0.78 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,979,409-5,979,666) reads 0.77 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 12 consecutive sites (chr7:5,986,461-5,986,733) reads 0.36 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1364359,
+   "seconds": 14.8,
+   "depth": {
+    "gene_unique": 34.5,
+    "paralog_unique": null,
+    "block_gene": 36.7,
+    "block_paralog": 35.9,
+    "controls": 37.1
+   }
+  },
+  {
+   "sample": "HG02462",
+   "population": "GWD",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.85,
+   "paralog_copies_estimate": 2.11,
+   "total_copies_estimate": 3.97,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.459,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5972260,
+     "sites": 3,
+     "mean_fraction": 0.755,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5976068,
+     "last_gene_pos": 5978202,
+     "sites": 7,
+     "mean_fraction": 0.938,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978479,
+     "last_gene_pos": 5979013,
+     "sites": 11,
+     "mean_fraction": 0.797,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5981080,
+     "last_gene_pos": 5981912,
+     "sites": 15,
+     "mean_fraction": 0.288,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5983681,
+     "last_gene_pos": 5984440,
+     "sites": 14,
+     "mean_fraction": 0.253,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5984517,
+     "last_gene_pos": 5985147,
+     "sites": 14,
+     "mean_fraction": 0.19,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5985622,
+     "last_gene_pos": 5986595,
+     "sites": 11,
+     "mean_fraction": 0.636,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986959,
+     "last_gene_pos": 5987404,
+     "sites": 18,
+     "mean_fraction": 0.579,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5981042",
+    "PMS2_5982354",
+    "PMS2_5982629",
+    "PMS2_5982645",
+    "PMS2_5984498"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,455-5,972,260) reads 0.76 PMS2-like against a usual 0.46: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 7 consecutive sites (chr7:5,976,068-5,978,202) reads 0.94 PMS2-like against a usual 0.46: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,978,479-5,979,013) reads 0.80 PMS2-like against a usual 0.46: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 15 consecutive sites (chr7:5,981,080-5,981,912) reads 0.29 PMS2-like against a usual 0.46: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 14 consecutive sites (chr7:5,983,681-5,984,440) reads 0.25 PMS2-like against a usual 0.46: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 14 consecutive sites (chr7:5,984,517-5,985,147) reads 0.19 PMS2-like against a usual 0.46: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 11 consecutive sites (chr7:5,985,622-5,986,595) reads 0.64 PMS2-like against a usual 0.46: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 18 consecutive sites (chr7:5,986,959-5,987,404) reads 0.58 PMS2-like against a usual 0.46: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1429201,
+   "seconds": 12.6,
+   "depth": {
+    "gene_unique": 35.2,
+    "paralog_unique": null,
+    "block_gene": 37.0,
+    "block_paralog": 38.4,
+    "controls": 38.0
+   }
+  },
+  {
+   "sample": "HG01500",
+   "population": "IBS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.76,
+   "paralog_copies_estimate": 2.11,
+   "total_copies_estimate": 3.87,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.49,
+   "sites_used": 194,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1269391,
+   "seconds": 7.8,
+   "depth": {
+    "gene_unique": 29.4,
+    "paralog_unique": null,
+    "block_gene": 30.6,
+    "block_paralog": 34.0,
+    "controls": 33.4
+   }
+  },
+  {
+   "sample": "HG01501",
+   "population": "IBS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 2.24,
+   "total_copies_estimate": 4.12,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.52,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5972260,
+     "sites": 3,
+     "mean_fraction": 0.162,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,455-5,972,260) reads 0.16 PMS2-like against a usual 0.52: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1457536,
+   "seconds": 9.2,
+   "depth": {
+    "gene_unique": 35.4,
+    "paralog_unique": null,
+    "block_gene": 35.0,
+    "block_paralog": 42.5,
+    "controls": 37.6
+   }
+  },
+  {
+   "sample": "HG03713",
+   "population": "ITU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 2.01,
+   "total_copies_estimate": 3.89,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.515,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5976068,
+     "last_gene_pos": 5978813,
+     "sites": 10,
+     "mean_fraction": 0.378,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 10 consecutive sites (chr7:5,976,068-5,978,813) reads 0.38 PMS2-like against a usual 0.52: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1408452,
+   "seconds": 8.1,
+   "depth": {
+    "gene_unique": 34.8,
+    "paralog_unique": null,
+    "block_gene": 32.7,
+    "block_paralog": 39.3,
+    "controls": 37.0
+   }
+  },
+  {
+   "sample": "HG03714",
+   "population": "ITU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.91,
+   "paralog_copies_estimate": 2.12,
+   "total_copies_estimate": 4.02,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.503,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5977418,
+     "sites": 5,
+     "mean_fraction": 0.313,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5981391,
+     "last_gene_pos": 5981912,
+     "sites": 11,
+     "mean_fraction": 0.376,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5986959,
+     "last_gene_pos": 5988079,
+     "sites": 29,
+     "mean_fraction": 0.631,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 5 consecutive sites (chr7:5,970,591-5,977,418) reads 0.31 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 11 consecutive sites (chr7:5,981,391-5,981,912) reads 0.38 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 29 consecutive sites (chr7:5,986,959-5,988,079) reads 0.63 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1375798,
+   "seconds": 8.2,
+   "depth": {
+    "gene_unique": 34.9,
+    "paralog_unique": null,
+    "block_gene": 33.3,
+    "block_paralog": 40.3,
+    "controls": 36.6
+   }
+  },
+  {
+   "sample": "NA18939",
+   "population": "JPT",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 2.33,
+   "total_copies_estimate": 4.26,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.485,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977418,
+     "last_gene_pos": 5978202,
+     "sites": 6,
+     "mean_fraction": 0.769,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978824,
+     "last_gene_pos": 5979013,
+     "sites": 9,
+     "mean_fraction": 0.778,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5982354,
+     "last_gene_pos": 5982645,
+     "sites": 4,
+     "mean_fraction": 0.71,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986359,
+     "last_gene_pos": 5986595,
+     "sites": 5,
+     "mean_fraction": 0.699,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5988677,
+     "last_gene_pos": 5989048,
+     "sites": 29,
+     "mean_fraction": 0.342,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5972260",
+    "PMS2_5981042",
+    "PMS2_5985622"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,977,418-5,978,202) reads 0.77 PMS2-like against a usual 0.48: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 9 consecutive sites (chr7:5,978,824-5,979,013) reads 0.78 PMS2-like against a usual 0.48: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,982,354-5,982,645) reads 0.71 PMS2-like against a usual 0.48: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 5 consecutive sites (chr7:5,986,359-5,986,595) reads 0.70 PMS2-like against a usual 0.48: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 29 consecutive sites (chr7:5,988,677-5,989,048) reads 0.34 PMS2-like against a usual 0.48: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1308425,
+   "seconds": 8.8,
+   "depth": {
+    "gene_unique": 30.9,
+    "paralog_unique": null,
+    "block_gene": 33.3,
+    "block_paralog": 34.6,
+    "controls": 31.9
+   }
+  },
+  {
+   "sample": "NA18940",
+   "population": "JPT",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 2.01,
+   "total_copies_estimate": 3.94,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.529,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5976068,
+     "sites": 5,
+     "mean_fraction": 0.293,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5978813"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 5 consecutive sites (chr7:5,970,455-5,976,068) reads 0.29 PMS2-like against a usual 0.53: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1490203,
+   "seconds": 9.4,
+   "depth": {
+    "gene_unique": 35.9,
+    "paralog_unique": null,
+    "block_gene": 33.2,
+    "block_paralog": 40.1,
+    "controls": 37.2
+   }
+  },
+  {
+   "sample": "HG01595",
+   "population": "KHV",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.9,
+   "paralog_copies_estimate": 2.15,
+   "total_copies_estimate": 4.05,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.545,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5978202,
+     "sites": 10,
+     "mean_fraction": 0.723,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978824,
+     "last_gene_pos": 5979013,
+     "sites": 9,
+     "mean_fraction": 0.73,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5985270,
+     "last_gene_pos": 5985400,
+     "sites": 3,
+     "mean_fraction": 0.777,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 0.804,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5982629",
+    "PMS2_5982645",
+    "PMS2_5984498"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 10 consecutive sites (chr7:5,970,591-5,978,202) reads 0.72 PMS2-like against a usual 0.55: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 9 consecutive sites (chr7:5,978,824-5,979,013) reads 0.73 PMS2-like against a usual 0.55: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,985,270-5,985,400) reads 0.78 PMS2-like against a usual 0.55: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.80 PMS2-like against a usual 0.55: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1454737,
+   "seconds": 16.1,
+   "depth": {
+    "gene_unique": 35.0,
+    "paralog_unique": null,
+    "block_gene": 38.0,
+    "block_paralog": 36.7,
+    "controls": 36.9
+   }
+  },
+  {
+   "sample": "HG01596",
+   "population": "KHV",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.91,
+   "paralog_copies_estimate": 2.15,
+   "total_copies_estimate": 4.05,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5988887,
+     "last_gene_pos": 5989000,
+     "sites": 12,
+     "mean_fraction": 0.628,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5978813"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 12 consecutive sites (chr7:5,988,887-5,989,000) reads 0.63 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1374128,
+   "seconds": 14.3,
+   "depth": {
+    "gene_unique": 35.5,
+    "paralog_unique": null,
+    "block_gene": 35.3,
+    "block_paralog": 40.0,
+    "controls": 37.2
+   }
+  },
+  {
+   "sample": "NA19017",
+   "population": "LWK",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.0,
+   "paralog_copies_estimate": 2.3,
+   "total_copies_estimate": 4.3,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.495,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5977418,
+     "sites": 6,
+     "mean_fraction": 0.802,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978479,
+     "sites": 6,
+     "mean_fraction": 1.0,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979409,
+     "last_gene_pos": 5979666,
+     "sites": 4,
+     "mean_fraction": 1.0,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,970,455-5,977,418) reads 0.80 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 6 consecutive sites (chr7:5,978,155-5,978,479) reads 1.00 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,979,409-5,979,666) reads 1.00 PMS2-like against a usual 0.49: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1543765,
+   "seconds": 12.3,
+   "depth": {
+    "gene_unique": 38.5,
+    "paralog_unique": null,
+    "block_gene": 45.2,
+    "block_paralog": 37.8,
+    "controls": 38.6
+   }
+  },
+  {
+   "sample": "NA19019",
+   "population": "LWK",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.92,
+   "paralog_copies_estimate": 2.16,
+   "total_copies_estimate": 4.08,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.497,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978479,
+     "sites": 6,
+     "mean_fraction": 0.722,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978813,
+     "last_gene_pos": 5979021,
+     "sites": 11,
+     "mean_fraction": 0.242,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979409,
+     "last_gene_pos": 5979666,
+     "sites": 4,
+     "mean_fraction": 0.776,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5988837,
+     "last_gene_pos": 5988899,
+     "sites": 9,
+     "mean_fraction": 0.375,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5973085",
+    "PMS2_5976068",
+    "PMS2_5977418",
+    "PMS2_5982629",
+    "PMS2_5983278"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,978,155-5,978,479) reads 0.72 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,978,813-5,979,021) reads 0.24 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 4 consecutive sites (chr7:5,979,409-5,979,666) reads 0.78 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 9 consecutive sites (chr7:5,988,837-5,988,899) reads 0.38 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1495862,
+   "seconds": 10.9,
+   "depth": {
+    "gene_unique": 36.7,
+    "paralog_unique": null,
+    "block_gene": 37.6,
+    "block_paralog": 40.5,
+    "controls": 38.3
+   }
+  },
+  {
+   "sample": "HG03052",
+   "population": "MSL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.81,
+   "paralog_copies_estimate": 2.17,
+   "total_copies_estimate": 3.99,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5973085,
+     "last_gene_pos": 5979666,
+     "sites": 25,
+     "mean_fraction": 0.871,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5972260",
+    "PMS2_5987277"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 25 consecutive sites (chr7:5,973,085-5,979,666) reads 0.87 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1402571,
+   "seconds": 11.0,
+   "depth": {
+    "gene_unique": 32.5,
+    "paralog_unique": null,
+    "block_gene": 36.9,
+    "block_paralog": 34.5,
+    "controls": 35.8
+   }
+  },
+  {
+   "sample": "HG03054",
+   "population": "MSL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.13,
+   "paralog_copies_estimate": 2.08,
+   "total_copies_estimate": 4.21,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.513,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970455,
+     "last_gene_pos": 5972260,
+     "sites": 3,
+     "mean_fraction": 0.863,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979409,
+     "last_gene_pos": 5979666,
+     "sites": 4,
+     "mean_fraction": 0.813,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5976068",
+    "PMS2_5977892",
+    "PMS2_5982629",
+    "PMS2_5983947"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,455-5,972,260) reads 0.86 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,979,409-5,979,666) reads 0.81 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1714015,
+   "seconds": 12.4,
+   "depth": {
+    "gene_unique": 42.8,
+    "paralog_unique": null,
+    "block_gene": 43.3,
+    "block_paralog": 41.3,
+    "controls": 40.2
+   }
+  },
+  {
+   "sample": "NA19648",
+   "population": "MXL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.81,
+   "paralog_copies_estimate": 2.33,
+   "total_copies_estimate": 4.14,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.507,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5973085,
+     "last_gene_pos": 5979666,
+     "sites": 25,
+     "mean_fraction": 0.646,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5986595"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 25 consecutive sites (chr7:5,973,085-5,979,666) reads 0.65 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1385208,
+   "seconds": 12.6,
+   "depth": {
+    "gene_unique": 32.6,
+    "paralog_unique": null,
+    "block_gene": 35.9,
+    "block_paralog": 38.7,
+    "controls": 36.0
+   }
+  },
+  {
+   "sample": "NA19649",
+   "population": "MXL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.92,
+   "paralog_copies_estimate": 1.97,
+   "total_copies_estimate": 3.89,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.509,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978813,
+     "last_gene_pos": 5979021,
+     "sites": 11,
+     "mean_fraction": 0.271,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.271,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5981165,
+     "last_gene_pos": 5981399,
+     "sites": 3,
+     "mean_fraction": 0.152,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970591",
+    "PMS2_5972260",
+    "PMS2_5973085",
+    "PMS2_5976068"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 11 consecutive sites (chr7:5,978,813-5,979,021) reads 0.27 PMS2-like against a usual 0.51: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.27 PMS2-like against a usual 0.51: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,981,165-5,981,399) reads 0.15 PMS2-like against a usual 0.51: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1232261,
+   "seconds": 12.8,
+   "depth": {
+    "gene_unique": 31.3,
+    "paralog_unique": null,
+    "block_gene": 28.5,
+    "block_paralog": 35.1,
+    "controls": 32.7
+   }
+  },
+  {
+   "sample": "HG01565",
+   "population": "PEL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.91,
+   "paralog_copies_estimate": 2.13,
+   "total_copies_estimate": 4.04,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.529,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5979666,
+     "sites": 21,
+     "mean_fraction": 0.664,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 21 consecutive sites (chr7:5,978,155-5,979,666) reads 0.66 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1614778,
+   "seconds": 12.4,
+   "depth": {
+    "gene_unique": 42.7,
+    "paralog_unique": null,
+    "block_gene": 48.9,
+    "block_paralog": 41.5,
+    "controls": 44.8
+   }
+  },
+  {
+   "sample": "HG01566",
+   "population": "PEL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.88,
+   "paralog_copies_estimate": 2.14,
+   "total_copies_estimate": 4.03,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.481,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978958,
+     "last_gene_pos": 5979021,
+     "sites": 6,
+     "mean_fraction": 0.672,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.246,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5981391,
+     "last_gene_pos": 5981719,
+     "sites": 3,
+     "mean_fraction": 0.271,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,978,958-5,979,021) reads 0.67 PMS2-like against a usual 0.48: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.25 PMS2-like against a usual 0.48: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,981,391-5,981,719) reads 0.27 PMS2-like against a usual 0.48: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1467343,
+   "seconds": 9.0,
+   "depth": {
+    "gene_unique": 35.2,
+    "paralog_unique": null,
+    "block_gene": 33.3,
+    "block_paralog": 41.9,
+    "controls": 37.3
+   }
+  },
+  {
+   "sample": "HG01583",
+   "population": "PJL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 2.36,
+   "total_copies_estimate": 4.3,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5973085,
+     "sites": 3,
+     "mean_fraction": 0.294,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.284,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5977418"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,591-5,973,085) reads 0.29 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.28 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1475681,
+   "seconds": 14.0,
+   "depth": {
+    "gene_unique": 36.3,
+    "paralog_unique": null,
+    "block_gene": 37.4,
+    "block_paralog": 43.3,
+    "controls": 37.5
+   }
+  },
+  {
+   "sample": "HG01586",
+   "population": "PJL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.99,
+   "paralog_copies_estimate": 2.22,
+   "total_copies_estimate": 4.21,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5979013,
+     "sites": 22,
+     "mean_fraction": 0.96,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979021,
+     "last_gene_pos": 5982354,
+     "sites": 23,
+     "mean_fraction": 0.633,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5982629,
+     "last_gene_pos": 5982721,
+     "sites": 3,
+     "mean_fraction": 0.851,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5983615,
+     "last_gene_pos": 5983652,
+     "sites": 3,
+     "mean_fraction": 0.795,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5984763,
+     "last_gene_pos": 5985147,
+     "sites": 9,
+     "mean_fraction": 0.37,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5985622,
+     "last_gene_pos": 5986359,
+     "sites": 7,
+     "mean_fraction": 0.699,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 0.922,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5984498",
+    "PMS2_5985299",
+    "PMS2_5985400",
+    "PMS2_5986959",
+    "PMS2_5987742",
+    "PMS2_5987790"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 22 consecutive sites (chr7:5,970,591-5,979,013) reads 0.96 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 23 consecutive sites (chr7:5,979,021-5,982,354) reads 0.63 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,982,629-5,982,721) reads 0.85 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,983,615-5,983,652) reads 0.80 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 9 consecutive sites (chr7:5,984,763-5,985,147) reads 0.37 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 7 consecutive sites (chr7:5,985,622-5,986,359) reads 0.70 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.92 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1844985,
+   "seconds": 13.3,
+   "depth": {
+    "gene_unique": 34.4,
+    "paralog_unique": null,
+    "block_gene": 40.7,
+    "block_paralog": 31.9,
+    "controls": 34.5
+   }
+  },
+  {
+   "sample": "HG00551",
+   "population": "PUR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.99,
+   "paralog_copies_estimate": 2.15,
+   "total_copies_estimate": 4.14,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5970591",
+    "PMS2_5983278"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1862365,
+   "seconds": 14.3,
+   "depth": {
+    "gene_unique": 48.5,
+    "paralog_unique": null,
+    "block_gene": 49.2,
+    "block_paralog": 51.5,
+    "controls": 48.7
+   }
+  },
+  {
+   "sample": "HG00553",
+   "population": "PUR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.85,
+   "paralog_copies_estimate": 2.25,
+   "total_copies_estimate": 4.1,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978479,
+     "sites": 6,
+     "mean_fraction": 0.765,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979409,
+     "last_gene_pos": 5979666,
+     "sites": 4,
+     "mean_fraction": 0.811,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5970591",
+    "PMS2_5977418",
+    "PMS2_5983278",
+    "PMS2_5986595"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 6 consecutive sites (chr7:5,978,155-5,978,479) reads 0.77 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,979,409-5,979,666) reads 0.81 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1422964,
+   "seconds": 9.9,
+   "depth": {
+    "gene_unique": 36.3,
+    "paralog_unique": null,
+    "block_gene": 37.8,
+    "block_paralog": 42.7,
+    "controls": 39.2
+   }
+  },
+  {
+   "sample": "HG03642",
+   "population": "STU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.93,
+   "paralog_copies_estimate": 2.31,
+   "total_copies_estimate": 4.24,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.524,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977892,
+     "last_gene_pos": 5978202,
+     "sites": 5,
+     "mean_fraction": 1.0,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978479,
+     "last_gene_pos": 5979013,
+     "sites": 11,
+     "mean_fraction": 1.0,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.006,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5980943,
+     "last_gene_pos": 5981165,
+     "sites": 6,
+     "mean_fraction": 0.711,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5981391,
+     "last_gene_pos": 5981719,
+     "sites": 3,
+     "mean_fraction": 0.162,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5985270,
+     "last_gene_pos": 5985400,
+     "sites": 3,
+     "mean_fraction": 0.933,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 1.0,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5987527,
+     "last_gene_pos": 5987790,
+     "sites": 3,
+     "mean_fraction": 0.843,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5988934,
+     "last_gene_pos": 5989048,
+     "sites": 12,
+     "mean_fraction": 0.404,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5972260",
+    "PMS2_5976068",
+    "PMS2_5982354",
+    "PMS2_5982629",
+    "PMS2_5982645",
+    "PMS2_5983651",
+    "PMS2_5983652",
+    "PMS2_5984498",
+    "PMS2_5985622",
+    "PMS2_5986359",
+    "PMS2_5986959"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 5 consecutive sites (chr7:5,977,892-5,978,202) reads 1.00 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,978,479-5,979,013) reads 1.00 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.01 PMS2-like against a usual 0.52: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 6 consecutive sites (chr7:5,980,943-5,981,165) reads 0.71 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,981,391-5,981,719) reads 0.16 PMS2-like against a usual 0.52: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,985,270-5,985,400) reads 0.93 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 1.00 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,987,527-5,987,790) reads 0.84 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 12 consecutive sites (chr7:5,988,934-5,989,048) reads 0.40 PMS2-like against a usual 0.52: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1348187,
+   "seconds": 10.1,
+   "depth": {
+    "gene_unique": 33.0,
+    "paralog_unique": null,
+    "block_gene": 39.8,
+    "block_paralog": 32.9,
+    "controls": 34.3
+   }
+  },
+  {
+   "sample": "HG03643",
+   "population": "STU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 2.02,
+   "paralog_copies_estimate": 2.03,
+   "total_copies_estimate": 4.06,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.5,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5977892,
+     "last_gene_pos": 5978202,
+     "sites": 5,
+     "mean_fraction": 0.839,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978479,
+     "last_gene_pos": 5979013,
+     "sites": 11,
+     "mean_fraction": 0.802,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.207,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 0.795,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970591",
+    "PMS2_5982629",
+    "PMS2_5982645"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 5 consecutive sites (chr7:5,977,892-5,978,202) reads 0.84 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 11 consecutive sites (chr7:5,978,479-5,979,013) reads 0.80 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.21 PMS2-like against a usual 0.50: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.80 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1469267,
+   "seconds": 6.4,
+   "depth": {
+    "gene_unique": 38.5,
+    "paralog_unique": null,
+    "block_gene": 38.4,
+    "block_paralog": 38.7,
+    "controls": 38.0
+   }
+  },
+  {
+   "sample": "NA20502",
+   "population": "TSI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.83,
+   "paralog_copies_estimate": 2.2,
+   "total_copies_estimate": 4.03,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.492,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5973085,
+     "last_gene_pos": 5977418,
+     "sites": 3,
+     "mean_fraction": 0.241,
+     "direction": "more_paralog_like"
+    },
+    {
+     "first_gene_pos": 5979643,
+     "last_gene_pos": 5979666,
+     "sites": 3,
+     "mean_fraction": 0.262,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5970455",
+    "PMS2_5970591",
+    "PMS2_5981127"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,973,085-5,977,418) reads 0.24 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "A run of 3 consecutive sites (chr7:5,979,643-5,979,666) reads 0.26 PMS2-like against a usual 0.49: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1458520,
+   "seconds": 10.4,
+   "depth": {
+    "gene_unique": 34.1,
+    "paralog_unique": null,
+    "block_gene": 32.6,
+    "block_paralog": 42.5,
+    "controls": 37.3
+   }
+  },
+  {
+   "sample": "NA20503",
+   "population": "TSI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.92,
+   "paralog_copies_estimate": 2.02,
+   "total_copies_estimate": 3.94,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.523,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5973085,
+     "sites": 3,
+     "mean_fraction": 0.77,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978202,
+     "sites": 4,
+     "mean_fraction": 0.731,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978813,
+     "last_gene_pos": 5979013,
+     "sites": 10,
+     "mean_fraction": 0.806,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5982354,
+     "last_gene_pos": 5982721,
+     "sites": 5,
+     "mean_fraction": 0.721,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5987742,
+     "last_gene_pos": 5987841,
+     "sites": 3,
+     "mean_fraction": 0.747,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,970,591-5,973,085) reads 0.77 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,978,155-5,978,202) reads 0.73 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 10 consecutive sites (chr7:5,978,813-5,979,013) reads 0.81 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 5 consecutive sites (chr7:5,982,354-5,982,721) reads 0.72 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,987,742-5,987,841) reads 0.75 PMS2-like against a usual 0.52: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1484320,
+   "seconds": 12.1,
+   "depth": {
+    "gene_unique": 37.0,
+    "paralog_unique": null,
+    "block_gene": 39.9,
+    "block_paralog": 35.8,
+    "controls": 38.5
+   }
+  },
+  {
+   "sample": "NA18486",
+   "population": "YRI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.94,
+   "paralog_copies_estimate": 2.07,
+   "total_copies_estimate": 4.01,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.533,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5983651,
+     "last_gene_pos": 5983681,
+     "sites": 3,
+     "mean_fraction": 0.737,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986359,
+     "last_gene_pos": 5987077,
+     "sites": 27,
+     "mean_fraction": 0.654,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5987841,
+     "last_gene_pos": 5988093,
+     "sites": 8,
+     "mean_fraction": 0.369,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5983947",
+    "PMS2_5985299"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 3 consecutive sites (chr7:5,983,651-5,983,681) reads 0.74 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 27 consecutive sites (chr7:5,986,359-5,987,077) reads 0.65 PMS2-like against a usual 0.53: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 8 consecutive sites (chr7:5,987,841-5,988,093) reads 0.37 PMS2-like against a usual 0.53: one PMS2 copy carries PMS2CL-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves; they mark where reads of the two loci cannot be told apart.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1339036,
+   "seconds": 3.5,
+   "depth": {
+    "gene_unique": 33.8,
+    "paralog_unique": null,
+    "block_gene": 36.3,
+    "block_paralog": 33.4,
+    "controls": 34.8
+   }
+  },
+  {
+   "sample": "NA18488",
+   "population": "YRI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": 1.9,
+   "paralog_copies_estimate": 2.03,
+   "total_copies_estimate": 3.93,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.514,
+   "sites_used": 194,
+   "tracts": [
+    {
+     "first_gene_pos": 5970591,
+     "last_gene_pos": 5977418,
+     "sites": 5,
+     "mean_fraction": 0.914,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5978155,
+     "last_gene_pos": 5978202,
+     "sites": 4,
+     "mean_fraction": 0.732,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5986461,
+     "last_gene_pos": 5986595,
+     "sites": 3,
+     "mean_fraction": 0.805,
+     "direction": "more_gene_like"
+    },
+    {
+     "first_gene_pos": 5987742,
+     "last_gene_pos": 5987875,
+     "sites": 6,
+     "mean_fraction": 0.731,
+     "direction": "more_gene_like"
+    }
+   ],
+   "shifted_sites": [
+    "PMS2_5983652"
+   ],
+   "statements": [
+    "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+    "A run of 5 consecutive sites (chr7:5,970,591-5,977,418) reads 0.91 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 4 consecutive sites (chr7:5,978,155-5,978,202) reads 0.73 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.81 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "A run of 6 consecutive sites (chr7:5,987,742-5,987,875) reads 0.73 PMS2-like against a usual 0.51: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+    "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+    "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+   ],
+   "slice_bytes": 1323052,
+   "seconds": 13.8,
+   "depth": {
+    "gene_unique": 31.8,
+    "paralog_unique": null,
+    "block_gene": 35.0,
+    "block_paralog": 30.6,
+    "controls": 33.4
+   }
+  }
+ ],
+ "hg002": {
+  "sample": "HG002",
+  "population": "GIAB",
+  "status": "called",
+  "reason": "pooled counts at the sites read against the copy numbers",
+  "gene_copies_estimate": 1.79,
+  "paralog_copies_estimate": 2.23,
+  "total_copies_estimate": 4.03,
+  "gene_cn": 2,
+  "paralog_cn": 2,
+  "total_cn": 4,
+  "expected_fraction": 0.5,
+  "baseline_fraction": 0.497,
+  "sites_used": 194,
+  "tracts": [
+   {
+    "first_gene_pos": 5970591,
+    "last_gene_pos": 5973085,
+    "sites": 3,
+    "mean_fraction": 0.828,
+    "direction": "more_gene_like"
+   },
+   {
+    "first_gene_pos": 5977418,
+    "last_gene_pos": 5979013,
+    "sites": 18,
+    "mean_fraction": 0.751,
+    "direction": "more_gene_like"
+   },
+   {
+    "first_gene_pos": 5981042,
+    "last_gene_pos": 5981399,
+    "sites": 7,
+    "mean_fraction": 0.636,
+    "direction": "more_gene_like"
+   },
+   {
+    "first_gene_pos": 5982354,
+    "last_gene_pos": 5982721,
+    "sites": 5,
+    "mean_fraction": 0.671,
+    "direction": "more_gene_like"
+   },
+   {
+    "first_gene_pos": 5985270,
+    "last_gene_pos": 5985400,
+    "sites": 3,
+    "mean_fraction": 0.696,
+    "direction": "more_gene_like"
+   },
+   {
+    "first_gene_pos": 5986461,
+    "last_gene_pos": 5986595,
+    "sites": 3,
+    "mean_fraction": 0.743,
+    "direction": "more_gene_like"
+   },
+   {
+    "first_gene_pos": 5987025,
+    "last_gene_pos": 5987051,
+    "sites": 4,
+    "mean_fraction": 0.728,
+    "direction": "more_gene_like"
+   }
+  ],
+  "shifted_sites": [
+   "PMS2_5983278",
+   "PMS2_5984498"
+  ],
+  "statements": [
+   "PMS2 and its pseudogene PMS2CL each have two copies (the usual arrangement).",
+   "A run of 3 consecutive sites (chr7:5,970,591-5,973,085) reads 0.83 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "A run of 18 consecutive sites (chr7:5,977,418-5,979,013) reads 0.75 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "A run of 7 consecutive sites (chr7:5,981,042-5,981,399) reads 0.64 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "A run of 5 consecutive sites (chr7:5,982,354-5,982,721) reads 0.67 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "A run of 3 consecutive sites (chr7:5,985,270-5,985,400) reads 0.70 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "A run of 3 consecutive sites (chr7:5,986,461-5,986,595) reads 0.74 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "A run of 4 consecutive sites (chr7:5,987,025-5,987,051) reads 0.73 PMS2-like against a usual 0.50: one PMS2CL copy carries PMS2-like sequence there (a gene conversion). Such runs are common in the population and are not a finding by themselves.",
+   "This reading counts copies and sequence exchange. It does not look for pathogenic variants of PMS2 and is not a Lynch syndrome result.",
+   "PMS2 exons 12 to 15 cannot be read by short reads: PMS2CL carries almost the same sequence there (exon 15 has no differentiating site, exons 13 and 14 one each, exon 12 none), so a variant seen in those exons cannot be assigned to PMS2 or to its pseudogene. A negative short-read result for those exons is not a negative result."
+  ],
+  "slice_bytes": 1555988,
+  "seconds": 4.4,
+  "depth": {
+   "gene_unique": 37.3,
+   "paralog_unique": null,
+   "block_gene": 44.0,
+   "block_paralog": 39.8,
+   "controls": 41.6
+  },
+  "truth": {
+   "source": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/ (md5 of every file checked against GIAB's checksum.md5); GIAB CMRG v1.00 (md5 checked)",
+   "benchmark_region": "NONE: neither benchmark holds a single base of PMS2 or PMS2CL",
+   "variants": "the truth VCF holds records in PMS2 but they lie outside the benchmark region and are not truth",
+   "reading": "HG002 is read and reported but CANNOT be scored: no public benchmark covers PMS2"
+  }
+ },
+ "per_site": [
+  {
+   "site_id": "PMS2_5970455",
+   "gene_pos": 5970455,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.435,
+   "q1": 0.234,
+   "q3": 0.538,
+   "share_beyond_0.2": 0.481
+  },
+  {
+   "site_id": "PMS2_5970591",
+   "gene_pos": 5970591,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.372,
+   "q3": 0.696,
+   "share_beyond_0.2": 0.462
+  },
+  {
+   "site_id": "PMS2_5971636",
+   "gene_pos": 5971636,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.193,
+   "share_beyond_0.2": 0.904
+  },
+  {
+   "site_id": "PMS2_5972260",
+   "gene_pos": 5972260,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.552,
+   "q1": 0.48,
+   "q3": 0.759,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5972749",
+   "gene_pos": 5972749,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.25,
+   "q1": 0.039,
+   "q3": 0.454,
+   "share_beyond_0.2": 0.635
+  },
+  {
+   "site_id": "PMS2_5972750",
+   "gene_pos": 5972750,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.244,
+   "q1": 0.0,
+   "q3": 0.454,
+   "share_beyond_0.2": 0.577
+  },
+  {
+   "site_id": "PMS2_5972833",
+   "gene_pos": 5972833,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.297,
+   "q1": 0.237,
+   "q3": 0.463,
+   "share_beyond_0.2": 0.538
+  },
+  {
+   "site_id": "PMS2_5972874",
+   "gene_pos": 5972874,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.173,
+   "share_beyond_0.2": 0.923
+  },
+  {
+   "site_id": "PMS2_5973085",
+   "gene_pos": 5973085,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.3,
+   "q3": 0.697,
+   "share_beyond_0.2": 0.481
+  },
+  {
+   "site_id": "PMS2_5975262",
+   "gene_pos": 5975262,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.146,
+   "share_beyond_0.2": 0.942
+  },
+  {
+   "site_id": "PMS2_5976004",
+   "gene_pos": 5976004,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.347,
+   "q1": 0.225,
+   "q3": 0.541,
+   "share_beyond_0.2": 0.462
+  },
+  {
+   "site_id": "PMS2_5976068",
+   "gene_pos": 5976068,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.578,
+   "q1": 0.425,
+   "q3": 0.783,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5976505",
+   "gene_pos": 5976505,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.76,
+   "q1": 0.576,
+   "q3": 1.0,
+   "share_beyond_0.2": 0.673
+  },
+  {
+   "site_id": "PMS2_5977136",
+   "gene_pos": 5977136,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.738,
+   "q1": 0.546,
+   "q3": 0.817,
+   "share_beyond_0.2": 0.577
+  },
+  {
+   "site_id": "PMS2_5977418",
+   "gene_pos": 5977418,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.553,
+   "q1": 0.434,
+   "q3": 0.754,
+   "share_beyond_0.2": 0.577
+  },
+  {
+   "site_id": "PMS2_5977709",
+   "gene_pos": 5977709,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.64,
+   "q1": 0.497,
+   "q3": 0.772,
+   "share_beyond_0.2": 0.538
+  },
+  {
+   "site_id": "PMS2_5977857",
+   "gene_pos": 5977857,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.69,
+   "q1": 0.508,
+   "q3": 0.77,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5977862",
+   "gene_pos": 5977862,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.689,
+   "q1": 0.509,
+   "q3": 0.772,
+   "share_beyond_0.2": 0.538
+  },
+  {
+   "site_id": "PMS2_5977885",
+   "gene_pos": 5977885,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.678,
+   "q1": 0.496,
+   "q3": 0.778,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5977886",
+   "gene_pos": 5977886,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.678,
+   "q1": 0.496,
+   "q3": 0.778,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5977891",
+   "gene_pos": 5977891,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.689,
+   "q1": 0.492,
+   "q3": 0.77,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5977892",
+   "gene_pos": 5977892,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.485,
+   "q1": 0.316,
+   "q3": 0.614,
+   "share_beyond_0.2": 0.442
+  },
+  {
+   "site_id": "PMS2_5977895",
+   "gene_pos": 5977895,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.68,
+   "q1": 0.495,
+   "q3": 0.769,
+   "share_beyond_0.2": 0.538
+  },
+  {
+   "site_id": "PMS2_5977916",
+   "gene_pos": 5977916,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.667,
+   "q1": 0.487,
+   "q3": 0.772,
+   "share_beyond_0.2": 0.5
+  },
+  {
+   "site_id": "PMS2_5978033",
+   "gene_pos": 5978033,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.649,
+   "q1": 0.536,
+   "q3": 0.783,
+   "share_beyond_0.2": 0.5
+  },
+  {
+   "site_id": "PMS2_5978076",
+   "gene_pos": 5978076,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.649,
+   "q1": 0.511,
+   "q3": 0.798,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5978085",
+   "gene_pos": 5978085,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.691,
+   "q1": 0.531,
+   "q3": 0.826,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5978099",
+   "gene_pos": 5978099,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.727,
+   "q1": 0.546,
+   "q3": 0.883,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5978141",
+   "gene_pos": 5978141,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.651,
+   "q1": 0.532,
+   "q3": 0.818,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5978155",
+   "gene_pos": 5978155,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.607,
+   "q1": 0.527,
+   "q3": 0.787,
+   "share_beyond_0.2": 0.5
+  },
+  {
+   "site_id": "PMS2_5978157",
+   "gene_pos": 5978157,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.612,
+   "q1": 0.529,
+   "q3": 0.794,
+   "share_beyond_0.2": 0.538
+  },
+  {
+   "site_id": "PMS2_5978176",
+   "gene_pos": 5978176,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.597,
+   "q1": 0.493,
+   "q3": 0.765,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5978202",
+   "gene_pos": 5978202,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.605,
+   "q1": 0.484,
+   "q3": 0.768,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5978211",
+   "gene_pos": 5978211,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.62,
+   "q1": 0.5,
+   "q3": 0.764,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5978212",
+   "gene_pos": 5978212,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.642,
+   "q1": 0.493,
+   "q3": 0.774,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5978213",
+   "gene_pos": 5978213,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.632,
+   "q1": 0.493,
+   "q3": 0.754,
+   "share_beyond_0.2": 0.5
+  },
+  {
+   "site_id": "PMS2_5978271",
+   "gene_pos": 5978271,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.082,
+   "q1": 0.0,
+   "q3": 0.252,
+   "share_beyond_0.2": 0.846
+  },
+  {
+   "site_id": "PMS2_5978427",
+   "gene_pos": 5978427,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.492,
+   "q1": 0.416,
+   "q3": 0.652,
+   "share_beyond_0.2": 0.269
+  },
+  {
+   "site_id": "PMS2_5978479",
+   "gene_pos": 5978479,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.617,
+   "q1": 0.492,
+   "q3": 0.764,
+   "share_beyond_0.2": 0.423
+  },
+  {
+   "site_id": "PMS2_5978618",
+   "gene_pos": 5978618,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.683,
+   "q1": 0.476,
+   "q3": 0.79,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5978813",
+   "gene_pos": 5978813,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.511,
+   "q1": 0.399,
+   "q3": 0.663,
+   "share_beyond_0.2": 0.423
+  },
+  {
+   "site_id": "PMS2_5978824",
+   "gene_pos": 5978824,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.528,
+   "q1": 0.456,
+   "q3": 0.742,
+   "share_beyond_0.2": 0.385
+  },
+  {
+   "site_id": "PMS2_5978825",
+   "gene_pos": 5978825,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.52,
+   "q1": 0.434,
+   "q3": 0.726,
+   "share_beyond_0.2": 0.385
+  },
+  {
+   "site_id": "PMS2_5978827",
+   "gene_pos": 5978827,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.537,
+   "q1": 0.452,
+   "q3": 0.735,
+   "share_beyond_0.2": 0.365
+  },
+  {
+   "site_id": "PMS2_5978904",
+   "gene_pos": 5978904,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.529,
+   "q1": 0.462,
+   "q3": 0.752,
+   "share_beyond_0.2": 0.385
+  },
+  {
+   "site_id": "PMS2_5978958",
+   "gene_pos": 5978958,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.556,
+   "q1": 0.454,
+   "q3": 0.751,
+   "share_beyond_0.2": 0.404
+  },
+  {
+   "site_id": "PMS2_5978960",
+   "gene_pos": 5978960,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.547,
+   "q1": 0.453,
+   "q3": 0.752,
+   "share_beyond_0.2": 0.404
+  },
+  {
+   "site_id": "PMS2_5978997",
+   "gene_pos": 5978997,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.557,
+   "q1": 0.455,
+   "q3": 0.718,
+   "share_beyond_0.2": 0.365
+  },
+  {
+   "site_id": "PMS2_5978999",
+   "gene_pos": 5978999,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.559,
+   "q1": 0.448,
+   "q3": 0.72,
+   "share_beyond_0.2": 0.346
+  },
+  {
+   "site_id": "PMS2_5979013",
+   "gene_pos": 5979013,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.556,
+   "q1": 0.452,
+   "q3": 0.727,
+   "share_beyond_0.2": 0.385
+  },
+  {
+   "site_id": "PMS2_5979021",
+   "gene_pos": 5979021,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.496,
+   "q1": 0.389,
+   "q3": 0.575,
+   "share_beyond_0.2": 0.25
+  },
+  {
+   "site_id": "PMS2_5979230",
+   "gene_pos": 5979230,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.357,
+   "q1": 0.29,
+   "q3": 0.5,
+   "share_beyond_0.2": 0.327
+  },
+  {
+   "site_id": "PMS2_5979387",
+   "gene_pos": 5979387,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.682,
+   "q1": 0.493,
+   "q3": 0.799,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5979409",
+   "gene_pos": 5979409,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.558,
+   "q1": 0.476,
+   "q3": 0.73,
+   "share_beyond_0.2": 0.327
+  },
+  {
+   "site_id": "PMS2_5979519",
+   "gene_pos": 5979519,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.624,
+   "q1": 0.484,
+   "q3": 0.774,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5979532",
+   "gene_pos": 5979532,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.638,
+   "q1": 0.492,
+   "q3": 0.772,
+   "share_beyond_0.2": 0.538
+  },
+  {
+   "site_id": "PMS2_5979593",
+   "gene_pos": 5979593,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "share_beyond_0.2": 0.962
+  },
+  {
+   "site_id": "PMS2_5979622",
+   "gene_pos": 5979622,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.672,
+   "q1": 0.515,
+   "q3": 0.777,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5979643",
+   "gene_pos": 5979643,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.525,
+   "q1": 0.303,
+   "q3": 0.579,
+   "share_beyond_0.2": 0.385
+  },
+  {
+   "site_id": "PMS2_5979665",
+   "gene_pos": 5979665,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.275,
+   "q3": 0.583,
+   "share_beyond_0.2": 0.423
+  },
+  {
+   "site_id": "PMS2_5979666",
+   "gene_pos": 5979666,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.512,
+   "q1": 0.274,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.423
+  },
+  {
+   "site_id": "PMS2_5980498",
+   "gene_pos": 5980498,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.232,
+   "q1": 0.0,
+   "q3": 0.331,
+   "share_beyond_0.2": 0.712
+  },
+  {
+   "site_id": "PMS2_5980943",
+   "gene_pos": 5980943,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.516,
+   "q1": 0.459,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981042",
+   "gene_pos": 5981042,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.532,
+   "q1": 0.464,
+   "q3": 0.739,
+   "share_beyond_0.2": 0.308
+  },
+  {
+   "site_id": "PMS2_5981080",
+   "gene_pos": 5981080,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.496,
+   "q1": 0.461,
+   "q3": 0.535,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981127",
+   "gene_pos": 5981127,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.505,
+   "q1": 0.467,
+   "q3": 0.535,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5981150",
+   "gene_pos": 5981150,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.505,
+   "q1": 0.469,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981165",
+   "gene_pos": 5981165,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.498,
+   "q1": 0.465,
+   "q3": 0.52,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981391",
+   "gene_pos": 5981391,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.472,
+   "q1": 0.382,
+   "q3": 0.535,
+   "share_beyond_0.2": 0.212
+  },
+  {
+   "site_id": "PMS2_5981399",
+   "gene_pos": 5981399,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.463,
+   "q1": 0.395,
+   "q3": 0.529,
+   "share_beyond_0.2": 0.212
+  },
+  {
+   "site_id": "PMS2_5981719",
+   "gene_pos": 5981719,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.468,
+   "q3": 0.55,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5981725",
+   "gene_pos": 5981725,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.472,
+   "q3": 0.552,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981726",
+   "gene_pos": 5981726,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.469,
+   "q3": 0.558,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981727",
+   "gene_pos": 5981727,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.47,
+   "q3": 0.56,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981838",
+   "gene_pos": 5981838,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.447,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981839",
+   "gene_pos": 5981839,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.493,
+   "q1": 0.448,
+   "q3": 0.53,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981841",
+   "gene_pos": 5981841,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.486,
+   "q1": 0.426,
+   "q3": 0.522,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981910",
+   "gene_pos": 5981910,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.439,
+   "q3": 0.542,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981912",
+   "gene_pos": 5981912,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.493,
+   "q1": 0.44,
+   "q3": 0.55,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5981980",
+   "gene_pos": 5981980,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.734,
+   "q1": 0.513,
+   "q3": 1.0,
+   "share_beyond_0.2": 0.519
+  },
+  {
+   "site_id": "PMS2_5982354",
+   "gene_pos": 5982354,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.536,
+   "q1": 0.478,
+   "q3": 0.736,
+   "share_beyond_0.2": 0.346
+  },
+  {
+   "site_id": "PMS2_5982479",
+   "gene_pos": 5982479,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.49,
+   "q1": 0.445,
+   "q3": 0.532,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5982629",
+   "gene_pos": 5982629,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.558,
+   "q1": 0.48,
+   "q3": 0.731,
+   "share_beyond_0.2": 0.327
+  },
+  {
+   "site_id": "PMS2_5982645",
+   "gene_pos": 5982645,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.561,
+   "q1": 0.497,
+   "q3": 0.745,
+   "share_beyond_0.2": 0.308
+  },
+  {
+   "site_id": "PMS2_5982721",
+   "gene_pos": 5982721,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.451,
+   "q3": 0.551,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5982763",
+   "gene_pos": 5982763,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.458,
+   "q3": 0.552,
+   "share_beyond_0.2": 0.058
+  },
+  {
+   "site_id": "PMS2_5983142",
+   "gene_pos": 5983142,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.449,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.058
+  },
+  {
+   "site_id": "PMS2_5983278",
+   "gene_pos": 5983278,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.302,
+   "q3": 0.563,
+   "share_beyond_0.2": 0.346
+  },
+  {
+   "site_id": "PMS2_5983281",
+   "gene_pos": 5983281,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.741,
+   "q1": 0.533,
+   "q3": 1.0,
+   "share_beyond_0.2": 0.577
+  },
+  {
+   "site_id": "PMS2_5983527",
+   "gene_pos": 5983527,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.505,
+   "q1": 0.457,
+   "q3": 0.522,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5983607",
+   "gene_pos": 5983607,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.52,
+   "q1": 0.487,
+   "q3": 0.553,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5983609",
+   "gene_pos": 5983609,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.529,
+   "q1": 0.487,
+   "q3": 0.565,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5983615",
+   "gene_pos": 5983615,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.522,
+   "q1": 0.485,
+   "q3": 0.553,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5983651",
+   "gene_pos": 5983651,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.546,
+   "q1": 0.494,
+   "q3": 0.702,
+   "share_beyond_0.2": 0.25
+  },
+  {
+   "site_id": "PMS2_5983652",
+   "gene_pos": 5983652,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.551,
+   "q1": 0.5,
+   "q3": 0.699,
+   "share_beyond_0.2": 0.231
+  },
+  {
+   "site_id": "PMS2_5983681",
+   "gene_pos": 5983681,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.528,
+   "q1": 0.483,
+   "q3": 0.556,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5983714",
+   "gene_pos": 5983714,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.518,
+   "q1": 0.471,
+   "q3": 0.558,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5983947",
+   "gene_pos": 5983947,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.481,
+   "q1": 0.403,
+   "q3": 0.54,
+   "share_beyond_0.2": 0.173
+  },
+  {
+   "site_id": "PMS2_5983949",
+   "gene_pos": 5983949,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.53,
+   "q1": 0.479,
+   "q3": 0.558,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984006",
+   "gene_pos": 5984006,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.475,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984025",
+   "gene_pos": 5984025,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.463,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984040",
+   "gene_pos": 5984040,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.519,
+   "q1": 0.476,
+   "q3": 0.551,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984061",
+   "gene_pos": 5984061,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.516,
+   "q1": 0.457,
+   "q3": 0.54,
+   "share_beyond_0.2": 0.058
+  },
+  {
+   "site_id": "PMS2_5984138",
+   "gene_pos": 5984138,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.469,
+   "q3": 0.525,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5984142",
+   "gene_pos": 5984142,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.467,
+   "q3": 0.528,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5984161",
+   "gene_pos": 5984161,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.453,
+   "q3": 0.538,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984295",
+   "gene_pos": 5984295,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.462,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984387",
+   "gene_pos": 5984387,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.467,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984440",
+   "gene_pos": 5984440,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.467,
+   "q3": 0.533,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984498",
+   "gene_pos": 5984498,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.552,
+   "q1": 0.5,
+   "q3": 0.705,
+   "share_beyond_0.2": 0.25
+  },
+  {
+   "site_id": "PMS2_5984517",
+   "gene_pos": 5984517,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.51,
+   "q1": 0.465,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984522",
+   "gene_pos": 5984522,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.467,
+   "q3": 0.56,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984646",
+   "gene_pos": 5984646,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.504,
+   "q1": 0.458,
+   "q3": 0.538,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984721",
+   "gene_pos": 5984721,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.487,
+   "q1": 0.434,
+   "q3": 0.516,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984727",
+   "gene_pos": 5984727,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.496,
+   "q1": 0.449,
+   "q3": 0.525,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984763",
+   "gene_pos": 5984763,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.492,
+   "q1": 0.449,
+   "q3": 0.53,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984794",
+   "gene_pos": 5984794,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.509,
+   "q1": 0.471,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984796",
+   "gene_pos": 5984796,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.492,
+   "q1": 0.475,
+   "q3": 0.535,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5984999",
+   "gene_pos": 5984999,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.51,
+   "q1": 0.462,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5985038",
+   "gene_pos": 5985038,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.713,
+   "q1": 0.502,
+   "q3": 1.0,
+   "share_beyond_0.2": 0.577
+  },
+  {
+   "site_id": "PMS2_5985039",
+   "gene_pos": 5985039,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.448,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5985046",
+   "gene_pos": 5985046,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.489,
+   "q1": 0.433,
+   "q3": 0.535,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5985055",
+   "gene_pos": 5985055,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.488,
+   "q1": 0.455,
+   "q3": 0.532,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5985105",
+   "gene_pos": 5985105,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.484,
+   "q1": 0.44,
+   "q3": 0.528,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5985147",
+   "gene_pos": 5985147,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.469,
+   "q3": 0.581,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5985245",
+   "gene_pos": 5985245,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.461,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5985251",
+   "gene_pos": 5985251,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.492,
+   "q1": 0.448,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5985270",
+   "gene_pos": 5985270,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.528,
+   "q1": 0.478,
+   "q3": 0.59,
+   "share_beyond_0.2": 0.058
+  },
+  {
+   "site_id": "PMS2_5985299",
+   "gene_pos": 5985299,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.528,
+   "q1": 0.484,
+   "q3": 0.701,
+   "share_beyond_0.2": 0.25
+  },
+  {
+   "site_id": "PMS2_5985400",
+   "gene_pos": 5985400,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.446,
+   "q3": 0.664,
+   "share_beyond_0.2": 0.173
+  },
+  {
+   "site_id": "PMS2_5985430",
+   "gene_pos": 5985430,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.492,
+   "q1": 0.443,
+   "q3": 0.519,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5985447",
+   "gene_pos": 5985447,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.485,
+   "q1": 0.458,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5985500",
+   "gene_pos": 5985500,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.453,
+   "q3": 0.526,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5985622",
+   "gene_pos": 5985622,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.544,
+   "q1": 0.461,
+   "q3": 0.724,
+   "share_beyond_0.2": 0.288
+  },
+  {
+   "site_id": "PMS2_5986072",
+   "gene_pos": 5986072,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.259,
+   "q1": 0.181,
+   "q3": 0.445,
+   "share_beyond_0.2": 0.635
+  },
+  {
+   "site_id": "PMS2_5986325",
+   "gene_pos": 5986325,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.513,
+   "q1": 0.46,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986326",
+   "gene_pos": 5986326,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.484,
+   "q1": 0.446,
+   "q3": 0.562,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5986329",
+   "gene_pos": 5986329,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.506,
+   "q1": 0.463,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986343",
+   "gene_pos": 5986343,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.496,
+   "q1": 0.447,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986345",
+   "gene_pos": 5986345,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.496,
+   "q1": 0.444,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986359",
+   "gene_pos": 5986359,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.532,
+   "q1": 0.478,
+   "q3": 0.685,
+   "share_beyond_0.2": 0.231
+  },
+  {
+   "site_id": "PMS2_5986443",
+   "gene_pos": 5986443,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.46,
+   "q3": 0.558,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986461",
+   "gene_pos": 5986461,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.555,
+   "q1": 0.5,
+   "q3": 0.646,
+   "share_beyond_0.2": 0.212
+  },
+  {
+   "site_id": "PMS2_5986569",
+   "gene_pos": 5986569,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.549,
+   "q1": 0.489,
+   "q3": 0.741,
+   "share_beyond_0.2": 0.327
+  },
+  {
+   "site_id": "PMS2_5986595",
+   "gene_pos": 5986595,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.609,
+   "q1": 0.517,
+   "q3": 0.756,
+   "share_beyond_0.2": 0.404
+  },
+  {
+   "site_id": "PMS2_5986605",
+   "gene_pos": 5986605,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.455,
+   "q3": 0.545,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986617",
+   "gene_pos": 5986617,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.514,
+   "q1": 0.468,
+   "q3": 0.553,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986646",
+   "gene_pos": 5986646,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.518,
+   "q1": 0.46,
+   "q3": 0.556,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986647",
+   "gene_pos": 5986647,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.456,
+   "q3": 0.563,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986668",
+   "gene_pos": 5986668,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.504,
+   "q1": 0.463,
+   "q3": 0.562,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986683",
+   "gene_pos": 5986683,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.516,
+   "q1": 0.472,
+   "q3": 0.569,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5986718",
+   "gene_pos": 5986718,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.509,
+   "q1": 0.463,
+   "q3": 0.541,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986731",
+   "gene_pos": 5986731,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.506,
+   "q1": 0.465,
+   "q3": 0.538,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986733",
+   "gene_pos": 5986733,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.465,
+   "q3": 0.535,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986813",
+   "gene_pos": 5986813,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.465,
+   "q3": 0.549,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986910",
+   "gene_pos": 5986910,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.487,
+   "q1": 0.439,
+   "q3": 0.517,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986959",
+   "gene_pos": 5986959,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.521,
+   "q1": 0.478,
+   "q3": 0.735,
+   "share_beyond_0.2": 0.288
+  },
+  {
+   "site_id": "PMS2_5986967",
+   "gene_pos": 5986967,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.492,
+   "q1": 0.456,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986970",
+   "gene_pos": 5986970,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.453,
+   "q3": 0.553,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5986994",
+   "gene_pos": 5986994,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.489,
+   "q1": 0.442,
+   "q3": 0.559,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987005",
+   "gene_pos": 5987005,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.456,
+   "q3": 0.554,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987025",
+   "gene_pos": 5987025,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.458,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5987033",
+   "gene_pos": 5987033,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.464,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5987048",
+   "gene_pos": 5987048,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.458,
+   "q3": 0.543,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5987051",
+   "gene_pos": 5987051,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.475,
+   "q3": 0.562,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5987076",
+   "gene_pos": 5987076,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.516,
+   "q1": 0.471,
+   "q3": 0.565,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5987077",
+   "gene_pos": 5987077,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.472,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5987144",
+   "gene_pos": 5987144,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.194,
+   "share_beyond_0.2": 0.923
+  },
+  {
+   "site_id": "PMS2_5987198",
+   "gene_pos": 5987198,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.518,
+   "q1": 0.486,
+   "q3": 0.546,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987206",
+   "gene_pos": 5987206,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.524,
+   "q1": 0.468,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987209",
+   "gene_pos": 5987209,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.515,
+   "q1": 0.452,
+   "q3": 0.547,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987277",
+   "gene_pos": 5987277,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.459,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.038
+  },
+  {
+   "site_id": "PMS2_5987328",
+   "gene_pos": 5987328,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.513,
+   "q1": 0.467,
+   "q3": 0.565,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987386",
+   "gene_pos": 5987386,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.506,
+   "q1": 0.47,
+   "q3": 0.565,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987404",
+   "gene_pos": 5987404,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.523,
+   "q1": 0.479,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987405",
+   "gene_pos": 5987405,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.518,
+   "q1": 0.481,
+   "q3": 0.559,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987526",
+   "gene_pos": 5987526,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.506,
+   "q1": 0.47,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987527",
+   "gene_pos": 5987527,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.506,
+   "q1": 0.465,
+   "q3": 0.549,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987742",
+   "gene_pos": 5987742,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.56,
+   "q1": 0.51,
+   "q3": 0.718,
+   "share_beyond_0.2": 0.288
+  },
+  {
+   "site_id": "PMS2_5987790",
+   "gene_pos": 5987790,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.552,
+   "q1": 0.5,
+   "q3": 0.707,
+   "share_beyond_0.2": 0.25
+  },
+  {
+   "site_id": "PMS2_5987841",
+   "gene_pos": 5987841,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.508,
+   "q1": 0.467,
+   "q3": 0.543,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5987843",
+   "gene_pos": 5987843,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.509,
+   "q1": 0.463,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5987858",
+   "gene_pos": 5987858,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.455,
+   "q3": 0.542,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987875",
+   "gene_pos": 5987875,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.493,
+   "q1": 0.459,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5987925",
+   "gene_pos": 5987925,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.517,
+   "q1": 0.472,
+   "q3": 0.551,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5987961",
+   "gene_pos": 5987961,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.739,
+   "q1": 0.494,
+   "q3": 0.839,
+   "share_beyond_0.2": 0.558
+  },
+  {
+   "site_id": "PMS2_5988076",
+   "gene_pos": 5988076,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.624,
+   "q1": 0.573,
+   "q3": 0.676,
+   "share_beyond_0.2": 0.192
+  },
+  {
+   "site_id": "PMS2_5988079",
+   "gene_pos": 5988079,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.478,
+   "q1": 0.436,
+   "q3": 0.533,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988081",
+   "gene_pos": 5988081,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.474,
+   "q1": 0.429,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988093",
+   "gene_pos": 5988093,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.516,
+   "q1": 0.465,
+   "q3": 0.564,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988164",
+   "gene_pos": 5988164,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.46,
+   "q3": 0.56,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988172",
+   "gene_pos": 5988172,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.506,
+   "q1": 0.462,
+   "q3": 0.541,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988297",
+   "gene_pos": 5988297,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.453,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988314",
+   "gene_pos": 5988314,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.46,
+   "q3": 0.547,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988316",
+   "gene_pos": 5988316,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.458,
+   "q3": 0.543,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988332",
+   "gene_pos": 5988332,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.46,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988372",
+   "gene_pos": 5988372,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.504,
+   "q1": 0.454,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988382",
+   "gene_pos": 5988382,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.463,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988403",
+   "gene_pos": 5988403,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.453,
+   "q3": 0.554,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988410",
+   "gene_pos": 5988410,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.459,
+   "q3": 0.562,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988506",
+   "gene_pos": 5988506,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.515,
+   "q1": 0.476,
+   "q3": 0.558,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988541",
+   "gene_pos": 5988541,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.519,
+   "q1": 0.484,
+   "q3": 0.588,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988571",
+   "gene_pos": 5988571,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.461,
+   "q3": 0.531,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988581",
+   "gene_pos": 5988581,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.504,
+   "q1": 0.464,
+   "q3": 0.551,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988626",
+   "gene_pos": 5988626,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.463,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988646",
+   "gene_pos": 5988646,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.503,
+   "q1": 0.467,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988677",
+   "gene_pos": 5988677,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.507,
+   "q1": 0.447,
+   "q3": 0.539,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988695",
+   "gene_pos": 5988695,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.493,
+   "q1": 0.449,
+   "q3": 0.554,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988715",
+   "gene_pos": 5988715,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.444,
+   "q3": 0.534,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988718",
+   "gene_pos": 5988718,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.449,
+   "q3": 0.557,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988733",
+   "gene_pos": 5988733,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.456,
+   "q3": 0.53,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988744",
+   "gene_pos": 5988744,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.494,
+   "q1": 0.455,
+   "q3": 0.532,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988779",
+   "gene_pos": 5988779,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.49,
+   "q1": 0.438,
+   "q3": 0.534,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988837",
+   "gene_pos": 5988837,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.466,
+   "q1": 0.415,
+   "q3": 0.511,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5988845",
+   "gene_pos": 5988845,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.474,
+   "q1": 0.425,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5988850",
+   "gene_pos": 5988850,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.476,
+   "q1": 0.429,
+   "q3": 0.5,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988860",
+   "gene_pos": 5988860,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.455,
+   "q1": 0.422,
+   "q3": 0.505,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5988868",
+   "gene_pos": 5988868,
+   "used_by_the_reader": false,
+   "genomes": 52,
+   "median_fraction": 0.677,
+   "q1": 0.49,
+   "q3": 0.794,
+   "share_beyond_0.2": 0.462
+  },
+  {
+   "site_id": "PMS2_5988872",
+   "gene_pos": 5988872,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.478,
+   "q1": 0.424,
+   "q3": 0.518,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988879",
+   "gene_pos": 5988879,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.479,
+   "q1": 0.424,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988887",
+   "gene_pos": 5988887,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.476,
+   "q1": 0.435,
+   "q3": 0.538,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988890",
+   "gene_pos": 5988890,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.468,
+   "q1": 0.43,
+   "q3": 0.528,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988899",
+   "gene_pos": 5988899,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.476,
+   "q1": 0.417,
+   "q3": 0.524,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988919",
+   "gene_pos": 5988919,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.472,
+   "q1": 0.438,
+   "q3": 0.52,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988934",
+   "gene_pos": 5988934,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.479,
+   "q1": 0.442,
+   "q3": 0.524,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988939",
+   "gene_pos": 5988939,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.479,
+   "q1": 0.436,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988942",
+   "gene_pos": 5988942,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.487,
+   "q1": 0.439,
+   "q3": 0.516,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5988957",
+   "gene_pos": 5988957,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.497,
+   "q1": 0.459,
+   "q3": 0.533,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5988969",
+   "gene_pos": 5988969,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.493,
+   "q1": 0.441,
+   "q3": 0.526,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5988970",
+   "gene_pos": 5988970,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.491,
+   "q1": 0.449,
+   "q3": 0.527,
+   "share_beyond_0.2": 0.019
+  },
+  {
+   "site_id": "PMS2_5988980",
+   "gene_pos": 5988980,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.482,
+   "q1": 0.443,
+   "q3": 0.517,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5989000",
+   "gene_pos": 5989000,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.5,
+   "q1": 0.457,
+   "q3": 0.543,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5989013",
+   "gene_pos": 5989013,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.496,
+   "q1": 0.44,
+   "q3": 0.536,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5989029",
+   "gene_pos": 5989029,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.493,
+   "q1": 0.445,
+   "q3": 0.523,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5989046",
+   "gene_pos": 5989046,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.479,
+   "q1": 0.449,
+   "q3": 0.529,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "PMS2_5989048",
+   "gene_pos": 5989048,
+   "used_by_the_reader": true,
+   "genomes": 52,
+   "median_fraction": 0.49,
+   "q1": 0.462,
+   "q3": 0.529,
+   "share_beyond_0.2": 0.0
+  }
+ ],
+ "limits": [
+  "No genome of the panel is known to carry a pathogenic structure, so the panel shows the reader's NEGATIVE behavior, its copy-number spread and whatever variation turns up, not its sensitivity.",
+  "No orthogonal copy-number truth exists for these genomes: a copy-number call is checked against the pooled fraction it must produce, not against a laboratory result.",
+  "HG002 is read beside GIAB's benchmarks as stated in its record; where no benchmark covers the locus it is reported, not scored.",
+  "Single-base differences only; indels that tell the loci apart, variants the two share and each gene's unique half (where it has one) are read only as stated in the module."
+ ]
+}
