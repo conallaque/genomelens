@@ -211,11 +211,4 @@ jobs:
       - name: Prove it runs the synthetic genome to stage 29 of 29
         run: python packaging/macos/prove_app.py --app build/app/GenomeLens.app --work build/proof
 
-      - uses: actions/upload-artifact@v4
-        with:
-          name: GenomeLens-macos-arm64
-          path: |
-            build/app/*.zip
-            build/app/*.sha256
-            build/app/README-FIRST.txt
-            build/proof/proof.json
+      # A build check only: the app is not uploaded. Nothing from this job can be downloaded.
