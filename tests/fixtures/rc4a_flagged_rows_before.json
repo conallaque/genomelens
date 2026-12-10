@@ -1,0 +1,798 @@
+{
+ "what_this_is": "The 78 curated rows core.curated_name_identity flagged on main 6bf5c36b, as they stood there, before RC4a (2026-12-01) re-keyed, relabeled or retired them (data/curated_identity_decisions.tsv). Tests of the identity check run on these, since the live table no longer holds such rows.",
+ "source": "data/snp_database.json at 6bf5c36b",
+ "rows": {
+  "rs10033464": {
+   "gene": "KCNN3",
+   "name": "rs10033464",
+   "category": "Blood Clotting",
+   "risk_allele": "T",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "KCNN3 rs10033464 — calcium-activated potassium channel variant associated with atrial fibrillation.",
+   "recommendation": "BP control, weight management, sleep, moderate alcohol."
+  },
+  "rs1031458": {
+   "gene": "PRDM11",
+   "name": "Lung function",
+   "category": "Respiratory",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "PRDM11 — lung function locus.",
+   "recommendation": "Don't smoke."
+  },
+  "rs1045945": {
+   "gene": "DAZL",
+   "name": "rs1045945",
+   "category": "Male Fertility & Sperm",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "moderate",
+   "summary": "DAZL (Deleted in Azoospermia-Like) is required for germ cell development. Common SNPs such as rs1045945 are associated with modest reductions in sperm count and azoospermia risk in some populations; large Y-chromosome AZF deletions (separate from this SNP) cause more severe phenotypes.",
+   "recommendation": "If trying to conceive and a semen analysis shows low count, ask about a urology referral and Y-chromosome AZFa/b/c testing. Folate, zinc, and antioxidants support spermatogenesis; avoid chronic high heat and excess alcohol."
+  },
+  "rs10510181": {
+   "gene": "OCA2",
+   "name": "Eye color",
+   "category": "Ancestry Informative Markers",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "OCA2 modifier.",
+   "recommendation": "Standard."
+  },
+  "rs10519393": {
+   "gene": "PPARA",
+   "name": "rs10519393",
+   "category": "Athletic Performance",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "PPARA — peroxisome proliferator-activated receptor alpha; affects fatty acid metabolism and endurance phenotype.",
+   "recommendation": "Mediterranean diet supports PPAR signaling. Aerobic training upregulates PPAR pathways."
+  },
+  "rs1053049": {
+   "gene": "PPARA",
+   "name": "intron 7 variant",
+   "category": "Athletic Performance",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "PPARA (peroxisome proliferator-activated receptor alpha) regulates fatty acid oxidation and is expressed highly in endurance-trained muscle. Variants associated with endurance performance.",
+   "recommendation": "No specific action needed. General endurance training recommendations apply."
+  },
+  "rs10759944": {
+   "gene": "CYP1B1",
+   "name": "Endometriosis modifier",
+   "category": "Reproductive Health",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "CYP1B1 — estrogen metabolism; endometriosis modifier.",
+   "recommendation": "Cruciferous vegetables; if symptoms, gynecology."
+  },
+  "rs1129044": {
+   "gene": "ALDH1A1",
+   "name": "Aldehyde dehydrogenase",
+   "category": "Detoxification",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "ALDH1A1 — alternative aldehyde dehydrogenase; less central than ALDH2.",
+   "recommendation": "Standard."
+  },
+  "rs11969344": {
+   "gene": "CDH13",
+   "name": "rs11969344",
+   "category": "Cardiovascular",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "CDH13 (T-cadherin) variant — modest association with cardiovascular outcomes and adiponectin levels.",
+   "recommendation": "Standard CV prevention."
+  },
+  "rs1200638": {
+   "gene": "CCR6",
+   "name": "rs1200638",
+   "category": "Inflammation",
+   "risk_allele": "T",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "CCR6 rs1200638 — associated with multiple autoimmune diseases via Th17 trafficking.",
+   "recommendation": "Anti-inflammatory lifestyle; standard autoimmune screening per family history."
+  },
+  "rs121907968": {
+   "gene": "HEXA",
+   "name": "1278insTATC (Tay-Sachs)",
+   "category": "Hereditary Conditions",
+   "risk_allele": "INS",
+   "normal_allele": "DEL",
+   "significance": "high",
+   "summary": "HEXA 1278insTATC is the most common Tay-Sachs mutation in Ashkenazi Jews (~1:30 carrier rate). Homozygous: progressive fatal infantile neurodegeneration.",
+   "recommendation": "If AJ descent and planning children, both partners should be tested. Selective abortion / IVF-PGD are options for at-risk couples.",
+   "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+  },
+  "rs121912747": {
+   "gene": "SLC4A1",
+   "name": "Hereditary spherocytosis",
+   "category": "Hereditary Conditions",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "high",
+   "summary": "SLC4A1 mutations cause hereditary spherocytosis — chronic hemolytic anemia.",
+   "recommendation": "Splenectomy in moderate-severe disease often curative. Family screening.",
+   "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+  },
+  "rs121964939": {
+   "gene": "BCKDHA",
+   "name": "MSUD (Y393N)",
+   "category": "Hereditary Conditions",
+   "risk_allele": "A",
+   "normal_allele": "T",
+   "significance": "high",
+   "summary": "BCKDHA Y393N — Mennonite founder MSUD mutation. Severe BCAA-metabolism disorder.",
+   "recommendation": "Carrier in relevant population groups → partner testing.",
+   "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+  },
+  "rs140803": {
+   "gene": "FBN1",
+   "name": "Marfan-associated common variant",
+   "category": "Hereditary Conditions",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "FBN1 common SNPs are NOT diagnostic for Marfan — most Marfan mutations are rare, often de novo, and require clinical sequencing.",
+   "recommendation": "Clinical features + echo + skeletal exam + family history drive Marfan diagnosis. Suspect Marfan → clinical genetics.",
+   "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+  },
+  "rs1530440": {
+   "gene": "PLEKHA7",
+   "name": "BP / blood pressure",
+   "category": "Cardiovascular",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "PLEKHA7 — BP locus.",
+   "recommendation": "Standard.",
+   "provenance_note": "E-166 (2026-11-27): risk and normal alleles swapped. Hoffmann 2017 (PMID 27841878, p 1e-18) has the C allele raising diastolic blood pressure by 0.26 mmHg per copy and systolic by 0.32 mmHg: C is the risk allele."
+  },
+  "rs1554286236": {
+   "gene": "SMN1",
+   "name": "SMN1 deletion proxy",
+   "category": "Hereditary Conditions",
+   "risk_allele": "DEL",
+   "normal_allele": "INS",
+   "significance": "high",
+   "summary": "SMN1 deletions cause spinal muscular atrophy. Chip-based detection unreliable — clinical MLPA testing required.",
+   "recommendation": "Carrier screening pre-pregnancy via clinical testing. Newer therapies (nusinersen, onasemnogene) transformed SMA prognosis.",
+   "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+  },
+  "rs1572312": {
+   "gene": "NRF2",
+   "name": "rs1572312",
+   "category": "Athletic Performance",
+   "risk_allele": "T",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "NFE2L2 (NRF2) rs1572312 is a regulatory variant for the master antioxidant transcription factor. Variants in this region modestly affect exercise-induced oxidative stress and adaptation.",
+   "recommendation": "Periodize antioxidant supplementation — high-dose vitamin C/E around training can blunt adaptations. Whole-food polyphenols (berries, green tea, dark chocolate) are fine and supportive."
+  },
+  "rs17031614": {
+   "gene": "ABCC9",
+   "name": "Sleep duration",
+   "category": "Sleep",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "ABCC9 — sleep duration GWAS.",
+   "recommendation": "Maintain 7-9 h."
+  },
+  "rs17222814": {
+   "gene": "WDR12",
+   "name": "CAD modifier",
+   "category": "Cardiovascular",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "WDR12 — CAD locus.",
+   "recommendation": "Standard."
+  },
+  "rs17223": {
+   "gene": "TLR6",
+   "name": "rs17223",
+   "category": "Immune System",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "TLR6 rs17223 — toll-like receptor variant affecting innate immunity to gram-positive bacteria.",
+   "recommendation": "Standard hygiene; vaccinations per schedule."
+  },
+  "rs17716942": {
+   "gene": "IL21",
+   "name": "Celiac / T1D",
+   "category": "Autoimmune & HLA",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "IL21 — Celiac/T1D.",
+   "recommendation": "If celiac symptoms, antibody testing."
+  },
+  "rs17746501": {
+   "gene": "MIR137",
+   "name": "Schizophrenia",
+   "category": "Dopamine & Mental Health",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "MIR137 — strongly replicated schizophrenia locus.",
+   "recommendation": "Standard."
+  },
+  "rs1801019": {
+   "gene": "CYP17A1",
+   "name": "T-34C (rs1801019)",
+   "category": "Testosterone & Hormones",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "moderate",
+   "summary": "CYP17A1 is required for androgen and estrogen biosynthesis. T-34C C allele is associated with higher estrogen levels in women and modest effects on androgens.",
+   "recommendation": "Standard hormone-supportive lifestyle: sleep, training, body composition, healthy fats, micronutrient sufficiency (zinc, vitamin D, magnesium)."
+  },
+  "rs1801214": {
+   "gene": "WFS1",
+   "name": "R611H (rs1801214)",
+   "category": "Diabetes",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "WFS1 rs1801214 — another WFS1 locus variant associated with modestly increased T2D risk.",
+   "recommendation": "Standard T2D prevention.",
+   "provenance_note": "E-166 (2026-11-27): risk and normal alleles swapped. Verma 2024 (PMID 39024449; p 5e-41 for type 2 diabetes, p 1e-82 for HbA1c) has the C allele (frequency 0.40) lowering both: T is the risk allele."
+  },
+  "rs2066827": {
+   "gene": "PPARA",
+   "name": "intron 7 L162V proxy",
+   "category": "Athletic Performance",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "moderate",
+   "summary": "PPARA L162V affects peroxisome proliferator-activated receptor alpha, the key transcription factor for fatty acid beta-oxidation in muscle and liver. Variant associated with altered lipid profile and exercise response.",
+   "recommendation": "Endurance exercise is particularly valuable for optimizing fatty acid metabolism. Omega-3 fatty acids are PPARA agonists. Fasting periods may help activate PPARA-dependent fat burning."
+  },
+  "rs2071348": {
+   "gene": "HAMP",
+   "name": "rs2071348 (Hepcidin)",
+   "category": "Iron Metabolism",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "HAMP encodes hepcidin, the master regulator of iron absorption. Variants affecting hepcidin expression can alter iron homeostasis and contribute to iron overload or deficiency.",
+   "recommendation": "Monitor serum ferritin and transferrin saturation. Relevant context alongside HFE and TMPRSS6 variants for full iron metabolism picture."
+  },
+  "rs2074158": {
+   "gene": "LTA",
+   "name": "rs2074158",
+   "category": "Inflammation",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "LTA (lymphotoxin alpha) — modest CV and inflammatory disease associations.",
+   "recommendation": "Anti-inflammatory lifestyle."
+  },
+  "rs2227564": {
+   "gene": "MLH1",
+   "name": "rs2227564",
+   "category": "Cancer Risk",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "MLH1 rs2227564 is associated with mismatch repair activity and colorectal cancer susceptibility, particularly in combination with other MLH1 variants.",
+   "recommendation": "Standard colorectal cancer screening. Discuss family history with gastroenterologist."
+  },
+  "rs2227831": {
+   "gene": "PNPLA3",
+   "name": "rs2227831",
+   "category": "Cardiovascular",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "moderate",
+   "summary": "PNPLA3 variants are strongly associated with NAFLD/MAFLD risk and progression to NASH/cirrhosis. rs738409 (I148M) is the canonical variant; rs2227831 is a tag.",
+   "recommendation": "Limit alcohol; treat metabolic syndrome aggressively; lose 5–10% body weight if overweight to reduce hepatic fat. Mediterranean diet preferred."
+  },
+  "rs2230912": {
+   "gene": "PER3",
+   "name": "rs2230912",
+   "category": "Dopamine & Mental Health",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "PER3 (circadian clock) variants — associated with morning vs. evening chronotype, sleep, and mood-circadian interactions.",
+   "recommendation": "Maintain consistent sleep-wake schedule; morning light; evening dimming."
+  },
+  "rs2243421": {
+   "gene": "MSTN",
+   "name": "Myostatin",
+   "category": "Athletic Performance",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "MSTN — modest muscle-mass modifier.",
+   "recommendation": "Resistance training drives adaptation."
+  },
+  "rs2249105": {
+   "gene": "EHBP1L1",
+   "name": "BP/CAD",
+   "category": "Cardiovascular",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "EHBP1L1 — BP/CAD modest.",
+   "recommendation": "Standard."
+  },
+  "rs2279343": {
+   "gene": "CYP2B6",
+   "name": "*9 (Q172H)",
+   "category": "Drug Metabolism/Pharmacogenomics",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "moderate",
+   "summary": "CYP2B6 *9 reduces CYP2B6 activity and contributes to slow efavirenz and bupropion metabolism. Combined with *6 (rs3745274), can create poor metabolizer phenotype.",
+   "recommendation": "Inform prescribers if on efavirenz, bupropion, or cyclophosphamide. Combined CYP2B6 genotyping determines final metabolizer phenotype."
+  },
+  "rs2284665": {
+   "gene": "CFI",
+   "name": "rs2284665 (AMD complement)",
+   "category": "Eye Health",
+   "risk_allele": "T",
+   "normal_allele": "G",
+   "significance": "moderate",
+   "summary": "CFI (complement factor I) variants affect complement pathway regulation in the retina. Reduced CFI activity allows unchecked complement activation contributing to AMD drusen formation.",
+   "recommendation": "Ophthalmology monitoring for AMD. Anti-inflammatory lifestyle. Combined with CFH and ARMS2 for comprehensive AMD risk assessment.",
+   "provenance_note": "E-167 (2026-11-27): risk and normal alleles swapped. Age-related macular degeneration studies agree that T raises the risk (Yan 2018, PMID 29346644, p 8e-43, odds ratio 2.06, frequency 0.30; Kawashima-Kumagai 2017, PMID 28775256, p 2e-9) and G lowers it (Verma 2024, PMID 39024449, p 6e-13); the table named G. The rsID is at chr10:122,467,114 (the ARMS2/HTRA1 region), not at CFI (chromosome 4) as the label and sentence say: the identity note flags that, and the label and sentence are left for the curator."
+  },
+  "rs2289823": {
+   "gene": "TYR",
+   "name": "Eye / skin pigmentation modifier",
+   "category": "Ancestry Informative Markers",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "TYR modifier of eye/skin pigmentation.",
+   "recommendation": "Phenotypic.",
+   "provenance_note": "GRCh38 plus-strand letter. The chr15q11 region is inverted between builds (GRCh37 C>T, GRCh38 G>A); the stored allele was the GRCh37 T. A GRCh37-oriented chip genotype read without re-orientation will count 0."
+  },
+  "rs2295544": {
+   "gene": "SHBG",
+   "name": "rs2295544",
+   "category": "Testosterone & Hormones",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "Additional SHBG-locus variant from large GWAS. Stacks with other SHBG variants in shaping bioavailable testosterone.",
+   "recommendation": "See rs6259 / rs1799941 strategies: adequate calories and carbs, boron, magnesium, body composition."
+  },
+  "rs2302429": {
+   "gene": "GH1",
+   "name": "rs2302429",
+   "category": "Athletic Performance",
+   "risk_allele": "G",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "GH1 (growth hormone) variant associated with IGF-1 axis function, affecting muscle development, fat metabolism, and recovery from exercise.",
+   "recommendation": "Optimize sleep quality (80% of growth hormone is released during deep sleep). Resistance training stimulates GH release. Intermittent fasting enhances GH secretion."
+  },
+  "rs2304672": {
+   "gene": "PER3",
+   "name": "rs2304672",
+   "category": "Sleep",
+   "risk_allele": "C",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "PER3 rs2304672 contributes to circadian period length and chronotype. Associated with delayed sleep phase and evening preference.",
+   "recommendation": "Consistent sleep schedule, morning bright light exposure to advance circadian phase. Avoid late-night bright light."
+  },
+  "rs2384550": {
+   "gene": "MEF2D",
+   "name": "rs2384550",
+   "category": "Diabetes",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "MEF2D — replicated T2D GWAS variant; modest effect via beta-cell function.",
+   "recommendation": "Standard T2D prevention."
+  },
+  "rs2402130": {
+   "gene": "EDAR",
+   "name": "rs2402130",
+   "category": "Ancestry Informative Markers",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "rs2402130 — additional EDAR-locus variant in the East Asian / Native American hair-thickness sweep, complements rs3827760.",
+   "recommendation": "Phenotypic variation, not health risk."
+  },
+  "rs2549513": {
+   "gene": "KIF6",
+   "name": "W719R proxy",
+   "category": "Cardiovascular",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "KIF6 W719R has been controversially associated with CHD and statin response in some studies. Recent large analyses suggest minimal effect.",
+   "recommendation": "Not strongly action-changing. Statin decisions on standard risk criteria."
+  },
+  "rs2810226": {
+   "gene": "ZNF652",
+   "name": "BP",
+   "category": "Cardiovascular",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "ZNF652 — BP-associated.",
+   "recommendation": "Standard."
+  },
+  "rs2854464": {
+   "gene": "MSTN",
+   "name": "rs2854464",
+   "category": "Athletic Performance",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "MSTN (myostatin) rs2854464 — modest associations with muscle mass and strength response.",
+   "recommendation": "Resistance training + adequate protein remains primary lever for muscle development."
+  },
+  "rs28897696": {
+   "gene": "CHEK2",
+   "name": "1100delC",
+   "category": "Cancer Risk",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "high",
+   "summary": "CHEK2 1100delC is a higher-penetrance breast cancer variant (2–5x risk) common in Northern European populations. Also associated with colorectal, prostate, and thyroid cancer risk.",
+   "recommendation": "Genetic counseling strongly recommended. Enhanced breast cancer screening protocols. Discuss comprehensive cancer surveillance with an oncologist."
+  },
+  "rs3093024": {
+   "gene": "CCR2",
+   "name": "rs3093024",
+   "category": "Inflammation",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "CCR2 — chemokine receptor variant relevant to monocyte trafficking and atherosclerosis.",
+   "recommendation": "Anti-inflammatory lifestyle."
+  },
+  "rs34602416": {
+   "gene": "AMPD1",
+   "name": "Q12X (myoadenylate deaminase deficiency)",
+   "category": "Athletic Performance",
+   "risk_allele": "A",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "AMPD1 Q12X causes myoadenylate deaminase deficiency. Carriers (~2% of Europeans are homozygous) may experience exercise-related muscle cramps and fatigue. Paradoxically, some studies show reduced cardiovascular risk.",
+   "recommendation": "If experiencing exercise-related muscle cramps and fatigue without other explanation, AMPD1 deficiency may be contributing. D-ribose supplementation has some evidence for improving exercise tolerance. Consult a sports medicine physician."
+  },
+  "rs3811444": {
+   "gene": "TRIM72",
+   "name": "rs3811444",
+   "category": "Athletic Performance",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "TRIM72 (MG53) — muscle membrane-repair protein; variants modestly affect exercise-induced muscle damage and recovery.",
+   "recommendation": "Adequate protein and rest between intense training; progressive overload."
+  },
+  "rs4316682": {
+   "gene": "LIN28B",
+   "name": "rs4316682",
+   "category": "Testosterone & Hormones",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "LIN28B rs4316682 is associated with timing of puberty and adult height. Indirect effects on hormonal trajectory.",
+   "recommendation": "No specific action for adults; relevant in pediatric endocrinology contexts."
+  },
+  "rs4646994": {
+   "gene": "ACE",
+   "name": "I/D proxy rs4646994",
+   "category": "Cardiovascular",
+   "risk_allele": "DEL",
+   "normal_allele": "INS",
+   "significance": "moderate",
+   "summary": "ACE I/D polymorphism proxy — D allele is associated with higher ACE activity, modestly elevated BP and CV event risk. Indels are not reliably typed on all consumer chips.",
+   "recommendation": "Standard BP management: DASH/Mediterranean diet, ≥150 min aerobic activity/week, sodium <2300 mg/d."
+  },
+  "rs4796909": {
+   "gene": "USP26",
+   "name": "rs4796909",
+   "category": "Male Fertility & Sperm",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "moderate",
+   "summary": "USP26 is an X-linked deubiquitinating enzyme highly expressed in testis, where it regulates protein turnover during spermatogenesis. Variants including rs4796909 have been associated with altered spermatogenic phenotypes in some studies, though effect sizes are modest and reproducibility varies.",
+   "recommendation": "Standard male fertility optimization: avoid testicular heat, ensure 7–9 h sleep, moderate exercise, no smoking, limit alcohol, supplement zinc 25 mg/day and selenium 100–200 µg/day if dietary intake is low."
+  },
+  "rs4805834": {
+   "gene": "UMOD",
+   "name": "eGFR / CKD",
+   "category": "Kidney",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "UMOD — uromodulin; kidney function locus.",
+   "recommendation": "Standard kidney health: BP control, avoid NSAID overuse."
+  },
+  "rs4915077": {
+   "gene": "FOXE1",
+   "name": "Thyroid",
+   "category": "Autoimmune & HLA",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "moderate",
+   "summary": "FOXE1 — thyroid function + hypothyroidism.",
+   "recommendation": "Annual TSH."
+  },
+  "rs4926339": {
+   "gene": "CACNA1A",
+   "name": "Migraine susceptibility",
+   "category": "Neurological",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "moderate",
+   "summary": "CACNA1A variant — calcium channel; migraine/hemiplegic migraine susceptibility.",
+   "recommendation": "Identify and avoid triggers (sleep, hydration, screens). Magnesium 300-400 mg/day; CoQ10 100-300 mg/day; riboflavin 400 mg/day have RCT evidence."
+  },
+  "rs4938445": {
+   "gene": "CACNA1C",
+   "name": "Bipolar additional",
+   "category": "Dopamine & Mental Health",
+   "risk_allele": "G",
+   "normal_allele": "A",
+   "significance": "low",
+   "summary": "CACNA1C additional SNP.",
+   "recommendation": "Same as rs1006737."
+  },
+  "rs5743293": {
+   "gene": "NOD2",
+   "name": "1007fs (frameshift)",
+   "category": "Immune System",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "high",
+   "summary": "NOD2 1007fs (Leu1007fsX1008) is the most common and strongest Crohn's disease variant in Europeans. Frameshifts effectively abolish NOD2 function.",
+   "recommendation": "Same as other NOD2 variants. This is the most penetrant Crohn's variant — gastroenterological evaluation is warranted if you are a carrier, particularly with GI symptoms."
+  },
+  "rs6151429": {
+   "gene": "PRM1",
+   "name": "rs6151429",
+   "category": "Male Fertility & Sperm",
+   "risk_allele": "T",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "PRM1 (protamine 1) is essential for sperm chromatin compaction. Common variants modestly affect sperm parameters; rare LOF variants cause infertility.",
+   "recommendation": "Standard sperm-quality optimization: avoid heat (hot tubs, laptop on lap), zinc 25 mg/day, CoQ10 200 mg/day, L-carnitine 1–2 g/day, healthy weight, no smoking, limit alcohol."
+  },
+  "rs61750900": {
+   "gene": "GJB2",
+   "name": "167delT",
+   "category": "Immune System",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "high",
+   "summary": "GJB2 167delT is the most common hearing-loss mutation in Ashkenazi Jewish populations (carrier rate ~4%). Homozygotes or compound heterozygotes with other GJB2 variants develop sensorineural hearing loss.",
+   "recommendation": "Carrier: consider genetic counseling before family planning. Audiological evaluation if hearing difficulties present. Cochlear implants are highly effective for GJB2-related hearing loss."
+  },
+  "rs6428370": {
+   "gene": "UGT2B15",
+   "name": "D85Y (rs6428370 proxy)",
+   "category": "Drug Metabolism/Pharmacogenomics",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "UGT2B15 glucuronidates lorazepam, oxazepam, and some androgens. Variants affect drug clearance; effect sizes are modest.",
+   "recommendation": "Most relevant when prescribers consider benzodiazepine selection in elderly patients (lorazepam often preferred for shorter half-life and renal safety)."
+  },
+  "rs6552828": {
+   "gene": "ACVR1B",
+   "name": "rs6552828",
+   "category": "Athletic Performance",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "ACVR1B variants are associated with muscle mass and strength — effect sizes are modest.",
+   "recommendation": "Resistance training 2–3× weekly with adequate protein (1.6–2.2 g/kg/day) drives muscle growth regardless of genotype."
+  },
+  "rs6905288": {
+   "gene": "VAV3",
+   "name": "rs6905288",
+   "category": "Cardiovascular",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "rs6905288 — replicated GWAS variant near VAV3 with modest blood-pressure effect.",
+   "recommendation": "Standard BP management; DASH diet, exercise, sleep, sodium <2300 mg/d.",
+   "provenance_note": "E-167 (2026-11-27): risk and normal alleles swapped. Blood pressure studies agree that A RAISES diastolic and systolic pressure (Keaton 2024, PMID 38689001, p 1e-23 and 3e-11; Plotnikov 2022, PMID 35762941, p 6e-11), and the MTAG analyses that reuse them (Koskeridis 2024, PMID 39537608) have G lowering both; the table named G. The rsID is at chr6:43,791,136 (the VEGFA region), not at VAV3 (chromosome 1) as the label and sentence say: the identity note flags that, and the label is left for the curator."
+  },
+  "rs71748309": {
+   "gene": "GSTT1",
+   "name": "rs71748309 (GSTT1 deletion proxy)",
+   "category": "Heavy Metal & Environmental Toxin Response",
+   "risk_allele": "INS",
+   "normal_allele": "DEL",
+   "significance": "moderate",
+   "summary": "GSTT1 is a glutathione S-transferase that conjugates many environmental electrophiles (some halogenated hydrocarbons, ethylene oxide). The gene has a common whole-gene deletion polymorphism — homozygous deletion (~20% of Europeans, ~40% of East Asians) abolishes activity. rs71748309 is one of several tag SNPs used to infer deletion status, though direct CNV assays are more reliable.",
+   "recommendation": "If you suspect functional deletion: increase glutathione precursors — N-acetylcysteine (NAC) 600 mg twice/day, sulforaphane (broccoli sprouts), whey protein. Minimize chlorinated solvent exposure (dry-cleaned clothes, paint thinners). Filter drinking water for chlorinated byproducts."
+  },
+  "rs7176464": {
+   "gene": "AMH",
+   "name": "Anti-Müllerian hormone",
+   "category": "Reproductive Health",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "AMH — ovarian reserve modifier.",
+   "recommendation": "Standard reproductive health."
+  },
+  "rs7224550": {
+   "gene": "PRM2",
+   "name": "rs7224550",
+   "category": "Male Fertility & Sperm",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "PRM2 (protamine 2) — second major sperm-chromatin protein. Variants modestly affect male fertility parameters.",
+   "recommendation": "Same as PRM1: targeted sperm-quality optimization if trying to conceive."
+  },
+  "rs7385804": {
+   "gene": "TF",
+   "name": "rs7385804 (Transferrin)",
+   "category": "Iron Metabolism",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "Transferrin variant modestly associated with iron transport capacity and may influence iron status. Interactions with HFE variants are relevant.",
+   "recommendation": "No specific action needed alone. Monitor iron stores if combined with other iron metabolism variants."
+  },
+  "rs7559940": {
+   "gene": "EDAR-region",
+   "name": "Hair thickness / texture",
+   "category": "Ancestry Informative Markers",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "Tagged EDAR region — hair thickness / shovel incisor East-Asian phenotype.",
+   "recommendation": "Phenotypic."
+  },
+  "rs7560163": {
+   "gene": "PHACTR1",
+   "name": "rs7560163",
+   "category": "Cardiovascular",
+   "risk_allele": "C",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "PHACTR1 — replicated CAD GWAS hit. Vascular smooth muscle phenotype.",
+   "recommendation": "Standard CV prevention."
+  },
+  "rs760216249": {
+   "gene": "PKD1",
+   "name": "ADPKD-associated",
+   "category": "Hereditary Conditions",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "high",
+   "summary": "PKD1 mutations cause autosomal dominant polycystic kidney disease — progressive cyst growth, kidney failure, intracranial aneurysm risk.",
+   "recommendation": "If family history or imaging-confirmed cysts, see nephrology. Hypertension management, hydration, avoid NSAIDs.",
+   "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+  },
+  "rs77086077": {
+   "gene": "BHLHE41",
+   "name": "rs77086077",
+   "category": "Sleep",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "moderate",
+   "summary": "BHLHE41 (DEC2) variants are associated with short-sleeper phenotype — homozygotes for the rare allele may function on 5–6 h sleep without obvious deficits. Most individuals reporting short sleep are actually sleep-deprived.",
+   "recommendation": "Test if you really are a short sleeper: try 7–9 h consistently for 4 weeks and assess. If not a true short-sleeper, prioritize 7–9 h."
+  },
+  "rs7762395": {
+   "gene": "SIRT1",
+   "name": "rs7762395",
+   "category": "Longevity",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "SIRT1 rs7762395 — sirtuin 1 variant, modest associations with longevity and metabolic phenotypes.",
+   "recommendation": "Sirtuin activity is supported by caloric restriction, time-restricted eating, exercise, polyphenols (resveratrol, quercetin, fisetin)."
+  },
+  "rs7779": {
+   "gene": "MT1X",
+   "name": "rs7779",
+   "category": "Heavy Metal & Environmental Toxin Response",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "low",
+   "summary": "MT1X metallothionein variant — affects baseline expression; relevant for zinc / heavy-metal homeostasis.",
+   "recommendation": "Adequate zinc intake (15–30 mg/d) is the primary inducer of metallothionein."
+  },
+  "rs8050671": {
+   "gene": "CYP19A1",
+   "name": "rs8050671 (aromatase)",
+   "category": "Male Fertility & Sperm",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "CYP19A1 (aromatase) variant — additional regulatory locus; complement to rs4646 / rs10046. Some testicular aromatization is required for normal fertility.",
+   "recommendation": "Maintain healthy body composition (≤20% body fat) to avoid excess aromatization; do not aggressively suppress estrogen."
+  },
+  "rs8175347": {
+   "gene": "UGT1A1",
+   "name": "*28 (TA7) Gilbert's",
+   "category": "Drug Metabolism/Pharmacogenomics",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "high",
+   "summary": "UGT1A1 *28 (Gilbert's) — irinotecan toxicity risk.",
+   "recommendation": "CPIC A — irinotecan dose reduction in *28/*28."
+  },
+  "rs909241": {
+   "gene": "HNF1A",
+   "name": "LDL/CRP",
+   "category": "Cardiovascular",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "HNF1A — LDL / CRP modifier.",
+   "recommendation": "Standard."
+  },
+  "rs910873": {
+   "gene": "PLA2G6",
+   "name": "Melanoma",
+   "category": "Cancer Risk",
+   "risk_allele": "A",
+   "normal_allele": "G",
+   "significance": "moderate",
+   "summary": "Replicated melanoma locus.",
+   "recommendation": "UV protection."
+  },
+  "rs9332377": {
+   "gene": "CYP2C9",
+   "name": "*5",
+   "category": "Drug Metabolism/Pharmacogenomics",
+   "risk_allele": "C",
+   "normal_allele": "G",
+   "significance": "moderate",
+   "summary": "CYP2C9 *5 variant (less common than *2/*3) — additional reduced-function allele affecting warfarin, phenytoin, NSAIDs.",
+   "recommendation": "Same as CYP2C9 *2/*3 — flag if starting warfarin, phenytoin, etc."
+  },
+  "rs9530139": {
+   "gene": "BICC1",
+   "name": "MDD",
+   "category": "Dopamine & Mental Health",
+   "risk_allele": "C",
+   "normal_allele": "T",
+   "significance": "low",
+   "summary": "BICC1 — MDD GWAS.",
+   "recommendation": "Standard."
+  },
+  "rs9657904": {
+   "gene": "CD58",
+   "name": "MS",
+   "category": "Autoimmune & HLA",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "CD58 — MS locus.",
+   "recommendation": "Vitamin D; don't smoke.",
+   "provenance_note": "E-166 (2026-11-27): risk and normal alleles swapped. Sanna 2010 (PMID 20453840, p 2e-10; Sardinian cohorts only) names T with an odds ratio of 1.4 (frequency 0.83) for multiple sclerosis: T is the risk allele."
+  },
+  "rs9826737": {
+   "gene": "KCTD10",
+   "name": "rs9826737",
+   "category": "Diet & Nutrition",
+   "risk_allele": "T",
+   "normal_allele": "C",
+   "significance": "low",
+   "summary": "rs9826737 has been studied in lipid GWAS — modest association with HDL.",
+   "recommendation": "Standard cardiovascular/diet management."
+  }
+ }
+}

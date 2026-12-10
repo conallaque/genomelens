@@ -1,0 +1,47 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_hnf1b_17q12",
+ "record": {
+  "gene": "HNF1B (17q12 region, 15 genes)",
+  "disease": "17q12 recurrent deletion syndrome (about 1.3-1.5 Mb; HNF1B plus 14 further genes), renal cysts and diabetes plus neurodevelopmental/psychiatric features"
+ },
+ "name": "17q12 recurrent deletion syndrome (HNF1B and neighboring genes)",
+ "short": "17q12 deletion syndrome",
+ "description": {
+  "text": "The 17q12 deletion syndrome is caused by a missing stretch of chromosome 17 that contains HNF1B and 14 other genes. It can cause kidney cysts and diabetes, as HNF1B variants do, and some people also have learning, developmental or behavioral differences. These extra features are reported more often with the deletion than with small HNF1B variants.",
+  "claims": [
+   "g3-hnf1b-32",
+   "g3-hnf1b-26",
+   "g3-hnf1b-27",
+   "g3-hnf1b-58",
+   "g3-hnf1b-22",
+   "g3-hnf1b-23",
+   "g3-hnf1b-24"
+  ]
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions, so it cannot see this deletion, a missing stretch of genetic material that studies measure at between 1.3 and 1.5 million letters. A file with no HNF1B variant says nothing about it.",
+   "claims": [
+    "g3-hnf1b-32",
+    "g3-hnf1b-21",
+    "g3-hnf1b-26"
+   ]
+  },
+  {
+   "text": "In one study of people with HNF1B-related kidney disease, about half carried this deletion, so a result with no HNF1B variant leaves much of the disease unassessed. One Norwegian study estimated that about one in 4000 newborns carries it, higher than earlier reports.",
+   "claims": [
+    "g3-hnf1b-32",
+    "g3-hnf1b-57"
+   ]
+  },
+  {
+   "text": "The matching duplication of the same stretch is a different condition: in a large biobank it was not linked to diabetes, though it was linked to lower kidney function. This screen cannot see it either.",
+   "claims": [
+    "g3-hnf1b-63",
+    "g3-hnf1b-52"
+   ]
+  }
+ ],
+ "reviewer_notes": "DOSAGE entry: not assessed, so no readings and no variant_filter; only the record's own claims are cited. The 67% (340/508) registry figure (g3-hnf1b-71) is NOT in this record's claims (it belongs to uro_hnf1b), so this entry says 'about half' from g3-hnf1b-32 (a narrative statement in a primary study). Sizes 1.3, 1.4 and 1.5 million letters are the three source figures (g3-hnf1b-32, -21, -26) and are all given, none averaged. 'About one in 4000 newborns' is one array-based Norwegian newborn estimate that its authors call higher than earlier reports (g3-hnf1b-57); the UK Biobank count (11 deletions in 450 993 adults, g3-hnf1b-58) is not printed. NEURODEVELOPMENTAL FIGURES deliberately not printed: 40% (8 of 20, renal-ascertained UK, g3-hnf1b-22), 25.2% pooled (31 studies, authors call validity insufficient, g3-hnf1b-23), 12.7% special educational needs (g3-hnf1b-24) and the referral-cohort 18 of 15,749 (g3-hnf1b-21) are all ascertainment-dependent and could be read as a personal probability. The description says only 'reported more often with the deletion than with small variants' (support: g3-hnf1b-22 0 of 18 with intragenic variants, g3-hnf1b-23 6.8% with variants, g3-hnf1b-24 3.6%); Clissold's conclusion that HNF1B itself does not underlie the developmental features is stronger than the pooled review, so 'more often' is used, not 'only'. Validity MODERATE is derived and the record says ClinGen dosage-sensitivity curation was never queried; MONDO and OMIM ids are null in the table. The test that can see the deletion is not named because no cited row names one for this purpose."
+}

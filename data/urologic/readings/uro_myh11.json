@@ -1,0 +1,104 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_myh11",
+ "record": {
+  "gene": "MYH11",
+  "disease": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 2 (MYH11, autosomal recessive; biallelic loss of function)"
+ },
+ "name": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 2 (recessive), MYH11",
+ "short": "MYH11 recessive megacystis syndrome",
+ "description": {
+  "text": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 2 is a recessive condition: a variant is needed on both copies of MYH11. Affected babies have a very large bladder that does not empty and a bowel that does not move its contents along, often before birth. Adult-onset disease with bladder and bowel problems has also been reported.",
+  "claims": [
+   "g2-myh11mm-04",
+   "g2-myh11mm-05",
+   "g2-myh11mm-08"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "trait_gated",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained"
+  ],
+  "trait_any": [
+   "megacystis"
+  ],
+  "trait_unspecified": false,
+  "why": {
+   "text": "Two reported families had a variant that cuts the protein short on both copies, which fits loss of function as the cause. This gene also causes dominant diseases of the aorta, the body's main artery, and of the gut, and ClinVar often files one variant under several of these conditions. A variant filed only under the aortic or gut conditions is therefore left out. Missense and in-frame variants are not read.",
+   "claims": [
+    "g2-myh11mm-04",
+    "g2-myh11mm-06",
+    "g2-myh11mm-15"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic MYH11 variant",
+   "state": "risk",
+   "headline": "Two copies of a pathogenic MYH11 variant were found, consistent with the recessive megacystis-microcolon syndrome.",
+   "text": "Two copies of one pathogenic MYH11 variant fit the recessive pattern of this syndrome. In reported families, affected people carried changes on both copies, while parents with one copy were healthy. Severity varies from a newborn with a very large bladder and bowel failure to adults whose bladder and bowel problems began late. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "g2-myh11mm-04",
+    "g2-myh11mm-05",
+    "g2-myh11mm-06",
+    "g2-myh11mm-08"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic MYH11 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic MYH11 variants were found; they may lie on different copies of the gene.",
+   "text": "This recessive condition needs a variant on both copies. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on. In reported families, affected people carried two different variants, one inherited from each parent. A clinician needs to confirm the result.",
+   "claims": [
+    "g2-myh11mm-05",
+    "g2-myh11mm-08"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic MYH11 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic MYH11 variant was found (carrier state).",
+   "text": "One copy does not cause this recessive condition. In reported families, parents who each carried one copy were healthy, and a child with one copy of a variant that switches off the gene was free of the condition at age 11. This reading covers only the variants this screen reads for this syndrome; other kinds of variant in this gene cause different dominant diseases. A clinician needs to confirm what it means.",
+   "claims": [
+    "g2-myh11mm-03",
+    "g2-myh11mm-04",
+    "g2-myh11mm-08",
+    "g2-myh11mm-13",
+    "g2-myh11mm-15"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions. In one reported family, a healthy parent carried a deletion of the whole gene, 1.2 million DNA letters long, and the two affected adult children also carried a small in-frame variant from the other parent. A person with one visible variant could therefore have a deletion on the other copy, which this screen would read as a carrier state. The cited reports give no figure for how often deletions cause the condition.",
+   "claims": [
+    "g2-myh11mm-08"
+   ]
+  },
+  {
+   "text": "A person with the variant of the first reported family would not be flagged. ClinVar lists that nonsense variant with no assertion criteria, below the two review stars this screen requires, so it is not read as pathogenic.",
+   "claims": [
+    "g2-myh11mm-04",
+    "g2-myh11mm-14"
+   ]
+  },
+  {
+   "text": "This screen reads only truncating and splice-site variants. Two reported families had a missense or in-frame variant on one copy together with a different change on the other copy, and genotypes like these are not read.",
+   "claims": [
+    "g2-myh11mm-05",
+    "g2-myh11mm-08"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "Bowel pseudo-obstruction without an enlarged bladder is rarely explained by MYH11: no likely pathogenic variant was found in 17 families with primary chronic intestinal pseudo-obstruction in one cohort.",
+  "claims": [
+   "g2-myh11mm-12"
+  ]
+ },
+ "reviewer_notes": "FILTER (the call the brief flagged): trait_gated, trait_any ['megacystis'] AND consequence_in the four truncating/splice classes, trait_unspecified false. Preview counts 1 of 6 two-star P/LP records: c.1033+1G>A (splice donor, intron 9; ClinVar names MMIHS 2 and 'Megacystis, microcolon, hypoperistalsis syndrome'). The other five are filed only under familial aortic disease and are LEFT OUT: c.1669C>T p.Gln557Ter (exon 14), c.3858+1G>A (intron 28), c.4578+1G>A and c.4578+1G>C (intron 32), c.5083-1G>A (intron 35); all carry 'Aortic aneurysm, familial thoracic 4' (c.4578+1G>A and c.4578+1G>C also 'Familial thoracic aortic aneurysm and aortic dissection'; c.4578+1G>A also 'MYH11-related disorder'); none carries a megacystis name. They stay in the table and the page says a pathogenic variant was found that this screen does not read as this syndrome. WHY GATE ON THE NAME: row g2-myh11mm-15 says to route a heterozygous MYH11 loss-of-function call by mechanism and zygosity, not by the condition string, because ClinVar often attaches three conditions to one record. The name gate here only NARROWS on top of the mechanism gate and never counts anything the class gate would not. Reason: under plain lof_only a heterozygous aortic-filed splice or nonsense variant would reach the autosomal recessive carrier rule, which is quiet, so the page would show a carrier result and label a possibly dominant aortic allele 'carrier state'. Gated, it falls to the visible 'not one this screen reads' headline. The dossier says the dominant aortic disease is a dominant-negative C-terminal missense or in-frame mechanism (record carrier_phenotype, g2-myh11mm-03 caveat), so a splice variant filed under aortic disease may act by in-frame exon skipping rather than loss of function; that is my inference and nothing in the rows settles it. I did NOT add 'visceral myopathy' to trait_any: ClinVar uses it for the dominant elongating frameshift c.5819del (Visceral myopathy 2, conflicting, one star) and for ACTG2-type Visceral myopathy 1. COST, a clinician should check: the reading fires on ONE snapshot variant, a canonical splice donor, and no row describes a splice variant in an MMIHS 2 patient (variant_mechanism: splice not_established). The alleles the rows describe are not countable: p.Lys1200Ter c.3598A>T is zero stars (no assertion criteria, g2-myh11mm-14), p.Tyr194Ter c.582C>G is one star (filed under MMIHS 2, Visceral myopathy 2 and aortic disease, g2-myh11mm-15), the frameshift delins c.3540_3541delinsTT and the missense p.R684H and in-frame p.Glu860del partners are not two-star P/LP. STATE: the homozygous reading is 'risk', not 'affected': penetrance is unknown, the grade is derived (PanelApp red, evidence quality moderate) and the only live variant has no case report in the rows; change to affected only if a reviewer accepts that. The carrier reading is state carrier: the only heterozygous finding for this class that has any phenotype is the mouse (g2-myh11mm-16), and animal evidence grades nothing; the record's statement that heterozygous MYH11 causes dominant disease concerns OTHER variant classes (missense, in-frame, elongating frameshift), which the filter excludes, and the carrier text says the reading does not cover them. The child with the heterozygous frameshift (g2-myh11mm-13) was first misdiagnosed as Marfan syndrome, and the row says the abstract's own aortic statement is not relied on, so the carrier text says only 'free of the condition at age 11', never that the aorta is normal. The 9 asymptomatic relatives of that row were 'recruited'; the row does not say they carry the variant, so they are not cited as carriers. DELETIONS: cnv_dominant is 'unknown' and variant_mechanism marks whole_gene_deletion and cnv as 'reported', not 'established'. The latest builder treats 'unknown' like 'true' (deletions_not_assessed), so the none-detected headline reads 'No pathogenic MYH11 small variant was found; deletions and rearrangements were not assessed.'; an earlier builder required an 'established' mechanism and would have printed the clean sentence although a whole-gene deletion carrier is documented (g2-myh11mm-08). The first blind spot carries the statement and says a single visible variant may sit opposite an unseen deletion and read as carrier. 'One of five detailed families' is a derived count and is not printed. not_an_explanation_for rests on g2-myh11mm-12 (no likely pathogenic MYH11 variant in 17 families with primary pseudo-obstruction; caveat: rare without megacystis). The gnomAD figure (80 loss-of-function alleles, pLI 1) was not used. FILTER NARROWED (2026-10-10, independent review): consequence_in is frameshift and stop-gain only; no cited row describes a canonical splice variant in anyone with this syndrome and the record marks splice 'not_established', so splice variants are listed but not read."
+}

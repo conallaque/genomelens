@@ -1,0 +1,59 @@
+{
+  "gene": "PPP2R2B",
+  "disease_names": [
+    "Spinocerebellar ataxia type 12 (SCA12)"
+  ],
+  "inheritance": "AD (two biallelic expansion carriers also described)",
+  "catalog_motif": "(GCT)*",
+  "source_motif_and_strand": "The papers count CAG repeats in the 5' region of PPP2R2B. PPP2R2B lies on the minus strand, so the catalog's hg38-forward GCT is the reverse complement of the AGC frame of CAG; one unit = one CAG. Catalog reference tract is 10 units (30 bp). The Holmes 1999 discovery paper (Nat Genet) was NOT readable (no PubMed abstract; not in PMC).",
+  "band_basis": "ABSTRACTS ONLY of two papers; no GeneReviews chapter exists (the Hereditary Ataxia Overview names SCA12 but gives no repeat sizes).",
+  "bands": [
+    [
+      0,
+      29,
+      "normal"
+    ],
+    [
+      30,
+      42,
+      "indeterminate"
+    ],
+    [
+      43,
+      51,
+      "no_consensus"
+    ],
+    [
+      52,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Brain 2017, 'Clinical [...] of spinocerebellar ataxia type 12 and intermediate length abnormal CAG repeats in PPP2R2B' (word omitted to keep this file in American English) (title checked via Europe PMC)",
+      "pmid_or_url": "PMID 27864267",
+      "quote": "Previously, the causal length of CAG repeats ascribed to SCA12 was more than 51",
+      "how_read": "Abstract only (PubMed/Europe PMC); the full text was not read. The abstract also says 36-51 repeats had been reported with atypical clinical association, and 'We define a new pathogenic threshold of CAG-43 to be pathogenic for SCA12 diagnosis' after describing 18 patients with 43-50 repeats. Author names were not checked; the title matched the PMID."
+    },
+    {
+      "source": "Parkinsonism Relat Disord 2015, 'Identification of 46 CAG repeats within PPP2R2B as probably the shortest pathogenic allele for SCA12' (title checked)",
+      "pmid_or_url": "PMID 25634432",
+      "quote": "3 patients carried 53, 46 and 54 CAG repeats respectively, while the other 26 cases harbored CAG repeats less than 30",
+      "how_read": "Abstract only (PubMed/Europe PMC); the full text was not read. The 26 were patients excluded for SCA1, 2, 3 and 6 and are not a defined normal range; they are the only evidence read for alleles under 30."
+    },
+    {
+      "source": "Brain 2017, 'Clinical [...] of spinocerebellar ataxia type 12 and intermediate length abnormal CAG repeats in PPP2R2B' (same abstract; word omitted to keep this file in American English)",
+      "pmid_or_url": "PMID 27864267",
+      "quote": "patients carrying typical pathogenic threshold length of 51 CAG repeats",
+      "how_read": "Abstract only. The same abstract says 'more than 51' (meaning 52 or more) for the older convention and 'threshold length of 51' for the typical threshold, so exactly 51 is internally inconsistent and is banded no_consensus together with 43-50."
+    }
+  ],
+  "caveats": "The pathogenic cutoff is disputed in the abstracts read: the older convention is more than 51 repeats; the 2017 paper proposes 43 as pathogenic, so 43-51 is no_consensus (51 is called both 'more than 51' and the 'typical pathogenic threshold length of 51' in the same abstract). Alleles of 36-51 have been reported with atypical presentations. No normal range was read: 0-29 is banded normal only because 26 non-SCA12 patients had fewer than 30, and the commonly cited normal range from the discovery paper was NOT read and is not used. Biallelic expansion carriers exist.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (under 30 = under 90 bp) fit in a read; pathogenic alleles (43 and up = 129 bp and up; 52-78 = 156-234 bp) sit at or beyond one read but within a typical fragment, so estimated from in-repeat reads, with an interval likely to straddle 43 and 52. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "Read the Holmes 1999 discovery paper and a SCA12 review for the normal range and the 51 versus 43 history; both were unreadable here (Oxford Academic returned a Cloudflare interstitial and was not pursued).",
+    "Confirm the owner accepts 0-29 as normal on this thin evidence, or prefers indeterminate."
+  ]
+}

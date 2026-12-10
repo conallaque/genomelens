@@ -1,0 +1,60 @@
+{
+  "_comment": "Curated rows withdrawn from production because their biological identity could not be supported. Retained for audit. A quarantined row makes NO claim that the variant is benign, absent or normal -- only that the stored assertion cannot be supported by the identity on file.",
+  "quarantined_on": "2026-09-19",
+  "variants": {
+    "rs63750449": {
+      "row": {
+        "gene": "MLH1",
+        "name": "Lynch-associated splice",
+        "category": "Hereditary Conditions",
+        "risk_allele": "A",
+        "normal_allele": "G",
+        "significance": "high",
+        "summary": "MLH1 splice site variants cause Lynch syndrome — autosomal dominant predisposition to colorectal, endometrial, ovarian, gastric, urothelial cancers.",
+        "recommendation": "Family history + this variant → urgent gastroenterology/genetic counseling. Enhanced screening from age 20-25.",
+        "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+      },
+      "reason": "BROKEN_CURATED_IDENTITY",
+      "stored_label": "MLH1 Lynch-associated splice",
+      "evidence": "dbSNP GRCh38 3:37047640 REF A, ALTs C/G/T. ClinVar records only c.1853A>C p.Lys618Thr (Benign) and c.1853A>G p.Lys618Arg (Likely benign) at this position -- missense at Lys618, not a splice variant. The stored risk_allele A is also the reference base. Label and rsID do not describe the same variant.",
+      "intended_variant": "UNKNOWN",
+      "action": "Quarantined. Do not recycle this rsID. If the intended Lynch-associated splice variant is later identified from the original source, add it as a NEW correctly identified row."
+    },
+    "rs80338686": {
+      "row": {
+        "gene": "BTD",
+        "name": "Q456H (BTD def)",
+        "category": "Hereditary Conditions",
+        "risk_allele": "C",
+        "normal_allele": "G",
+        "significance": "high",
+        "summary": "BTD Q456H — common biotinidase deficiency variant. Treatable with biotin supplementation when caught early.",
+        "recommendation": "Newborn screening catches BTD def in most countries. Lifelong biotin if affected.",
+        "chip_coverage_note": "Variant is typically pathogenic and rare; consumer chips often do NOT include this position. Negative result here cannot rule out the condition — clinical sequencing required."
+      },
+      "reason": "BROKEN_CURATED_IDENTITY",
+      "stored_label": "BTD Q456H (BTD def)",
+      "evidence": "dbSNP GRCh38 3:15645468 REF C, ALTs A/T. ClinVar records only c.1552C>A p.Arg518Ser (Pathogenic/Likely pathogenic) and c.1552C>T p.Arg518Cys (Pathogenic). The stored label Q456H matches neither residue and is not a numbering offset. The stored risk_allele C is also the reference base. Two pathogenic ALTs exist, so source intent is not uniquely recoverable.",
+      "intended_variant": "UNRESOLVED (R518S or R518C)",
+      "action": "Quarantined pending source adjudication. Do not pick one pathogenic ALT merely to preserve a finding."
+    },
+    "rs17222917": {
+      "row": {
+        "gene": "TCF7L2",
+        "name": "Glaucoma / POAG",
+        "category": "Eye Health",
+        "risk_allele": "T",
+        "normal_allele": "C",
+        "significance": "moderate",
+        "summary": "TCF7L2 — modest POAG locus.",
+        "recommendation": "Annual eye exams from age 40 (earlier if family history)."
+      },
+      "reason": "BROKEN_CURATED_IDENTITY",
+      "stored_label": "TCF7L2 Glaucoma / POAG",
+      "evidence": "dbSNP (esummary, 2026-10-13): rs17222917 is merged into rs1471936 at GRCh38 11:103948605, gene PDGFD; TCF7L2 is on chromosome 10, so the stored gene does not match the rsID. PubMed (esearch, 2026-10-13) has no record mentioning rs17222917 or rs1471936, so the stored POAG association has no source on file. The stored risk_allele T is the GRCh38 reference base (allele_reconciliation.tsv REF_AS_PATHOGENIC), so every homozygous-reference genome would score two risk copies.",
+      "intended_variant": "UNRESOLVED (no published association found for the rsID on file)",
+      "quarantined_on": "2026-10-13",
+      "action": "Quarantined (owner, 2026-10-13: \"fix the two misfiled eye health entries\"). Do not re-file under another category or gene without a published association for this rsID."
+    }
+  }
+}

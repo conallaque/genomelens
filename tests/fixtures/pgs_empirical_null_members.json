@@ -1,0 +1,108 @@
+{
+ "about": "Three 1000 Genomes phase-3 EUR members (public), each scored by risk.pgs_catalog on its own 1000G genotypes, and its true place in the 503-genome empirical null (its own score among the 503). validation-public/pgs-null/run-1203b, 2026-12-03",
+ "members": {
+  "HG00096": {
+   "PGS000014": {
+    "expected_mean": 55.6659,
+    "raw": 55.62583886200457,
+    "truth_z": -0.3208
+   },
+   "PGS000016": {
+    "expected_mean": 32.3919,
+    "raw": 32.51473833577435,
+    "truth_z": 1.0875
+   },
+   "PGS000018": {
+    "expected_mean": -0.1811,
+    "raw": -0.08614109228439529,
+    "truth_z": 0.1706
+   },
+   "PGS000027": {
+    "expected_mean": 39.002,
+    "raw": 39.00099215120683,
+    "truth_z": 0.0069
+   },
+   "PGS000039": {
+    "expected_mean": 1.9455,
+    "raw": 1.7678860898029185,
+    "truth_z": -0.6078
+   }
+  },
+  "NA12878": {
+   "PGS000014": {
+    "expected_mean": 55.666,
+    "raw": 55.57804015069443,
+    "truth_z": -0.7008
+   },
+   "PGS000016": {
+    "expected_mean": 32.3921,
+    "raw": 32.24762306815705,
+    "truth_z": -1.2904
+   },
+   "PGS000018": {
+    "expected_mean": -0.1815,
+    "raw": -0.7029988681576753,
+    "truth_z": -0.9381
+   },
+   "PGS000027": {
+    "expected_mean": 39.002,
+    "raw": 38.74160977532809,
+    "truth_z": -1.8094
+   },
+   "PGS000039": {
+    "expected_mean": 1.9455,
+    "raw": 1.4469233744678593,
+    "truth_z": -1.733
+   }
+  },
+  "NA20502": {
+   "PGS000014": {
+    "expected_mean": 55.6658,
+    "raw": 55.67163180017969,
+    "truth_z": 0.0367
+   },
+   "PGS000016": {
+    "expected_mean": 32.392,
+    "raw": 32.306753146021734,
+    "truth_z": -0.7611
+   },
+   "PGS000018": {
+    "expected_mean": -0.1913,
+    "raw": -0.21403505079674387,
+    "truth_z": -0.0453
+   },
+   "PGS000027": {
+    "expected_mean": 39.0021,
+    "raw": 39.09622259338962,
+    "truth_z": 0.6634
+   },
+   "PGS000039": {
+    "expected_mean": 1.9454,
+    "raw": 1.6443694440327277,
+    "truth_z": -1.0049
+   }
+  }
+ },
+ "null": {
+  "PGS000014": {
+   "mean": 55.25922962942634,
+   "sd": 0.1212630616282422
+  },
+  "PGS000016": {
+   "mean": 32.14512124907325,
+   "sd": 0.11169844395122304
+  },
+  "PGS000018": {
+   "mean": -0.41738647318864824,
+   "sd": 0.5655804436970936
+  },
+  "PGS000027": {
+   "mean": 38.76334570598016,
+   "sd": 0.14368985464901934
+  },
+  "PGS000039": {
+   "mean": 1.9344909648216082,
+   "sd": 0.2834923411984966
+  }
+ }
+}

@@ -1,0 +1,32 @@
+# The ABO O-allele read bands (core/abo_reads.py) checked against public truth, 2026-12-02.
+# Truth: 1000 Genomes high-coverage phased panel (20220422), chr9:133257521 T>TC (rs8176719, the C insertion that marks a functional, non-O allele), from
+#   https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000G_2504_high_coverage/working/20220422_3202_phased_SNV_INDEL_SV/1kGP_high_coverage_Illumina.chr9.filtered.SNV_INDEL_SV_phased_panel.vcf.gz
+#   (region query chr9:133256500-133258500 by bcftools over HTTPS; the region VCF was 63,679 bytes, SHA-256 98e8b7d16d59e7eb5d2b83b65aa4c4c8246a06e92db36397fcd3b432b24fa035).
+# Reads: NYGC 1000 Genomes high-coverage CRAMs on the public AWS bucket (no account), sliced to chr9:133,256,500-133,258,500 with core.read_slices.extract_slice against GRCh38;
+#   slice_bytes and slice_sha256 are the sliced BAM written locally. truth_genotype is phase-free; truth_copies counts insertion alleles; call is o_allele_from_reads' dosage.
+# Result: 22 of 22 concordant (6 with 0 copies, 10 with 1, 6 with 2), no no-calls. Fractions: 0 copies 0.000 in all; 1 copy 0.333-0.575; 2 copies 0.861-0.971.
+# Margin note: the lowest 2-copy fraction (0.861) sits 0.011 above TWO_MIN (0.85). A 2-copy sample below it lands between the bands and stays uncounted, never miscalled.
+# Six first picks (HG02222, HG01667, HG03831, HG00450, HG00627, NA18862) are related samples outside the 2504 CRAM index and were replaced by seeded draws from the same classes.
+sample	truth_genotype	truth_copies	insertion_reads	depth	fraction	call	concordant	cram_url	slice_bytes	slice_sha256
+HG00525	0/0	0	0	38	0.000	0	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3241686/HG00525.final.cram	67704	713bae7e879a82c39503003f5a9dc2c19ae2864ce028ff7354f2168ed307fd9b
+HG01086	0/0	0	0	30	0.000	0	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3241817/HG01086.final.cram	66185	709e2d495062a44e0f91f330ea6d0b5126a35edbf2f2467d9ca5c1e95356540f
+HG01171	0/0	0	0	29	0.000	0	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3241843/HG01171.final.cram	62428	09d122e7a6e9d39db8a1a7d58a7bfb0b8025773a0b69e7397e7518b9bb30cb1b
+HG02054	0/0	0	0	26	0.000	0	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242225/HG02054.final.cram	64185	0d4f67aa12e762e592d12a202dea8ae9ea688eb710c1341d5b0e088e0ffe9192
+HG03757	0/0	0	0	30	0.000	0	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242680/HG03757.final.cram	63104	3cc0c748bf5c7ab7ba5fa6ad11704b687018a333b0927840e67d9eb798e47206
+HG03902	0/0	0	0	47	0.000	0	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242845/HG03902.final.cram	72077	bd86dbcbb353474d988f4db9c9683522a287bc480985364d21a0495ad8c71253
+HG00142	0/1	1	23	40	0.575	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3240148/HG00142.final.cram	64009	b9198303fc4ab36dba4143e6e90fc9ab5c8b0c9039f2f31970a0e957f9b713af
+HG00732	0/1	1	24	44	0.545	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3241755/HG00732.final.cram	67011	2b4b50b9a7fcaaa947a4ac3f977fef963ab8febe59bae528c32ffccb0e7ce039
+HG01813	0/1	1	19	34	0.559	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242161/HG01813.final.cram	67987	838707d79cd1d94ed7bf95fb6f65e9a28c9b299dfefc60bc02c42732d4743a97
+HG02979	0/1	1	14	37	0.378	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242975/HG02979.final.cram	69031	c202192a8fa4502580f162df65d7032530bc765d83cdb966e94a06c9a7031135
+HG03225	0/1	1	16	38	0.421	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242964/HG03225.final.cram	63653	da1c36786df465c7499a8f088eb372e649b8c958164160c227d2216f7948c1aa
+HG03875	0/1	1	21	46	0.457	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3243145/HG03875.final.cram	72362	e22fe120f10288b09619838d6878745239f2f65d20de38deea2c9e9cbf1572ae
+HG03907	0/1	1	14	42	0.333	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242835/HG03907.final.cram	68796	b5a0864d0cbb15183cc0c3a431a3ca8cd605af039d6a253f590fbfd141585122
+NA12878	0/1	1	20	41	0.488	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3239334/NA12878.final.cram	64933	8e733f1abd754cfdc017f39e583a39081b24e15f06112d4ca6071a5d58c6cfde
+NA19009	0/1	1	22	53	0.415	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3239583/NA19009.final.cram	74686	39d6cc229850ad44e703570cf7947586aad059c07a1c91062b6aae7a6fe6d30f
+NA20866	0/1	1	16	39	0.410	1	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3240011/NA20866.final.cram	69256	861c47ac1c7f682db583f24b346e390e22f8f10b3dbacccae807a9d003a5ec5c
+HG00372	1/1	2	26	29	0.897	2	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3240271/HG00372.final.cram	66209	a015e14ee758eda45e8a26a6e834b6c1d6164f01e1ca75ce7d3ca7fc41120c66
+HG00559	1/1	2	31	36	0.861	2	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3241699/HG00559.final.cram	63893	53057242ed79e83d2c3bb18a33b1fb2baff7fbfab66ae10494d7f2d0f889a13b
+HG01800	1/1	2	33	34	0.971	2	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242149/HG01800.final.cram	65299	82366a06d2700884fe1d071e7662393efd8e80abdd199d407bb32546426572d0
+HG03095	1/1	2	32	34	0.941	2	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3242962/HG03095.final.cram	66182	05e0326c43680d32c326cea6102e4daf9a8fb24999dda9692286f9f525050bf1
+HG04152	1/1	2	46	49	0.939	2	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3243077/HG04152.final.cram	71618	3a5bb015c6c50f3d71cec1e08ddfd16b6f7faad5f24d871ac3d13979513a738c
+NA18542	1/1	2	34	36	0.944	2	yes	https://1000genomes.s3.amazonaws.com/1000G_2504_high_coverage/data/ERR3239356/NA18542.final.cram	66774	349c77d770313dcc91ab3764f19e8ccee09291139a5247738bea13a220727f3b

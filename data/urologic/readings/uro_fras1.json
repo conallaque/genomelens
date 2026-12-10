@@ -1,0 +1,85 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_fras1",
+ "record": {
+  "gene": "FRAS1",
+  "disease": "Fraser syndrome (FRAS1)"
+ },
+ "name": "Fraser syndrome (eye, finger, kidney and other anomalies), FRAS1",
+ "short": "FRAS1 Fraser syndrome",
+ "description": {
+  "text": "Fraser syndrome is a rare recessive condition with several parts: skin growing over the eyes (cryptophthalmos), joined fingers or toes (syndactyly), and kidney and urinary-tract anomalies, including a missing kidney (renal agenesis). Most fetuses with severe anomalies are stillborn or the pregnancy is ended.",
+  "claims": [
+   "g5-fras1-03",
+   "g5-fras1-04",
+   "g5-fras1-10"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "Most reported FRAS1 variants cut the protein short: of 26 known when a first large deletion was reported, most did, and the first five reported were short insertions or deletions that shift how the gene is read. In one family a splice-site variant (one that disturbs how the gene's message is cut and joined) was found on both copies in an affected fetus, each parent carrying one copy. Missense variants are not read because the evidence reviewed does not settle whether they cause the recessive condition.",
+   "claims": [
+    "g5-fras1-06",
+    "g5-fras1-07",
+    "g5-fras1-08"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic FRAS1 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic FRAS1 variant were found, consistent with Fraser syndrome.",
+   "text": "Two copies of one pathogenic FRAS1 variant fit the recessive pattern of Fraser syndrome. Not every person has every feature: across 117 cases published before the genes were known, a missing kidney (renal agenesis) was reported in 45.3%, skin over the eyes in 88% and joined fingers or toes in 61.5%, so these figures are not specific to FRAS1. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "g5-fras1-01",
+    "g5-fras1-03"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic FRAS1 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic FRAS1 variants were found; they may lie on different copies of the gene.",
+   "text": "This form of Fraser syndrome needs a pathogenic variant on both copies of FRAS1. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "g5-fras1-01",
+    "g5-fras1-02"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic FRAS1 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic FRAS1 variant was found (carrier state).",
+   "text": "One copy of a pathogenic FRAS1 variant is not enough to establish Fraser syndrome, which is recessive and needs both copies. One small study reported single copies of missense variants, a different kind of variant that this screen does not count, in people with kidney malformations; it relied on computer predictions alone, without family or laboratory confirmation. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-fras1-01",
+    "g5-fras1-09"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see large deletions. A 64-kilobase deletion in FRAS1 was first reported in a family with two affected people and judged a rare cause. A deletion on the other copy, together with one variant found here, could fit Fraser syndrome, so one variant alone does not exclude it.",
+   "claims": [
+    "g5-fras1-06"
+   ]
+  },
+  {
+   "text": "Fraser syndrome can also be caused by variants in FREM2 or GRIP1, and a FRAS1 or FREM2 variant was found in only 43% of people with the syndrome in one study, so a result with no FRAS1 variant does not rule it out.",
+   "claims": [
+    "g5-fras1-05",
+    "g5-fras1-10"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS lof_only with frameshift, stop-gain, splice-donor and splice-acceptor: the rows document frameshift (g5-fras1-06, -07), 'most truncating' of 26 variants (g5-fras1-06) and a segregating splice variant c.9780+2T>C (g5-fras1-08), loss of function established, splice reported. The probe lists 73 two-star records (stop 30, frameshift 26, splice donor 11, splice acceptor 5, missense 1); 72 are counted and 1 is left out: c.6010G>A p.Gly2004Ser (Pathogenic/Likely_pathogenic, two stars, ClinVar condition Fraser syndrome 1). The dossier does not settle a recessive missense class: the record's missense 'reported' rests on the contested heterozygous report (g5-fras1-09) and no row shows a missense variant causing the recessive condition, so the narrower filter was chosen; a reviewer who knows the p.Gly2004Ser literature can widen it. The 5 splice-acceptor records are counted on the strength of the record's 'splice: reported'; the one splice row is a donor variant. CARRIER state kept as 'carrier' (not 'risk', which brief line 46 asks for when a heterozygous phenotype is cited): the only cited heterozygous phenotype is the contested Saisawat report of single missense variants in people with kidney malformations (five variants, four in FRAS1 and one in FREM2, in 40 patients; PolyPhen only, no segregation, no functional work), and this filter never counts a missense variant, so for every variant this reading can fire on no heterozygous phenotype is cited; the text says what was reported and that it concerns a different kind of variant. The record's single_allele_routing is carrier_insufficient. If the reviewer accepts that report, the state becomes risk and the filter would need a missense class. The exemplar's 'carriers had no symptoms' sentence is not copied: no Fraser row says that. FIGURES: 45.3%, 88% and 61.5% are from 117 published cases of Fraser syndrome from any cause, collected before FRAS1 was identified and clinically diagnosed (g5-fras1-03: gene-agnostic), so the text says they are not specific to FRAS1. The record's expressivity note 'lethal to non-lethal' is only partly in rows: g5-fras1-10 says most fetuses with severe anomalies are stillborn or terminated; no row shows survivors, so only the lethal side is stated. A homozygous truncating FRAS1 call in a living adult would itself be unusual given that: a clinician should consider a mild form, a calling artifact, or consanguinity. DELETIONS: cnv_dominant is false, but g5-fras1-06 caveat says the screen is blind to the 64 kb deletion and that a single heterozygous small variant cannot exclude Fraser syndrome; a blind spot says so. 'Congenital anomaly of kidney and urinary tract' appears on one counted record (c.7551T>A p.Tyr2517Ter); ClinVar 'Fraser syndrome 1' and 'FRAS1-related disorder' labels are the same condition. FREQUENCY null (no Fraser incidence row). STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

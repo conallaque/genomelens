@@ -1,0 +1,75 @@
+{
+  "_what_this_is": "The tests that took 20 seconds or more in the reports named in `measured`, heaviest first, for tools/dev/fast_suite.py: inside an xdist worker, tests/conftest.py starts them at the heads of different workers' shares of the collection (`heavy_to_slice_heads`). Regenerate with `python -m tools.dev.fast_suite heavy REPORT.xml ... --write`; a test that is renamed or removed here is ignored, one that is missing only runs where it falls.",
+  "min_seconds": 20.0,
+  "measured": "a serial run of the whole suite on 2026-11-23 (13,148 tests, 33.5 minutes of test time) and the full-tier local gate run of the merged Lane C stack on 2026-11-24 (13,391 tests, 8 workers on a loaded machine); each test's shorter time; and, for the two parity tests of tests/unit/test_wgs_report_parity.py, a run of that file alone on 2026-11-25 (each runs the whole report harness once, 100 s: it used to run when pytest imported the file)",
+  "tests": [
+    {
+      "id": "tests/unit/test_gene_detection_validation.py::test_the_recorded_validation_is_what_the_code_produces_now[TTN]",
+      "seconds": 186.9
+    },
+    {
+      "id": "tests/unit/test_callable_region_mask.py::test_the_refusal_is_the_build_rule_and_not_the_mask_alone",
+      "seconds": 105.1
+    },
+    {
+      "id": "tests/unit/test_multisample_vcf_provenance.py::test_the_report_names_the_original_file_and_hashes_it",
+      "seconds": 102.3
+    },
+    {
+      "id": "tests/unit/test_wgs_report_parity.py::test_no_section_is_lost_on_a_variant_only_vcf_with_a_mask",
+      "seconds": 100.5
+    },
+    {
+      "id": "tests/unit/test_wgs_report_parity.py::test_no_section_is_lost_to_the_representation",
+      "seconds": 100.2
+    },
+    {
+      "id": "tests/unit/test_partner_v2.py::test_the_committed_synthetic_genome_runs_through_the_client_to_a_version_2_record",
+      "seconds": 71.2
+    },
+    {
+      "id": "tests/unit/test_run_index.py::test_the_manifest_lists_exactly_the_files_the_run_wrote",
+      "seconds": 65.6
+    },
+    {
+      "id": "tests/unit/test_pediatric_models.py::test_individual_and_payer_views_are_both_reported",
+      "seconds": 59.1
+    },
+    {
+      "id": "tests/unit/test_local_web.py::test_a_synthetic_run_end_to_end_writes_only_into_its_folder",
+      "seconds": 43.8
+    },
+    {
+      "id": "tests/unit/test_serve.py::test_a_synthetic_run_end_to_end_through_v1",
+      "seconds": 40.6
+    },
+    {
+      "id": "tests/unit/test_worker_entry.py::test_the_real_runner_runs_the_synthetic_genome_through_the_worker",
+      "seconds": 39.9
+    },
+    {
+      "id": "tests/unit/test_serve_batch.py::test_a_batch_of_the_synthetic_genome_end_to_end",
+      "seconds": 39.6
+    },
+    {
+      "id": "tests/unit/test_pediatric_hfe_2026_10_13.py::test_the_scenarios_order_as_the_evidence_does",
+      "seconds": 35.5
+    },
+    {
+      "id": "tests/unit/test_voi_registry_priors.py::test_an_unresolvable_evpi_reading_is_labelled_as_such",
+      "seconds": 27.1
+    },
+    {
+      "id": "tests/unit/test_econ_params.py::test_different_seeds_give_different_results",
+      "seconds": 24.0
+    },
+    {
+      "id": "tests/unit/test_pediatric_registry_fresh.py::test_registry_calculation_slots_match_the_models",
+      "seconds": 20.3
+    },
+    {
+      "id": "tests/unit/test_pediatric_round3_2026_10_09.py::test_an_existing_model_keeps_its_v1_11_base_case[apc]",
+      "seconds": 20.3
+    }
+  ]
+}

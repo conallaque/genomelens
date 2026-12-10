@@ -1,0 +1,143 @@
+{
+ "retrieved": "2026-12-03",
+ "rule": "European-ancestry evaluations only; medians of AUROC/AUC/C-index and of OR/HR (per SD as the Catalog reports them)",
+ "scores": {
+  "PGS000074": {
+   "discrimination_median": 0.704,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.36,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS000075": {
+   "discrimination_median": 0.752,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.19,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS000077": {
+   "discrimination_median": 0.727,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.45,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS000078": {
+   "discrimination_median": 0.846,
+   "discrimination_n": 3,
+   "effect_per_sd_median": 1.16,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 4,
+   "evaluations": 4
+  },
+  "PGS000079": {
+   "discrimination_median": 0.657,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.43,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS000081": {
+   "discrimination_median": 0.694,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.08,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 4,
+   "evaluations": 4
+  },
+  "PGS000083": {
+   "discrimination_median": 0.744,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.49,
+   "effect_per_sd_n": 3,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS000086": {
+   "discrimination_median": 0.766,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 2.235,
+   "effect_per_sd_n": 2,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS000087": {
+   "discrimination_median": 0.673,
+   "discrimination_n": 2,
+   "effect_per_sd_median": 1.56,
+   "effect_per_sd_n": 2,
+   "european_evaluations": 2,
+   "evaluations": 3
+  },
+  "PGS000155": {
+   "discrimination_median": null,
+   "discrimination_n": 0,
+   "effect_per_sd_median": null,
+   "effect_per_sd_n": 0,
+   "european_evaluations": 3,
+   "evaluations": 3
+  },
+  "PGS001810": {
+   "discrimination_median": null,
+   "discrimination_n": 0,
+   "effect_per_sd_median": null,
+   "effect_per_sd_n": 0,
+   "european_evaluations": 3,
+   "evaluations": 6
+  },
+  "PGS002261": {
+   "discrimination_median": null,
+   "discrimination_n": 0,
+   "effect_per_sd_median": null,
+   "effect_per_sd_n": 0,
+   "european_evaluations": 0,
+   "evaluations": 1
+  },
+  "PGS002281": {
+   "discrimination_median": 0.636,
+   "discrimination_n": 2,
+   "effect_per_sd_median": null,
+   "effect_per_sd_n": 0,
+   "european_evaluations": 2,
+   "evaluations": 2
+  },
+  "PGS003417": {
+   "discrimination_median": null,
+   "discrimination_n": 0,
+   "effect_per_sd_median": 1.56,
+   "effect_per_sd_n": 1,
+   "european_evaluations": 1,
+   "evaluations": 1
+  },
+  "PGS005151": {
+   "discrimination_median": null,
+   "discrimination_n": 0,
+   "effect_per_sd_median": null,
+   "effect_per_sd_n": 0,
+   "european_evaluations": 0,
+   "evaluations": 1
+  },
+  "PGS005209": {
+   "discrimination_median": null,
+   "discrimination_n": 0,
+   "effect_per_sd_median": 1.2,
+   "effect_per_sd_n": 1,
+   "european_evaluations": 1,
+   "evaluations": 1
+  },
+  "PGS020001": {
+   "discrimination_median": 0.8,
+   "discrimination_n": 9,
+   "effect_per_sd_median": 1.64,
+   "effect_per_sd_n": 16,
+   "european_evaluations": 18,
+   "evaluations": 18
+  }
+ },
+ "source": "PGS Catalog REST API /rest/performance/search"
+}

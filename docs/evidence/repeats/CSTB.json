@@ -1,0 +1,58 @@
+{
+  "gene": "CSTB",
+  "disease_names": [
+    "Progressive myoclonic epilepsy type 1 (EPM1; Unverricht-Lundborg disease)"
+  ],
+  "inheritance": "AR",
+  "catalog_motif": "(CGCGGGGCGGGG)*",
+  "source_motif_and_strand": "GeneReviews counts dodecamer repeats of the sequence CCC-CGC-CCC-GCG (CCCCGCCCCGCG). The catalog's hg38-forward unit CGCGGGGCGGGG is exactly the reverse complement of that dodecamer (checked letter by letter), so one catalog unit = one chapter repeat. Catalog reference tract is 3 units (36 bp), inside the chapter's normal range (2-3).",
+  "bands": [
+    [
+      0,
+      1,
+      "indeterminate"
+    ],
+    [
+      2,
+      3,
+      "normal"
+    ],
+    [
+      4,
+      29,
+      "indeterminate"
+    ],
+    [
+      30,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Progressive Myoclonic Epilepsy Type 1 (Last Update: Last Update: July 2, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1142/",
+      "quote": "Normal. 2 to 3 dodecamer repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Progressive Myoclonic Epilepsy Type 1 (Last Update: Last Update: July 2, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1142/",
+      "quote": "Uncertain significance. 12-17 dodecamer repeats (unstable, but not clinically characterized)",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter adds that repeats of 4-11 and 18-29 have not been observed, so 4-29 is one indeterminate band (12-17 uncertain and unstable; 4-11 and 18-29 not seen)."
+    },
+    {
+      "source": "GeneReviews, Progressive Myoclonic Epilepsy Type 1 (Last Update: Last Update: July 2, 2020)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1142/",
+      "quote": "Pathogenic (full penetrance). ≥30 dodecamer repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter also states precise sizing is not necessary because clinical utility of the exact repeat number has not been demonstrated."
+    }
+  ],
+  "caveats": "RECESSIVE: disease needs two disease-causing alleles, usually two expanded alleles; the chapter says sequence analysis finds a pathogenic point variant in about 10% (so some patients carry one expansion plus a point variant), and a single expansion in a heterozygote is a carrier state. Apparent homozygosity of a normal repeat by conventional PCR does not rule out an expansion. Alleles of 12-17 repeats are unstable but not characterized (a reproductive uncertainty).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 12-bp motif, a 150 bp read holds at most about 12 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. A 150 bp read holds about 12 dodecamers, so the whole non-pathogenic range fits in a read, but pathogenic alleles (30 or more = 360 bp and up) are beyond the read and, being typically large, probably beyond the fragment: 'expanded, lower bound' only. The 12-bp, GC-rich unit may also be hard to sequence and align (unverified). NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Both-alleles logic must live in the caller.",
+    "Open-ended top band (no ceiling given)."
+  ]
+}

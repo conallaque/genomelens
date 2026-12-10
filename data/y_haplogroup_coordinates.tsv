@@ -1,0 +1,21 @@
+marker	haplogroup	grch37_pos	grch38_pos	ancestral	derived	lift_source	verified_against	retrieved
+PF5597	T	6794129	6926088	G	A	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+PF7472.1	T1a	16212441	14100561	G	A	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+L454	T1a1	14577272	12465472	C	T	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+FGC3945.2	T1a1	8032311	8164270	G	A	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+CTS5542	T1a1	16350661	14238781	A	C	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+CTS2611	T1a1a	14389760	12269056	G	A	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+L905	T1a1a	6659212	6791171	A	C	Ensembl REST /map/human/GRCh37/Y/GRCh38	Yleaf v4 isogg_positions_hg38 (agreement, not copied)	2026-09-12
+M3690	CF	15203676	13091762	A	G	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M5576	CT	2744386	2876345	G	T	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M5577	CT	2757670	2889629	C	T	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M155	E	21736331	19574445	G	A	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M156	E	21717227	19555341	T	C	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M3242	G	7145960	7277919	C	T	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+P326	LT	8467290	8599249	T	C	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+PF5525	LT	6994764	7126723	G	A	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+PF5531	LT	8628308	8760267	C	T	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M232	N	15437152	13325272	C	T	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+CTS11667	NO	23208284	21046398	G	A	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M2313	NO	8674808	8806767	C	T	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26
+M1530	O	7060243	7192202	G	A	UCSC hg38ToHg19 chain read GRCh37 to GRCh38 (tools/builders/lift_y_backbone.py)	the GRCh38 chrY base at the position is the ancestral or the derived allele	2026-11-26

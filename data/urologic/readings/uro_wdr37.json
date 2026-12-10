@@ -1,0 +1,62 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_wdr37",
+ "record": {
+  "gene": "WDR37",
+  "disease": "Neurooculocardiogenitourinary syndrome (WDR37)"
+ },
+ "name": "Brain, eye, heart and genitourinary syndrome (neurooculocardiogenitourinary syndrome), WDR37",
+ "short": "WDR37 syndrome",
+ "description": {
+  "text": "This dominant syndrome affects several body systems: the eyes (including coloboma, a gap in part of the eye), the brain and development, with seizures in some people, and variably the skeleton, heart and genital and urinary tract. One reported person had a poorly formed kidney, duplicated drainage systems and a swollen kidney, but urinary findings are one part of the syndrome, not its whole.",
+  "claims": [
+   "g5-wdr37-02",
+   "g5-wdr37-04",
+   "g5-wdr37-05"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "missense_only",
+  "consequence_in": [
+   "missense_variant"
+  ],
+  "why": {
+   "text": "All variants reported in the reviewed studies are missense changes, which swap one building block of the protein, mostly in a cluster near the start of the protein and some in a later region. Loss of one copy is not shown to cause the syndrome: zebrafish with one protein-shortening copy survive, while those with one missense copy grow poorly, which suggests a harmful altered protein.",
+   "claims": [
+    "g5-wdr37-02",
+    "g5-wdr37-03",
+    "g5-wdr37-04"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic WDR37 missense variant",
+   "state": "risk",
+   "headline": "A pathogenic WDR37 missense variant was found, consistent with a multisystem syndrome in which urinary-tract anomalies are one part.",
+   "text": "Reported people carry one changed building block of the WDR37 protein, mostly in a cluster near the start of the protein. Nearly all variants arose new, but one was inherited from an unaffected mother, so not every carrier is affected. Genital or urinary anomalies are among the variable features reported, and one published table of 13 listed people, some of them listed twice, is too small to show how often. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-wdr37-02",
+    "g5-wdr37-03",
+    "g5-wdr37-04"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "Only a small number of people have been reported (13 in one published table, some listed twice), so the full range of features, and which variants cause them, is not well defined.",
+   "claims": [
+    "g5-wdr37-03"
+   ]
+  },
+  {
+   "text": "Nearly all reported variants arose as new changes in each person, so a person's own variant may not yet be listed as pathogenic in ClinVar, and this screen reads only listed variants.",
+   "claims": [
+    "g5-wdr37-03"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS missense_only with consequence_in missense_variant only (no in-frame class is documented): the record settles the class (missense established, loss of function not_established, dominant-negative reported), so truncating variants are the narrowing and the filter sentence now reads 'missense variants'. The probe lists 6 two-star records; 5 missense are counted (p.Ser119Phe c.356C>T, p.Thr125Ala c.373A>G, p.Thr125Ile c.374C>T, p.Thr130Ile c.389C>T, p.Ser136Cys c.406A>T) and 1 is left out: c.727-27_727-24del (intron_variant, Likely_pathogenic, two stars, ClinVar condition NOCGUS only), because no row names it and the record does not establish splice or loss of function. Rows name p.Ser119Phe, p.Ser119Tyr, p.Thr115Ile, p.Thr125Ile, p.Ser129Cys, p.Thr130Ile (and mechanism_notes names WD2-region p.Asp220Gly); p.Thr125Ala and p.Ser136Cys are NOT named in any row, but sit at or beside named residues, ClinVar files both under this syndrome at two stars, and no row says either does not cause it, so an allowlist of the three exactly named variants (c.356C>T, c.374C>T, c.389C>T) was rejected as narrowing beyond the documented class; a reviewer who wants that narrower reading can switch the basis to allowlist. The zebrafish evidence (g5-wdr37-02) is animal-only: it grades nothing and is used only to justify NOT reading truncating variants (a narrowing). The record's evidence_quality is 'low' although ClinGen is Definitive (deviation D1 removes only MODERATE pairs). STATE risk: penetrance unknown; one variant was inherited from an unaffected mother (g5-wdr37-03). FIGURE: '10 of 13' is the dossier reviewer's own count of a flattened Table 1 row (not a printed figure), the row scores genitourinary defects as one item (genital or urinary), some columns repeat the same person (Reis 3 = Kanca 1, Reis 4 = Kanca 2), and the dossier says to confirm it against the table image: the text says all three in plain words ('by our count of the table', 'some people appear twice', 'approximate'). If it is not confirmed, delete that sentence; g5-wdr37-05 (one person with a dysplastic kidney, duplicated collecting systems, hydronephrosis) is in the description as one person, not as a frequency. not_an_explanation_for is left null: the record says can_present_as_urinary_only is 'no', but no row screens people with isolated urinary disease and negative_evidence is empty. 'Death in infancy' (record expressivity note) has no row and is not stated. FREQUENCY null. cnv_dominant is false (no deletions reported in the sources opened), so no deletion sentence is required."
+}

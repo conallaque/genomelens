@@ -1,0 +1,79 @@
+{
+  "_purpose": "Ownership boundary for GenomeLens. Every third-party component used by the WGS ROH work, and how it is integrated. The controlling rule is that GenomeLens source remains original and independently owned; external tools are detected at runtime and invoked through narrow adapters, never vendored.",
+  "_recorded": "2026-09-22",
+  "copied_third_party_source": 0,
+  "components": [
+    {
+      "name": "bcftools",
+      "version": "1.24",
+      "license": "Upstream bcftools is dual MIT/Expat OR GPL; the branch depends on the BUILD. The build actually invoked here is Homebrew's, which links libgsl.28.dylib (13 undefined gsl_ symbols, verified by nm/otool 2026-09-22) and is therefore GPL-3.0-or-later.",
+      "source": "https://github.com/samtools/bcftools",
+      "integration_type": "EXTERNAL_EXECUTABLE_NOT_BUNDLED (GPL-3.0 build)",
+      "bundled": false,
+      "install_path": "/opt/homebrew/bin/bcftools",
+      "installed_by": "operator, via Homebrew",
+      "purpose": "Independent validation of GenomeLens ROH output via `bcftools roh`. Used as a comparator only. GenomeLens does not depend on it at runtime and must degrade honestly when it is absent.",
+      "notes": "CORRECTED 2026-09-22. This entry previously said to PREFER a pysam in-process MIT route via `pysam.bcftools.roh`. THAT API DOES NOT EXIST in pysam 0.24.0: `pysam.bcftools` raises AttributeError, `pysam.py_bcftools` is a Cython function taking no arguments, and the package ships libcbcftools...so with no standalone executable. There is no usable MIT `bcftools roh` in this environment, so every ROH figure produced here came from the GPL-3.0 Homebrew build. This does NOT affect the repository's licence: invoking an external executable as a subprocess is not derivative work, and copied_third_party_source remains 0. It must still never enter a bundled artefact, installer or image, because this repository is published All Rights Reserved. tools/build_roh_backbone.bcftools_provenance() reports the live answer rather than restating this comment."
+    },
+    {
+      "name": "PLINK 2 (plink-ng)",
+      "version": "2.0.0-a.7.8",
+      "license": "GPL-3.0-or-later",
+      "source": "https://github.com/chrchang/plink-ng",
+      "integration_type": "EXTERNAL_EXECUTABLE_NOT_BUNDLED",
+      "bundled": false,
+      "install_path": "/opt/homebrew/bin/plink2",
+      "installed_by": "operator, via Homebrew",
+      "purpose": "INTENDED as an ROH comparator. IT CANNOT SERVE THAT PURPOSE: PLINK 2.0.0-a.7.8 does not implement --homozyg. Verified twice \u2014 `--homozyg` appears 0 times in the 2.0/plink2.cc source at that tag, and the installed binary's --help contains no such flag (its 11 'homozyg' matches are homref/homalt count fields). --homozyg exists only on unreleased master. Installing plink-ng bought zero ROH capability.",
+      "notes": "ROH COMPARISON REQUIRES PLINK 1.9, which is not in homebrew-core. Routes: brewsci/bio (source build, deps already present) or the upstream zip. PLINK 1.9 is GPLv3 and reads the chip format directly via --23file. Same bundling prohibition applies. plink2 remains useful for --het and --make-king, which are corroborating statistics, not ROH."
+    },
+    {
+      "name": "pysam",
+      "version": "0.24.0",
+      "license": "MIT",
+      "source": "https://github.com/pysam-developers/pysam",
+      "integration_type": "PYTHON_DEPENDENCY",
+      "bundled": false,
+      "purpose": "Indexed BAM/CRAM access in core/reads.py. Pre-existing dependency, not added by this work."
+    },
+    {
+      "name": "GIAB HG002 benchmark fixtures",
+      "version": "v4.2.1 (GRCh38)",
+      "license": "public domain / US Government work (NIST); unrestricted use",
+      "source": "https://www.nist.gov/programs-projects/genome-bottle",
+      "integration_type": "TEST_FIXTURE_SLICES_IN_REPO",
+      "bundled": true,
+      "purpose": "Public reference material for validating genotype calling. Slices only, already present in benchmarks/fixtures/ before this work.",
+      "notes": "Public reference sample, not personal data. Slices cover a handful of contigs and CANNOT validate megabase-scale ROH segment detection; they validate locus-level genotyping only."
+    },
+    {
+      "name": "PLINK 1.9",
+      "version": "v1.90p 64-bit (6 Sep 2023)",
+      "license": "GPL-3.0-or-later",
+      "source": "https://www.cog-genomics.org/plink/1.9/",
+      "integration_type": "EXTERNAL_EXECUTABLE_NOT_BUNDLED",
+      "bundled": false,
+      "install_path": "/opt/homebrew/opt/plink2/bin/plink",
+      "installed_by": "operator, via Homebrew",
+      "purpose": "The working ROH comparator. Supplies the --homozyg family that PLINK 2 lacks. Used at validation time only; GenomeLens does not depend on it at runtime and must degrade honestly when it is absent.",
+      "notes": "NOT on PATH -- `plink` resolves to nothing and `plink2` is the other binary, so the full path is required. Measured 2026-09-22: recovery of planted ROH is highly sensitive to --homozyg-window-het (49.1%/99.2%/0.0% at 1 vs 99.6%/100%/97.6% at 3, on the same 2%-error data), because the window rule has no error model. GenomeLens pins 3."
+    }
+  ],
+  "_rules": [
+    "External tools are detected at runtime, never required and never bundled.",
+    "Absence of an external tool must produce an honest refusal, never a silently self-validated result.",
+    "Published algorithms may be implemented from their papers. Third-party source may not be read into GenomeLens, translated, or adapted.",
+    "GenomeLens must not change its own licence to accommodate a dependency.",
+    "No GPL executable may be committed to the repository."
+  ],
+  "_corrections": [
+    "Homebrew bcftools was installed before discovering pysam already ships an MIT-licensed bcftools in-process with the roh subcommand. The brew copy is redundant and GPL; the pysam route is preferred on IP grounds.",
+    "plink-ng 2.0.0-a.7.8 was installed as an ROH comparator and cannot act as one. PLINK 1.9 is the comparator that matters and is not yet installed.",
+    {
+      "date": "2026-09-22",
+      "what": "bcftools MIT-via-pysam route asserted but does not exist",
+      "detail": "pysam 0.24.0 exposes no dispatchable bcftools subcommand API and ships no bcftools executable. The resolver silently fell through to the GPL-3.0 Homebrew build, so the manifest described a binary that was never being used.",
+      "impact": "None on repository licensing -- subprocess invocation is not derivative work and copied_third_party_source is still 0. The false claim was the problem, not the usage."
+    }
+  ]
+}

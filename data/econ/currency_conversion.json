@@ -1,0 +1,2340 @@
+{
+ "_about": "Exchange rates, a US medical-care price index and purchasing-power parities, each read from its official publisher on the retrieval date and pinned here, so that a foreign or past-year cost is converted by one stated convention (econ/currency.py). Nothing here is typed from memory.",
+ "retrieved": "2026-10-15",
+ "exchange_rates": {
+  "source": "Federal Reserve statistical release G.5A, Foreign Exchange Rates (annual): annual averages of daily noon buying rates for cable transfers in New York.",
+  "unit_note": "'usd_per_unit' for the currencies the release quotes in US dollars (GBP, EUR, AUD, NZD); 'units_per_usd' for the rest. Each year is taken from the newest release that prints it.",
+  "releases": {
+   "20260105": "https://www.federalreserve.gov/releases/g5a/current/default.htm",
+   "20220103": "https://www.federalreserve.gov/releases/g5a/20220103/default.htm",
+   "20210104": "https://www.federalreserve.gov/releases/g5a/20210104/default.htm",
+   "20170104": "https://www.federalreserve.gov/releases/g5a/20170104/default.htm",
+   "20130102": "https://www.federalreserve.gov/releases/g5a/20130102/default.htm",
+   "20090102": "https://www.federalreserve.gov/releases/g5a/20090102/default.htm"
+  },
+  "rates": {
+   "AUD": {
+    "2005": {
+     "rate": 0.7627,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2006": {
+     "rate": 0.7535,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2007": {
+     "rate": 0.8391,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2008": {
+     "rate": 0.8537,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2009": {
+     "rate": 0.7927,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2010": {
+     "rate": 0.92,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2011": {
+     "rate": 1.0332,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2012": {
+     "rate": 1.0359,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2013": {
+     "rate": 0.9683,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2014": {
+     "rate": 0.9034,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2015": {
+     "rate": 0.7522,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2016": {
+     "rate": 0.7445,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2017": {
+     "rate": 0.7671,
+     "release": "20210104",
+     "unit": "usd_per_unit"
+    },
+    "2018": {
+     "rate": 0.7481,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2019": {
+     "rate": 0.6952,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2020": {
+     "rate": 0.6899,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2021": {
+     "rate": 0.7515,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2022": {
+     "rate": 0.6951,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2023": {
+     "rate": 0.6644,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2024": {
+     "rate": 0.6597,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2025": {
+     "rate": 0.645,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    }
+   },
+   "BRL": {
+    "2005": {
+     "rate": 2.4352,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 2.1738,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 1.9461,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 1.8327,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 1.9976,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 1.76,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 1.6723,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 1.9535,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 2.157,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 2.3512,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 3.336,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 3.4839,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 3.191,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 3.6513,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 3.944,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 5.1587,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 5.3958,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 5.1605,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 4.9946,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 5.3872,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 5.5891,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "CAD": {
+    "2005": {
+     "rate": 1.2115,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 1.134,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 1.0734,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 1.066,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 1.1412,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 1.0298,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 0.9887,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 0.9995,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 1.03,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 1.1043,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 1.2791,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 1.3243,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 1.2984,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 1.2957,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 1.3269,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 1.3422,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 1.2533,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 1.3014,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 1.3494,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 1.3699,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 1.3973,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "CHF": {
+    "2005": {
+     "rate": 1.2459,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 1.2532,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 1.1999,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 1.0816,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 1.086,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 1.0432,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 0.8862,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 0.9377,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 0.9269,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 0.9147,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 0.9628,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 0.9848,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 0.9842,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 0.9784,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 0.9937,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 0.9389,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 0.9144,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 0.955,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 0.8984,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 0.8808,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 0.8305,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "CNY": {
+    "2005": {
+     "rate": 8.1936,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 7.9723,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 7.6058,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 6.9477,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 6.8307,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 6.7696,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 6.463,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 6.3093,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 6.1478,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 6.162,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 6.2827,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 6.64,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 6.7569,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 6.609,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 6.9081,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 6.9042,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 6.4508,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 6.729,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 7.0809,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 7.1957,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 7.1875,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "DKK": {
+    "2005": {
+     "rate": 5.9953,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 5.9422,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 5.4413,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 5.0885,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 5.3574,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 5.6265,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 5.3535,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 5.7922,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 5.617,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 5.6151,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 6.7263,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 6.7276,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 6.5957,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 6.3131,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 6.6703,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 6.543,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 6.2897,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 7.0786,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 6.89,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 6.8955,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 6.6137,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "EUR": {
+    "2005": {
+     "rate": 1.2449,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2006": {
+     "rate": 1.2563,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2007": {
+     "rate": 1.3711,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2008": {
+     "rate": 1.4726,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2009": {
+     "rate": 1.3935,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2010": {
+     "rate": 1.3261,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2011": {
+     "rate": 1.3931,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2012": {
+     "rate": 1.2859,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2013": {
+     "rate": 1.3281,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2014": {
+     "rate": 1.3297,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2015": {
+     "rate": 1.1096,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2016": {
+     "rate": 1.1072,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2017": {
+     "rate": 1.1301,
+     "release": "20210104",
+     "unit": "usd_per_unit"
+    },
+    "2018": {
+     "rate": 1.1817,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2019": {
+     "rate": 1.1194,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2020": {
+     "rate": 1.141,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2021": {
+     "rate": 1.183,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2022": {
+     "rate": 1.0534,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2023": {
+     "rate": 1.0817,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2024": {
+     "rate": 1.082,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2025": {
+     "rate": 1.1306,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    }
+   },
+   "GBP": {
+    "2005": {
+     "rate": 1.8204,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2006": {
+     "rate": 1.8434,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2007": {
+     "rate": 2.002,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2008": {
+     "rate": 1.8545,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2009": {
+     "rate": 1.5661,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2010": {
+     "rate": 1.5452,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2011": {
+     "rate": 1.6043,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2012": {
+     "rate": 1.5853,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2013": {
+     "rate": 1.5642,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2014": {
+     "rate": 1.6484,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2015": {
+     "rate": 1.5284,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2016": {
+     "rate": 1.3555,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2017": {
+     "rate": 1.289,
+     "release": "20210104",
+     "unit": "usd_per_unit"
+    },
+    "2018": {
+     "rate": 1.3363,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2019": {
+     "rate": 1.2768,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2020": {
+     "rate": 1.2829,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2021": {
+     "rate": 1.3764,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2022": {
+     "rate": 1.2371,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2023": {
+     "rate": 1.244,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2024": {
+     "rate": 1.2781,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2025": {
+     "rate": 1.3192,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    }
+   },
+   "INR": {
+    "2005": {
+     "rate": 44.0,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 45.19,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 41.18,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 43.39,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 48.33,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 45.65,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 46.58,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 53.37,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 58.51,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 61.0,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 64.11,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 67.16,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 65.0659,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 68.3734,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 70.3777,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 74.1429,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 73.9351,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 78.5792,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 82.5708,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 83.6566,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 87.1468,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "JPY": {
+    "2005": {
+     "rate": 110.11,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 116.31,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 117.76,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 103.39,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 93.68,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 87.78,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 79.7,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 79.82,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 97.6,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 105.74,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 121.05,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 108.66,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 112.0986,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 110.3974,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 109.0188,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 106.7754,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 109.8429,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 131.4589,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 140.5001,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 151.4551,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 149.5686,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "KRW": {
+    "2005": {
+     "rate": 1023.75,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 954.32,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 928.97,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 1098.71,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 1274.63,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 1155.74,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 1106.94,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 1126.16,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 1094.67,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 1052.29,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 1130.96,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 1159.34,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 1129.0435,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 1099.2926,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 1165.8016,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 1180.5554,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 1144.8911,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 1291.7796,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 1306.7637,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 1363.4381,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 1421.3963,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "MXN": {
+    "2005": {
+     "rate": 10.894,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 10.906,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 10.928,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 11.143,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 13.498,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 12.624,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 12.427,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 13.154,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 12.758,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 13.302,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 15.873,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 18.667,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 18.8841,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 19.2179,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 19.2469,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 21.5462,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 20.2844,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 20.1208,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 17.7334,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 18.3062,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 19.2052,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "NOK": {
+    "2005": {
+     "rate": 6.4412,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 6.4095,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 5.8557,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 5.6365,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 6.2908,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 6.0451,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 5.6022,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 5.8181,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 5.8772,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 6.2969,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 8.0681,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 8.3936,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 8.2679,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 8.1318,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 8.8001,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 9.4283,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 8.5955,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 9.6138,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 10.5659,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 10.7574,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 10.3852,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "NZD": {
+    "2005": {
+     "rate": 0.7049,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2006": {
+     "rate": 0.6492,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2007": {
+     "rate": 0.7365,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2008": {
+     "rate": 0.7151,
+     "release": "20090102",
+     "unit": "usd_per_unit"
+    },
+    "2009": {
+     "rate": 0.6358,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2010": {
+     "rate": 0.7216,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2011": {
+     "rate": 0.792,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2012": {
+     "rate": 0.8105,
+     "release": "20130102",
+     "unit": "usd_per_unit"
+    },
+    "2013": {
+     "rate": 0.8204,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2014": {
+     "rate": 0.8313,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2015": {
+     "rate": 0.7001,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2016": {
+     "rate": 0.6976,
+     "release": "20170104",
+     "unit": "usd_per_unit"
+    },
+    "2017": {
+     "rate": 0.7111,
+     "release": "20210104",
+     "unit": "usd_per_unit"
+    },
+    "2018": {
+     "rate": 0.6929,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2019": {
+     "rate": 0.6591,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2020": {
+     "rate": 0.6498,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2021": {
+     "rate": 0.7074,
+     "release": "20220103",
+     "unit": "usd_per_unit"
+    },
+    "2022": {
+     "rate": 0.6361,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2023": {
+     "rate": 0.6143,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2024": {
+     "rate": 0.605,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    },
+    "2025": {
+     "rate": 0.5822,
+     "release": "20260105",
+     "unit": "usd_per_unit"
+    }
+   },
+   "SEK": {
+    "2005": {
+     "rate": 7.471,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 7.3718,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 6.755,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 6.5846,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 7.6539,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 7.2053,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 6.4878,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 6.7721,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 6.5124,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 6.8576,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 8.435,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 8.5541,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 8.543,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 8.6945,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 9.4604,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 9.2167,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 8.5812,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 10.1177,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 10.6089,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 10.5744,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 9.806,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "SGD": {
+    "2005": {
+     "rate": 1.6639,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 1.5882,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 1.5065,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 1.414,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 1.4543,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 1.3629,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 1.2565,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 1.2492,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 1.2511,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 1.2665,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 1.3746,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 1.38,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 1.3802,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 1.3486,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 1.3641,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 1.38,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 1.3438,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 1.3787,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 1.3428,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 1.3363,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 1.3065,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   },
+   "TWD": {
+    "2005": {
+     "rate": 32.131,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2006": {
+     "rate": 32.506,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2007": {
+     "rate": 32.855,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2008": {
+     "rate": 31.521,
+     "release": "20090102",
+     "unit": "units_per_usd"
+    },
+    "2009": {
+     "rate": 33.02,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2010": {
+     "rate": 31.497,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2011": {
+     "rate": 29.382,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2012": {
+     "rate": 29.558,
+     "release": "20130102",
+     "unit": "units_per_usd"
+    },
+    "2013": {
+     "rate": 29.68,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2014": {
+     "rate": 30.299,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2015": {
+     "rate": 31.744,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2016": {
+     "rate": 32.226,
+     "release": "20170104",
+     "unit": "units_per_usd"
+    },
+    "2017": {
+     "rate": 30.4016,
+     "release": "20210104",
+     "unit": "units_per_usd"
+    },
+    "2018": {
+     "rate": 30.1294,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2019": {
+     "rate": 30.9049,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2020": {
+     "rate": 29.4568,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2021": {
+     "rate": 27.9366,
+     "release": "20220103",
+     "unit": "units_per_usd"
+    },
+    "2022": {
+     "rate": 29.7963,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2023": {
+     "rate": 31.1525,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2024": {
+     "rate": 32.1064,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    },
+    "2025": {
+     "rate": 31.1663,
+     "release": "20260105",
+     "unit": "units_per_usd"
+    }
+   }
+  }
+ },
+ "us_medical_price_index": {
+  "series": "CUUR0000SAM",
+  "name": "CPI-U, Medical care, U.S. city average, not seasonally adjusted (1982-84=100)",
+  "source": "US Bureau of Labor Statistics, Public Data API v1",
+  "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/ (POST seriesid CUUR0000SAM)",
+  "method": "annual average = mean of the 12 monthly indexes, rounded to 3 decimals (the BLS convention)",
+  "annual_average": {
+   "1990": 162.8,
+   "1991": 177.017,
+   "1992": 190.067,
+   "1993": 201.408,
+   "1994": 211.017,
+   "1995": 220.467,
+   "1996": 228.225,
+   "1997": 234.583,
+   "1998": 242.133,
+   "1999": 250.583,
+   "2000": 260.75,
+   "2001": 272.758,
+   "2002": 285.6,
+   "2003": 297.075,
+   "2004": 310.133,
+   "2005": 323.225,
+   "2006": 336.183,
+   "2007": 351.054,
+   "2008": 364.065,
+   "2009": 375.613,
+   "2010": 388.436,
+   "2011": 400.257,
+   "2012": 414.924,
+   "2013": 425.135,
+   "2014": 435.292,
+   "2015": 446.752,
+   "2016": 463.675,
+   "2017": 475.322,
+   "2018": 484.707,
+   "2019": 498.413,
+   "2020": 518.875,
+   "2021": 525.276,
+   "2022": 546.553,
+   "2023": 549.084,
+   "2024": 563.841
+  },
+  "partial": {
+   "2025": {
+    "value": 580.102,
+    "months": 11,
+    "note": "October 2025 was not collected ('Data unavailable due to the 2025 lapse in appropriations'), so this is the mean of 11 months"
+   },
+   "2026": {
+    "value": 592.57,
+    "months": 9,
+    "note": "PRELIMINARY: the mean of January to September 2026 (590.169, 592.593, 592.286, 591.661, 593.239, 592.750, 593.781, 593.003, 593.651), retrieved from the BLS public API on 2026-11-06; the annual average is not published until January 2027, when this value, the willingness to pay and every restated dollar figure are re-recorded (decision D-038)"
+   }
+  },
+  "years_1990_2004": "retrieved from the BLS public API v1 on 2026-11-30 (POST seriesid CUUR0000SAM: 1990-1999, 10,463 bytes, SHA-256 61234b6dcb4e6a599bc6e1d31e2934f2ecf7dc795c4e5f4fe5d44621252c4f14; 2000-2005, 6,327 bytes, SHA-256 bac3eb489fcd83a416ce5dbf18e25d723a14979201a1b9f574ef772aba184115), each the mean of its 12 monthly indexes rounded to 3 decimals; the 2005 mean is 323.225, the value already pinned. They replace the pediatric models' own pre-2006 table (the same series rounded to 1 decimal, fetched 2026-10-07), so the engine has one index (P2.0)"
+ },
+ "ppp": {
+  "indicator": "PA.NUS.PPP",
+  "name": "PPP conversion factor, GDP (LCU per international $)",
+  "source": "World Bank, World Development Indicators API",
+  "url": "https://api.worldbank.org/v2/country/{ISO3}/indicator/PA.NUS.PPP?format=json",
+  "lastupdated": "2026-10-08",
+  "values": {
+   "AUS": {
+    "2025": 1.398943,
+    "2024": 1.366527,
+    "2023": 1.337468,
+    "2022": 1.358727,
+    "2021": 1.395724,
+    "2020": 1.431163,
+    "2019": 1.459253,
+    "2018": 1.470403,
+    "2017": 1.477553,
+    "2016": 1.450156,
+    "2015": 1.473691,
+    "2014": 1.452489,
+    "2013": 1.447123,
+    "2012": 1.540115,
+    "2011": 1.511052,
+    "2010": 1.503481,
+    "2009": 1.442855,
+    "2008": 1.479073,
+    "2007": 1.427068,
+    "2006": 1.4033,
+    "2005": 1.388356
+   },
+   "BEL": {
+    "2025": 0.719942,
+    "2024": 0.704288,
+    "2023": 0.703466,
+    "2022": 0.698153,
+    "2021": 0.719916,
+    "2020": 0.716165,
+    "2019": 0.735832,
+    "2018": 0.766407,
+    "2017": 0.775634,
+    "2016": 0.781011,
+    "2015": 0.799998,
+    "2014": 0.800214,
+    "2013": 0.806166,
+    "2012": 0.822137,
+    "2011": 0.831911,
+    "2010": 0.83681,
+    "2009": 0.849692,
+    "2008": 0.86694,
+    "2007": 0.878806,
+    "2006": 0.874461,
+    "2005": 0.891788
+   },
+   "CAN": {
+    "2025": 1.166683,
+    "2024": 1.150472,
+    "2023": 1.139727,
+    "2022": 1.145083,
+    "2021": 1.163492,
+    "2020": 1.201689,
+    "2019": 1.21786,
+    "2018": 1.206524,
+    "2017": 1.212304,
+    "2016": 1.207045,
+    "2015": 1.248042,
+    "2014": 1.230358,
+    "2013": 1.224,
+    "2012": 1.244607,
+    "2011": 1.239904,
+    "2010": 1.221672,
+    "2009": 1.202269,
+    "2008": 1.23439,
+    "2007": 1.212177,
+    "2006": 1.205262,
+    "2005": 1.213644
+   },
+   "CHE": {
+    "2025": 0.930746,
+    "2024": 0.972889,
+    "2023": 0.999013,
+    "2022": 0.986913,
+    "2021": 1.056712,
+    "2020": 1.104751,
+    "2019": 1.133809,
+    "2018": 1.178866,
+    "2017": 1.187726,
+    "2016": 1.201964,
+    "2015": 1.235456,
+    "2014": 1.281761,
+    "2013": 1.312477,
+    "2012": 1.354072,
+    "2011": 1.397498,
+    "2010": 1.466316,
+    "2009": 1.470105,
+    "2008": 1.493049,
+    "2007": 1.531784,
+    "2006": 1.598858,
+    "2005": 1.686548
+   },
+   "CHN": {
+    "2025": 3.39768588417447,
+    "2024": 3.52537888953537,
+    "2023": 3.64070923693376,
+    "2022": 3.79465455813661,
+    "2021": 3.98740887641907,
+    "2020": 4.01465654373169,
+    "2019": 4.05960941314697,
+    "2018": 4.0940899848938,
+    "2017": 4.04005241394043,
+    "2016": 3.87428963630967,
+    "2015": 3.78151493601969,
+    "2014": 3.69370698094559,
+    "2013": 3.62119296067598,
+    "2012": 3.54027676875805,
+    "2011": 3.5244677066803,
+    "2010": 3.33024995137699,
+    "2009": 3.15218463239564,
+    "2008": 3.17432717767417,
+    "2007": 2.99976477213936,
+    "2006": 2.85511340501385,
+    "2005": 2.8294478920532
+   },
+   "DEU": {
+    "2025": 0.709983,
+    "2024": 0.700862,
+    "2023": 0.701054,
+    "2022": 0.688423,
+    "2021": 0.706697,
+    "2020": 0.706836,
+    "2019": 0.717745,
+    "2018": 0.735448,
+    "2017": 0.744783,
+    "2016": 0.752608,
+    "2015": 0.778122,
+    "2014": 0.768937,
+    "2013": 0.774784,
+    "2012": 0.787246,
+    "2011": 0.788739,
+    "2010": 0.805269,
+    "2009": 0.810708,
+    "2008": 0.820401,
+    "2007": 0.837143,
+    "2006": 0.847761,
+    "2005": 0.872721
+   },
+   "DNK": {
+    "2025": 6.124666,
+    "2024": 6.050211,
+    "2023": 6.054859,
+    "2022": 6.105718,
+    "2021": 6.288268,
+    "2020": 6.365057,
+    "2019": 6.538391,
+    "2018": 6.765997,
+    "2017": 6.871679,
+    "2016": 7.079856,
+    "2015": 7.305357,
+    "2014": 7.328674,
+    "2013": 7.354846,
+    "2012": 7.564136,
+    "2011": 7.466492,
+    "2010": 7.592996,
+    "2009": 7.727334,
+    "2008": 7.944128,
+    "2007": 8.160889,
+    "2006": 8.28893,
+    "2005": 8.569438
+   },
+   "ESP": {
+    "2025": 0.570991,
+    "2024": 0.562107,
+    "2023": 0.556506,
+    "2022": 0.55926,
+    "2021": 0.58847,
+    "2020": 0.606275,
+    "2019": 0.604131,
+    "2018": 0.631798,
+    "2017": 0.630839,
+    "2016": 0.642644,
+    "2015": 0.66474,
+    "2014": 0.662359,
+    "2013": 0.6748,
+    "2012": 0.694976,
+    "2011": 0.714129,
+    "2010": 0.727131,
+    "2009": 0.718327,
+    "2008": 0.725862,
+    "2007": 0.73227,
+    "2006": 0.736159,
+    "2005": 0.769508
+   },
+   "FRA": {
+    "2025": 0.677618,
+    "2024": 0.681239,
+    "2023": 0.678524,
+    "2022": 0.682729,
+    "2021": 0.703945,
+    "2020": 0.693052,
+    "2019": 0.705954,
+    "2018": 0.756166,
+    "2017": 0.770109,
+    "2016": 0.780044,
+    "2015": 0.808694,
+    "2014": 0.807565,
+    "2013": 0.811643,
+    "2012": 0.844301,
+    "2011": 0.841361,
+    "2010": 0.854875,
+    "2009": 0.862542,
+    "2008": 0.881874,
+    "2007": 0.888602,
+    "2006": 0.894884,
+    "2005": 0.916458
+   },
+   "GBR": {
+    "2025": 0.677133,
+    "2024": 0.664153,
+    "2023": 0.660709,
+    "2022": 0.633175,
+    "2021": 0.668934,
+    "2020": 0.653446,
+    "2019": 0.669665,
+    "2018": 0.687714,
+    "2017": 0.684601,
+    "2016": 0.688603,
+    "2015": 0.692551,
+    "2014": 0.698444,
+    "2013": 0.695248,
+    "2012": 0.701634,
+    "2011": 0.706052,
+    "2010": 0.702443,
+    "2009": 0.709725,
+    "2008": 0.701691,
+    "2007": 0.709103,
+    "2006": 0.69664,
+    "2005": 0.707619
+   },
+   "ITA": {
+    "2025": 0.610275,
+    "2024": 0.599627,
+    "2023": 0.601949,
+    "2022": 0.59129,
+    "2021": 0.625356,
+    "2020": 0.632292,
+    "2019": 0.647298,
+    "2018": 0.681219,
+    "2017": 0.689895,
+    "2016": 0.700544,
+    "2015": 0.738694,
+    "2014": 0.739644,
+    "2013": 0.737299,
+    "2012": 0.747731,
+    "2011": 0.758687,
+    "2010": 0.773348,
+    "2009": 0.770943,
+    "2008": 0.783694,
+    "2007": 0.809227,
+    "2006": 0.823022,
+    "2005": 0.855139
+   },
+   "JPN": {
+    "2025": 97.08005,
+    "2024": 94.462599,
+    "2023": 93.831737,
+    "2022": 94.922107,
+    "2021": 99.211289,
+    "2020": 100.742048,
+    "2019": 103.231509,
+    "2018": 104.158636,
+    "2017": 105.101901,
+    "2016": 105.519502,
+    "2015": 103.469437,
+    "2014": 103.052076,
+    "2013": 101.302673,
+    "2012": 104.273972,
+    "2011": 107.454281,
+    "2010": 111.707557,
+    "2009": 115.232346,
+    "2008": 116.845814,
+    "2007": 120.321744,
+    "2006": 124.459311,
+    "2005": 129.551955
+   },
+   "KOR": {
+    "2025": 816.329274,
+    "2024": 809.26722,
+    "2023": 811.048042,
+    "2022": 810.157015,
+    "2021": 829.867766,
+    "2020": 829.359157,
+    "2019": 847.547829,
+    "2018": 854.871397,
+    "2017": 872.624771,
+    "2016": 858.809687,
+    "2015": 857.483387,
+    "2014": 871.878106,
+    "2013": 869.081422,
+    "2012": 854.887268,
+    "2011": 854.585723,
+    "2010": 840.493838,
+    "2009": 828.190489,
+    "2008": 785.717886,
+    "2007": 770.254981,
+    "2006": 771.744441,
+    "2005": 788.920135
+   },
+   "NLD": {
+    "2025": 0.746769,
+    "2024": 0.731421,
+    "2023": 0.730695,
+    "2022": 0.714036,
+    "2021": 0.741535,
+    "2020": 0.747828,
+    "2019": 0.767329,
+    "2018": 0.776747,
+    "2017": 0.78215,
+    "2016": 0.795448,
+    "2015": 0.809978,
+    "2014": 0.808798,
+    "2013": 0.798166,
+    "2012": 0.824408,
+    "2011": 0.836065,
+    "2010": 0.854289,
+    "2009": 0.847927,
+    "2008": 0.847775,
+    "2007": 0.860036,
+    "2006": 0.872108,
+    "2005": 0.897139
+   },
+   "NOR": {
+    "2025": 9.451661,
+    "2024": 9.142143,
+    "2023": 8.918221,
+    "2022": 8.371497,
+    "2021": 8.984704,
+    "2020": 9.588324,
+    "2019": 9.481152,
+    "2018": 9.583999,
+    "2017": 9.74983,
+    "2016": 10.0419,
+    "2015": 9.932516,
+    "2014": 9.278458,
+    "2013": 9.029349,
+    "2012": 9.037085,
+    "2011": 9.082736,
+    "2010": 9.15383,
+    "2009": 9.079448,
+    "2008": 8.859281,
+    "2007": 8.92124,
+    "2006": 8.782047,
+    "2005": 9.005204
+   },
+   "NZL": {
+    "2025": 1.472957,
+    "2024": 1.463912,
+    "2023": 1.461074,
+    "2022": 1.43316,
+    "2021": 1.463664,
+    "2020": 1.422947,
+    "2019": 1.436661,
+    "2018": 1.47006,
+    "2017": 1.430959,
+    "2016": 1.441008,
+    "2015": 1.478014,
+    "2014": 1.44073,
+    "2013": 1.445979,
+    "2012": 1.495622,
+    "2011": 1.485915,
+    "2010": 1.496739,
+    "2009": 1.472321,
+    "2008": 1.490709,
+    "2007": 1.506774,
+    "2006": 1.48217,
+    "2005": 1.535
+   },
+   "SWE": {
+    "2025": 8.548493,
+    "2024": 8.490485,
+    "2023": 8.516641,
+    "2022": 8.338151,
+    "2021": 8.363733,
+    "2020": 8.435616,
+    "2019": 8.584015,
+    "2018": 8.865881,
+    "2017": 8.852247,
+    "2016": 8.822586,
+    "2015": 8.854383,
+    "2014": 8.727131,
+    "2013": 8.597681,
+    "2012": 8.654768,
+    "2011": 8.844042,
+    "2010": 9.027189,
+    "2009": 8.916357,
+    "2008": 8.778986,
+    "2007": 8.871216,
+    "2006": 9.113464,
+    "2005": 9.479182
+   },
+   "USA": {
+    "2025": 1,
+    "2024": 1,
+    "2023": 1,
+    "2022": 1,
+    "2021": 1,
+    "2020": 1,
+    "2019": 1,
+    "2018": 1,
+    "2017": 1,
+    "2016": 1,
+    "2015": 1,
+    "2014": 1,
+    "2013": 1,
+    "2012": 1,
+    "2011": 1,
+    "2010": 1,
+    "2009": 1,
+    "2008": 1,
+    "2007": 1,
+    "2006": 1,
+    "2005": 1
+   },
+   "CYP": {
+    "2025": 0.57262,
+    "2024": 0.567095,
+    "2023": 0.565699,
+    "2022": 0.564764,
+    "2021": 0.584658,
+    "2020": 0.578549,
+    "2019": 0.5881,
+    "2018": 0.61244,
+    "2017": 0.615186,
+    "2016": 0.622325,
+    "2015": 0.663141,
+    "2014": 0.679712,
+    "2013": 0.687317,
+    "2012": 0.706854,
+    "2011": 0.698625,
+    "2010": 0.700335,
+    "2009": 0.681748,
+    "2008": 0.693814,
+    "2007": 0.694103,
+    "2006": 0.709989,
+    "2005": 0.722891
+   }
+  }
+ }
+}

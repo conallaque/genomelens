@@ -1,0 +1,68 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_notch2",
+ "record": {
+  "gene": "NOTCH2",
+  "disease": "Alagille syndrome 2 (NOTCH2)"
+ },
+ "name": "Alagille syndrome 2 (a rarer form of Alagille syndrome with liver disease), NOTCH2",
+ "short": "NOTCH2 Alagille syndrome 2",
+ "description": {
+  "text": "Alagille syndrome 2 is a rare dominant form of Alagille syndrome caused by NOTCH2 variants. In an early report of eight people, all had liver involvement, and eye and kidney anomalies were about as common as with JAG1 variants, but reports disagree on the kidney link. NOTCH2 explains a small share of Alagille syndrome: an early report put it under 1%; a later cohort found 34 of 952 people (3.6%).",
+  "claims": [
+   "g5-notch2-01",
+   "g5-notch2-03",
+   "g5-notch2-04",
+   "g5-notch2-05"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "allowlist",
+  "hgvs_c": [
+   "c.4756del"
+  ],
+  "why": {
+   "text": "The Clinical Genome Resource, which rates gene-disease links, has curated the link between NOTCH2 and Alagille syndrome, and many NOTCH2 variants first reported in Alagille syndrome were later downgraded to uncertain significance (19 of 61). Because of this uncertainty, the screen counts only the NOTCH2 variant that ClinVar files under Alagille syndrome alone. Other pathogenic NOTCH2 variants are listed in the table but not read as this condition.",
+   "claims": [
+    "g5-notch2-01",
+    "g5-notch2-03"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic NOTCH2 variant of the Alagille type",
+   "state": "risk",
+   "headline": "A pathogenic NOTCH2 variant was found, consistent with Alagille syndrome 2, a rarer form of Alagille syndrome.",
+   "text": "One pathogenic NOTCH2 variant of the kind counted here fits Alagille syndrome 2. In an international study, kidney anomalies were found in 10 of 29 people (34.5%) with NOTCH2 variants, similar to the 39.2% seen with JAG1 variants. Reports disagree: a kidney link suggested in the first two families was not confirmed in other people. A clinician needs to confirm this result.",
+   "claims": [
+    "g5-notch2-03",
+    "g5-notch2-05"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions, so it cannot see larger deletions or duplications of NOTCH2.",
+   "claims": [
+    "g5-notch2-01"
+   ]
+  },
+  {
+   "text": "Many NOTCH2 variants first reported in Alagille syndrome have since been downgraded (19 of 61), so some earlier reports, and some of the kidney findings in them, may not be true Alagille syndrome 2.",
+   "claims": [
+    "g5-notch2-03"
+   ]
+  },
+  {
+   "text": "The kidney figure rests on 29 people, and the first reports of a kidney link were not confirmed, so it is less certain than the figure for JAG1.",
+   "claims": [
+    "g5-notch2-03",
+    "g5-notch2-05"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER allowlist of one name, c.4756del (p.Glu1586AsnfsTer15, exon 26 of 34, Likely_pathogenic, two stars): the only two-star record whose ClinVar condition is 'Alagille syndrome due to a NOTCH2 point mutation' alone. LEFT OUT 12 of 13: the ten records named for Hajdu-Cheney syndrome without an Alagille name (c.2855_2858del in exon 18, c.5664dup in 31, c.5983_5984del and c.6007C>T in 33, c.6403_6404del, c.6667C>T, c.6787C>T, c.6853C>T, c.6909dup, c.6909del in 34) and the two exon 34 records that carry both names, c.6450del and c.7198C>T. Reason: the record's mechanism_notes say the Hajdu-Cheney variants (last exon) cause a different disease and the brief says to leave out truncating last-exon variants; the engine has no exon test, so an allowlist is the only way to exclude c.6450del and c.7198C>T, whose ClinVar names include Alagille. NO evidence row states the Hajdu-Cheney or last-exon point (it is in mechanism_notes only), so no sentence of the reading says it; the user-facing 'why' rests on g5-notch2-01 (the curated disease is Alagille syndrome) and g5-notch2-03 (19 of 61 variants downgraded). c.2855_2858del (exon 18) and c.5664dup (exon 31) lie before the last exon but are named only for Hajdu-Cheney in ClinVar, so they are left out; a reviewer who thinks they are Alagille-type loss-of-function alleles needs a source. The one counted variant is truncating, although the record marks loss of function only 'reported' and missense 'established' (six of eight variants in g5-notch2-04), so this reading will almost never fire; the snapshot holds no two-star missense variant of NOTCH2. STATE risk: penetrance unknown. The 34.5% (10 of 29) pools P/LP and VOUS variants, and 19 of 61 earlier variants were downgraded (g5-notch2-03 caveat), so some may not be true Alagille syndrome 2; the conflict with the renal paper that did not substantiate the kidney link in the first two families (g5-notch2-05) is kept in the text and in the third blind spot. DESCRIPTION: 'under 1%' (g5-notch2-04, 2012) and 34 of 952, 3.6% (g5-notch2-03, 2025) differ; both are printed. The eight-person report (g5-notch2-04, similar eye and kidney prevalence to JAG1) and the renal paper (g5-notch2-05, kidney link not substantiated) are both 2012 and disagree, so the description and the reading both say 'reports disagree'. cnv_dominant is 'unknown' and the dossier has no deletion row at all (cnv_figure 'not found in sources opened', no NOT_FOUND row), so the first blind spot states the screen limit without a figure and cites the ClinGen row only as the condition's anchor; the builder will print the clean negative (a table or rule issue, outside the readings). FREQUENCY null."
+}

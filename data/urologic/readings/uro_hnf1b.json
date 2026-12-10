@@ -1,0 +1,77 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_hnf1b",
+ "record": {
+  "gene": "HNF1B",
+  "disease": "Renal cysts and diabetes syndrome (HNF1B-related disease; includes CAKUT, MODY5 and intragenic and whole-gene deletion alleles)"
+ },
+ "name": "HNF1B-related kidney and diabetes disease (renal cysts and diabetes syndrome)",
+ "short": "HNF1B-related disease",
+ "description": {
+  "text": "HNF1B-related disease, also called renal cysts and diabetes syndrome, is a dominant condition, so one changed copy of the gene can be enough. It mainly affects the kidneys, most often with cysts, and can also cause a single or small kidney, early-onset diabetes, blood salt imbalances and gout.",
+  "claims": [
+   "g3-hnf1b-01",
+   "g3-hnf1b-02"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "Losing one working copy of the gene is the established cause, and variants that cut the protein short or damage a splice site are a clear way to lose it. Missense variants are also reported, and some are conflicting or benign in ClinVar. Even missense variants that ClinVar rates pathogenic are not read here, because the screen cannot check whether each lies in the regions of the protein that attach to the genetic material.",
+   "claims": [
+    "g3-hnf1b-01",
+    "g3-hnf1b-66",
+    "g3-hnf1b-73",
+    "g3-hnf1b-79"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic truncating or splice-site HNF1B variant",
+   "state": "risk",
+   "headline": "A pathogenic HNF1B variant was found, consistent with HNF1B-related disease.",
+   "text": "One pathogenic variant that cuts the protein short or stops it being made properly fits the dominant pattern of this disease. Severity varies widely, even within one family, from kidney failure before birth to normal kidney function in adulthood. Not everyone with a variant has symptoms, and diabetes is not always present. A clinician needs to confirm the result against symptoms and tests.",
+   "claims": [
+    "g3-hnf1b-06",
+    "g3-hnf1b-42",
+    "g3-hnf1b-43",
+    "g3-hnf1b-44",
+    "g3-hnf1b-76"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions of the whole gene, which account for most cases in the largest registry. In that registry, covering 14 European countries, 67% (340 of 508) of people with HNF1B disease had the 17q12 deletion, which removes HNF1B and its neighbors on chromosome 17. Smaller clinic-based studies found a deletion of the whole gene in 43% to 61.5%. Deletions of single parts of the gene have also been reported.",
+   "claims": [
+    "g3-hnf1b-71",
+    "g3-hnf1b-33",
+    "g3-hnf1b-34",
+    "g3-hnf1b-35",
+    "g3-hnf1b-03"
+   ]
+  },
+  {
+   "text": "The studies reviewed give no estimate of how many people with an HNF1B variant develop kidney disease or diabetes at each age, so this result cannot be turned into a personal chance of disease.",
+   "claims": [
+    "g3-hnf1b-69"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "No study was found linking HNF1B variants to bladder symptoms such as urgency, leaking or bed-wetting without a structural difference in the kidneys or urinary tract. The urinary-tract findings reported beyond the kidneys are structural and occasional, such as urine reflux or a blockage where the kidney drains, in 4 of 16 children (25%) in one series.",
+  "claims": [
+   "g3-hnf1b-68",
+   "g3-hnf1b-46"
+  ]
+ },
+ "reviewer_notes": "FILTER (the largest clinical call of this group). lof_only, not any_plp. The record states loss of function and whole-gene deletion as established, missense only as reported, and says missense needs ClinVar P/LP at two stars PLUS domain support. The engine applies the two-star gate; no cited row places any single missense variant in a domain and the engine cannot test it, so the class is unsettled and the narrower filter is used. COST: 18 of the 80 two-star P/LP records in the snapshot are left out (17 missense in exons 2 to 4, p.Met442Thr in exon 6) plus the intronic deletion c.544+3_544+6del (consequence intron_variant, cannot be named by lof_only); missense is about 47% of intragenic variants in the largest registry (g3-hnf1b-74, 47% of 168) and 67% of intragenic variants lie in the two DNA-binding domains (g3-hnf1b-73), so this is the main under-call of the reading. None of the five missense variants the record names as disputed (Gly76Cys, Val61Gly, Asp82Asn, His336Asp, Asn228Lys) is in the two-star P/LP set, so the star gate already handles the ClinVar-conflict worry; only the domain check is open. Two of the 18 (p.Met442Thr, p.Arg304Gly) carry a Likely_risk_allele co-call in ClinVar, which is a reason against widening wholesale. To widen after a domain check by the reviewer: basis any_plp, delete consequence_in and why. SPLICE: 10 of the 61 counted records are canonical splice variants (8 splice donor, 2 splice acceptor); they are counted because the rows list a canonical splice record as a representative P/LP loss-of-function variant (c.344+2T>G, g3-hnf1b-66) and name splice among the registry's variant types (g3-hnf1b-74); no row discusses splice variants on their own, and dropping splice_donor_variant and splice_acceptor_variant from consequence_in is the one-line way to narrow further. The Gly239 hotspot (g3-hnf1b-67) is one-star, so it is counted by neither filter. The ClinVar condition names Nonpapillary renal cell carcinoma and Type 2 diabetes mellitus on 17 records were not used. STATE: risk, because penetrance is NOT_FOUND as a number (g3-hnf1b-69); the sentence 'not everyone with a variant has symptoms' rests on the authors' qualitative statements of incomplete or variable penetrance (g3-hnf1b-43, g3-hnf1b-44) and the diabetes sentence on hyperglycemia in 12% of the registry (g3-hnf1b-76). CNV: the 67% (340/508) figure is a registry of known HNF1B disease and the row itself says it is biased toward deletion detection; the other cohorts (60.0% Greek, 61.5% Chinese, 43% Korean n=14) are small renal-ascertained series; the French 42 whole-gene plus one exon deletion of 75 is 57% only by division (derived, not printed) and was not used; the review figure of about 50% (g3-hnf1b-01) is narrative. The duplication of 17q12 is not an HNF1B condition and is dealt with in uro_hnf1b_17q12. not_an_explanation_for rests on a NOT_FOUND search (g3-hnf1b-68) and is worded 'no study was found'; the 4 of 16 figure (g3-hnf1b-46) is one small Turkish series. Abbreviations in the rows (VUR, UPJO, CKD, MODY, ERKNet) were not carried into the text. ClinGen Definitive dates from 2021-01-19, older than five years."
+}

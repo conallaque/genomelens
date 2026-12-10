@@ -1,0 +1,65 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_nfia",
+ "record": {
+  "gene": "NFIA",
+  "disease": "Brain malformations with or without urinary tract defects (NFIA)"
+ },
+ "name": "Brain malformations with or without urinary-tract defects (NFIA)",
+ "short": "NFIA brain malformation syndrome",
+ "description": {
+  "text": "This dominant condition is mainly a malformation of the brain. Some people also have kidney or urinary-tract defects, such as hydronephrosis (a swollen kidney) or kidney cysts, but these are one possible part of the condition, not its defining feature. A review of published people judged urinary defects to be probably less frequent than once supposed.",
+  "claims": [
+   "g5-nfia-01",
+   "g5-nfia-02",
+   "g5-nfia-03"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained"
+  ],
+  "why": {
+   "text": "The condition arises from loss of one working copy of NFIA, by a deletion, a translocation (a swap of pieces between chromosomes) or a variant that stops the protein early. The reported small variants either stopped the protein early or shifted how the gene is read; the reviewed reports do not establish a splice-site or missense cause.",
+   "claims": [
+    "g5-nfia-02",
+    "g5-nfia-03",
+    "g5-nfia-04",
+    "g5-nfia-05"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic NFIA variant",
+   "state": "risk",
+   "headline": "A pathogenic NFIA variant was found, consistent with a brain malformation syndrome in which urinary-tract defects are sometimes present.",
+   "text": "Loss of one working copy of NFIA is reported to cause brain malformations. Urinary defects are less constant: in a review of 19 evaluated people with NFIA deletions or protein-shortening variants, they were ruled out in twelve, while hydronephrosis was found in 3 and kidney cysts in 3. In the original report of five people, most had urinary defects, but other genes were also affected. The sources reviewed give no figure for how often a carrier is affected. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-nfia-02",
+    "g5-nfia-03"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions or chromosome rearrangements that remove or break NFIA, which are a well-documented cause: the first five people reported all had a translocation or a deletion. No share of causes is given in the sources, so a result with no variant found does not rule the condition out.",
+   "claims": [
+    "g5-nfia-03",
+    "g5-nfia-04",
+    "g5-nfia-02"
+   ]
+  },
+  {
+   "text": "In the first report, other genes were also deleted or disrupted in all five people, so some of the urinary findings reported with deletions may not come from NFIA alone.",
+   "claims": [
+    "g5-nfia-03"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS lof_only with consequence_in frameshift and stop-gain only: the rows document nonsense (p.Arg69Ter) and frameshift (c.159_160dupCC, c.1094delC) variants (g5-nfia-04, -05) and deletions, translocations and truncating variants as haploinsufficiency (g5-nfia-02, -03); the record marks splice as not_established and missense as reported but no row documents either. The probe lists 7 two-star records (stop 4, frameshift 3), all counted, none left out; the snapshot holds no splice or missense P/LP record of NFIA, so the narrow set costs nothing today. The rows name variants on an older transcript numbering (c.205C>T p.Arg69Ter, c.159_160dupCC, c.1094delC); the vendored MANE Select names differ (c.220C>T p.Arg74Ter is 15 nucleotides on from c.205C>T), so no row can be matched to a snapshot record by c. name and the filter is by class, not by name. STATE risk: penetrance unknown (one mother-daughter pair shows vertical transmission, g5-nfia-04, not used in text). FIGURES: the record's 'about 7 of 19 (37%)' is the dossier's own subtraction (the paper prints the 12 and the 19 but not the 7), so it is NOT used; the printed counts are used instead (ruled out in twelve of 19 evaluated; hydronephrosis 3 of 19; kidney cysts 3 of 19), and the authors' 'probably lower than previously supposed' is paraphrased. 'Most had urinary defects' for the original five (g5-nfia-03) comes with the caveat that other genes are broken or deleted in all five, which is stated in a blind spot. No surveillance, imaging or test wording is written, although the record's notes say 'surveillance wording only': no row supports a test. Macrocephaly, Chiari I, hypotonia, developmental delay and corpus callosum hypoplasia are in the record's fields or HPO list but in no row statement, so none is named. DELETIONS: cnv_dominant is 'unknown' with whole-gene deletion, exon deletion, cnv and structural variant all established, so the builder's deletions_not_assessed rule applies; no deletion share is printed in any row (the record's own cnv_figure says so), so the blind spot gives the first report's five people instead of a percentage and says no share is given. The brief says deletions are common; the text says 'well-documented cause' because no row prints a share. FREQUENCY null. not_an_explanation_for null: can_present_as_urinary_only is 'unknown' and no row addresses urinary-only presentations."
+}

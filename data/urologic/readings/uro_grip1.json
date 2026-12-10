@@ -1,0 +1,86 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_grip1",
+ "record": {
+  "gene": "GRIP1",
+  "disease": "Fraser syndrome 3 (GRIP1)"
+ },
+ "name": "Fraser syndrome 3 (eye, finger and kidney anomalies), GRIP1",
+ "short": "GRIP1 Fraser syndrome 3",
+ "description": {
+  "text": "Fraser syndrome 3 is a rare recessive condition caused by changes in GRIP1; only a few people with this form have been reported. Reported features include skin growing over the eyes (cryptophthalmos), joined fingers or toes (syndactyly) and a missing kidney (renal agenesis). How often the kidneys are affected has not been studied in a group of people with this form.",
+  "claims": [
+   "g5-grip1-01",
+   "g5-grip1-04",
+   "g5-grip1-05"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "Every variant described in the reviewed studies shortens or disrupts the protein: a splice-site change (one that disturbs how the gene's message is cut and joined) in two families, a short deletion in a third, a stop change in an adolescent, and truncating variants in four earlier fetuses. No missense cause is established.",
+   "claims": [
+    "g5-grip1-03",
+    "g5-grip1-04"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic GRIP1 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic GRIP1 variant were found, consistent with Fraser syndrome 3.",
+   "text": "Two copies of one pathogenic GRIP1 variant fit the recessive pattern of Fraser syndrome 3. An adolescent with two copies of a stop variant had skin over the eyes, joined fingers or toes and a missing right kidney, with no other organ affected, while four earlier cases were fetuses with protein-shortening variants on both copies. How often the kidneys are affected has not been studied in a group of people with this condition. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "g5-grip1-01",
+    "g5-grip1-04",
+    "g5-grip1-05"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic GRIP1 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic GRIP1 variants were found; they may lie on different copies of the gene.",
+   "text": "Fraser syndrome 3 needs a pathogenic variant on both copies of GRIP1. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "g5-grip1-01",
+    "g5-grip1-02"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic GRIP1 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic GRIP1 variant was found (carrier state).",
+   "text": "One copy of a pathogenic GRIP1 variant is not enough to establish Fraser syndrome 3, which is recessive and needs both copies. In the first reported families the variants followed a recessive pattern. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-grip1-01",
+    "g5-grip1-03"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions or duplications of whole exons. The families described in the rows carried small variants (a splice-site change, a short deletion and a stop change), and the evidence reviewed gives no share for larger deletions.",
+   "claims": [
+    "g5-grip1-03",
+    "g5-grip1-04"
+   ]
+  },
+  {
+   "text": "Only a few people with this form have been reported, so the full range of features, and how often the kidneys are involved, is not known.",
+   "claims": [
+    "g5-grip1-04",
+    "g5-grip1-05"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS lof_only with frameshift, stop-gain, splice-donor and splice-acceptor: every row documents a loss-of-function variant (donor splice c.2113+1G>C in two families, c.1181_1184del, c.1774C>T p.Gln592Ter; g5-grip1-03, -04), variant_mechanism has loss of function established, splice reported, missense not_established. The probe lists 4 two-star records (stop 2, splice acceptor 2), all counted, none left out: c.30T>A p.Cys10Ter (exon 1 of 25, a stop at codon 10: a clinician may ask whether re-initiation downstream could rescue it), c.2155C>T p.Arg719Ter, c.1199-1G>A and c.1199-2del (both Likely_pathogenic acceptor variants; ClinVar names Fraser syndrome 1 on c.1199-1G>A, probably a merge). None of the four matches a c. name in the rows (the rows' variants are not in the snapshot at two stars). The 2 acceptor records are counted on the strength of the record's 'splice: reported' (the one splice row is a donor variant). UROLOGIC FIGURE: there is none for GRIP1 (g5-grip1-05 is a not-found row: no cohort of ten or more biallelic people with a stated urinary frequency), so the text says it has not been studied. The record's borrowed bin of 45.3% is the gene-agnostic Fraser figure in g5-fras1-03, which belongs to FRAS1's claims and cannot be cited here. CARRIER: the record's carrier_phenotype is 'none reported', which rests on absence in the sources opened; no row says carriers were unaffected, so the text says only that the condition is recessive (g5-grip1-01) and that the first families followed a recessive pattern (g5-grip1-03), and does not claim carriers are healthy. The cited heterozygous report (Saisawat) concerns FRAS1/FREM2 and is not a GRIP1 claim. STATE affected for the homozygous reading per the brief; the evidence is thin (five earlier cases, g5-grip1-04) but ClinGen is Definitive. DELETIONS: cnv_dominant is 'unknown' and no deletion mechanism is established (cnv, exon deletion, whole-gene deletion all not_established; cnv_figure 'not found in sources opened'), so the builder will print the clean negative sentence; the blind spot says whole-exon deletions are not seen and gives no figure because none exists. Four of five earlier cases were fetuses with homozygous truncating variants (g5-grip1-04): a living adult homozygote would be unusual. FREQUENCY null. STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

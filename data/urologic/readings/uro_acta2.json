@@ -1,0 +1,71 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_acta2",
+ "record": {
+  "gene": "ACTA2",
+  "disease": "Multisystemic smooth muscle dysfunction syndrome (ACTA2; AD, Arg179 hotspot)"
+ },
+ "name": "Multisystemic smooth muscle dysfunction syndrome, ACTA2 (arginine 179 variants)",
+ "short": "ACTA2 smooth muscle dysfunction syndrome",
+ "description": {
+  "text": "Multisystemic smooth muscle dysfunction syndrome is a condition in which smooth muscle fails in many organs at once. Reported features include aortic and brain blood-vessel disease, a persistent open duct near the heart at birth, fixed widened pupils, a weak bladder, a slow bowel and lung disease. It is dominant, so one changed copy of ACTA2 can be enough.",
+  "claims": [
+   "g2-acta2-04",
+   "g2-acta2-07"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "allowlist",
+  "hgvs_c": [
+   "c.535C>T",
+   "c.536G>A"
+  ],
+  "why": {
+   "text": "Changes at one position of the muscle protein, arginine 179, are reported to give this more severe multi-organ form. Changes at other positions have been reported with blood-vessel disease alone, or, at arginine 39, with lung, gut and urinary problems but no blood-vessel disease, so they are not read as this syndrome. Only the two arginine 179 variants that ClinVar rates pathogenic with two or more review stars are read.",
+   "claims": [
+    "g2-acta2-05",
+    "g2-acta2-08"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic ACTA2 variant at arginine 179",
+   "state": "risk",
+   "headline": "A pathogenic ACTA2 variant at arginine 179 was found, consistent with multisystemic smooth muscle dysfunction syndrome.",
+   "text": "One changed copy of ACTA2 at arginine 179 fits the dominant pattern of this syndrome, in which smooth muscle fails in several organs at once. Reported features include blood-vessel disease together with problems of the pupils, bladder, bowel and lungs. These reports describe single patients or small groups, so they give no figure for how often each feature develops. A clinician needs to confirm the result.",
+   "claims": [
+    "g2-acta2-04",
+    "g2-acta2-05",
+    "g2-acta2-07"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. The cited reports of this variant describe single-letter changes at arginine 179, and they give no figure for larger deletions or duplications of the gene, which this screen cannot see.",
+   "claims": [
+    "g2-acta2-04",
+    "g2-acta2-07",
+    "g2-acta2-08"
+   ]
+  },
+  {
+   "text": "Other variants are not read. The glycine change at arginine 179 and a change at position 204 were reported as new in a small group of patients, each with the full syndrome. ClinVar lists the leucine and serine changes at arginine 179 as pathogenic but with no assertion criteria. People with these variants would not be flagged.",
+   "claims": [
+    "g2-acta2-05",
+    "g2-acta2-08"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "In the cited reports a weak or enlarged bladder was one feature of a syndrome that also affects blood vessels, pupils, bowel and lungs, so these reports do not show this result explaining bladder symptoms on their own.",
+  "claims": [
+   "g2-acta2-04",
+   "g2-acta2-06",
+   "g2-acta2-07"
+  ]
+ },
+ "reviewer_notes": "FILTER: allowlist c.535C>T (p.Arg179Cys) and c.536G>A (p.Arg179His), the only Arg179 two-star P/LP records in the snapshot (ClinVar release 2026-09-23); row g2-acta2-08 agrees (two-star records at R179H and R179C). Arg179Leu (c.536G>T) and Arg179Ser (c.535C>A) are Pathogenic with NO assertion criteria (zero stars) and the checker would reject them; Arg179Gly (reported as new in g2-acta2-05) is not in the snapshot at all. WHY AN ALLOWLIST AND NOT TRAIT-GATED: ClinVar's condition names do not separate the diseases here. Both Arg179 records carry 'Aortic aneurysm, familial thoracic 6' next to the multisystemic name, and four non-179 records carry the multisystemic name too. LEFT OUT (17 of the 19 two-star P/LP records). (a) Four missense away from 179 that ClinVar ALSO files under the multisystemic syndrome: c.115C>T Arg39Cys, c.353G>A Arg118Gln, c.593G>A Arg198His, c.766C>T Arg256Cys. No evidence row ties Arg118, Arg198 or Arg256 to the multi-organ syndrome. Arg39Cys is the main clinician check: g2-acta2-05 reports R39C with lung, gut and genitourinary problems and NO vascular disease (one patient), which is a visceral picture and would fit a urologic page; I left it out because this record is defined at Arg179 and the one report is a different picture from the multi-organ syndrome, but a reviewer may want a separate reading for it. (b) Missense filed only under aortic, moyamoya or cardiovascular names: c.115C>G Arg39Gly, c.116G>A Arg39His, c.138G>T Met46Ile, c.146T>C Met49Thr, c.55T>C Cys19Arg, c.445C>T Arg149Cys, c.446G>T Arg149Leu, c.592C>T Arg198Cys, c.635G>A Arg212Gln, c.772C>T Arg258Cys, c.773G>A Arg258His. The record says non-179 missense give vascular-predominant disease (g2-acta2-05: M46R vascular only). (c) c.130-2del (splice acceptor) and c.940C>T p.Arg314Ter (stop): loss of function is not established for this syndrome (variant_mechanism) and no row reports a truncating case. ALSO NOT READ although a row reports it with the full syndrome: T204I (g2-acta2-05, 'classic SMDS', one patient; the snapshot holds c.611C>T Thr204Ile as Conflicting, one star). So the premise that Arg179 is the ONLY cause of the syndrome is slightly stronger than the rows (T204I); the text says 'reported to give' and names position 204 in a blind spot. STATE risk: penetrance is unknown and the cited reports are single patients or five new patients. CNV: cnv_dominant is 'unknown' with no figure and no established deletion mechanism (cnv not_established). The latest builder treats 'unknown' like 'true' (deletions_not_assessed), so the none-detected headline reads 'No pathogenic ACTA2 small variant was found; deletions and rearrangements were not assessed.'; the required blind spot says deletions and duplications are unseen and that the reports give no figure, which is all the rows allow. The urinary bin 'common' has no counted cohort (record note: downgrade to unknown if required); the description therefore lists the bladder among many features without a share. not_an_explanation_for rests on can_present_as_urinary_only 'no' and the three Arg179 case rows (g2-acta2-04, -06, -07); g2-acta2-05's caveat (urinary disease without vascular disease for non-179 variants) is outside this allowlist. The caveat 'early diagnosis changes cardiovascular surveillance' (g2-acta2-07) is a management statement and was left out of the text. PanelApp rates ACTA2 red (g2-acta2-02); ClinGen Definitive (2025-01-24) stands."
+}

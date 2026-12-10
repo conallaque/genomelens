@@ -1,0 +1,17 @@
+# {"source": "GeT-RM SMN1/SMN2 consensus genotypes (Prior TW et al., J Mol Diagn 2021;23:103-110)", "url": "https://www.cdc.gov/lab-quality/php/get-rm/reference-materials.html", "file": "GeT-RM_SMN1_JMD_2021.pdf", "bytes": 139543, "sha256": "1bab117cf8b3a5be38f74ee31c0d6f1e0250248a6c75a370564cf68b53635bd1", "origin": "copied from a lane research session's download of the CDC GeT-RM page, 2026-12-04 06:14", "license": "none stated (a US government publication)", "columns": "SMN1 and SMN2 consensus copy numbers as printed ('SMN1-SMN2'); marker g.27134T>G (rs143838139) detected", "built": "2026-12-04", "builder": "tools/benchmark/public_truth_build.py"}
+sample	coriell_id	smn1	smn2	rs143838139_detected	in_1000g_30x
+NA19122	GM19122	2	0	no	True
+NA19123	GM19123	3	0	yes	True
+NA19235	GM19235	4	0	yes	True
+NA19360	GM19360	4	0	yes	True
+NA19429	GM19429	4	1	no	True
+NA20760	GM20760	1	1	no	True
+NA20775	GM20775	3	1	no	True
+HG01773	HG01773	1	4	no	True
+HG03625	HG03625	2	4	no	True
+NA03814	GM03814	1	4	no	False
+NA12552	GM12552	3	3	no	False
+NA22807	GM22807	2	2	yes	False
+NA23255	GM23255	0	3	no	False
+NA23686	GM23686	0	2	no	False
+NA23687	GM23687	1	2	no	False

@@ -1,0 +1,2000 @@
+{
+ "record": "paralog_panel_hba2_hba1",
+ "date": "2026-11-28",
+ "module": "core/hba_reads.py on core/paralog_pooled.py",
+ "engine_constants": {
+  "MIN_CONTROL_DEPTH": 15.0,
+  "MIN_LOCUS_DEPTH": 10.0,
+  "CN_TOLERANCE": 0.3,
+  "MIN_SITE_READS": 15,
+  "OVERDISPERSION": 1.3,
+  "MIN_SHIFT": 0.15,
+  "Z_SHIFT": 3.5,
+  "MIN_TRACT_SITES": 3,
+  "MIN_TRACT_GAP": 0.12,
+  "TRACT_Z": 4.5,
+  "MAX_BASELINE_GAP": 0.12,
+  "JOINT_CN_SIGMA": 0.06,
+  "JOINT_BASELINE_SIGMA": 0.05,
+  "JOINT_MARGIN": 2.0,
+  "JOINT_MAX_DEVIATION": 0.4,
+  "JOINT_STRONG_MARGIN": 6.0,
+  "JOINT_MAX_DEVIATION_STRONG": 0.55
+ },
+ "pair": {
+  "key": "HBA2_HBA1",
+  "sites_total": 27,
+  "sites_used": 22,
+  "gene_window": [
+   171900,
+   173900
+  ],
+  "paralog_window": [
+   175700,
+   177650
+  ],
+  "gene_unique": null,
+  "paralog_unique": null,
+  "gene_block": [
+   171989,
+   173729
+  ],
+  "paralog_block": [
+   175795,
+   177541
+  ],
+  "controls": [
+   [
+    260000,
+    270000
+   ]
+  ]
+ },
+ "data": {
+  "samples": "the first 2 genomes by name of each of 26 populations from the unrelated 2,504 of the NYGC 1000 Genomes 30x collection (BWA-MEM, GRCh38; AWS mirror)",
+  "index_sha256": "0eef89e1d7e00b7864d9aa421e4d06f618560f830c5c298837643eec6fa64f78",
+  "hg002_alignment": "https://storage.googleapis.com/deepvariant/case-study-testdata/HG002.novaseq.pcr-free.35x.dedup.grch38_no_alt.bam"
+ },
+ "summary": {
+  "genomes_read": 52,
+  "called": 40,
+  "no_call": 12,
+  "not_assessed": 0,
+  "states_gene_paralog": {
+   "2/2": 34,
+   "1/2": 5,
+   "3/2": 1
+  },
+  "modal_state": [
+   2,
+   2
+  ],
+  "genomes_in_other_states": {
+   "HG00759": [
+    1,
+    2
+   ],
+   "HG02462": [
+    1,
+    2
+   ],
+   "HG01583": [
+    1,
+    2
+   ],
+   "HG01586": [
+    3,
+    2
+   ],
+   "HG00551": [
+    1,
+    2
+   ],
+   "NA18486": [
+    1,
+    2
+   ]
+  },
+  "genomes_with_a_tract": 3,
+  "genomes_with_shifted_sites_outside_a_tract": 3,
+  "bytes_received_as_slices": 14804172
+ },
+ "per_sample": [
+  {
+   "sample": "HG01879",
+   "population": "ACB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.02,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.536,
+   "sites_used": 22,
+   "tracts": [
+    {
+     "first_gene_pos": 173384,
+     "last_gene_pos": 173615,
+     "sites": 3,
+     "mean_fraction": 0.323,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "A run of 3 consecutive sites (chr16:173,384-173,615) reads 0.32 HBA2-like against a usual 0.54: an HBA2 copy carries HBA1-like sequence there.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 285886,
+   "seconds": 5.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 26.3,
+    "block_paralog": 55.9,
+    "controls": 40.9
+   }
+  },
+  {
+   "sample": "HG01880",
+   "population": "ACB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.14,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.535,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 245873,
+   "seconds": 9.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.1,
+    "block_paralog": 53.0,
+    "controls": 38.7
+   }
+  },
+  {
+   "sample": "NA19625",
+   "population": "ASW",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.47,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.5,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 275019,
+   "seconds": 2.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 33.4,
+    "block_paralog": 62.3,
+    "controls": 42.8
+   }
+  },
+  {
+   "sample": "NA19700",
+   "population": "ASW",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.94,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.53,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 276714,
+   "seconds": 8.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 31.1,
+    "block_paralog": 48.0,
+    "controls": 40.1
+   }
+  },
+  {
+   "sample": "HG03006",
+   "population": "BEB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.14,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.49,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 330695,
+   "seconds": 10.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 34.4,
+    "block_paralog": 68.5,
+    "controls": 49.7
+   }
+  },
+  {
+   "sample": "HG03007",
+   "population": "BEB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.86,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.497,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 272433,
+   "seconds": 10.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 24.9,
+    "block_paralog": 51.2,
+    "controls": 39.5
+   }
+  },
+  {
+   "sample": "HG00759",
+   "population": "CDX",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.22,
+   "gene_cn": 1,
+   "paralog_cn": 2,
+   "total_cn": 3,
+   "expected_fraction": 0.3333333333333333,
+   "baseline_fraction": 0.317,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [
+    "HBA2_171997"
+   ],
+   "statements": [
+    "Three copies of the alpha-globin gene unit, 1 reading HBA2-like and 2 reading HBA1-like at the sites read. That is what the loss of one gene copy on one chromosome gives (the common 3.7 kb and 4.2 kb single-gene deletions); such a deletion usually causes no symptoms in the carrier.",
+    "The first site read (chr16:171,997) stays HBA2-like while the later sites read HBA1-like: a hybrid gene with HBA2 sequence at its 5' end, which is what the 3.7 kb deletion leaves.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 231657,
+   "seconds": 7.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 20.4,
+    "block_paralog": 40.2,
+    "controls": 37.7
+   }
+  },
+  {
+   "sample": "HG00766",
+   "population": "CDX",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.94,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.456,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 270230,
+   "seconds": 8.8,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.4,
+    "block_paralog": 53.4,
+    "controls": 41.0
+   }
+  },
+  {
+   "sample": "NA06984",
+   "population": "CEU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.05,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.397,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 263335,
+   "seconds": 7.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 30.1,
+    "block_paralog": 56.9,
+    "controls": 42.9
+   }
+  },
+  {
+   "sample": "NA06985",
+   "population": "CEU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.14,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.47,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 274741,
+   "seconds": 7.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 28.6,
+    "block_paralog": 60.6,
+    "controls": 43.1
+   }
+  },
+  {
+   "sample": "NA18525",
+   "population": "CHB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.97,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.54,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 279297,
+   "seconds": 7.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 29.3,
+    "block_paralog": 53.2,
+    "controls": 41.6
+   }
+  },
+  {
+   "sample": "NA18526",
+   "population": "CHB",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.03,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.525,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 292162,
+   "seconds": 7.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 34.9,
+    "block_paralog": 59.1,
+    "controls": 46.7
+   }
+  },
+  {
+   "sample": "HG00403",
+   "population": "CHS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.9,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.503,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 254616,
+   "seconds": 9.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.3,
+    "block_paralog": 51.0,
+    "controls": 40.1
+   }
+  },
+  {
+   "sample": "HG00404",
+   "population": "CHS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.21,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.475,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 245804,
+   "seconds": 8.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 26.4,
+    "block_paralog": 54.6,
+    "controls": 38.5
+   }
+  },
+  {
+   "sample": "HG01112",
+   "population": "CLM",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.46,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.435,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 260382,
+   "seconds": 4.8,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 28.0,
+    "block_paralog": 63.3,
+    "controls": 40.9
+   }
+  },
+  {
+   "sample": "HG01113",
+   "population": "CLM",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.39,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.375,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 294595,
+   "seconds": 6.2,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 34.4,
+    "block_paralog": 65.4,
+    "controls": 45.4
+   }
+  },
+  {
+   "sample": "HG02922",
+   "population": "ESN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.3,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.46,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 288812,
+   "seconds": 9.8,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 31.7,
+    "block_paralog": 56.3,
+    "controls": 40.9
+   }
+  },
+  {
+   "sample": "HG02923",
+   "population": "ESN",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.4,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.313,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 267520,
+   "seconds": 9.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 24.1,
+    "block_paralog": 45.8,
+    "controls": 41.2
+   }
+  },
+  {
+   "sample": "HG00171",
+   "population": "FIN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.04,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.547,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 284660,
+   "seconds": 6.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 31.6,
+    "block_paralog": 53.6,
+    "controls": 42.2
+   }
+  },
+  {
+   "sample": "HG00173",
+   "population": "FIN",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.98,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.514,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 239532,
+   "seconds": 5.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 28.2,
+    "block_paralog": 48.2,
+    "controls": 38.4
+   }
+  },
+  {
+   "sample": "HG00096",
+   "population": "GBR",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.59,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.459,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 297129,
+   "seconds": 4.8,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 35.4,
+    "block_paralog": 66.9,
+    "controls": 44.6
+   }
+  },
+  {
+   "sample": "HG00097",
+   "population": "GBR",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.48,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.519,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 263124,
+   "seconds": 6.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 33.2,
+    "block_paralog": 57.4,
+    "controls": 40.5
+   }
+  },
+  {
+   "sample": "NA20845",
+   "population": "GIH",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.82,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.562,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 270972,
+   "seconds": 8.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 30.7,
+    "block_paralog": 51.3,
+    "controls": 43.0
+   }
+  },
+  {
+   "sample": "NA20846",
+   "population": "GIH",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.0,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.494,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 291889,
+   "seconds": 8.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 35.7,
+    "block_paralog": 57.7,
+    "controls": 46.7
+   }
+  },
+  {
+   "sample": "HG02461",
+   "population": "GWD",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.24,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.567,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 300161,
+   "seconds": 6.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 29.6,
+    "block_paralog": 60.5,
+    "controls": 42.4
+   }
+  },
+  {
+   "sample": "HG02462",
+   "population": "GWD",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.06,
+   "gene_cn": 1,
+   "paralog_cn": 2,
+   "total_cn": 3,
+   "expected_fraction": 0.3333333333333333,
+   "baseline_fraction": 0.289,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Three copies of the alpha-globin gene unit, 1 reading HBA2-like and 2 reading HBA1-like at the sites read. That is what the loss of one gene copy on one chromosome gives (the common 3.7 kb and 4.2 kb single-gene deletions); such a deletion usually causes no symptoms in the carrier.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 280969,
+   "seconds": 9.3,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 21.4,
+    "block_paralog": 46.1,
+    "controls": 44.1
+   }
+  },
+  {
+   "sample": "HG01500",
+   "population": "IBS",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.18,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.411,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 264124,
+   "seconds": 8.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 28.6,
+    "block_paralog": 51.4,
+    "controls": 38.3
+   }
+  },
+  {
+   "sample": "HG01501",
+   "population": "IBS",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.13,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.425,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 309915,
+   "seconds": 6.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 33.8,
+    "block_paralog": 61.9,
+    "controls": 46.3
+   }
+  },
+  {
+   "sample": "HG03713",
+   "population": "ITU",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.39,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.522,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 268837,
+   "seconds": 8.8,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 33.8,
+    "block_paralog": 56.0,
+    "controls": 41.0
+   }
+  },
+  {
+   "sample": "HG03714",
+   "population": "ITU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.95,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.517,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 285508,
+   "seconds": 8.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 31.6,
+    "block_paralog": 54.5,
+    "controls": 43.6
+   }
+  },
+  {
+   "sample": "NA18939",
+   "population": "JPT",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.06,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.608,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 258745,
+   "seconds": 9.2,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.6,
+    "block_paralog": 47.9,
+    "controls": 37.2
+   }
+  },
+  {
+   "sample": "NA18940",
+   "population": "JPT",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.02,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.454,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 271945,
+   "seconds": 7.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 28.6,
+    "block_paralog": 53.3,
+    "controls": 40.8
+   }
+  },
+  {
+   "sample": "HG01595",
+   "population": "KHV",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.03,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.497,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 280224,
+   "seconds": 6.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 30.4,
+    "block_paralog": 56.6,
+    "controls": 43.2
+   }
+  },
+  {
+   "sample": "HG01596",
+   "population": "KHV",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.2,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.459,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 270268,
+   "seconds": 7.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 32.0,
+    "block_paralog": 59.7,
+    "controls": 43.6
+   }
+  },
+  {
+   "sample": "NA19017",
+   "population": "LWK",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.05,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.519,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [
+    "HBA2_173384"
+   ],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 314522,
+   "seconds": 4.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 36.1,
+    "block_paralog": 56.9,
+    "controls": 46.0
+   }
+  },
+  {
+   "sample": "NA19019",
+   "population": "LWK",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.92,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.476,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 305082,
+   "seconds": 3.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 32.6,
+    "block_paralog": 60.4,
+    "controls": 47.4
+   }
+  },
+  {
+   "sample": "HG03052",
+   "population": "MSL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.99,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.58,
+   "sites_used": 22,
+   "tracts": [
+    {
+     "first_gene_pos": 171997,
+     "last_gene_pos": 173448,
+     "sites": 3,
+     "mean_fraction": 0.376,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "A run of 3 consecutive sites (chr16:171,997-173,448) reads 0.38 HBA2-like against a usual 0.58: an HBA2 copy carries HBA1-like sequence there.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 292523,
+   "seconds": 9.3,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 31.3,
+    "block_paralog": 54.7,
+    "controls": 43.1
+   }
+  },
+  {
+   "sample": "HG03054",
+   "population": "MSL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.64,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.567,
+   "sites_used": 22,
+   "tracts": [
+    {
+     "first_gene_pos": 171997,
+     "last_gene_pos": 173448,
+     "sites": 3,
+     "mean_fraction": 0.273,
+     "direction": "more_paralog_like"
+    }
+   ],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "A run of 3 consecutive sites (chr16:171,997-173,448) reads 0.27 HBA2-like against a usual 0.57: an HBA2 copy carries HBA1-like sequence there.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 347785,
+   "seconds": 10.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 32.5,
+    "block_paralog": 61.9,
+    "controls": 51.9
+   }
+  },
+  {
+   "sample": "NA19648",
+   "population": "MXL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.79,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.439,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 259329,
+   "seconds": 6.0,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.4,
+    "block_paralog": 52.4,
+    "controls": 42.1
+   }
+  },
+  {
+   "sample": "NA19649",
+   "population": "MXL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.97,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.516,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 251356,
+   "seconds": 7.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.5,
+    "block_paralog": 46.2,
+    "controls": 37.1
+   }
+  },
+  {
+   "sample": "HG01565",
+   "population": "PEL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.31,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.476,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 339772,
+   "seconds": 7.5,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 40.6,
+    "block_paralog": 74.3,
+    "controls": 53.3
+   }
+  },
+  {
+   "sample": "HG01566",
+   "population": "PEL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.01,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.512,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 290787,
+   "seconds": 9.6,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 30.9,
+    "block_paralog": 54.7,
+    "controls": 42.7
+   }
+  },
+  {
+   "sample": "HG01583",
+   "population": "PJL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.33,
+   "gene_cn": 1,
+   "paralog_cn": 2,
+   "total_cn": 3,
+   "expected_fraction": 0.3333333333333333,
+   "baseline_fraction": 0.346,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Three copies of the alpha-globin gene unit, 1 reading HBA2-like and 2 reading HBA1-like at the sites read. That is what the loss of one gene copy on one chromosome gives (the common 3.7 kb and 4.2 kb single-gene deletions); such a deletion usually causes no symptoms in the carrier.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 274050,
+   "seconds": 8.3,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 22.2,
+    "block_paralog": 55.8,
+    "controls": 46.9
+   }
+  },
+  {
+   "sample": "HG01586",
+   "population": "PJL",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.91,
+   "gene_cn": 3,
+   "paralog_cn": 2,
+   "total_cn": 5,
+   "expected_fraction": 0.6,
+   "baseline_fraction": 0.546,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [
+    "HBA2_171997"
+   ],
+   "statements": [
+    "5 copies of the alpha-globin gene unit, 3 reading HBA2-like and 2 reading HBA1-like at the sites read: an extra copy (a duplication or triplication, such as the anti-3.7 kb arrangement).",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 317595,
+   "seconds": 5.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 34.4,
+    "block_paralog": 63.0,
+    "controls": 39.6
+   }
+  },
+  {
+   "sample": "HG00551",
+   "population": "PUR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.16,
+   "gene_cn": 1,
+   "paralog_cn": 2,
+   "total_cn": 3,
+   "expected_fraction": 0.3333333333333333,
+   "baseline_fraction": 0.332,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Three copies of the alpha-globin gene unit, 1 reading HBA2-like and 2 reading HBA1-like at the sites read. That is what the loss of one gene copy on one chromosome gives (the common 3.7 kb and 4.2 kb single-gene deletions); such a deletion usually causes no symptoms in the carrier.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 347131,
+   "seconds": 6.8,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 27.2,
+    "block_paralog": 72.0,
+    "controls": 62.8
+   }
+  },
+  {
+   "sample": "HG00553",
+   "population": "PUR",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.08,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.487,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 294697,
+   "seconds": 7.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 32.8,
+    "block_paralog": 58.8,
+    "controls": 44.9
+   }
+  },
+  {
+   "sample": "HG03642",
+   "population": "STU",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.91,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.561,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 264456,
+   "seconds": 8.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 31.3,
+    "block_paralog": 49.4,
+    "controls": 41.3
+   }
+  },
+  {
+   "sample": "HG03643",
+   "population": "STU",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.48,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.403,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 249246,
+   "seconds": 9.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 20.3,
+    "block_paralog": 52.1,
+    "controls": 41.7
+   }
+  },
+  {
+   "sample": "NA20502",
+   "population": "TSI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 4.0,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.553,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 269627,
+   "seconds": 7.6,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 29.6,
+    "block_paralog": 48.7,
+    "controls": 39.2
+   }
+  },
+  {
+   "sample": "NA20503",
+   "population": "TSI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.73,
+   "gene_cn": 2,
+   "paralog_cn": 2,
+   "total_cn": 4,
+   "expected_fraction": 0.5,
+   "baseline_fraction": 0.465,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 283316,
+   "seconds": 8.4,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 29.9,
+    "block_paralog": 55.0,
+    "controls": 45.5
+   }
+  },
+  {
+   "sample": "NA18486",
+   "population": "YRI",
+   "status": "called",
+   "reason": "pooled counts at the sites read against the copy numbers",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 2.9,
+   "gene_cn": 1,
+   "paralog_cn": 2,
+   "total_cn": 3,
+   "expected_fraction": 0.3333333333333333,
+   "baseline_fraction": 0.373,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "Three copies of the alpha-globin gene unit, 1 reading HBA2-like and 2 reading HBA1-like at the sites read. That is what the loss of one gene copy on one chromosome gives (the common 3.7 kb and 4.2 kb single-gene deletions); such a deletion usually causes no symptoms in the carrier.",
+    "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+   ],
+   "slice_bytes": 266849,
+   "seconds": 6.9,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 21.4,
+    "block_paralog": 41.4,
+    "controls": 43.3
+   }
+  },
+  {
+   "sample": "NA18488",
+   "population": "YRI",
+   "status": "no_call",
+   "reason": "the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another",
+   "gene_copies_estimate": null,
+   "paralog_copies_estimate": null,
+   "total_copies_estimate": 3.4,
+   "gene_cn": null,
+   "paralog_cn": null,
+   "total_cn": null,
+   "expected_fraction": null,
+   "baseline_fraction": 0.204,
+   "sites_used": 22,
+   "tracts": [],
+   "shifted_sites": [],
+   "statements": [
+    "The alpha-globin genes could not be called from this alignment: the depth and the pooled fraction fit no whole number of copies of each locus clearly better than another. This is not a negative result."
+   ],
+   "slice_bytes": 234637,
+   "seconds": 9.7,
+   "depth": {
+    "gene_unique": null,
+    "paralog_unique": null,
+    "block_gene": 20.2,
+    "block_paralog": 40.8,
+    "controls": 35.8
+   }
+  }
+ ],
+ "hg002": {
+  "sample": "HG002",
+  "population": "GIAB",
+  "status": "called",
+  "reason": "pooled counts at the sites read against the copy numbers",
+  "gene_copies_estimate": null,
+  "paralog_copies_estimate": null,
+  "total_copies_estimate": 3.63,
+  "gene_cn": 2,
+  "paralog_cn": 2,
+  "total_cn": 4,
+  "expected_fraction": 0.5,
+  "baseline_fraction": 0.559,
+  "sites_used": 22,
+  "tracts": [],
+  "shifted_sites": [],
+  "statements": [
+   "Four copies of the alpha-globin gene unit, 2 reading HBA2-like and 2 reading HBA1-like at the sites read: the usual arrangement.",
+   "This reading counts copies. It does not look for point variants of HBA1 or HBA2 (hemoglobin Constant Spring and others) or name deletions such as --SEA."
+  ],
+  "slice_bytes": 253639,
+  "seconds": 3.6,
+  "depth": {
+   "gene_unique": null,
+   "paralog_unique": null,
+   "block_gene": 28.7,
+   "block_paralog": 52.9,
+   "controls": 45.0
+  },
+  "truth": {
+   "source": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/ (md5 of every file checked against GIAB's checksum.md5)",
+   "benchmark_region": "HBA2 1,890 of 1,890 bases and HBA1 868 of 868 (small-variant and structural-variant sets)",
+   "variants": "HBA2: 6 homozygous SNVs (1 exonic); HBA1: none; no structural variant in either gene",
+   "reading": "no structural variant in either gene is consistent with the usual four copies, but the benchmark does not state a copy number: HG002 validates the negative behavior only"
+  }
+ },
+ "per_site": [
+  {
+   "site_id": "HBA2_171997",
+   "gene_pos": 171997,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.51,
+   "q1": 0.446,
+   "q3": 0.529,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_172240",
+   "gene_pos": 172240,
+   "used_by_the_reader": false,
+   "genomes": 34,
+   "median_fraction": 0.516,
+   "q1": 0.477,
+   "q3": 0.6,
+   "share_beyond_0.2": 0.206
+  },
+  {
+   "site_id": "HBA2_172417",
+   "gene_pos": 172417,
+   "used_by_the_reader": false,
+   "genomes": 34,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "share_beyond_0.2": 1.0
+  },
+  {
+   "site_id": "HBA2_172418",
+   "gene_pos": 172418,
+   "used_by_the_reader": false,
+   "genomes": 34,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "share_beyond_0.2": 1.0
+  },
+  {
+   "site_id": "HBA2_172870",
+   "gene_pos": 172870,
+   "used_by_the_reader": false,
+   "genomes": 34,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "share_beyond_0.2": 1.0
+  },
+  {
+   "site_id": "HBA2_173384",
+   "gene_pos": 173384,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.511,
+   "q1": 0.447,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.088
+  },
+  {
+   "site_id": "HBA2_173448",
+   "gene_pos": 173448,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.495,
+   "q1": 0.438,
+   "q3": 0.525,
+   "share_beyond_0.2": 0.088
+  },
+  {
+   "site_id": "HBA2_173615",
+   "gene_pos": 173615,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.494,
+   "q1": 0.463,
+   "q3": 0.526,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173619",
+   "gene_pos": 173619,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.506,
+   "q1": 0.475,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173621",
+   "gene_pos": 173621,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.508,
+   "q1": 0.472,
+   "q3": 0.533,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173623",
+   "gene_pos": 173623,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.507,
+   "q1": 0.465,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173626",
+   "gene_pos": 173626,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.503,
+   "q1": 0.454,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173632",
+   "gene_pos": 173632,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.497,
+   "q1": 0.46,
+   "q3": 0.533,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173633",
+   "gene_pos": 173633,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.497,
+   "q1": 0.468,
+   "q3": 0.544,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173644",
+   "gene_pos": 173644,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.49,
+   "q1": 0.451,
+   "q3": 0.528,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173645",
+   "gene_pos": 173645,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.486,
+   "q1": 0.449,
+   "q3": 0.532,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173647",
+   "gene_pos": 173647,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.517,
+   "q1": 0.469,
+   "q3": 0.551,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173649",
+   "gene_pos": 173649,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.5,
+   "q1": 0.463,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173662",
+   "gene_pos": 173662,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.506,
+   "q1": 0.478,
+   "q3": 0.556,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173664",
+   "gene_pos": 173664,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.478,
+   "q1": 0.449,
+   "q3": 0.533,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173672",
+   "gene_pos": 173672,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.53,
+   "q1": 0.493,
+   "q3": 0.569,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173673",
+   "gene_pos": 173673,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.506,
+   "q1": 0.469,
+   "q3": 0.542,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173676",
+   "gene_pos": 173676,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.497,
+   "q1": 0.456,
+   "q3": 0.532,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173677",
+   "gene_pos": 173677,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.508,
+   "q1": 0.47,
+   "q3": 0.537,
+   "share_beyond_0.2": 0.029
+  },
+  {
+   "site_id": "HBA2_173679",
+   "gene_pos": 173679,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.525,
+   "q1": 0.494,
+   "q3": 0.566,
+   "share_beyond_0.2": 0.0
+  },
+  {
+   "site_id": "HBA2_173707",
+   "gene_pos": 173707,
+   "used_by_the_reader": false,
+   "genomes": 34,
+   "median_fraction": 0.0,
+   "q1": 0.0,
+   "q3": 0.0,
+   "share_beyond_0.2": 1.0
+  },
+  {
+   "site_id": "HBA2_173726",
+   "gene_pos": 173726,
+   "used_by_the_reader": true,
+   "genomes": 34,
+   "median_fraction": 0.514,
+   "q1": 0.475,
+   "q3": 0.548,
+   "share_beyond_0.2": 0.0
+  }
+ ],
+ "limits": [
+  "No genome of the panel is known to carry a pathogenic structure, so the panel shows the reader's NEGATIVE behavior, its copy-number spread and whatever variation turns up, not its sensitivity.",
+  "No orthogonal copy-number truth exists for these genomes: a copy-number call is checked against the pooled fraction it must produce, not against a laboratory result.",
+  "HG002 is read beside GIAB's benchmarks as stated in its record; where no benchmark covers the locus it is reported, not scored.",
+  "Single-base differences only; indels that tell the loci apart, variants the two share and each gene's unique half (where it has one) are read only as stated in the module."
+ ]
+}

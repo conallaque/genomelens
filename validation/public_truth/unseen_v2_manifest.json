@@ -1,0 +1,16 @@
+{
+ "schema": "public_truth_unseen_manifest/2",
+ "name": "unseen-v2",
+ "sealed": "2026-12-06",
+ "what": "Second unseen PGx set, replacing the spent unseen-v1: 30 HPRC release-2 samples with a DRAGEN 3.7.6 hg38 gVCF, truth computed from phased assemblies (NOT lab-typed). Not in the GeT-RM list, the development or held-out sets, unseen-v1, or any first-degree relative of those; pairwise unrelated.",
+ "n_samples": 30,
+ "sample_id_list_sha256": "ada826fd2f0e1916f663576ad1f0e38a4b5ff92cea235be898aa5626ce5ad63c",
+ "selection": "hash-ordered within superpopulation quota (AFR 8, EAS 8 with 4 KHV, AMR 5, SAS 5, EUR 4); key sha256('unseen-v2:'+id)",
+ "definitions_sha256": "c126ed657f8a31bc3e51193ba9016d34345feb715cb96c022e36a00fd245ac48",
+ "sample_gene_pairs": 300,
+ "called": 291,
+ "excluded_unresolved": 9,
+ "truth_file_sha256": "ccae594866cb4cb6d39157b5415b5ff45867f7644cd179a5a0fdd09bab01ec03",
+ "sealed_outside_repo": "the sample IDs, the truth and every result are kept outside the repository; only this hash manifest is committed. The ID list goes to the lane that rebuilds the 1000 Genomes haplotype tables, for exclusion only.",
+ "score_once": "The first score on a program version is the claim; any later fix made after seeing it spends the set."
+}

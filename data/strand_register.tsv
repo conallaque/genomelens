@@ -1,0 +1,50 @@
+rsid	gene	plus_ref	plus_alt	coding_change	basis
+rs1801133	MTHFR	G	A	c.665C>T (C677T)	dbSNP build 157: GRCh38 plus-strand reference G, MANE NM_005957.5:c.665C>T, so MTHFR is a minus-strand gene and the 677T allele is plus-strand A
+rs1801131	MTHFR	T	G	c.1286A>C (A1298C)	dbSNP build 157: GRCh38 plus-strand reference T, MANE NM_005957.5:c.1286A>C, so the 1298C allele is plus-strand G
+rs3892097	CYP2D6	C	T	1846G>A (*4, splice defect)	dbSNP build 157: GRCh38 plus-strand reference C; CYP2D6 lies on the minus strand (pgx/core.py), so the *4 allele (coding G>A) is plus-strand T, the effect allele pgx/core.py counts
+rs1801260	CLOCK	A	G	c.*213T>C (3111T>C)	dbSNP build 157: GRCh38 plus-strand reference A, MANE NM_004898.4:c.*213T>C, so the 3111C (evening) allele is plus-strand G
+rs4880	SOD2	A	G	c.47T>C (Val16Ala)	dbSNP build 157: GRCh38 plus-strand reference A, MANE NM_000636.4:c.47T>C = p.Val16Ala, so Val16 is plus-strand A and Ala16 is plus-strand G
+rs10033464	KCNN3	T	G		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate G
+rs10069690	TERT	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T
+rs1050450	GPX1	G	A	c.599C>T (Pro198Leu; p.Pro200Leu in the MANE protein)	dbSNP build 157: GRCh38 plus-strand reference G, MANE NM_000581.4:c.599C>T, so GPX1 is a minus-strand gene and the Leu198 allele is plus-strand A, the letter wellness/nutrition.py and wellness/core.py count
+rs1800566	NQO1	G	A	c.559C>T (Pro187Ser)	dbSNP build 157: GRCh38 plus-strand reference G, MANE NM_000903.3:c.559C>T, so NQO1 is a minus-strand gene and the Ser187 allele is plus-strand A, the letter wellness/nutrition.py counts
+rs6983267	8q24 (MYC enhancer region)	G	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate T; counted by hand in urologic.py
+rs1893590	ABCG1	A	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference A and the one registered alternate C; counted by hand in metal_oxidative.py
+rs5751876	ADORA2A	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in core.py, interactions.py, nutrition.py, traits.py
+rs2066853	AHR	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in detox.py
+rs671	ALDH2	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in addiction_genetics.py, interactions.py, nutrition.py, traits.py
+rs429358	APOE	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in bloodwork.py, core.py, interactions.py, nutrition.py
+rs7412	APOE	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in bloodwork.py, core.py, interactions.py, nutrition.py
+rs7501331	BCMO1	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in core.py, nutrition.py
+rs1006737	CACNA1C	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in neurochemistry.py
+rs16969968	CHRNA5	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in addiction_genetics.py, neurochemistry.py, traits.py
+rs2023239	CNR1	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in addiction_genetics.py
+rs4680	COMT	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in exercise.py, exercise_advanced.py, interactions.py, neurochemistry.py
+rs2031920	CYP2E1	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in addiction_genetics.py
+rs225014	DIO2	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in core.py, traits.py
+rs1051740	EPHX1	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in detox.py
+rs1799963	F2	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in interactions.py
+rs324420	FAAH	C	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate A; counted by hand in addiction_genetics.py
+rs174546	FADS1	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in core.py
+rs174547	FADS1	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in core.py, nutrition.py, supplements.py
+rs2802292	FOXO3	G	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate T; counted by hand in core.py, traits.py
+rs601338	FUT2	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in blood_type.py, immunogenetics.py, nutrition.py
+rs602662	FUT2	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in bloodwork.py, core.py, supplements.py
+rs1050828	G6PD	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in immunogenetics.py, metal_oxidative.py
+rs7454108	HLA-DQB1	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in gut_health.py, nutrition.py
+rs10455872	LPA	A	G		dbSNP build 157: biallelic, GRCh38 plus-strand reference A and the one registered alternate G; counted by hand in interactions.py
+rs3798220	LPA	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in interactions.py
+rs3736228	LRP5	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in traits.py
+rs34637584	LRRK2	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in metal_oxidative.py
+rs182549	MCM6	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in traits.py
+rs8052394	MT1A	A	G		dbSNP build 157: biallelic, GRCh38 plus-strand reference A and the one registered alternate G; counted by hand in detox.py, metal_oxidative.py
+rs1495741	NAT2	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in interactions.py
+rs1799929	NAT2	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in nutrition_advanced.py
+rs2066844	NOD2	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in interactions.py
+rs1799971	OPRM1	A	G		dbSNP build 157: biallelic, GRCh38 plus-strand reference A and the one registered alternate G; counted by hand in addiction_genetics.py, exercise.py, neurochemistry.py
+rs7946	PEMT	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in nutrition.py
+rs2230912	PER3	A	G		dbSNP build 157: biallelic, GRCh38 plus-strand reference A and the one registered alternate G; counted by hand in traits.py
+rs1799990	PRNP	A	G		dbSNP build 157: biallelic, GRCh38 plus-strand reference A and the one registered alternate G; counted by hand in immunogenetics.py
+rs10246939	TAS2R38	T	C		dbSNP build 157: biallelic, GRCh38 plus-strand reference T and the one registered alternate C; counted by hand in traits.py
+rs10427255	TGFBR2 region	C	T		dbSNP build 157: biallelic, GRCh38 plus-strand reference C and the one registered alternate T; counted by hand in polygenic_traits.py, traits.py
+rs1800629	TNF	G	A		dbSNP build 157: biallelic, GRCh38 plus-strand reference G and the one registered alternate A; counted by hand in nutrition_advanced.py

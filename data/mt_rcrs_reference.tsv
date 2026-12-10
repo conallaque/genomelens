@@ -1,0 +1,23 @@
+pos	ref_base	accession	assembly	source	retrieved	seq_length	seq_sha256	used_by	declared_ancestral	declared_derived	rcrs_carries	validation_status	notes
+489	T	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T489C	T	C	ancestral	validated	
+4216	T	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A4216G;T4216C	A,T	C,G	ancestral	validated	
+4529	A	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T4529A	T	A	derived	validated	
+4580	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	C4580T;G4580A	C,G	A,T	ancestral	validated	
+4917	A	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A4917G	A	G	ancestral	validated	
+6221	T	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T6221C	T	C	ancestral	validated	
+7028	C	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	C7028T;T7028C	C,T	C	derived	validated	
+8994	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	G8994A	G	A	ancestral	validated	
+9055	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T9055A	T	A		unvalidated	rCRS carries G, which is neither the declared ancestral (T) nor derived (A) allele
+10398	A	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A10398G	A	G	ancestral	validated	
+10400	C	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A10400G;C10400T	A,C	G,T	ancestral	validated	
+10463	T	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T10463C	T	C	ancestral	validated	
+11251	A	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A11251G	A	G	ancestral	validated	
+12308	A	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A12308G	A	G	ancestral	validated	
+12705	C	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	C12705T	T	C	derived	validated	
+13368	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	G13368A	G	A	ancestral	validated	
+13708	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	G13708A	G	A	ancestral	validated	
+14766	C	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T14766C	T	C	derived	validated	
+14905	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	G14905A	G	A	ancestral	validated	
+15607	A	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	A15607G	A	G	ancestral	validated	
+15928	G	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	G15928A	G	A	ancestral	validated	
+16223	C	NC_012920.1	rCRS	NCBI efetch	2026-09-12	16569	f156ff3f65bbcc80c7ebb9936dceb96b1477b4f8f535c4e1dbe7baea225cbc66	T16223C	T	C	derived	validated	

@@ -1,0 +1,3353 @@
+{
+ "audited": "2026-10-05",
+ "criteria": [
+  "genotype birth yield",
+  "penetrance",
+  "assay sensitivity",
+  "usual-care detection timing",
+  "changed-action probability",
+  "absolute outcome difference",
+  "utilities",
+  "costs"
+ ],
+ "rows": [
+  {
+   "rank": 1,
+   "condition": "Autosomal dominant polycystic kidney disease",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 2,
+   "condition": "Noonan syndrome (RASopathy)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 3,
+   "condition": "Alpha-1 antitrypsin deficiency",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 4,
+   "condition": "Hereditary spherocytosis",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 5,
+   "condition": "Long QT syndrome (congenital)",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "derived from printed numbers",
+    "utilities": "derived from printed numbers",
+    "costs": "partial (proxy or incomplete)"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "surveillance_years",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 6,
+   "condition": "Cystic fibrosis",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 7,
+   "condition": "Charcot-Marie-Tooth disease",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 8,
+   "condition": "Neurofibromatosis type 1",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 9,
+   "condition": "Retinitis pigmentosa (non-syndromic)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 10,
+   "condition": "Sickle cell disease",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 11,
+   "condition": "Li-Fraumeni syndrome",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "partial (proxy or incomplete)",
+    "usual-care detection timing": "partial (proxy or incomplete)",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "sourced",
+    "utilities": "partial (proxy or incomplete)",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "utilities"
+   ],
+   "assumed_in_the_model": [
+    "uptake_adult",
+    "age_child_cancer_death",
+    "years_lost_child_cancer_death",
+    "adult_effect_retained",
+    "future_cancer_life_factor",
+    "age_adult_cancer_death",
+    "years_lost_adult_cancer_death",
+    "age_adult_cancer_dx",
+    "horizon_age",
+    "fp_workup_cost",
+    "counselling_cost",
+    "overdx_ratio",
+    "result_anxiety_qaly",
+    "surveillance_disutility_year",
+    "panel_cost_share_to_tp53"
+   ]
+  },
+  {
+   "rank": 12,
+   "condition": "Combined methylmalonic acidemia and homocystinuria",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 13,
+   "condition": "Primary congenital hypothyroidism",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 14,
+   "condition": "Hemophilia A",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 15,
+   "condition": "Fragile X syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 16,
+   "condition": "Duchenne and Becker muscular dystrophy",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 17,
+   "condition": "Marfan syndrome",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "partial (proxy or incomplete)",
+    "usual-care detection timing": "sourced, sources conflict",
+    "changed-action probability": "sourced, sources conflict",
+    "absolute outcome difference": "partial (proxy or incomplete)",
+    "utilities": "sourced, sources conflict",
+    "costs": "sourced, sources conflict"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "residual_dissection",
+    "ppv",
+    "case_fatality",
+    "post_dissection_decrement",
+    "screening_qaly_harm",
+    "echo_cost",
+    "clinic_visit_cost",
+    "drug_cost_year",
+    "counselling_cost",
+    "share_known_family"
+   ]
+  },
+  {
+   "rank": 18,
+   "condition": "Hereditary hemorrhagic telangiectasia",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "partial (proxy or incomplete)",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced, sources conflict",
+    "absolute outcome difference": "sourced, sources conflict",
+    "utilities": "partial (proxy or incomplete)",
+    "costs": "sourced, sources conflict"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "severity_undiagnosed",
+    "p_event_before_dx_pavm",
+    "eff_embolization",
+    "age_event_pavm",
+    "years_after_event_pavm",
+    "p_death_pavm_event",
+    "loss_per_year_pavm_survivor",
+    "p_bavm_smad4",
+    "p_ich_untreated",
+    "p_ich_before_dx",
+    "p_treat_bavm",
+    "eff_bavm_treatment",
+    "age_ich",
+    "years_after_ich",
+    "p_death_ich",
+    "loss_per_year_other_ich",
+    "n_ttce",
+    "n_ttce_usual_care",
+    "mean_age_screens",
+    "ct_false_positive_per_carrier",
+    "ct_per_pavm",
+    "mean_age_ct",
+    "n_brain_mri",
+    "n_brain_mri_usual_care",
+    "p_sedation_mri",
+    "cost_sedation",
+    "mean_age_mri",
+    "embol_sessions",
+    "mean_age_embolization",
+    "cost_bavm_treatment",
+    "mean_age_bavm_treatment",
+    "qaly_loss_bavm_worsening",
+    "child_follow_years",
+    "adult_visit_per_year",
+    "horizon",
+    "cost_confirmation_counselling",
+    "share_recoverable_early_mgmt",
+    "cost_early_mgmt_shift",
+    "harm_qaly_per_child_ct",
+    "harm_qaly_per_sedated_mri",
+    "harm_qaly_result_anxiety",
+    "harm_qaly_embolization",
+    "share_known_family"
+   ]
+  },
+  {
+   "rank": 19,
+   "condition": "Tuberous sclerosis complex",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "sourced",
+    "utilities": "sourced",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance"
+   ],
+   "assumed_in_the_model": [
+    "share_unrecognised",
+    "epilepsy_share",
+    "trial_weight",
+    "qaly_per_dre_avoided",
+    "qaly_per_spasms_avoided",
+    "eeg_monitoring_cost",
+    "vigabatrin_cost",
+    "dre_cost_pv",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 20,
+   "condition": "Stargardt disease",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 21,
+   "condition": "Prader-Willi syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 22,
+   "condition": "Stickler syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 23,
+   "condition": "Primary ciliary dyskinesia",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 24,
+   "condition": "Myotonic dystrophy type 1 (incl. congenital)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 25,
+   "condition": "Primary carnitine deficiency",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 26,
+   "condition": "CHARGE syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 27,
+   "condition": "Familial adenomatous polyposis",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "near: researched, gaps listed",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "partial (proxy or incomplete)",
+    "assay sensitivity": "derived from printed numbers",
+    "usual-care detection timing": "partial (proxy or incomplete)",
+    "changed-action probability": "missing (searched, not found)",
+    "absolute outcome difference": "derived from printed numbers",
+    "utilities": "proxy (analogous condition)",
+    "costs": "proxy (analogous condition)"
+   },
+   "missing": [
+    "changed-action probability"
+   ],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "usual-care detection timing"
+   ],
+   "assumed_in_the_model": [
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 28,
+   "condition": "Spinal muscular atrophy (5q, SMN1)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 29,
+   "condition": "Rett syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 30,
+   "condition": "Alpha-thalassemia (HbH disease / Hb Bart)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 31,
+   "condition": "PRRT2-related infantile epilepsy / paroxysmal movement",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 32,
+   "condition": "Cornelia de Lange syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 33,
+   "condition": "Sotos syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 34,
+   "condition": "Osteogenesis imperfecta",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 35,
+   "condition": "Catecholaminergic polymorphic ventricular tachycardia",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "sourced, sources conflict",
+    "usual-care detection timing": "sourced, sources conflict",
+    "changed-action probability": "sourced, sources conflict",
+    "absolute outcome difference": "derived from printed numbers",
+    "utilities": "proxy (analogous condition)",
+    "costs": "partial (proxy or incomplete)"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "lifetime_multiplier",
+    "qaly_loss_per_death",
+    "surveillance_years",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 36,
+   "condition": "Beckwith-Wiedemann spectrum",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 37,
+   "condition": "Fabry disease",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 38,
+   "condition": "Angelman syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 39,
+   "condition": "SCN1A-related epilepsy (Dravet / GEFS+)",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "near: researched, gaps listed",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "derived from printed numbers",
+    "assay sensitivity": "derived from printed numbers",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "missing (searched, not found)",
+    "utilities": "sourced",
+    "costs": "sourced"
+   },
+   "missing": [
+    "absolute outcome difference"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "utility_gain_per_year",
+    "preventable_share",
+    "confirmation_cost",
+    "monitoring_cost",
+    "drug_cost_year"
+   ]
+  },
+  {
+   "rank": 40,
+   "condition": "MCAD deficiency",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 41,
+   "condition": "Hirschsprung disease",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 42,
+   "condition": "Pendred syndrome / SLC26A4 hearing loss",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 43,
+   "condition": "Classic congenital adrenal hyperplasia (21-OH)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 44,
+   "condition": "Retinoblastoma",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "sourced",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "sourced",
+    "utilities": "sourced",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "qaly_loss_per_enucleation",
+    "death_preventable_share",
+    "qaly_loss_per_death",
+    "surveillance_cost",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 45,
+   "condition": "X-linked adrenoleukodystrophy",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 46,
+   "condition": "Oculocutaneous albinism",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 47,
+   "condition": "KCNQ2-related disorders",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 48,
+   "condition": "Cerebrotendinous xanthomatosis",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "proxy (analogous condition)",
+    "assay sensitivity": "proxy (analogous condition)",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "derived from printed numbers",
+    "absolute outcome difference": "sourced",
+    "utilities": "proxy (analogous condition)",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "start_age",
+    "horizon",
+    "qaly_gain",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 49,
+   "condition": "Smith-Lemli-Opitz syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 50,
+   "condition": "Hereditary fructose intolerance",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 51,
+   "condition": "Classical Ehlers-Danlos syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 52,
+   "condition": "X-linked hypophosphatemia",
+   "basis": "researched model",
+   "engine": "modelled_not_wired",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "sourced",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "sourced",
+    "utilities": "sourced",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "share_attributable",
+    "qaly_per_sds",
+    "early_start_age",
+    "therapy_cost_year",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 53,
+   "condition": "Autosomal recessive polycystic kidney disease",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 54,
+   "condition": "Hemophilia B",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 55,
+   "condition": "Childhood-onset mitochondrial respiratory chain disorders",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 56,
+   "condition": "Achondroplasia",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 57,
+   "condition": "Usher syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 58,
+   "condition": "GLUT1 deficiency syndrome",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "near: researched, gaps listed",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "derived from printed numbers",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "missing (searched, not found)",
+    "utilities": "proxy (analogous condition)",
+    "costs": "proxy (analogous condition)"
+   },
+   "missing": [
+    "absolute outcome difference"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "efficacy_share",
+    "counselling_cost"
+   ]
+  },
+  {
+   "rank": 59,
+   "condition": "Phenylketonuria (PAH deficiency)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 60,
+   "condition": "Smith-Magenis syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 61,
+   "condition": "Biotinidase deficiency",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 62,
+   "condition": "Pompe disease",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 63,
+   "condition": "Classic galactosemia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 64,
+   "condition": "Wilson disease",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "sourced",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "derived from printed numbers",
+    "utilities": "sourced",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "horizon"
+   ]
+  },
+  {
+   "rank": 65,
+   "condition": "Achromatopsia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 66,
+   "condition": "Gorlin syndrome (basal cell nevus syndrome)",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "partial (proxy or incomplete)",
+    "utilities": "partial (proxy or incomplete)",
+    "costs": "partial (proxy or incomplete)"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "shift_to_localised",
+    "qaly_loss_rt_exposure",
+    "qaly_loss_mb_death",
+    "morbidity_reduction_earlier_detection",
+    "bcc_disutility_per_year",
+    "bcc_early_effect",
+    "bcc_count_sufu",
+    "bcc_start_age",
+    "usual_derm_start_age",
+    "derm_visit_cost",
+    "p_sedation",
+    "sedation_harm_qaly",
+    "counselling_cost",
+    "jaw_qaly_gain",
+    "dental_cost_per_year",
+    "horizon",
+    "share_known_family",
+    "bcc_early_effect_sufu"
+   ]
+  },
+  {
+   "rank": 67,
+   "condition": "Kabuki syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 68,
+   "condition": "NF2-related schwannomatosis",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 69,
+   "condition": "Leber congenital amaurosis",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "partial (proxy or incomplete)",
+    "usual-care detection timing": "sourced, sources conflict",
+    "changed-action probability": "partial (proxy or incomplete)",
+    "absolute outcome difference": "partial (proxy or incomplete)",
+    "utilities": "sourced",
+    "costs": "partial (proxy or incomplete)"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "disc",
+    "horizon",
+    "p_confirm",
+    "p_accept",
+    "p_ind",
+    "p_u_treat",
+    "a_s",
+    "k_vf_loss",
+    "w_vf",
+    "d_child",
+    "harm_early",
+    "ae_qaly_loss",
+    "anxiety_qaly_loss",
+    "c_admin",
+    "c_workup",
+    "c_ae",
+    "durability",
+    "p_late_treat",
+    "f_late"
+   ]
+  },
+  {
+   "rank": 70,
+   "condition": "Von Hippel-Lindau disease",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "sourced",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "derived from printed numbers",
+    "utilities": "proxy (analogous condition)",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "morbidity_qaly_loss",
+    "horizon"
+   ]
+  },
+  {
+   "rank": 71,
+   "condition": "VLCAD deficiency",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 72,
+   "condition": "Glutaric acidemia type I",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 73,
+   "condition": "Galactokinase deficiency",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 74,
+   "condition": "Metachromatic leukodystrophy",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 75,
+   "condition": "Friedreich ataxia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 76,
+   "condition": "Ataxia-telangiectasia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 77,
+   "condition": "Aniridia (PAX6-related)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 78,
+   "condition": "Waardenburg syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 79,
+   "condition": "Leigh syndrome (mtDNA and nuclear)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 80,
+   "condition": "CDKL5 deficiency disorder",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 81,
+   "condition": "Gaucher disease",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 82,
+   "condition": "Severe combined immunodeficiency (SCID)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 83,
+   "condition": "Citrin deficiency (citrullinemia type II)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 84,
+   "condition": "Methylmalonic acidemia (mut, cblA, cblB)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 85,
+   "condition": "Short-chain acyl-CoA dehydrogenase deficiency",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 86,
+   "condition": "Congenital hyperinsulinism",
+   "basis": "researched model",
+   "engine": "modelled_not_wired",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "partial (proxy or incomplete)",
+    "usual-care detection timing": "sourced, sources conflict",
+    "changed-action probability": "partial (proxy or incomplete)",
+    "absolute outcome difference": "sourced, sources conflict",
+    "utilities": "partial (proxy or incomplete)",
+    "costs": "sourced, sources conflict"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "disc",
+    "horizon",
+    "median_days_expert_care",
+    "delay_saturation_days",
+    "p_onset_after_return",
+    "penetrance",
+    "p_confirm",
+    "p_act",
+    "rd_ndi",
+    "w_causal",
+    "sev_share",
+    "dec_severe",
+    "dec_mild",
+    "anxiety_qaly_loss",
+    "p_subtotal_avoided",
+    "c_counsel",
+    "c_early_action",
+    "c_surgery",
+    "c_dm_year"
+   ]
+  },
+  {
+   "rank": 87,
+   "condition": "Hereditary multiple osteochondromas",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 88,
+   "condition": "Nephronophthisis",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 89,
+   "condition": "Hereditary angioedema (C1-inhibitor deficiency)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 90,
+   "condition": "Beta-thalassemia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 91,
+   "condition": "Ornithine transcarbamylase deficiency",
+   "basis": "researched model",
+   "engine": "modelled_not_wired",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "sourced, sources conflict",
+    "utilities": "sourced",
+    "costs": "partial (proxy or incomplete)"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "absolute outcome difference",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "male_birth_fraction",
+    "p_act",
+    "early_effect_ndi",
+    "causal_weight",
+    "p_prevent_fc",
+    "p_prevent_late",
+    "p_tx_usual",
+    "early_start_male",
+    "early_start_female",
+    "tx_disutility",
+    "anxiety_qaly",
+    "u_norm",
+    "horizon",
+    "confirm_cost",
+    "monitor_cost_year",
+    "monitor_years",
+    "counselling_cost",
+    "cost_crisis_neonatal",
+    "crisis_avoided_share",
+    "cost_crisis_late",
+    "crisis_avoided_share_late",
+    "p_lt"
+   ]
+  },
+  {
+   "rank": 92,
+   "condition": "Pyridoxine-dependent epilepsy (ALDH7A1)",
+   "basis": "researched model",
+   "engine": "modelled_not_wired",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "partial (proxy or incomplete)",
+    "usual-care detection timing": "sourced, sources conflict",
+    "changed-action probability": "partial (proxy or incomplete)",
+    "absolute outcome difference": "sourced, sources conflict",
+    "utilities": "partial (proxy or incomplete)",
+    "costs": "partial (proxy or incomplete)"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "assumed_in_the_model": [
+    "disc",
+    "horizon",
+    "pen",
+    "p_adh_s",
+    "w_causal",
+    "d_mid",
+    "seiz_disutil",
+    "p_death_pre_dx",
+    "u_life",
+    "p_treat_nonpen",
+    "diet_disutil",
+    "years_lrt",
+    "anx_qaly",
+    "p_panel_usual",
+    "c_pyr_year",
+    "c_formula_year",
+    "c_arg_year",
+    "c_dietitian_year",
+    "hosp_ep_slow",
+    "share_nonedu"
+   ]
+  },
+  {
+   "rank": 93,
+   "condition": "Aromatic L-amino acid decarboxylase deficiency",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced, sources conflict",
+    "penetrance": "sourced, sources conflict",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced, sources conflict",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "sourced",
+    "utilities": "sourced, sources conflict",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [
+    "genotype birth yield",
+    "penetrance",
+    "usual-care detection timing",
+    "utilities"
+   ],
+   "assumed_in_the_model": [
+    "disc",
+    "horizon",
+    "p_confirm",
+    "p_ind",
+    "a_s",
+    "w_uk",
+    "k_age",
+    "lag",
+    "w_care",
+    "ae_qaly_loss",
+    "anxiety_qaly_loss",
+    "c_ae",
+    "c_workup",
+    "c_odyssey"
+   ]
+  },
+  {
+   "rank": 94,
+   "condition": "Argininosuccinic aciduria",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 95,
+   "condition": "Alagille syndrome",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 96,
+   "condition": "Joubert syndrome",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 97,
+   "condition": "3-Methylcrotonyl-CoA carboxylase deficiency",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 98,
+   "condition": "Mucopolysaccharidosis type I (Hurler/Scheie)",
+   "basis": "no model",
+   "engine": "awaiting_calculation",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 99,
+   "condition": "Neonatal diabetes mellitus (KATP and other genes)",
+   "basis": "researched model",
+   "engine": "modeled",
+   "grade": "research grade (practical)",
+   "core_inputs": {
+    "genotype birth yield": "sourced",
+    "penetrance": "sourced",
+    "assay sensitivity": "sourced",
+    "usual-care detection timing": "sourced",
+    "changed-action probability": "sourced",
+    "absolute outcome difference": "derived from printed numbers",
+    "utilities": "sourced",
+    "costs": "sourced"
+   },
+   "missing": [],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": [
+    "qaly_loss_dka",
+    "monitoring_cost"
+   ]
+  },
+  {
+   "rank": 100,
+   "condition": "Epidermolysis bullosa (inherited; all types)",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 101,
+   "condition": "Familial hypercholesterolemia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 102,
+   "condition": "Multiple endocrine neoplasia type 2",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 103,
+   "condition": "Nonsyndromic hypertrophic cardiomyopathy",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 104,
+   "condition": "Infantile Krabbe disease",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 105,
+   "condition": "Mucopolysaccharidosis type II",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modelled_not_wired",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 106,
+   "condition": "Guanidinoacetate methyltransferase deficiency",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 107,
+   "condition": "Maple syrup urine disease",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 108,
+   "condition": "Homocystinuria due to CBS deficiency",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 109,
+   "condition": "Tyrosinemia type I",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  },
+  {
+   "rank": 110,
+   "condition": "Propionic acidemia",
+   "basis": "analyst scenario (all numbers assumed)",
+   "engine": "modeled",
+   "grade": "not research grade",
+   "core_inputs": {
+    "genotype birth yield": "not researched",
+    "penetrance": "not researched",
+    "assay sensitivity": "not researched",
+    "usual-care detection timing": "not researched",
+    "changed-action probability": "not researched",
+    "absolute outcome difference": "not researched",
+    "utilities": "not researched",
+    "costs": "not researched"
+   },
+   "missing": [
+    "genotype birth yield",
+    "penetrance",
+    "assay sensitivity",
+    "usual-care detection timing",
+    "changed-action probability",
+    "absolute outcome difference",
+    "utilities",
+    "costs"
+   ],
+   "partial_or_conflicting": [],
+   "assumed_in_the_model": []
+  }
+ ],
+ "tally": {
+  "analyst scenario (all numbers assumed) | not research grade": 50,
+  "no model | not research grade": 39,
+  "researched model | research grade (practical)": 18,
+  "researched model | near: researched, gaps listed": 3
+ }
+}

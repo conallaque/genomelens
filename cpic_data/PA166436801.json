@@ -1,0 +1,66 @@
+{
+  "citations" : [],
+  "guideline" : {
+    "objCls" : "Guideline Annotation",
+    "id" : "PA166436801",
+    "name" : "Annotation of DPWG Guideline for sacituzumab govitecan and UGT1A1",
+    "alternateDrugAvailable" : false,
+    "cancerGenome" : false,
+    "crossReferences" : [],
+    "dosingInformation" : false,
+    "hasTestingInfo" : true,
+    "history" : [
+      {
+        "id" : 1454748463,
+        "date" : "2026-04-27T00:00:00-07:00",
+        "description" : "added based on pharmacogenetic_recommendation_text_20250501",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1454748502,
+        "date" : "2026-04-27T13:18:10.657-07:00",
+        "description" : "Published on ClinPGx.org",
+        "type" : "Publish",
+        "version" : 0
+      }
+    ],
+    "literature" : [
+      {"id":15333442,"title":"Dutch Pharmacogenetics Working Group Guidelines April 2026","_sameAs":"https://api.clinpgx.org/v1/preview/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf","crossReferences":[{"id":1454748320,"resource":"URL","resourceId":"https://api.clinpgx.org/v1/preview/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf","_url":"https://api.clinpgx.org/v1/preview/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf"}],"objCls":"Literature","terms":[{"id":1452267780,"resource":"ClinPGx Tags","term":"Has PGx","termId":"pgkbTags:1452267780"}],"type":"Literature"}
+    ],
+    "otherPrescribingGuidance" : true,
+    "pediatric" : false,
+    "recommendation" : true,
+    "relatedAlleles" : [],
+    "relatedChemicals" : [
+      {
+        "objCls" : "Chemical",
+        "id" : "PA166225061",
+        "name" : "sacituzumab govitecan",
+        "version" : 4
+      }
+    ],
+    "relatedGenes" : [
+      {
+        "objCls" : "Gene",
+        "id" : "PA420",
+        "symbol" : "UGT1A1",
+        "name" : "UDP glucuronosyltransferase 1 family, polypeptide A1",
+        "version" : 6110
+      }
+    ],
+    "source" : "DPWG",
+    "summaryMarkdown" : {
+      "id" : 1454748460,
+      "html" : "<p>The Dutch Pharmacogenetics Working Group Guideline for sacutuzumab govitecan recommends to be particularly vigilant for the occurrence of side effects in patients with the UGT1A1 *28/*28 genotype or UGT1A1 poor metabolizer phenotype.</p>\n",
+      "version" : 0
+    },
+    "terms" : [],
+    "textMarkdown" : {
+      "id" : 1454748461,
+      "html" : "<h3 id=\"april-2026-guideline\">April 2026 Guideline</h3>\n<p>The Royal Dutch Pharmacists Association - Pharmacogenetics Working Group (<a href=\"/page/dpwg\">DPWG</a>) released an updated version of the <a download=\"pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\">Pharmacogenetic_recommendation_text</a> dated with 20250501. It includes UGT1A1-sacutuzumab govitecan guidelines which are dated within the document as 27-01-2025.\nDPWG has evaluated therapeutic dose recommendations for sacutuzumab govitecan based on UGT1A1 genotype and recommends to be particularly vigilant for the occurrence of side effects in patients with the UGT1A1 *28/*28 genotype or UGT1A1 poor metabolizer phenotype.</p>\n<p><em>Wording in table taken from the DPWG <a download=\"pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\">Pharmacogenetic_recommendation_text</a> accessed 04272026</em></p>\n<table class=\"table\">\n<thead>\n<tr>\n<th>Allele/Genotype/Phenotype</th>\n<th>Drug</th>\n<th>Description</th>\n<th>Recommendation</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>UGT1A1 *1/*28</td>\n<td>sacutuzumab govitecan</td>\n<td>This genetic variant (*1/*28) is more common in Western populations than the so-called wild type (*1/*1). This means that the treatment is largely tailored to patients with this genetic variant. Adjusting the treatment is therefore not useful.</td>\n<td>NO action is needed for this gene-drug interaction.</td>\n</tr>\n<tr>\n<td>UGT1A1 *28/*28</td>\n<td>sacutuzumab govitecan</td>\n<td>There are indications that serious adverse events (particularly haematological adverse events and, to a lesser extent, diarrhoea) occur more frequently and at an earlier stage in patients with this gene variant. The gene variant reduces the inactivation of the active metabolite SN-38.</td>\n<td>Be particularly vigilant for the occurrence of side effects.</td>\n</tr>\n<tr>\n<td>UGT1A1 IM other</td>\n<td>sacutuzumab govitecan</td>\n<td>This gene variant (IM) is more common in Western populations than the so-called wild type (*1/*1). This means that the choice of treatment is largely tailored to patients with this gene variant. It is therefore not useful to adjust the choice of treatment.</td>\n<td>NO action is needed for this gene-drug interaction.</td>\n</tr>\n<tr>\n<td>UGT1A1 PM other</td>\n<td>sacutuzumab govitecan</td>\n<td>There are indications that serious side adverse events (particularly haematological adverse events and, to a lesser extent, diarrhoea) occur more frequently and at an earlier stage in patients with a gene variant that has a similar effect on the UGT1A1 enzyme. This gene variant reduces the inactivation of the active metabolite SN-38.</td>\n<td>Be particularly vigilant for the occurrence of side effects.</td>\n</tr>\n</tbody>\n</table>\n<p><a download=\"DPWG_UGT1A1-sacituzumab_govitecan_8510-8513.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/DPWG_UGT1A1-sacituzumab_govitecan_8510-8513.pdf\">Read for more information about this recommendation</a></p>\n<h4 id=\"preemptive-genotyping\">Preemptive genotyping</h4>\n<p>Excerpts from the <a download=\"DPWG_UGT1A1-sacituzumab_govitecan_8510-8513.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/DPWG_UGT1A1-sacituzumab_govitecan_8510-8513.pdf\">DPWG risk analysis document</a> for sacituzumab govitecan and UGT1A1:</p>\n<blockquote class=\"blockquote\">\n<p>The KNMP Pharmacogenetics Working Group does not recommend genotyping of UGT1A1 before starting sacituzumab\ngovitecan.</p>\n</blockquote>\n<p><a href=\"/page/dpwgPreemptiveGenotyping\">Read more about how DPWG assigns their recommendations for preemptive genotyping.</a></p>\n",
+      "version" : 0
+    },
+    "version" : 1
+  }
+}

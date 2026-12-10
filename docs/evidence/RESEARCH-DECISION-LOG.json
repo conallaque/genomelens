@@ -1,0 +1,194 @@
+{
+  "schema": "genomelens-research-decision-log-1.0",
+  "updated_utc": "2026-09-14T12:23:25+00:00",
+  "purpose": "Phase 39. Every substantial scientific or economic change, with what was believed before, what was consulted, what the evidence said, what was decided and what was rejected. Entries where a PRIOR CONCLUSION OF MINE WAS WRONG are kept with the error stated rather than rewritten, because the point of a decision log is the reasoning, and a log that only records successes teaches nothing about how the failures happened.",
+  "entries": [
+    {
+      "id": "abo-polarity",
+      "question": "Does ALT dosage at rs8176719 count O alleles or functional alleles?",
+      "old_implementation": "n_O = ploidy - dosage, justified by allele frequency (65.6% reference vs global group O 63-65%) and ClinVar's O record having only a FIX-patch placement.",
+      "sources_considered": [
+        "dbSNP refsnp API (SPDI + transcript HGVS)",
+        "ClinVar (0 records returned for this rsID)",
+        "1000G allele frequency",
+        "GenBank NM_020469.3"
+      ],
+      "evidence": "dbSNP GRCh38: NC_000009.12:133257521:: (reference, nothing) vs ::C (alternate, inserts C). Transcript: NM_001424372.1:c.261= reference vs c.261dup alternate.",
+      "conflicts": "None. The genomic and transcript representations agree once the minus-strand transform is applied: inserting C on the forward strand IS duplicating G in transcript orientation.",
+      "decision": "Polarity confirmed: reference IS the O (deleted) allele. Formula unchanged.",
+      "why": "The ALTERNATE IS A DUPLICATION. Were the reference the functional allele, the O allele would be spelled as a deletion from it. A dup means the reference is the shorter sequence.",
+      "alternatives_rejected": "Accepting the frequency argument as sufficient. It is equally consistent with the inverse polarity, so it would have been right by luck.",
+      "license_status": "dbSNP is a US government resource, public domain.",
+      "tests_added": [
+        "test_abo_polarity_resolved.py (9)",
+        "mutation: inverting fails 3 tests in test_abo_typed_evidence.py"
+      ]
+    },
+    {
+      "id": "abo-scope",
+      "question": "Does dosage 2 at rs8176719 mean no O allele?",
+      "old_implementation": "n_deletion == 0 returned genotype 'A/A' at HIGH confidence.",
+      "sources_considered": [
+        "ABO allele literature on O2 (c.802G>A, rs41302905) and O3"
+      ],
+      "evidence": "O2 and O3 retain the G at c.261 and are not typed by this panel, so both present at this locus exactly as A or B.",
+      "conflicts": "None; the polarity proof and the scope limit are independent facts.",
+      "decision": "Genotype narrowed to 'A/A or A/(non-O1 O)' at moderate confidence. AB stays HIGH -- an O2 allele cannot hide behind both backbones.",
+      "why": "An A/O2 individual was being reported as a homozygote with no visible signal that anything was uncertain.",
+      "alternatives_rejected": "Capping confidence on every dose-2 result indiscriminately, which would have been wrong for AB.",
+      "license_status": "n/a",
+      "tests_added": [
+        "test_abo_allele_scope.py (13)",
+        "3 mutations die"
+      ]
+    },
+    {
+      "id": "hfe-course-length",
+      "question": "Is there a population-level induction phlebotomy course length for HFE C282Y homozygotes?",
+      "old_implementation": "Recorded as NOT EXISTING as a population parameter; only a stopping rule and a single case report were found.",
+      "sources_considered": [
+        "clinical guidance (stopping rule only)",
+        "a case report (25 phlebotomies, compound heterozygote)",
+        "Mousavi 2015 BioMed Res Int, PMID 26380265"
+      ],
+      "evidence": "Mousavi SA et al., BioMed Res Int 2015;2015:241784, PMID 26380265. 196 C282Y homozygotes, Norway 1996-2013, endpoint SF < 50 ug/L. Males <1000 ug/L 16.0 +/- 6.8 (n=85); females 12.3 +/- 6.3 (n=61). Verified at the primary record.",
+      "conflicts": "My earlier conclusion. It was wrong.",
+      "decision": "Course length is SOURCED. Sub-1000 strata used, matching a biochemically-expressing non-cirrhotic population.",
+      "why": "A failed search had become a stated negative -- the exact move this engine forbids elsewhere.",
+      "alternatives_rejected": "Leaving the negative claim in place because it was already committed.",
+      "license_status": "Open-access, PMC4563067.",
+      "tests_added": [
+        "INDUCTION_PHLEBOTOMIES + induction_course() with sex/ferritin strata"
+      ]
+    },
+    {
+      "id": "penetrance-window",
+      "question": "Can a lifetime penetrance be used as the probability of the event over a 10-30 year horizon?",
+      "old_implementation": "Gene anchor penetrance fed directly as p_event; cases averted invariant to the horizon.",
+      "sources_considered": [
+        "Antoniou 2014 NEJM (PALB2)",
+        "PLSD (Lynch genes)",
+        "Manchanda 2015 (BRCA, age not established)",
+        "Nherera 2011 / Kazi 2017 (FH, age not established)"
+      ],
+      "evidence": "PALB2 35% BY AGE 70; PLSD cumulative incidence AT 70. Both are risks to an age, not over a window.",
+      "conflicts": "The anchors' own docstring defined penetrance without a window while the economics documented p_event as being over the horizon.",
+      "decision": "Convert under constant hazard where the window is verified; REFUSE where it is not.",
+      "why": "Crediting four decades of risk to a ten-year window claims events that cannot happen in it. PALB2 at 40 over 10y: 0.40 -> 0.157.",
+      "alternatives_rejected": "Assuming a conventional age 70 or 80 for the unverified genes, which would reintroduce the same class of error.",
+      "license_status": "Abstracts read via Europe PMC; no text reproduced.",
+      "tests_added": [
+        "test_penetrance_horizon_and_voi.py (17)"
+      ]
+    },
+    {
+      "id": "evppi-threshold",
+      "question": "Should EVPPI be reported for willingness-to-pay?",
+      "old_implementation": "WTP was the only parameter surveyed and was reported as the highest-value research target.",
+      "sources_considered": [
+        "ISPOR-SMDM Task Force-6"
+      ],
+      "evidence": "EVPPI values resolving uncertainty about the WORLD. A decision threshold is not such a quantity.",
+      "conflicts": "None.",
+      "decision": "Withdrawn. Returns a stated refusal naming econ.decision.evppi as the real computation.",
+      "why": "It directed a reader to fund research on their own threshold, and generalized 'every parameter' from a survey of one.",
+      "alternatives_rejected": "Restructuring _finding_nmb to expose its internal draws -- larger, and the misleading output had to stop either way.",
+      "license_status": "n/a",
+      "tests_added": [
+        "2 in test_penetrance_horizon_and_voi.py; existing bound test updated to the new contract"
+      ]
+    },
+    {
+      "id": "evpi-robustness",
+      "question": "Does a small EVPI prove the decision robust?",
+      "old_implementation": "decision_robust asserted from evpi < 2% of net benefit.",
+      "sources_considered": [
+        "econ/psa.py's own stated principle",
+        "measured sensitivity to _CONFIDENCE_CONC"
+      ],
+      "evidence": "EVPI = $0 at conc 200, $12 at 50, $208 at 10, $411 at 5. The verdict flips between 50 and 10. Nothing sources the constant.",
+      "conflicts": "The repo's own psa.py forbids inventing a band around an unsourced point estimate.",
+      "decision": "Verdict withdrawn; magnitude retained with its basis declared.",
+      "why": "A conclusion that changes with an unsourced dial is a property of the dial.",
+      "alternatives_rejected": "Sourcing the concentration constants -- no source exists for a generic per-finding spread.",
+      "license_status": "n/a",
+      "tests_added": [
+        "test_the_evpi_robustness_verdict_is_withdrawn"
+      ]
+    },
+    {
+      "id": "clinpgx-licence",
+      "question": "May a commercial build read the bundled ClinPGx dataset?",
+      "old_implementation": "Read unconditionally; 442 files tracked.",
+      "sources_considered": [
+        "cpic_data/LICENSE.txt",
+        "ClinPGx data usage policy",
+        "the 2018 PharmGKB licensing-change announcement"
+      ],
+      "evidence": "CC BY-SA 4.0 plus a publisher clause: 'Under no circumstances can PharmGKB data be sold for other's private or commercial use.'",
+      "conflicts": "CC BY-SA 4.0 alone PERMITS commercial use; the no-sale clause is a further restriction layered on top. Recording only the CC licence would make the asset look usable.",
+      "decision": "LICENSE_DISABLED in commercial builds, defaulting closed when the build kind is unset.",
+      "why": "Only one of 442 tracked files is loaded at runtime and the loader already failed soft, so gating costs little and the exposure was narrower than it looked.",
+      "alternatives_rejected": "Deleting the directory -- destructive, and the research build uses it lawfully.",
+      "license_status": "Resolved: forbidden commercially.",
+      "tests_added": [
+        "test_data_licence_registry.py (15)",
+        "test_pharmgkb_clinical.py gate tests"
+      ]
+    },
+    {
+      "id": "expansionhunter-licence",
+      "question": "May ExpansionHunter be used in a commercial build?",
+      "old_implementation": "n/a -- no caller integrated.",
+      "sources_considered": [
+        "LICENSE.txt at tags v2.5.5, v3.2.2, v4.0.2, v5.0.0 and at master",
+        "a web search summary"
+      ],
+      "evidence": "v3.2.2/v4.0.2/v5.0.0 are Apache-2.0; v2.5.5 was GPL; MASTER is PolyForm Strict 1.0.0 (noncommercial only, no sublicensing).",
+      "conflicts": "A search summary reported 'Apache 2.0' with no mention of the divergence. Reading master alone gives the opposite answer.",
+      "decision": "Permitted, PINNED to tag v5.0.0.",
+      "why": "The version IS the licence. An unpinned dependency upgrading past v5.0.0 moves the build from permitted to forbidden with no code change.",
+      "alternatives_rejected": "Trusting either single source.",
+      "license_status": "Resolved, conditional on the pin.",
+      "tests_added": [
+        "test_caller_axes_grant_no_capability.py"
+      ]
+    },
+    {
+      "id": "ipd-imgt-licence",
+      "question": "Does a permissive HLA caller licence cover its reference database?",
+      "old_implementation": "Unreviewed.",
+      "sources_considered": [
+        "IPD-IMGT/HLA licence page",
+        "tool LICENSE files for 7 callers"
+      ],
+      "evidence": "IPD-IMGT/HLA is CC Attribution-NoDerivs: commercial use permitted with citation, but distributing a MODIFIED version requires prior permission.",
+      "conflicts": "Opposite conclusion to ClinPGx from a superficially similar source, which is why they must not be generalized from one another.",
+      "decision": "Database fetched or user-supplied, never vendored. Caller recommendation narrowed to permissive licences (T1K MIT, Kourami/OptiType BSD-3).",
+      "why": "Choosing a permissive caller means the GPL-subprocess question never has to be answered.",
+      "alternatives_rejected": "Bundling a trimmed allele table, which the NoDerivs clause forbids without permission.",
+      "license_status": "Resolved for the database; per-caller resolved.",
+      "tests_added": [
+        "test_data_licence_registry.py"
+      ]
+    },
+    {
+      "id": "gstm1-cnv",
+      "question": "Can a proxy SNP stand in for a GSTM1 whole-gene deletion?",
+      "old_implementation": "_dose(snps_df, 'rs366631', 'DEL'), counting 'DEL' inside a two-character genotype.",
+      "sources_considered": [
+        "core/capabilities.py CNV state",
+        "the arithmetic itself"
+      ],
+      "evidence": "'AG'.count('DEL') is 0 for every genotype that exists, so the compound rule gated on >= 1 had never fired.",
+      "conflicts": "None.",
+      "decision": "gene_copy_number() returns (None, reason) derived from the capability layer; the rule is WITHHELD rather than skipped.",
+      "why": "Benign only by accident -- had it worked as intended it would have asserted a deletion from a linked marker.",
+      "alternatives_rejected": "Making the rule fire on the proxy.",
+      "license_status": "n/a",
+      "tests_added": [
+        "test_gstm1_copy_number_is_not_assayed.py (10), AST-based"
+      ]
+    }
+  ]
+}

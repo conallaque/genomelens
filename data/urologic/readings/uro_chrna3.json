@@ -1,0 +1,59 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_chrna3",
+ "record": {"gene": "CHRNA3", "disease": "Functional lower urinary tract obstruction with secondary CAKUT and dysautonomia (CHRNA3-related)"},
+ "name": "CHRNA3-related bladder outflow obstruction with autonomic nerve problems",
+ "short": "CHRNA3 bladder outflow obstruction",
+ "description": {
+  "text": "In this recessive condition the bladder does not empty properly; urine can flow back toward the kidneys, and the urinary tract can be abnormally formed. Some people also have autonomic nerve problems, such as pupils that react poorly to light or slow movement of the gut. Only a few families have been reported, and in laboratory tests the changed nerve receptor could not generate a current.",
+  "claims": ["G1-N-001", "G1-N-002", "G1-N-003", "G1-N-004"]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": ["frameshift_variant", "stop_gained", "splice_donor_variant", "splice_acceptor_variant"],
+  "why": {
+   "text": "Two of the three variants first reported cut the receptor protein short, and the third, according to the public variant database, alters a splice site, where the gene's message is cut and joined. In laboratory tests the mutant receptors could not generate a current. So this screen counts only variants that stop the protein early, change the way the rest of the gene is read, or alter a splice site.",
+   "claims": ["G1-N-001", "G1-N-003"]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic CHRNA3 variant",
+   "state": "risk",
+   "headline": "Two copies of a pathogenic CHRNA3 variant were found, consistent with CHRNA3-related bladder outflow obstruction (moderate evidence).",
+   "text": "Two copies of one pathogenic CHRNA3 variant fit the recessive pattern of this condition. The first people reported were found because they had urinary tract disease, and four of the five also had autonomic nerve problems, so how often each feature occurs is not known. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": ["G1-N-001", "G1-N-002"]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic CHRNA3 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic CHRNA3 variants were found; they may lie on different copies of the gene (moderate evidence).",
+   "text": "This condition needs a pathogenic variant on both copies of CHRNA3. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": ["G1-N-001", "G1-N-004"]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic CHRNA3 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic CHRNA3 variant was found (carrier state; moderate evidence).",
+   "text": "One copy of a pathogenic CHRNA3 variant does not by itself establish this condition, which has been reported only when both copies carry a variant. Whether people with one copy have urinary or nerve-related problems has not been studied.",
+   "claims": ["G1-N-001", "G1-N-012"]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see deletions or duplications of whole exons or of the whole gene, and only a few families have been reported, so how often such changes cause this condition is not known.",
+   "claims": ["G1-N-001", "G1-N-004"]
+  },
+  {
+   "text": "The three variants of the first report are filed in the public variant database with no review stars, and this screen counts only variants with at least two review stars. Only one CHRNA3 variant with a bladder-related label meets that bar, and no published case with it was found.",
+   "claims": ["G1-D-013"]
+  },
+  {
+   "text": "Variants of this gene have also been reported in three adults from two families with widespread failure of the autonomic nervous system, with urinary features not described in the summary of that report. This screen cannot tell whether a variant relates to that picture or to the bladder condition.",
+   "claims": ["G1-N-010"]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "COUNTS (vendored snapshot, release 2026-09-23; probe and preview): ONE pathogenic or likely pathogenic CHRNA3 record with two or more review stars: c.539G>A p.Trp180Ter (stop_gained, likely pathogenic, two stars, VCV003779526, label 'Urinary bladder, atony of', evaluated 2026-09-15). G1-D-013 says no published case was found for it. It is the only allele that can fire today (heterozygous: carrier text; homozygous: affected text; two different variants cannot occur with one record). The other 15 P/LP records are below the gate: 4 at zero stars (the three Mann alleles c.1010_1011del, c.1019C>G, c.267+2T>G, and c.518dup) and 11 at one star (4 labeled amyotrophic lateral sclerosis, 6 labeled 'Urinary bladder, atony of', 5 of those together with 'smoking as a quantitative trait locus 3', and 1 'Inborn genetic diseases'). The bladder label is therefore attached to many one-star truncating entries and to the two-star one: it reads like a gene-level filing, not case evidence (G1-N-013 says labels do not establish validity). The Shibao frameshift c.907_908del is Conflicting at one star; p.Asp230Asn is a VUS. FILTER: lof_only with frameshift_variant, stop_gained, splice_donor_variant and splice_acceptor_variant. The rows name two truncating alleles (G1-N-003), and the third Mann allele is a canonical splice donor (c.267+2T>G), named only through ClinVar's title (G1-N-003 caveat; the record's mechanism table lists splice as reported), so the splice classes are counted: leaving them out would count a nonsense variant with no published case (c.539G>A) while excluding the class of a case-attested allele. It changes nothing today (no splice record has two stars: c.267+2T>G is zero-star, c.223-1G>A is one-star); narrowing to frameshift and stop only is one line. (LRIG2 leaves splice out because no row names a canonical splice allele there; WFS1 because its mechanism table says splice not_established.) Missense is not established (record mechanism table; p.Asp230Asn appears only in the separate adult disorder, G1-N-010). The why text states what the rows show and does not claim missense is harmless. WIDENING EXPOSURE (flag, filter not changed): lof_only counts any future two-star truncating or canonical splice entry whatever its label, including the one-star entries labeled amyotrophic lateral sclerosis or smoking (for example the splice acceptor c.223-1G>A, labeled smoking and bladder atony) and the Shibao frameshift of the separate adult autonomic disorder if it reaches two stars. A trait gate on the bladder label was considered and rejected: only the label c.539G>A carries is a filing, not a mapping (G1-N-013), and 6 one-star truncating or splice entries carry it too. c.539G>A itself is counted by class (a nonsense variant in a gene whose established mechanism is loss of function), not by case evidence: a clinician should decide whether that is enough. STATE: affected is written as risk (amber): derived MODERATE (ClinGen has not curated the gene), penetrance unknown, segregation unverified (G1-N-011, Mann full text bot-checked), the only independent patient has a published Correction (PMID 40372244 in the dossier notes, not read), and the reachable allele has no published case. The HPSE2 exemplar uses affected; changing the state is a one-word edit. If the Anand Correction changes that patient's genotype, drop G1-N-004 from the biallelic and blind-spot texts. LABEL: PREREG section 3 wants MODERATE labeled in the finding text and the schema has no field, so '(moderate evidence)' is in every headline; remove it if the builder adds the grade itself. CNV: cnv_dominant is unknown and the dossier has NO CNV evidence row for CHRNA3 (the record's cnv_figure 'No CNV/SV reported in these cases' has no row), so 'with the cited figure' cannot be met; the blind spot says what G1-N-001 and G1-N-004 support (only a few families) and asserts no negative. All deletion mechanism fields are not_reported, so under the coordinator's rule the builder will print the clean 'no variant' sentence. DANGLING REFERENCE: G1-N-012's caveat cites a gnomAD row G1-N-014 that does not exist; the CHRNA3 constraint is G1-D-009 (loss-of-function variants 34 observed against 41.9 expected, not depleted), not cited. FREQUENCY null: no population figure. EXCLUDED: CHRNB4 and the MMIHS link are hypothesis or animal only (G1-N-005 to G1-N-009)."
+}

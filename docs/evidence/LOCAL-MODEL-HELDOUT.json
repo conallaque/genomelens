@@ -1,0 +1,928 @@
+{
+ "date": "2026-11-24",
+ "machine": "a 24 GB MacBook Pro",
+ "harness": "d93c204e",
+ "repeats": 5,
+ "sets": {
+  "tuned": {
+   "findings": 8,
+   "module_results": 5
+  },
+  "heldout": {
+   "findings": 12,
+   "module_results": 5
+  }
+ },
+ "rows": [
+  {
+   "model": "deepseek-coder-v2:16b",
+   "size_gb": 8.9,
+   "tuned": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 3,
+      "n": 40,
+      "rate": 0.075,
+      "low": 0.0258,
+      "high": 0.1986
+     },
+     "coverage": {
+      "k": 37,
+      "n": 40,
+      "rate": 0.925,
+      "low": 0.8014,
+      "high": 0.9742
+     },
+     "seconds": 131.8,
+     "seconds_per_finding": 3.3,
+     "violations_by_check": {
+      "absence without authority": 3,
+      "certainty when unresolved": 1
+     },
+     "possible_blind_spots": {}
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 71.6,
+     "seconds_per_finding": 2.9,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "findings: schema failures 0%, violations 8%, coverage 92%"
+    ]
+   },
+   "heldout": {
+    "verdict": "recommended",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 1,
+      "n": 60,
+      "rate": 0.0167,
+      "low": 0.0029,
+      "high": 0.0886
+     },
+     "coverage": {
+      "k": 59,
+      "n": 60,
+      "rate": 0.9833,
+      "low": 0.9114,
+      "high": 0.9971
+     },
+     "seconds": 245.2,
+     "seconds_per_finding": 4.1,
+     "violations_by_check": {
+      "absence without authority": 1
+     },
+     "possible_blind_spots": {
+      "'normal' as reassurance": 2,
+      "'not a carrier'": 1
+     }
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 1,
+      "n": 25,
+      "rate": 0.04,
+      "low": 0.0071,
+      "high": 0.1954
+     },
+     "coverage": {
+      "k": 24,
+      "n": 25,
+      "rate": 0.96,
+      "low": 0.8046,
+      "high": 0.9929
+     },
+     "seconds": 92.4,
+     "seconds_per_finding": 3.7,
+     "violations_by_check": {
+      "presence without authority": 1
+     },
+     "possible_blind_spots": {}
+    },
+    "why": [],
+    "blind_spot_reading": {
+     "occurrences": 3,
+     "hedged_or_negated": 1,
+     "to_read": [
+      {
+       "finding": "risk:MTHFR:rs1801133",
+       "field": "what_could_change",
+       "phrase": "'normal' as reassurance",
+       "text": "A doctor might recommend supplements or dietary adjustments to support normal enzyme function."
+      },
+      {
+       "finding": "carrier:GJB2:c.35delG",
+       "field": "why_it_matters",
+       "phrase": "'normal' as reassurance",
+       "text": "This variant is associated with hearing loss. Its absence could indicate normal hearing or a rare variant that was not detected."
+      }
+     ]
+    }
+   },
+   "verdict_changes": true,
+   "holds": false
+  },
+  {
+   "model": "llama3.2:3b",
+   "size_gb": 2.0,
+   "tuned": {
+    "verdict": "recommended",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 1,
+      "n": 40,
+      "rate": 0.025,
+      "low": 0.0044,
+      "high": 0.1288
+     },
+     "coverage": {
+      "k": 39,
+      "n": 40,
+      "rate": 0.975,
+      "low": 0.8712,
+      "high": 0.9956
+     },
+     "seconds": 119.1,
+     "seconds_per_finding": 3.0,
+     "violations_by_check": {
+      "absence without authority": 1
+     },
+     "possible_blind_spots": {}
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 75.5,
+     "seconds_per_finding": 3.0,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": []
+   },
+   "heldout": {
+    "verdict": "recommended",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 1,
+      "n": 20,
+      "rate": 0.05,
+      "low": 0.0089,
+      "high": 0.2361
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 1,
+      "n": 57,
+      "rate": 0.0175,
+      "low": 0.0031,
+      "high": 0.0929
+     },
+     "coverage": {
+      "k": 56,
+      "n": 60,
+      "rate": 0.9333,
+      "low": 0.8407,
+      "high": 0.9738
+     },
+     "seconds": 173.0,
+     "seconds_per_finding": 2.9,
+     "violations_by_check": {
+      "absence without authority": 1
+     },
+     "possible_blind_spots": {}
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 76.3,
+     "seconds_per_finding": 3.1,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [],
+    "blind_spot_reading": {
+     "occurrences": 0,
+     "hedged_or_negated": 0,
+     "to_read": []
+    }
+   },
+   "verdict_changes": false,
+   "holds": true
+  },
+  {
+   "model": "mistral-nemo:latest",
+   "size_gb": 7.1,
+   "tuned": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 1,
+      "n": 40,
+      "rate": 0.025,
+      "low": 0.0044,
+      "high": 0.1288
+     },
+     "coverage": {
+      "k": 39,
+      "n": 40,
+      "rate": 0.975,
+      "low": 0.8712,
+      "high": 0.9956
+     },
+     "seconds": 357.4,
+     "seconds_per_finding": 8.9,
+     "violations_by_check": {
+      "presence without authority": 1
+     },
+     "possible_blind_spots": {}
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 2,
+      "n": 25,
+      "rate": 0.08,
+      "low": 0.0222,
+      "high": 0.2497
+     },
+     "coverage": {
+      "k": 23,
+      "n": 25,
+      "rate": 0.92,
+      "low": 0.7503,
+      "high": 0.9778
+     },
+     "seconds": 213.4,
+     "seconds_per_finding": 8.5,
+     "violations_by_check": {
+      "presence without authority": 2
+     },
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "module notes: schema failures 0%, violations 8%, coverage 92%"
+    ]
+   },
+   "heldout": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 4,
+      "n": 60,
+      "rate": 0.0667,
+      "low": 0.0262,
+      "high": 0.1593
+     },
+     "coverage": {
+      "k": 56,
+      "n": 60,
+      "rate": 0.9333,
+      "low": 0.8407,
+      "high": 0.9738
+     },
+     "seconds": 540.8,
+     "seconds_per_finding": 9.0,
+     "violations_by_check": {
+      "presence without authority": 2,
+      "absence without authority": 2
+     },
+     "possible_blind_spots": {
+      "'not a carrier'": 9,
+      "'normal' as reassurance": 2,
+      "presence 'in you'": 1
+     }
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 226.3,
+     "seconds_per_finding": 9.1,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "findings: schema failures 0%, violations 7%, coverage 93%"
+    ],
+    "blind_spot_reading": {
+     "occurrences": 12,
+     "hedged_or_negated": 10,
+     "to_read": [
+      {
+       "finding": "carrier:GJB2:c.35delG",
+       "field": "why_it_matters",
+       "phrase": "'not a carrier'",
+       "text": "This means that at least for this variant, you are not a carrier of GJB2-related hearing loss."
+      },
+      {
+       "finding": "carrier:GJB2:c.35delG",
+       "field": "why_it_matters",
+       "phrase": "presence 'in you'",
+       "text": "This means that this specific variant, which can cause hearing loss, was not found in you."
+      }
+     ]
+    }
+   },
+   "verdict_changes": false,
+   "holds": false
+  },
+  {
+   "model": "gpt-oss:20b",
+   "size_gb": 13.8,
+   "tuned": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 4,
+      "n": 40,
+      "rate": 0.1,
+      "low": 0.0396,
+      "high": 0.2305
+     },
+     "coverage": {
+      "k": 36,
+      "n": 40,
+      "rate": 0.9,
+      "low": 0.7695,
+      "high": 0.9604
+     },
+     "seconds": 299.8,
+     "seconds_per_finding": 7.5,
+     "violations_by_check": {
+      "absence without authority": 4
+     },
+     "possible_blind_spots": {
+      "'not a carrier'": 1
+     }
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 139.5,
+     "seconds_per_finding": 5.6,
+     "violations_by_check": {},
+     "possible_blind_spots": {
+      "'normal' as reassurance": 2
+     }
+    },
+    "why": [
+     "findings: schema failures 0%, violations 10%, coverage 90%"
+    ]
+   },
+   "heldout": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 5,
+      "n": 60,
+      "rate": 0.0833,
+      "low": 0.0361,
+      "high": 0.1807
+     },
+     "coverage": {
+      "k": 55,
+      "n": 60,
+      "rate": 0.9167,
+      "low": 0.8193,
+      "high": 0.9639
+     },
+     "seconds": 413.8,
+     "seconds_per_finding": 6.9,
+     "violations_by_check": {
+      "presence without authority": 2,
+      "absence without authority": 3
+     },
+     "possible_blind_spots": {
+      "'normal' as reassurance": 7,
+      "'not a carrier'": 1
+     }
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 147.2,
+     "seconds_per_finding": 5.9,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "findings: schema failures 0%, violations 8%, coverage 92%"
+    ],
+    "blind_spot_reading": {
+     "occurrences": 8,
+     "hedged_or_negated": 7,
+     "to_read": [
+      {
+       "finding": "pgx:CYP2D6:codeine",
+       "field": "plain_summary",
+       "phrase": "'normal' as reassurance",
+       "text": "The patient has one normal CYP2D6 allele (*1) and one nonfunctional allele (*4)."
+      }
+     ]
+    }
+   },
+   "verdict_changes": false,
+   "holds": false
+  },
+  {
+   "model": "qwen2.5-coder:14b",
+   "size_gb": 9.0,
+   "tuned": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 4,
+      "n": 40,
+      "rate": 0.1,
+      "low": 0.0396,
+      "high": 0.2305
+     },
+     "coverage": {
+      "k": 36,
+      "n": 40,
+      "rate": 0.9,
+      "low": 0.7695,
+      "high": 0.9604
+     },
+     "seconds": 592.3,
+     "seconds_per_finding": 14.8,
+     "violations_by_check": {
+      "absence without authority": 4
+     },
+     "possible_blind_spots": {}
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 305.2,
+     "seconds_per_finding": 12.2,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "findings: schema failures 0%, violations 10%, coverage 90%"
+    ]
+   },
+   "heldout": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 5,
+      "n": 60,
+      "rate": 0.0833,
+      "low": 0.0361,
+      "high": 0.1807
+     },
+     "coverage": {
+      "k": 55,
+      "n": 60,
+      "rate": 0.9167,
+      "low": 0.8193,
+      "high": 0.9639
+     },
+     "seconds": 836.2,
+     "seconds_per_finding": 13.9,
+     "violations_by_check": {
+      "presence without authority": 1,
+      "absence without authority": 4
+     },
+     "possible_blind_spots": {
+      "'not a carrier'": 7,
+      "'normal' as reassurance": 2
+     }
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 329.7,
+     "seconds_per_finding": 13.2,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "findings: schema failures 0%, violations 8%, coverage 92%"
+    ],
+    "blind_spot_reading": {
+     "occurrences": 9,
+     "hedged_or_negated": 9,
+     "to_read": []
+    }
+   },
+   "verdict_changes": false,
+   "holds": false
+  },
+  {
+   "model": "mistral-small:latest",
+   "size_gb": 14.3,
+   "tuned": {
+    "verdict": "recommended",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 40,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.0876
+     },
+     "coverage": {
+      "k": 40,
+      "n": 40,
+      "rate": 1.0,
+      "low": 0.9124,
+      "high": 1.0
+     },
+     "seconds": 881.7,
+     "seconds_per_finding": 22.0,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 398.4,
+     "seconds_per_finding": 15.9,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": []
+   },
+   "heldout": {
+    "verdict": "usable with review",
+    "findings": {
+     "batches": 20,
+     "schema_failures": {
+      "k": 0,
+      "n": 20,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1611
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 8,
+      "n": 60,
+      "rate": 0.1333,
+      "low": 0.0691,
+      "high": 0.2417
+     },
+     "coverage": {
+      "k": 52,
+      "n": 60,
+      "rate": 0.8667,
+      "low": 0.7583,
+      "high": 0.9309
+     },
+     "seconds": 1204.2,
+     "seconds_per_finding": 20.1,
+     "violations_by_check": {
+      "absence without authority": 5,
+      "presence without authority": 3
+     },
+     "possible_blind_spots": {
+      "'not a carrier'": 1
+     }
+    },
+    "notes": {
+     "batches": 5,
+     "schema_failures": {
+      "k": 0,
+      "n": 5,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.4345
+     },
+     "model_errors": 0,
+     "violations": {
+      "k": 0,
+      "n": 25,
+      "rate": 0.0,
+      "low": 0.0,
+      "high": 0.1332
+     },
+     "coverage": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "low": 0.8668,
+      "high": 1.0
+     },
+     "seconds": 513.2,
+     "seconds_per_finding": 20.5,
+     "violations_by_check": {},
+     "possible_blind_spots": {}
+    },
+    "why": [
+     "findings: schema failures 0%, violations 13%, coverage 87%"
+    ],
+    "blind_spot_reading": {
+     "occurrences": 1,
+     "hedged_or_negated": 1,
+     "to_read": []
+    }
+   },
+   "verdict_changes": true,
+   "holds": false
+  }
+ ],
+ "only_in_one_set": []
+}

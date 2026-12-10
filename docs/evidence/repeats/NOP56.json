@@ -1,0 +1,65 @@
+{
+  "gene": "NOP56",
+  "disease_names": [
+    "Spinocerebellar ataxia type 36 (SCA36; Asidan)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(GGCCTG)*(CGCCTG)*",
+  "source_motif_and_strand": "Both sources count GGCCTG hexanucleotide repeats in NOP56 intron 1 (plus strand; same string as the catalog). The catalog also has a second adjacent segment CGCCTG (variant id NOP56_CGCCTG); Kobayashi 2011 treats CGCCUG as a SEPARATE repeat sequence in the same intron, so APPLY THE BANDS ONLY TO THE GGCCTG SEGMENT (variant NOP56) and do not add the CGCCTG count. Reference: GGCCTG x4 then CGCCTG x3 in hg38.",
+  "count_to_apply": "the GGCCTG segment only (catalog variant NOP56)",
+  "bands": [
+    [
+      0,
+      2,
+      "indeterminate"
+    ],
+    [
+      3,
+      14,
+      "normal"
+    ],
+    [
+      15,
+      649,
+      "indeterminate"
+    ],
+    [
+      650,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 36 - RETIRED CHAPTER, FOR HISTORICAL REFERENCE ONLY (Initial Posting: August 7, 2014; no later update shown) (Last Update: )",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK231880/",
+      "quote": "Normal alleles. 3-14 GGCCTG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. THIS CHAPTER IS RETIRED, so it is not a current standard of care."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 36 - RETIRED CHAPTER (Last Update: )",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK231880/",
+      "quote": "Whether alleles of 15 to 650 repeats are large normal, expansion-prone, or pathogenic needs to be elucidated.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Banded indeterminate."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 36 - RETIRED CHAPTER (Last Update: )",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK231880/",
+      "quote": "Pathogenic (full-penetrance) alleles. 650 or more GGCCTG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Largest reported about 2500."
+    },
+    {
+      "source": "Kobayashi H et al., Am J Hum Genet 2011, 'Expansion of intronic GGCCTG hexanucleotide repeat in NOP56 causes SCA36' (title checked against PMID)",
+      "pmid_or_url": "PMID 21683323 (PMC3135815)",
+      "quote": "The GGCCTG repeat sizes ranged from 3 to 8 in 300 Japanese controls",
+      "how_read": "Read directly (PMC page text extracted in the Browser pane). The same paper reports approximately 1500 to 2500 repeats in 17 patients, which is consistent with the retired chapter's expansion size but does not itself define the 650 cutoff."
+    }
+  ],
+  "caveats": "The only chapter is retired; the 650 lower bound and the 3-14 normal range are from that retired text, with Kobayashi's Japanese controls (3-8) and patients (about 1500-2500) consistent with it but not a cutoff. The chapter notes normal-range differences between populations may reflect genotyping protocols. Conventional PCR only sees normal alleles; if only one allele is seen, a large second allele must be excluded by repeat-primed PCR. Penetrance is complete but age-dependent (per the retired chapter).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 6-bp motif, a 150 bp read holds at most about 25 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (3-14 = up to 84 bp) are sized directly. Pathogenic alleles (650+ = 3.9 kb and up, about 1500-2500 in Kobayashi = 9-15 kb) are far beyond the fragment length, so only 'expanded, lower bound' is possible. The 15-649 gray zone cannot be resolved by short reads. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "No current (non-retired) primary source for the 650 threshold was read; García-Murias 2012 (cited by the chapter) was not read.",
+    "Confirm the downstream code ignores the CGCCTG segment."
+  ]
+}

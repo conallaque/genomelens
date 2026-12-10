@@ -1,0 +1,121 @@
+{
+ "agreement": {
+  "chip": {
+   "agree": true,
+   "candidates_grch37_dedicated_slice": 117,
+   "candidates_grch38": 114,
+   "findings_grch37": [],
+   "findings_grch38": [],
+   "median_depth_grch37_dedicated_slice": 33.0,
+   "median_depth_grch38": 33.0,
+   "note": "the first GRCh37 slice held no CHIP-exon reads (depth 0); the figures here are from the dedicated slice"
+  },
+  "cyrius": {
+   "agree": true,
+   "grch37": "*2/*4",
+   "grch38": "*2/*4"
+  },
+  "eh": {
+   "differences": 0,
+   "differing_loci": [],
+   "loci_compared": 31,
+   "note": "NOTCH2NL is in the pinned tool's GRCh38 catalog only",
+   "only_on_grch38": [
+    "NOTCH2NL"
+   ]
+  },
+  "mito": {
+   "agree": true,
+   "haplogroup": "H5a7",
+   "n_variants": 19
+  },
+  "smn": {
+   "agree": true,
+   "grch37": [
+    2,
+    2
+   ],
+   "grch38": [
+    2,
+    2
+   ]
+  },
+  "t1k": {
+   "agree": true,
+   "genes_compared": 41
+  }
+ },
+ "builds": [
+  "GRCh37",
+  "GRCh38"
+ ],
+ "callers": {
+  "grch37": {
+   "chip": {
+    "depth": 0.0,
+    "n_candidates": 19,
+    "n_genes": 74,
+    "seconds": 11,
+    "status": "called"
+   },
+   "cyrius": {
+    "diplotype": "*2/*4",
+    "filter": "PASS",
+    "seconds": 35,
+    "status": "called"
+   },
+   "mito": {
+    "depth": 16798.0,
+    "haplogroup": "H5a7",
+    "n_variants": 19,
+    "seconds": 63,
+    "status": "called"
+   },
+   "smn": {
+    "seconds": 27,
+    "smn1": 2,
+    "smn2": 2,
+    "status": "called"
+   },
+   "t1k": {
+    "seconds": 148,
+    "status": "called"
+   }
+  },
+  "grch38": {
+   "chip": {
+    "depth": 33.0,
+    "n_candidates": 114,
+    "n_genes": 74,
+    "seconds": 12,
+    "status": "called"
+   },
+   "cyrius": {
+    "diplotype": "*2/*4",
+    "filter": "PASS",
+    "seconds": 35,
+    "status": "called"
+   },
+   "mito": {
+    "depth": 16798.3,
+    "haplogroup": "H5a7",
+    "n_variants": 19,
+    "seconds": 62,
+    "status": "called"
+   },
+   "smn": {
+    "seconds": 27,
+    "smn1": 2,
+    "smn2": 2,
+    "status": "called"
+   },
+   "t1k": {
+    "seconds": 150,
+    "status": "called"
+   }
+  }
+ },
+ "date": "2026-12-04",
+ "input": "Public GIAB HG002 NovaSeq 30x PCR-free alignments (GRCh37 and GRCh38), range-read into local slices at the regions each caller asks for (Lane C's rehearsal slices, plus a dedicated GRCh37 slice of the CHIP exons and the HOXD13 locus). No personal data.",
+ "sample": "HG002"
+}

@@ -1,0 +1,4606 @@
+{
+ "_comment": "Every CPIC gene-drug pair with its CPIC level. Built by scripts/build_cpic_pair_levels.py; never hand-edited.",
+ "source": "https://api.cpicpgx.org/v1/pair_view?order=genesymbol,drugname",
+ "license": "CC0 1.0 Universal (CPIC curated content; CPIC database and API bound by the same terms)",
+ "license_url": "https://www.clinpgx.org/page/dataUsagePolicy",
+ "attribution": "Clinical Pharmacogenetics Implementation Consortium (CPIC) database, https://api.cpicpgx.org/v1/, accessed 2026-11-28. CPIC content is updated over time; confirm current guidance at https://www.clinpgx.org.",
+ "date_accessed": "2026-11-28",
+ "raw_sha256": {
+  "pair_view_all.json": "0c8e58aa9d9228f9229516a55c5cbfd3b38b2841630477521c394b9d1692f50a"
+ },
+ "n_pairs": 574,
+ "pairs": [
+  {
+   "gene": "ABCB1",
+   "drug": "digoxin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCB1",
+   "drug": "fentanyl",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCB1",
+   "drug": "methotrexate",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCB1",
+   "drug": "nevirapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCB1",
+   "drug": "ondansetron",
+   "cpic_level": "C/D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCB1",
+   "drug": "simvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCC4",
+   "drug": "tenofovir",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ABCG2",
+   "drug": "rosuvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "ABL2",
+   "drug": "valproic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ACE",
+   "drug": "captopril",
+   "cpic_level": "D",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ACYP2",
+   "drug": "cisplatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADD1",
+   "drug": "furosemide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADD1",
+   "drug": "spironolactone",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADORA2A",
+   "drug": "caffeine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "acebutolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "atenolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "betaxolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "bisoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "carvedilol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "esmolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "labetalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "metoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "nadolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "nebivolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "pindolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "propranolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRA2C",
+   "drug": "sotalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "acebutolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "atenolol",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "betaxolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "bisoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "bucindolol",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "carvedilol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "esmolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "labetalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "metoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "nadolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "nebivolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "pindolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "propranolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB1",
+   "drug": "sotalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "carvedilol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "labetalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "nadolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "pindolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "propranolol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "salbutamol",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "salmeterol",
+   "cpic_level": "D",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ADRB2",
+   "drug": "sotalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "ANKK1",
+   "drug": "clozapine",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ANKK1",
+   "drug": "olanzapine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ANKK1",
+   "drug": "risperidone",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "APOE",
+   "drug": "atorvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ASL",
+   "drug": "valproic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ASS1",
+   "drug": "valproic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ATIC",
+   "drug": "methotrexate",
+   "cpic_level": "D",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "BCHE",
+   "drug": "mivacurium",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "BCHE",
+   "drug": "succinylcholine",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "C11orf65",
+   "drug": "metformin",
+   "cpic_level": "D",
+   "clinpgx_level": "4",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "C8orf34",
+   "drug": "irinotecan",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "desflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "enflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "halothane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "isoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "methoxyflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "sevoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "succinylcholine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "CALU",
+   "drug": "warfarin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CBR3",
+   "drug": "daunorubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CBR3",
+   "drug": "doxorubicin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CBR3",
+   "drug": "epirubicin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CBR3",
+   "drug": "idarubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CCHCR1",
+   "drug": "nevirapine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CES1",
+   "drug": "clopidogrel",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CETP",
+   "drug": "atorvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "4",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CETP",
+   "drug": "cerivastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CETP",
+   "drug": "fluvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CETP",
+   "drug": "pravastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CETP",
+   "drug": "simvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CFTR",
+   "drug": "ataluren",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CFTR",
+   "drug": "ivacaftor",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CFTR and Ivacaftor",
+   "provisional": false
+  },
+  {
+   "gene": "CHRNA3",
+   "drug": "nicotine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "COL22A1",
+   "drug": "salbutamol",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "COMT",
+   "drug": "alfentanil",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "buprenorphine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "citalopram",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "COMT",
+   "drug": "codeine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "escitalopram",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "COMT",
+   "drug": "fentanyl",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "hydrocodone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "hydromorphone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "levomethadone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "methadone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "morphine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "naltrexone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "nicotine",
+   "cpic_level": "C/D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "COMT",
+   "drug": "oxycodone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "remifentanil",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "sufentanil",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COMT",
+   "drug": "tramadol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "COQ2",
+   "drug": "atorvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "COQ2",
+   "drug": "rosuvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CPS1",
+   "drug": "valproic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CRHR1",
+   "drug": "budesonide",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CRHR1",
+   "drug": "fluticasone propionate",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CRHR1",
+   "drug": "fluticasone/salmeterol",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CRHR1",
+   "drug": "triamcinolone",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CRHR2",
+   "drug": "salbutamol",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYB5R1",
+   "drug": "metoclopramide",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYB5R2",
+   "drug": "metoclopramide",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYB5R3",
+   "drug": "metoclopramide",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYB5R4",
+   "drug": "metoclopramide",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2B6",
+   "drug": "bupropion",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2B6",
+   "drug": "efavirenz",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2B6 and efavirenz",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2B6",
+   "drug": "methadone",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": "CYP2B6 and methadone",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2B6",
+   "drug": "nevirapine",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2B6",
+   "drug": "sertraline",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "amitriptyline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "brivaracetam",
+   "cpic_level": "B",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "carisoprodol",
+   "cpic_level": "B/C",
+   "clinpgx_level": "4",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "citalopram",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "clobazam",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "clomipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "clopidogrel",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C19 and Clopidogrel",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "dexlansoprazole",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "diazepam",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "doxepin",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "duloxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "escitalopram",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "esomeprazole",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "flibanserin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "fluoxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "fluvoxamine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "imipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "lansoprazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "omeprazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "pantoprazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "paroxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "rabeprazole",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "sertraline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "trimipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "venlafaxine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "voriconazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C19 and Voriconazole",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "vortioxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C8",
+   "drug": "diclofenac",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C8",
+   "drug": "ibuprofen",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C8",
+   "drug": "rosiglitazone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "aceclofenac",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "acenocoumarol",
+   "cpic_level": "B",
+   "clinpgx_level": "1B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "aspirin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "avatrombopag",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "celecoxib",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "diclofenac",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "dronabinol",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "erdafitinib",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "flibanserin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "flurbiprofen",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "fluvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "fosphenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "ibuprofen",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "indomethacin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "lesinurad",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "lornoxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "lumiracoxib",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "meloxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "nabumetone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "naproxen",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "phenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "piroxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "siponimod",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "tenoxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9 and NSAIDs",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "warfarin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9, VKORC1, CYP4F2 and Warfarin",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "acebutolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "amitriptyline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "amoxapine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "amphetamine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "aripiprazole",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "aripiprazole lauroxil",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "atomoxetine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6 and Atomoxetine",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "betaxolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "bisoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "brexpiprazole",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "carvedilol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "cevimeline",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "citalopram",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "clomipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "clozapine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "codeine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "darifenacin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "desipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "deutetrabenazine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "dextromethorphan",
+   "cpic_level": "B/C",
+   "clinpgx_level": "1B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "dolasetron",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "donepezil",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "doxepin",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "duloxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "eliglustat",
+   "cpic_level": "A/B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "escitalopram",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "fesoterodine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "flecainide",
+   "cpic_level": "B/C",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "flibanserin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "fluoxetine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "fluvoxamine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "galantamine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "gefitinib",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "haloperidol",
+   "cpic_level": "B/C",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "hydrocodone",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "iloperidone",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "imipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "labetalol",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "lofexidine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "meclizine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "methadone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "methylphenidate",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "metoclopramide",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "metoprolol",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "mirabegron",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "mirtazapine",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "modafinil",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "nebivolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "nortriptyline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "oliceridine",
+   "cpic_level": "A/B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "ondansetron",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "oxycodone",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "palonosetron",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "paroxetine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "perphenazine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "pimozide",
+   "cpic_level": "A/B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "pitolisant",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "propafenone",
+   "cpic_level": "B/C",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "propranolol",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "protriptyline",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "quinidine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "quinine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "ramosetron",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "risperidone",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "sertraline",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tamoxifen",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6 and Tamoxifen",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tamsulosin",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "terbinafine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tetrabenazine",
+   "cpic_level": "A/B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "thioridazine",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "timolol",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tolterodine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tramadol",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "trimipramine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tropisetron",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "valbenazine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "venlafaxine",
+   "cpic_level": "B",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "vortioxetine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "zuclopenthixol",
+   "cpic_level": "B/C",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "atorvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "fluvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "lovastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "pitavastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "pravastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "rosuvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "simvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A4",
+   "drug": "tacrolimus",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "atorvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "cyclosporine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "fluvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "lovastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "midazolam",
+   "cpic_level": "C/D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "pitavastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "pravastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "rosuvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "simvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "sirolimus",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "tacrolimus",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP3A5 and Tacrolimus",
+   "provisional": false
+  },
+  {
+   "gene": "CYP4F2",
+   "drug": "acenocoumarol",
+   "cpic_level": "B",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP4F2",
+   "drug": "phenprocoumon",
+   "cpic_level": "B",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "CYP4F2",
+   "drug": "warfarin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9, VKORC1, CYP4F2 and Warfarin",
+   "provisional": false
+  },
+  {
+   "gene": "DPYD",
+   "drug": "capecitabine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "DPYD and Fluoropyrimidines",
+   "provisional": false
+  },
+  {
+   "gene": "DPYD",
+   "drug": "fluorouracil",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "DPYD and Fluoropyrimidines",
+   "provisional": false
+  },
+  {
+   "gene": "DPYD",
+   "drug": "tegafur",
+   "cpic_level": "C",
+   "clinpgx_level": "1A",
+   "guideline": "DPYD and Fluoropyrimidines",
+   "provisional": false
+  },
+  {
+   "gene": "DRD2",
+   "drug": "risperidone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "DYNC2H1",
+   "drug": "etoposide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "EGF",
+   "drug": "cetuximab",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "EPHX1",
+   "drug": "carbamazepine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "ERCC1",
+   "drug": "cisplatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "F5",
+   "drug": "eltrombopag",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "F5",
+   "drug": "hormonal contraceptives for systemic use",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FCGR3A",
+   "drug": "rituximab",
+   "cpic_level": "D",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FDPS",
+   "drug": "alendronate",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FDPS",
+   "drug": "raloxifene",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FDPS",
+   "drug": "risedronate",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FKBP5",
+   "drug": "citalopram",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FKBP5",
+   "drug": "fluoxetine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FKBP5",
+   "drug": "mirtazapine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FKBP5",
+   "drug": "paroxetine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "FKBP5",
+   "drug": "venlafaxine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "G6PD",
+   "drug": "aminosalicylic acid",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "aspirin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "chloramphenicol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "chloroquine",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "chlorpropamide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "ciprofloxacin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "dabrafenib",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "dapsone",
+   "cpic_level": "A",
+   "clinpgx_level": "4",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "dimercaprol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "doxorubicin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "furazolidone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "gliclazide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "glimepiride",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "glipizide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "glyburide",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "hydroxychloroquine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "lidocaine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "G6PD",
+   "drug": "mafenide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "mepacrine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "mesalazine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "methylene blue",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "moxifloxacin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "nalidixic acid",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "nicorandil",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "nitrofural",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "nitrofurantoin",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "norfloxacin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "ofloxacin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "pegloticase",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "phenazopyridine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "primaquine",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "probenecid",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "quinine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "rasburicase",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sodium nitrite",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfacetamide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfadiazine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfadimidine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfamethoxazole / trimethoprim",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfanilamide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfasalazine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "sulfisoxazole",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "tafenoquine",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "tolazamide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "tolbutamide",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "toluidine blue",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "trametinib",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "vitamin c",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "G6PD",
+   "drug": "vitamin k",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "G6PD",
+   "provisional": false
+  },
+  {
+   "gene": "GBA",
+   "drug": "velaglucerase alfa",
+   "cpic_level": "A/B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GGCX",
+   "drug": "warfarin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GNB3",
+   "drug": "sildenafil",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GP1BA",
+   "drug": "aspirin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRIK4",
+   "drug": "citalopram",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRIK4",
+   "drug": "escitalopram",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRIK4",
+   "drug": "fluoxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRIK4",
+   "drug": "paroxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRIK4",
+   "drug": "sertraline",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRIK4",
+   "drug": "venlafaxine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GRK4",
+   "drug": "acebutolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "atenolol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "betaxolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "bisoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "carvedilol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "esmolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "labetalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "metoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "nadolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "nebivolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "pindolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "propranolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK4",
+   "drug": "sotalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "acebutolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "atenolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "betaxolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "bisoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "carvedilol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "esmolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "labetalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "metoprolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "nadolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "nebivolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "pindolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "propranolol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GRK5",
+   "drug": "sotalol",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, ADRB1, ADRB2, ADRA2C, GRK4, and GRK5 and Beta-Blockers",
+   "provisional": false
+  },
+  {
+   "gene": "GSTM1",
+   "drug": "cisplatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GSTM1",
+   "drug": "oxaliplatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GSTP1",
+   "drug": "cyclophosphamide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GSTP1",
+   "drug": "epirubicin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GSTP1",
+   "drug": "fluorouracil",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "GSTP1",
+   "drug": "oxaliplatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HAS3",
+   "drug": "daunorubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HAS3",
+   "drug": "doxorubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HAS3",
+   "drug": "epirubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HAS3",
+   "drug": "idarubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-A",
+   "drug": "allopurinol",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-A",
+   "drug": "carbamazepine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-A",
+   "drug": "oxcarbazepine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "abacavir",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "HLA-B and Abacavir",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "allopurinol",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "HLA-B and Allopurinol",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "carbamazepine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "carbimazole",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "dapsone",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "fosphenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "methazolamide",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "methimazole",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "nevirapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "oxcarbazepine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "pazopanib",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "phenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "provisional": false
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "propylthiouracil",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-C",
+   "drug": "allopurinol",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-C",
+   "drug": "methazolamide",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-DPB1",
+   "drug": "aspirin",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-DQA1",
+   "drug": "lapatinib",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-DRB1",
+   "drug": "lapatinib",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HLA-DRB1",
+   "drug": "nevirapine",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "atorvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "fluvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "lovastatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "pitavastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "pravastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "rosuvastatin",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "HMGCR",
+   "drug": "simvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HPRT1",
+   "drug": "mycophenolic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HTR1A",
+   "drug": "paroxetine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "citalopram",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "desvenlafaxine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "duloxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "escitalopram",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "fluoxetine",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "fluvoxamine",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "levomilnacipran",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "milnacipran",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "paroxetine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "sertraline",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "venlafaxine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "vilazodone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2A",
+   "drug": "vortioxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "HTR2C",
+   "drug": "clozapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HTR2C",
+   "drug": "olanzapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "HTR2C",
+   "drug": "risperidone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "IFNL3",
+   "drug": "peginterferon alfa-2a",
+   "cpic_level": "Retired",
+   "clinpgx_level": "1B",
+   "guideline": "IFNL3 and Peginterferon-alpha-based Regimens",
+   "provisional": false
+  },
+  {
+   "gene": "IFNL3",
+   "drug": "peginterferon alfa-2b",
+   "cpic_level": "Retired",
+   "clinpgx_level": "1B",
+   "guideline": "IFNL3 and Peginterferon-alpha-based Regimens",
+   "provisional": false
+  },
+  {
+   "gene": "IFNL4",
+   "drug": "peginterferon alfa-2a",
+   "cpic_level": "Retired",
+   "clinpgx_level": "1B",
+   "guideline": "IFNL3 and Peginterferon-alpha-based Regimens",
+   "provisional": false
+  },
+  {
+   "gene": "IFNL4",
+   "drug": "peginterferon alfa-2b",
+   "cpic_level": "Retired",
+   "clinpgx_level": "1B",
+   "guideline": "IFNL3 and Peginterferon-alpha-based Regimens",
+   "provisional": false
+  },
+  {
+   "gene": "ITPA",
+   "drug": "interferon alfa-2b, recombinant",
+   "cpic_level": "C/D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "KIF6",
+   "drug": "atorvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "KIF6",
+   "drug": "pravastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LDLR",
+   "drug": "atorvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LPA",
+   "drug": "atorvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LPA",
+   "drug": "cerivastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LPA",
+   "drug": "fluvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LPA",
+   "drug": "pravastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LPA",
+   "drug": "rosuvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LPA",
+   "drug": "simvastatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "LTC4S",
+   "drug": "aspirin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "amisulpride",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "aripiprazole",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "clozapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "haloperidol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "olanzapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "paliperidone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "quetiapine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "risperidone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MC4R",
+   "drug": "ziprasidone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "amikacin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "dibekacin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "gentamicin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "kanamycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "neomycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "netilmicin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "paromomycin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "plazomicin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "ribostamycin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "streptomycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "tobramycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "provisional": false
+  },
+  {
+   "gene": "MTHFR",
+   "drug": "carboplatin",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MTHFR",
+   "drug": "l-methylfolate",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MTHFR",
+   "drug": "methotrexate",
+   "cpic_level": "C",
+   "clinpgx_level": "2A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "MTRR",
+   "drug": "methotrexate",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAGS",
+   "drug": "carglumic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAGS",
+   "drug": "valproic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAT2",
+   "drug": "amifampridine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAT2",
+   "drug": "amifampridine phosphate",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAT2",
+   "drug": "hydralazine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "NAT2 and Hydralazine",
+   "provisional": false
+  },
+  {
+   "gene": "NAT2",
+   "drug": "isoniazid",
+   "cpic_level": "C",
+   "clinpgx_level": "1B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAT2",
+   "drug": "procainamide",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAT2",
+   "drug": "sulfamethoxazole / trimethoprim",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NAT2",
+   "drug": "sulfasalazine",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NEDD4L",
+   "drug": "hydrochlorothiazide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NQO1",
+   "drug": "cisplatin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NQO1",
+   "drug": "cyclophosphamide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NQO1",
+   "drug": "doxorubicin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NQO1",
+   "drug": "epirubicin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NQO1",
+   "drug": "fluorouracil",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NT5C2",
+   "drug": "gemcitabine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "NUDT15",
+   "drug": "azathioprine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "provisional": false
+  },
+  {
+   "gene": "NUDT15",
+   "drug": "mercaptopurine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "provisional": false
+  },
+  {
+   "gene": "NUDT15",
+   "drug": "thioguanine",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "alfentanil",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "buprenorphine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "codeine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "fentanyl",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "hydrocodone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "hydromorphone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "levomethadone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "methadone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "morphine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "naloxone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "naltrexone",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "oxycodone",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "remifentanil",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "sufentanil",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OPRM1",
+   "drug": "tramadol",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "provisional": false
+  },
+  {
+   "gene": "OTC",
+   "drug": "valproic acid",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "POLG",
+   "drug": "divalproex sodium",
+   "cpic_level": "A/B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "POLG",
+   "drug": "valproic acid",
+   "cpic_level": "A/B",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "PRKCA",
+   "drug": "hydrochlorothiazide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "PROC",
+   "drug": "warfarin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "PROS1",
+   "drug": "warfarin",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "PTGFR",
+   "drug": "latanoprost",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "PTGS1",
+   "drug": "aspirin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "RYR1",
+   "drug": "desflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "RYR1",
+   "drug": "enflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "RYR1",
+   "drug": "halothane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "RYR1",
+   "drug": "isoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "RYR1",
+   "drug": "methoxyflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "RYR1",
+   "drug": "sevoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "RYR1",
+   "drug": "succinylcholine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "provisional": false
+  },
+  {
+   "gene": "SCN1A",
+   "drug": "carbamazepine",
+   "cpic_level": "B",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SCN1A",
+   "drug": "phenytoin",
+   "cpic_level": "B",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SEMA3C",
+   "drug": "irinotecan",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SERPINC1",
+   "drug": "eltrombopag",
+   "cpic_level": "D",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SLC28A3",
+   "drug": "daunorubicin",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SLC28A3",
+   "drug": "doxorubicin",
+   "cpic_level": "B/C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "citalopram",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "desvenlafaxine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "duloxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "escitalopram",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "fluoxetine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "fluvoxamine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "levomilnacipran",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "milnacipran",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "paroxetine",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "sertraline",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "venlafaxine",
+   "cpic_level": "C",
+   "clinpgx_level": "4",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "vilazodone",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLC6A4",
+   "drug": "vortioxetine",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "atorvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "elagolix",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "fluvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "lovastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "methotrexate",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "pitavastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "pravastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "rosuvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "simvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "provisional": false
+  },
+  {
+   "gene": "SOD2",
+   "drug": "cyclophosphamide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "TNF",
+   "drug": "adalimumab",
+   "cpic_level": "C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "TNF",
+   "drug": "etanercept",
+   "cpic_level": "C",
+   "clinpgx_level": "2B",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "TNF",
+   "drug": "infliximab",
+   "cpic_level": "C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "TPMT",
+   "drug": "azathioprine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "provisional": false
+  },
+  {
+   "gene": "TPMT",
+   "drug": "mercaptopurine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "provisional": false
+  },
+  {
+   "gene": "TPMT",
+   "drug": "thioguanine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "provisional": false
+  },
+  {
+   "gene": "TYMS",
+   "drug": "capecitabine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "TYMS",
+   "drug": "fluorouracil",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "atazanavir",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "UGT1A1 and Atazanavir",
+   "provisional": false
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "belinostat",
+   "cpic_level": "B",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "dolutegravir",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "irinotecan",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "nilotinib",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "pazopanib",
+   "cpic_level": "B/C",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "raltegravir",
+   "cpic_level": "B/C",
+   "clinpgx_level": null,
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT1A4",
+   "drug": "lamotrigine",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UGT2B15",
+   "drug": "oxazepam",
+   "cpic_level": "C/D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "UMPS",
+   "drug": "fluorouracil",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "VDR",
+   "drug": "peginterferon alfa-2b",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "VDR",
+   "drug": "ribavirin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "VKORC1",
+   "drug": "warfarin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "guideline": "CYP2C9, VKORC1, CYP4F2 and Warfarin",
+   "provisional": false
+  },
+  {
+   "gene": "XPC",
+   "drug": "cisplatin",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  },
+  {
+   "gene": "YEATS4",
+   "drug": "hydrochlorothiazide",
+   "cpic_level": "D",
+   "clinpgx_level": "3",
+   "guideline": null,
+   "provisional": true
+  }
+ ]
+}

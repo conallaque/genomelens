@@ -1,0 +1,38 @@
+{
+  "gene": "CBL",
+  "disease_names": [
+    "FRA11B rare fragile site; expansion linked to Jacobsen (11q-) syndrome chromosome deletions in some families"
+  ],
+  "inheritance": "Not established in what was read",
+  "catalog_motif": "(CGG)*",
+  "source_motif_and_strand": "Jones 1995 describes a p(CCG)n repeat in the CBL proto-oncogene (written on the opposite strand from the catalog's CGG; counts map 1:1). Catalog reference tract is 11 units (33 bp); the 2021 cohort survey also gives a reference of 11 units.",
+  "band_basis": "NO SOURCE FOR ANY CATEGORY WAS FOUND. The only numbers read are an observed unexpanded cohort range, recorded as context.",
+  "bands": [
+    [
+      0,
+      null,
+      "indeterminate"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Nature 1995, 'Association of a chromosome deletion syndrome with a fragile site within the proto-oncogene CBL2' (title checked)",
+      "pmid_or_url": "PMID 7603564",
+      "quote": "The fragile site FRA11B has been localized to the p(CCG)n repeat of the CBL2 proto-oncogene.",
+      "how_read": "Abstract only (PubMed/Europe PMC); the full text was not read. The abstract gives no repeat sizes."
+    },
+    {
+      "source": "Survey of polymorphic CGG repeats, Sci Rep 2021, Table 1 (title checked via Europe PMC: 'Abundancy of polymorphic CGG repeats in the human genome suggest a broad involvement in neurological disease')",
+      "pmid_or_url": "PMID 33510257 (PMC7844047)",
+      "quote": "FRA11B CBL 5'-UTR 88% 11 13 6 52",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Table columns are cohort polymorphism, reference units, median, minimum and maximum units. So in that cohort unexpanded CBL alleles ranged from 6 to 52 units (median 13). This is an observed population range, NOT a disease threshold, and is not used in the bands."
+    }
+  ],
+  "caveats": "No clinical or cytogenetic threshold was found, so no category is assigned. Context only: the 2021 survey observed 6-52 units in a population cohort; FRA11B expression requires expansion, but the expansion size and the relationship to Jacobsen syndrome deletions are not stated in the sources read.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Population alleles (6-52 = up to 156 bp) are at or below one read; FRA11B expansion sizes were NOT read, so no statement can be made about whether short reads can see them (UNVERIFIED). NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "not_found",
+  "open_questions": [
+    "Find a primary source for FRA11B expansion size (Jones 1995 full text, Debacker's work, or a later review); none was readable here.",
+    "Is CBL worth reporting at all? A fragile-site locus with no accepted clinical threshold may be better left unreported."
+  ]
+}

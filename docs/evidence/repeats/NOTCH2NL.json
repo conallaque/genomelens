@@ -1,0 +1,54 @@
+{
+  "gene": "NOTCH2NL",
+  "disease_names": [
+    "Neuronal intranuclear inclusion disease (NIID) and related NOTCH2NLC GGC repeat expansion disorders"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(GGC)*",
+  "source_motif_and_strand": "Tian 2019 counts GGC repeats in the 5' region of NOTCH2NLC (plus strand; same string as the catalog). The catalog locus id is NOTCH2NL but its coordinates (chr1:149,390,802-149,390,841, about 39 bp) are the NOTCH2NLC GGC repeat region reported in hg38; confirmed by the motif and the paper's description only, not by gene annotation. Catalog reference tract is 13 units (39 bp) with two GGA triplets near the 3' end (GGC x9, GGA, GGA, GGC, GGC), so catalog units include GGA interruptions; whether the papers count them is not stated. Paper's control modes are 11 and 16, consistent with 13.",
+  "band_basis": "OBSERVED RANGES from one discovery paper, not a guideline cutoff. The 66 boundary is the smallest affected allele that paper reported.",
+  "bands": [
+    [
+      0,
+      4,
+      "indeterminate"
+    ],
+    [
+      5,
+      38,
+      "normal"
+    ],
+    [
+      39,
+      65,
+      "indeterminate"
+    ],
+    [
+      66,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Am J Hum Genet 2019, 'Expansion of Human-Specific GGC Repeat in Neuronal Intranuclear Inclusion Disease-Related Disorders' (title checked via Europe PMC)",
+      "pmid_or_url": "PMID 31178126 (PMC6612530)",
+      "quote": "the GGC repeat sizes range from 5 to 38, with modes at 11 and 16 repeats",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Measured in 211 healthy controls. The paper also says control subjects have fewer than 40 repeats."
+    },
+    {
+      "source": "Am J Hum Genet 2019 (same paper)",
+      "pmid_or_url": "PMID 31178126 (PMC6612530)",
+      "quote": "a wide range (66-517) of repeat numbers were observed in affected individuals",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Another subgroup (NIID-related disorders) ranged from 91 to 268. The paper states no formal cutoff; the paper also notes expanded alleles were seen in a few people thought phenotypically normal (for example F1-III:5, F1-III:8)."
+    }
+  ],
+  "caveats": "No published cutoff was read: the bands are the observed control range (5-38; under 40) and the observed affected range (66-517). Counts 39-65 are indeterminate because the paper's own data have neither controls nor patients there. The paper notes expansions in a few people who looked unaffected, so penetrance is not complete. Expansions are unstable with some anticipation. Interruptions (GGA) are present in the reference tract; whether interruptions change interpretation was NOT read (unverified), and no interruption rule is given.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (up to 38 = 114 bp) fit in a read; affected alleles (66-517 units = about 200-1,550 bp) are beyond a read and, at the high end, beyond the fragment, so estimates with wide intervals or lower bounds. The paper itself used long-read sequencing to find the expansion. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "Read a consensus or later cohort paper for formal cutoffs (commonly cited ones were NOT read, so none are used).",
+    "Do the papers' counts include GGA interruptions the way the catalog's reference unit count does?",
+    "Confirm the catalog locus NOTCH2NL is the NOTCH2NLC repeat (coordinates and motif match; gene name does not)."
+  ]
+}

@@ -1,0 +1,1389 @@
+{
+ "lane": "D8d and D8e",
+ "date": "2026-11-26",
+ "summary": "The Y table carries GRCh38 positions only, so on a GRCh37 file the caller read the hand-written backbone and nothing else. D8d lifts the table's 72,407 positions through the UCSC hg38-to-hg19 chain (72,380 lift, each checked against the hg19 base) and reads them on a GRCh37 file as D8c does on GRCh38. Of 18 public men, the GRCh37 call (with reference calls) is the GRCh38 call for 16, deeper on the same lineage for 0, shallower on the same lineage for 2, and diverges for 0. The lift also let a woman's mis-mapped Y calls reach the table (a lineage 27 levels deep from 2 derived markers), so D8c's floor (500 table positions over 10 megabases), which guarded only the rows the reader back-fills, now also applies where the caller reads the table: she is `partial` again. The floor is conservative on these callsets: 3 of 6 PGP men clear it and are read through the table, 3 do not and keep the call main gave them (E-256). D8e gives the backbone's 13 markers without a GRCh38 address one, and E-258 withholds six backbone votes that read ancestral in men of their own clade: together they move 6 of the 18 men's GRCh38 calls to the depth the GRCh37 path reaches, and no stop above the GRCh37 call remains.",
+ "lift": {
+  "chain_sha256": "14a712e8e147d9fc8e9d87d51977b46f6f8ddb93efbe5d0843d86b6205f587b1",
+  "sequence_sha256": "4caacbbc868386c35fbbfdeab5480157306e2ce6f47fa21eb35e15e8d9643dcc",
+  "header_counts": {
+   "positions": 72407,
+   "unmapped": 1,
+   "other_contig_or_strand": 0,
+   "ambiguous": 0,
+   "collision": 0,
+   "neither_allele": 26,
+   "no_base": 0,
+   "lifted": 72380
+  },
+  "rows": 72380,
+  "round_trip": {
+   "markers": 10,
+   "agree": 10,
+   "rows": [
+    {
+     "marker": "L905",
+     "grch38": 6791171,
+     "lifted": 6659212,
+     "hand_written_grch37": 6659212
+    },
+    {
+     "marker": "PF5597",
+     "grch38": 6926088,
+     "lifted": 6794129,
+     "hand_written_grch37": 6794129
+    },
+    {
+     "marker": "M1530",
+     "grch38": 7192202,
+     "lifted": 7060243,
+     "hand_written_grch37": 7060243
+    },
+    {
+     "marker": "M3242",
+     "grch38": 7277919,
+     "lifted": 7145960,
+     "hand_written_grch37": 7145960
+    },
+    {
+     "marker": "FGC3945.2",
+     "grch38": 8164270,
+     "lifted": 8032311,
+     "hand_written_grch37": 8032311
+    },
+    {
+     "marker": "CTS2611",
+     "grch38": 12269056,
+     "lifted": 14389760,
+     "hand_written_grch37": 14389760
+    },
+    {
+     "marker": "L454",
+     "grch38": 12465472,
+     "lifted": 14577272,
+     "hand_written_grch37": 14577272
+    },
+    {
+     "marker": "M232",
+     "grch38": 13325272,
+     "lifted": 15437152,
+     "hand_written_grch37": 15437152
+    },
+    {
+     "marker": "PF7472.1",
+     "grch38": 14100561,
+     "lifted": 16212441,
+     "hand_written_grch37": 16212441
+    },
+    {
+     "marker": "CTS5542",
+     "grch38": 14238781,
+     "lifted": 16350661,
+     "hand_written_grch37": 16350661
+    }
+   ]
+  },
+  "backbone_coordinates": {
+   "rows": 20,
+   "ensembl_rows": 7,
+   "chain_rows": 13,
+   "chain_rows_the_table_also_names": [
+    {
+     "marker": "M1530",
+     "table_marker": "CTS874",
+     "clade": "O"
+    },
+    {
+     "marker": "M3242",
+     "table_marker": "PF2849",
+     "clade": "G"
+    },
+    {
+     "marker": "M232",
+     "table_marker": "M2188",
+     "clade": "N"
+    }
+   ]
+  },
+  "reference_bases": {
+   "grch38_positions": 72417,
+   "grch37_positions": 72390,
+   "grch38_exceptions": 457,
+   "grch37_exceptions": 431,
+   "positions_where_the_two_references_differ": 34
+  }
+ },
+ "d8e": {
+  "text": "Thirteen of the hand-written backbone's 74 markers (M5576 and M5577 at CT, M3690 at CF, M2313 and CTS11667 at NO, M1530 at O, M232 at N, P326, PF5525 and PF5531 at LT, M3242 at G, M155 and M156 at E) had no GRCh38 address, so a GRCh38 file could not read the backbone levels they define. Their GRCh37 coordinates are now lifted through the same chain read the other way, each kept only where the GRCh38 base is one of the marker's alleles (13 of 13 are), and the two reference-base sidecars list the three that carry the derived allele on the reference. That moved 3 of the men's GRCh38 calls (the O men, from K2). Reading every backbone node on each man's own path then showed three nodes whose markers read ancestral in men of their own clade, which excluded the branch; E-258 withholds those six votes, and moved 3 more (the two E men, from CT, and the J man, from IJ). No GRCh37 call moves, and on all 18 men the GRCh38 call is now the GRCh37 call or one level deeper.",
+  "changed": [
+   {
+    "sample": "HG01882",
+    "grch37": "E1a2a1b1a",
+    "before": "CT",
+    "after": "E1a2a1b1a",
+    "by": "E-258"
+   },
+   {
+    "sample": "HG01885",
+    "grch37": "E1b1a1a1a2a1a3a1c",
+    "before": "CT",
+    "after": "E1b1a1a1a2a1a3a1c",
+    "by": "E-258"
+   },
+   {
+    "sample": "HG00403",
+    "grch37": "O2a1b1a1a1a1f2b",
+    "before": "K2",
+    "after": "O2a1b1a1a1a1f2b",
+    "by": "D8e"
+   },
+   {
+    "sample": "HG00406",
+    "grch37": "O1b1a2c",
+    "before": "K2",
+    "after": "O1b1a2c",
+    "by": "D8e"
+   },
+   {
+    "sample": "HG00409",
+    "grch37": "O2a2b1a1a1a1",
+    "before": "K2",
+    "after": "O2a2b1a1a1a1a",
+    "by": "D8e"
+   },
+   {
+    "sample": "HG01589",
+    "grch37": "J2a2",
+    "before": "IJ",
+    "after": "J2a2",
+    "by": "E-258"
+   }
+  ],
+  "backbone_check": [
+   {
+    "sample": "HG01882",
+    "grch37_terminal": "E1a2a1b1a",
+    "node": "E",
+    "reads": "ancestral",
+    "evidence": [
+     "M66:A\u2013",
+     "M155:G\u2013",
+     "M156:T\u2013"
+    ]
+   },
+   {
+    "sample": "HG01885",
+    "grch37_terminal": "E1b1a1a1a2a1a3a1c",
+    "node": "E",
+    "reads": "ancestral",
+    "evidence": [
+     "M66:A\u2013",
+     "M156:T\u2013"
+    ]
+   },
+   {
+    "sample": "HG01589",
+    "grch37_terminal": "J2a2",
+    "node": "J",
+    "reads": "ancestral",
+    "evidence": [
+     "M304:C\u2713",
+     "M280:G\u2013",
+     "M289:G\u2013"
+    ]
+   },
+   {
+    "sample": "HG00403",
+    "grch37_terminal": "O2a1b1a1a1a1f2b",
+    "node": "O",
+    "reads": "conflict",
+    "evidence": [
+     "M297:A\u2013",
+     "M1530:A\u2713"
+    ]
+   },
+   {
+    "sample": "HG00406",
+    "grch37_terminal": "O1b1a2c",
+    "node": "O",
+    "reads": "conflict",
+    "evidence": [
+     "M297:A\u2013",
+     "M1530:A\u2713"
+    ]
+   },
+   {
+    "sample": "HG00409",
+    "grch37_terminal": "O2a2b1a1a1a1",
+    "node": "O",
+    "reads": "conflict",
+    "evidence": [
+     "M297:A\u2013",
+     "M1530:A\u2713"
+    ]
+   }
+  ],
+  "backbone_check_status": "E-258, withheld on `lane-d/E258-y-backbone-withheld`",
+  "backbone_check_after": "The same check on the tree that withholds those six votes lists no node: of the 17 men with a GRCh37 call, none has a backbone node on his own path that reads ancestral or in conflict."
+ },
+ "men": {
+  "method": "For each of 18 public 1000 Genomes men, two GRCh37 files are built from the phase 3 chrY genotype file and called through the engine's own reader and Y caller: the records where he carries the ALT allele only (what a variant-only callset looks like), and those plus the reference calls the phase 3 file keeps for every site that varies in the cohort (about 60,000 records: closer to a whole-genome callset, but not a gVCF's blocks). The call is compared with the one the D8c path makes from his own DRAGEN gVCF (GRCh38). `same` is the same terminal clade; `a_deeper` and `b_deeper` mean one terminal lies on the other's path (a different reach, not a disagreement); `diverge` means the paths split. Tree: D8d with the floor. Alt-only versus GRCh38: b_deeper 1, no_call 13, same 4. The same tool on the tree before the floor was added made the same 54 calls and every one is identical: the floor changes none of them.",
+  "identical_without_the_floor": true,
+  "rows": [
+   {
+    "sample": "HG00096",
+    "alt_records": 118,
+    "reference_records": 60293,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 47,
+      "megabases": 14,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a2c1a1f1",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2c > R1b1a1b1a1a2c1 > R1b1a1b1a1a2c1a > R1b1a1b1a1a2c1a1 > R1b1a1b1a1a2c1a1f > R1b1a1b1a1a2c1a1f1",
+     "status": "under_resolved",
+     "confidence": "moderate",
+     "confirmed": 20,
+     "on_path": 22,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a2c1a1f1a2",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2c > R1b1a1b1a1a2c1 > R1b1a1b1a1a2c1a > R1b1a1b1a1a2c1a1 > R1b1a1b1a1a2c1a1f > R1b1a1b1a1a2c1a1f1 > R1b1a1b1a1a2c1a1f1a > R1b1a1b1a1a2c1a1f1a2",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 18,
+     "on_path": 24,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "b_deeper"
+   },
+   {
+    "sample": "HG00101",
+    "alt_records": 849,
+    "reference_records": 59579,
+    "grch37_alt_only": {
+     "terminal": "I1a2a1a1d1a1b1a",
+     "path": "CT > CF > F > IJK > IJ > I > I1 > I1a > I1a2 > I1a2a > I1a2a1 > I1a2a1a > I1a2a1a1 > I1a2a1a1d > I1a2a1a1d1 > I1a2a1a1d1a > I1a2a1a1d1a1 > I1a2a1a1d1a1b > I1a2a1a1d1a1b1 > I1a2a1a1d1a1b1a",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 15,
+     "on_path": 20,
+     "contradictions": [
+      "CF",
+      "E"
+     ],
+     "withheld": null
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "I1a2a1a1d1a1b1a",
+     "path": "CT > CF > F > IJK > IJ > I > I1 > I1a > I1a2 > I1a2a > I1a2a1 > I1a2a1a > I1a2a1a1 > I1a2a1a1d > I1a2a1a1d1 > I1a2a1a1d1a > I1a2a1a1d1a1 > I1a2a1a1d1a1b > I1a2a1a1d1a1b1 > I1a2a1a1d1a1b1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 19,
+     "on_path": 20,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "I1a2a1a1d1a1b1a",
+     "path": "CT > CF > F > IJK > IJ > I > I1 > I1a > I1a2 > I1a2a > I1a2a1 > I1a2a1a > I1a2a1a1 > I1a2a1a1d > I1a2a1a1d1 > I1a2a1a1d1a > I1a2a1a1d1a1 > I1a2a1a1d1a1b > I1a2a1a1d1a1b1 > I1a2a1a1d1a1b1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 19,
+     "on_path": 20,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "same",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00103",
+    "alt_records": 113,
+    "reference_records": 60290,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 46,
+      "megabases": 14,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a2c1a2b2a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2c > R1b1a1b1a1a2c1 > R1b1a1b1a1a2c1a > R1b1a1b1a1a2c1a2 > R1b1a1b1a1a2c1a2b > R1b1a1b1a1a2c1a2b2 > R1b1a1b1a1a2c1a2b2a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 20,
+     "on_path": 23,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a2c1a2b2a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2c > R1b1a1b1a1a2c1 > R1b1a1b1a1a2c1a > R1b1a1b1a1a2c1a2 > R1b1a1b1a1a2c1a2b > R1b1a1b1a1a2c1a2b2 > R1b1a1b1a1a2c1a2b2a",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 17,
+     "on_path": 23,
+     "contradictions": [
+      "R1b1a1b1a1a1",
+      "R1b1a1b1a1a2"
+     ],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG01879",
+    "alt_records": 98,
+    "reference_records": 60290,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 36,
+      "megabases": 9,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a2a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2a",
+     "status": "under_resolved",
+     "confidence": "moderate",
+     "confirmed": 17,
+     "on_path": 17,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a2a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 13,
+     "on_path": 17,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG01882",
+    "alt_records": 1165,
+    "reference_records": 59293,
+    "grch37_alt_only": {
+     "terminal": "E1a2a1b1a",
+     "path": "CT > E > E1 > E1a > E1a2 > E1a2a > E1a2a1 > E1a2a1b > E1a2a1b1 > E1a2a1b1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 8,
+     "on_path": 10,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "E1a2a1b1a",
+     "path": "CT > E > E1 > E1a > E1a2 > E1a2a > E1a2a1 > E1a2a1b > E1a2a1b1 > E1a2a1b1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 9,
+     "on_path": 10,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "E1a2a1b1a",
+     "path": "CT > E > E1 > E1a > E1a2 > E1a2a > E1a2a1 > E1a2a1b > E1a2a1b1 > E1a2a1b1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 9,
+     "on_path": 10,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "same",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG01885",
+    "alt_records": 1166,
+    "reference_records": 59184,
+    "grch37_alt_only": {
+     "terminal": "E1b1a1a1a2a1a3a1c",
+     "path": "CT > E > E1 > E1b > E1b1 > E1b1a > E1b1a1 > E1b1a1a > E1b1a1a1 > E1b1a1a1a > E1b1a1a1a2 > E1b1a1a1a2a > E1b1a1a1a2a1 > E1b1a1a1a2a1a > E1b1a1a1a2a1a3 > E1b1a1a1a2a1a3a > E1b1a1a1a2a1a3a1 > E1b1a1a1a2a1a3a1c",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 15,
+     "on_path": 18,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "E1b1a1a1a2a1a3a1c",
+     "path": "CT > E > E1 > E1b > E1b1 > E1b1a > E1b1a1 > E1b1a1a > E1b1a1a1 > E1b1a1a1a > E1b1a1a1a2 > E1b1a1a1a2a > E1b1a1a1a2a1 > E1b1a1a1a2a1a > E1b1a1a1a2a1a3 > E1b1a1a1a2a1a3a > E1b1a1a1a2a1a3a1 > E1b1a1a1a2a1a3a1c",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 16,
+     "on_path": 18,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "E1b1a1a1a2a1a3a1c",
+     "path": "CT > E > E1 > E1b > E1b1 > E1b1a > E1b1a1 > E1b1a1a > E1b1a1a1 > E1b1a1a1a > E1b1a1a1a2 > E1b1a1a1a2a > E1b1a1a1a2a1 > E1b1a1a1a2a1a > E1b1a1a1a2a1a3 > E1b1a1a1a2a1a3a > E1b1a1a1a2a1a3a1 > E1b1a1a1a2a1a3a1c",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 17,
+     "on_path": 18,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "same",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00553",
+    "alt_records": 1552,
+    "reference_records": 58827,
+    "grch37_alt_only": {
+     "terminal": "A or B",
+     "path": "A or B (pre-CT)",
+     "status": "pre_ct",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": null
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "A or B",
+     "path": "A or B (pre-CT)",
+     "status": "pre_ct",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "A or B",
+     "path": "A or B (pre-CT)",
+     "status": "pre_ct",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "same",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00637",
+    "alt_records": 122,
+    "reference_records": 60235,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 42,
+      "megabases": 11,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a2a1a1a1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2a > R1b1a1b1a1a2a1 > R1b1a1b1a1a2a1a > R1b1a1b1a1a2a1a1 > R1b1a1b1a1a2a1a1a > R1b1a1b1a1a2a1a1a1 > R1b1a1b1a1a2a1a1a1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 21,
+     "on_path": 23,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a2a1a1a1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2a > R1b1a1b1a1a2a1 > R1b1a1b1a1a2a1a > R1b1a1b1a1a2a1a1 > R1b1a1b1a1a2a1a1a > R1b1a1b1a1a2a1a1a1 > R1b1a1b1a1a2a1a1a1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 18,
+     "on_path": 23,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00640",
+    "alt_records": 259,
+    "reference_records": 60161,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 164,
+      "megabases": 16,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a2a1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a2 > R1b1a2a > R1b1a2a1 > R1b1a2a1a",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 13,
+     "on_path": 14,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a2a1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a2 > R1b1a2a > R1b1a2a1 > R1b1a2a1a",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 13,
+     "on_path": 14,
+     "contradictions": [
+      "R1b1a2a1a",
+      "R1b1a2a1c"
+     ],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00403",
+    "alt_records": 727,
+    "reference_records": 59613,
+    "grch37_alt_only": {
+     "terminal": "Unknown",
+     "path": "Unresolved (defining markers not on chip)",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 367,
+      "megabases": 17,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "O2a1b1a1a1a1f2b",
+     "path": "CT > CF > F > IJK > K > K2 > NO > O > O2 > O2a > O2a1 > O2a1b > O2a1b1 > O2a1b1a > O2a1b1a1 > O2a1b1a1a > O2a1b1a1a1 > O2a1b1a1a1a > O2a1b1a1a1a1 > O2a1b1a1a1a1f > O2a1b1a1a1a1f2 > O2a1b1a1a1a1f2b",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 21,
+     "on_path": 22,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "O2a1b1a1a1a1f2b",
+     "path": "CT > CF > F > IJK > K > K2 > NO > O > O2 > O2a > O2a1 > O2a1b > O2a1b1 > O2a1b1a > O2a1b1a1 > O2a1b1a1a > O2a1b1a1a1 > O2a1b1a1a1a > O2a1b1a1a1a1 > O2a1b1a1a1a1f > O2a1b1a1a1a1f2 > O2a1b1a1a1a1f2b",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 21,
+     "on_path": 22,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00406",
+    "alt_records": 711,
+    "reference_records": 59672,
+    "grch37_alt_only": {
+     "terminal": "Unknown",
+     "path": "Unresolved (defining markers not on chip)",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 300,
+      "megabases": 17,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "O1b1a2c",
+     "path": "CT > CF > F > IJK > K > K2 > NO > O > O1 > O1b > O1b1 > O1b1a > O1b1a2 > O1b1a2c",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 14,
+     "on_path": 14,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "O1b1a2c",
+     "path": "CT > CF > F > IJK > K > K2 > NO > O > O1 > O1b > O1b1 > O1b1a > O1b1a2 > O1b1a2c",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 14,
+     "on_path": 14,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00409",
+    "alt_records": 782,
+    "reference_records": 59691,
+    "grch37_alt_only": {
+     "terminal": "Unknown",
+     "path": "Unresolved (defining markers not on chip)",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 340,
+      "megabases": 17,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "O2a2b1a1a1a1",
+     "path": "CT > CF > F > IJK > K > K2 > NO > O > O2 > O2a > O2a2 > O2a2b > O2a2b1 > O2a2b1a > O2a2b1a1 > O2a2b1a1a > O2a2b1a1a1 > O2a2b1a1a1a > O2a2b1a1a1a1",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 17,
+     "on_path": 19,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "O2a2b1a1a1a1a",
+     "path": "CT > CF > F > IJK > K > K2 > NO > O > O2 > O2a > O2a2 > O2a2b > O2a2b1 > O2a2b1a > O2a2b1a1 > O2a2b1a1a > O2a2b1a1a1 > O2a2b1a1a1a > O2a2b1a1a1a1 > O2a2b1a1a1a1a",
+     "status": "under_resolved",
+     "confidence": "moderate",
+     "confirmed": 19,
+     "on_path": 20,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "b_deeper"
+   },
+   {
+    "sample": "HG00105",
+    "alt_records": 109,
+    "reference_records": 60341,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 42,
+      "megabases": 12,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a2c1a4b5a1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2c > R1b1a1b1a1a2c1 > R1b1a1b1a1a2c1a > R1b1a1b1a1a2c1a4 > R1b1a1b1a1a2c1a4b > R1b1a1b1a1a2c1a4b5 > R1b1a1b1a1a2c1a4b5a > R1b1a1b1a1a2c1a4b5a1 > R1b1a1b1a1a2c1a4b5a1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 20,
+     "on_path": 25,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a2c1a4b5a1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2c > R1b1a1b1a1a2c1 > R1b1a1b1a1a2c1a > R1b1a1b1a1a2c1a4 > R1b1a1b1a1a2c1a4b > R1b1a1b1a1a2c1a4b5 > R1b1a1b1a1a2c1a4b5a > R1b1a1b1a1a2c1a4b5a1 > R1b1a1b1a1a2c1a4b5a1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 18,
+     "on_path": 25,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00107",
+    "alt_records": 114,
+    "reference_records": 60335,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 34,
+      "megabases": 7,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a2a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2a",
+     "status": "under_resolved",
+     "confidence": "moderate",
+     "confirmed": 17,
+     "on_path": 17,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a2a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a2 > R1b1a1b1a1a2a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 12,
+     "on_path": 17,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG00108",
+    "alt_records": 97,
+    "reference_records": 60315,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 40,
+      "megabases": 10,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R1b1a1b1a1a1b1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a1 > R1b1a1b1a1a1b > R1b1a1b1a1a1b1 > R1b1a1b1a1a1b1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 18,
+     "on_path": 19,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R1b1a1b1a1a1b1a",
+     "path": "CT > CF > F > IJK > K > K2 > P > R > R1 > R1b > R1b1a1b > R1b1a1b1 > R1b1a1b1a > R1b1a1b1a1 > R1b1a1b1a1a > R1b1a1b1a1a1 > R1b1a1b1a1a1b > R1b1a1b1a1a1b1 > R1b1a1b1a1a1b1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 15,
+     "on_path": 19,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG01583",
+    "alt_records": 844,
+    "reference_records": 59553,
+    "grch37_alt_only": {
+     "terminal": "Unknown",
+     "path": "Unresolved (defining markers not on chip)",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": null
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "F",
+     "path": "CT > CF > F",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 3,
+     "on_path": 3,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "F",
+     "path": "CT > CF > F",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 3,
+     "on_path": 3,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG01586",
+    "alt_records": 489,
+    "reference_records": 59890,
+    "grch37_alt_only": {
+     "terminal": "Insufficient Y-chromosome SNPs",
+     "path": "Insufficient Y-chromosome SNPs",
+     "status": "insufficient_y_data",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "contradictions": null,
+     "withheld": {
+      "positions": 208,
+      "megabases": 17,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "R",
+     "path": "CT > CF > F > IJK > K > K2 > P > R",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 8,
+     "on_path": 8,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "R",
+     "path": "CT > CF > F > IJK > K > K2 > P > R",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 8,
+     "on_path": 8,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "no_call",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   },
+   {
+    "sample": "HG01589",
+    "alt_records": 768,
+    "reference_records": 59619,
+    "grch37_alt_only": {
+     "terminal": "J2",
+     "path": "CT > CF > F > IJK > IJ > J > J2",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 3,
+     "on_path": 7,
+     "contradictions": [],
+     "withheld": {
+      "positions": 375,
+      "megabases": 17,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "grch37_with_reference_calls": {
+     "terminal": "J2a2",
+     "path": "CT > CF > F > IJK > IJ > J > J2 > J2a > J2a2",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 9,
+     "on_path": 9,
+     "contradictions": [],
+     "withheld": null
+    },
+    "grch38_gvcf": {
+     "terminal": "J2a2",
+     "path": "CT > CF > F > IJK > IJ > J > J2 > J2a > J2a2",
+     "status": "resolved",
+     "confidence": "high",
+     "confirmed": 9,
+     "on_path": 9,
+     "contradictions": [],
+     "withheld": null
+    },
+    "vs_grch38_grch37_alt_only": "b_deeper",
+    "vs_grch38_grch37_with_reference_calls": "same"
+   }
+  ],
+  "summary": {
+   "men": 18,
+   "grch37_alt_only": {
+    "no_call": 13,
+    "same": 4,
+    "b_deeper": 1
+   },
+   "grch37_with_reference_calls": {
+    "b_deeper": 2,
+    "same": 16
+   }
+  }
+ },
+ "pgp": {
+  "method": "The seven genomes of the change audit whose Y call changed (public PGP whole-genome VCFs, GRCh37), through the Y step of a run (parse, enrich as stage 4 does, call the Y haplogroup) from four trees: v1.11, main `d9940651` before D8d, D8d without the floor (the tree as it stood when the woman was found) and D8d. The sex call is the engine's own (`core.qc.sex_from_vcf`, from non-PAR chrX heterozygosity). The floor's counts are those of the frame the caller reads; the file's own readable calls at table positions (single allele, FILTER PASS or '.') are beside them. A cell reads the terminal clade, then in brackets the path markers confirmed out of the path markers and the confidence, or the status where nothing was confirmed.",
+  "genomes": [
+   {
+    "genome": "hu833E7E",
+    "woman": false,
+    "sex": {
+     "call": "male",
+     "heterozygous_fraction": 0.136,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "N1a1a1a1a1a1a1a7b",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 4,
+     "on_path": 24
+    },
+    "main": {
+     "terminal": "N",
+     "status": "resolved",
+     "confidence": "moderate",
+     "confirmed": 2,
+     "on_path": 8
+    },
+    "d8d_without_floor": {
+     "terminal": "N1a1a1a1a1a1a1a4f",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 16,
+     "on_path": 24
+    },
+    "d8d": {
+     "terminal": "N1a1a1a1a1a1a1a4f",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 16,
+     "on_path": 24,
+     "withheld": null
+    },
+    "floor": {
+     "frame_positions": 616,
+     "frame_megabases": 22,
+     "cleared": true,
+     "y_records": 51352,
+     "vcf_positions": 646,
+     "vcf_megabases": 22,
+     "vcf_derived_alt_calls": 327
+    }
+   },
+   {
+    "genome": "hu85ADFB",
+    "woman": false,
+    "sex": {
+     "call": "male",
+     "heterozygous_fraction": 0.151,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "R1a1a1b1a2a2a1b",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 2,
+     "on_path": 22
+    },
+    "main": {
+     "terminal": "R1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 9
+    },
+    "d8d_without_floor": {
+     "terminal": "R1a1a1b1a1a1a1a3b",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 15,
+     "on_path": 24
+    },
+    "d8d": {
+     "terminal": "R1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 9,
+     "withheld": {
+      "positions": 398,
+      "megabases": 22,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "floor": {
+     "frame_positions": 398,
+     "frame_megabases": 22,
+     "cleared": false,
+     "y_records": 47654,
+     "vcf_positions": 414,
+     "vcf_megabases": 22,
+     "vcf_derived_alt_calls": 201
+    }
+   },
+   {
+    "genome": "hu92B588",
+    "woman": false,
+    "sex": {
+     "call": "male",
+     "heterozygous_fraction": 0.128,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "R1a1a1b1a2a1a1a1i1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 2,
+     "on_path": 25
+    },
+    "main": {
+     "terminal": "R1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 9
+    },
+    "d8d_without_floor": {
+     "terminal": "R1b1a1b1a1a2c1a1m",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 5,
+     "on_path": 21
+    },
+    "d8d": {
+     "terminal": "R1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 9,
+     "withheld": {
+      "positions": 67,
+      "megabases": 15,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "floor": {
+     "frame_positions": 67,
+     "frame_megabases": 15,
+     "cleared": false,
+     "y_records": 45457,
+     "vcf_positions": 76,
+     "vcf_megabases": 15,
+     "vcf_derived_alt_calls": 29
+    }
+   },
+   {
+    "genome": "huB4DBD7",
+    "woman": false,
+    "sex": {
+     "call": "male",
+     "heterozygous_fraction": 0.127,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "R1a1a1b1a2a1a1a1i1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 2,
+     "on_path": 25
+    },
+    "main": {
+     "terminal": "R1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 9
+    },
+    "d8d_without_floor": {
+     "terminal": "R1b1a1b1a1a2c1a3",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 4,
+     "on_path": 20
+    },
+    "d8d": {
+     "terminal": "R1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 9,
+     "withheld": {
+      "positions": 69,
+      "megabases": 16,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "floor": {
+     "frame_positions": 69,
+     "frame_megabases": 16,
+     "cleared": false,
+     "y_records": 45971,
+     "vcf_positions": 79,
+     "vcf_megabases": 17,
+     "vcf_derived_alt_calls": 28
+    }
+   },
+   {
+    "genome": "hu9AF7CC",
+    "woman": false,
+    "sex": {
+     "call": "male",
+     "heterozygous_fraction": 0.122,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "E1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 1,
+     "on_path": 4
+    },
+    "main": {
+     "terminal": "Unknown",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null
+    },
+    "d8d_without_floor": {
+     "terminal": "E1b1b1a1a1c1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 12,
+     "on_path": 14
+    },
+    "d8d": {
+     "terminal": "E1b1b1a1a1c1a",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 12,
+     "on_path": 14,
+     "withheld": null
+    },
+    "floor": {
+     "frame_positions": 873,
+     "frame_megabases": 22,
+     "cleared": true,
+     "y_records": 47773,
+     "vcf_positions": 915,
+     "vcf_megabases": 22,
+     "vcf_derived_alt_calls": 543
+    }
+   },
+   {
+    "genome": "huC8266A",
+    "woman": false,
+    "sex": {
+     "call": "male",
+     "heterozygous_fraction": 0.132,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "I1a1a1b5a1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 4,
+     "on_path": 15
+    },
+    "main": {
+     "terminal": "I1",
+     "status": "under_resolved",
+     "confidence": "moderate",
+     "confirmed": 3,
+     "on_path": 7
+    },
+    "d8d_without_floor": {
+     "terminal": "I1a2a2a4b2c1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 12,
+     "on_path": 17
+    },
+    "d8d": {
+     "terminal": "I1a2a2a4b2c1",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 12,
+     "on_path": 17,
+     "withheld": null
+    },
+    "floor": {
+     "frame_positions": 630,
+     "frame_megabases": 22,
+     "cleared": true,
+     "y_records": 46873,
+     "vcf_positions": 659,
+     "vcf_megabases": 22,
+     "vcf_derived_alt_calls": 350
+    }
+   },
+   {
+    "genome": "huAA16BD",
+    "woman": true,
+    "sex": {
+     "call": "female",
+     "heterozygous_fraction": 0.636,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "v1_11": {
+     "terminal": "G2a2b2b1a1a2a1",
+     "status": "under_resolved",
+     "confidence": "low",
+     "confirmed": 2,
+     "on_path": 17
+    },
+    "main": {
+     "terminal": "Unknown",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null
+    },
+    "d8d_without_floor": {
+     "terminal": "E1b1a1a1a1c1a1a3a1d1b1b1a2",
+     "status": "resolved",
+     "confidence": "low",
+     "confirmed": 2,
+     "on_path": 27
+    },
+    "d8d": {
+     "terminal": "Unknown",
+     "status": "partial",
+     "confidence": "none",
+     "confirmed": null,
+     "on_path": null,
+     "withheld": {
+      "positions": 69,
+      "megabases": 9,
+      "minimum_positions": 500,
+      "minimum_megabases": 10
+     }
+    },
+    "floor": {
+     "frame_positions": 69,
+     "frame_megabases": 9,
+     "cleared": false,
+     "y_records": 42875,
+     "vcf_positions": 101,
+     "vcf_megabases": 10,
+     "vcf_derived_alt_calls": 34
+    }
+   }
+  ],
+  "other_women": [
+   {
+    "genome": "hu3F7E26",
+    "sex": {
+     "call": "female",
+     "heterozygous_fraction": 0.658,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "chrY_records_in_the_vcf": 47010,
+    "frame_y_rows": 0,
+    "main_status": "no_y_data",
+    "d8d_status": "no_y_data"
+   },
+   {
+    "genome": "hu715C3F",
+    "sex": {
+     "call": "female",
+     "heterozygous_fraction": 0.598,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "chrY_records_in_the_vcf": 46227,
+    "frame_y_rows": 0,
+    "main_status": "no_y_data",
+    "d8d_status": "no_y_data"
+   },
+   {
+    "genome": "huAF3C63",
+    "sex": {
+     "call": "female",
+     "heterozygous_fraction": 0.59,
+     "source": "core.qc.sex_from_vcf (non-PAR chrX heterozygous fraction; male at 0.30 or less, female at 0.45 or more)"
+    },
+    "chrY_records_in_the_vcf": 27504,
+    "frame_y_rows": 0,
+    "main_status": "no_y_data",
+    "d8d_status": "no_y_data"
+   }
+  ],
+  "women": "The audit's other three women, hu3F7E26 (chrX heterozygous fraction 0.66, 47,010 chrY records in the VCF), hu715C3F (chrX heterozygous fraction 0.60, 46,227 chrY records in the VCF), huAF3C63 (chrX heterozygous fraction 0.59, 27,504 chrY records in the VCF), have no Y row in the frame under either tree (their ID column has no rsIDs, and the reader withholds the rows below the floor): `no_y_data` before D8d, with D8d, and with the floor."
+ },
+ "limits": [
+  "The 18 men are clean callsets (phase 3 genotypes, DRAGEN gVCFs). They show that the lift and the table agree across builds where the data are good, and say nothing about the noisy whole-genome regime of the PGP VCFs, where D8d changes outputs most.",
+  "There is no ground truth for the PGP genomes. The page compares builds and trees; it does not say which call is right. Where D8d's call is deeper than main's it is deeper because the table is read, and the rows that are read carry the contradictions of a noisy callset (single-marker minority votes) and a low confidence.",
+  "The floor is the one D8c pinned (500 table positions over 10 megabases), measured on four women's and three men's gVCFs. On these VCFs the woman has 69 positions in the frame and the men have 67, 69, 398, 616, 630, 873: no floor separates them, and 3 of the 6 men are withheld. The engine's own chrX call separates the sexes cleanly in these files (0.64 against 0.12 to 0.15); using it beside the floor is the follow-up (E-256).",
+  "One woman has Y calls in her frame and three have none: no rate can be drawn from four.",
+  "Chips are not held to the floor, and D8d changes them: a GRCh37 chip export now reads the table at its Y probes' positions. No public chip file with a man's Y was on hand, so that is untested on real chip data; the repository's synthetic golden genome has 5 Y rows and reads \"insufficient Y data\" on main and on D8d, through the real stages.",
+  "27 of 72,407 table positions do not lift (1 is in no block of the chain; the others carry an hg19 base that is neither allele): the markers there are not read on GRCh37 and are read on GRCh38.",
+  "The backbone's E, J and O nodes carried markers that read ancestral in men of those clades (the table on this page); E-258 withholds those six votes. On these 18 men alone (two E men, one J man, three O men) the evidence would be thin, so the wider check (`docs/evidence/Y-BACKBONE-WIDE-CHECK.md`) asks it of the 1,233 men of the phase 3 call set and 114 PGP genomes and finds none derived at the coordinate the caller reads for any of the six. A marker that defines a clade is derived in every man of it, which is what makes one man enough to refute a vote at a coordinate; it does not show which clade the marker does define, or that the coordinate is the marker's (M155 and M156 are placed by the hand-written coordinate alone).",
+  "A heterozygous Y genotype still votes with its first allele in this tree: the floor does not touch it, and it may account for some of the contradictions in the PGP rows. It is E-254, fixed on its own branch (`lane-d/E254-y-het-calls`) for batch 3, and the PGP rows above were made without it."
+ ]
+}

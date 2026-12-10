@@ -1,0 +1,277 @@
+{
+ "_meta": {
+  "unit": "Published risk numbers the program may print beside a CHIP finding",
+  "date_read": "2026-11-07",
+  "reading_rules": "Quotes are verbatim. Abstract-only items are marked. Where the abstract and the PMC author-manuscript body text disagree on a confidence interval, both are recorded and the discrepancy is flagged (own reading kept).",
+  "population_caveat": "All estimates come from older, mostly cohort-based samples whose median age and ancestry were not extracted here (ancestry composition: not found in the text read). They are associations with a sequencing-detected clone, not risks conditional on a 30x-WGS call. At 30x only clones of about 10% VAF or more are reliably detected (see definition.md), which matches the higher-risk strata below; the headline 'any mutation' HRs were measured with exome calls that reached about 3.5% VAF.",
+  "pmid_corrections": "Brief's PMID 33177708 for Bick 2020 is wrong (that PMID is Chen MB et al., Nature 2020). Bick 2020 is PMID 33057201. Not used for risk numbers."
+ },
+ "hematologic_malignancy": [
+  {
+   "id": "jaiswal2014_hr_any_mutation",
+   "source": "Jaiswal S et al., N Engl J Med 2014;371:2488-2498, PMID 25426837, DOI 10.1056/NEJMoa1408617 (abstract and PMC4306669 text read)",
+   "population": "17,182 persons unselected for hematologic phenotypes, whole-exome sequencing of blood DNA, 160 recurrently mutated genes; hazard ratio from a fixed-effects meta-analysis of two cohorts adjusted for age, sex and type 2 diabetes status (body text)",
+   "effect_measure": "hazard ratio, any detectable somatic mutation vs none, incident hematologic cancer",
+   "value": 11.1,
+   "ci95": [
+    3.9,
+    32.6
+   ],
+   "quote": "The presence of a somatic mutation was associated with an increase in the risk of hematologic cancer (hazard ratio, 11.1; 95% confidence interval [CI], 3.9 to 32.6)",
+   "quote_source": "abstract"
+  },
+  {
+   "id": "jaiswal2014_hr_vaf_10",
+   "source": "Jaiswal 2014 (PMC4306669 text)",
+   "population": "same cohorts; persons with VAF of 0.10 or more",
+   "effect_measure": "hazard ratio for hematologic cancer",
+   "value": 49,
+   "ci95": [
+    21,
+    120
+   ],
+   "quote": "Among persons with a variant allele fraction of 0.10 or greater (indicating a higher proportion of cells in the blood carrying the mutation), the risk of a hematologic cancer was increased by a factor of nearly 50 (hazard ratio, 49; 95% CI, 21 to 120; P<0.001)",
+   "quote_source": "body text"
+  },
+  {
+   "id": "jaiswal2014_annual_rate",
+   "source": "Jaiswal 2014 (PMC4306669 text)",
+   "population": "same cohorts",
+   "effect_measure": "absolute risk of hematologic cancer per year among mutation carriers",
+   "value": {
+    "overall_percent_per_year": 0.5,
+    "vaf_gt_0.10_percent_per_year": 1.0,
+    "cumulative_during_study_percent": 4
+   },
+   "quote": "overall, a hematologic cancer developed during the study period in approximately 4% of persons with a mutation (). This translates to a risk of hematologic cancer of approximately 0.5% per year overall and approximately 1% per year among persons with a variant allele fraction greater than 0.10.",
+   "quote_source": "body text",
+   "note": "The body text also says 'the absolute risk remained small'."
+  },
+  {
+   "id": "genovese2014_hr",
+   "source": "Genovese G et al., N Engl J Med 2014;371:2477-2487, PMID 25426838, DOI 10.1056/NEJMoa1409405 (abstract and PMC4290021 text read)",
+   "population": "12,380 persons, whole-exome sequencing of blood DNA, unselected for cancer or hematologic phenotypes; Swedish registers; Cox model adjusted for age and sex",
+   "effect_measure": "hazard ratio, clonal hematopoiesis vs none, first diagnosis of hematologic cancer 6 months or more after sampling",
+   "value": 12.9,
+   "ci95": [
+    5.8,
+    28.7
+   ],
+   "quote": "Clonal hematopoiesis was a strong risk factor for subsequent hematologic cancer (hazard ratio, 12.9; 95% confidence interval, 5.8 to 28.7).",
+   "quote_source": "abstract",
+   "also": "Same paper: 'Approximately 42% of hematologic cancers in this cohort arose in persons who had clonality at the time of DNA sampling, more than 6 months before a first diagnosis of cancer.'"
+  },
+  {
+   "id": "genovese2014_annual_conversion",
+   "source": "Genovese 2014 (PMC4290021 text, discussion)",
+   "population": "same cohort",
+   "effect_measure": "absolute annual conversion from clonal hematopoiesis to hematologic cancer",
+   "value": {
+    "percent_per_year": 1.0
+   },
+   "quote": "the absolute risk of conversion from clonal hematopoiesis to hematologic cancer was modest (1.0% per year)",
+   "quote_source": "body text"
+  },
+  {
+   "id": "vlasschaert2023_annualized_incidence",
+   "source": "Vlasschaert C et al., Blood 2023;141:2214-2223, PMID 36652671, DOI 10.1182/blood.2022018825 (abstract only; full text not readable)",
+   "population": "about 550,000 individuals, UK Biobank whole-exome cohort and All of Us initial whole-genome release",
+   "effect_measure": "annualized incidence of myeloid malignancy",
+   "value": {
+    "small_clones_percent_per_year": 0.03,
+    "very_large_clones_percent_per_year": 0.5
+   },
+   "quote": "the annualized incidence of myeloid malignancy in individuals with small CHIP clones is 0.03% per year, which increases to 0.5% per year among individuals with very large CHIP clones",
+   "quote_source": "abstract",
+   "gap": "The VAF cut-offs for 'small' and 'very large' are in the body, which I could not read: not found. Do not print a VAF range with these numbers until an owner-attested table is supplied."
+  },
+  {
+   "id": "dunn2024_review_rate",
+   "source": "Dunn WG et al., J Clin Invest 2024;134, PMID 39352393, DOI 10.1172/JCI180065 (review; PMC11444162 text read)",
+   "population": "review, not a primary estimate",
+   "effect_measure": "overall annual rate of progression of clonal hematopoiesis to myeloid neoplasia",
+   "value": {
+    "percent_per_year_low": 0.5,
+    "percent_per_year_high": 1.0
+   },
+   "quote": "CH can precede the development of MN by many years, with an overall annual rate of progression of around 0.5%–1%",
+   "quote_source": "body text",
+   "also": "'CH driven by mutations in splicing factor genes SF3B1, SRSF2, and U2AF1 engenders a much higher risk of progression to MN, particularly MDS' and 'driver mutations in signal transduction genes JAK2, CALR, and MPL confer a high risk of progression to MPNs' (same review; no numbers given in those sentences)."
+  },
+  {
+   "id": "abelson2018_gene_specific",
+   "source": "Abelson S et al., Nature 2018;559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6 (PMC6485381 text read)",
+   "population": "healthy individuals who later developed AML (pre-AML) and controls, discovery and validation cohorts, targeted sequencing; Cox model of AML progression",
+   "effect_measure": "gene-specific hazard ratios for progression to AML (very wide intervals)",
+   "value": {
+    "TP53": {
+     "hr": 12.5,
+     "ci95": [
+      5.0,
+      160.5
+     ]
+    },
+    "U2AF1": {
+     "hr": 7.9,
+     "ci95": [
+      4.1,
+      192.2
+     ]
+    }
+   },
+   "quote": "a larger effect size was apparent for TP53 (hazard ratio HR=12.5, 95% CI 5.0-160.5) and U2AF1 (HR=7.9, 95% CI 4.1-192.2) mutations",
+   "quote_source": "body text",
+   "also": "'driver mutations in most genes conferred an approximately two-fold increased risk of developing AML per 5% increase in clone size', and DNMT3A and TET2 'confer a lower risk of AML progression'.",
+   "caution": "Case-control design around AML; not an unselected-population absolute risk. The intervals are as printed and are very wide."
+  }
+ ],
+ "cardiovascular_and_mortality": [
+  {
+   "id": "jaiswal2017_chd_hr",
+   "source": "Jaiswal S et al., N Engl J Med 2017;377:111-121, PMID 28636844, DOI 10.1056/NEJMoa1701719 (abstract and PMC6717509 text read)",
+   "population": "nested case-control analyses from two prospective cohorts, whole-exome CHIP detection (4 case-control studies in all: 4,726 coronary heart disease cases, 3,529 controls)",
+   "effect_measure": "hazard ratio, CHIP carriers vs noncarriers, incident coronary heart disease",
+   "value": 1.9,
+   "ci95": [
+    1.4,
+    2.7
+   ],
+   "quote": "carriers of CHIP had a risk of coronary heart disease that was 1.9 times as great as in noncarriers (95% confidence interval [CI], 1.4 to 2.7)",
+   "quote_source": "abstract"
+  },
+  {
+   "id": "jaiswal2017_chd_by_vaf",
+   "source": "Jaiswal 2017 (PMC6717509 text)",
+   "population": "meta-analysis of BioImage and JHS/FUSION/FHS; Cox model adjusted for age, sex, type 2 diabetes, total cholesterol, HDL cholesterol, hypertension and smoking",
+   "effect_measure": "hazard ratio for incident coronary heart disease by clone size",
+   "value": {
+    "vaf_ge_10pct": {
+     "hr": 2.2,
+     "p": 0.0004,
+     "ci95": "not found in the text read"
+    },
+    "vaf_lt_10pct": {
+     "hr": 1.4,
+     "p": 0.16,
+     "ci95": "not found in the text read"
+    },
+    "p_heterogeneity": 0.24
+   },
+   "quote": "the risk for incident coronary heart disease amongst those with a variant allele fraction ≥10% was 2.2-fold increased compared to those without mutations (p=0.0004 from a Cox proportional hazards model adjusted for age, sex, type 2 diabetes status, total cholesterol, high density lipoprotein cholesterol, hypertension, and smoking status), while those with a variant allele fraction <10% had 1.4-fold increased risk compared to those without mutations (p=0.16, p for test of heterogeneity=0.24)",
+   "quote_source": "body text",
+   "note": "The 1.4 estimate is not statistically distinguishable from no effect (p=0.16) and the two strata are not statistically different (p for heterogeneity 0.24). Do not present the VAF split as proven."
+  },
+  {
+   "id": "jaiswal2017_early_mi",
+   "source": "Jaiswal 2017",
+   "population": "two retrospective case-control cohorts of early-onset myocardial infarction",
+   "effect_measure": "odds ratio for myocardial infarction",
+   "value": 4.0,
+   "ci95_abstract": [
+    2.4,
+    6.7
+   ],
+   "ci95_body_text": [
+    1.8,
+    6.5
+   ],
+   "quote_abstract": "participants with CHIP had a risk of myocardial infarction that was 4.0 times as great as in noncarriers (95% CI, 2.4 to 6.7)",
+   "quote_body": "CHIP associated with an OR of 4.0 for early-onset MI (95% confidence interval 1.8–6.5, p<0.0001)",
+   "discrepancy": "The abstract and the PMC author-manuscript body give different confidence intervals for the same OR. I could not resolve which is final. If printed, print the abstract's interval and flag it, or omit the interval."
+  },
+  {
+   "id": "jaiswal2017_gene_specific_chd",
+   "source": "Jaiswal 2017 (PMC6717509 text)",
+   "effect_measure": "hazard ratio for incident coronary heart disease by gene",
+   "value": {
+    "DNMT3A_TET2_ASXL1": "1.7-fold to 2.0-fold",
+    "JAK2_V617F": "12-fold"
+   },
+   "quote": "Mutations in DNMT3A, TET2, and ASXL1 associated with a 1.7-fold to 2.0-fold increased risk of incident coronary heart disease, while the JAK2 V617F mutation was associated with a 12-fold increased risk",
+   "quote_source": "body text",
+   "caution": "JAK2 V617F carriers were few; the paper itself notes JAK2 V617F was a larger share of MI cases in one study set than another ('JAK2 V617F accounted for 19.3% of the total mutations in MI cases in ATVB/PROMIS, but only 3.7% in BioImage/MDC'). Treat the 12-fold figure as unstable."
+  },
+  {
+   "id": "jaiswal2014_chd_stroke_mortality",
+   "source": "Jaiswal 2014 (abstract; body text differs slightly)",
+   "population": "same cohorts as above; mortality in 5,132 persons from seven cohorts, median follow-up 96 months (body text)",
+   "effect_measure": "hazard ratios",
+   "value": {
+    "all_cause_mortality": {
+     "hr": 1.4,
+     "ci95": [
+      1.1,
+      1.8
+     ]
+    },
+    "incident_coronary_heart_disease": {
+     "hr": 2.0,
+     "ci95_abstract": [
+      1.2,
+      3.4
+     ],
+     "ci95_body_text": [
+      1.2,
+      3.5
+     ]
+    },
+    "ischemic_stroke": {
+     "hr": 2.6,
+     "ci95_abstract": [
+      1.4,
+      4.8
+     ],
+     "ci95_body_text": [
+      1.3,
+      4.8
+     ]
+    }
+   },
+   "quote": "an increase in all-cause mortality (hazard ratio, 1.4; 95% CI, 1.1 to 1.8), and increases in the risks of incident coronary heart disease (hazard ratio, 2.0; 95% CI, 1.2 to 3.4) and ischemic stroke (hazard ratio, 2.6; 95% CI, 1.4 to 4.8)",
+   "quote_source": "abstract",
+   "discrepancy": "Body text gives 1.2 to 3.5 and 1.3 to 4.8 for the same two estimates. Abstract values are used above as primary.",
+   "gap": "All-cause mortality hazard ratio by VAF stratum: not found. The brief asked for it from Jaiswal 2017; that paper does not report mortality by VAF (it calls the mortality finding an 'exploratory analysis' from the earlier study)."
+  }
+ ],
+ "clinical_guidance": {
+  "summary": "No society guideline recommending population screening for CHIP, routine monitoring of CHIP in otherwise healthy people, or a CHIP-specific intervention was found in the sources I searched. What exists is (a) a 2026 American Heart Association scientific statement that says there are no proven CH-specific therapies, (b) institution-level expert recommendations (Mayo Clinic) limited to defined clinical settings, and (c) the original authors' 2014 statement that sequencing healthy people for early cancer detection would be premature.",
+  "search_done": "PubMed searches on 2026-11-07 combining 'clonal hematopoiesis' with guideline, consensus, recommendations, scientific statement, screening, surveillance, and NCCN. Documents from NCCN, ESMO, ASH and similar bodies were not directly accessible to me (NCCN requires registration; I did not retrieve it), so absence there is NOT established.",
+  "items": [
+   {
+    "source": "Rhee JW et al., Clonal Hematopoiesis and Its Cardiovascular Implications: A Scientific Statement From the American Heart Association. Circulation 2026;153:e940-e952, PMID 41664921, DOI 10.1161/CIR.0000000000001404 (abstract only; full text not read)",
+    "type": "scientific statement (not a guideline)",
+    "quotes": [
+     "No CH-specific therapies have proven efficacy in CVD treatment or prevention, but multiple molecular-based therapeutic hypotheses are beginning to be tested.",
+     "Incorporating CH-associated risk into existing CVD risk prediction models may inform new personalized preventive or therapeutic approaches.",
+     "The cardiovascular risk associated with CH is heterogeneous; it varies on the basis of specific genes and variants, clone size, and various extrinsic features."
+    ]
+   },
+   {
+    "source": "Mangaonkar AA, Bolton KL, Patnaik MM. CHIP and CCUS: 2026 update on clinical associations and management recommendations. Am J Hematol 2026;101:550-565, PMID 41508691, DOI 10.1002/ajh.70205 (abstract only)",
+    "type": "expert review from one institution (Mayo Clinic) and Washington University, not a society guideline",
+    "quotes": [
+     "We are currently defining the role for CH assessment in individuals with persistent (≥ 4 months) unexplained cytopenias, in patients with malignancies prior to adjuvant cytotoxic chemotherapy and/or radiation or radionuclide therapy, screening prior to autologous hematopoietic stem cell transplantation or chimeric antigen receptor T cell (CAR-T) therapy, and to work-up potentially germline mosaic variants."
+    ],
+    "earlier_version": "2023 update (PMID 36938794, DOI 10.1002/ajh.26915, abstract only): 'At our institution, on a research basis, we currently recommend testing for CH for individuals with persistent (≥4 months) unexplained cytopenias' and 'As of now, there is limited prospective data for CH testing'."
+   },
+   {
+    "source": "Genovese 2014 (PMC4290021 text, discussion)",
+    "type": "authors' statement, 2014, historical",
+    "quotes": [
+     "On the basis of the current data, we believe that such an approach would be premature.",
+     "Moreover, there are no currently available interventions that seem suitable for large cohorts of patients with only a modest likelihood of cancer."
+    ],
+    "context": "The first quote answers their own question 'whether DNA sequencing of blood samples on a regular basis could enable early detection of blood cancers'."
+   },
+   {
+    "source": "Dunn 2024 (J Clin Invest, PMC11444162)",
+    "type": "classification note, not management",
+    "quotes": [
+     "the intermediate phase between CH and CMML has recently been enshrined by the International Consensus Classification as CMUS"
+    ],
+    "note": "The International Consensus Classification itself is Arber DA et al., Blood 2022;140:1200-1228, PMID 35767897, DOI 10.1182/blood.2022015850 (title verified); I did not read it, so what it says about CHIP management is not found."
+   }
+  ],
+  "what_the_program_may_say": "Safe wording, if a CHIP-type finding is printed: 'No professional society currently recommends a specific screening or treatment plan for clonal hematopoiesis found in a healthy person. Professional groups describe testing in specific settings (unexplained low blood counts, before chemotherapy or stem-cell procedures). Discuss with a clinician.' This is my wording, built from the items above; it should be re-checked against NCCN, ASH and EHA documents before release."
+ }
+}

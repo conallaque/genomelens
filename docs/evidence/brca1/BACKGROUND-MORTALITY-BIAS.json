@@ -1,0 +1,236 @@
+{
+  "rows": [
+    {
+      "age": 30,
+      "cancer_share": 0.0,
+      "ly_excess": 50.2176,
+      "ly_naive": 50.2176,
+      "ly_bias": 0.0,
+      "dly_excess": 1.7632,
+      "dly_naive": 1.7632,
+      "dly_bias": 0.0,
+      "dly_rel_bias": 0.0
+    },
+    {
+      "age": 30,
+      "cancer_share": 0.01,
+      "ly_excess": 50.2176,
+      "ly_naive": 50.2161,
+      "ly_bias": -0.0015,
+      "dly_excess": 1.7632,
+      "dly_naive": 1.7646,
+      "dly_bias": 0.0014,
+      "dly_rel_bias": 0.0008
+    },
+    {
+      "age": 30,
+      "cancer_share": 0.02,
+      "ly_excess": 50.2176,
+      "ly_naive": 50.2145,
+      "ly_bias": -0.0031,
+      "dly_excess": 1.7632,
+      "dly_naive": 1.7661,
+      "dly_bias": 0.0028,
+      "dly_rel_bias": 0.0016
+    },
+    {
+      "age": 30,
+      "cancer_share": 0.04,
+      "ly_excess": 50.2176,
+      "ly_naive": 50.2115,
+      "ly_bias": -0.0061,
+      "dly_excess": 1.7632,
+      "dly_naive": 1.7689,
+      "dly_bias": 0.0056,
+      "dly_rel_bias": 0.0032
+    },
+    {
+      "age": 30,
+      "cancer_share": 0.08,
+      "ly_excess": 50.2176,
+      "ly_naive": 50.2053,
+      "ly_bias": -0.0122,
+      "dly_excess": 1.7632,
+      "dly_naive": 1.7745,
+      "dly_bias": 0.0113,
+      "dly_rel_bias": 0.0064
+    },
+    {
+      "age": 40,
+      "cancer_share": 0.0,
+      "ly_excess": 41.3415,
+      "ly_naive": 41.3415,
+      "ly_bias": 0.0,
+      "dly_excess": 1.2298,
+      "dly_naive": 1.2298,
+      "dly_bias": 0.0,
+      "dly_rel_bias": 0.0
+    },
+    {
+      "age": 40,
+      "cancer_share": 0.01,
+      "ly_excess": 41.3415,
+      "ly_naive": 41.3399,
+      "ly_bias": -0.0016,
+      "dly_excess": 1.2298,
+      "dly_naive": 1.2313,
+      "dly_bias": 0.0015,
+      "dly_rel_bias": 0.0012
+    },
+    {
+      "age": 40,
+      "cancer_share": 0.02,
+      "ly_excess": 41.3415,
+      "ly_naive": 41.3383,
+      "ly_bias": -0.0032,
+      "dly_excess": 1.2298,
+      "dly_naive": 1.2328,
+      "dly_bias": 0.0029,
+      "dly_rel_bias": 0.0024
+    },
+    {
+      "age": 40,
+      "cancer_share": 0.04,
+      "ly_excess": 41.3415,
+      "ly_naive": 41.3351,
+      "ly_bias": -0.0063,
+      "dly_excess": 1.2298,
+      "dly_naive": 1.2357,
+      "dly_bias": 0.0059,
+      "dly_rel_bias": 0.0048
+    },
+    {
+      "age": 40,
+      "cancer_share": 0.08,
+      "ly_excess": 41.3415,
+      "ly_naive": 41.3288,
+      "ly_bias": -0.0127,
+      "dly_excess": 1.2298,
+      "dly_naive": 1.2416,
+      "dly_bias": 0.0118,
+      "dly_rel_bias": 0.0096
+    },
+    {
+      "age": 50,
+      "cancer_share": 0.0,
+      "ly_excess": 32.617,
+      "ly_naive": 32.617,
+      "ly_bias": 0.0,
+      "dly_excess": 0.7925,
+      "dly_naive": 0.7925,
+      "dly_bias": 0.0,
+      "dly_rel_bias": 0.0
+    },
+    {
+      "age": 50,
+      "cancer_share": 0.01,
+      "ly_excess": 32.617,
+      "ly_naive": 32.6154,
+      "ly_bias": -0.0016,
+      "dly_excess": 0.7925,
+      "dly_naive": 0.794,
+      "dly_bias": 0.0015,
+      "dly_rel_bias": 0.0019
+    },
+    {
+      "age": 50,
+      "cancer_share": 0.02,
+      "ly_excess": 32.617,
+      "ly_naive": 32.6138,
+      "ly_bias": -0.0032,
+      "dly_excess": 0.7925,
+      "dly_naive": 0.7955,
+      "dly_bias": 0.003,
+      "dly_rel_bias": 0.0038
+    },
+    {
+      "age": 50,
+      "cancer_share": 0.04,
+      "ly_excess": 32.617,
+      "ly_naive": 32.6105,
+      "ly_bias": -0.0065,
+      "dly_excess": 0.7925,
+      "dly_naive": 0.7985,
+      "dly_bias": 0.006,
+      "dly_rel_bias": 0.0076
+    },
+    {
+      "age": 50,
+      "cancer_share": 0.08,
+      "ly_excess": 32.617,
+      "ly_naive": 32.6041,
+      "ly_bias": -0.0129,
+      "dly_excess": 0.7925,
+      "dly_naive": 0.8046,
+      "dly_bias": 0.012,
+      "dly_rel_bias": 0.0152
+    },
+    {
+      "age": 60,
+      "cancer_share": 0.0,
+      "ly_excess": 24.2519,
+      "ly_naive": 24.2519,
+      "ly_bias": 0.0,
+      "dly_excess": 0.4564,
+      "dly_naive": 0.4564,
+      "dly_bias": 0.0,
+      "dly_rel_bias": 0.0
+    },
+    {
+      "age": 60,
+      "cancer_share": 0.01,
+      "ly_excess": 24.2519,
+      "ly_naive": 24.2504,
+      "ly_bias": -0.0016,
+      "dly_excess": 0.4564,
+      "dly_naive": 0.4579,
+      "dly_bias": 0.0015,
+      "dly_rel_bias": 0.0032
+    },
+    {
+      "age": 60,
+      "cancer_share": 0.02,
+      "ly_excess": 24.2519,
+      "ly_naive": 24.2488,
+      "ly_bias": -0.0031,
+      "dly_excess": 0.4564,
+      "dly_naive": 0.4594,
+      "dly_bias": 0.0029,
+      "dly_rel_bias": 0.0065
+    },
+    {
+      "age": 60,
+      "cancer_share": 0.04,
+      "ly_excess": 24.2519,
+      "ly_naive": 24.2457,
+      "ly_bias": -0.0063,
+      "dly_excess": 0.4564,
+      "dly_naive": 0.4623,
+      "dly_bias": 0.0059,
+      "dly_rel_bias": 0.0129
+    },
+    {
+      "age": 60,
+      "cancer_share": 0.08,
+      "ly_excess": 24.2519,
+      "ly_naive": 24.2394,
+      "ly_bias": -0.0125,
+      "dly_excess": 0.4564,
+      "dly_naive": 0.4682,
+      "dly_bias": 0.0118,
+      "dly_rel_bias": 0.0258
+    }
+  ],
+  "worst": {
+    "age": 50,
+    "cancer_share": 0.08,
+    "ly_excess": 32.617,
+    "ly_naive": 32.6041,
+    "ly_bias": -0.0129,
+    "dly_excess": 0.7925,
+    "dly_naive": 0.8046,
+    "dly_bias": 0.012,
+    "dly_rel_bias": 0.0152
+  },
+  "note": "synthetic structural test"
+}

@@ -1,0 +1,5543 @@
+{
+ "_source": "SYNTHETIC - NOT A REAL PERSON",
+ "allref": {
+  "file": "SYN-ALG-ALLREF.snp-indel.genome.vcf.gz",
+  "genes": {
+   "ARPC1B": {
+    "chrom": "chr7",
+    "condition": "alg_arpc1b",
+    "span": [
+     99374730,
+     99394816
+    ]
+   },
+   "CARD11": {
+    "chrom": "chr7",
+    "condition": "alg_card11",
+    "span": [
+     2906142,
+     3043867
+    ]
+   },
+   "DOCK8": {
+    "chrom": "chr9",
+    "condition": "alg_dock8",
+    "span": [
+     214865,
+     465255
+    ]
+   },
+   "DSG1": {
+    "chrom": "chr18",
+    "condition": "alg_dsg1",
+    "span": [
+     31318160,
+     31359246
+    ]
+   },
+   "FOXP3": {
+    "chrom": "chrX",
+    "condition": "alg_foxp3",
+    "span": [
+     49250438,
+     49264710
+    ]
+   },
+   "IL6ST": {
+    "chrom": "chr5",
+    "condition": "alg_il6st",
+    "span": [
+     55935095,
+     55994963
+    ]
+   },
+   "PGM3": {
+    "chrom": "chr6",
+    "condition": "alg_pgm3",
+    "span": [
+     83164873,
+     83193265
+    ]
+   },
+   "PLCG2": {
+    "chrom": "chr16",
+    "condition": "alg_plcg2",
+    "span": [
+     81779291,
+     81962685
+    ]
+   },
+   "RAG1": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36568007,
+     36579762
+    ]
+   },
+   "RAG2": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36591943,
+     36598236
+    ]
+   },
+   "SERPING1": {
+    "chrom": "chr11",
+    "condition": "alg_serping1",
+    "span": [
+     57597685,
+     57614848
+    ]
+   },
+   "SMAD3": {
+    "chrom": "chr15",
+    "condition": "alg_tgfb",
+    "span": [
+     67065602,
+     67195169
+    ]
+   },
+   "SPINK5": {
+    "chrom": "chr5",
+    "condition": "alg_spink5",
+    "span": [
+     148063980,
+     148137382
+    ]
+   },
+   "STAT3": {
+    "chrom": "chr17",
+    "condition": "alg_stat3",
+    "span": [
+     42313324,
+     42388442
+    ]
+   },
+   "STAT5B": {
+    "chrom": "chr17",
+    "condition": "alg_stat5b",
+    "span": [
+     42199177,
+     42276391
+    ]
+   },
+   "STAT6": {
+    "chrom": "chr12",
+    "condition": "alg_stat6",
+    "span": [
+     57095408,
+     57111362
+    ]
+   },
+   "TGFB2": {
+    "chrom": "chr1",
+    "condition": "alg_tgfb",
+    "span": [
+     218345336,
+     218444619
+    ]
+   },
+   "TGFB3": {
+    "chrom": "chr14",
+    "condition": "alg_tgfb",
+    "span": [
+     75958097,
+     75981995
+    ]
+   },
+   "TGFBR1": {
+    "chrom": "chr9",
+    "condition": "alg_tgfb",
+    "span": [
+     99105113,
+     99154192
+    ]
+   },
+   "TGFBR2": {
+    "chrom": "chr3",
+    "condition": "alg_tgfb",
+    "span": [
+     30606601,
+     30694142
+    ]
+   },
+   "WAS": {
+    "chrom": "chrX",
+    "condition": "alg_was",
+    "span": [
+     48683799,
+     48691427
+    ]
+   },
+   "ZNF341": {
+    "chrom": "chr20",
+    "condition": "alg_znf341",
+    "span": [
+     33731996,
+     33792269
+    ]
+   }
+  },
+  "loci": {
+   "rs10174949": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 8302118,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10189629": {
+    "chrom": "chr2",
+    "effect_allele": "C",
+    "entry": "il1rl1_il18r1_2q12_asthma_allergic_sensitization",
+    "pos": 102263004,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214237": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883632,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214273": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883884,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10497813": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 198049348,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1057910": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "cyp2c9_phenytoin_scar_susceptibility",
+    "pos": 94981296,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1059513": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "stat6_12q13_ige_allergic_sensitization",
+    "pos": 57095926,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10791824": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65791795,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10893845": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 128316987,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs11071559": {
+    "chrom": "chr15",
+    "effect_allele": "C",
+    "entry": "rora_15q22_asthma",
+    "pos": 60777789,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs111911698": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "hereditary_alpha_tryptasemia_proxy_snp_rs111911698",
+    "pos": 1224401,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs118204456": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "f12_hereditary_angioedema_normal_c1inh",
+    "pos": 177404231,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs11949166": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "food_allergy_il4_kif3a_5q31_cytokine_cluster",
+    "pos": 132691989,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12123821": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_edc_rs12123821_atopic_dermatitis",
+    "pos": 152206676,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12133641": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154455807,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12188917": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132655393,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs121909626": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152307225,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12251307": {
+    "chrom": "chr10",
+    "effect_allele": "T",
+    "entry": "il2ra_il15ra_10p15_atopic_dermatitis",
+    "pos": 6081532,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1243064": {
+    "chrom": "chr18",
+    "effect_allele": "A",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63846741,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12493005": {
+    "chrom": "chr3",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 177195111,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1256778304": {
+    "chrom": "chr10",
+    "effect_allele": "A",
+    "entry": "myof_hereditary_angioedema_normal_c1inh",
+    "pos": 93408865,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12730935": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154447416,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12964116": {
+    "chrom": "chr18",
+    "effect_allele": "G",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63775385,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs138726443": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152307547,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs143457388": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179504,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1438673": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111131801,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs146466242": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152302822,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs149864795": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179541,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs150597413": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152305146,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs167769": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_stat6_12q13",
+    "pos": 57109992,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17132590": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "tslp_5q22_atopic_dermatitis",
+    "pos": 110996200,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17228058": {
+    "chrom": "chr15",
+    "effect_allele": "G",
+    "entry": "smad3_15q22_asthma_allergic_disease",
+    "pos": 67157967,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17388568": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 122408207,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17513503": {
+    "chrom": "chr5",
+    "effect_allele": "G",
+    "entry": "slc25a46_tmem232_5q22_allergic_sensitization_asthma",
+    "pos": 110810746,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17533090": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "sensitization_cat_dander_hla_class_ii",
+    "pos": 32622945,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1801275": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "il4r_q576r_candidate_variants_asthma_atopy",
+    "pos": 27363079,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1998359": {
+    "chrom": "chr14",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 37607943,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs200519781": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152311564,
+    "ref": "CT",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs2041733": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "clec16a_dexi_16p13_atopic_dermatitis",
+    "pos": 11135732,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs20541": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132660272,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2056417": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 10521601,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2101521": {
+    "chrom": "chr4",
+    "effect_allele": "G",
+    "entry": "tlr1_tlr6_tlr10_4p14_allergic_sensitization",
+    "pos": 38809930,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2107357": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "il4r_il21r_16p12_allergic_disease",
+    "pos": 27399508,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2155219": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "c11orf30_lrrc32_11q13_5_allergic_sensitization_rhinitis",
+    "pos": 76588150,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2164983": {
+    "chrom": "chr19",
+    "effect_allele": "A",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679120,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2212434": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76570549,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2227491": {
+    "chrom": "chr12",
+    "effect_allele": "C",
+    "entry": "il22_12q15_atopic_dermatitis",
+    "pos": 68252741,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2251746": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "fcer1a_1q23_total_serum_ige",
+    "pos": 159302270,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272128": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102423469,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272676": {
+    "chrom": "chr4",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 102502169,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs28383330": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32632563,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2897442": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132713335,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2967677": {
+    "chrom": "chr19",
+    "effect_allele": "T",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679457,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3024971": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 57099944,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3128965": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "aspirin_exacerbated_respiratory_disease_hla_dpb1_korean",
+    "pos": 33088122,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3789612": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 113871486,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3806933": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111071044,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs386480": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 31979060,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs397507563": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311183,
+    "ref": "AC",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs41293876": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 31498759,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4410077": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 1253082,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs45599938": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "il2_il21_4q27_atopic_dermatitis",
+    "pos": 122465565,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4713555": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32607747,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs479844": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65784486,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4809219": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671762,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs5025825": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "tree_nut_allergy_hazelnut_hla_dpa1",
+    "pos": 33058047,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs558269137": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152312600,
+    "ref": "CACTG",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs56043070": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "urticaria_gcsaml_splice_donor_1q44",
+    "pos": 247556467,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs56404800": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 88449304,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6021270": {
+    "chrom": "chr20",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 51524725,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6062486": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671186,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs61816761": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152313385,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs61894547": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_emsy_11q13",
+    "pos": 76537586,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6419573": {
+    "chrom": "chr2",
+    "effect_allele": "T",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102410643,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6473223": {
+    "chrom": "chr8",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 80355920,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6703348": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 159321893,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6906021": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "hla_class_ii_6p21_asthma_allergic_disease",
+    "pos": 32658534,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7032572": {
+    "chrom": "chr9",
+    "effect_allele": "G",
+    "entry": "il33_9p24_asthma_allergic_disease",
+    "pos": 6172380,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7127307": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "ets1_11q24_atopic_dermatitis",
+    "pos": 128317488,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7192": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32443869,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7203459": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 11136846,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs73075571": {
+    "chrom": "chr3",
+    "effect_allele": "G",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 46608221,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs746467957": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "hs3st6_hereditary_angioedema_normal_c1inh",
+    "pos": 1912189,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs74995702": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "shellfish_shrimp_allergy_hla_east_asian",
+    "pos": 32622463,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs759133376": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311212,
+    "ref": "TG",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs764987358": {
+    "chrom": "chr8",
+    "effect_allele": "A",
+    "entry": "angpt1_hereditary_angioedema_normal_c1inh",
+    "pos": 107347040,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs765933558": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "kng1_hereditary_angioedema_normal_c1inh",
+    "pos": 186741532,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7720838": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 40486794,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs77569859": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31188421,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7927894": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76590272,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7936323": {
+    "chrom": "chr11",
+    "effect_allele": "A",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76582714,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs869312953": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "jak1_gain_of_function_atopy_eosinophilia",
+    "pos": 64846735,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs889957249": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "plg_hereditary_angioedema_normal_c1inh",
+    "pos": 160718730,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9266772": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 31384336,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9273440": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32659784,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9275596": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32713854,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9303280": {
+    "chrom": "chr17",
+    "effect_allele": "C",
+    "entry": "ormdl3_gsdmb_17q21_childhood_onset_asthma",
+    "pos": 39917778,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9378141": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 29970591,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs962993": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "gata3_10p14_allergic_disease",
+    "pos": 9011169,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9860547": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 188411191,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   }
+  },
+  "n_reference_blocks": 1658,
+  "n_variant_records": 0,
+  "pathogenic_calls": {},
+  "source": "SYNTHETIC - NOT A REAL PERSON",
+  "variant": "allref"
+ },
+ "carrier": {
+  "file": "SYN-ALG-CARRIER.snp-indel.genome.vcf.gz",
+  "genes": {
+   "ARPC1B": {
+    "chrom": "chr7",
+    "condition": "alg_arpc1b",
+    "span": [
+     99374730,
+     99394816
+    ]
+   },
+   "CARD11": {
+    "chrom": "chr7",
+    "condition": "alg_card11",
+    "span": [
+     2906142,
+     3043867
+    ]
+   },
+   "DOCK8": {
+    "chrom": "chr9",
+    "condition": "alg_dock8",
+    "span": [
+     214865,
+     465255
+    ]
+   },
+   "DSG1": {
+    "chrom": "chr18",
+    "condition": "alg_dsg1",
+    "span": [
+     31318160,
+     31359246
+    ]
+   },
+   "FOXP3": {
+    "chrom": "chrX",
+    "condition": "alg_foxp3",
+    "span": [
+     49250438,
+     49264710
+    ]
+   },
+   "IL6ST": {
+    "chrom": "chr5",
+    "condition": "alg_il6st",
+    "span": [
+     55935095,
+     55994963
+    ]
+   },
+   "PGM3": {
+    "chrom": "chr6",
+    "condition": "alg_pgm3",
+    "span": [
+     83164873,
+     83193265
+    ]
+   },
+   "PLCG2": {
+    "chrom": "chr16",
+    "condition": "alg_plcg2",
+    "span": [
+     81779291,
+     81962685
+    ]
+   },
+   "RAG1": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36568007,
+     36579762
+    ]
+   },
+   "RAG2": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36591943,
+     36598236
+    ]
+   },
+   "SERPING1": {
+    "chrom": "chr11",
+    "condition": "alg_serping1",
+    "span": [
+     57597685,
+     57614848
+    ]
+   },
+   "SMAD3": {
+    "chrom": "chr15",
+    "condition": "alg_tgfb",
+    "span": [
+     67065602,
+     67195169
+    ]
+   },
+   "SPINK5": {
+    "chrom": "chr5",
+    "condition": "alg_spink5",
+    "span": [
+     148063980,
+     148137382
+    ]
+   },
+   "STAT3": {
+    "chrom": "chr17",
+    "condition": "alg_stat3",
+    "span": [
+     42313324,
+     42388442
+    ]
+   },
+   "STAT5B": {
+    "chrom": "chr17",
+    "condition": "alg_stat5b",
+    "span": [
+     42199177,
+     42276391
+    ]
+   },
+   "STAT6": {
+    "chrom": "chr12",
+    "condition": "alg_stat6",
+    "span": [
+     57095408,
+     57111362
+    ]
+   },
+   "TGFB2": {
+    "chrom": "chr1",
+    "condition": "alg_tgfb",
+    "span": [
+     218345336,
+     218444619
+    ]
+   },
+   "TGFB3": {
+    "chrom": "chr14",
+    "condition": "alg_tgfb",
+    "span": [
+     75958097,
+     75981995
+    ]
+   },
+   "TGFBR1": {
+    "chrom": "chr9",
+    "condition": "alg_tgfb",
+    "span": [
+     99105113,
+     99154192
+    ]
+   },
+   "TGFBR2": {
+    "chrom": "chr3",
+    "condition": "alg_tgfb",
+    "span": [
+     30606601,
+     30694142
+    ]
+   },
+   "WAS": {
+    "chrom": "chrX",
+    "condition": "alg_was",
+    "span": [
+     48683799,
+     48691427
+    ]
+   },
+   "ZNF341": {
+    "chrom": "chr20",
+    "condition": "alg_znf341",
+    "span": [
+     33731996,
+     33792269
+    ]
+   }
+  },
+  "loci": {
+   "rs10174949": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 8302118,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10189629": {
+    "chrom": "chr2",
+    "effect_allele": "C",
+    "entry": "il1rl1_il18r1_2q12_asthma_allergic_sensitization",
+    "pos": 102263004,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214237": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883632,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214273": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883884,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10497813": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 198049348,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1057910": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "cyp2c9_phenytoin_scar_susceptibility",
+    "pos": 94981296,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>C 0/1"
+   },
+   "rs1059513": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "stat6_12q13_ige_allergic_sensitization",
+    "pos": 57095926,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10791824": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65791795,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs10893845": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 128316987,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>G 0/1"
+   },
+   "rs11071559": {
+    "chrom": "chr15",
+    "effect_allele": "C",
+    "entry": "rora_15q22_asthma",
+    "pos": 60777789,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs111911698": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "hereditary_alpha_tryptasemia_proxy_snp_rs111911698",
+    "pos": 1224401,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs118204456": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "f12_hereditary_angioedema_normal_c1inh",
+    "pos": 177404231,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs11949166": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "food_allergy_il4_kif3a_5q31_cytokine_cluster",
+    "pos": 132691989,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12123821": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_edc_rs12123821_atopic_dermatitis",
+    "pos": 152206676,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs12133641": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154455807,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs12188917": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132655393,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs121909626": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152307225,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>C 0/1"
+   },
+   "rs12251307": {
+    "chrom": "chr10",
+    "effect_allele": "T",
+    "entry": "il2ra_il15ra_10p15_atopic_dermatitis",
+    "pos": 6081532,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs1243064": {
+    "chrom": "chr18",
+    "effect_allele": "A",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63846741,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs12493005": {
+    "chrom": "chr3",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 177195111,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs1256778304": {
+    "chrom": "chr10",
+    "effect_allele": "A",
+    "entry": "myof_hereditary_angioedema_normal_c1inh",
+    "pos": 93408865,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs12730935": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154447416,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs12964116": {
+    "chrom": "chr18",
+    "effect_allele": "G",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63775385,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs138726443": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152307547,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs143457388": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179504,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs1438673": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111131801,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs146466242": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152302822,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs149864795": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179541,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs150597413": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152305146,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs167769": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_stat6_12q13",
+    "pos": 57109992,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs17132590": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "tslp_5q22_atopic_dermatitis",
+    "pos": 110996200,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs17228058": {
+    "chrom": "chr15",
+    "effect_allele": "G",
+    "entry": "smad3_15q22_asthma_allergic_disease",
+    "pos": 67157967,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs17388568": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 122408207,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs17513503": {
+    "chrom": "chr5",
+    "effect_allele": "G",
+    "entry": "slc25a46_tmem232_5q22_allergic_sensitization_asthma",
+    "pos": 110810746,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>G 0/1"
+   },
+   "rs17533090": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "sensitization_cat_dander_hla_class_ii",
+    "pos": 32622945,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1801275": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "il4r_q576r_candidate_variants_asthma_atopy",
+    "pos": 27363079,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs1998359": {
+    "chrom": "chr14",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 37607943,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>G 0/1"
+   },
+   "rs200519781": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152311564,
+    "ref": "CT",
+    "type": "indel",
+    "written": "CT>C 0/1"
+   },
+   "rs2041733": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "clec16a_dexi_16p13_atopic_dermatitis",
+    "pos": 11135732,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs20541": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132660272,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2056417": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 10521601,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2101521": {
+    "chrom": "chr4",
+    "effect_allele": "G",
+    "entry": "tlr1_tlr6_tlr10_4p14_allergic_sensitization",
+    "pos": 38809930,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2107357": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "il4r_il21r_16p12_allergic_disease",
+    "pos": 27399508,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2155219": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "c11orf30_lrrc32_11q13_5_allergic_sensitization_rhinitis",
+    "pos": 76588150,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs2164983": {
+    "chrom": "chr19",
+    "effect_allele": "A",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679120,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs2212434": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76570549,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs2227491": {
+    "chrom": "chr12",
+    "effect_allele": "C",
+    "entry": "il22_12q15_atopic_dermatitis",
+    "pos": 68252741,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs2251746": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "fcer1a_1q23_total_serum_ige",
+    "pos": 159302270,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs2272128": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102423469,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272676": {
+    "chrom": "chr4",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 102502169,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs28383330": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32632563,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2897442": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132713335,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2967677": {
+    "chrom": "chr19",
+    "effect_allele": "T",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679457,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs3024971": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 57099944,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3128965": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "aspirin_exacerbated_respiratory_disease_hla_dpb1_korean",
+    "pos": 33088122,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs3789612": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 113871486,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs3806933": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111071044,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs386480": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 31979060,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>G 0/1"
+   },
+   "rs397507563": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311183,
+    "ref": "AC",
+    "type": "indel",
+    "written": "AC>A 0/1"
+   },
+   "rs41293876": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 31498759,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4410077": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 1253082,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs45599938": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "il2_il21_4q27_atopic_dermatitis",
+    "pos": 122465565,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs4713555": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32607747,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs479844": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65784486,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs4809219": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671762,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs5025825": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "tree_nut_allergy_hazelnut_hla_dpa1",
+    "pos": 33058047,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs558269137": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152312600,
+    "ref": "CACTG",
+    "type": "indel",
+    "written": "CACTG>C 0/1"
+   },
+   "rs56043070": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "urticaria_gcsaml_splice_donor_1q44",
+    "pos": 247556467,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs56404800": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 88449304,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6021270": {
+    "chrom": "chr20",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 51524725,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6062486": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671186,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs61816761": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152313385,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs61894547": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_emsy_11q13",
+    "pos": 76537586,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs6419573": {
+    "chrom": "chr2",
+    "effect_allele": "T",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102410643,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6473223": {
+    "chrom": "chr8",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 80355920,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6703348": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 159321893,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6906021": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "hla_class_ii_6p21_asthma_allergic_disease",
+    "pos": 32658534,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs7032572": {
+    "chrom": "chr9",
+    "effect_allele": "G",
+    "entry": "il33_9p24_asthma_allergic_disease",
+    "pos": 6172380,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs7127307": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "ets1_11q24_atopic_dermatitis",
+    "pos": 128317488,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7192": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32443869,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7203459": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 11136846,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs73075571": {
+    "chrom": "chr3",
+    "effect_allele": "G",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 46608221,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs746467957": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "hs3st6_hereditary_angioedema_normal_c1inh",
+    "pos": 1912189,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs74995702": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "shellfish_shrimp_allergy_hla_east_asian",
+    "pos": 32622463,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs759133376": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311212,
+    "ref": "TG",
+    "type": "indel",
+    "written": "TG>T 0/1"
+   },
+   "rs764987358": {
+    "chrom": "chr8",
+    "effect_allele": "A",
+    "entry": "angpt1_hereditary_angioedema_normal_c1inh",
+    "pos": 107347040,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs765933558": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "kng1_hereditary_angioedema_normal_c1inh",
+    "pos": 186741532,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs7720838": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 40486794,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs77569859": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31188421,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>G 0/1"
+   },
+   "rs7927894": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76590272,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs7936323": {
+    "chrom": "chr11",
+    "effect_allele": "A",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76582714,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs869312953": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "jak1_gain_of_function_atopy_eosinophilia",
+    "pos": 64846735,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs889957249": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "plg_hereditary_angioedema_normal_c1inh",
+    "pos": 160718730,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs9266772": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 31384336,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs9273440": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32659784,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9275596": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32713854,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9303280": {
+    "chrom": "chr17",
+    "effect_allele": "C",
+    "entry": "ormdl3_gsdmb_17q21_childhood_onset_asthma",
+    "pos": 39917778,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs9378141": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 29970591,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>C 0/1"
+   },
+   "rs962993": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "gata3_10p14_allergic_disease",
+    "pos": 9011169,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9860547": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 188411191,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   }
+  },
+  "n_reference_blocks": 1662,
+  "n_variant_records": 67,
+  "pathogenic_calls": {},
+  "source": "SYNTHETIC - NOT A REAL PERSON",
+  "variant": "carrier"
+ },
+ "gene-affected": {
+  "file": "SYN-ALG-GENE-AFFECTED.snp-indel.genome.vcf.gz",
+  "genes": {
+   "ARPC1B": {
+    "chrom": "chr7",
+    "condition": "alg_arpc1b",
+    "span": [
+     99374730,
+     99394816
+    ]
+   },
+   "CARD11": {
+    "chrom": "chr7",
+    "condition": "alg_card11",
+    "span": [
+     2906142,
+     3043867
+    ]
+   },
+   "DOCK8": {
+    "chrom": "chr9",
+    "condition": "alg_dock8",
+    "span": [
+     214865,
+     465255
+    ]
+   },
+   "DSG1": {
+    "chrom": "chr18",
+    "condition": "alg_dsg1",
+    "span": [
+     31318160,
+     31359246
+    ]
+   },
+   "FOXP3": {
+    "chrom": "chrX",
+    "condition": "alg_foxp3",
+    "span": [
+     49250438,
+     49264710
+    ]
+   },
+   "IL6ST": {
+    "chrom": "chr5",
+    "condition": "alg_il6st",
+    "span": [
+     55935095,
+     55994963
+    ]
+   },
+   "PGM3": {
+    "chrom": "chr6",
+    "condition": "alg_pgm3",
+    "span": [
+     83164873,
+     83193265
+    ]
+   },
+   "PLCG2": {
+    "chrom": "chr16",
+    "condition": "alg_plcg2",
+    "span": [
+     81779291,
+     81962685
+    ]
+   },
+   "RAG1": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36568007,
+     36579762
+    ]
+   },
+   "RAG2": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36591943,
+     36598236
+    ]
+   },
+   "SERPING1": {
+    "chrom": "chr11",
+    "condition": "alg_serping1",
+    "span": [
+     57597685,
+     57614848
+    ]
+   },
+   "SMAD3": {
+    "chrom": "chr15",
+    "condition": "alg_tgfb",
+    "span": [
+     67065602,
+     67195169
+    ]
+   },
+   "SPINK5": {
+    "chrom": "chr5",
+    "condition": "alg_spink5",
+    "span": [
+     148063980,
+     148137382
+    ]
+   },
+   "STAT3": {
+    "chrom": "chr17",
+    "condition": "alg_stat3",
+    "span": [
+     42313324,
+     42388442
+    ]
+   },
+   "STAT5B": {
+    "chrom": "chr17",
+    "condition": "alg_stat5b",
+    "span": [
+     42199177,
+     42276391
+    ]
+   },
+   "STAT6": {
+    "chrom": "chr12",
+    "condition": "alg_stat6",
+    "span": [
+     57095408,
+     57111362
+    ]
+   },
+   "TGFB2": {
+    "chrom": "chr1",
+    "condition": "alg_tgfb",
+    "span": [
+     218345336,
+     218444619
+    ]
+   },
+   "TGFB3": {
+    "chrom": "chr14",
+    "condition": "alg_tgfb",
+    "span": [
+     75958097,
+     75981995
+    ]
+   },
+   "TGFBR1": {
+    "chrom": "chr9",
+    "condition": "alg_tgfb",
+    "span": [
+     99105113,
+     99154192
+    ]
+   },
+   "TGFBR2": {
+    "chrom": "chr3",
+    "condition": "alg_tgfb",
+    "span": [
+     30606601,
+     30694142
+    ]
+   },
+   "WAS": {
+    "chrom": "chrX",
+    "condition": "alg_was",
+    "span": [
+     48683799,
+     48691427
+    ]
+   },
+   "ZNF341": {
+    "chrom": "chr20",
+    "condition": "alg_znf341",
+    "span": [
+     33731996,
+     33792269
+    ]
+   }
+  },
+  "loci": {
+   "rs10174949": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 8302118,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10189629": {
+    "chrom": "chr2",
+    "effect_allele": "C",
+    "entry": "il1rl1_il18r1_2q12_asthma_allergic_sensitization",
+    "pos": 102263004,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214237": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883632,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214273": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883884,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10497813": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 198049348,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1057910": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "cyp2c9_phenytoin_scar_susceptibility",
+    "pos": 94981296,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1059513": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "stat6_12q13_ige_allergic_sensitization",
+    "pos": 57095926,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10791824": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65791795,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10893845": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 128316987,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs11071559": {
+    "chrom": "chr15",
+    "effect_allele": "C",
+    "entry": "rora_15q22_asthma",
+    "pos": 60777789,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs111911698": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "hereditary_alpha_tryptasemia_proxy_snp_rs111911698",
+    "pos": 1224401,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs118204456": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "f12_hereditary_angioedema_normal_c1inh",
+    "pos": 177404231,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs11949166": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "food_allergy_il4_kif3a_5q31_cytokine_cluster",
+    "pos": 132691989,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12123821": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_edc_rs12123821_atopic_dermatitis",
+    "pos": 152206676,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12133641": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154455807,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12188917": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132655393,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs121909626": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152307225,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12251307": {
+    "chrom": "chr10",
+    "effect_allele": "T",
+    "entry": "il2ra_il15ra_10p15_atopic_dermatitis",
+    "pos": 6081532,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1243064": {
+    "chrom": "chr18",
+    "effect_allele": "A",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63846741,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12493005": {
+    "chrom": "chr3",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 177195111,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1256778304": {
+    "chrom": "chr10",
+    "effect_allele": "A",
+    "entry": "myof_hereditary_angioedema_normal_c1inh",
+    "pos": 93408865,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12730935": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154447416,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12964116": {
+    "chrom": "chr18",
+    "effect_allele": "G",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63775385,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs138726443": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152307547,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs143457388": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179504,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1438673": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111131801,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs146466242": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152302822,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs149864795": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179541,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs150597413": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152305146,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs167769": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_stat6_12q13",
+    "pos": 57109992,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17132590": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "tslp_5q22_atopic_dermatitis",
+    "pos": 110996200,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17228058": {
+    "chrom": "chr15",
+    "effect_allele": "G",
+    "entry": "smad3_15q22_asthma_allergic_disease",
+    "pos": 67157967,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17388568": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 122408207,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17513503": {
+    "chrom": "chr5",
+    "effect_allele": "G",
+    "entry": "slc25a46_tmem232_5q22_allergic_sensitization_asthma",
+    "pos": 110810746,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17533090": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "sensitization_cat_dander_hla_class_ii",
+    "pos": 32622945,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1801275": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "il4r_q576r_candidate_variants_asthma_atopy",
+    "pos": 27363079,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1998359": {
+    "chrom": "chr14",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 37607943,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs200519781": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152311564,
+    "ref": "CT",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs2041733": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "clec16a_dexi_16p13_atopic_dermatitis",
+    "pos": 11135732,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs20541": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132660272,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2056417": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 10521601,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2101521": {
+    "chrom": "chr4",
+    "effect_allele": "G",
+    "entry": "tlr1_tlr6_tlr10_4p14_allergic_sensitization",
+    "pos": 38809930,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2107357": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "il4r_il21r_16p12_allergic_disease",
+    "pos": 27399508,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2155219": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "c11orf30_lrrc32_11q13_5_allergic_sensitization_rhinitis",
+    "pos": 76588150,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2164983": {
+    "chrom": "chr19",
+    "effect_allele": "A",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679120,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2212434": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76570549,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2227491": {
+    "chrom": "chr12",
+    "effect_allele": "C",
+    "entry": "il22_12q15_atopic_dermatitis",
+    "pos": 68252741,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2251746": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "fcer1a_1q23_total_serum_ige",
+    "pos": 159302270,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272128": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102423469,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272676": {
+    "chrom": "chr4",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 102502169,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs28383330": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32632563,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2897442": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132713335,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2967677": {
+    "chrom": "chr19",
+    "effect_allele": "T",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679457,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3024971": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 57099944,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3128965": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "aspirin_exacerbated_respiratory_disease_hla_dpb1_korean",
+    "pos": 33088122,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3789612": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 113871486,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3806933": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111071044,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs386480": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 31979060,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs397507563": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311183,
+    "ref": "AC",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs41293876": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 31498759,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4410077": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 1253082,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs45599938": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "il2_il21_4q27_atopic_dermatitis",
+    "pos": 122465565,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4713555": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32607747,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs479844": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65784486,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4809219": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671762,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs5025825": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "tree_nut_allergy_hazelnut_hla_dpa1",
+    "pos": 33058047,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs558269137": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152312600,
+    "ref": "CACTG",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs56043070": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "urticaria_gcsaml_splice_donor_1q44",
+    "pos": 247556467,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs56404800": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 88449304,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6021270": {
+    "chrom": "chr20",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 51524725,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6062486": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671186,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs61816761": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152313385,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs61894547": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_emsy_11q13",
+    "pos": 76537586,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6419573": {
+    "chrom": "chr2",
+    "effect_allele": "T",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102410643,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6473223": {
+    "chrom": "chr8",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 80355920,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6703348": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 159321893,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6906021": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "hla_class_ii_6p21_asthma_allergic_disease",
+    "pos": 32658534,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7032572": {
+    "chrom": "chr9",
+    "effect_allele": "G",
+    "entry": "il33_9p24_asthma_allergic_disease",
+    "pos": 6172380,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7127307": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "ets1_11q24_atopic_dermatitis",
+    "pos": 128317488,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7192": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32443869,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7203459": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 11136846,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs73075571": {
+    "chrom": "chr3",
+    "effect_allele": "G",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 46608221,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs746467957": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "hs3st6_hereditary_angioedema_normal_c1inh",
+    "pos": 1912189,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs74995702": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "shellfish_shrimp_allergy_hla_east_asian",
+    "pos": 32622463,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs759133376": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311212,
+    "ref": "TG",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs764987358": {
+    "chrom": "chr8",
+    "effect_allele": "A",
+    "entry": "angpt1_hereditary_angioedema_normal_c1inh",
+    "pos": 107347040,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs765933558": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "kng1_hereditary_angioedema_normal_c1inh",
+    "pos": 186741532,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7720838": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 40486794,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs77569859": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31188421,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7927894": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76590272,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7936323": {
+    "chrom": "chr11",
+    "effect_allele": "A",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76582714,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs869312953": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "jak1_gain_of_function_atopy_eosinophilia",
+    "pos": 64846735,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs889957249": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "plg_hereditary_angioedema_normal_c1inh",
+    "pos": 160718730,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9266772": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 31384336,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9273440": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32659784,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9275596": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32713854,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9303280": {
+    "chrom": "chr17",
+    "effect_allele": "C",
+    "entry": "ormdl3_gsdmb_17q21_childhood_onset_asthma",
+    "pos": 39917778,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9378141": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 29970591,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs962993": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "gata3_10p14_allergic_disease",
+    "pos": 9011169,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9860547": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 188411191,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   }
+  },
+  "n_reference_blocks": 1673,
+  "n_variant_records": 17,
+  "pathogenic_calls": {
+   "alg_arpc1b": {
+    "alt": "A",
+    "chrom": "chr7",
+    "clinvar_conditions": "Platelet abnormalities with eosinophilia and immune-mediated inflammatory disease|not provided",
+    "clinvar_title": "NM_005720.4(ARPC1B):c.64+2T>A",
+    "gene": "ARPC1B",
+    "gt": "1/1",
+    "pos": 99385780,
+    "ref": "T",
+    "stars": 2
+   },
+   "alg_card11": {
+    "alt": "A",
+    "chrom": "chr7",
+    "clinvar_conditions": "CARD11-related disorder|Immunodeficiency 11b with atopic dermatitis|BENTA disease|Severe combined immunodeficiency due to CARD11 deficiency",
+    "clinvar_title": "NM_032415.7(CARD11):c.88C>T (p.Arg30Trp)",
+    "gene": "CARD11",
+    "gt": "0/1",
+    "pos": 2947707,
+    "ref": "G",
+    "stars": 2
+   },
+   "alg_dock8": {
+    "alt": "T",
+    "chrom": "chr9",
+    "clinvar_conditions": "not provided|Combined immunodeficiency due to DOCK8 deficiency",
+    "clinvar_title": "NM_203447.4(DOCK8):c.949C>T (p.Arg317Ter)",
+    "gene": "DOCK8",
+    "gt": "1/1",
+    "pos": 328076,
+    "ref": "C",
+    "stars": 2
+   },
+   "alg_dsg1": {
+    "alt": "T",
+    "chrom": "chr18",
+    "clinvar_conditions": "Severe dermatitis-multiple allergies-metabolic wasting syndrome|Palmoplantar keratoderma i, striate, focal, or diffuse|not provided",
+    "clinvar_title": "NM_001942.4(DSG1):c.655C>T (p.Arg219Ter)",
+    "gene": "DSG1",
+    "gt": "1/1",
+    "pos": 31331838,
+    "ref": "C",
+    "stars": 2
+   },
+   "alg_foxp3": {
+    "alt": "T",
+    "chrom": "chrX",
+    "clinvar_conditions": "Insulin-dependent diabetes mellitus secretory diarrhea syndrome|FOXP3-related disorder",
+    "clinvar_title": "NM_014009.4(FOXP3):c.1222G>A (p.Val408Met)",
+    "gene": "FOXP3",
+    "gt": "1",
+    "pos": 49251408,
+    "ref": "C",
+    "stars": 2
+   },
+   "alg_il6st": {
+    "alt": "C",
+    "chrom": "chr5",
+    "gene": "IL6ST",
+    "gt": "0/1",
+    "hgvs_c": "c.2105del",
+    "hgvs_p": "p.Lys702SerfsTer7",
+    "named_variant": true,
+    "pos": 55941733,
+    "ref": "CT"
+   },
+   "alg_pgm3": {
+    "alt": "A",
+    "chrom": "chr6",
+    "clinvar_conditions": "Severe combined immunodeficiency disease|not provided|Immunodeficiency 23",
+    "clinvar_title": "NM_015599.3(PGM3):c.1474C>T (p.Arg492Ter)",
+    "gene": "PGM3",
+    "gt": "1/1",
+    "pos": 83170370,
+    "ref": "G",
+    "stars": 2
+   },
+   "alg_plcg2": {
+    "alt": "C",
+    "chrom": "chr16",
+    "clinvar_conditions": "not provided|Familial cold autoinflammatory syndrome 3",
+    "clinvar_title": "NM_002661.5(PLCG2):c.2122G>C (p.Ala708Pro)",
+    "gene": "PLCG2",
+    "gt": "0/1",
+    "pos": 81919551,
+    "ref": "G",
+    "stars": 2
+   },
+   "alg_rag": {
+    "alt": "T",
+    "chrom": "chr11",
+    "clinvar_conditions": "Recombinase activating gene 1 deficiency|RAG1-related disorder|Combined immunodeficiency with skin granulomas|Severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-positive|not provided|Severe combined immunodeficiency disease|Combined immunodeficiency due to partial RAG1 deficiency",
+    "clinvar_title": "NM_000448.3(RAG1):c.322C>T (p.Arg108Ter)",
+    "gene": "RAG1",
+    "gt": "1/1",
+    "pos": 36573626,
+    "ref": "C",
+    "stars": 3
+   },
+   "alg_serping1": {
+    "alt": "G",
+    "chrom": "chr11",
+    "clinvar_conditions": "Hereditary angioedema type 1|not provided",
+    "clinvar_title": "NM_000062.3(SERPING1):c.1A>G (p.Met1Val)",
+    "gene": "SERPING1",
+    "gt": "0/1",
+    "pos": 57598271,
+    "ref": "A",
+    "stars": 2
+   },
+   "alg_spink5": {
+    "alt": "A",
+    "chrom": "chr5",
+    "clinvar_conditions": "Ichthyosis linearis circumflexa|not provided|Netherton syndrome",
+    "clinvar_title": "NM_006846.4(SPINK5):c.81+2T>A",
+    "gene": "SPINK5",
+    "gt": "1/1",
+    "pos": 148065374,
+    "ref": "T",
+    "stars": 2
+   },
+   "alg_stat3": {
+    "alt": "A",
+    "chrom": "chr17",
+    "clinvar_conditions": "Hyper-IgE recurrent infection syndrome 1, autosomal dominant|STAT3 gain of function|STAT3-related disorder|STAT3-related early-onset multisystem autoimmune disease|not provided|See cases",
+    "clinvar_title": "NM_139276.3(STAT3):c.2147C>T (p.Thr716Met)",
+    "gene": "STAT3",
+    "gt": "0/1",
+    "pos": 42316899,
+    "ref": "G",
+    "stars": 2
+   },
+   "alg_stat5b": {
+    "alt": "TG",
+    "chrom": "chr17",
+    "clinvar_conditions": "not provided|Growth hormone insensitivity with immune dysregulation 1, autosomal recessive",
+    "clinvar_title": "NM_012448.4(STAT5B):c.1102dup (p.Gln368fs)",
+    "gene": "STAT5B",
+    "gt": "1/1",
+    "pos": 42218217,
+    "ref": "T",
+    "stars": 2
+   },
+   "alg_stat6": {
+    "alt": "T",
+    "chrom": "chr12",
+    "gene": "STAT6",
+    "gt": "0/1",
+    "hgvs_c": "c.1129G>A",
+    "hgvs_p": "p.Glu377Lys",
+    "named_variant": true,
+    "pos": 57104547,
+    "ref": "C"
+   },
+   "alg_tgfb": {
+    "alt": "T",
+    "chrom": "chr3",
+    "clinvar_conditions": "Cardiovascular phenotype|Loeys-Dietz syndrome 2",
+    "clinvar_title": "NM_003242.6(TGFBR2):c.831G>T (p.Lys277Asn)",
+    "gene": "TGFBR2",
+    "gt": "0/1",
+    "pos": 30672014,
+    "ref": "G",
+    "stars": 2
+   },
+   "alg_was": {
+    "alt": "T",
+    "chrom": "chrX",
+    "clinvar_conditions": "X-linked severe congenital neutropenia|Wiskott-Aldrich syndrome|Thrombocytopenia 1|not provided",
+    "clinvar_title": "NM_000377.3(WAS):c.37C>T (p.Arg13Ter)",
+    "gene": "WAS",
+    "gt": "1",
+    "pos": 48683890,
+    "ref": "C",
+    "stars": 2
+   },
+   "alg_znf341": {
+    "alt": "T",
+    "chrom": "chr20",
+    "clinvar_conditions": "not provided|Hyper-IgE recurrent infection syndrome 3, autosomal recessive",
+    "clinvar_title": "NM_001282933.2(ZNF341):c.904C>T (p.Arg302Ter)",
+    "gene": "ZNF341",
+    "gt": "1/1",
+    "pos": 33757310,
+    "ref": "C",
+    "stars": 2
+   }
+  },
+  "source": "SYNTHETIC - NOT A REAL PERSON",
+  "variant": "gene-affected"
+ },
+ "gene-carrier": {
+  "file": "SYN-ALG-GENE-CARRIER.snp-indel.genome.vcf.gz",
+  "genes": {
+   "ARPC1B": {
+    "chrom": "chr7",
+    "condition": "alg_arpc1b",
+    "span": [
+     99374730,
+     99394816
+    ]
+   },
+   "CARD11": {
+    "chrom": "chr7",
+    "condition": "alg_card11",
+    "span": [
+     2906142,
+     3043867
+    ]
+   },
+   "DOCK8": {
+    "chrom": "chr9",
+    "condition": "alg_dock8",
+    "span": [
+     214865,
+     465255
+    ]
+   },
+   "DSG1": {
+    "chrom": "chr18",
+    "condition": "alg_dsg1",
+    "span": [
+     31318160,
+     31359246
+    ]
+   },
+   "FOXP3": {
+    "chrom": "chrX",
+    "condition": "alg_foxp3",
+    "span": [
+     49250438,
+     49264710
+    ]
+   },
+   "IL6ST": {
+    "chrom": "chr5",
+    "condition": "alg_il6st",
+    "span": [
+     55935095,
+     55994963
+    ]
+   },
+   "PGM3": {
+    "chrom": "chr6",
+    "condition": "alg_pgm3",
+    "span": [
+     83164873,
+     83193265
+    ]
+   },
+   "PLCG2": {
+    "chrom": "chr16",
+    "condition": "alg_plcg2",
+    "span": [
+     81779291,
+     81962685
+    ]
+   },
+   "RAG1": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36568007,
+     36579762
+    ]
+   },
+   "RAG2": {
+    "chrom": "chr11",
+    "condition": "alg_rag",
+    "span": [
+     36591943,
+     36598236
+    ]
+   },
+   "SERPING1": {
+    "chrom": "chr11",
+    "condition": "alg_serping1",
+    "span": [
+     57597685,
+     57614848
+    ]
+   },
+   "SMAD3": {
+    "chrom": "chr15",
+    "condition": "alg_tgfb",
+    "span": [
+     67065602,
+     67195169
+    ]
+   },
+   "SPINK5": {
+    "chrom": "chr5",
+    "condition": "alg_spink5",
+    "span": [
+     148063980,
+     148137382
+    ]
+   },
+   "STAT3": {
+    "chrom": "chr17",
+    "condition": "alg_stat3",
+    "span": [
+     42313324,
+     42388442
+    ]
+   },
+   "STAT5B": {
+    "chrom": "chr17",
+    "condition": "alg_stat5b",
+    "span": [
+     42199177,
+     42276391
+    ]
+   },
+   "STAT6": {
+    "chrom": "chr12",
+    "condition": "alg_stat6",
+    "span": [
+     57095408,
+     57111362
+    ]
+   },
+   "TGFB2": {
+    "chrom": "chr1",
+    "condition": "alg_tgfb",
+    "span": [
+     218345336,
+     218444619
+    ]
+   },
+   "TGFB3": {
+    "chrom": "chr14",
+    "condition": "alg_tgfb",
+    "span": [
+     75958097,
+     75981995
+    ]
+   },
+   "TGFBR1": {
+    "chrom": "chr9",
+    "condition": "alg_tgfb",
+    "span": [
+     99105113,
+     99154192
+    ]
+   },
+   "TGFBR2": {
+    "chrom": "chr3",
+    "condition": "alg_tgfb",
+    "span": [
+     30606601,
+     30694142
+    ]
+   },
+   "WAS": {
+    "chrom": "chrX",
+    "condition": "alg_was",
+    "span": [
+     48683799,
+     48691427
+    ]
+   },
+   "ZNF341": {
+    "chrom": "chr20",
+    "condition": "alg_znf341",
+    "span": [
+     33731996,
+     33792269
+    ]
+   }
+  },
+  "loci": {
+   "rs10174949": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 8302118,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10189629": {
+    "chrom": "chr2",
+    "effect_allele": "C",
+    "entry": "il1rl1_il18r1_2q12_asthma_allergic_sensitization",
+    "pos": 102263004,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214237": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883632,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214273": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883884,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10497813": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 198049348,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1057910": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "cyp2c9_phenytoin_scar_susceptibility",
+    "pos": 94981296,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1059513": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "stat6_12q13_ige_allergic_sensitization",
+    "pos": 57095926,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10791824": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65791795,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10893845": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 128316987,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs11071559": {
+    "chrom": "chr15",
+    "effect_allele": "C",
+    "entry": "rora_15q22_asthma",
+    "pos": 60777789,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs111911698": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "hereditary_alpha_tryptasemia_proxy_snp_rs111911698",
+    "pos": 1224401,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs118204456": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "f12_hereditary_angioedema_normal_c1inh",
+    "pos": 177404231,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs11949166": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "food_allergy_il4_kif3a_5q31_cytokine_cluster",
+    "pos": 132691989,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12123821": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_edc_rs12123821_atopic_dermatitis",
+    "pos": 152206676,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12133641": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154455807,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12188917": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132655393,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs121909626": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152307225,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12251307": {
+    "chrom": "chr10",
+    "effect_allele": "T",
+    "entry": "il2ra_il15ra_10p15_atopic_dermatitis",
+    "pos": 6081532,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1243064": {
+    "chrom": "chr18",
+    "effect_allele": "A",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63846741,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12493005": {
+    "chrom": "chr3",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 177195111,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1256778304": {
+    "chrom": "chr10",
+    "effect_allele": "A",
+    "entry": "myof_hereditary_angioedema_normal_c1inh",
+    "pos": 93408865,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12730935": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154447416,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs12964116": {
+    "chrom": "chr18",
+    "effect_allele": "G",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63775385,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs138726443": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152307547,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs143457388": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179504,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1438673": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111131801,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs146466242": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152302822,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs149864795": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179541,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs150597413": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152305146,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs167769": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_stat6_12q13",
+    "pos": 57109992,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17132590": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "tslp_5q22_atopic_dermatitis",
+    "pos": 110996200,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17228058": {
+    "chrom": "chr15",
+    "effect_allele": "G",
+    "entry": "smad3_15q22_asthma_allergic_disease",
+    "pos": 67157967,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17388568": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 122408207,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17513503": {
+    "chrom": "chr5",
+    "effect_allele": "G",
+    "entry": "slc25a46_tmem232_5q22_allergic_sensitization_asthma",
+    "pos": 110810746,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs17533090": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "sensitization_cat_dander_hla_class_ii",
+    "pos": 32622945,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1801275": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "il4r_q576r_candidate_variants_asthma_atopy",
+    "pos": 27363079,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1998359": {
+    "chrom": "chr14",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 37607943,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs200519781": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152311564,
+    "ref": "CT",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs2041733": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "clec16a_dexi_16p13_atopic_dermatitis",
+    "pos": 11135732,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs20541": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132660272,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2056417": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 10521601,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2101521": {
+    "chrom": "chr4",
+    "effect_allele": "G",
+    "entry": "tlr1_tlr6_tlr10_4p14_allergic_sensitization",
+    "pos": 38809930,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2107357": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "il4r_il21r_16p12_allergic_disease",
+    "pos": 27399508,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2155219": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "c11orf30_lrrc32_11q13_5_allergic_sensitization_rhinitis",
+    "pos": 76588150,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2164983": {
+    "chrom": "chr19",
+    "effect_allele": "A",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679120,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2212434": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76570549,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2227491": {
+    "chrom": "chr12",
+    "effect_allele": "C",
+    "entry": "il22_12q15_atopic_dermatitis",
+    "pos": 68252741,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2251746": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "fcer1a_1q23_total_serum_ige",
+    "pos": 159302270,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272128": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102423469,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2272676": {
+    "chrom": "chr4",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 102502169,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs28383330": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32632563,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2897442": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132713335,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2967677": {
+    "chrom": "chr19",
+    "effect_allele": "T",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679457,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3024971": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 57099944,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3128965": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "aspirin_exacerbated_respiratory_disease_hla_dpb1_korean",
+    "pos": 33088122,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3789612": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 113871486,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3806933": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111071044,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs386480": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 31979060,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs397507563": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311183,
+    "ref": "AC",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs41293876": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 31498759,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4410077": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 1253082,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs45599938": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "il2_il21_4q27_atopic_dermatitis",
+    "pos": 122465565,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4713555": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32607747,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs479844": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65784486,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4809219": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671762,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs5025825": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "tree_nut_allergy_hazelnut_hla_dpa1",
+    "pos": 33058047,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs558269137": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152312600,
+    "ref": "CACTG",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs56043070": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "urticaria_gcsaml_splice_donor_1q44",
+    "pos": 247556467,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs56404800": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 88449304,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6021270": {
+    "chrom": "chr20",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 51524725,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6062486": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671186,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs61816761": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152313385,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs61894547": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_emsy_11q13",
+    "pos": 76537586,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6419573": {
+    "chrom": "chr2",
+    "effect_allele": "T",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102410643,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6473223": {
+    "chrom": "chr8",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 80355920,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6703348": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 159321893,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6906021": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "hla_class_ii_6p21_asthma_allergic_disease",
+    "pos": 32658534,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7032572": {
+    "chrom": "chr9",
+    "effect_allele": "G",
+    "entry": "il33_9p24_asthma_allergic_disease",
+    "pos": 6172380,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7127307": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "ets1_11q24_atopic_dermatitis",
+    "pos": 128317488,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7192": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32443869,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7203459": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 11136846,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs73075571": {
+    "chrom": "chr3",
+    "effect_allele": "G",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 46608221,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs746467957": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "hs3st6_hereditary_angioedema_normal_c1inh",
+    "pos": 1912189,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs74995702": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "shellfish_shrimp_allergy_hla_east_asian",
+    "pos": 32622463,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs759133376": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311212,
+    "ref": "TG",
+    "type": "indel",
+    "written": "block"
+   },
+   "rs764987358": {
+    "chrom": "chr8",
+    "effect_allele": "A",
+    "entry": "angpt1_hereditary_angioedema_normal_c1inh",
+    "pos": 107347040,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs765933558": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "kng1_hereditary_angioedema_normal_c1inh",
+    "pos": 186741532,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7720838": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 40486794,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs77569859": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31188421,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7927894": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76590272,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7936323": {
+    "chrom": "chr11",
+    "effect_allele": "A",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76582714,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs869312953": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "jak1_gain_of_function_atopy_eosinophilia",
+    "pos": 64846735,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs889957249": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "plg_hereditary_angioedema_normal_c1inh",
+    "pos": 160718730,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9266772": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 31384336,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9273440": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32659784,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9275596": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32713854,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9303280": {
+    "chrom": "chr17",
+    "effect_allele": "C",
+    "entry": "ormdl3_gsdmb_17q21_childhood_onset_asthma",
+    "pos": 39917778,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9378141": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 29970591,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs962993": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "gata3_10p14_allergic_disease",
+    "pos": 9011169,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9860547": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 188411191,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   }
+  },
+  "n_reference_blocks": 1650,
+  "n_variant_records": 8,
+  "pathogenic_calls": {
+   "alg_arpc1b": {
+    "alt": "A",
+    "chrom": "chr7",
+    "clinvar_conditions": "Platelet abnormalities with eosinophilia and immune-mediated inflammatory disease|not provided",
+    "clinvar_title": "NM_005720.4(ARPC1B):c.64+2T>A",
+    "gene": "ARPC1B",
+    "gt": "0/1",
+    "pos": 99385780,
+    "ref": "T",
+    "stars": 2
+   },
+   "alg_dock8": {
+    "alt": "T",
+    "chrom": "chr9",
+    "clinvar_conditions": "not provided|Combined immunodeficiency due to DOCK8 deficiency",
+    "clinvar_title": "NM_203447.4(DOCK8):c.949C>T (p.Arg317Ter)",
+    "gene": "DOCK8",
+    "gt": "0/1",
+    "pos": 328076,
+    "ref": "C",
+    "stars": 2
+   },
+   "alg_dsg1": {
+    "alt": "T",
+    "chrom": "chr18",
+    "clinvar_conditions": "Severe dermatitis-multiple allergies-metabolic wasting syndrome|Palmoplantar keratoderma i, striate, focal, or diffuse|not provided",
+    "clinvar_title": "NM_001942.4(DSG1):c.655C>T (p.Arg219Ter)",
+    "gene": "DSG1",
+    "gt": "0/1",
+    "pos": 31331838,
+    "ref": "C",
+    "stars": 2
+   },
+   "alg_pgm3": {
+    "alt": "A",
+    "chrom": "chr6",
+    "clinvar_conditions": "Severe combined immunodeficiency disease|not provided|Immunodeficiency 23",
+    "clinvar_title": "NM_015599.3(PGM3):c.1474C>T (p.Arg492Ter)",
+    "gene": "PGM3",
+    "gt": "0/1",
+    "pos": 83170370,
+    "ref": "G",
+    "stars": 2
+   },
+   "alg_rag": {
+    "alt": "T",
+    "chrom": "chr11",
+    "clinvar_conditions": "Recombinase activating gene 1 deficiency|RAG1-related disorder|Combined immunodeficiency with skin granulomas|Severe combined immunodeficiency, autosomal recessive, T cell-negative, B cell-negative, NK cell-positive|not provided|Severe combined immunodeficiency disease|Combined immunodeficiency due to partial RAG1 deficiency",
+    "clinvar_title": "NM_000448.3(RAG1):c.322C>T (p.Arg108Ter)",
+    "gene": "RAG1",
+    "gt": "0/1",
+    "pos": 36573626,
+    "ref": "C",
+    "stars": 3
+   },
+   "alg_spink5": {
+    "alt": "A",
+    "chrom": "chr5",
+    "clinvar_conditions": "Ichthyosis linearis circumflexa|not provided|Netherton syndrome",
+    "clinvar_title": "NM_006846.4(SPINK5):c.81+2T>A",
+    "gene": "SPINK5",
+    "gt": "0/1",
+    "pos": 148065374,
+    "ref": "T",
+    "stars": 2
+   },
+   "alg_stat5b": {
+    "alt": "TG",
+    "chrom": "chr17",
+    "clinvar_conditions": "not provided|Growth hormone insensitivity with immune dysregulation 1, autosomal recessive",
+    "clinvar_title": "NM_012448.4(STAT5B):c.1102dup (p.Gln368fs)",
+    "gene": "STAT5B",
+    "gt": "0/1",
+    "pos": 42218217,
+    "ref": "T",
+    "stars": 2
+   },
+   "alg_znf341": {
+    "alt": "T",
+    "chrom": "chr20",
+    "clinvar_conditions": "not provided|Hyper-IgE recurrent infection syndrome 3, autosomal recessive",
+    "clinvar_title": "NM_001282933.2(ZNF341):c.904C>T (p.Arg302Ter)",
+    "gene": "ZNF341",
+    "gt": "0/1",
+    "pos": 33757310,
+    "ref": "C",
+    "stars": 2
+   }
+  },
+  "source": "SYNTHETIC - NOT A REAL PERSON",
+  "variant": "gene-carrier"
+ },
+ "unread": {
+  "file": "SYN-ALG-UNREAD.snp-indel.genome.vcf.gz",
+  "genes": {},
+  "loci": {
+   "rs10174949": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 8302118,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10189629": {
+    "chrom": "chr2",
+    "effect_allele": "C",
+    "entry": "il1rl1_il18r1_2q12_asthma_allergic_sensitization",
+    "pos": 102263004,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10214237": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883632,
+    "ref": "T",
+    "type": "snv",
+    "written": "covered by a neighbouring locus's block"
+   },
+   "rs10214273": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "il7r_5p13_atopic_dermatitis",
+    "pos": 35883884,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10497813": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 198049348,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs1057910": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "cyp2c9_phenytoin_scar_susceptibility",
+    "pos": 94981296,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs1059513": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "stat6_12q13_ige_allergic_sensitization",
+    "pos": 57095926,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs10791824": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65791795,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs10893845": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 128316987,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs11071559": {
+    "chrom": "chr15",
+    "effect_allele": "C",
+    "entry": "rora_15q22_asthma",
+    "pos": 60777789,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs111911698": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "hereditary_alpha_tryptasemia_proxy_snp_rs111911698",
+    "pos": 1224401,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs118204456": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "f12_hereditary_angioedema_normal_c1inh",
+    "pos": 177404231,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs11949166": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "food_allergy_il4_kif3a_5q31_cytokine_cluster",
+    "pos": 132691989,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs12123821": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_edc_rs12123821_atopic_dermatitis",
+    "pos": 152206676,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs12133641": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154455807,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs12188917": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132655393,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs121909626": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152307225,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs12251307": {
+    "chrom": "chr10",
+    "effect_allele": "T",
+    "entry": "il2ra_il15ra_10p15_atopic_dermatitis",
+    "pos": 6081532,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs1243064": {
+    "chrom": "chr18",
+    "effect_allele": "A",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63846741,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs12493005": {
+    "chrom": "chr3",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 177195111,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs1256778304": {
+    "chrom": "chr10",
+    "effect_allele": "A",
+    "entry": "myof_hereditary_angioedema_normal_c1inh",
+    "pos": 93408865,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs12730935": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "il6r_1q21_atopic_dermatitis",
+    "pos": 154447416,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs12964116": {
+    "chrom": "chr18",
+    "effect_allele": "G",
+    "entry": "food_allergy_serpinb_cluster_18q21",
+    "pos": 63775385,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs138726443": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152307547,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs143457388": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179504,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs1438673": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111131801,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs146466242": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152302822,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs149864795": {
+    "chrom": "chr2",
+    "effect_allele": "A",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31179541,
+    "ref": "G",
+    "type": "snv",
+    "written": "covered by a neighbouring locus's block"
+   },
+   "rs150597413": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152305146,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs167769": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_stat6_12q13",
+    "pos": 57109992,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs17132590": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "tslp_5q22_atopic_dermatitis",
+    "pos": 110996200,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs17228058": {
+    "chrom": "chr15",
+    "effect_allele": "G",
+    "entry": "smad3_15q22_asthma_allergic_disease",
+    "pos": 67157967,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs17388568": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 122408207,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs17513503": {
+    "chrom": "chr5",
+    "effect_allele": "G",
+    "entry": "slc25a46_tmem232_5q22_allergic_sensitization_asthma",
+    "pos": 110810746,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>G 0/1"
+   },
+   "rs17533090": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "sensitization_cat_dander_hla_class_ii",
+    "pos": 32622945,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs1801275": {
+    "chrom": "chr16",
+    "effect_allele": "G",
+    "entry": "il4r_q576r_candidate_variants_asthma_atopy",
+    "pos": 27363079,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>G 0/1"
+   },
+   "rs1998359": {
+    "chrom": "chr14",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 37607943,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>G 0/1"
+   },
+   "rs200519781": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis_east_asian_alleles",
+    "pos": 152311564,
+    "ref": "CT",
+    "type": "indel",
+    "written": "CT>C 0/1"
+   },
+   "rs2041733": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "clec16a_dexi_16p13_atopic_dermatitis",
+    "pos": 11135732,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs20541": {
+    "chrom": "chr5",
+    "effect_allele": "A",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132660272,
+    "ref": "A",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2056417": {
+    "chrom": "chr1",
+    "effect_allele": "G",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 10521601,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs2101521": {
+    "chrom": "chr4",
+    "effect_allele": "G",
+    "entry": "tlr1_tlr6_tlr10_4p14_allergic_sensitization",
+    "pos": 38809930,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2107357": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "il4r_il21r_16p12_allergic_disease",
+    "pos": 27399508,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2155219": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "c11orf30_lrrc32_11q13_5_allergic_sensitization_rhinitis",
+    "pos": 76588150,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs2164983": {
+    "chrom": "chr19",
+    "effect_allele": "A",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679120,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2212434": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76570549,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs2227491": {
+    "chrom": "chr12",
+    "effect_allele": "C",
+    "entry": "il22_12q15_atopic_dermatitis",
+    "pos": 68252741,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2251746": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "fcer1a_1q23_total_serum_ige",
+    "pos": 159302270,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs2272128": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102423469,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2272676": {
+    "chrom": "chr4",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 102502169,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs28383330": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32632563,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2897442": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "il13_kif3a_5q31_atopic_dermatitis",
+    "pos": 132713335,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs2967677": {
+    "chrom": "chr19",
+    "effect_allele": "T",
+    "entry": "adamts10_actl9_19p13_atopic_dermatitis",
+    "pos": 8679457,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>T 0/1"
+   },
+   "rs3024971": {
+    "chrom": "chr12",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 57099944,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs3128965": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "aspirin_exacerbated_respiratory_disease_hla_dpb1_korean",
+    "pos": 33088122,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs3789612": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 113871486,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs3806933": {
+    "chrom": "chr5",
+    "effect_allele": "C",
+    "entry": "eosinophilic_esophagitis_tslp_wdr36_5q22",
+    "pos": 111071044,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs386480": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 31979060,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>G 0/1"
+   },
+   "rs397507563": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311183,
+    "ref": "AC",
+    "type": "indel",
+    "written": "AC>A 0/1"
+   },
+   "rs41293876": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 31498759,
+    "ref": "G",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs4410077": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 1253082,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs45599938": {
+    "chrom": "chr4",
+    "effect_allele": "A",
+    "entry": "il2_il21_4q27_atopic_dermatitis",
+    "pos": 122465565,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs4713555": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "hla_6p21_atopic_dermatitis",
+    "pos": 32607747,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs479844": {
+    "chrom": "chr11",
+    "effect_allele": "G",
+    "entry": "ovol1_11q13_atopic_dermatitis",
+    "pos": 65784486,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs4809219": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671762,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs5025825": {
+    "chrom": "chr6",
+    "effect_allele": "A",
+    "entry": "tree_nut_allergy_hazelnut_hla_dpa1",
+    "pos": 33058047,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs558269137": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152312600,
+    "ref": "CACTG",
+    "type": "indel",
+    "written": "silent (no record)"
+   },
+   "rs56043070": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "urticaria_gcsaml_splice_donor_1q44",
+    "pos": 247556467,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs56404800": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 88449304,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs6021270": {
+    "chrom": "chr20",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 51524725,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6062486": {
+    "chrom": "chr20",
+    "effect_allele": "A",
+    "entry": "rtel1_tnfrsf6b_20q13_atopic_dermatitis",
+    "pos": 63671186,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs61816761": {
+    "chrom": "chr1",
+    "effect_allele": "A",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152313385,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>A 0/1"
+   },
+   "rs61894547": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "eosinophilic_esophagitis_emsy_11q13",
+    "pos": 76537586,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs6419573": {
+    "chrom": "chr2",
+    "effect_allele": "T",
+    "entry": "il18r1_il18rap_il1rl1_2q12_atopic_dermatitis",
+    "pos": 102410643,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs6473223": {
+    "chrom": "chr8",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 80355920,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs6703348": {
+    "chrom": "chr1",
+    "effect_allele": "C",
+    "entry": "urticaria_additional_mast_cell_loci_kristjansson2023",
+    "pos": 159321893,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs6906021": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "hla_class_ii_6p21_asthma_allergic_disease",
+    "pos": 32658534,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs7032572": {
+    "chrom": "chr9",
+    "effect_allele": "G",
+    "entry": "il33_9p24_asthma_allergic_disease",
+    "pos": 6172380,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs7127307": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "ets1_11q24_atopic_dermatitis",
+    "pos": 128317488,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs7192": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32443869,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs7203459": {
+    "chrom": "chr16",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 11136846,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs73075571": {
+    "chrom": "chr3",
+    "effect_allele": "G",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 46608221,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs746467957": {
+    "chrom": "chr16",
+    "effect_allele": "A",
+    "entry": "hs3st6_hereditary_angioedema_normal_c1inh",
+    "pos": 1912189,
+    "ref": "T",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs74995702": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "shellfish_shrimp_allergy_hla_east_asian",
+    "pos": 32622463,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs759133376": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "flg_lof_atopic_dermatitis",
+    "pos": 152311212,
+    "ref": "TG",
+    "type": "indel",
+    "written": "covered by a neighbouring locus's block"
+   },
+   "rs764987358": {
+    "chrom": "chr8",
+    "effect_allele": "A",
+    "entry": "angpt1_hereditary_angioedema_normal_c1inh",
+    "pos": 107347040,
+    "ref": "C",
+    "type": "snv",
+    "written": "C>A 0/1"
+   },
+   "rs765933558": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "kng1_hereditary_angioedema_normal_c1inh",
+    "pos": 186741532,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>A 0/1"
+   },
+   "rs7720838": {
+    "chrom": "chr5",
+    "effect_allele": "T",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 40486794,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs77569859": {
+    "chrom": "chr2",
+    "effect_allele": "G",
+    "entry": "eosinophilic_esophagitis_capn14_2p23",
+    "pos": 31188421,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>G 0/1"
+   },
+   "rs7927894": {
+    "chrom": "chr11",
+    "effect_allele": "T",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76590272,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs7936323": {
+    "chrom": "chr11",
+    "effect_allele": "A",
+    "entry": "emsy_lrrc32_c11orf30_11q13_5_atopic_dermatitis",
+    "pos": 76582714,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs869312953": {
+    "chrom": "chr1",
+    "effect_allele": "T",
+    "entry": "jak1_gain_of_function_atopy_eosinophilia",
+    "pos": 64846735,
+    "ref": "G",
+    "type": "snv",
+    "written": "G>T 0/1"
+   },
+   "rs889957249": {
+    "chrom": "chr6",
+    "effect_allele": "G",
+    "entry": "plg_hereditary_angioedema_normal_c1inh",
+    "pos": 160718730,
+    "ref": "A",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs9266772": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 31384336,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs9273440": {
+    "chrom": "chr6",
+    "effect_allele": "T",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32659784,
+    "ref": "T",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9275596": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "peanut_allergy_hla_class_ii_6p21",
+    "pos": 32713854,
+    "ref": "C",
+    "type": "snv",
+    "written": "silent (no record)"
+   },
+   "rs9303280": {
+    "chrom": "chr17",
+    "effect_allele": "C",
+    "entry": "ormdl3_gsdmb_17q21_childhood_onset_asthma",
+    "pos": 39917778,
+    "ref": "T",
+    "type": "snv",
+    "written": "T>C 0/1"
+   },
+   "rs9378141": {
+    "chrom": "chr6",
+    "effect_allele": "C",
+    "entry": "chronic_spontaneous_urticaria_han_chinese_gwas_loci",
+    "pos": 29970591,
+    "ref": "A",
+    "type": "snv",
+    "written": "A>C 0/1"
+   },
+   "rs962993": {
+    "chrom": "chr10",
+    "effect_allele": "C",
+    "entry": "gata3_10p14_allergic_disease",
+    "pos": 9011169,
+    "ref": "C",
+    "type": "snv",
+    "written": "block"
+   },
+   "rs9860547": {
+    "chrom": "chr3",
+    "effect_allele": "A",
+    "entry": "allergic_disease_shared_minor_loci_hinds2013",
+    "pos": 188411191,
+    "ref": "G",
+    "type": "snv",
+    "written": "silent (no record)"
+   }
+  },
+  "n_reference_blocks": 98,
+  "n_variant_records": 34,
+  "pathogenic_calls": {},
+  "source": "SYNTHETIC - NOT A REAL PERSON",
+  "variant": "unread"
+ }
+}

@@ -1,0 +1,11 @@
+[Unit]
+Description=GenomeLens: refresh ClinVar, re-check the saved runs, write what changed
+
+[Service]
+Type=oneshot
+WorkingDirectory=@REPO@
+Environment=PATH=@PATH@
+ExecStart=@PYTHON@ -m @MODULE@ --runs @RUNS@
+StandardOutput=append:@LOG@
+StandardError=append:@LOG@
+TimeoutStartSec=2h

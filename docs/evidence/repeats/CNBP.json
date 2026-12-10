@@ -1,0 +1,81 @@
+{
+  "gene": "CNBP",
+  "disease_names": [
+    "Myotonic dystrophy type 2 (DM2; PROMM)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(CAGG)*(CAGA)*(CA)*",
+  "source_motif_and_strand": "GeneReviews counts CCTG repeats in the complex tract (TG)n(TCTG)n(CCTG)n(TCTG')n of CNBP intron 1. CNBP lies on the minus strand, so the catalog's hg38-forward CAGG is the reverse complement of CCTG, CAGA of TCTG, and CA of TG. APPLY THE BANDS TO THE CAGG SEGMENT ONLY (catalog variant id CNBP = the CCTG tract), not to CAGA (TCTG) or CA (TG). The catalog's three segments are 80 + 40 + 36 = 156 bp in the reference, so the reference complex tract is already longer than a 150 bp read.",
+  "count_to_apply": "the CAGG segment only (catalog variant CNBP)",
+  "bands": [
+    [
+      0,
+      10,
+      "indeterminate"
+    ],
+    [
+      11,
+      26,
+      "normal"
+    ],
+    [
+      27,
+      30,
+      "no_consensus"
+    ],
+    [
+      31,
+      54,
+      "premutation"
+    ],
+    [
+      55,
+      74,
+      "indeterminate"
+    ],
+    [
+      75,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 2 (Last Update: Last Update: September 25, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/",
+      "quote": "11-26 CCTG repeats with any GCTC or TCTG interruptions",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Under 'Normal' (the other normal sub-item is '≤30 uninterrupted CCTG repeats'). The rows were read from the page's list structure."
+    },
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 2 (Last Update: Last Update: September 25, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/",
+      "quote": "Unknown significance (normal vs mutable). 27-29 CCTG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter also calls up to 30 uninterrupted CCTG normal and starts mutable normal at ~30, so 27-30 is internally overlapping and is banded no_consensus."
+    },
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 2 (Last Update: Last Update: September 25, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/",
+      "quote": "Mutable normal (premutation) alleles. ~30-54 CCTG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Tildes are the chapter's: boundaries are approximate. Banded 31-54 because 30 falls in the overlap above."
+    },
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 2 (Last Update: Last Update: September 25, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/",
+      "quote": "Unknown significance (premutation vs pathogenic). ~55-74 CCTG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Myotonic Dystrophy Type 2 (Last Update: Last Update: September 25, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1466/",
+      "quote": "Pathogenic. ~75-11,000 CCTG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Top band open-ended (11,000 is the largest reported)."
+    }
+  ],
+  "caveats": "Count of the CCTG tract alone is not enough: the chapter says normal alleles are usually interrupted (GCTG/TCTG) and fewer than 26 CCTG units, that the stable/unstable boundary is estimated at 30 CCTG, and that near any boundary sequence analysis is recommended because total tract size in bp is often what is measured and the CCTG length is estimated. 84% of pathogenic expansions carry an extra distal (TCTG')n tract of unknown relevance. The expansion shows extended somatic mosaicism in blood, so a blood size is a distribution, not a number. Routine PCR sees only one allele in 15% of unaffected homozygotes and in all affected people, so homozygous-normal cannot be told from normal-plus-expanded without repeat-primed PCR or Southern. 'Premutation' here is the chapter's term for unstable alleles. No size-to-onset correlation, and anticipation is not confirmed (repeat tends to contract on transmission).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 4-bp motif, a 150 bp read holds at most about 37 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Even the reference allele's whole TG+TCTG+CCTG tract is 156 bp, longer than a 150 bp read, so no read spans it; the CCTG segment size can come only from flanking and in-repeat reads and will be coarse even for normal alleles. Pathogenic alleles (about 75-11,000 CCTG = 300 bp to 44 kb) are beyond the fragment length: 'expanded, lower bound' only. How EH apportions three adjacent segments was not verified. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Interrupted-versus-uninterrupted status is not available from a count; is a 'needs sequencing near boundary' flag wanted for 11-74?",
+    "Confirm EH's CAGG segment count corresponds to the chapter's CCTG count when GCTG/TCTG interruptions are present."
+  ]
+}

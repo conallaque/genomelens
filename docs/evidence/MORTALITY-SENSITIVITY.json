@@ -1,0 +1,184 @@
+{
+  "horizon": [
+    {
+      "age": 20,
+      "sex": "Male",
+      "published_ex": 56.69,
+      "ly_to_100": 56.6738,
+      "ly_to_110": 56.6861,
+      "ly_to_119": 56.6861,
+      "truncation_cost_100_vs_119": 0.0123,
+      "truncation_cost_110_vs_119": 0.0
+    },
+    {
+      "age": 40,
+      "sex": "Male",
+      "published_ex": 38.59,
+      "ly_to_100": 38.5748,
+      "ly_to_110": 38.5876,
+      "ly_to_119": 38.5876,
+      "truncation_cost_100_vs_119": 0.0128,
+      "truncation_cost_110_vs_119": 0.0
+    },
+    {
+      "age": 60,
+      "sex": "Male",
+      "published_ex": 21.79,
+      "ly_to_100": 21.7786,
+      "ly_to_110": 21.793,
+      "ly_to_119": 21.793,
+      "truncation_cost_100_vs_119": 0.0144,
+      "truncation_cost_110_vs_119": 0.0
+    },
+    {
+      "age": 80,
+      "sex": "Male",
+      "published_ex": 8.5,
+      "ly_to_100": 8.4716,
+      "ly_to_110": 8.4956,
+      "ly_to_119": 8.4957,
+      "truncation_cost_100_vs_119": 0.0241,
+      "truncation_cost_110_vs_119": 0.0001
+    },
+    {
+      "age": 20,
+      "sex": "Female",
+      "published_ex": 61.74,
+      "ly_to_100": 61.705,
+      "ly_to_110": 61.7437,
+      "ly_to_119": 61.7438,
+      "truncation_cost_100_vs_119": 0.0388,
+      "truncation_cost_110_vs_119": 0.0001
+    },
+    {
+      "age": 40,
+      "sex": "Female",
+      "published_ex": 42.64,
+      "ly_to_100": 42.6021,
+      "ly_to_110": 42.6416,
+      "ly_to_119": 42.6416,
+      "truncation_cost_100_vs_119": 0.0395,
+      "truncation_cost_110_vs_119": 0.0
+    },
+    {
+      "age": 60,
+      "sex": "Female",
+      "published_ex": 24.73,
+      "ly_to_100": 24.6908,
+      "ly_to_110": 24.7329,
+      "ly_to_119": 24.733,
+      "truncation_cost_100_vs_119": 0.0422,
+      "truncation_cost_110_vs_119": 0.0001
+    },
+    {
+      "age": 80,
+      "sex": "Female",
+      "published_ex": 9.82,
+      "ly_to_100": 9.7601,
+      "ly_to_110": 9.8196,
+      "ly_to_119": 9.8196,
+      "truncation_cost_100_vs_119": 0.0595,
+      "truncation_cost_110_vs_119": 0.0
+    }
+  ],
+  "vintage": [
+    {
+      "age": 20,
+      "sex": "Male",
+      "abs_ly_2015": 57.367,
+      "abs_ly_2023": 56.686,
+      "abs_diff": -0.681,
+      "abs_rel_diff": -0.0119,
+      "delta_ly_2015": 1.2349,
+      "delta_ly_2023": 1.2577,
+      "delta_diff": 0.0228,
+      "delta_rel_diff": 0.0185
+    },
+    {
+      "age": 40,
+      "sex": "Male",
+      "abs_ly_2015": 38.905,
+      "abs_ly_2023": 38.588,
+      "abs_diff": -0.317,
+      "abs_rel_diff": -0.0082,
+      "delta_ly_2015": 1.1155,
+      "delta_ly_2023": 1.1113,
+      "delta_diff": -0.0042,
+      "delta_rel_diff": -0.0037
+    },
+    {
+      "age": 60,
+      "sex": "Male",
+      "abs_ly_2015": 21.904,
+      "abs_ly_2023": 21.793,
+      "abs_diff": -0.111,
+      "abs_rel_diff": -0.0051,
+      "delta_ly_2015": 0.9129,
+      "delta_ly_2023": 0.8919,
+      "delta_diff": -0.021,
+      "delta_rel_diff": -0.023
+    },
+    {
+      "age": 80,
+      "sex": "Male",
+      "abs_ly_2015": 8.676,
+      "abs_ly_2023": 8.496,
+      "abs_diff": -0.181,
+      "abs_rel_diff": -0.0208,
+      "delta_ly_2015": 0.5568,
+      "delta_ly_2023": 0.5301,
+      "delta_diff": -0.0267,
+      "delta_rel_diff": -0.0479
+    },
+    {
+      "age": 20,
+      "sex": "Female",
+      "abs_ly_2015": 62.026,
+      "abs_ly_2023": 61.744,
+      "abs_diff": -0.282,
+      "abs_rel_diff": -0.0045,
+      "delta_ly_2015": 1.0948,
+      "delta_ly_2023": 1.0878,
+      "delta_diff": -0.0071,
+      "delta_rel_diff": -0.0065
+    },
+    {
+      "age": 40,
+      "sex": "Female",
+      "abs_ly_2015": 42.788,
+      "abs_ly_2023": 42.642,
+      "abs_diff": -0.146,
+      "abs_rel_diff": -0.0034,
+      "delta_ly_2015": 1.033,
+      "delta_ly_2023": 1.0149,
+      "delta_diff": -0.0181,
+      "delta_rel_diff": -0.0175
+    },
+    {
+      "age": 60,
+      "sex": "Female",
+      "abs_ly_2015": 24.886,
+      "abs_ly_2023": 24.733,
+      "abs_diff": -0.153,
+      "abs_rel_diff": -0.0061,
+      "delta_ly_2015": 0.8805,
+      "delta_ly_2023": 0.8614,
+      "delta_diff": -0.0191,
+      "delta_rel_diff": -0.0216
+    },
+    {
+      "age": 80,
+      "sex": "Female",
+      "abs_ly_2015": 10.024,
+      "abs_ly_2023": 9.82,
+      "abs_diff": -0.205,
+      "abs_rel_diff": -0.0204,
+      "delta_ly_2015": 0.5845,
+      "delta_ly_2023": 0.5634,
+      "delta_diff": -0.0211,
+      "delta_rel_diff": -0.0361
+    }
+  ],
+  "worst_abs_rel": 0.0208,
+  "worst_delta_rel": 0.0479
+}

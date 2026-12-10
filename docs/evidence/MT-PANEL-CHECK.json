@@ -1,0 +1,741 @@
+{
+ "what": "the mitochondrial panel's call against the whole-genome haplogroup, on public 1000 Genomes founders; consistency with a classifier, not a measure of the panel's accuracy",
+ "sources": [
+  "public 1000 Genomes phase 3 mitochondrial calls (ALL.chrMT.phase3_callmom-v0_4.20130502.genotypes.vcf.gz)",
+  "a HaploGrep 3 table (hg3.txt)",
+  "read-scan results (mito_scans.jsonl)"
+ ],
+ "samples_in_file": 2534,
+ "founders_compared": 2495,
+ "founders_not_compared": 0,
+ "panel_positions": 20,
+ "file_check": {
+  "positions": 20,
+  "positions_with_a_covering_record": 20,
+  "positions_with_a_multi_base_record": 3,
+  "reference_base_disagreements": [],
+  "samples_with_two_different_bases_at_a_position": {}
+ },
+ "haplogrep_tree": "phylotree-rcrs@17.3",
+ "confident_quality": 0.9,
+ "result": {
+  "all": {
+   "founders": 2495,
+   "within_true": {
+    "k": 1142,
+    "n": 2495,
+    "rate": 0.4577,
+    "low": 0.4382,
+    "high": 0.4773
+   },
+   "within_false": {
+    "k": 3,
+    "n": 2495,
+    "rate": 0.0012,
+    "low": 0.0004,
+    "high": 0.0035
+   },
+   "not_comparable": {
+    "k": 1350,
+    "n": 2495,
+    "rate": 0.5411,
+    "low": 0.5215,
+    "high": 0.5606
+   },
+   "panel_made_no_call": {
+    "k": 850,
+    "n": 2495,
+    "rate": 0.3407,
+    "low": 0.3223,
+    "high": 0.3595
+   },
+   "of_the_comparable_consistent": {
+    "k": 1142,
+    "n": 1145,
+    "rate": 0.9974,
+    "low": 0.9923,
+    "high": 0.9991
+   },
+   "clade_consistent": {
+    "k": 1632,
+    "n": 2495,
+    "rate": 0.6541,
+    "low": 0.6352,
+    "high": 0.6725
+   },
+   "clade_wrong": {
+    "k": 13,
+    "n": 2495,
+    "rate": 0.0052,
+    "low": 0.003,
+    "high": 0.0089
+   },
+   "clade_no_call": {
+    "k": 850,
+    "n": 2495,
+    "rate": 0.3407,
+    "low": 0.3223,
+    "high": 0.3595
+   },
+   "clade_wrong_of_the_called": {
+    "k": 13,
+    "n": 1645,
+    "rate": 0.0079,
+    "low": 0.0046,
+    "high": 0.0135
+   }
+  },
+  "confident_whole_genome_call": {
+   "founders": 2272,
+   "within_true": {
+    "k": 978,
+    "n": 2272,
+    "rate": 0.4305,
+    "low": 0.4102,
+    "high": 0.4509
+   },
+   "within_false": {
+    "k": 1,
+    "n": 2272,
+    "rate": 0.0004,
+    "low": 0.0001,
+    "high": 0.0025
+   },
+   "not_comparable": {
+    "k": 1293,
+    "n": 2272,
+    "rate": 0.5691,
+    "low": 0.5486,
+    "high": 0.5893
+   },
+   "panel_made_no_call": {
+    "k": 828,
+    "n": 2272,
+    "rate": 0.3644,
+    "low": 0.3449,
+    "high": 0.3844
+   },
+   "of_the_comparable_consistent": {
+    "k": 978,
+    "n": 979,
+    "rate": 0.999,
+    "low": 0.9942,
+    "high": 0.9998
+   },
+   "clade_consistent": {
+    "k": 1438,
+    "n": 2272,
+    "rate": 0.6329,
+    "low": 0.6129,
+    "high": 0.6525
+   },
+   "clade_wrong": {
+    "k": 6,
+    "n": 2272,
+    "rate": 0.0026,
+    "low": 0.0012,
+    "high": 0.0057
+   },
+   "clade_no_call": {
+    "k": 828,
+    "n": 2272,
+    "rate": 0.3644,
+    "low": 0.3449,
+    "high": 0.3844
+   },
+   "clade_wrong_of_the_called": {
+    "k": 6,
+    "n": 1444,
+    "rate": 0.0042,
+    "low": 0.0019,
+    "high": 0.009
+   }
+  },
+  "by_superpopulation": {
+   "AFR": {
+    "founders": 656,
+    "within_true": {
+     "k": 13,
+     "n": 656,
+     "rate": 0.0198,
+     "low": 0.0116,
+     "high": 0.0336
+    },
+    "within_false": {
+     "k": 0,
+     "n": 656,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0058
+    },
+    "not_comparable": {
+     "k": 643,
+     "n": 656,
+     "rate": 0.9802,
+     "low": 0.9664,
+     "high": 0.9884
+    },
+    "panel_made_no_call": {
+     "k": 633,
+     "n": 656,
+     "rate": 0.9649,
+     "low": 0.9479,
+     "high": 0.9765
+    },
+    "of_the_comparable_consistent": {
+     "k": 13,
+     "n": 13,
+     "rate": 1.0,
+     "low": 0.7719,
+     "high": 1.0
+    },
+    "clade_consistent": {
+     "k": 17,
+     "n": 656,
+     "rate": 0.0259,
+     "low": 0.0162,
+     "high": 0.0411
+    },
+    "clade_wrong": {
+     "k": 6,
+     "n": 656,
+     "rate": 0.0091,
+     "low": 0.0042,
+     "high": 0.0198
+    },
+    "clade_no_call": {
+     "k": 633,
+     "n": 656,
+     "rate": 0.9649,
+     "low": 0.9479,
+     "high": 0.9765
+    },
+    "clade_wrong_of_the_called": {
+     "k": 6,
+     "n": 23,
+     "rate": 0.2609,
+     "low": 0.1255,
+     "high": 0.4647
+    }
+   },
+   "AMR": {
+    "founders": 349,
+    "within_true": {
+     "k": 28,
+     "n": 349,
+     "rate": 0.0802,
+     "low": 0.0561,
+     "high": 0.1135
+    },
+    "within_false": {
+     "k": 0,
+     "n": 349,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0109
+    },
+    "not_comparable": {
+     "k": 321,
+     "n": 349,
+     "rate": 0.9198,
+     "low": 0.8865,
+     "high": 0.9439
+    },
+    "panel_made_no_call": {
+     "k": 144,
+     "n": 349,
+     "rate": 0.4126,
+     "low": 0.3622,
+     "high": 0.4649
+    },
+    "of_the_comparable_consistent": {
+     "k": 28,
+     "n": 28,
+     "rate": 1.0,
+     "low": 0.8794,
+     "high": 1.0
+    },
+    "clade_consistent": {
+     "k": 202,
+     "n": 349,
+     "rate": 0.5788,
+     "low": 0.5264,
+     "high": 0.6295
+    },
+    "clade_wrong": {
+     "k": 3,
+     "n": 349,
+     "rate": 0.0086,
+     "low": 0.0029,
+     "high": 0.025
+    },
+    "clade_no_call": {
+     "k": 144,
+     "n": 349,
+     "rate": 0.4126,
+     "low": 0.3622,
+     "high": 0.4649
+    },
+    "clade_wrong_of_the_called": {
+     "k": 3,
+     "n": 205,
+     "rate": 0.0146,
+     "low": 0.005,
+     "high": 0.0421
+    }
+   },
+   "EAS": {
+    "founders": 505,
+    "within_true": {
+     "k": 148,
+     "n": 505,
+     "rate": 0.2931,
+     "low": 0.2551,
+     "high": 0.3342
+    },
+    "within_false": {
+     "k": 2,
+     "n": 505,
+     "rate": 0.004,
+     "low": 0.0011,
+     "high": 0.0143
+    },
+    "not_comparable": {
+     "k": 355,
+     "n": 505,
+     "rate": 0.703,
+     "low": 0.6617,
+     "high": 0.7412
+    },
+    "panel_made_no_call": {
+     "k": 51,
+     "n": 505,
+     "rate": 0.101,
+     "low": 0.0776,
+     "high": 0.1304
+    },
+    "of_the_comparable_consistent": {
+     "k": 148,
+     "n": 150,
+     "rate": 0.9867,
+     "low": 0.9527,
+     "high": 0.9963
+    },
+    "clade_consistent": {
+     "k": 451,
+     "n": 505,
+     "rate": 0.8931,
+     "low": 0.8631,
+     "high": 0.9171
+    },
+    "clade_wrong": {
+     "k": 3,
+     "n": 505,
+     "rate": 0.0059,
+     "low": 0.002,
+     "high": 0.0173
+    },
+    "clade_no_call": {
+     "k": 51,
+     "n": 505,
+     "rate": 0.101,
+     "low": 0.0776,
+     "high": 0.1304
+    },
+    "clade_wrong_of_the_called": {
+     "k": 3,
+     "n": 454,
+     "rate": 0.0066,
+     "low": 0.0022,
+     "high": 0.0192
+    }
+   },
+   "EUR": {
+    "founders": 498,
+    "within_true": {
+     "k": 485,
+     "n": 498,
+     "rate": 0.9739,
+     "low": 0.9559,
+     "high": 0.9847
+    },
+    "within_false": {
+     "k": 1,
+     "n": 498,
+     "rate": 0.002,
+     "low": 0.0004,
+     "high": 0.0113
+    },
+    "not_comparable": {
+     "k": 12,
+     "n": 498,
+     "rate": 0.0241,
+     "low": 0.0138,
+     "high": 0.0416
+    },
+    "panel_made_no_call": {
+     "k": 11,
+     "n": 498,
+     "rate": 0.0221,
+     "low": 0.0124,
+     "high": 0.0391
+    },
+    "of_the_comparable_consistent": {
+     "k": 485,
+     "n": 486,
+     "rate": 0.9979,
+     "low": 0.9884,
+     "high": 0.9996
+    },
+    "clade_consistent": {
+     "k": 486,
+     "n": 498,
+     "rate": 0.9759,
+     "low": 0.9584,
+     "high": 0.9862
+    },
+    "clade_wrong": {
+     "k": 1,
+     "n": 498,
+     "rate": 0.002,
+     "low": 0.0004,
+     "high": 0.0113
+    },
+    "clade_no_call": {
+     "k": 11,
+     "n": 498,
+     "rate": 0.0221,
+     "low": 0.0124,
+     "high": 0.0391
+    },
+    "clade_wrong_of_the_called": {
+     "k": 1,
+     "n": 487,
+     "rate": 0.0021,
+     "low": 0.0004,
+     "high": 0.0115
+    }
+   },
+   "SAS": {
+    "founders": 487,
+    "within_true": {
+     "k": 468,
+     "n": 487,
+     "rate": 0.961,
+     "low": 0.9399,
+     "high": 0.9749
+    },
+    "within_false": {
+     "k": 0,
+     "n": 487,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0078
+    },
+    "not_comparable": {
+     "k": 19,
+     "n": 487,
+     "rate": 0.039,
+     "low": 0.0251,
+     "high": 0.0601
+    },
+    "panel_made_no_call": {
+     "k": 11,
+     "n": 487,
+     "rate": 0.0226,
+     "low": 0.0127,
+     "high": 0.04
+    },
+    "of_the_comparable_consistent": {
+     "k": 468,
+     "n": 468,
+     "rate": 1.0,
+     "low": 0.9919,
+     "high": 1.0
+    },
+    "clade_consistent": {
+     "k": 476,
+     "n": 487,
+     "rate": 0.9774,
+     "low": 0.96,
+     "high": 0.9873
+    },
+    "clade_wrong": {
+     "k": 0,
+     "n": 487,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0078
+    },
+    "clade_no_call": {
+     "k": 11,
+     "n": 487,
+     "rate": 0.0226,
+     "low": 0.0127,
+     "high": 0.04
+    },
+    "clade_wrong_of_the_called": {
+     "k": 0,
+     "n": 476,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.008
+    }
+   }
+  },
+  "inconsistent_pairs": [
+   {
+    "whole_genome_lineage": "N",
+    "panel_call": "W",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "N",
+    "panel_call": "R",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "U",
+    "panel_call": "K",
+    "founders": 1
+   }
+  ],
+  "wrong_clade_pairs": [
+   {
+    "whole_genome_lineage": "L",
+    "panel_call": "X",
+    "founders": 6
+   },
+   {
+    "whole_genome_lineage": "A",
+    "panel_call": "X",
+    "founders": 3
+   },
+   {
+    "whole_genome_lineage": "N",
+    "panel_call": "W",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "F",
+    "panel_call": "HV",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "N",
+    "panel_call": "R",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "U",
+    "panel_call": "K",
+    "founders": 1
+   }
+  ],
+  "not_comparable_pairs": [
+   {
+    "whole_genome_lineage": "other",
+    "panel_call": "Unknown",
+    "founders": 806
+   },
+   {
+    "whole_genome_lineage": "other",
+    "panel_call": "R",
+    "founders": 266
+   },
+   {
+    "whole_genome_lineage": "other",
+    "panel_call": "M",
+    "founders": 224
+   },
+   {
+    "whole_genome_lineage": "N",
+    "panel_call": "Unknown",
+    "founders": 35
+   },
+   {
+    "whole_genome_lineage": "other",
+    "panel_call": "X",
+    "founders": 9
+   },
+   {
+    "whole_genome_lineage": "I",
+    "panel_call": "Unknown",
+    "founders": 7
+   },
+   {
+    "whole_genome_lineage": "J",
+    "panel_call": "Unknown",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "U",
+    "panel_call": "Unknown",
+    "founders": 1
+   },
+   {
+    "whole_genome_lineage": "other",
+    "panel_call": "HV",
+    "founders": 1
+   }
+  ],
+  "lineage_by_panel_call": {
+   "H": {
+    "H": 244,
+    "HV": 1
+   },
+   "HV": {
+    "HV": 29
+   },
+   "I": {
+    "Unknown": 7
+   },
+   "J": {
+    "J": 49,
+    "Unknown": 1
+   },
+   "K": {
+    "K": 33
+   },
+   "M": {
+    "M": 370
+   },
+   "N": {
+    "Unknown": 35,
+    "W": 1,
+    "R": 1
+   },
+   "R": {
+    "R": 127
+   },
+   "T": {
+    "T": 56
+   },
+   "U": {
+    "U": 181,
+    "R": 2,
+    "Unknown": 1,
+    "K": 1
+   },
+   "V": {
+    "V": 15
+   },
+   "W": {
+    "W": 25
+   },
+   "X": {
+    "X": 10
+   },
+   "other": {
+    "R": 266,
+    "M": 224,
+    "Unknown": 806,
+    "X": 9,
+    "HV": 1
+   }
+  },
+  "panel_confidence": {
+   "moderate": 863,
+   "high": 773,
+   "low": 859
+  }
+ },
+ "required_markers": {
+  "M": {
+   "clade_founders": 594,
+   "founders_outside": 1901,
+   "markers": {
+    "T489C": {
+     "position": 489,
+     "derived_base": "C",
+     "required": false,
+     "clade_carrying_it": 594,
+     "outside_carrying_it": 52
+    },
+    "C10400T": {
+     "position": 10400,
+     "derived_base": "T",
+     "required": true,
+     "clade_carrying_it": 594,
+     "outside_carrying_it": 0
+    }
+   }
+  },
+  "R": {
+   "clade_founders": 1007,
+   "founders_outside": 1488,
+   "markers": {
+    "C12705T": {
+     "position": 12705,
+     "derived_base": "C",
+     "required": true,
+     "clade_carrying_it": 1005,
+     "outside_carrying_it": 1
+    },
+    "T16223C": {
+     "position": 16223,
+     "derived_base": "C",
+     "required": false,
+     "clade_carrying_it": 1000,
+     "outside_carrying_it": 29
+    }
+   }
+  }
+ },
+ "exclusion_markers": {
+  "X": {
+   "clade_founders": 10,
+   "founders_outside": 2485,
+   "african_founders": 675,
+   "markers": {
+    "A10398G": {
+     "position": 10398,
+     "derived_base": "G",
+     "clade_carrying_it": 0,
+     "outside_carrying_it": 1401,
+     "african_carrying_it": 667
+    }
+   }
+  },
+  "W": {
+   "clade_founders": 25,
+   "founders_outside": 2470,
+   "african_founders": 675,
+   "markers": {
+    "A10398G": {
+     "position": 10398,
+     "derived_base": "G",
+     "clade_carrying_it": 0,
+     "outside_carrying_it": 1401,
+     "african_carrying_it": 667
+    }
+   }
+  }
+ },
+ "from_reads": {
+  "scan_rows": 80,
+  "called_by_the_read_scan": 72,
+  "not_assessed_by_the_read_scan": 8,
+  "called_and_in_the_consensus_file": 43,
+  "called_but_not_in_the_consensus_file": 29,
+  "identical_haplogroup": {
+   "k": 43,
+   "n": 43,
+   "rate": 1.0,
+   "low": 0.918,
+   "high": 1.0
+  },
+  "same_top_level_lineage": {
+   "k": 43,
+   "n": 43,
+   "rate": 1.0,
+   "low": 0.918,
+   "high": 1.0
+  },
+  "differing": [],
+  "mean_depth_range": [
+   8190.7,
+   22917.7
+  ]
+ }
+}

@@ -1,0 +1,675 @@
+{
+ "lane": "Lane D",
+ "date": "2026-11-26",
+ "ledger": "E-258",
+ "sites": [
+  {
+   "marker": "M156",
+   "node": "E",
+   "role": "withheld",
+   "grch37": 21717227,
+   "ancestral": "T",
+   "derived": "C",
+   "rsid": null,
+   "dbsnp_grch37": null
+  },
+  {
+   "marker": "M155",
+   "node": "E",
+   "role": "withheld",
+   "grch37": 21736331,
+   "ancestral": "G",
+   "derived": "A",
+   "rsid": null,
+   "dbsnp_grch37": null
+  },
+  {
+   "marker": "M66",
+   "node": "E",
+   "role": "withheld",
+   "grch37": 21881573,
+   "ancestral": "A",
+   "derived": "C",
+   "rsid": "rs2032627",
+   "dbsnp_grch37": 21881573
+  },
+  {
+   "marker": "M289",
+   "node": "J",
+   "role": "withheld",
+   "grch37": 21878708,
+   "ancestral": "G",
+   "derived": "A",
+   "rsid": "rs13447368",
+   "dbsnp_grch37": 21878708
+  },
+  {
+   "marker": "M280",
+   "node": "J",
+   "role": "withheld",
+   "grch37": 21878762,
+   "ancestral": "G",
+   "derived": "A",
+   "rsid": "rs13447367",
+   "dbsnp_grch37": 21878762
+  },
+  {
+   "marker": "M304",
+   "node": "J",
+   "role": "control",
+   "grch37": 22749853,
+   "ancestral": "A",
+   "derived": "C",
+   "rsid": "rs13447352",
+   "dbsnp_grch37": 22749853
+  },
+  {
+   "marker": "M297",
+   "node": "O",
+   "role": "withheld",
+   "grch37": 22746689,
+   "ancestral": "A",
+   "derived": "G",
+   "rsid": "rs13447345",
+   "dbsnp_grch37": 22746689
+  },
+  {
+   "marker": "M1530",
+   "node": "O",
+   "role": "control",
+   "grch37": 7060243,
+   "ancestral": "G",
+   "derived": "A",
+   "rsid": null,
+   "dbsnp_grch37": null
+  }
+ ],
+ "sources": {
+  "phase3": {
+   "file": "ALL.chrY.phase3_integrated_v2b.20130502.genotypes.vcf.gz",
+   "bytes": 5656911,
+   "sha256": "971a7411ac67b413b221842e89c09eccf59d5ddb62a0b7f386725b2c40c4e4cf"
+  },
+  "mask": {
+   "file": "20141020.chrY.strict_mask.fasta.gz",
+   "bytes": 497880,
+   "sha256": "8a8ec0d273043236e991c2f9fc7979878022622dc1ffbc39a52a3ac8cee163bf"
+  },
+  "hg19": {
+   "file": "chrY.fa.gz",
+   "bytes": 8276338,
+   "sha256": "2e3f11467afb1c3890a48d89db9f2a4811d715f10fd6ec202ab55e4e19b1a81f"
+  }
+ },
+ "phase3": {
+  "call_set_sites": 62042,
+  "summary": {
+   "men": 1233,
+   "mixed": 0,
+   "E": {
+    "men": 322,
+    "hits_min": 306,
+    "hits_max": 408
+   },
+   "J": {
+    "men": 76,
+    "hits_min": 125,
+    "hits_max": 272
+   },
+   "O": {
+    "men": 203,
+    "hits_min": 60,
+    "hits_max": 156
+   },
+   "other": {
+    "men": 632
+   },
+   "other_most_hits": 7,
+   "placed_largest_second": 5
+  },
+  "positions": {
+   "M156": {
+    "records": 0,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 11,
+    "reference_base": "T",
+    "table_position_of": [],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 322
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 76
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 203
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 632
+     }
+    }
+   },
+   "M155": {
+    "records": 0,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 8,
+    "reference_base": "G",
+    "table_position_of": [],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 322
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 76
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 203
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 632
+     }
+    }
+   },
+   "M66": {
+    "records": 0,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 5,
+    "reference_base": "A",
+    "table_position_of": [],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 322
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 76
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 203
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 632
+     }
+    }
+   },
+   "M289": {
+    "records": 0,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 7,
+    "reference_base": "G",
+    "table_position_of": [],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 322
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 76
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 203
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 632
+     }
+    }
+   },
+   "M280": {
+    "records": 0,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 7,
+    "reference_base": "G",
+    "table_position_of": [],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 322
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 76
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 203
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 632
+     }
+    }
+   },
+   "M304": {
+    "records": 1,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 12,
+    "reference_base": "A",
+    "table_position_of": [
+     "J"
+    ],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 322,
+      "other": 0,
+      "no record": 0
+     },
+     "J": {
+      "derived": 76,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 0
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 203,
+      "other": 0,
+      "no record": 0
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 632,
+      "other": 0,
+      "no record": 0
+     }
+    }
+   },
+   "M297": {
+    "records": 0,
+    "mask": "P",
+    "mask_window_all_pass": true,
+    "call_set_sites_within_1kb": 11,
+    "reference_base": "A",
+    "table_position_of": [],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 322
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 76
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 203
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 632
+     }
+    }
+   },
+   "M1530": {
+    "records": 1,
+    "mask": "Z",
+    "mask_window_all_pass": false,
+    "call_set_sites_within_1kb": 18,
+    "reference_base": "G",
+    "table_position_of": [
+     "O"
+    ],
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 322,
+      "other": 0,
+      "no record": 0
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 76,
+      "other": 0,
+      "no record": 0
+     },
+     "O": {
+      "derived": 203,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 0
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 632,
+      "other": 0,
+      "no record": 0
+     }
+    }
+   }
+  }
+ },
+ "genomes": {
+  "summary": {
+   "men": 114,
+   "mixed": 0,
+   "E": {
+    "men": 8,
+    "hits_min": 403,
+    "hits_max": 450
+   },
+   "J": {
+    "men": 3,
+    "hits_min": 189,
+    "hits_max": 263
+   },
+   "O": {
+    "men": 4,
+    "hits_min": 95,
+    "hits_max": 159
+   },
+   "other": {
+    "men": 99
+   },
+   "other_most_hits": 7,
+   "placed_largest_second": 4
+  },
+  "genomes_with_y_records": 114,
+  "positions": {
+   "M156": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M155": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M66": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M289": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M280": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M304": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 3,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 0
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M297": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 4
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   },
+   "M1530": {
+    "men": {
+     "E": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 8
+     },
+     "J": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 3
+     },
+     "O": {
+      "derived": 4,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 0
+     },
+     "other": {
+      "derived": 0,
+      "ancestral": 0,
+      "other": 0,
+      "no record": 99
+     }
+    }
+   }
+  }
+ },
+ "cohort": {
+  "genomes": 50,
+  "pgp_genomes": 30,
+  "pgp_genomes_among_those_scanned": 30,
+  "pgp_genomes_placed": {
+   "E": 4,
+   "J": 1,
+   "O": 2
+  },
+  "other_genomes": 20,
+  "other_genomes_with_a_y_contig": 0,
+  "other_genomes_are": "the 14 parents' extracts from 1000 Genomes, the GIAB benchmark VCFs of HG003, HG004, HG006 and HG007, and the Platinum VCFs of NA12877 and NA12878"
+ }
+}

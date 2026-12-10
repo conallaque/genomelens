@@ -1,0 +1,261 @@
+{
+ "pgs_id": "PGS002292",
+ "build": "GRCh38",
+ "population": "gnomAD v4.1 non-Finnish European (nfe), exome + genome, filters empty",
+ "quantity": "frequency of the EFFECT allele (the alt frequency, or one minus it when the effect allele is the reference)",
+ "no_weights": "frequencies only: the scoring weights stay in reference/pgs_scores/ (core/pgs_policy.py: DO_NOT_BUNDLE)",
+ "variants": {
+  "rs1200108": {
+   "effect_allele": "A",
+   "af": 0.651438,
+   "gnomad_variant": "1-169088731-G-A",
+   "nfe_ac": 44290,
+   "nfe_an": 67988
+  },
+  "rs6669560": {
+   "effect_allele": "T",
+   "af": 0.308385,
+   "gnomad_variant": "1-175024486-T-C",
+   "nfe_ac": 47016,
+   "nfe_an": 67980
+  },
+  "rs761276": {
+   "effect_allele": "A",
+   "af": 0.534061,
+   "gnomad_variant": "1-207808074-A-G",
+   "nfe_ac": 31668,
+   "nfe_an": 67966
+  },
+  "rs116792882": {
+   "effect_allele": "T",
+   "af": 0.989,
+   "gnomad_variant": "2-141120826-T-C",
+   "nfe_ac": 747,
+   "nfe_an": 67910
+  },
+  "rs4894414": {
+   "effect_allele": "T",
+   "af": 0.171889,
+   "gnomad_variant": "3-172279709-C-T",
+   "nfe_ac": 11685,
+   "nfe_an": 67980
+  },
+  "rs12515400": {
+   "effect_allele": "T",
+   "af": 0.592133,
+   "gnomad_variant": "5-53285349-C-T",
+   "nfe_ac": 40239,
+   "nfe_an": 67956
+  },
+  "rs840464": {
+   "effect_allele": "T",
+   "af": 0.519497,
+   "gnomad_variant": "5-122081768-G-T",
+   "nfe_ac": 35304,
+   "nfe_an": 67958
+  },
+  "rs6904450": {
+   "effect_allele": "A",
+   "af": 0.814552,
+   "gnomad_variant": "6-50953889-A-T",
+   "nfe_ac": 12609,
+   "nfe_an": 67992
+  },
+  "rs35523808": {
+   "effect_allele": "A",
+   "af": 0.051429,
+   "gnomad_variant": "6-75125255-T-A",
+   "nfe_ac": 60519,
+   "nfe_an": 1176756
+  },
+  "rs1453379": {
+   "effect_allele": "T",
+   "af": 0.300439,
+   "gnomad_variant": "8-94958011-T-C",
+   "nfe_ac": 47489,
+   "nfe_an": 67884
+  },
+  "rs1324175": {
+   "effect_allele": "T",
+   "af": 0.796424,
+   "gnomad_variant": "9-13549156-C-T",
+   "nfe_ac": 54082,
+   "nfe_an": 67906
+  },
+  "rs2417930": {
+   "effect_allele": "T",
+   "af": 0.318076,
+   "gnomad_variant": "9-108720394-T-C",
+   "nfe_ac": 46214,
+   "nfe_an": 67770
+  },
+  "rs3118518": {
+   "effect_allele": "A",
+   "af": 0.330136,
+   "gnomad_variant": "9-134548237-G-A",
+   "nfe_ac": 22438,
+   "nfe_an": 67966
+  },
+  "rs11145948": {
+   "effect_allele": "A",
+   "af": 0.517335,
+   "gnomad_variant": "9-136963460-G-A",
+   "nfe_ac": 35155,
+   "nfe_an": 67954
+  },
+  "rs117905623": {
+   "effect_allele": "T",
+   "af": 0.97031,
+   "gnomad_variant": "10-53436353-T-C",
+   "nfe_ac": 2020,
+   "nfe_an": 68036
+  },
+  "rs658352": {
+   "effect_allele": "T",
+   "af": 0.597115,
+   "gnomad_variant": "10-119044276-T-C",
+   "nfe_ac": 147522,
+   "nfe_an": 366164
+  },
+  "rs7117921": {
+   "effect_allele": "T",
+   "af": 0.539654,
+   "gnomad_variant": "11-800486-C-T",
+   "nfe_ac": 634113,
+   "nfe_an": 1175036
+  },
+  "rs11021221": {
+   "effect_allele": "A",
+   "af": 0.15878,
+   "gnomad_variant": "11-95575690-T-A",
+   "nfe_ac": 10784,
+   "nfe_an": 67918
+  },
+  "rs17340879": {
+   "effect_allele": "T",
+   "af": 0.981049,
+   "gnomad_variant": "12-14137583-T-C",
+   "nfe_ac": 1289,
+   "nfe_an": 68016
+  },
+  "rs3782473": {
+   "effect_allele": "T",
+   "af": 0.752399,
+   "gnomad_variant": "12-51362485-T-C",
+   "nfe_ac": 16826,
+   "nfe_an": 67956
+  },
+  "rs2721051": {
+   "effect_allele": "T",
+   "af": 0.09935,
+   "gnomad_variant": "13-40536747-C-T",
+   "nfe_ac": 6751,
+   "nfe_an": 67952
+  },
+  "rs17285550": {
+   "effect_allele": "A",
+   "af": 0.672243,
+   "gnomad_variant": "13-73070755-A-G",
+   "nfe_ac": 22275,
+   "nfe_an": 67962
+  },
+  "rs11634895": {
+   "effect_allele": "A",
+   "af": 0.602168,
+   "gnomad_variant": "15-51072532-A-G",
+   "nfe_ac": 27043,
+   "nfe_an": 67976
+  },
+  "rs76194223": {
+   "effect_allele": "T",
+   "af": 0.06371,
+   "gnomad_variant": "15-60745944-C-T",
+   "nfe_ac": 4330,
+   "nfe_an": 67964
+  },
+  "rs12912010": {
+   "effect_allele": "T",
+   "af": 0.214197,
+   "gnomad_variant": "15-67174805-G-T",
+   "nfe_ac": 14565,
+   "nfe_an": 67998
+  },
+  "rs11117401": {
+   "effect_allele": "A",
+   "af": 0.65245,
+   "gnomad_variant": "16-88280846-G-A",
+   "nfe_ac": 43966,
+   "nfe_an": 67386
+  },
+  "rs12603055": {
+   "effect_allele": "C",
+   "af": 0.17201,
+   "gnomad_variant": "17-5027076-G-C",
+   "nfe_ac": 11697,
+   "nfe_an": 68002
+  },
+  "rs4646785": {
+   "effect_allele": "T",
+   "af": 0.216738,
+   "gnomad_variant": "17-19748589-C-T",
+   "nfe_ac": 14736,
+   "nfe_an": 67990
+  },
+  "rs56161228": {
+   "effect_allele": "A",
+   "af": 0.163357,
+   "gnomad_variant": "17-31558198-G-A",
+   "nfe_ac": 11107,
+   "nfe_an": 67992
+  },
+  "rs12948086": {
+   "effect_allele": "T",
+   "af": 0.221741,
+   "gnomad_variant": "17-48404045-C-T",
+   "nfe_ac": 14834,
+   "nfe_an": 66898
+  },
+  "rs2075556": {
+   "effect_allele": "C",
+   "af": 0.868088,
+   "gnomad_variant": "17-50191660-C-G",
+   "nfe_ac": 107136,
+   "nfe_an": 812178
+  },
+  "rs6106210": {
+   "effect_allele": "T",
+   "af": 0.281368,
+   "gnomad_variant": "20-2095648-C-T",
+   "nfe_ac": 18958,
+   "nfe_an": 67378
+  },
+  "rs76747345": {
+   "effect_allele": "A",
+   "af": 0.98192,
+   "gnomad_variant": "21-23984911-A-G",
+   "nfe_ac": 1230,
+   "nfe_an": 68032
+  },
+  "rs2143683": {
+   "effect_allele": "T",
+   "af": 0.329336,
+   "gnomad_variant": "21-28158967-T-C",
+   "nfe_ac": 45577,
+   "nfe_an": 67958
+  },
+  "rs142493024": {
+   "effect_allele": "A",
+   "af": 0.01376,
+   "gnomad_variant": "21-45993879-G-A",
+   "nfe_ac": 936,
+   "nfe_an": 68024
+  },
+  "rs756878": {
+   "effect_allele": "T",
+   "af": 0.489053,
+   "gnomad_variant": "22-20969069-T-C",
+   "nfe_ac": 34725,
+   "nfe_an": 67962
+  }
+ }
+}

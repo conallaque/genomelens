@@ -1,0 +1,65 @@
+{
+  "gene": "HTT",
+  "disease_names": [
+    "Huntington disease (HD)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(CAG)*CAACAG(CCG)*",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in HTT exon 1 (plus strand), and states current diagnostic assays measure CAG length only up to the penultimate CAA of the canonical sequence. The catalog's first segment (CAG)* is followed by the literal CAACAG, so the first segment (variant id HTT) ends exactly where the clinical count ends: APPLY THE BANDS TO THAT SEGMENT ONLY. Do NOT categorize the (CCG)* segment (variant id HTT_CCG), which has no CAG-style threshold. Reference tract: CAG x17, CAACAG, CCG-CCA-CCG x6 (from hg38).",
+  "count_to_apply": "the first segment only (catalog variant HTT)",
+  "bands": [
+    [
+      0,
+      26,
+      "normal"
+    ],
+    [
+      27,
+      35,
+      "intermediate"
+    ],
+    [
+      36,
+      39,
+      "reduced_penetrance"
+    ],
+    [
+      40,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Huntington Disease (Last Update: Last Update: February 12, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/",
+      "quote": "Normal alleles. 26 or fewer CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Re-read live this pass; matches the contract's existing HTT rule."
+    },
+    {
+      "source": "GeneReviews, Huntington Disease (Last Update: Last Update: February 12, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/",
+      "quote": "Intermediate alleles. 27 to 35 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Huntington Disease (Last Update: Last Update: February 12, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/",
+      "quote": "Reduced-penetrance HD-causing alleles. 36 to 39 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Huntington Disease (Last Update: Last Update: February 12, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1305/",
+      "quote": "Full-penetrance HD-causing alleles. 40 or more CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    }
+  ],
+  "caveats": "An intermediate allele (27-35) does not typically cause HD in the carrier but is unstable in the germline, so it is a REPRODUCTIVE finding, not a personal-risk one; expansion occurs far more often in paternal transmission. A small number of people with upper-intermediate alleles (34-35) are symptomatic because of sequence variation in the CAG repeat region. LOSS OF INTERRUPTION: current assays underestimate the CAG length by two repeats in people who lack the CAA interruption (CAG-CCG LOI and CAG LOI variants), which can push a person across a boundary (upper intermediate 34-35 or reduced-penetrance 38-39) into the wrong category; the chapter says LOI is about 1% of symptomatic people but 32% of symptomatic people with 36-39 repeats. In the 36-39 range penetrance is low (about 0.2-2% over a typical lifespan for 36-38). The repeat count does not carry interruption status.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Reference-range alleles (up to 39 CAG = 117 bp) fit in a read, but full-penetrance alleles (40 or more = 120 bp and up; typical adult HD 40-55 = 120-165 bp) sit at the read length, so a 150 bp paired-read run will estimate the upper alleles with a real interval around the 39/40 boundary. The EH 2019 paper (PMID 31134279, read) says earlier methods could not handle complex loci with several repeats and names the HTT CAG repeat as an example, which is why the catalog models HTT as CAG + CAACAG + CCG segments. How EH counts a LOI allele (CAA to CAG) against the literal CAACAG anchor was not examined. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Does EH's literal CAACAG anchor fail or miscount in LOI carriers (the very people near the 36-39 boundary)? Not examined.",
+    "Open-ended top band."
+  ]
+}

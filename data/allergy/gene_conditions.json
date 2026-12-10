@@ -1,0 +1,1949 @@
+{
+ "about": "Built by tools/build_allergy_registry.py from data/allergy/curation.json; read by risk.allergy_genetics.gene_registry.",
+ "conditions": {
+  "alg_arpc1b": {
+   "name": "ARPC1B deficiency (autosomal recessive actin-related combined immunodeficiency with microthrombocytopenia, eosinophilia and hyper-IgE)",
+   "short": "ARPC1B deficiency",
+   "genes": [
+    "ARPC1B"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "Definitive; biallelic loss-of-function.",
+   "headline_none": "No pathogenic ARPC1B small variant filed for ARPC1B deficiency was found.",
+   "blind_spots": [
+    {
+     "text": "13 of 17 disease-labeled ClinVar P/LP records are small loss-of-function; recessive, so only biallelic carriers are affected; phasing is needed for compound heterozygotes.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "arpc1b_deficiency_eosinophilia_atopic_features",
+   "genotype_rules": [
+    {
+     "id": "alg_arpc1b_homozygous",
+     "title": "Two copies of the same pathogenic ARPC1B variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic ARPC1B variant filed for ARPC1B deficiency were found.",
+     "text": "ARPC1B deficiency is recessive and needs a pathogenic variant on both copies of ARPC1B; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "ARPC1B",
+       "classification": "P/LP",
+       "trait_any": [
+        "arpc1b",
+        "immunodeficiency 71",
+        "platelet abnormalities"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_arpc1b_biallelic",
+     "title": "Two different pathogenic ARPC1B variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic ARPC1B variants were found; they may lie on different copies of the gene.",
+     "text": "ARPC1B deficiency needs a pathogenic variant on both copies of ARPC1B. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "ARPC1B",
+       "classification": "P/LP",
+       "trait_any": [
+        "arpc1b",
+        "immunodeficiency 71",
+        "platelet abnormalities"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "ARPC1B",
+       "classification": "P/LP",
+       "trait_any": [
+        "arpc1b",
+        "immunodeficiency 71",
+        "platelet abnormalities"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic ARPC1B variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "ARPC1B deficiency needs a pathogenic variant on both copies of ARPC1B."
+    },
+    {
+     "id": "alg_arpc1b_carrier",
+     "title": "One copy of a pathogenic ARPC1B variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic ARPC1B variant was found (carrier state).",
+     "text": "A carrier of one pathogenic ARPC1B variant does not have ARPC1B deficiency, which is recessive.",
+     "requires": [
+      {
+       "gene": "ARPC1B",
+       "classification": "P/LP",
+       "trait_any": [
+        "arpc1b",
+        "immunodeficiency 71",
+        "platelet abnormalities"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "ARPC1B",
+       "classification": "P/LP",
+       "trait_any": [
+        "arpc1b",
+        "immunodeficiency 71",
+        "platelet abnormalities"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "ARPC1B",
+       "classification": "P/LP",
+       "trait_any": [
+        "arpc1b",
+        "immunodeficiency 71",
+        "platelet abnormalities"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_card11": {
+   "name": "CARD11-related disease: dominant-negative/hypomorphic (severe atopic dermatitis with immunodeficiency, CADINS), gain-of-function (BENTA) and biallelic null (SCID)",
+   "short": "CARD11 dominant-negative atopy (CADINS)",
+   "genes": [
+    "CARD11"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "Definitive at gene level for each mechanism; variant-level interpretation needs domain and functional data.",
+   "headline_none": "No pathogenic CARD11 small variant filed for CARD11 dominant-negative atopy (CADINS) was found.",
+   "blind_spots": [
+    {
+     "text": "Mechanism depends on variant class: dominant-negative missense/indels (atopy), gain-of-function missense (BENTA) and biallelic null (SCID) are different diseases; a VCF cannot tell them apart without domain/functional annotation.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "30 of 55 disease-labeled ClinVar P/LP records are small loss-of-function variants, largely from the recessive SCID entity; heterozygous carriers of those are generally not affected.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Many reported variants are hypomorphic and need functional proof (src c3).",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "card11_atopy_cadins_benta_scid",
+   "genotype_rules": [
+    {
+     "id": "alg_card11_het",
+     "title": "A pathogenic CARD11 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic CARD11 variant filed for CARD11 dominant-negative atopy (CADINS) was found.",
+     "text": "CARD11 dominant-negative atopy (CADINS) is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": "CARD11",
+       "classification": "P/LP",
+       "trait_any": [
+        "atopic",
+        "cadins",
+        "immunodeficiency 11b"
+       ],
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_dock8": {
+   "name": "DOCK8 deficiency (autosomal recessive hyper-IgE syndrome with combined immunodeficiency)",
+   "short": "DOCK8 deficiency",
+   "genes": [
+    "DOCK8"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "High for biallelic loss-of-function or deletion variants; heterozygous carriers are not affected (autosomal recessive).",
+   "headline_none": "No pathogenic DOCK8 small variant filed for DOCK8 deficiency was found; deletions and rearrangements were not assessed.",
+   "blind_spots": [
+    {
+     "text": "Large deletions are a main mutational class: subtelomeric 9p microdeletions and single-exon deletions were found in the discovery series (src d2); in ClinVar, 22 of 198 DOCK8-labeled P/LP records are large deletions/duplications and a further 66 are unannotated, and ClinVar under-represents CNVs.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "A single heterozygous small-variant hit in a VCF may hide a deletion on the other allele; the converse (apparent homozygosity from a hemizygous variant over a deletion) also occurs.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Recessive: heterozygous carriers are unaffected; phasing is needed for compound heterozygotes.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": true,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "dock8_autosomal_recessive_hyper_ige_cid",
+   "genotype_rules": [
+    {
+     "id": "alg_dock8_homozygous",
+     "title": "Two copies of the same pathogenic DOCK8 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic DOCK8 variant filed for DOCK8 deficiency were found.",
+     "text": "DOCK8 deficiency is recessive and needs a pathogenic variant on both copies of DOCK8; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "DOCK8",
+       "classification": "P/LP",
+       "trait_any": [
+        "dock8",
+        "hyper-?ige",
+        "combined immunodeficiency"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_dock8_biallelic",
+     "title": "Two different pathogenic DOCK8 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic DOCK8 variants were found; they may lie on different copies of the gene.",
+     "text": "DOCK8 deficiency needs a pathogenic variant on both copies of DOCK8. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "DOCK8",
+       "classification": "P/LP",
+       "trait_any": [
+        "dock8",
+        "hyper-?ige",
+        "combined immunodeficiency"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "DOCK8",
+       "classification": "P/LP",
+       "trait_any": [
+        "dock8",
+        "hyper-?ige",
+        "combined immunodeficiency"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic DOCK8 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "DOCK8 deficiency needs a pathogenic variant on both copies of DOCK8."
+    },
+    {
+     "id": "alg_dock8_carrier",
+     "title": "One copy of a pathogenic DOCK8 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic DOCK8 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic DOCK8 variant does not have DOCK8 deficiency, which is recessive.",
+     "requires": [
+      {
+       "gene": "DOCK8",
+       "classification": "P/LP",
+       "trait_any": [
+        "dock8",
+        "hyper-?ige",
+        "combined immunodeficiency"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "DOCK8",
+       "classification": "P/LP",
+       "trait_any": [
+        "dock8",
+        "hyper-?ige",
+        "combined immunodeficiency"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "DOCK8",
+       "classification": "P/LP",
+       "trait_any": [
+        "dock8",
+        "hyper-?ige",
+        "combined immunodeficiency"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_dsg1": {
+   "name": "SAM syndrome due to DSG1 (severe dermatitis, multiple allergies, metabolic wasting)",
+   "short": "DSG1 SAM syndrome",
+   "genes": [
+    "DSG1"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "Strong per GenCC aggregation.",
+   "headline_none": "No pathogenic DSG1 small variant filed for DSG1 SAM syndrome was found.",
+   "blind_spots": [
+    {
+     "text": "27 of 28 disease-labeled ClinVar P/LP records are small loss-of-function; DSG1 is also a keratoderma gene in GenCC, so zygosity and phenotype matter.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "",
+   "allergy_entry": "dsg1_sam_syndrome",
+   "genotype_rules": [
+    {
+     "id": "alg_dsg1_homozygous",
+     "title": "Two copies of the same pathogenic DSG1 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic DSG1 variant filed for DSG1 SAM syndrome were found.",
+     "text": "DSG1 SAM syndrome is recessive and needs a pathogenic variant on both copies of DSG1; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "DSG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "severe dermatitis",
+        "multiple allergies",
+        "metabolic wasting",
+        "sam syndrome"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_dsg1_biallelic",
+     "title": "Two different pathogenic DSG1 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic DSG1 variants were found; they may lie on different copies of the gene.",
+     "text": "DSG1 SAM syndrome needs a pathogenic variant on both copies of DSG1. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "DSG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "severe dermatitis",
+        "multiple allergies",
+        "metabolic wasting",
+        "sam syndrome"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "DSG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "severe dermatitis",
+        "multiple allergies",
+        "metabolic wasting",
+        "sam syndrome"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic DSG1 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "DSG1 SAM syndrome needs a pathogenic variant on both copies of DSG1."
+    },
+    {
+     "id": "alg_dsg1_carrier",
+     "title": "One copy of a pathogenic DSG1 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic DSG1 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic DSG1 variant does not have DSG1 SAM syndrome, which is recessive.",
+     "requires": [
+      {
+       "gene": "DSG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "severe dermatitis",
+        "multiple allergies",
+        "metabolic wasting",
+        "sam syndrome"
+       ],
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "DSG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "severe dermatitis",
+        "multiple allergies",
+        "metabolic wasting",
+        "sam syndrome"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "DSG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "severe dermatitis",
+        "multiple allergies",
+        "metabolic wasting",
+        "sam syndrome"
+       ],
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_foxp3": {
+   "name": "IPEX syndrome (FOXP3; X-linked immune dysregulation, polyendocrinopathy, enteropathy) with eczematous dermatitis",
+   "short": "FOXP3 IPEX syndrome",
+   "genes": [
+    "FOXP3"
+   ],
+   "inheritance": "X-linked",
+   "kind": "mendelian",
+   "description": "High for a hemizygous pathogenic FOXP3 variant in a male with the syndrome; absent Tregs support (src f1).",
+   "headline_none": "No pathogenic FOXP3 small variant filed for FOXP3 IPEX syndrome was found; deletions and rearrangements were not assessed.",
+   "blind_spots": [
+    {
+     "text": "Hemizygous in males: a VCF call may appear heterozygous or homozygous depending on the pipeline's X-chromosome ploidy handling.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "ClinVar P/LP records for FOXP3 include many large copy-number records that overlap several genes; interpret large-variant records against the exon structure of FOXP3.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": true,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "foxp3_ipex_syndrome",
+   "genotype_rules": [
+    {
+     "id": "alg_foxp3_male",
+     "title": "A pathogenic FOXP3 variant in a male",
+     "state": "risk",
+     "counts_as_detected": true,
+     "sex": "male",
+     "headline": "A pathogenic FOXP3 variant filed for FOXP3 IPEX syndrome was found in a male.",
+     "text": "FOXP3 IPEX syndrome is X-linked; a male has one copy of FOXP3, so one pathogenic variant can cause it.",
+     "requires": [
+      {
+       "gene": "FOXP3",
+       "classification": "P/LP",
+       "trait_any": [
+        "ipex",
+        "immune dysregulation",
+        "polyendocrinopathy",
+        "insulin-dependent diabetes mellitus secretory diarrhea"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "hemizygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_foxp3_female_homozygous",
+     "title": "Two pathogenic FOXP3 variant copies in a female",
+     "state": "risk",
+     "counts_as_detected": true,
+     "sex": "female",
+     "headline": "Two copies of a pathogenic FOXP3 variant were found in a female.",
+     "text": "FOXP3 IPEX syndrome is X-linked and mainly affects males; two affected copies in a female are rare and need clinical review.",
+     "requires": [
+      {
+       "gene": "FOXP3",
+       "classification": "P/LP",
+       "trait_any": [
+        "ipex",
+        "immune dysregulation",
+        "polyendocrinopathy",
+        "insulin-dependent diabetes mellitus secretory diarrhea"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_foxp3_female_carrier",
+     "title": "One pathogenic FOXP3 variant in a female",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "sex": "female",
+     "headline": "One copy of a pathogenic FOXP3 variant was found in a female (carrier state).",
+     "text": "FOXP3 IPEX syndrome is X-linked; a female carrier usually does not have it, and a son could inherit it.",
+     "requires": [
+      {
+       "gene": "FOXP3",
+       "classification": "P/LP",
+       "trait_any": [
+        "ipex",
+        "immune dysregulation",
+        "polyendocrinopathy",
+        "insulin-dependent diabetes mellitus secretory diarrhea"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous"
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "FOXP3",
+       "classification": "P/LP",
+       "trait_any": [
+        "ipex",
+        "immune dysregulation",
+        "polyendocrinopathy",
+        "insulin-dependent diabetes mellitus secretory diarrhea"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_il6st": {
+   "name": "IL6ST (GP130) deficiency: autosomal dominant (dominant-negative truncating) and recessive hyper-IgE syndrome",
+   "short": "IL6ST hyper-IgE syndrome",
+   "genes": [
+    "IL6ST"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "Strong per GenCC aggregation; variant-level interpretation depends on truncation position.",
+   "headline_none": "No pathogenic IL6ST small variant filed for IL6ST hyper-IgE syndrome was found.",
+   "blind_spots": [
+    {
+     "text": "Truncating variants only cause the dominant disease when they escape nonsense-mediated decay and retain the transmembrane domain (late exons, src i2); an early frameshift is expected to be haploinsufficient, not dominant-negative, and should not be called HIES by default.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "",
+   "allergy_entry": "il6st_hyper_ige_syndrome",
+   "genotype_rules": [
+    {
+     "id": "alg_il6st_dn",
+     "title": "A published dominant-negative IL6ST truncating variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A published dominant-negative IL6ST variant (p.Lys702SerfsTer7 or p.Tyr759TrpfsTer26) was found.",
+     "text": "These two heterozygous IL6ST truncating variants were reported in families with autosomal dominant hyper-IgE syndrome and shown to be dominant negative (Ashihara 2025, JCI Insight, PMID 40526438). Other IL6ST truncating variants are not read as this condition: only variants in a particular intracellular region act this way.",
+     "requires": [
+      {
+       "gene": "IL6ST",
+       "hgvs_p": [
+        "p.Lys702SerfsTer7",
+        "p.Tyr759TrpfsTer26"
+       ],
+       "zygosity": "heterozygous"
+      }
+     ],
+     "excludes": [],
+     "source": "PMID 40526438 abstract (verified on PubMed 2026-10-14): '2 previously unreported IL6ST variants, p.K702Sfs7* and p.Y759Wfs26*, were identified in 2 families with autosomal dominant (AD) HIES'"
+    },
+    {
+     "id": "alg_il6st_het",
+     "title": "A pathogenic IL6ST variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic IL6ST variant filed for IL6ST hyper-IgE syndrome was found.",
+     "text": "IL6ST hyper-IgE syndrome is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": "IL6ST",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "immunodeficiency 94"
+       ],
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_pgm3": {
+   "name": "PGM3 deficiency (autosomal recessive; congenital disorder of glycosylation with severe atopy, hyper-IgE-like immunodeficiency, autoimmunity and neurocognitive impairment)",
+   "short": "PGM3 deficiency",
+   "genes": [
+    "PGM3"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "High for biallelic hypomorphic/missense plus splice or loss-of-function combinations.",
+   "headline_none": "No pathogenic PGM3 small variant filed for PGM3 deficiency was found.",
+   "blind_spots": [
+    {
+     "text": "Pathogenic alleles are frequently hypomorphic missense/in-frame variants (7 missense, 3 in-frame, 59 small loss-of-function among 75 disease-labeled ClinVar P/LP records); pairing a hypomorphic missense with a loss-of-function allele is the common genotype.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Recessive: carriers unaffected.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "pgm3_autosomal_recessive_atopy_immunodeficiency",
+   "genotype_rules": [
+    {
+     "id": "alg_pgm3_homozygous",
+     "title": "Two copies of the same pathogenic PGM3 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic PGM3 variant filed for PGM3 deficiency were found.",
+     "text": "PGM3 deficiency is recessive and needs a pathogenic variant on both copies of PGM3; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "PGM3",
+       "classification": "P/LP",
+       "trait_any": [
+        "immunodeficiency 23",
+        "pgm3",
+        "glycosylation"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_pgm3_biallelic",
+     "title": "Two different pathogenic PGM3 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic PGM3 variants were found; they may lie on different copies of the gene.",
+     "text": "PGM3 deficiency needs a pathogenic variant on both copies of PGM3. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "PGM3",
+       "classification": "P/LP",
+       "trait_any": [
+        "immunodeficiency 23",
+        "pgm3",
+        "glycosylation"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "PGM3",
+       "classification": "P/LP",
+       "trait_any": [
+        "immunodeficiency 23",
+        "pgm3",
+        "glycosylation"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic PGM3 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "PGM3 deficiency needs a pathogenic variant on both copies of PGM3."
+    },
+    {
+     "id": "alg_pgm3_carrier",
+     "title": "One copy of a pathogenic PGM3 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic PGM3 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic PGM3 variant does not have PGM3 deficiency, which is recessive.",
+     "requires": [
+      {
+       "gene": "PGM3",
+       "classification": "P/LP",
+       "trait_any": [
+        "immunodeficiency 23",
+        "pgm3",
+        "glycosylation"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "PGM3",
+       "classification": "P/LP",
+       "trait_any": [
+        "immunodeficiency 23",
+        "pgm3",
+        "glycosylation"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "PGM3",
+       "classification": "P/LP",
+       "trait_any": [
+        "immunodeficiency 23",
+        "pgm3",
+        "glycosylation"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_plcg2": {
+   "name": "PLCG2-associated antibody deficiency and immune dysregulation with cold urticaria (PLAID-CU)",
+   "short": "PLCG2 PLAID / cold urticaria",
+   "genes": [
+    "PLCG2"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "Strong per GenCC; variants must be in-frame deletions/splice changes affecting the autoinhibitory domain.",
+   "headline_none": "No pathogenic PLCG2 small variant filed for PLCG2 PLAID / cold urticaria was found; deletions and rearrangements were not assessed.",
+   "blind_spots": [
+    {
+     "text": "The classic PLAID-CU lesions are exon-scale in-frame deletions (exon 19; exons 20-22; exons 18-19; a 14 kb de novo deletion): a small-variant VCF cannot see them. 'All of these can be identified by cDNA-based sequencing' (src o2).",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "ClinVar PLCG2-labeled P/LP (n=9) are 6 missense and 3 large deletions; most PLCG2 missense variants (for example around codon 707) belong to the different APLAID disease.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": true,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "",
+   "allergy_entry": "plcg2_plaid_cold_urticaria",
+   "genotype_rules": [
+    {
+     "id": "alg_plcg2_het",
+     "title": "A pathogenic PLCG2 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic PLCG2 variant filed for PLCG2 PLAID / cold urticaria was found.",
+     "text": "PLCG2 PLAID / cold urticaria is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": "PLCG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "plaid",
+        "aplaid",
+        "cold urticaria",
+        "antibody deficiency and immune dysregulation",
+        "autoinflammation",
+        "familial cold autoinflammatory syndrome 3"
+       ],
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_rag": {
+   "name": "Hypomorphic RAG1/RAG2 deficiency (Omenn syndrome): erythroderma-type dermatitis, hypereosinophilia and very high IgE with immunodeficiency",
+   "short": "RAG1/RAG2 Omenn syndrome",
+   "genes": [
+    "RAG1",
+    "RAG2"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "High for biallelic RAG1 or RAG2 variants with residual activity.",
+   "headline_none": "No pathogenic RAG1/RAG2 small variant filed for RAG1/RAG2 Omenn syndrome was found.",
+   "blind_spots": [
+    {
+     "text": "RAG1 is a single large coding exon: ClinVar-labeled P/LP are 92 small loss-of-function and 59 missense (RAG1), 62 and 44 (RAG2); a missense variant alone cannot predict whether the phenotype is SCID, Omenn or milder.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Recessive; carriers unaffected.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "rag1_rag2_hypomorphic_omenn_syndrome",
+   "genotype_rules": [
+    {
+     "id": "alg_rag_rag1_homozygous",
+     "title": "Two copies of the same pathogenic RAG1 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic RAG1 variant filed for RAG1/RAG2 Omenn syndrome were found.",
+     "text": "RAG1/RAG2 Omenn syndrome is recessive and needs a pathogenic variant on both copies of RAG1; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "RAG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_rag_rag1_biallelic",
+     "title": "Two different pathogenic RAG1 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic RAG1 variants were found; they may lie on different copies of the gene.",
+     "text": "RAG1/RAG2 Omenn syndrome needs a pathogenic variant on both copies of RAG1. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "RAG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "RAG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic RAG1 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "RAG1/RAG2 Omenn syndrome needs a pathogenic variant on both copies of RAG1."
+    },
+    {
+     "id": "alg_rag_rag1_carrier",
+     "title": "One copy of a pathogenic RAG1 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic RAG1 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic RAG1 variant does not have RAG1/RAG2 Omenn syndrome, which is recessive.",
+     "requires": [
+      {
+       "gene": "RAG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "RAG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "RAG1",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "homozygous"
+      }
+     ]
+    },
+    {
+     "id": "alg_rag_rag2_homozygous",
+     "title": "Two copies of the same pathogenic RAG2 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic RAG2 variant filed for RAG1/RAG2 Omenn syndrome were found.",
+     "text": "RAG1/RAG2 Omenn syndrome is recessive and needs a pathogenic variant on both copies of RAG2; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "RAG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_rag_rag2_biallelic",
+     "title": "Two different pathogenic RAG2 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic RAG2 variants were found; they may lie on different copies of the gene.",
+     "text": "RAG1/RAG2 Omenn syndrome needs a pathogenic variant on both copies of RAG2. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "RAG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "RAG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic RAG2 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "RAG1/RAG2 Omenn syndrome needs a pathogenic variant on both copies of RAG2."
+    },
+    {
+     "id": "alg_rag_rag2_carrier",
+     "title": "One copy of a pathogenic RAG2 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic RAG2 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic RAG2 variant does not have RAG1/RAG2 Omenn syndrome, which is recessive.",
+     "requires": [
+      {
+       "gene": "RAG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "RAG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "RAG2",
+       "classification": "P/LP",
+       "trait_any": [
+        "omenn",
+        "combined immunodeficiency",
+        "severe combined"
+       ],
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_serping1": {
+   "name": "Hereditary angioedema due to C1 inhibitor deficiency or dysfunction (HAE type I / type II, C1-INH-HAE)",
+   "short": "SERPING1 hereditary angioedema",
+   "genes": [
+    "SERPING1"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "A pathogenic SERPING1 variant predicts C1-INH-HAE with high confidence; the ClinGen curation is definitive (per GenCC).",
+   "headline_none": "No pathogenic SERPING1 small variant filed for SERPING1 hereditary angioedema was found; deletions and rearrangements were not assessed.",
+   "blind_spots": [
+    {
+     "text": "About 20% of C1NH defects are partial deletions or duplications (exon-level), with breakpoints usually within Alu repeats (src s3); a small-variant VCF cannot see them. ClinVar itself holds few such records (only 2 large deletion/duplication or exon-loss records among 273 pathogenic/likely pathogenic HAE-labeled records), so ClinVar-based lookups under-represent them.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "De novo and mosaic variants (guideline: 20-25% de novo; mosaicism reported) mean a negative family history does not lower the prior.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Variants that create cryptic splice sites can be missed by DNA sequencing (guideline).",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": true,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "serping1_c1inh_hereditary_angioedema",
+   "genotype_rules": [
+    {
+     "id": "alg_serping1_het",
+     "title": "A pathogenic SERPING1 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic SERPING1 variant filed for SERPING1 hereditary angioedema was found.",
+     "text": "SERPING1 hereditary angioedema is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": "SERPING1",
+       "classification": "P/LP",
+       "trait_any": [
+        "angioedema",
+        "c1 ?inhibitor",
+        "c1-?inh"
+       ],
+       "trait_unspecified": true,
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_spink5": {
+   "name": "Netherton syndrome (SPINK5 / LEKTI deficiency): severe skin barrier defect with atopic diathesis",
+   "short": "SPINK5 Netherton syndrome",
+   "genes": [
+    "SPINK5"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "High: biallelic loss-of-function variants with the characteristic phenotype.",
+   "headline_none": "No pathogenic SPINK5 small variant filed for SPINK5 Netherton syndrome was found.",
+   "blind_spots": [
+    {
+     "text": "Almost all pathogenic variants are small loss-of-function (112 of 124 disease-labeled ClinVar records), so a VCF is informative; one missense (p.808) and 5 noncoding records exist.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Recessive: heterozygous carriers unaffected; an unphased VCF cannot show compound heterozygosity.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Large deletions have not been assessed here.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "spink5_netherton_syndrome",
+   "genotype_rules": [
+    {
+     "id": "alg_spink5_homozygous",
+     "title": "Two copies of the same pathogenic SPINK5 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic SPINK5 variant filed for SPINK5 Netherton syndrome were found.",
+     "text": "SPINK5 Netherton syndrome is recessive and needs a pathogenic variant on both copies of SPINK5; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "SPINK5",
+       "classification": "P/LP",
+       "trait_any": [
+        "netherton",
+        "ichthyosis linearis circumflexa"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_spink5_biallelic",
+     "title": "Two different pathogenic SPINK5 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic SPINK5 variants were found; they may lie on different copies of the gene.",
+     "text": "SPINK5 Netherton syndrome needs a pathogenic variant on both copies of SPINK5. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "SPINK5",
+       "classification": "P/LP",
+       "trait_any": [
+        "netherton",
+        "ichthyosis linearis circumflexa"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "SPINK5",
+       "classification": "P/LP",
+       "trait_any": [
+        "netherton",
+        "ichthyosis linearis circumflexa"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic SPINK5 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "SPINK5 Netherton syndrome needs a pathogenic variant on both copies of SPINK5."
+    },
+    {
+     "id": "alg_spink5_carrier",
+     "title": "One copy of a pathogenic SPINK5 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic SPINK5 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic SPINK5 variant does not have SPINK5 Netherton syndrome, which is recessive.",
+     "requires": [
+      {
+       "gene": "SPINK5",
+       "classification": "P/LP",
+       "trait_any": [
+        "netherton",
+        "ichthyosis linearis circumflexa"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "SPINK5",
+       "classification": "P/LP",
+       "trait_any": [
+        "netherton",
+        "ichthyosis linearis circumflexa"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "SPINK5",
+       "classification": "P/LP",
+       "trait_any": [
+        "netherton",
+        "ichthyosis linearis circumflexa"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_stat3": {
+   "name": "STAT3 hyper-IgE syndrome (autosomal dominant, dominant-negative STAT3; AD-HIES, Job syndrome)",
+   "short": "STAT3 hyper-IgE syndrome",
+   "genes": [
+    "STAT3"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "High: a qualifying STAT3 variant plus the clinical syndrome is diagnostic; GeneReviews: diagnosis established by typical findings plus a heterozygous dominant-negative pathogenic variant.",
+   "headline_none": "No pathogenic STAT3 small variant filed for STAT3 hyper-IgE syndrome was found.",
+   "blind_spots": [
+    {
+     "text": "Loss-of-function (haploinsufficiency) is not the HIES mechanism: only 5 small LoF among 93 HIES-labeled ClinVar P/LP records versus 86 missense; do not call a STAT3 truncating variant HIES without evidence.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "STAT3 gain-of-function missense variants cause a different disease (early-onset multisystem autoimmunity; ClinGen definitive) and must be separated from the dominant-negative HIES variants by domain/functional data.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "De novo and mosaic variants are common; low variant allele fractions in a blood VCF can be real.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "stat3_dominant_negative_hyper_ige_syndrome",
+   "genotype_rules": [
+    {
+     "id": "alg_stat3_het",
+     "title": "A pathogenic STAT3 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic STAT3 variant filed for STAT3 hyper-IgE syndrome was found.",
+     "text": "STAT3 hyper-IgE syndrome is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": "STAT3",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "job syndrome",
+        "recurrent infection syndrome"
+       ],
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_stat5b": {
+   "name": "STAT5B deficiency: growth hormone insensitivity with immune dysregulation (eczema, high IgE)",
+   "short": "STAT5B deficiency",
+   "genes": [
+    "STAT5B"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "High for AR loss-of-function; Moderate for the AD dominant-negative form.",
+   "headline_none": "No pathogenic STAT5B small variant filed for STAT5B deficiency was found.",
+   "blind_spots": [
+    {
+     "text": "Two mechanisms: recessive loss of function (26 of 32 disease-labeled ClinVar records are small loss-of-function) versus heterozygous dominant-negative missense (5 missense records); a heterozygous truncating variant is not the dominant-negative mechanism.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "stat5b_gh_insensitivity_immune_dysregulation",
+   "genotype_rules": [
+    {
+     "id": "alg_stat5b_homozygous",
+     "title": "Two copies of the same pathogenic STAT5B variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic STAT5B variant filed for STAT5B deficiency were found.",
+     "text": "STAT5B deficiency is recessive and needs a pathogenic variant on both copies of STAT5B; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "STAT5B",
+       "classification": "P/LP",
+       "trait_any": [
+        "growth hormone insensitivity",
+        "stat5b"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_stat5b_biallelic",
+     "title": "Two different pathogenic STAT5B variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic STAT5B variants were found; they may lie on different copies of the gene.",
+     "text": "STAT5B deficiency needs a pathogenic variant on both copies of STAT5B. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "STAT5B",
+       "classification": "P/LP",
+       "trait_any": [
+        "growth hormone insensitivity",
+        "stat5b"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "STAT5B",
+       "classification": "P/LP",
+       "trait_any": [
+        "growth hormone insensitivity",
+        "stat5b"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic STAT5B variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "STAT5B deficiency needs a pathogenic variant on both copies of STAT5B."
+    },
+    {
+     "id": "alg_stat5b_carrier",
+     "title": "One copy of a pathogenic STAT5B variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic STAT5B variant was found (carrier state).",
+     "text": "A carrier of one pathogenic STAT5B variant does not have STAT5B deficiency, which is recessive.",
+     "requires": [
+      {
+       "gene": "STAT5B",
+       "classification": "P/LP",
+       "trait_any": [
+        "growth hormone insensitivity",
+        "stat5b"
+       ],
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "STAT5B",
+       "classification": "P/LP",
+       "trait_any": [
+        "growth hormone insensitivity",
+        "stat5b"
+       ],
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "STAT5B",
+       "classification": "P/LP",
+       "trait_any": [
+        "growth hormone insensitivity",
+        "stat5b"
+       ],
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_stat6": {
+   "name": "STAT6 gain-of-function: early-onset severe allergic disease (atopic dermatitis, eosinophilic GI disease, asthma, IgE food allergy, anaphylaxis)",
+   "short": "STAT6 gain-of-function allergic disease",
+   "genes": [
+    "STAT6"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "Strong: monoallelic gain-of-function missense variants segregating or de novo with a characteristic severe allergic phenotype and functional proof.",
+   "headline_none": "No pathogenic STAT6 small variant filed for STAT6 gain-of-function allergic disease was found.",
+   "blind_spots": [
+    {
+     "text": "Only missense gain-of-function variants are disease-causing; STAT6 loss-of-function/truncating variants are not this disease.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Variants must be interpreted by position and functional data; many rare STAT6 missense variants in a VCF are benign.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [
+    {
+     "gene": "STAT6",
+     "hgvs_c": "c.1129G>A"
+    }
+   ],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "STRONG",
+   "allergy_entry": "stat6_gain_of_function_severe_allergy",
+   "genotype_rules": [
+    {
+     "id": "alg_stat6_e377k",
+     "title": "STAT6 p.Glu377Lys (published gain-of-function variant)",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "The published STAT6 gain-of-function variant p.Glu377Lys (c.1129G>A) was found.",
+     "text": "STAT6 p.Glu377Lys was reported de novo in a family with severe early-onset allergic disease and shown to be gain of function. It is named in the literature but has no ClinVar classification of two stars or more, so a clinician and functional testing must confirm it.",
+     "requires": [
+      {
+       "gene": "STAT6",
+       "hgvs_c": "c.1129G>A",
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": [],
+     "source": "STAT6 entry source a2 (verbatim: 'We identified a heterozygous missense variant (c.1129G>A;p.Glu377Lys) in the DNA binding domain of STAT6')"
+    },
+    {
+     "id": "alg_stat6_het",
+     "title": "A pathogenic STAT6 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic STAT6 variant filed for STAT6 gain-of-function allergic disease was found.",
+     "text": "STAT6 gain-of-function allergic disease is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": "STAT6",
+       "classification": "P/LP",
+       "trait_any": [
+        "stat6",
+        "hyper-?ige",
+        "allerg"
+       ],
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_tgfb": {
+   "name": "Loeys-Dietz syndrome (TGFBR1, TGFBR2, SMAD2, SMAD3, TGFB2, TGFB3): strong predisposition to allergic and eosinophilic inflammatory disease",
+   "short": "Loeys-Dietz syndrome (TGF-beta pathway)",
+   "genes": [
+    "TGFBR1",
+    "TGFBR2",
+    "SMAD3",
+    "TGFB2",
+    "TGFB3"
+   ],
+   "inheritance": "autosomal dominant",
+   "kind": "mendelian",
+   "description": "High for LDS; the allergic features are described as a strong predisposition, not as obligatory.",
+   "headline_none": "No pathogenic TGFBR1/TGFBR2/SMAD3/TGFB2/TGFB3 small variant filed for Loeys-Dietz syndrome (TGF-beta pathway) was found.",
+   "blind_spots": [
+    {
+     "text": "Interpretation is gene- and variant-specific: TGFBR2 pathogenic variants are mostly missense (93 of 113 ClinVar records) whereas SMAD3 and TGFB2 are mostly loss-of-function (147 of 214; 89 of 118).",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "TGFB3 is classified Limited by ClinGen for aortic disease (Rienhoff syndrome Definitive by G2P).",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "tgfb_pathway_loeys_dietz_atopic_features",
+   "genotype_rules": [
+    {
+     "id": "alg_tgfb_het",
+     "title": "A pathogenic TGFBR1/TGFBR2/SMAD3/TGFB2/TGFB3 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A pathogenic TGFBR1/TGFBR2/SMAD3/TGFB2/TGFB3 variant filed for Loeys-Dietz syndrome (TGF-beta pathway) was found.",
+     "text": "Loeys-Dietz syndrome (TGF-beta pathway) is dominant: one pathogenic variant can cause it. Severity and penetrance vary; a clinician interprets it.",
+     "requires": [
+      {
+       "gene": [
+        "TGFBR1",
+        "TGFBR2",
+        "SMAD3",
+        "TGFB2",
+        "TGFB3"
+       ],
+       "classification": "P/LP",
+       "trait_any": [
+        "loeys",
+        "aneurysm",
+        "aortic",
+        "rienhoff"
+       ],
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": []
+    }
+   ]
+  },
+  "alg_was": {
+   "name": "Wiskott-Aldrich syndrome and WAS-related disorders (X-linked): microthrombocytopenia, eczema, immunodeficiency",
+   "short": "WAS Wiskott-Aldrich syndrome",
+   "genes": [
+    "WAS"
+   ],
+   "inheritance": "X-linked",
+   "kind": "mendelian",
+   "description": "High: hemizygous WAS pathogenic variant plus congenital thrombocytopenia and small platelets (GeneReviews diagnostic criteria).",
+   "headline_none": "No pathogenic WAS small variant filed for WAS Wiskott-Aldrich syndrome was found; deletions and rearrangements were not assessed.",
+   "blind_spots": [
+    {
+     "text": "Hemizygous males: X-chromosome genotype calls depend on pipeline ploidy handling.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "ClinGen records two definitive diseases for WAS (Wiskott-Aldrich syndrome and X-linked severe congenital neutropenia); GeneReviews also lists X-linked thrombocytopenia as a milder spectrum member, so interpretation depends on the variant.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": true,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "was_wiskott_aldrich_syndrome_eczema",
+   "genotype_rules": [
+    {
+     "id": "alg_was_male",
+     "title": "A pathogenic WAS variant in a male",
+     "state": "risk",
+     "counts_as_detected": true,
+     "sex": "male",
+     "headline": "A pathogenic WAS variant filed for WAS Wiskott-Aldrich syndrome was found in a male.",
+     "text": "WAS Wiskott-Aldrich syndrome is X-linked; a male has one copy of WAS, so one pathogenic variant can cause it.",
+     "requires": [
+      {
+       "gene": "WAS",
+       "classification": "P/LP",
+       "trait_any": [
+        "wiskott",
+        "x-linked thrombocytopenia",
+        "thrombocytopenia 1"
+       ],
+       "zygosity": "hemizygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_was_female_homozygous",
+     "title": "Two pathogenic WAS variant copies in a female",
+     "state": "risk",
+     "counts_as_detected": true,
+     "sex": "female",
+     "headline": "Two copies of a pathogenic WAS variant were found in a female.",
+     "text": "WAS Wiskott-Aldrich syndrome is X-linked and mainly affects males; two affected copies in a female are rare and need clinical review.",
+     "requires": [
+      {
+       "gene": "WAS",
+       "classification": "P/LP",
+       "trait_any": [
+        "wiskott",
+        "x-linked thrombocytopenia",
+        "thrombocytopenia 1"
+       ],
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_was_female_carrier",
+     "title": "One pathogenic WAS variant in a female",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "sex": "female",
+     "headline": "One copy of a pathogenic WAS variant was found in a female (carrier state).",
+     "text": "WAS Wiskott-Aldrich syndrome is X-linked; a female carrier usually does not have it, and a son could inherit it.",
+     "requires": [
+      {
+       "gene": "WAS",
+       "classification": "P/LP",
+       "trait_any": [
+        "wiskott",
+        "x-linked thrombocytopenia",
+        "thrombocytopenia 1"
+       ],
+       "zygosity": "heterozygous"
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "WAS",
+       "classification": "P/LP",
+       "trait_any": [
+        "wiskott",
+        "x-linked thrombocytopenia",
+        "thrombocytopenia 1"
+       ],
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  },
+  "alg_znf341": {
+   "name": "ZNF341 deficiency (autosomal recessive hyper-IgE syndrome, STAT3-like)",
+   "short": "ZNF341 deficiency",
+   "genes": [
+    "ZNF341"
+   ],
+   "inheritance": "autosomal recessive",
+   "kind": "mendelian",
+   "description": "High for biallelic loss of function.",
+   "headline_none": "No pathogenic ZNF341 small variant filed for ZNF341 deficiency was found.",
+   "blind_spots": [
+    {
+     "text": "Recessive: only biallelic carriers are affected; 8 of 10 disease-labeled ClinVar P/LP records are small loss-of-function, 1 missense.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Large deletions have not been catalogd in ClinVar (not assessed).",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "frequency": null,
+   "description_claims": [],
+   "named_variants": [],
+   "rules_only": true,
+   "section": "allergy",
+   "deletions_not_assessed": false,
+   "category": "",
+   "min_exon_fraction": 0.9,
+   "validity": "DEFINITIVE",
+   "allergy_entry": "znf341_autosomal_recessive_hyper_ige",
+   "genotype_rules": [
+    {
+     "id": "alg_znf341_homozygous",
+     "title": "Two copies of the same pathogenic ZNF341 variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two copies of a pathogenic ZNF341 variant filed for ZNF341 deficiency were found.",
+     "text": "ZNF341 deficiency is recessive and needs a pathogenic variant on both copies of ZNF341; two copies of one variant fit that pattern.",
+     "requires": [
+      {
+       "gene": "ZNF341",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "znf341"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "excludes": []
+    },
+    {
+     "id": "alg_znf341_biallelic",
+     "title": "Two different pathogenic ZNF341 variants",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "Two different pathogenic ZNF341 variants were found; they may lie on different copies of the gene.",
+     "text": "ZNF341 deficiency needs a pathogenic variant on both copies of ZNF341. Whether these two are on different copies needs phasing or parental testing.",
+     "requires": [
+      {
+       "gene": "ZNF341",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "znf341"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "ZNF341",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "znf341"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ],
+     "headline_phased": "Two different pathogenic ZNF341 variants were found, one on each copy of the gene.",
+     "state_phased": "risk",
+     "text_phased": "ZNF341 deficiency needs a pathogenic variant on both copies of ZNF341."
+    },
+    {
+     "id": "alg_znf341_carrier",
+     "title": "One copy of a pathogenic ZNF341 variant",
+     "state": "carrier",
+     "counts_as_detected": false,
+     "headline": "One copy of a pathogenic ZNF341 variant was found (carrier state).",
+     "text": "A carrier of one pathogenic ZNF341 variant does not have ZNF341 deficiency, which is recessive.",
+     "requires": [
+      {
+       "gene": "ZNF341",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "znf341"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 1,
+       "phase_aware": true
+      }
+     ],
+     "excludes": [
+      {
+       "gene": "ZNF341",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "znf341"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "heterozygous",
+       "count": 2,
+       "phase_aware": true
+      },
+      {
+       "gene": "ZNF341",
+       "classification": "P/LP",
+       "trait_any": [
+        "hyper-?ige",
+        "znf341"
+       ],
+       "trait_unspecified": true,
+       "zygosity": "homozygous"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

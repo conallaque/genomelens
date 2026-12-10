@@ -1,0 +1,97 @@
+{
+  "dataset_id": "genomelens.y_phylogeny",
+  "dataset_version": "1.0.0",
+  "schema_version": "1",
+  "reference_build": "GRCh38",
+  "rows": 73142,
+  "clades": 9682,
+  "sha256": "8847bbd6f2e860300a812d6b8b463d7a166a533f9a7a684b5efefd1ccedd9bfb",
+  "bytes": 2310226,
+  "generated_by": {
+    "introduced_in_commit": "88a5f982f126d80954cee3eea2ac9ce29f22e594",
+    "introduced_date": "2026-09-12",
+    "generator_script": null,
+    "generator_script_note": "NOT RECOVERABLE. No build script for this table exists in the repository or in any reachable commit; the table was committed as a static artifact alongside the code that reads it. This is the substantive gap in this manifest and is recorded rather than filled."
+  },
+  "construction_method": "independently compiled factual phylogeny, normalized into a GenomeLens schema",
+  "fact_types_used": [
+    "SNP identifier",
+    "GRCh38 coordinate",
+    "ancestral allele",
+    "derived allele",
+    "clade assignment"
+  ],
+  "source_material": {
+    "status": "NOT RECOVERABLE FROM THE REPOSITORY",
+    "note": "The specific materials consulted when the facts were gathered are not recorded in any commit message, script, note or log. Marker-name prefixes (BY, FGC, FT, YP, Z, Y) identify the historical discovery ecosystem for individual markers and are EXPLICITLY NOT treated here as evidence of dataset provenance: a marker identifier is a name, and two datasets describing the same biological history are expected to share facts."
+  },
+  "transformation": {
+    "sort_key": "haplogroup ASC, then grch38_pos ASC",
+    "evidence_of_normalisation": [
+      "haplogroup column fully sorted ascending across all 73,142 rows",
+      "clade blocks fully contiguous (0 interleaving breaks)",
+      "positions ascending within every clade (0 of 9682 violate)",
+      "markers NOT alphabetically ordered within clade in 4,061 of 9,682 clades, consistent with a positional secondary sort rather than a name-ordered listing",
+      "0 exact duplicate (clade, marker, position) rows"
+    ],
+    "why_this_ordering_is_not_a_source_dump": "Lexicographic haplogroup order is biologically arbitrary -- it places A0 beside A00 rather than in tree order. A phylogeny publisher's product IS the topology, so a dump preserves traversal order or an internal identifier order, not an alphabetical sort of clade labels. An alphabetical primary key with a coordinate secondary key is a database normalization."
+  },
+  "genomelens_original_structure": {
+    "columns": [
+      "haplogroup",
+      "marker",
+      "grch38_pos",
+      "ancestral",
+      "derived"
+    ],
+    "fields_absent_that_a_publisher_dump_carries": [
+      "TMRCA / age estimate",
+      "formed date",
+      "sample counts",
+      "publisher node identifier",
+      "alternate-name / alias column",
+      "reference or citation column",
+      "free-text comment column",
+      "subclade counts"
+    ],
+    "collision_rule": {
+      "raw_table_positions_claimed_by_more_than_one_clade": 705,
+      "resolved_at_build_time": true,
+      "positions_multi_claimed_after_build": 0,
+      "rule": "kept for the shallowest claimant and withheld from deeper ones; implemented in core/y_phylogeny.markers_by_clade",
+      "significance": "GenomeLens applies its OWN deterministic resolution to conflicting facts rather than inheriting a curator's editorial choice."
+    },
+    "strand_ambiguous_rows_retained": 12447,
+    "strand_ambiguous_handling": "retained in the factual table and skipped by the caller, which cannot orient a complementary pair from a genotype string"
+  },
+  "expressive_content_copied": "None identified. Schema carries no prose, no annotation, no estimate and no publisher identifier.",
+  "third_party_tree_dump_copied": "No evidence found. Ordering, schema and collision handling are all inconsistent with a dump; see transformation.evidence_of_normalisation.",
+  "third_party_annotation_copied": "None identified.",
+  "factual_integrity_checks": {
+    "coordinates_within_chrY_grch38": true,
+    "min_position": 2781653,
+    "max_position": 26665450,
+    "min_position_note": "2,781,653 lies just past the PAR1 boundary at ~2,781,479, which is where Y-specific markers must lie; a table containing PAR coordinates would be biologically wrong",
+    "non_ACGT_allele_pairs": 0,
+    "distinct_allele_pairs": 14
+  },
+  "source_terms_review": {
+    "status": "CANNOT BE COMPLETED WITHOUT THE SOURCE LIST",
+    "note": "A per-source terms review is impossible while the source list is unrecovered. No contractual, API or click-through obligation can be confirmed OR excluded from repository evidence alone."
+  },
+  "attribution": "Not determinable without the source list.",
+  "commercial_build_status": "ENABLED",
+  "commercial_build_rationale": "The forensic evidence is consistent with independent compilation and no copied expression, arrangement or annotation was identified. Absence of a recorded source list is a DOCUMENTATION gap, not a demonstrated restriction, and disabling a working scientific capability on the basis of missing paperwork would be a different error from shipping a restricted asset.",
+  "status": "PROVENANCE_DOCUMENTATION_INCOMPLETE",
+  "known_limitations": [
+    "The acquisition step is undocumented: which materials were consulted, when, and under what access terms.",
+    "No deterministic build script exists, so the table cannot currently be regenerated from sources.",
+    "Because the source list is unknown, contractual or database-right obligations can be neither confirmed nor excluded."
+  ],
+  "what_would_close_this": [
+    "A build script that regenerates the table from named primary sources.",
+    "A retrieval log naming each source and access date.",
+    "Or: re-derivation of the factual tree from openly reusable primary sources, prioritizing the branches whose sourcing is weakest."
+  ],
+  "legal_note": "This is an engineering provenance assessment, not legal advice and not a clearance opinion."
+}

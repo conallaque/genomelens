@@ -1,0 +1,21 @@
+{
+  "schema": "hg002-callability-1.0",
+  "confident_regions_evaluated": 481622,
+  "requested_loci_inside_confident_region": 408,
+  "requested_loci_outside_confident_region": 9,
+  "reference_blocks_present_in_input": 0,
+  "vcf_record_classes": {
+    "total_records": 4048342,
+    "snv": 3460251,
+    "indel": 588091,
+    "multiallelic": 47781,
+    "without_rsid": 4048342
+  },
+  "state_mapping": {
+    "inside confident region + variant record": "explicit call, eligible for truth comparison",
+    "inside confident region + no record": "confident homozygous reference (benchmark asserts absence)",
+    "outside confident region": "OUTSIDE_TRUTH_SCOPE - excluded from denominators, not a genotype",
+    "outside benchmark chromosomes": "NOT_ASSAYED by this benchmark"
+  },
+  "contrast_with_gvcf": "In a gVCF, an absent row is silent because reference blocks carry hom-ref evidence. In a variant-only benchmark VCF there are no reference blocks, so absence carries no evidence on its own - the confident-region mask supplies it instead. The two cases look identical at the row level and mean opposite things."
+}

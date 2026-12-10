@@ -1,0 +1,1604 @@
+{
+ "_about": "The engine's own z-score of each polygenic panel, as the panels stand, on the 2,504 public 1000 Genomes phase 3 samples: per superpopulation the mean and standard deviation of z and the share at or above the 80th and 95th percentile of the normal curve of z (the engine's percentile before E-103; 20% and 5% by the meaning of a percentile) and of the exact model distribution (the engine's percentile since E-103, post hoc), and per variant the observed European frequency beside the panel's. Decisions fixed before the measurement (lane-a.md, A28). Built by tools/research/build_prs_panel_fit.py. Aggregate only: no sample and no genotype.",
+ "rule": {
+  "fits_europeans": "European SD of z in 0.9 to 1.1 and 20% and 5% inside the Wilson 95% intervals of the European shares at the 80th and 95th percentile",
+  "miss": "a European SD outside 0.8 to 1.25, or a target outside an interval",
+  "exact_model_fills_europeans (post-hoc)": "20% and 5% inside the Wilson 95% intervals of the European shares at the 80th and 95th percentile of the EXACT model distribution (the engine's percentile since E-103)",
+  "variant_listed": "|panel af - observed European af| above 0.1",
+  "unscorable": "no biallelic 1000 Genomes record carries the effect allele: left out of the measured score and named"
+ },
+ "source": {
+  "samples": "IGSR 1000 Genomes phase 3, release 20130502, 2,504 samples (Nature 2015, PMID 26432245); GRCh37",
+  "cad_sites": "data/validation/fixtures/cad14_1000g_phase3.tsv.gz (the CAD panel's sites; A5)",
+  "other_sites": "sites read by region with `bcftools query -r CHR:POS-POS -f '<rsid>\\t%CHROM\\t%POS\\t%REF\\t%ALT[\\t%GT]\\n'` from https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chr{N}.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz; positions are `original_pos` (GRCh37) in data/rsid_grch38_coordinates.tsv; retrieved 2026-11-25 (A28) and again 2026-11-26 (A32: the same sites; the genotypes are unchanged, the record is recomputed after the panel frequencies were corrected); not committed"
+ },
+ "panels": {
+  "Coronary Artery Disease": {
+   "n_variants": 12,
+   "variants": [
+    {
+     "rsid": "rs10455872",
+     "gene": "LPA",
+     "effect_allele": "G",
+     "log_or": 0.378,
+     "af_panel": 0.07,
+     "af_eur_observed": 0.0736,
+     "af_difference": -0.0036
+    },
+    {
+     "rsid": "rs3798220",
+     "gene": "LPA",
+     "effect_allele": "C",
+     "log_or": 0.531,
+     "af_panel": 0.02,
+     "af_eur_observed": 0.0099,
+     "af_difference": 0.0101
+    },
+    {
+     "rsid": "rs10757278",
+     "gene": "9p21",
+     "effect_allele": "G",
+     "log_or": 0.262,
+     "af_panel": 0.5,
+     "af_eur_observed": 0.4742,
+     "af_difference": 0.0258
+    },
+    {
+     "rsid": "rs12740374",
+     "gene": "CELSR2",
+     "effect_allele": "G",
+     "log_or": 0.148,
+     "af_panel": 0.78,
+     "af_eur_observed": 0.7873,
+     "af_difference": -0.0073
+    },
+    {
+     "rsid": "rs11591147",
+     "gene": "PCSK9 R46L",
+     "effect_allele": "T",
+     "log_or": -0.598,
+     "af_panel": 0.02,
+     "af_eur_observed": 0.0209,
+     "af_difference": -0.0009
+    },
+    {
+     "rsid": "rs11206510",
+     "gene": "PCSK9",
+     "effect_allele": "T",
+     "log_or": 0.14,
+     "af_panel": 0.81,
+     "af_eur_observed": 0.828,
+     "af_difference": -0.018
+    },
+    {
+     "rsid": "rs6511720",
+     "gene": "LDLR",
+     "effect_allele": "T",
+     "log_or": -0.163,
+     "af_panel": 0.1,
+     "af_eur_observed": 0.1103,
+     "af_difference": -0.0103
+    },
+    {
+     "rsid": "rs693",
+     "gene": "APOB",
+     "effect_allele": "A",
+     "log_or": 0.075,
+     "af_panel": 0.51,
+     "af_eur_observed": 0.4423,
+     "af_difference": 0.0677
+    },
+    {
+     "rsid": "rs17465637",
+     "gene": "MIA3",
+     "effect_allele": "C",
+     "log_or": 0.11,
+     "af_panel": 0.74,
+     "af_eur_observed": 0.7376,
+     "af_difference": 0.0024
+    },
+    {
+     "rsid": "rs7173743",
+     "gene": "MORF4L1",
+     "effect_allele": "C",
+     "log_or": -0.085,
+     "af_panel": 0.42,
+     "af_eur_observed": 0.4652,
+     "af_difference": -0.0452
+    },
+    {
+     "rsid": "rs17228212",
+     "gene": "SMAD3",
+     "effect_allele": "C",
+     "log_or": 0.06,
+     "af_panel": 0.3,
+     "af_eur_observed": 0.2903,
+     "af_difference": 0.0097
+    },
+    {
+     "rsid": "rs5882",
+     "gene": "CETP I405V",
+     "effect_allele": "G",
+     "log_or": -0.08,
+     "af_panel": 0.32,
+     "af_eur_observed": 0.331,
+     "af_difference": -0.011
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": -1.4452,
+     "sd_z": 0.724,
+     "share_ge_80": 0.003,
+     "wilson_80": [
+      0.0008,
+      0.011
+     ],
+     "exact_share_ge_80": 0.0045,
+     "exact_wilson_80": [
+      0.0015,
+      0.0133
+     ],
+     "share_ge_95": 0.0015,
+     "wilson_95": [
+      0.0003,
+      0.0085
+     ],
+     "exact_share_ge_95": 0.0015,
+     "exact_wilson_95": [
+      0.0003,
+      0.0085
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": 0.1988,
+     "sd_z": 1.2595,
+     "share_ge_80": 0.2709,
+     "wilson_80": [
+      0.2268,
+      0.32
+     ],
+     "exact_share_ge_80": 0.2911,
+     "exact_wilson_80": [
+      0.2458,
+      0.3409
+     ],
+     "share_ge_95": 0.1354,
+     "wilson_95": [
+      0.1034,
+      0.1755
+     ],
+     "exact_share_ge_95": 0.1354,
+     "exact_wilson_95": [
+      0.1034,
+      0.1755
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": 0.0763,
+     "sd_z": 0.9556,
+     "share_ge_80": 0.1964,
+     "wilson_80": [
+      0.1641,
+      0.2334
+     ],
+     "exact_share_ge_80": 0.2024,
+     "exact_wilson_80": [
+      0.1696,
+      0.2396
+     ],
+     "share_ge_95": 0.0714,
+     "wilson_95": [
+      0.052,
+      0.0973
+     ],
+     "exact_share_ge_95": 0.0714,
+     "exact_wilson_95": [
+      0.052,
+      0.0973
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": -0.1199,
+     "sd_z": 1.0155,
+     "share_ge_80": 0.161,
+     "wilson_80": [
+      0.1315,
+      0.1957
+     ],
+     "exact_share_ge_80": 0.173,
+     "exact_wilson_80": [
+      0.1424,
+      0.2085
+     ],
+     "share_ge_95": 0.0338,
+     "wilson_95": [
+      0.0212,
+      0.0535
+     ],
+     "exact_share_ge_95": 0.0318,
+     "exact_wilson_95": [
+      0.0197,
+      0.051
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": -0.3428,
+     "sd_z": 0.8329,
+     "share_ge_80": 0.0613,
+     "wilson_80": [
+      0.0433,
+      0.0862
+     ],
+     "exact_share_ge_80": 0.0613,
+     "exact_wilson_80": [
+      0.0433,
+      0.0862
+     ],
+     "share_ge_95": 0.0061,
+     "wilson_95": [
+      0.0021,
+      0.0179
+     ],
+     "exact_share_ge_95": 0.0061,
+     "exact_wilson_95": [
+      0.0021,
+      0.0179
+     ]
+    }
+   },
+   "fits_europeans": false,
+   "misses": [
+    "the European share at or above the 80th percentile is 16.1% (interval 13.2% to 19.6%), not 20%"
+   ],
+   "exact_model_fills_europeans": true,
+   "exact_model_misses": [],
+   "variants_listed": []
+  },
+  "Type 2 Diabetes": {
+   "n_variants": 15,
+   "variants": [
+    {
+     "rsid": "rs7903146",
+     "gene": "TCF7L2",
+     "effect_allele": "T",
+     "log_or": 0.336,
+     "af_panel": 0.3,
+     "af_eur_observed": 0.3171,
+     "af_difference": -0.0171
+    },
+    {
+     "rsid": "rs9939609",
+     "gene": "FTO",
+     "effect_allele": "A",
+     "log_or": 0.166,
+     "af_panel": 0.42,
+     "af_eur_observed": 0.4135,
+     "af_difference": 0.0065
+    },
+    {
+     "rsid": "rs10830963",
+     "gene": "MTNR1B",
+     "effect_allele": "G",
+     "log_or": 0.105,
+     "af_panel": 0.3,
+     "af_eur_observed": 0.2883,
+     "af_difference": 0.0117
+    },
+    {
+     "rsid": "rs13266634",
+     "gene": "SLC30A8",
+     "effect_allele": "C",
+     "log_or": 0.14,
+     "af_panel": 0.72,
+     "af_eur_observed": 0.7167,
+     "af_difference": 0.0033
+    },
+    {
+     "rsid": "rs5219",
+     "gene": "KCNJ11",
+     "effect_allele": "T",
+     "log_or": 0.122,
+     "af_panel": 0.4,
+     "af_eur_observed": 0.3529,
+     "af_difference": 0.0471
+    },
+    {
+     "rsid": "rs7754840",
+     "gene": "CDKAL1",
+     "effect_allele": "C",
+     "log_or": 0.14,
+     "af_panel": 0.3,
+     "af_eur_observed": 0.3181,
+     "af_difference": -0.0181
+    },
+    {
+     "rsid": "rs1111875",
+     "gene": "HHEX",
+     "effect_allele": "C",
+     "log_or": 0.14,
+     "af_panel": 0.55,
+     "af_eur_observed": 0.5755,
+     "af_difference": -0.0255
+    },
+    {
+     "rsid": "rs10811661",
+     "gene": "CDKN2A/B",
+     "effect_allele": "T",
+     "log_or": 0.182,
+     "af_panel": 0.83,
+     "af_eur_observed": 0.832,
+     "af_difference": -0.002
+    },
+    {
+     "rsid": "rs2241766",
+     "gene": "ADIPOQ",
+     "effect_allele": "G",
+     "log_or": 0.122,
+     "af_panel": 0.13,
+     "af_eur_observed": 0.1322,
+     "af_difference": -0.0022
+    },
+    {
+     "rsid": "rs1501299",
+     "gene": "ADIPOQ",
+     "effect_allele": "T",
+     "log_or": 0.075,
+     "af_panel": 0.32,
+     "af_eur_observed": 0.2793,
+     "af_difference": 0.0407
+    },
+    {
+     "rsid": "rs864745",
+     "gene": "JAZF1",
+     "effect_allele": "T",
+     "log_or": 0.092,
+     "af_panel": 0.5,
+     "af_eur_observed": 0.4801,
+     "af_difference": 0.0199
+    },
+    {
+     "rsid": "rs2943641",
+     "gene": "IRS1",
+     "effect_allele": "C",
+     "log_or": 0.11,
+     "af_panel": 0.62,
+     "af_eur_observed": 0.6262,
+     "af_difference": -0.0062
+    },
+    {
+     "rsid": "rs2287019",
+     "gene": "GIPR",
+     "effect_allele": "C",
+     "log_or": 0.08,
+     "af_panel": 0.83,
+     "af_eur_observed": 0.8032,
+     "af_difference": 0.0268
+    },
+    {
+     "rsid": "rs10010131",
+     "gene": "WFS1",
+     "effect_allele": "G",
+     "log_or": 0.075,
+     "af_panel": 0.6,
+     "af_eur_observed": 0.6312,
+     "af_difference": -0.0312
+    },
+    {
+     "rsid": "rs10885122",
+     "gene": "ADRA2A",
+     "effect_allele": "G",
+     "log_or": 0.058,
+     "af_panel": 0.86,
+     "af_eur_observed": 0.8837,
+     "af_difference": -0.0237
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": 0.3381,
+     "sd_z": 0.8429,
+     "share_ge_80": 0.2648,
+     "wilson_80": [
+      0.2325,
+      0.2997
+     ],
+     "exact_share_ge_80": 0.2648,
+     "exact_wilson_80": [
+      0.2325,
+      0.2997
+     ],
+     "share_ge_95": 0.0681,
+     "wilson_95": [
+      0.0513,
+      0.0899
+     ],
+     "exact_share_ge_95": 0.0635,
+     "exact_wilson_95": [
+      0.0473,
+      0.0848
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": -0.0236,
+     "sd_z": 0.9657,
+     "share_ge_80": 0.1873,
+     "wilson_80": [
+      0.1498,
+      0.2317
+     ],
+     "exact_share_ge_80": 0.1873,
+     "exact_wilson_80": [
+      0.1498,
+      0.2317
+     ],
+     "share_ge_95": 0.0461,
+     "wilson_95": [
+      0.0286,
+      0.0736
+     ],
+     "exact_share_ge_95": 0.0403,
+     "exact_wilson_95": [
+      0.0242,
+      0.0666
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": -0.686,
+     "sd_z": 0.8033,
+     "share_ge_80": 0.0437,
+     "wilson_80": [
+      0.029,
+      0.0652
+     ],
+     "exact_share_ge_80": 0.0437,
+     "exact_wilson_80": [
+      0.029,
+      0.0652
+     ],
+     "share_ge_95": 0.0139,
+     "wilson_95": [
+      0.0067,
+      0.0284
+     ],
+     "exact_share_ge_95": 0.0119,
+     "exact_wilson_95": [
+      0.0055,
+      0.0257
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": 0.0075,
+     "sd_z": 0.9817,
+     "share_ge_80": 0.1948,
+     "wilson_80": [
+      0.1626,
+      0.2317
+     ],
+     "exact_share_ge_80": 0.1948,
+     "exact_wilson_80": [
+      0.1626,
+      0.2317
+     ],
+     "share_ge_95": 0.0417,
+     "wilson_95": [
+      0.0275,
+      0.063
+     ],
+     "exact_share_ge_95": 0.0378,
+     "exact_wilson_95": [
+      0.0243,
+      0.0582
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": 0.057,
+     "sd_z": 0.951,
+     "share_ge_80": 0.2086,
+     "wilson_80": [
+      0.1749,
+      0.2468
+     ],
+     "exact_share_ge_80": 0.2065,
+     "exact_wilson_80": [
+      0.173,
+      0.2446
+     ],
+     "share_ge_95": 0.0593,
+     "wilson_95": [
+      0.0416,
+      0.0839
+     ],
+     "exact_share_ge_95": 0.047,
+     "exact_wilson_95": [
+      0.0315,
+      0.0696
+     ]
+    }
+   },
+   "fits_europeans": true,
+   "misses": [],
+   "exact_model_fills_europeans": true,
+   "exact_model_misses": [],
+   "variants_listed": []
+  },
+  "Breast Cancer": {
+   "n_variants": 8,
+   "variants": [
+    {
+     "rsid": "rs2981582",
+     "gene": "FGFR2",
+     "effect_allele": "A",
+     "log_or": 0.236,
+     "af_panel": 0.38,
+     "af_eur_observed": 0.4205,
+     "af_difference": -0.0405
+    },
+    {
+     "rsid": "rs3803662",
+     "gene": "TOX3",
+     "effect_allele": "A",
+     "log_or": 0.182,
+     "af_panel": 0.26,
+     "af_eur_observed": 0.2913,
+     "af_difference": -0.0313
+    },
+    {
+     "rsid": "rs17879961",
+     "gene": "CHEK2 I157T",
+     "effect_allele": "G",
+     "log_or": 0.47,
+     "af_panel": 0.005,
+     "af_eur_observed": 0.005,
+     "af_difference": 0.0
+    },
+    {
+     "rsid": "rs1799966",
+     "gene": "BRCA1 common",
+     "effect_allele": "C",
+     "log_or": 0.04,
+     "af_panel": 0.4,
+     "af_eur_observed": 0.3598,
+     "af_difference": 0.0402
+    },
+    {
+     "rsid": "rs1801516",
+     "gene": "ATM D1853N",
+     "effect_allele": "A",
+     "log_or": 0.09,
+     "af_panel": 0.16,
+     "af_eur_observed": 0.162,
+     "af_difference": -0.002
+    },
+    {
+     "rsid": "rs1042522",
+     "gene": "TP53 P72R",
+     "effect_allele": "G",
+     "log_or": 0.05,
+     "af_panel": 0.29,
+     "af_eur_observed": 0.2853,
+     "af_difference": 0.0047
+    },
+    {
+     "rsid": "rs1801320",
+     "gene": "RAD51 G135C",
+     "effect_allele": "C",
+     "log_or": 0.08,
+     "af_panel": 0.05,
+     "af_eur_observed": 0.0765,
+     "af_difference": -0.0265
+    },
+    {
+     "rsid": "rs861539",
+     "gene": "XRCC3 T241M",
+     "effect_allele": "A",
+     "log_or": 0.06,
+     "af_panel": 0.35,
+     "af_eur_observed": 0.3936,
+     "af_difference": -0.0436
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": 0.7691,
+     "sd_z": 1.0125,
+     "share_ge_80": 0.4478,
+     "wilson_80": [
+      0.4103,
+      0.4859
+     ],
+     "exact_share_ge_80": 0.4463,
+     "exact_wilson_80": [
+      0.4088,
+      0.4844
+     ],
+     "share_ge_95": 0.2088,
+     "wilson_95": [
+      0.1795,
+      0.2414
+     ],
+     "exact_share_ge_95": 0.1694,
+     "exact_wilson_95": [
+      0.1428,
+      0.1999
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": 0.1884,
+     "sd_z": 0.9941,
+     "share_ge_80": 0.2507,
+     "wilson_80": [
+      0.208,
+      0.2989
+     ],
+     "exact_share_ge_80": 0.2507,
+     "exact_wilson_80": [
+      0.208,
+      0.2989
+     ],
+     "share_ge_95": 0.0692,
+     "wilson_95": [
+      0.0469,
+      0.1008
+     ],
+     "exact_share_ge_95": 0.0576,
+     "exact_wilson_95": [
+      0.0376,
+      0.0873
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": 0.2907,
+     "sd_z": 1.0008,
+     "share_ge_80": 0.2917,
+     "wilson_80": [
+      0.2537,
+      0.3328
+     ],
+     "exact_share_ge_80": 0.2917,
+     "exact_wilson_80": [
+      0.2537,
+      0.3328
+     ],
+     "share_ge_95": 0.1032,
+     "wilson_95": [
+      0.0796,
+      0.1328
+     ],
+     "exact_share_ge_95": 0.0833,
+     "exact_wilson_95": [
+      0.0622,
+      0.1107
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": 0.1682,
+     "sd_z": 1.0668,
+     "share_ge_80": 0.2584,
+     "wilson_80": [
+      0.2221,
+      0.2984
+     ],
+     "exact_share_ge_80": 0.2505,
+     "exact_wilson_80": [
+      0.2146,
+      0.2902
+     ],
+     "share_ge_95": 0.0954,
+     "wilson_95": [
+      0.0727,
+      0.1243
+     ],
+     "exact_share_ge_95": 0.0795,
+     "exact_wilson_95": [
+      0.0589,
+      0.1065
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": -0.0367,
+     "sd_z": 0.967,
+     "share_ge_80": 0.1963,
+     "wilson_80": [
+      0.1635,
+      0.2338
+     ],
+     "exact_share_ge_80": 0.1881,
+     "exact_wilson_80": [
+      0.156,
+      0.2252
+     ],
+     "share_ge_95": 0.0593,
+     "wilson_95": [
+      0.0416,
+      0.0839
+     ],
+     "exact_share_ge_95": 0.045,
+     "exact_wilson_95": [
+      0.0299,
+      0.0672
+     ]
+    }
+   },
+   "fits_europeans": false,
+   "misses": [
+    "the European share at or above the 80th percentile is 25.8% (interval 22.2% to 29.8%), not 20%",
+    "the European share at or above the 95th percentile is 9.5% (interval 7.3% to 12.4%), not 5%"
+   ],
+   "exact_model_fills_europeans": false,
+   "exact_model_misses": [
+    "with the exact model distribution the European share at or above the 80th percentile is 25.1% (interval 21.5% to 29.0%), not 20%",
+    "with the exact model distribution the European share at or above the 95th percentile is 8.0% (interval 5.9% to 10.7%), not 5%"
+   ],
+   "variants_listed": []
+  },
+  "Prostate Cancer": {
+   "n_variants": 7,
+   "variants": [
+    {
+     "rsid": "rs1447295",
+     "gene": "8q24",
+     "effect_allele": "A",
+     "log_or": 0.262,
+     "af_panel": 0.1,
+     "af_eur_observed": 0.1024,
+     "af_difference": -0.0024
+    },
+    {
+     "rsid": "rs6983267",
+     "gene": "8q24",
+     "effect_allele": "G",
+     "log_or": 0.182,
+     "af_panel": 0.5,
+     "af_eur_observed": 0.499,
+     "af_difference": 0.001
+    },
+    {
+     "rsid": "rs10993994",
+     "gene": "MSMB",
+     "effect_allele": "T",
+     "log_or": 0.182,
+     "af_panel": 0.39,
+     "af_eur_observed": 0.3867,
+     "af_difference": 0.0033
+    },
+    {
+     "rsid": "rs2735839",
+     "gene": "KLK3 (PSA)",
+     "effect_allele": "G",
+     "log_or": 0.095,
+     "af_panel": 0.85,
+     "af_eur_observed": 0.8598,
+     "af_difference": -0.0098
+    },
+    {
+     "rsid": "rs401681",
+     "gene": "CLPTM1L/TERT",
+     "effect_allele": "C",
+     "log_or": 0.07,
+     "af_panel": 0.55,
+     "af_eur_observed": 0.5586,
+     "af_difference": -0.0086
+    },
+    {
+     "rsid": "rs2736098",
+     "gene": "TERT",
+     "effect_allele": "T",
+     "log_or": 0.075,
+     "af_panel": 0.3,
+     "af_eur_observed": 0.2346,
+     "af_difference": 0.0654
+    },
+    {
+     "rsid": "rs10086908",
+     "gene": "8q24",
+     "effect_allele": "T",
+     "log_or": 0.08,
+     "af_panel": 0.72,
+     "af_eur_observed": 0.6839,
+     "af_difference": 0.0361
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": 1.2653,
+     "sd_z": 1.1438,
+     "share_ge_80": 0.6445,
+     "wilson_80": [
+      0.6072,
+      0.68
+     ],
+     "exact_share_ge_80": 0.6762,
+     "exact_wilson_80": [
+      0.6396,
+      0.7108
+     ],
+     "share_ge_95": 0.3313,
+     "wilson_95": [
+      0.2965,
+      0.3681
+     ],
+     "exact_share_ge_95": 0.3207,
+     "exact_wilson_95": [
+      0.2863,
+      0.3573
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": -0.0946,
+     "sd_z": 1.0924,
+     "share_ge_80": 0.1758,
+     "wilson_80": [
+      0.1394,
+      0.2193
+     ],
+     "exact_share_ge_80": 0.2017,
+     "exact_wilson_80": [
+      0.1629,
+      0.2471
+     ],
+     "share_ge_95": 0.0576,
+     "wilson_95": [
+      0.0376,
+      0.0873
+     ],
+     "exact_share_ge_95": 0.0576,
+     "exact_wilson_95": [
+      0.0376,
+      0.0873
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": -0.0331,
+     "sd_z": 1.051,
+     "share_ge_80": 0.1885,
+     "wilson_80": [
+      0.1568,
+      0.2249
+     ],
+     "exact_share_ge_80": 0.1885,
+     "exact_wilson_80": [
+      0.1568,
+      0.2249
+     ],
+     "share_ge_95": 0.0635,
+     "wilson_95": [
+      0.0453,
+      0.0883
+     ],
+     "exact_share_ge_95": 0.0575,
+     "exact_wilson_95": [
+      0.0404,
+      0.0814
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": -0.055,
+     "sd_z": 0.9704,
+     "share_ge_80": 0.1491,
+     "wilson_80": [
+      0.1206,
+      0.1829
+     ],
+     "exact_share_ge_80": 0.169,
+     "exact_wilson_80": [
+      0.1388,
+      0.2042
+     ],
+     "share_ge_95": 0.0457,
+     "wilson_95": [
+      0.0307,
+      0.0677
+     ],
+     "exact_share_ge_95": 0.0457,
+     "exact_wilson_95": [
+      0.0307,
+      0.0677
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": 0.5981,
+     "sd_z": 1.0288,
+     "share_ge_80": 0.3824,
+     "wilson_80": [
+      0.3404,
+      0.4262
+     ],
+     "exact_share_ge_80": 0.3947,
+     "exact_wilson_80": [
+      0.3523,
+      0.4387
+     ],
+     "share_ge_95": 0.1534,
+     "wilson_95": [
+      0.1241,
+      0.188
+     ],
+     "exact_share_ge_95": 0.1472,
+     "exact_wilson_95": [
+      0.1186,
+      0.1814
+     ]
+    }
+   },
+   "fits_europeans": false,
+   "misses": [
+    "the European share at or above the 80th percentile is 14.9% (interval 12.1% to 18.3%), not 20%"
+   ],
+   "exact_model_fills_europeans": true,
+   "exact_model_misses": [],
+   "variants_listed": []
+  },
+  "Alzheimer's Disease (Late-onset)": {
+   "n_variants": 15,
+   "variants": [
+    {
+     "rsid": "rs429358",
+     "gene": "APOE ε4",
+     "effect_allele": "C",
+     "log_or": 1.099,
+     "af_panel": 0.14,
+     "af_eur_observed": 0.1551,
+     "af_difference": -0.0151
+    },
+    {
+     "rsid": "rs7412",
+     "gene": "APOE ε2",
+     "effect_allele": "T",
+     "log_or": -0.511,
+     "af_panel": 0.08,
+     "af_eur_observed": 0.0626,
+     "af_difference": 0.0174
+    },
+    {
+     "rsid": "rs75932628",
+     "gene": "TREM2 R47H",
+     "effect_allele": "T",
+     "log_or": 1.099,
+     "af_panel": 0.003,
+     "af_eur_observed": 0.005,
+     "af_difference": -0.002
+    },
+    {
+     "rsid": "rs744373",
+     "gene": "BIN1",
+     "effect_allele": "G",
+     "log_or": 0.14,
+     "af_panel": 0.27,
+     "af_eur_observed": 0.2724,
+     "af_difference": -0.0024
+    },
+    {
+     "rsid": "rs3851179",
+     "gene": "PICALM",
+     "effect_allele": "T",
+     "log_or": -0.095,
+     "af_panel": 0.36,
+     "af_eur_observed": 0.3708,
+     "af_difference": -0.0108
+    },
+    {
+     "rsid": "rs6656401",
+     "gene": "CR1",
+     "effect_allele": "A",
+     "log_or": 0.14,
+     "af_panel": 0.2,
+     "af_eur_observed": 0.174,
+     "af_difference": 0.026
+    },
+    {
+     "rsid": "rs9331896",
+     "gene": "CLU",
+     "effect_allele": "T",
+     "log_or": 0.095,
+     "af_panel": 0.6,
+     "af_eur_observed": 0.6044,
+     "af_difference": -0.0044
+    },
+    {
+     "rsid": "rs3764650",
+     "gene": "ABCA7",
+     "effect_allele": "G",
+     "log_or": 0.182,
+     "af_panel": 0.1,
+     "af_eur_observed": 0.1054,
+     "af_difference": -0.0054
+    },
+    {
+     "rsid": "rs610932",
+     "gene": "MS4A6A",
+     "effect_allele": "T",
+     "log_or": 0.06,
+     "af_panel": 0.4,
+     "af_eur_observed": 0.4364,
+     "af_difference": -0.0364
+    },
+    {
+     "rsid": "rs11218343",
+     "gene": "SORL1",
+     "effect_allele": "C",
+     "log_or": -0.182,
+     "af_panel": 0.04,
+     "af_eur_observed": 0.0427,
+     "af_difference": -0.0027
+    },
+    {
+     "rsid": "rs10498633",
+     "gene": "SLC24A4",
+     "effect_allele": "T",
+     "log_or": -0.08,
+     "af_panel": 0.2,
+     "af_eur_observed": 0.2147,
+     "af_difference": -0.0147
+    },
+    {
+     "rsid": "rs1476679",
+     "gene": "ZCWPW1",
+     "effect_allele": "T",
+     "log_or": 0.06,
+     "af_panel": 0.78,
+     "af_eur_observed": 0.7008,
+     "af_difference": 0.0792
+    },
+    {
+     "rsid": "rs28834970",
+     "gene": "PTK2B",
+     "effect_allele": "C",
+     "log_or": 0.09,
+     "af_panel": 0.36,
+     "af_eur_observed": 0.3439,
+     "af_difference": 0.0161
+    },
+    {
+     "rsid": "rs7274581",
+     "gene": "CASS4",
+     "effect_allele": "C",
+     "log_or": -0.06,
+     "af_panel": 0.08,
+     "af_eur_observed": 0.0795,
+     "af_difference": 0.0005
+    },
+    {
+     "rsid": "rs9275595",
+     "gene": "HLA-DRB1",
+     "effect_allele": "C",
+     "log_or": 0.06,
+     "af_panel": 0.2,
+     "af_eur_observed": 0.2406,
+     "af_difference": -0.0406
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": 0.5465,
+     "sd_z": 1.257,
+     "share_ge_80": 0.4175,
+     "wilson_80": [
+      0.3805,
+      0.4555
+     ],
+     "exact_share_ge_80": 0.3858,
+     "exact_wilson_80": [
+      0.3494,
+      0.4234
+     ],
+     "share_ge_95": 0.1982,
+     "wilson_95": [
+      0.1696,
+      0.2303
+     ],
+     "exact_share_ge_95": 0.1573,
+     "exact_wilson_95": [
+      0.1316,
+      0.1871
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": -0.1133,
+     "sd_z": 0.8679,
+     "share_ge_80": 0.196,
+     "wilson_80": [
+      0.1576,
+      0.241
+     ],
+     "exact_share_ge_80": 0.1729,
+     "exact_wilson_80": [
+      0.1368,
+      0.2162
+     ],
+     "share_ge_95": 0.0461,
+     "wilson_95": [
+      0.0286,
+      0.0736
+     ],
+     "exact_share_ge_95": 0.0346,
+     "exact_wilson_95": [
+      0.0199,
+      0.0595
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": -0.26,
+     "sd_z": 0.8716,
+     "share_ge_80": 0.131,
+     "wilson_80": [
+      0.1043,
+      0.1632
+     ],
+     "exact_share_ge_80": 0.1111,
+     "exact_wilson_80": [
+      0.0866,
+      0.1415
+     ],
+     "share_ge_95": 0.0258,
+     "wilson_95": [
+      0.0151,
+      0.0436
+     ],
+     "exact_share_ge_95": 0.0198,
+     "exact_wilson_95": [
+      0.0108,
+      0.0361
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": 0.0697,
+     "sd_z": 1.0454,
+     "share_ge_80": 0.2684,
+     "wilson_80": [
+      0.2315,
+      0.3088
+     ],
+     "exact_share_ge_80": 0.2207,
+     "exact_wilson_80": [
+      0.1866,
+      0.259
+     ],
+     "share_ge_95": 0.0795,
+     "wilson_95": [
+      0.0589,
+      0.1065
+     ],
+     "exact_share_ge_95": 0.0497,
+     "exact_wilson_95": [
+      0.0339,
+      0.0723
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": -0.0848,
+     "sd_z": 0.8593,
+     "share_ge_80": 0.1616,
+     "wilson_80": [
+      0.1316,
+      0.1968
+     ],
+     "exact_share_ge_80": 0.1472,
+     "exact_wilson_80": [
+      0.1186,
+      0.1814
+     ],
+     "share_ge_95": 0.0675,
+     "wilson_95": [
+      0.0485,
+      0.0933
+     ],
+     "exact_share_ge_95": 0.0532,
+     "exact_wilson_95": [
+      0.0365,
+      0.0768
+     ]
+    }
+   },
+   "fits_europeans": false,
+   "misses": [
+    "the European share at or above the 80th percentile is 26.8% (interval 23.2% to 30.9%), not 20%",
+    "the European share at or above the 95th percentile is 8.0% (interval 5.9% to 10.7%), not 5%"
+   ],
+   "exact_model_fills_europeans": true,
+   "exact_model_misses": [],
+   "variants_listed": []
+  },
+  "Atrial Fibrillation": {
+   "n_variants": 3,
+   "variants": [
+    {
+     "rsid": "rs2200733",
+     "gene": "PITX2 (4q25)",
+     "effect_allele": "T",
+     "log_or": 0.531,
+     "af_panel": 0.12,
+     "af_eur_observed": 0.1551,
+     "af_difference": -0.0351
+    },
+    {
+     "rsid": "rs2106261",
+     "gene": "ZFHX3",
+     "effect_allele": "T",
+     "log_or": 0.182,
+     "af_panel": 0.18,
+     "af_eur_observed": 0.1789,
+     "af_difference": 0.0011
+    },
+    {
+     "rsid": "rs10033464",
+     "gene": "KCNN3",
+     "effect_allele": "T",
+     "log_or": 0.14,
+     "af_panel": 0.13,
+     "af_eur_observed": 0.0974,
+     "af_difference": 0.0326
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": 0.6472,
+     "sd_z": 1.4133,
+     "share_ge_80": 0.4221,
+     "wilson_80": [
+      0.385,
+      0.4601
+     ],
+     "exact_share_ge_80": 0.4024,
+     "exact_wilson_80": [
+      0.3657,
+      0.4403
+     ],
+     "share_ge_95": 0.239,
+     "wilson_95": [
+      0.2081,
+      0.273
+     ],
+     "exact_share_ge_95": 0.18,
+     "exact_wilson_95": [
+      0.1526,
+      0.2111
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": 0.7139,
+     "sd_z": 1.3297,
+     "share_ge_80": 0.4928,
+     "wilson_80": [
+      0.4406,
+      0.5452
+     ],
+     "exact_share_ge_80": 0.4755,
+     "exact_wilson_80": [
+      0.4235,
+      0.528
+     ],
+     "share_ge_95": 0.2478,
+     "wilson_95": [
+      0.2053,
+      0.2959
+     ],
+     "exact_share_ge_95": 0.1499,
+     "exact_wilson_95": [
+      0.1161,
+      0.1912
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": 1.5557,
+     "sd_z": 1.3421,
+     "share_ge_80": 0.7341,
+     "wilson_80": [
+      0.6939,
+      0.7708
+     ],
+     "exact_share_ge_80": 0.6845,
+     "exact_wilson_80": [
+      0.6427,
+      0.7236
+     ],
+     "share_ge_95": 0.4524,
+     "wilson_95": [
+      0.4095,
+      0.496
+     ],
+     "exact_share_ge_95": 0.3294,
+     "exact_wilson_95": [
+      0.2898,
+      0.3716
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": 0.1021,
+     "sd_z": 1.0766,
+     "share_ge_80": 0.2883,
+     "wilson_80": [
+      0.2504,
+      0.3293
+     ],
+     "exact_share_ge_80": 0.2783,
+     "exact_wilson_80": [
+      0.241,
+      0.3191
+     ],
+     "share_ge_95": 0.0895,
+     "wilson_95": [
+      0.0675,
+      0.1176
+     ],
+     "exact_share_ge_95": 0.0517,
+     "exact_wilson_95": [
+      0.0355,
+      0.0747
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": 0.1935,
+     "sd_z": 0.9884,
+     "share_ge_80": 0.2965,
+     "wilson_80": [
+      0.2578,
+      0.3385
+     ],
+     "exact_share_ge_80": 0.2536,
+     "exact_wilson_80": [
+      0.217,
+      0.294
+     ],
+     "share_ge_95": 0.0982,
+     "wilson_95": [
+      0.0748,
+      0.1277
+     ],
+     "exact_share_ge_95": 0.0429,
+     "exact_wilson_95": [
+      0.0283,
+      0.0648
+     ]
+    }
+   },
+   "fits_europeans": false,
+   "misses": [
+    "the European share at or above the 80th percentile is 28.8% (interval 25.0% to 32.9%), not 20%",
+    "the European share at or above the 95th percentile is 8.9% (interval 6.8% to 11.8%), not 5%"
+   ],
+   "exact_model_fills_europeans": false,
+   "exact_model_misses": [
+    "with the exact model distribution the European share at or above the 80th percentile is 27.8% (interval 24.1% to 31.9%), not 20%"
+   ],
+   "variants_listed": []
+  },
+  "BMI / Obesity Tendency": {
+   "n_variants": 7,
+   "variants": [
+    {
+     "rsid": "rs9939609",
+     "gene": "FTO",
+     "effect_allele": "A",
+     "log_or": 0.166,
+     "af_panel": 0.42,
+     "af_eur_observed": 0.4135,
+     "af_difference": 0.0065
+    },
+    {
+     "rsid": "rs17782313",
+     "gene": "MC4R",
+     "effect_allele": "C",
+     "log_or": 0.11,
+     "af_panel": 0.24,
+     "af_eur_observed": 0.2396,
+     "af_difference": 0.0004
+    },
+    {
+     "rsid": "rs2229616",
+     "gene": "MC4R V103I",
+     "effect_allele": "T",
+     "log_or": -0.14,
+     "af_panel": 0.02,
+     "af_eur_observed": 0.007,
+     "af_difference": 0.013
+    },
+    {
+     "rsid": "rs7799039",
+     "gene": "LEP",
+     "effect_allele": "A",
+     "log_or": 0.06,
+     "af_panel": 0.5,
+     "af_eur_observed": 0.4423,
+     "af_difference": 0.0577
+    },
+    {
+     "rsid": "rs1137101",
+     "gene": "LEPR Q223R",
+     "effect_allele": "G",
+     "log_or": 0.06,
+     "af_panel": 0.55,
+     "af_eur_observed": 0.4692,
+     "af_difference": 0.0808
+    },
+    {
+     "rsid": "rs5082",
+     "gene": "APOA2",
+     "effect_allele": "G",
+     "log_or": 0.085,
+     "af_panel": 0.39,
+     "af_eur_observed": 0.3867,
+     "af_difference": 0.0033
+    },
+    {
+     "rsid": "rs6232",
+     "gene": "PCSK1",
+     "effect_allele": "C",
+     "log_or": 0.08,
+     "af_panel": 0.07,
+     "af_eur_observed": 0.0328,
+     "af_difference": 0.0372
+    }
+   ],
+   "unscorable": [],
+   "groups": {
+    "AFR": {
+     "n": 661,
+     "mean_z": -0.3576,
+     "sd_z": 0.943,
+     "share_ge_80": 0.1074,
+     "wilson_80": [
+      0.086,
+      0.1333
+     ],
+     "exact_share_ge_80": 0.1029,
+     "exact_wilson_80": [
+      0.082,
+      0.1284
+     ],
+     "share_ge_95": 0.0151,
+     "wilson_95": [
+      0.0082,
+      0.0276
+     ],
+     "exact_share_ge_95": 0.0151,
+     "exact_wilson_95": [
+      0.0082,
+      0.0276
+     ]
+    },
+    "AMR": {
+     "n": 347,
+     "mean_z": -0.7492,
+     "sd_z": 0.9103,
+     "share_ge_80": 0.0519,
+     "wilson_80": [
+      0.0331,
+      0.0805
+     ],
+     "exact_share_ge_80": 0.049,
+     "exact_wilson_80": [
+      0.0308,
+      0.0771
+     ],
+     "share_ge_95": 0.0058,
+     "wilson_95": [
+      0.0016,
+      0.0208
+     ],
+     "exact_share_ge_95": 0.0058,
+     "exact_wilson_95": [
+      0.0016,
+      0.0208
+     ]
+    },
+    "EAS": {
+     "n": 504,
+     "mean_z": -0.5476,
+     "sd_z": 0.7739,
+     "share_ge_80": 0.0456,
+     "wilson_80": [
+      0.0306,
+      0.0675
+     ],
+     "exact_share_ge_80": 0.0456,
+     "exact_wilson_80": [
+      0.0306,
+      0.0675
+     ],
+     "share_ge_95": 0.002,
+     "wilson_95": [
+      0.0004,
+      0.0112
+     ],
+     "exact_share_ge_95": 0.002,
+     "exact_wilson_95": [
+      0.0004,
+      0.0112
+     ]
+    },
+    "EUR": {
+     "n": 503,
+     "mean_z": -0.1336,
+     "sd_z": 1.0154,
+     "share_ge_80": 0.1789,
+     "wilson_80": [
+      0.1479,
+      0.2148
+     ],
+     "exact_share_ge_80": 0.173,
+     "exact_wilson_80": [
+      0.1424,
+      0.2085
+     ],
+     "share_ge_95": 0.0378,
+     "wilson_95": [
+      0.0243,
+      0.0582
+     ],
+     "exact_share_ge_95": 0.0358,
+     "exact_wilson_95": [
+      0.0228,
+      0.0559
+     ]
+    },
+    "SAS": {
+     "n": 489,
+     "mean_z": -0.3929,
+     "sd_z": 1.0027,
+     "share_ge_80": 0.1207,
+     "wilson_80": [
+      0.0947,
+      0.1525
+     ],
+     "exact_share_ge_80": 0.1186,
+     "exact_wilson_80": [
+      0.0929,
+      0.1503
+     ],
+     "share_ge_95": 0.0184,
+     "wilson_95": [
+      0.0097,
+      0.0346
+     ],
+     "exact_share_ge_95": 0.0164,
+     "exact_wilson_95": [
+      0.0083,
+      0.0319
+     ]
+    }
+   },
+   "fits_europeans": true,
+   "misses": [],
+   "exact_model_fills_europeans": true,
+   "exact_model_misses": [],
+   "variants_listed": []
+  }
+ }
+}

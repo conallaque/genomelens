@@ -1,0 +1,64 @@
+{
+  "gene": "TBP",
+  "disease_names": [
+    "Spinocerebellar ataxia type 17 (SCA17; Huntington disease-like 4)"
+  ],
+  "inheritance": "AD (digenic TBP/STUB1 form also described)",
+  "catalog_motif": "(GCA)*",
+  "source_motif_and_strand": "GeneReviews: allele size is 'determined by counting all triplet repeats', i.e. the TOTAL of CAG and CAA triplets (its example is 36 triplets). TBP lies on the plus strand; the catalog's GCA is the CAG tract read in a shifted frame, and its reference tract is 37 triplets (111 bp) that include the CAA interruptions. So one catalog unit = one triplet of either kind and the chapter's total maps 1:1 in principle. Whether EH counts CAA-frame triplets inside a pure GCA graph is NOT verified.",
+  "bands": [
+    [
+      0,
+      24,
+      "indeterminate"
+    ],
+    [
+      25,
+      40,
+      "normal"
+    ],
+    [
+      41,
+      48,
+      "reduced_penetrance"
+    ],
+    [
+      49,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 17 (Last Update: Last Revision: July 28, 2022)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1438/",
+      "quote": "Allele size (sometimes expressed as length or number of repeats) is determined by counting all triplet repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 17 (Last Update: Last Revision: July 28, 2022)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1438/",
+      "quote": "Normal alleles. 25 to 40 CAG/CAA repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: no mutable normal alleles reported."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 17 (Last Update: Last Revision: July 28, 2022)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1438/",
+      "quote": "Reduced-penetrance alleles. 41 to 48 CAG/CAA repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: 41 and 44 are particularly controversial (penetrance about 50%)."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 17 (Last Update: Last Revision: July 28, 2022)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1438/",
+      "quote": "Full-penetrance alleles. 49 or greater CAG/CAA repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Largest reported is 66."
+    }
+  ],
+  "caveats": "41 and 44 repeats are called particularly controversial (about 50% penetrance). A digenic form is described: TBP alleles of 41-46 repeats combined with a heterozygous STUB1 pathogenic variant cause SCA17-like disease (SCA17-DI), so a reduced-penetrance TBP count can be disease-relevant depending on STUB1. The CAA-CAG-CAA interruption is present in all stably transmitted expanded alleles and absent in two families with instability; interruptions are invisible in a count. Phenotype shifts with size (parkinsonian at 43-47; ataxia plus intellectual decline at 50-60).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (25-40 = 75-120 bp) fit inside a read; reduced-penetrance (41-48 = 123-144 bp) is at the read length edge; full penetrance (49+ = 147+ bp, up to 66 = 198 bp) is beyond one read but within a typical fragment, so estimated from in-repeat reads with a real interval, which will straddle the 41-48 / 49 boundary. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Confirm EH counts CAA triplets inside the (GCA)* region the way the chapter counts total triplets.",
+    "STUB1 status cannot come from the repeat call."
+  ]
+}

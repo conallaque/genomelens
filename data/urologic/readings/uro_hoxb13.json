@@ -1,0 +1,98 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_hoxb13",
+ "record": {
+  "gene": "HOXB13",
+  "disease": "Hereditary / familial prostate cancer risk (HOXB13 G84E and a few other rare missense or stop-loss alleles; risk, not diagnosis)"
+ },
+ "name": "Inherited prostate cancer risk (HOXB13 G84E)",
+ "short": "HOXB13 prostate cancer risk",
+ "description": {
+  "text": "Prostate cancer sometimes runs in families. A variant in the HOXB13 gene called G84E is one known inherited risk factor. It is found mostly in men of European descent. It raises the risk of prostate cancer several-fold, but it is a risk factor and not a diagnosis.",
+  "claims": [
+   "G11A-A-008",
+   "G11A-A-010",
+   "G11A-A-012",
+   "G11A-A-027"
+  ]
+ },
+ "frequency": {
+  "text": "In UK Biobank, 1,545 of 460,224 participants of European ancestry (0.34%) carried G84E. A Swedish study found it in 1.3% of population controls.",
+  "population": "UK Biobank participants of European ancestry; Swedish population controls",
+  "claims": [
+   "G11A-A-024",
+   "G11A-A-044"
+  ]
+ },
+ "variant_filter": {
+  "basis": "allowlist",
+  "hgvs_c": [
+   "c.251G>A"
+  ],
+  "why": {
+   "text": "The risk is tied to named variants, not to the gene as a whole. G84E is the only HOXB13 variant that ClinVar classifies as pathogenic or likely pathogenic with review by multiple submitters. The other variants studied, such as the West African variant X285K, are uncertain or conflicting in ClinVar, and losing the gene's function is not an established cause.",
+   "claims": [
+    "G11A-A-004",
+    "G11A-A-005",
+    "G11A-A-006",
+    "G11A-A-007",
+    "G11A-A-032"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "when": {
+    "sex": "male"
+   },
+   "title": "The pathogenic HOXB13 variant G84E in a male",
+   "state": "risk",
+   "headline": "A pathogenic HOXB13 variant (G84E) was found, consistent with an increased risk of prostate cancer.",
+   "text": "In a Swedish study, the estimated risk of prostate cancer by age 80 was 33% for carriers of G84E and 12% for non-carriers. A large Kaiser Permanente cohort gave higher estimates, 64.2% against 24.2%. These are group estimates that depend on how carriers were found, not a probability for one person. Studies disagree on whether the cancers are more aggressive. A clinician needs to confirm this result.",
+   "claims": [
+    "G11A-A-019",
+    "G11A-A-021",
+    "G11A-A-037",
+    "G11A-A-038"
+   ]
+  },
+  "female_one_copy": {
+   "when": {
+    "zygosity": "heterozygous",
+    "sex": "female"
+   },
+   "title": "One copy of HOXB13 G84E in a female file",
+   "state": "carrier",
+   "headline": "One copy of the HOXB13 variant G84E was found; the risk studied for it is prostate cancer in men.",
+   "text": "The risk linked to G84E is a risk of prostate cancer, and the studies behind it were done in men. The sex of this file was read as female. The studies cited here do not show what, if anything, this variant means for a woman's own health. Family studies found it in men with prostate cancer, so male relatives may be the people most affected. A clinician needs to confirm this result.",
+   "claims": [
+    "G11A-A-008",
+    "G11A-A-016",
+    "G11A-A-019"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "G84E is mainly a variant of men of European descent. It was not detected in Chinese men in one study, and a different variant, X285K, has been linked to prostate cancer in men of West African ancestry. This screen does not read X285K, so a clean result here does not rule out an inherited risk.",
+   "claims": [
+    "G11A-A-027",
+    "G11A-A-028",
+    "G11A-A-006"
+   ]
+  },
+  {
+   "text": "Reported relative risks for G84E range from 0.95 to 33.0 across studies, and the figure differs with how the people studied were chosen, so no single figure applies to every carrier.",
+   "claims": [
+    "G11A-A-038"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "Studies have not shown that G84E explains bladder or kidney cancer. In one Polish study, G84E was found in 3 of 1,418 bladder cancer cases and 3 of 813 kidney cancer cases, which did not differ significantly from controls, but the numbers were too small to be sure.",
+  "claims": [
+   "G11A-A-036"
+  ]
+ },
+ "reviewer_notes": "SEX-LIMITED AD: the only reading that carries `when.sex` on `affected`. The record documents a prostate-cancer risk; every cited cohort is male. A file read as male gets the risk reading; a file read as female gets a carrier reading that says the studied risk is prostate cancer in men and that the variant can be passed on (G11A-A-008 segregation in families); NO sentence claims anything about women's health, because no NOT_FOUND row exists for female carriers. A file whose sex cannot be determined gets the engine's existing 'read differently for males and females' message. FILTER allowlist c.251G>A: the only P/LP record with two or more stars in the vendored snapshot (probe prints 1 record). X285K (c.853del) is conflicting in ClinVar, G135E and R217C are uncertain, p.Lys272Ter has 0 stars: all stay out. STATE risk: every figure is a cohort statement; relative risk 0.95-33.0 by case selection (G11A-A-038); aggressiveness is disputed (G11A-A-037), so the text says so and does not claim more aggressive disease. NO screening or testing recommendation is written although guideline rows exist (G11A-A-039, G11A-A-040): they are consensus statements about testing in families, not statements a report may give to an individual. Population frequency is the UK Biobank figure plus the Swedish control figure (the two rows with a stated denominator). The gnomAD allele counts (G11A-A-023) are not used because they are allele counts, not carrier counts. REVIEW 2026-10-10 (independent): the female text no longer says 'mainly relevant to male relatives' or that the variant 'can be passed on to children of any sex' (no cited row supports either); it says the cited studies do not show what the variant means for a woman's own health. The word 'carrier' is the engine's state vocabulary for a non-finding reading (it is borrowed from the recessive routing); the headline no longer says '(carrier state)'."
+}

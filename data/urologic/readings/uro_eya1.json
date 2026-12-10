@@ -1,0 +1,61 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_eya1",
+ "record": {
+  "gene": "EYA1",
+  "disease": "Branchio-oto-renal syndrome (EYA1)"
+ },
+ "name": "Branchio-oto-renal syndrome (neck, ear and kidney anomalies), EYA1",
+ "short": "EYA1 branchio-oto-renal syndrome",
+ "description": {
+  "text": "Branchio-oto-renal syndrome is a dominant condition that affects the neck, the ears and the kidneys. A review reports hearing loss in 92-94% of patients with EYA1 pathogenic variants. Kidney and urinary-tract anomalies are one part of the syndrome, not all of it, and they vary from person to person, even within families.",
+  "claims": [
+   "g5-eya1-01",
+   "g5-eya1-13",
+   "g5-eya1-08",
+   "g5-eya1-15"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic EYA1 variant",
+   "state": "risk",
+   "headline": "A pathogenic EYA1 variant was found, consistent with branchio-oto-renal syndrome, in which kidney anomalies are one variable part.",
+   "text": "A pathogenic EYA1 variant is consistent with branchio-oto-renal syndrome. A review states that nearly everyone who carries one shows some feature, but expression is incomplete and varies widely. Kidney anomalies are less constant than hearing loss: 17% of carriers in a Japanese study of people tested for hearing loss, against 38-70% of patients with the syndrome in earlier studies. The kidneys can be the first sign, as in three children whose ear and neck openings went unnoticed for years. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-eya1-07",
+    "g5-eya1-04",
+    "g5-eya1-03",
+    "g5-eya1-15"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions or rearrangements of whole exons, which are a large share of EYA1 variants: 20% in one study of the syndrome, and 46% of 13 pathogenic variants in a Japanese cohort. In 32 people with the syndrome who had no variant on sequencing, five had an EYA1 deletion found by another method. A result with no variant found therefore does not rule the syndrome out.",
+   "claims": [
+    "g5-eya1-09",
+    "g5-eya1-10",
+    "g5-eya1-11"
+   ]
+  },
+  {
+   "text": "An EYA1 variant is found in only about 40% of people who meet the clinical criteria for the syndrome, so a result without one does not rule it out.",
+   "claims": [
+    "g5-eya1-09"
+   ]
+  },
+  {
+   "text": "In one French study of 140 patients, no link was found between the type of variant and the features of the syndrome, and features varied widely within and between families. A result therefore does not show whether the kidneys are involved or how severely.",
+   "claims": [
+    "g5-eya1-08"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS any_plp: the record documents loss of function as established and missense, splice, frameshift and nonsense variants as reported (g5-eya1-10, -13); the probe lists 33 two-star records (stop 15, splice donor 7, splice acceptor 4, frameshift 3, missense 2, intron_variant 2) and every one is an EYA1 spectrum label in ClinVar (BOR, branchio-otic, otofaciocervical, Melnick-Fraser). Nothing is left out. The two missense (p.Arg440Gln, p.Leu583Pro) and the two +5 intron variants (c.966+5G>A, c.1360+5G>A) are counted; p.Leu583Pro carries an unrelated FSGS label in ClinVar. STATE affected: the record cites near-complete penetrance (review statement g5-eya1-07, secondary source, no age-specific estimate, caveat says do not print the number: written in words). The kidney part is NOT near-complete: 17% (Masuda, hearing-loss ascertained, g5-eya1-04) vs 38-70% (earlier studies, gene-agnostic BOR/BO, g5-eya1-03); both are printed and the conflict is kept. A clinician reviewer should decide whether red is right on a urologic page; changing state to risk is a one-word edit. FIGURES NOT USED: Unzaki '>60%' (g5-eya1-05) pools second-arch anomalies, preauricular pits and renal anomalies, so it is not a kidney figure; Kumarasamy 66% is a secondary review figure; the 14% in g5-eya1-11 does not equal 5/32 (15.6%) and is a share of sequencing-negative probands, so only the counts are printed. FREQUENCY null: g5-gata3-07 pools six genes, is prediction-based and includes missense, so it is not a per-condition figure. Hearing loss 92-94% is a review figure (g5-eya1-13). Ear pits are not named in any row statement, so they are not named in the text (neck and ear openings come from g5-eya1-15). cnv_dominant is true, so the builder prints 'No pathogenic EYA1 small variant was found; deletions and rearrangements were not assessed.' STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

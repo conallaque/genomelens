@@ -1,0 +1,5589 @@
+{
+ "verified": "2026-10-05",
+ "method": "numbers in each parameter basis searched in the cited PubMed abstracts (title + abstract text)",
+ "tally": {
+  "all numbers found": 65,
+  "some numbers not in the abstract": 113,
+  "no abstract source (web or database)": 13,
+  "no number to check": 17
+ },
+ "parameters": [
+  {
+   "model": "retinoblastoma",
+   "rank": 44,
+   "parameter": "penetrance",
+   "tier": "published",
+   "value": 0.75,
+   "pmids": [
+    "33767345",
+    "42760334"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "75.3%",
+    "20",
+    "25%"
+   ],
+   "found_in_abstract": [
+    "20",
+    "25%"
+   ],
+   "not_in_abstract": [
+    "75.3%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "retinoblastoma",
+   "rank": 44,
+   "parameter": "enucleation_unscreened",
+   "tier": "derived",
+   "value": 0.59,
+   "pmids": [
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "40",
+    "68"
+   ],
+   "found_in_abstract": [
+    "40"
+   ],
+   "not_in_abstract": [
+    "68"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "retinoblastoma",
+   "rank": 44,
+   "parameter": "enucleation_screened",
+   "tier": "published",
+   "value": 0.087,
+   "pmids": [
+    "21921957"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "23"
+   ],
+   "found_in_abstract": [
+    "23"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "retinoblastoma",
+   "rank": 44,
+   "parameter": "rb_death_risk",
+   "tier": "derived",
+   "value": 0.044,
+   "pmids": [
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3",
+    "68"
+   ],
+   "found_in_abstract": [
+    "3"
+   ],
+   "not_in_abstract": [
+    "68"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "penetrance_multiplier",
+   "tier": "derived",
+   "value": 0.267,
+   "pmids": [
+    "21185501"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4%",
+    "15%"
+   ],
+   "found_in_abstract": [
+    "4%",
+    "15%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "untreated_event_risk_18",
+   "tier": "derived",
+   "value": 0.183,
+   "pmids": [
+    "40599130"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "7.3%",
+    "1.3%",
+    "18",
+    "0.53"
+   ],
+   "found_in_abstract": [
+    "7.3%",
+    "1.3%",
+    "18"
+   ],
+   "not_in_abstract": [
+    "0.53"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "lifetime_multiplier",
+   "tier": "derived",
+   "value": 1.0,
+   "pmids": [
+    "21185501"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "15%",
+    "40"
+   ],
+   "found_in_abstract": [
+    "15%",
+    "40"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "not_treated_before_event",
+   "tier": "published",
+   "value": 0.313,
+   "pmids": [
+    "40599130"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "31.3%"
+   ],
+   "found_in_abstract": [
+    "31.3%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "beta_blocker_rrr",
+   "tier": "published",
+   "value": 0.53,
+   "pmids": [
+    "18427136"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "53%"
+   ],
+   "found_in_abstract": [
+    "53%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "adherence",
+   "tier": "published",
+   "value": 0.57,
+   "pmids": [
+    "41140029",
+    "27516460"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "57%",
+    "49%"
+   ],
+   "found_in_abstract": [
+    "57%",
+    "49%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "qaly_loss_per_event",
+   "tier": "derived",
+   "value": 11.0,
+   "pmids": [
+    "16968849"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "15",
+    "38%",
+    "4.4",
+    "27"
+   ],
+   "found_in_abstract": [
+    "15"
+   ],
+   "not_in_abstract": [
+    "38%",
+    "4.4",
+    "27"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "long_qt",
+   "rank": 5,
+   "parameter": "surveillance_cost_year",
+   "tier": "published",
+   "value": 1819.5,
+   "pmids": [
+    "39400486"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "neonatal_diabetes",
+   "rank": 99,
+   "parameter": "penetrance",
+   "tier": "published",
+   "value": 0.654,
+   "pmids": [
+    "17446535"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "neonatal_diabetes",
+   "rank": 99,
+   "parameter": "weeks_saved",
+   "tier": "published",
+   "value": 10.0,
+   "pmids": [
+    "26231457"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "neonatal_diabetes",
+   "rank": 99,
+   "parameter": "switch_success",
+   "tier": "published",
+   "value": 0.9,
+   "pmids": [
+    "16885550"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "44",
+    "49"
+   ],
+   "found_in_abstract": [
+    "44",
+    "49"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "neonatal_diabetes",
+   "rank": 99,
+   "parameter": "utility_gain_su",
+   "tier": "published",
+   "value": 0.1,
+   "pmids": [
+    "21273495"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "neonatal_diabetes",
+   "rank": 99,
+   "parameter": "dka_share_usual",
+   "tier": "published",
+   "value": 0.788,
+   "pmids": [
+    "28779000"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "26",
+    "33",
+    "11",
+    "8"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "26",
+    "33",
+    "11",
+    "8"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "neonatal_diabetes",
+   "rank": 99,
+   "parameter": "counselling_cost",
+   "tier": "derived",
+   "value": 177.0,
+   "pmids": [],
+   "web": [
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "5.31",
+    "33.4009"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "5.31",
+    "33.4009"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "ctx",
+   "rank": 48,
+   "parameter": "annual_price",
+   "tier": "derived",
+   "value": 697663.0,
+   "pmids": [],
+   "web": [
+    "web:singlecare-ctexli"
+   ],
+   "numbers_checked": [
+    "57,342",
+    "90",
+    "250",
+    "3"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "57,342",
+    "90",
+    "250",
+    "3"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "ctx",
+   "rank": 48,
+   "parameter": "usual_start_age",
+   "tier": "published",
+   "value": 32.0,
+   "pmids": [
+    "30017468"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "share_classic_polyposis",
+   "tier": "published",
+   "value": 0.08,
+   "pmids": [
+    "37542411"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "8%",
+    "24"
+   ],
+   "found_in_abstract": [
+    "8%"
+   ],
+   "not_in_abstract": [
+    "24"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "share_not_otherwise_known",
+   "tier": "derived",
+   "value": 0.3,
+   "pmids": [
+    "39932215"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "21.2%",
+    "9%"
+   ],
+   "found_in_abstract": [
+    "21.2%",
+    "9%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "crc_at_diagnosis_unscreened",
+   "tier": "published",
+   "value": 0.69,
+   "pmids": [
+    "8545620"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "142",
+    "205"
+   ],
+   "found_in_abstract": [
+    "142",
+    "205"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "crc_death_unscreened",
+   "tier": "derived",
+   "value": 0.5,
+   "pmids": [
+    "8545620"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "10",
+    "1990"
+   ],
+   "found_in_abstract": [
+    "10"
+   ],
+   "not_in_abstract": [
+    "1990"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "share_prevented",
+   "tier": "derived",
+   "value": 0.9,
+   "pmids": [
+    "8545620",
+    "12692062"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "age_at_crc_death",
+   "tier": "published",
+   "value": 49.6,
+   "pmids": [
+    "39932215"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "life_expectancy",
+   "tier": "published",
+   "value": 81.8,
+   "pmids": [
+    "41661677"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "n_colonoscopies",
+   "tier": "derived",
+   "value": 5.0,
+   "pmids": [
+    "38722804"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "12",
+    "18",
+    "4",
+    "7"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "12",
+    "18",
+    "4",
+    "7"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "colonoscopy_age",
+   "tier": "derived",
+   "value": 14.0,
+   "pmids": [
+    "38722804"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "12",
+    "14"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "12",
+    "14"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "apc",
+   "rank": 27,
+   "parameter": "crc_treatment_cost",
+   "tier": "published",
+   "value": 17000.0,
+   "pmids": [
+    "37649281"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "12,367",
+    "25,178"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "12,367",
+    "25,178"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "cpvt",
+   "rank": 35,
+   "parameter": "event_by_18_relatives",
+   "tier": "published",
+   "value": 0.14,
+   "pmids": [
+    "34333088"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "86%",
+    "15"
+   ],
+   "found_in_abstract": [
+    "86%",
+    "15"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "cpvt",
+   "rank": 35,
+   "parameter": "penetrance_multiplier",
+   "tier": "derived",
+   "value": 0.3,
+   "pmids": [
+    "40562455"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "65,000",
+    "13,375",
+    "0.12",
+    "0.76"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "65,000",
+    "13,375",
+    "0.12",
+    "0.76"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "cpvt",
+   "rank": 35,
+   "parameter": "fatal_given_event",
+   "tier": "derived",
+   "value": 0.09,
+   "pmids": [
+    "34333088"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4",
+    "44",
+    "133"
+   ],
+   "found_in_abstract": [
+    "4",
+    "44",
+    "133"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "cpvt",
+   "rank": 35,
+   "parameter": "found_only_after_event",
+   "tier": "derived",
+   "value": 0.81,
+   "pmids": [
+    "25713214"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "19%"
+   ],
+   "found_in_abstract": [
+    "19%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "cpvt",
+   "rank": 35,
+   "parameter": "therapy_rrr",
+   "tier": "derived",
+   "value": 0.82,
+   "pmids": [
+    "19398665"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5.54",
+    "82%",
+    "8",
+    "27%",
+    "58%",
+    "53%"
+   ],
+   "found_in_abstract": [
+    "5.54",
+    "8",
+    "27%",
+    "58%"
+   ],
+   "not_in_abstract": [
+    "82%",
+    "53%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "cpvt",
+   "rank": 35,
+   "parameter": "surveillance_cost_year",
+   "tier": "published",
+   "value": 1819.5,
+   "pmids": [
+    "39400486"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "glut1",
+   "rank": 58,
+   "parameter": "penetrance",
+   "tier": "derived",
+   "value": 0.87,
+   "pmids": [
+    "20574033"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "13",
+    "15"
+   ],
+   "found_in_abstract": [
+    "15"
+   ],
+   "not_in_abstract": [
+    "13"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "glut1",
+   "rank": 58,
+   "parameter": "years_earlier",
+   "tier": "derived",
+   "value": 4.1,
+   "pmids": [
+    "41626780"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "49"
+   ],
+   "found_in_abstract": [
+    "49"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "glut1",
+   "rank": 58,
+   "parameter": "diet_food_extra_year",
+   "tier": "derived",
+   "value": 1100.0,
+   "pmids": [],
+   "web": [
+    "web:childrens-mercy-2019"
+   ],
+   "numbers_checked": [
+    "143",
+    "185",
+    "1.75",
+    "3.5",
+    "61",
+    "132"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "143",
+    "185",
+    "1.75",
+    "3.5",
+    "61",
+    "132"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "xlh",
+   "rank": 52,
+   "parameter": "share_no_family_history",
+   "tier": "published",
+   "value": 0.334,
+   "pmids": [
+    "41185884"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "116",
+    "347"
+   ],
+   "found_in_abstract": [
+    "347"
+   ],
+   "not_in_abstract": [
+    "116"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "xlh",
+   "rank": 52,
+   "parameter": "height_sds_gain",
+   "tier": "derived",
+   "value": 1.0,
+   "pmids": [
+    "12915641"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.2",
+    "1.2",
+    "19",
+    "0.06"
+   ],
+   "found_in_abstract": [
+    "0.2",
+    "1.2",
+    "19",
+    "0.06"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "xlh",
+   "rank": 52,
+   "parameter": "usual_start_age",
+   "tier": "published",
+   "value": 2.7,
+   "pmids": [
+    "41185884"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "penetrance",
+   "tier": "derived",
+   "value": 0.23,
+   "pmids": [
+    "23518715",
+    "32248359"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "30,000",
+    "7,026"
+   ],
+   "found_in_abstract": [
+    "30,000",
+    "7,026"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "share_prevented",
+   "tier": "derived",
+   "value": 0.91,
+   "pmids": [
+    "24313946"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "87",
+    "32",
+    "24",
+    "0.63"
+   ],
+   "found_in_abstract": [
+    "87",
+    "24"
+   ],
+   "not_in_abstract": [
+    "32",
+    "0.63"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "death_or_transplant",
+   "tier": "derived",
+   "value": 0.15,
+   "pmids": [
+    "24076416"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "7.4%",
+    "8%",
+    "15"
+   ],
+   "found_in_abstract": [
+    "7.4%",
+    "8%",
+    "15"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "death_or_transplant_tx_share",
+   "tier": "published",
+   "value": 0.08,
+   "pmids": [
+    "24076416"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "8%"
+   ],
+   "found_in_abstract": [
+    "8%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "qaly_loss_death_or_tx",
+   "tier": "derived",
+   "value": 4.8,
+   "pmids": [
+    "41661677",
+    "24076416"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "30",
+    "8.4",
+    "0.5",
+    "3",
+    "7.4%",
+    "8%"
+   ],
+   "found_in_abstract": [
+    "0.5",
+    "7.4%",
+    "8%"
+   ],
+   "not_in_abstract": [
+    "30",
+    "8.4",
+    "3"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "neurologic_share",
+   "tier": "published",
+   "value": 0.393,
+   "pmids": [
+    "30232804"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "461",
+    "1,172"
+   ],
+   "found_in_abstract": [
+    "461",
+    "1,172"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "neuro_qaly_loss",
+   "tier": "derived",
+   "value": 5.0,
+   "pmids": [
+    "37386576"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "0.2",
+    "0.3",
+    "257",
+    "25.6"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "5",
+    "0.2",
+    "0.3",
+    "257",
+    "25.6"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "zinc_cost_year",
+   "tier": "published",
+   "value": 1575.0,
+   "pmids": [
+    "41718944"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "usual_start_age",
+   "tier": "derived",
+   "value": 25.0,
+   "pmids": [
+    "24076416"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "21.2",
+    "28.8"
+   ],
+   "found_in_abstract": [
+    "21.2",
+    "28.8"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "transplant_cost",
+   "tier": "published",
+   "value": 150836.0,
+   "pmids": [
+    "38535617",
+    "24056627"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "114,300"
+   ],
+   "found_in_abstract": [
+    "114,300"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "wilson",
+   "rank": 64,
+   "parameter": "counselling_cost",
+   "tier": "derived",
+   "value": 177.0,
+   "pmids": [],
+   "web": [
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "5.31",
+    "33.4009"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "5.31",
+    "33.4009"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "penetrance",
+   "tier": "published",
+   "value": 0.87,
+   "pmids": [
+    "27966541"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "87%",
+    "60"
+   ],
+   "found_in_abstract": [
+    "87%",
+    "60"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "share_prevented",
+   "tier": "derived",
+   "value": 0.48,
+   "pmids": [
+    "2274658",
+    "27539272"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "49",
+    "60",
+    "67"
+   ],
+   "found_in_abstract": [
+    "49",
+    "60",
+    "67"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "vhl_death_share",
+   "tier": "derived",
+   "value": 1.0,
+   "pmids": [
+    "27539272"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "79%"
+   ],
+   "found_in_abstract": [
+    "79%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "age_at_death",
+   "tier": "published",
+   "value": 60.0,
+   "pmids": [
+    "27539272"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "60",
+    "67"
+   ],
+   "found_in_abstract": [
+    "60",
+    "67"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "life_expectancy",
+   "tier": "published",
+   "value": 79.0,
+   "pmids": [
+    "41661677"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "surveillance_cost_year",
+   "tier": "derived",
+   "value": 770.0,
+   "pmids": [
+    "20301636"
+   ],
+   "web": [
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "surveillance_start_age",
+   "tier": "published",
+   "value": 5.0,
+   "pmids": [
+    "20301636"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "5"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "usual_diagnosis_age",
+   "tier": "published",
+   "value": 34.5,
+   "pmids": [
+    "42448726"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "vhl",
+   "rank": 70,
+   "parameter": "counselling_cost",
+   "tier": "derived",
+   "value": 177.0,
+   "pmids": [],
+   "web": [
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "5.31",
+    "33.4009"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "5.31",
+    "33.4009"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "penetrance",
+   "tier": "derived",
+   "value": 0.97,
+   "pmids": [
+    "38410936"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "10",
+    "393"
+   ],
+   "found_in_abstract": [
+    "10",
+    "393"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "years_earlier",
+   "tier": "derived",
+   "value": 1.17,
+   "pmids": [
+    "42596591",
+    "36849632"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "14",
+    "6.5"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "14",
+    "6.5"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "mortality_per_year",
+   "tier": "published",
+   "value": 0.01584,
+   "pmids": [
+    "27810515"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "15.84",
+    "1000"
+   ],
+   "found_in_abstract": [
+    "15.84",
+    "1000"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "years_at_risk",
+   "tier": "derived",
+   "value": 10.7,
+   "pmids": [
+    "27810515"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "17",
+    "100",
+    "1,073",
+    "10.7"
+   ],
+   "found_in_abstract": [
+    "17",
+    "100"
+   ],
+   "not_in_abstract": [
+    "1,073",
+    "10.7"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "qaly_loss_per_death",
+   "tier": "derived",
+   "value": 16.4,
+   "pmids": [
+    "41661677"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "10"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "10"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "seizure_cost_year",
+   "tier": "published",
+   "value": 31278.0,
+   "pmids": [
+    "30831405"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "dravet",
+   "rank": 39,
+   "parameter": "avoided_cost_share",
+   "tier": "derived",
+   "value": 0.13,
+   "pmids": [
+    "29414539"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "tsc",
+   "rank": 19,
+   "parameter": "penetrance",
+   "tier": "derived",
+   "value": 0.46,
+   "pmids": [
+    "42151584"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "33",
+    "61",
+    "46%"
+   ],
+   "found_in_abstract": [
+    "33",
+    "61",
+    "46%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "tsc",
+   "rank": 19,
+   "parameter": "dre_reduction",
+   "tier": "derived",
+   "value": 0.36,
+   "pmids": [
+    "33180985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "28%",
+    "64%",
+    "4"
+   ],
+   "found_in_abstract": [
+    "4"
+   ],
+   "not_in_abstract": [
+    "28%",
+    "64%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tsc",
+   "rank": 19,
+   "parameter": "spasms_reduction",
+   "tier": "derived",
+   "value": 0.4,
+   "pmids": [
+    "33180985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "40%"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "40%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "assay_sensitivity",
+   "tier": "derived",
+   "value": 0.87,
+   "pmids": [
+    "26626312",
+    "40879297",
+    "36007526"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "65",
+    "0.945",
+    "864",
+    "914",
+    "0.97",
+    "3%",
+    "0.87",
+    "88.8%"
+   ],
+   "found_in_abstract": [
+    "65",
+    "864",
+    "914",
+    "3%",
+    "88.8%"
+   ],
+   "not_in_abstract": [
+    "0.945",
+    "0.97",
+    "0.87"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "price_drug",
+   "tier": "published",
+   "value": 850000.0,
+   "pmids": [
+    "30711060",
+    "31318398"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "425,000"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "425,000"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "u_mod",
+   "tier": "published",
+   "value": 0.709,
+   "pmids": [
+    "30658988"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5"
+   ],
+   "found_in_abstract": [
+    "5"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "u_sev",
+   "tier": "published",
+   "value": 0.615,
+   "pmids": [
+    "30658988"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5"
+   ],
+   "found_in_abstract": [
+    "5"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "u_prof",
+   "tier": "published",
+   "value": 0.515,
+   "pmids": [
+    "30658988"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5"
+   ],
+   "found_in_abstract": [
+    "5"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "u_cf",
+   "tier": "published",
+   "value": 0.354,
+   "pmids": [
+    "30658988"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5"
+   ],
+   "found_in_abstract": [
+    "5"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "rpe65",
+   "rank": 69,
+   "parameter": "u_hm",
+   "tier": "published",
+   "value": 0.152,
+   "pmids": [
+    "30658988"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5"
+   ],
+   "found_in_abstract": [
+    "5"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "birth_yield",
+   "tier": "derived",
+   "value": 0.0002235,
+   "pmids": [
+    "35043946",
+    "33767345"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "894",
+    "4,000,000",
+    "827",
+    "3.7",
+    "11"
+   ],
+   "found_in_abstract": [
+    "894",
+    "3.7"
+   ],
+   "not_in_abstract": [
+    "4,000,000",
+    "827",
+    "11"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "adv_share_child",
+   "tier": "derived",
+   "value": 0.62,
+   "pmids": [
+    "35043946",
+    "33767345"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.631",
+    "0.250",
+    "0.667",
+    "0.679"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "0.631",
+    "0.250",
+    "0.667",
+    "0.679"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "surv_gain_localized",
+   "tier": "derived",
+   "value": 0.359,
+   "pmids": [
+    "35043946"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "1.0",
+    "0.291",
+    "0.701",
+    "0.304",
+    "0.840",
+    "0.617",
+    "0.885",
+    "0.551",
+    "14",
+    "894",
+    "0.0157",
+    "0.0775",
+    "0.620",
+    "0.359",
+    "0.0172"
+   ],
+   "found_in_abstract": [
+    "894"
+   ],
+   "not_in_abstract": [
+    "5",
+    "1.0",
+    "0.291",
+    "0.701",
+    "0.304",
+    "0.840",
+    "0.617",
+    "0.885",
+    "0.551",
+    "14",
+    "0.0157",
+    "0.0775",
+    "0.620",
+    "0.359",
+    "0.0172"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "adult_solid_share",
+   "tier": "derived",
+   "value": 0.57,
+   "pmids": [
+    "37777824"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "63",
+    "110",
+    "47",
+    "43%"
+   ],
+   "found_in_abstract": [
+    "110",
+    "47",
+    "43%"
+   ],
+   "not_in_abstract": [
+    "63"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "p_child_cancer",
+   "tier": "derived",
+   "value": 0.0775,
+   "pmids": [
+    "35043946",
+    "33767345",
+    "42586985",
+    "27496084"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "894",
+    "18.7",
+    "0.501",
+    "18.0",
+    "0.441",
+    "433.1",
+    "0.040",
+    "145.4",
+    "0.238",
+    "4",
+    "0.0775",
+    "20",
+    "7.7%",
+    "4.2",
+    "13.0",
+    "24",
+    "3,554,464",
+    "3%",
+    "8",
+    "15.5%",
+    "18"
+   ],
+   "found_in_abstract": [
+    "894",
+    "4",
+    "20",
+    "24",
+    "3%",
+    "8"
+   ],
+   "not_in_abstract": [
+    "18.7",
+    "0.501",
+    "18.0",
+    "0.441",
+    "433.1",
+    "0.040",
+    "145.4",
+    "0.238",
+    "0.0775",
+    "7.7%",
+    "4.2",
+    "13.0",
+    "3,554,464",
+    "15.5%",
+    "18"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "case_fatality_adult_usual",
+   "tier": "derived",
+   "value": 0.51,
+   "pmids": [
+    "30719841",
+    "27501770",
+    "40840234"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.49",
+    "42%"
+   ],
+   "found_in_abstract": [
+    "42%"
+   ],
+   "not_in_abstract": [
+    "0.49"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "rrr_adult",
+   "tier": "derived",
+   "value": 0.686,
+   "pmids": [
+    "30719841",
+    "27501770"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.51",
+    "0.16",
+    "0.84",
+    "0.49"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "0.51",
+    "0.16",
+    "0.84",
+    "0.49"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "age_child_cancer_dx",
+   "tier": "derived",
+   "value": 3,
+   "pmids": [
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "35",
+    "19.5",
+    "48",
+    "53"
+   ],
+   "found_in_abstract": [
+    "53"
+   ],
+   "not_in_abstract": [
+    "35",
+    "19.5",
+    "48"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "surv_cost_0_17",
+   "tier": "published",
+   "value": 2279,
+   "pmids": [
+    "30719841"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "17"
+   ],
+   "found_in_abstract": [
+    "17"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "surv_cost_18_30",
+   "tier": "published",
+   "value": 3465,
+   "pmids": [
+    "30719841"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "18",
+    "30"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "18",
+    "30"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "surv_cost_31_plus",
+   "tier": "published",
+   "value": 2316,
+   "pmids": [
+    "30719841"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "31"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "31"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "confirm_test_cost",
+   "tier": "published",
+   "value": 329.51,
+   "pmids": [
+    "29070607"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2026",
+    "81352",
+    "53",
+    "329.51"
+   ],
+   "found_in_abstract": [
+    "53"
+   ],
+   "not_in_abstract": [
+    "2026",
+    "81352",
+    "329.51"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "tp53",
+   "rank": 11,
+   "parameter": "parent_test_cost",
+   "tier": "published",
+   "value": 308.0,
+   "pmids": [
+    "20301488",
+    "29070607"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2026",
+    "81353",
+    "53",
+    "308.00",
+    "7",
+    "20%"
+   ],
+   "found_in_abstract": [
+    "53",
+    "7",
+    "20%"
+   ],
+   "not_in_abstract": [
+    "2026",
+    "81353",
+    "308.00"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "yield_ptch1",
+   "tier": "derived",
+   "value": 5.4466e-05,
+   "pmids": [
+    "20082463",
+    "33860896",
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4",
+    "18,360",
+    "14,963",
+    "3,356"
+   ],
+   "found_in_abstract": [
+    "4",
+    "14,963"
+   ],
+   "not_in_abstract": [
+    "18,360",
+    "3,356"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "yield_sufu",
+   "tier": "published",
+   "value": 2.4158e-05,
+   "pmids": [
+    "33860896",
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "41,395",
+    "4",
+    "24,134",
+    "79,000"
+   ],
+   "found_in_abstract": [
+    "4"
+   ],
+   "not_in_abstract": [
+    "41,395",
+    "24,134",
+    "79,000"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "p_mb_sufu_family",
+   "tier": "published",
+   "value": 0.133,
+   "pmids": [
+    "35768194",
+    "20301330"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "13.3%",
+    "95%",
+    "6",
+    "20.1",
+    "33%",
+    "80,000"
+   ],
+   "found_in_abstract": [
+    "13.3%",
+    "95%",
+    "6",
+    "20.1",
+    "33%"
+   ],
+   "not_in_abstract": [
+    "80,000"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "mb_incidence_sufu_per_birth",
+   "tier": "derived",
+   "value": 1.6628e-06,
+   "pmids": [
+    "33860896",
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "601,400",
+    "9.6",
+    "100,000",
+    "1.73%",
+    "6",
+    "3,554,464",
+    "1.69",
+    "6.9%",
+    "7",
+    "9.2%"
+   ],
+   "found_in_abstract": [
+    "6",
+    "7"
+   ],
+   "not_in_abstract": [
+    "601,400",
+    "9.6",
+    "100,000",
+    "1.73%",
+    "3,554,464",
+    "1.69",
+    "6.9%",
+    "9.2%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "p_mb_ptch1_family",
+   "tier": "published",
+   "value": 0.017,
+   "pmids": [
+    "25403219"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "115"
+   ],
+   "found_in_abstract": [
+    "115"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "mb_incidence_ptch1_per_birth",
+   "tier": "derived",
+   "value": 1.1e-06,
+   "pmids": [
+    "33860896",
+    "42586985"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "905,000",
+    "9.6",
+    "100,000",
+    "1.15%",
+    "0.37%",
+    "3,356",
+    "4",
+    "3,554,464",
+    "1.1",
+    "6"
+   ],
+   "found_in_abstract": [
+    "4",
+    "6"
+   ],
+   "not_in_abstract": [
+    "905,000",
+    "9.6",
+    "100,000",
+    "1.15%",
+    "0.37%",
+    "3,356",
+    "3,554,464",
+    "1.1"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "clin_incidence_ptch1",
+   "tier": "derived",
+   "value": 4.64e-05,
+   "pmids": [
+    "20082463",
+    "33860896"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "14,963",
+    "134",
+    "193",
+    "0.694",
+    "21,560"
+   ],
+   "found_in_abstract": [
+    "14,963"
+   ],
+   "not_in_abstract": [
+    "134",
+    "193",
+    "0.694",
+    "21,560"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "p_bcc_ptch1_clinical",
+   "tier": "published",
+   "value": 0.8,
+   "pmids": [
+    "33860896",
+    "9096761"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "50",
+    "80%",
+    "76.5%"
+   ],
+   "found_in_abstract": [
+    "50",
+    "80%"
+   ],
+   "not_in_abstract": [
+    "76.5%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "p_bcc_sufu",
+   "tier": "published",
+   "value": 0.285,
+   "pmids": [
+    "35768194"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "50",
+    "28.5%",
+    "95%",
+    "13.4",
+    "40.9"
+   ],
+   "found_in_abstract": [
+    "50",
+    "28.5%",
+    "95%",
+    "13.4",
+    "40.9"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "p_mplus_sufu",
+   "tier": "derived",
+   "value": 0.0909,
+   "pmids": [
+    "29186568"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "22"
+   ],
+   "found_in_abstract": [
+    "22"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "p_rt_avoidable_per_mb",
+   "tier": "derived",
+   "value": 0.045,
+   "pmids": [
+    "29186568",
+    "34888241"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "22",
+    "16"
+   ],
+   "found_in_abstract": [
+    "22",
+    "16"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "mb_survival_5y_sufu",
+   "tier": "published",
+   "value": 0.76,
+   "pmids": [
+    "35768194"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "76%",
+    "95%",
+    "64",
+    "85"
+   ],
+   "found_in_abstract": [
+    "5",
+    "95%"
+   ],
+   "not_in_abstract": [
+    "76%",
+    "64",
+    "85"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "bcc_count_ptch1",
+   "tier": "published",
+   "value": 17.5,
+   "pmids": [
+    "28328109",
+    "9096761",
+    "27054559"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "17.5",
+    "3",
+    "70",
+    "19",
+    "8",
+    "207"
+   ],
+   "found_in_abstract": [
+    "17.5",
+    "3",
+    "70",
+    "19",
+    "8",
+    "207"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "cost_per_bcc",
+   "tier": "published",
+   "value": 1222.0,
+   "pmids": [
+    "22145798"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "1,222",
+    "463",
+    "2,085"
+   ],
+   "found_in_abstract": [
+    "1,222",
+    "463",
+    "2,085"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "derm_start_age_ptch1",
+   "tier": "published",
+   "value": 10.0,
+   "pmids": [
+    "33860896"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "10"
+   ],
+   "found_in_abstract": [
+    "10"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "derm_start_age_sufu",
+   "tier": "published",
+   "value": 20.0,
+   "pmids": [
+    "33860896"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "20"
+   ],
+   "found_in_abstract": [
+    "20"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "mri_count",
+   "tier": "derived",
+   "value": 14.0,
+   "pmids": [
+    "33860896",
+    "35768194"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3",
+    "4",
+    "10",
+    "6",
+    "5"
+   ],
+   "found_in_abstract": [
+    "4",
+    "10",
+    "6",
+    "5"
+   ],
+   "not_in_abstract": [
+    "3"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "mri_cost_sedated",
+   "tier": "published",
+   "value": 842.0,
+   "pmids": [
+    "36541593"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "842",
+    "775",
+    "924"
+   ],
+   "found_in_abstract": [
+    "842",
+    "775",
+    "924"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "mri_cost_unsedated",
+   "tier": "published",
+   "value": 262.0,
+   "pmids": [
+    "36541593"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "262",
+    "240",
+    "285"
+   ],
+   "found_in_abstract": [
+    "262",
+    "240",
+    "285"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "usual_jaw_age",
+   "tier": "derived",
+   "value": 16.0,
+   "pmids": [
+    "27054559",
+    "9096761"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "15.6",
+    "20",
+    "80%"
+   ],
+   "found_in_abstract": [
+    "15.6",
+    "20",
+    "80%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "gorlin",
+   "rank": 66,
+   "parameter": "sens_short_variant",
+   "tier": "derived",
+   "value": 0.9,
+   "pmids": [
+    "16909134",
+    "22508808",
+    "25403219"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "10"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "10"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "manifest_fraction",
+   "tier": "derived",
+   "value": 0.34,
+   "pmids": [
+    "32989268",
+    "41277540"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "14",
+    "41",
+    "9",
+    "22%",
+    "5",
+    "12%",
+    "15",
+    "10",
+    "58%",
+    "42%"
+   ],
+   "found_in_abstract": [
+    "14",
+    "41",
+    "9",
+    "5",
+    "15",
+    "58%"
+   ],
+   "not_in_abstract": [
+    "22%",
+    "12%",
+    "10",
+    "42%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "dissection_prediagnosis",
+   "tier": "derived",
+   "value": 0.1068,
+   "pmids": [
+    "27550511",
+    "30149886"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "44",
+    "412",
+    "70",
+    "53",
+    "16",
+    "6,669"
+   ],
+   "found_in_abstract": [
+    "44",
+    "412",
+    "53",
+    "6,669"
+   ],
+   "not_in_abstract": [
+    "70",
+    "16"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "adherence",
+   "tier": "derived",
+   "value": 0.68,
+   "pmids": [
+    "30393980"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "32%",
+    "0.68"
+   ],
+   "found_in_abstract": [
+    "32%"
+   ],
+   "not_in_abstract": [
+    "0.68"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "elective_mortality",
+   "tier": "published",
+   "value": 0.04,
+   "pmids": [
+    "37554715",
+    "30287287"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4%",
+    "10",
+    "223",
+    "8%",
+    "6%"
+   ],
+   "found_in_abstract": [
+    "4%",
+    "10",
+    "223",
+    "8%",
+    "6%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "event_age",
+   "tier": "derived",
+   "value": 43.0,
+   "pmids": [
+    "34446289",
+    "27550511",
+    "32423364"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "42.9",
+    "49.6",
+    "45.8"
+   ],
+   "found_in_abstract": [
+    "42.9",
+    "49.6",
+    "45.8"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "life_expectancy",
+   "tier": "published",
+   "value": 78.4,
+   "pmids": [
+    "41661677",
+    "30393980"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "78.4",
+    "5.24"
+   ],
+   "found_in_abstract": [
+    "78.4",
+    "5.24"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "visits_per_year",
+   "tier": "published",
+   "value": 1.0,
+   "pmids": [
+    "36322642"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "3"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "marfan",
+   "rank": 17,
+   "parameter": "usual_dx_age",
+   "tier": "published",
+   "value": 19.0,
+   "pmids": [
+    "26631233"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "19.0",
+    "74"
+   ],
+   "found_in_abstract": [
+    "19.0",
+    "74"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "disc",
+   "tier": "published",
+   "value": 0.03,
+   "pmids": [
+    "40991122"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3%"
+   ],
+   "found_in_abstract": [
+    "3%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "p_accept",
+   "tier": "derived",
+   "value": 0.8125,
+   "pmids": [
+    "41724580"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "13",
+    "16",
+    "002"
+   ],
+   "found_in_abstract": [
+    "13",
+    "002"
+   ],
+   "not_in_abstract": [
+    "16"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "p_dx",
+   "tier": "derived",
+   "value": 0.56,
+   "pmids": [
+    "37701332"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "66,491",
+    "31,997",
+    "42,662",
+    "0.48",
+    "0.64"
+   ],
+   "found_in_abstract": [
+    "66,491",
+    "31,997",
+    "42,662"
+   ],
+   "not_in_abstract": [
+    "0.48",
+    "0.64"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "a_s",
+   "tier": "derived",
+   "value": 1.5,
+   "pmids": [
+    "41724580",
+    "40072415"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "18",
+    "002",
+    "16"
+   ],
+   "found_in_abstract": [
+    "002"
+   ],
+   "not_in_abstract": [
+    "18",
+    "16"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "a_u",
+   "tier": "derived",
+   "value": 3.8,
+   "pmids": [
+    "37803205",
+    "37701332"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3.8",
+    "2.8",
+    "2.0",
+    "5.8",
+    "30",
+    "3.76",
+    "2.3",
+    "0.7",
+    "4.4"
+   ],
+   "found_in_abstract": [
+    "3.76"
+   ],
+   "not_in_abstract": [
+    "3.8",
+    "2.8",
+    "2.0",
+    "5.8",
+    "30",
+    "2.3",
+    "0.7",
+    "4.4"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "u_bsc",
+   "tier": "derived",
+   "value": -0.232,
+   "pmids": [
+    "40991122",
+    "39849575",
+    "34897562"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "97.1%",
+    "1.45%",
+    "0.258",
+    "0.452",
+    "0.796",
+    "0.232",
+    "0.49"
+   ],
+   "found_in_abstract": [
+    "0.258",
+    "0.452",
+    "0.796",
+    "0.49"
+   ],
+   "not_in_abstract": [
+    "97.1%",
+    "1.45%",
+    "0.232"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "u_treat",
+   "tier": "derived",
+   "value": 0.597,
+   "pmids": [
+    "40991122",
+    "39849575",
+    "34897562"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "12.9%",
+    "21.4%",
+    "15.8%",
+    "49.9%",
+    "0.155",
+    "0.452",
+    "0.775",
+    "0.796",
+    "0.597",
+    "0.68"
+   ],
+   "found_in_abstract": [
+    "0.155",
+    "0.452",
+    "0.775",
+    "0.796",
+    "0.68"
+   ],
+   "not_in_abstract": [
+    "12.9%",
+    "21.4%",
+    "15.8%",
+    "49.9%",
+    "0.597"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "u_bsc_uk",
+   "tier": "derived",
+   "value": 0.496,
+   "pmids": [
+    "34897562",
+    "40991122"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "97.1%",
+    "0.49",
+    "1.45%",
+    "0.63",
+    "0.73",
+    "0.496"
+   ],
+   "found_in_abstract": [
+    "0.49",
+    "0.63",
+    "0.73"
+   ],
+   "not_in_abstract": [
+    "97.1%",
+    "1.45%",
+    "0.496"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "u_treat_uk",
+   "tier": "derived",
+   "value": 0.676,
+   "pmids": [
+    "34897562",
+    "40991122"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "12.9%",
+    "0.54",
+    "21.4%",
+    "0.63",
+    "15.8%",
+    "0.68",
+    "49.9%",
+    "0.73",
+    "0.676"
+   ],
+   "found_in_abstract": [
+    "0.54",
+    "0.63",
+    "0.68",
+    "0.73"
+   ],
+   "not_in_abstract": [
+    "12.9%",
+    "21.4%",
+    "15.8%",
+    "49.9%",
+    "0.676"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "u_cap_uk",
+   "tier": "derived",
+   "value": 0.73,
+   "pmids": [
+    "34897562"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.73"
+   ],
+   "found_in_abstract": [
+    "0.73"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "u_cap",
+   "tier": "derived",
+   "value": 0.8,
+   "pmids": [
+    "39849575"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.796"
+   ],
+   "found_in_abstract": [
+    "0.796"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "a_ref",
+   "tier": "published",
+   "value": 4.1,
+   "pmids": [
+    "34763085"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "26",
+    "4.1"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "26",
+    "4.1"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "price_drug",
+   "tier": "published",
+   "value": 3950000.0,
+   "pmids": [
+    "40991122"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3,950,000",
+    "1.8",
+    "11"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "3,950,000",
+    "1.8",
+    "11"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "c_bsc_year",
+   "tier": "published",
+   "value": 25000.0,
+   "pmids": [
+    "42563967"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "25,000",
+    "6,163",
+    "49,044"
+   ],
+   "found_in_abstract": [
+    "5"
+   ],
+   "not_in_abstract": [
+    "25,000",
+    "6,163",
+    "49,044"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "aadc",
+   "rank": 93,
+   "parameter": "f_c_treat",
+   "tier": "derived",
+   "value": 0.57,
+   "pmids": [
+    "40991122"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "121,604",
+    "24.60",
+    "4,943",
+    "110,873",
+    "12.75",
+    "8,696"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "121,604",
+    "24.60",
+    "4,943",
+    "110,873",
+    "12.75",
+    "8,696"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "f_fast",
+   "tier": "derived",
+   "value": 0.5,
+   "pmids": [
+    "39729892",
+    "36731270"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3",
+    "4",
+    "8",
+    "21",
+    "11"
+   ],
+   "found_in_abstract": [
+    "3",
+    "4",
+    "8",
+    "11"
+   ],
+   "not_in_abstract": [
+    "21"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "f_mid",
+   "tier": "derived",
+   "value": 0.125,
+   "pmids": [
+    "39729892",
+    "22804844"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3",
+    "6",
+    "8",
+    "14",
+    "0.375",
+    "183"
+   ],
+   "found_in_abstract": [
+    "3",
+    "6",
+    "8",
+    "14"
+   ],
+   "not_in_abstract": [
+    "0.375",
+    "183"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "p_lrt_u",
+   "tier": "derived",
+   "value": 0.69,
+   "pmids": [
+    "38736635",
+    "36008148"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "7",
+    "107",
+    "155",
+    "40",
+    "8",
+    "60",
+    "6"
+   ],
+   "found_in_abstract": [
+    "7",
+    "40",
+    "8",
+    "60",
+    "6"
+   ],
+   "not_in_abstract": [
+    "107",
+    "155"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "d_early",
+   "tier": "published",
+   "value": 21.9,
+   "pmids": [
+    "36008148"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "6",
+    "95%",
+    "1.7",
+    "42.0",
+    "8"
+   ],
+   "found_in_abstract": [
+    "6",
+    "95%",
+    "1.7",
+    "42.0",
+    "8"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "iq0",
+   "tier": "published",
+   "value": 73.8,
+   "pmids": [
+    "36008148",
+    "22804844"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "6",
+    "21.9",
+    "72"
+   ],
+   "found_in_abstract": [
+    "6",
+    "21.9",
+    "72"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "sd_iq",
+   "tier": "published",
+   "value": 18.5,
+   "pmids": [
+    "36008148",
+    "34153871"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "112",
+    "75.5",
+    "18.5",
+    "11",
+    "24",
+    "70",
+    "7"
+   ],
+   "found_in_abstract": [
+    "112",
+    "11",
+    "24",
+    "7"
+   ],
+   "not_in_abstract": [
+    "75.5",
+    "18.5",
+    "70"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "delay_slow",
+   "tier": "derived",
+   "value": 0.64,
+   "pmids": [
+    "39729892"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "183",
+    "225",
+    "395",
+    "76",
+    "3",
+    "232"
+   ],
+   "found_in_abstract": [
+    "3"
+   ],
+   "not_in_abstract": [
+    "183",
+    "225",
+    "395",
+    "76",
+    "232"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "delay_mid",
+   "tier": "derived",
+   "value": 0.08,
+   "pmids": [
+    "39729892"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "31",
+    "29"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "31",
+    "29"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "c_confirm_child",
+   "tier": "published",
+   "value": 282.88,
+   "pmids": [
+    "40832147"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2026",
+    "81406",
+    "7"
+   ],
+   "found_in_abstract": [
+    "7"
+   ],
+   "not_in_abstract": [
+    "2026",
+    "81406"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "c_confirm_parents",
+   "tier": "published",
+   "value": 370.4,
+   "pmids": [
+    "30043187"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2026",
+    "81403",
+    "185.20",
+    "182",
+    "185"
+   ],
+   "found_in_abstract": [
+    "185"
+   ],
+   "not_in_abstract": [
+    "2026",
+    "81403",
+    "185.20",
+    "182"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "c_biomarker",
+   "tier": "published",
+   "value": 48.2,
+   "pmids": [
+    "33200442"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2026",
+    "82542",
+    "24.09",
+    "83789",
+    "24.11",
+    "7"
+   ],
+   "found_in_abstract": [
+    "7"
+   ],
+   "not_in_abstract": [
+    "2026",
+    "82542",
+    "24.09",
+    "83789",
+    "24.11"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "c_panel_usual",
+   "tier": "published",
+   "value": 2448.56,
+   "pmids": [
+    "30043187"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2026",
+    "81419",
+    "7"
+   ],
+   "found_in_abstract": [
+    "7"
+   ],
+   "not_in_abstract": [
+    "2026",
+    "81419"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "a_slow_dx",
+   "tier": "derived",
+   "value": 0.915,
+   "pmids": [
+    "39729892"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "183",
+    "228",
+    "374",
+    "401",
+    "3",
+    "334"
+   ],
+   "found_in_abstract": [
+    "3"
+   ],
+   "not_in_abstract": [
+    "183",
+    "228",
+    "374",
+    "401",
+    "334"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "a_mid_dx",
+   "tier": "derived",
+   "value": 0.085,
+   "pmids": [
+    "39729892"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "31"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "31"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "pde",
+   "rank": 92,
+   "parameter": "c_id_direct_pv",
+   "tier": "derived",
+   "value": 243600.0,
+   "pmids": [
+    "14749614"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3%",
+    "12.3",
+    "9",
+    "51.2",
+    "1.014",
+    "6"
+   ],
+   "found_in_abstract": [
+    "51.2"
+   ],
+   "not_in_abstract": [
+    "3%",
+    "12.3",
+    "9",
+    "1.014",
+    "6"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "chi",
+   "rank": 86,
+   "parameter": "result_return_day",
+   "tier": "derived",
+   "value": 13.0,
+   "pmids": [
+    "41068466",
+    "40913169"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "13",
+    "38"
+   ],
+   "found_in_abstract": [
+    "13"
+   ],
+   "not_in_abstract": [
+    "38"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "chi",
+   "rank": 86,
+   "parameter": "rd_ndi",
+   "tier": "derived",
+   "value": 0.25,
+   "pmids": [
+    "28740482",
+    "38792494"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3",
+    "15",
+    "20%",
+    "32",
+    "60",
+    "53%",
+    "0.33",
+    "20.5%",
+    "40%",
+    "0.195",
+    "0.25"
+   ],
+   "found_in_abstract": [
+    "3",
+    "15"
+   ],
+   "not_in_abstract": [
+    "20%",
+    "32",
+    "60",
+    "53%",
+    "0.33",
+    "20.5%",
+    "40%",
+    "0.195",
+    "0.25"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "chi",
+   "rank": 86,
+   "parameter": "sev_share",
+   "tier": "derived",
+   "value": 0.5,
+   "pmids": [
+    "33424766",
+    "23730298"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "15",
+    "30",
+    "18",
+    "26"
+   ],
+   "found_in_abstract": [
+    "15",
+    "30",
+    "18",
+    "26"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "chi",
+   "rank": 86,
+   "parameter": "p_diabetes",
+   "tier": "published",
+   "value": 0.84,
+   "pmids": [
+    "33475139",
+    "22190679"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "84%",
+    "91%",
+    "14"
+   ],
+   "found_in_abstract": [
+    "84%",
+    "91%",
+    "14"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "chi",
+   "rank": 86,
+   "parameter": "dm_onset_age",
+   "tier": "derived",
+   "value": 8.0,
+   "pmids": [
+    "26327482"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "7.7"
+   ],
+   "found_in_abstract": [
+    "7.7"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "chi",
+   "rank": 86,
+   "parameter": "c_confirm",
+   "tier": "derived",
+   "value": 1401.87,
+   "pmids": [],
+   "web": [
+    "web:cms-clfs-2026"
+   ],
+   "numbers_checked": [
+    "2026",
+    "3",
+    "8",
+    "81407",
+    "846.27",
+    "11",
+    "81403",
+    "185.20",
+    "370.40"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "2026",
+    "3",
+    "8",
+    "81407",
+    "846.27",
+    "11",
+    "81403",
+    "185.20",
+    "370.40"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "yield_eng",
+   "tier": "derived",
+   "value": 0.000100117,
+   "pmids": [
+    "41610956",
+    "11793473"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4",
+    "9,988",
+    "10",
+    "07",
+    "5,702",
+    "578",
+    "3.8",
+    "5",
+    "8.8",
+    "1.753",
+    "2.555",
+    "5,000",
+    "8,000"
+   ],
+   "found_in_abstract": [
+    "4",
+    "1.753",
+    "2.555",
+    "5,000",
+    "8,000"
+   ],
+   "not_in_abstract": [
+    "9,988",
+    "10",
+    "07",
+    "5,702",
+    "578",
+    "3.8",
+    "5",
+    "8.8"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "yield_acvrl1",
+   "tier": "derived",
+   "value": 0.0001303,
+   "pmids": [
+    "41610956"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4",
+    "7,675",
+    "12,158",
+    "7,149"
+   ],
+   "found_in_abstract": [
+    "4"
+   ],
+   "not_in_abstract": [
+    "7,675",
+    "12,158",
+    "7,149"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "yield_smad4",
+   "tier": "derived",
+   "value": 1.3691e-05,
+   "pmids": [
+    "25674101"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4",
+    "73,039"
+   ],
+   "found_in_abstract": [
+    "4"
+   ],
+   "not_in_abstract": [
+    "73,039"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "share_diagnosed_usual_care",
+   "tier": "derived",
+   "value": 0.64,
+   "pmids": [
+    "11016284",
+    "41843464",
+    "42410718"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "15.6",
+    "100,000",
+    "2.44",
+    "4",
+    "0.64",
+    "63%",
+    "9.3",
+    "0.38"
+   ],
+   "found_in_abstract": [
+    "15.6",
+    "100,000",
+    "63%",
+    "9.3"
+   ],
+   "not_in_abstract": [
+    "2.44",
+    "4",
+    "0.64",
+    "0.38"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "age_dx_usual_care",
+   "tier": "published",
+   "value": 37.0,
+   "pmids": [
+    "41843464",
+    "22676497"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "37",
+    "15%",
+    "13",
+    "30%",
+    "25",
+    "40.1"
+   ],
+   "found_in_abstract": [
+    "15%",
+    "13",
+    "30%",
+    "25",
+    "40.1"
+   ],
+   "not_in_abstract": [
+    "37"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "age_first_symptom",
+   "tier": "published",
+   "value": 16.0,
+   "pmids": [
+    "41843464",
+    "22676497"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "16",
+    "14.1"
+   ],
+   "found_in_abstract": [
+    "14.1"
+   ],
+   "not_in_abstract": [
+    "16"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_pavm_eng",
+   "tier": "published",
+   "value": 0.634,
+   "pmids": [
+    "41843464",
+    "17224686"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "102",
+    "161",
+    "63.4%",
+    "54%",
+    "34%"
+   ],
+   "found_in_abstract": [
+    "54%",
+    "34%"
+   ],
+   "not_in_abstract": [
+    "102",
+    "161",
+    "63.4%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_pavm_acvrl1",
+   "tier": "published",
+   "value": 0.152,
+   "pmids": [
+    "41843464",
+    "17224686"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "26",
+    "171",
+    "15.2%",
+    "12.8%",
+    "5.2%"
+   ],
+   "found_in_abstract": [
+    "12.8%",
+    "5.2%"
+   ],
+   "not_in_abstract": [
+    "26",
+    "171",
+    "15.2%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_pavm_smad4",
+   "tier": "published",
+   "value": 0.476,
+   "pmids": [
+    "41843464"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4",
+    "10",
+    "21",
+    "47.6%"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "4",
+    "10",
+    "21",
+    "47.6%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "share_pavm_treatable",
+   "tier": "derived",
+   "value": 0.73,
+   "pmids": [
+    "41843464"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "195",
+    "268",
+    "73%"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "195",
+    "268",
+    "73%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_event_untreated_pavm",
+   "tier": "derived",
+   "value": 0.2,
+   "pmids": [
+    "25420112",
+    "17981912",
+    "23962120",
+    "24586400"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "9.05%",
+    "11.3%",
+    "219",
+    "7.8%",
+    "7",
+    "9",
+    "12.3%",
+    "497"
+   ],
+   "found_in_abstract": [
+    "219",
+    "7.8%",
+    "7",
+    "12.3%",
+    "497"
+   ],
+   "not_in_abstract": [
+    "9.05%",
+    "11.3%",
+    "9"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "loss_per_year_pavm_survivor",
+   "tier": "derived",
+   "value": 0.27,
+   "pmids": [
+    "11387509"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.72",
+    "0.41",
+    "0.71",
+    "0.32",
+    "70%",
+    "0.68",
+    "30%",
+    "0.35",
+    "0.58",
+    "0.85",
+    "0.27"
+   ],
+   "found_in_abstract": [
+    "0.72",
+    "0.41",
+    "0.71",
+    "0.32"
+   ],
+   "not_in_abstract": [
+    "70%",
+    "0.68",
+    "30%",
+    "0.35",
+    "0.58",
+    "0.85",
+    "0.27"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_bavm_eng",
+   "tier": "derived",
+   "value": 0.15,
+   "pmids": [
+    "27767404",
+    "41843464",
+    "35176532",
+    "41915210"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "13.4%",
+    "95%",
+    "9.5",
+    "17.4",
+    "42",
+    "161",
+    "26.1%",
+    "19.7%",
+    "35.8%"
+   ],
+   "found_in_abstract": [
+    "13.4%",
+    "95%",
+    "9.5",
+    "17.4",
+    "19.7%",
+    "35.8%"
+   ],
+   "not_in_abstract": [
+    "42",
+    "161",
+    "26.1%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_bavm_acvrl1",
+   "tier": "derived",
+   "value": 0.04,
+   "pmids": [
+    "27767404",
+    "41843464",
+    "35176532",
+    "41915210"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "2.4%",
+    "95%",
+    "1.0",
+    "3.8",
+    "10",
+    "171",
+    "5.8%",
+    "4.9%",
+    "3.6%"
+   ],
+   "found_in_abstract": [
+    "2.4%",
+    "95%",
+    "1.0",
+    "3.8",
+    "10",
+    "4.9%",
+    "3.6%"
+   ],
+   "not_in_abstract": [
+    "171",
+    "5.8%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_ich_untreated",
+   "tier": "derived",
+   "value": 0.25,
+   "pmids": [
+    "25858236",
+    "38816017",
+    "41843464"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.43%",
+    "95%",
+    "0.11",
+    "1.73",
+    "1.02%",
+    "14%",
+    "0.7%",
+    "16",
+    "81",
+    "0.25"
+   ],
+   "found_in_abstract": [
+    "0.43%",
+    "95%",
+    "0.11",
+    "1.73",
+    "1.02%",
+    "14%",
+    "0.7%"
+   ],
+   "not_in_abstract": [
+    "16",
+    "81",
+    "0.25"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_ich_before_dx",
+   "tier": "derived",
+   "value": 0.55,
+   "pmids": [
+    "41843464",
+    "24080277"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "10",
+    "16",
+    "63%",
+    "25",
+    "30%",
+    "56%",
+    "3",
+    "4"
+   ],
+   "found_in_abstract": [
+    "63%",
+    "25",
+    "30%",
+    "3"
+   ],
+   "not_in_abstract": [
+    "10",
+    "16",
+    "56%",
+    "4"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "age_ich",
+   "tier": "derived",
+   "value": 18.0,
+   "pmids": [
+    "22991266",
+    "41843464",
+    "32718529"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "26",
+    "18",
+    "63%",
+    "25",
+    "4.3",
+    "7.7"
+   ],
+   "found_in_abstract": [
+    "26",
+    "18",
+    "63%",
+    "25",
+    "4.3",
+    "7.7"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "loss_per_year_severe_ich",
+   "tier": "derived",
+   "value": 0.5,
+   "pmids": [
+    "11387509"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.26",
+    "0.41",
+    "0.85",
+    "0.9",
+    "0.5"
+   ],
+   "found_in_abstract": [
+    "0.26",
+    "0.41"
+   ],
+   "not_in_abstract": [
+    "0.85",
+    "0.9",
+    "0.5"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_event_pavm",
+   "tier": "derived",
+   "value": 38212.0,
+   "pmids": [
+    "8784113"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "90,981",
+    "58%",
+    "42%",
+    "38,212"
+   ],
+   "found_in_abstract": [
+    "90,981",
+    "58%"
+   ],
+   "not_in_abstract": [
+    "42%",
+    "38,212"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_event_ich",
+   "tier": "derived",
+   "value": 51897.0,
+   "pmids": [
+    "8784113",
+    "19590056"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "123,565",
+    "42%",
+    "51,897",
+    "24,117"
+   ],
+   "found_in_abstract": [
+    "123,565",
+    "42%"
+   ],
+   "not_in_abstract": [
+    "51,897",
+    "24,117"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_ttce",
+   "tier": "derived",
+   "value": 625.72,
+   "pmids": [],
+   "web": [
+    "web:cms-opps-2026-addendum-b",
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "2026",
+    "93306",
+    "558.25",
+    "5524",
+    "2.02",
+    "33.4009",
+    "67.47"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "2026",
+    "93306",
+    "558.25",
+    "5524",
+    "2.02",
+    "33.4009",
+    "67.47"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_chest_ct",
+   "tier": "derived",
+   "value": 156.24,
+   "pmids": [],
+   "web": [
+    "web:cms-opps-2026-addendum-b",
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "2026",
+    "71250",
+    "106.81",
+    "1.48",
+    "33.4009",
+    "49.43"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "2026",
+    "71250",
+    "106.81",
+    "1.48",
+    "33.4009",
+    "49.43"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_brain_mri",
+   "tier": "derived",
+   "value": 461.64,
+   "pmids": [],
+   "web": [
+    "web:cms-opps-2026-addendum-b",
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "2026",
+    "70553",
+    "356.43",
+    "3.15",
+    "33.4009",
+    "105.21"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "2026",
+    "70553",
+    "356.43",
+    "3.15",
+    "33.4009",
+    "105.21"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_pavm_embolization",
+   "tier": "derived",
+   "value": 19142.19,
+   "pmids": [],
+   "web": [
+    "web:cms-opps-2026-addendum-b",
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "2026",
+    "37242",
+    "18,728.69",
+    "5194",
+    "12.38",
+    "33.4009",
+    "413.50"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "2026",
+    "37242",
+    "18,728.69",
+    "5194",
+    "12.38",
+    "33.4009",
+    "413.50"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "p_worsening_bavm_treatment",
+   "tier": "published",
+   "value": 0.09,
+   "pmids": [
+    "28973426"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "9%",
+    "16%"
+   ],
+   "found_in_abstract": [
+    "9%",
+    "16%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "cost_annual_visit",
+   "tier": "derived",
+   "value": 222.39,
+   "pmids": [],
+   "web": [
+    "web:cms-pfs-2026-mirror"
+   ],
+   "numbers_checked": [
+    "2026",
+    "99215",
+    "5.76",
+    "33.4009",
+    "192.39",
+    "30"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "2026",
+    "99215",
+    "5.76",
+    "33.4009",
+    "192.39",
+    "30"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "util_decrement_hht",
+   "tier": "derived",
+   "value": 0.11,
+   "pmids": [
+    "28114930"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "3",
+    "0.77",
+    "187",
+    "0.89",
+    "0.87",
+    "0.10",
+    "0.12",
+    "0.82",
+    "0.78",
+    "0.61"
+   ],
+   "found_in_abstract": [
+    "5",
+    "3",
+    "187"
+   ],
+   "not_in_abstract": [
+    "0.77",
+    "0.89",
+    "0.87",
+    "0.10",
+    "0.12",
+    "0.82",
+    "0.78",
+    "0.61"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "uptake",
+   "tier": "derived",
+   "value": 0.77,
+   "pmids": [
+    "41068466"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "1,288",
+    "23%",
+    "0.23",
+    "0.77"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "1,288",
+    "23%",
+    "0.23",
+    "0.77"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "hht",
+   "rank": 18,
+   "parameter": "sens_short_variant",
+   "tier": "derived",
+   "value": 0.9,
+   "pmids": [
+    "25674101",
+    "20414677"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "6",
+    "10%",
+    "87%"
+   ],
+   "found_in_abstract": [
+    "6",
+    "87%"
+   ],
+   "not_in_abstract": [
+    "10%"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "clinical_incidence",
+   "tier": "published",
+   "value": 1.77e-05,
+   "pmids": [
+    "23972786"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "56,500"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "56,500"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "share_nm",
+   "tier": "derived",
+   "value": 0.24444444444444444,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "22",
+    "90"
+   ],
+   "found_in_abstract": [
+    "22",
+    "90"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "share_lom",
+   "tier": "derived",
+   "value": 0.28888888888888886,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "26",
+    "90",
+    "21",
+    "16",
+    "5"
+   ],
+   "found_in_abstract": [
+    "90",
+    "21",
+    "16",
+    "5"
+   ],
+   "not_in_abstract": [
+    "26"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "share_symf",
+   "tier": "derived",
+   "value": 0.4666666666666667,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "42",
+    "90",
+    "5",
+    "31",
+    "6"
+   ],
+   "found_in_abstract": [
+    "42",
+    "90",
+    "5",
+    "31",
+    "6"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "gnomad_male_freq",
+   "tier": "derived",
+   "value": 3.92e-05,
+   "pmids": [],
+   "web": [
+    "web:gnomad-v4"
+   ],
+   "numbers_checked": [
+    "4",
+    "14",
+    "355,000",
+    "10",
+    "07"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "4",
+    "14",
+    "355,000",
+    "10",
+    "07"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "gnomad_female_freq",
+   "tier": "derived",
+   "value": 8.18e-05,
+   "pmids": [
+    "37593415"
+   ],
+   "web": [
+    "web:gnomad-v4"
+   ],
+   "numbers_checked": [
+    "4",
+    "367,000",
+    "10",
+    "07",
+    "3",
+    "57,340"
+   ],
+   "found_in_abstract": [
+    "3",
+    "57,340"
+   ],
+   "not_in_abstract": [
+    "4",
+    "367,000",
+    "10",
+    "07"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "uptake",
+   "tier": "published",
+   "value": 0.72,
+   "pmids": [
+    "39446378"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "4000",
+    "5555",
+    "72.0%"
+   ],
+   "found_in_abstract": [
+    "4000",
+    "5555",
+    "72.0%"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "result_day",
+   "tier": "derived",
+   "value": 34.0,
+   "pmids": [
+    "39446378",
+    "42637935",
+    "34089648"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "1.5",
+    "32.5",
+    "1,000",
+    "3.4",
+    "3"
+   ],
+   "found_in_abstract": [
+    "3.4",
+    "3"
+   ],
+   "not_in_abstract": [
+    "1.5",
+    "32.5",
+    "1,000"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "onset_le2d",
+   "tier": "derived",
+   "value": 0.5526315789473685,
+   "pmids": [
+    "22901741"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "21",
+    "38"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "21",
+    "38"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "onset_3_7d",
+   "tier": "derived",
+   "value": 0.2894736842105263,
+   "pmids": [
+    "22901741"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "3",
+    "7",
+    "11",
+    "38"
+   ],
+   "found_in_abstract": [
+    "7"
+   ],
+   "not_in_abstract": [
+    "3",
+    "11",
+    "38"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "onset_gt7d",
+   "tier": "derived",
+   "value": 0.15789473684210525,
+   "pmids": [
+    "22901741",
+    "10064660"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "7",
+    "6",
+    "38",
+    "63",
+    "74"
+   ],
+   "found_in_abstract": [
+    "7",
+    "63",
+    "74"
+   ],
+   "not_in_abstract": [
+    "6",
+    "38"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "f_known_nm",
+   "tier": "derived",
+   "value": 0.2222222222222222,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "6",
+    "27"
+   ],
+   "found_in_abstract": [
+    "6"
+   ],
+   "not_in_abstract": [
+    "27"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "f_known_other",
+   "tier": "derived",
+   "value": 0.284,
+   "pmids": [
+    "30740724"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "24.7%",
+    "3.7%",
+    "1095"
+   ],
+   "found_in_abstract": [
+    "24.7%",
+    "3.7%",
+    "1095"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "early_effect_death",
+   "tier": "derived",
+   "value": 0.9,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "100%",
+    "6",
+    "40%",
+    "0.06",
+    "0.9"
+   ],
+   "found_in_abstract": [
+    "6",
+    "40%"
+   ],
+   "not_in_abstract": [
+    "100%",
+    "0.06",
+    "0.9"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "fc_ndi",
+   "tier": "derived",
+   "value": 0.13,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "38",
+    "16"
+   ],
+   "found_in_abstract": [
+    "5",
+    "16"
+   ],
+   "not_in_abstract": [
+    "38"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "age_first_crisis",
+   "tier": "derived",
+   "value": 6.0,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "52",
+    "1.3",
+    "11",
+    "28",
+    "63",
+    "6"
+   ],
+   "found_in_abstract": [
+    "52",
+    "11",
+    "6"
+   ],
+   "not_in_abstract": [
+    "1.3",
+    "28",
+    "63"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "p_late_crisis",
+   "tier": "derived",
+   "value": 0.04,
+   "pmids": [
+    "38634223"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "5",
+    "133",
+    "50"
+   ],
+   "found_in_abstract": [
+    "5",
+    "133",
+    "50"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "age_late_crisis",
+   "tier": "published",
+   "value": 50.0,
+   "pmids": [
+    "38634223"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "50"
+   ],
+   "found_in_abstract": [
+    "50"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "age_dx_usual",
+   "tier": "derived",
+   "value": 6.0,
+   "pmids": [
+    "25958381"
+   ],
+   "web": [],
+   "numbers_checked": [],
+   "found_in_abstract": [],
+   "not_in_abstract": [],
+   "status": "no number to check"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "u_ndi",
+   "tier": "derived",
+   "value": 0.55,
+   "pmids": [
+    "19394030"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "0.59",
+    "0.51",
+    "4016",
+    "0.55"
+   ],
+   "found_in_abstract": [
+    "0.59",
+    "0.51",
+    "4016"
+   ],
+   "not_in_abstract": [
+    "0.55"
+   ],
+   "status": "some numbers not in the abstract"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "cost_scav_year",
+   "tier": "derived",
+   "value": 55600.0,
+   "pmids": [],
+   "web": [
+    "web:medicaid-sdud-2024"
+   ],
+   "numbers_checked": [
+    "49884",
+    "006",
+    "04",
+    "0.94",
+    "13",
+    "4,632",
+    "12",
+    "164",
+    "49",
+    "220"
+   ],
+   "found_in_abstract": [],
+   "not_in_abstract": [
+    "49884",
+    "006",
+    "04",
+    "0.94",
+    "13",
+    "4,632",
+    "12",
+    "164",
+    "49",
+    "220"
+   ],
+   "status": "no abstract source (web or database)"
+  },
+  {
+   "model": "otc",
+   "rank": 91,
+   "parameter": "cost_lt",
+   "tier": "published",
+   "value": 150836.0,
+   "pmids": [
+    "38535617",
+    "36747344"
+   ],
+   "web": [],
+   "numbers_checked": [
+    "150,836",
+    "211,863"
+   ],
+   "found_in_abstract": [
+    "150,836",
+    "211,863"
+   ],
+   "not_in_abstract": [],
+   "status": "all numbers found"
+  }
+ ],
+ "genereviews": [
+  {
+   "rank": 1,
+   "condition": "Autosomal dominant polycystic kidney disease",
+   "nbk": "NBK1246",
+   "chapter_title": "Polycystic Kidney Disease, Autosomal Dominant Autosomal dominant polycystic kidney disease (ADPKD) is generally a late-onset multisystem disorder characterized ",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 6,
+   "condition": "Cystic fibrosis",
+   "nbk": "NBK1250",
+   "chapter_title": "Cystic Fibrosis Cystic fibrosis (CF) is a multisystem disease affecting epithelia of the respiratory tract, pancreas, intestine, hepatobiliary system, and exocr",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 10,
+   "condition": "Sickle cell disease",
+   "nbk": "NBK1377",
+   "chapter_title": "Sickle Cell Disease Sickle cell disease (SCD) is characterized by intermittent vaso-occlusive events and chronic hemolytic anemia. Vaso-occlusive events result ",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 15,
+   "condition": "Fragile X syndrome",
+   "nbk": "NBK1384",
+   "chapter_title": "FMR1 Disorders FMR1 disorders include fragile X syndrome (FXS), fragile X-associated tremor/ataxia syndrome (FXTAS), and fragile X-associated primary ovarian in",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 16,
+   "condition": "Duchenne and Becker muscular dystrophy",
+   "nbk": "NBK1119",
+   "chapter_title": "Dystrophinopathies The dystrophinopathies comprise a spectrum including Duchenne muscular dystrophy (DMD) and Becker muscular dystrophy (BMD), which predominant",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 21,
+   "condition": "Prader-Willi syndrome",
+   "nbk": "NBK1330",
+   "chapter_title": "Prader-Willi Syndrome Prader-Willi syndrome (PWS) is characterized by severe hypotonia, poor appetite, and feeding difficulties in early infancy, followed in ea",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 24,
+   "condition": "Myotonic dystrophy type 1 (incl. congenital)",
+   "nbk": "NBK1165",
+   "chapter_title": "Myotonic Dystrophy Type 1 Myotonic dystrophy type 1 (DM1) is a multisystem disorder that affects skeletal and smooth muscle as well as the eye, heart, endocrine",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 25,
+   "condition": "Primary carnitine deficiency",
+   "nbk": "NBK84551",
+   "chapter_title": "Primary Carnitine Deficiency Primary carnitine deficiency (PCD) is a disorder of the carnitine cycle that results in defective fatty acid oxidation. If untreate",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 28,
+   "condition": "Spinal muscular atrophy (5q, SMN1)",
+   "nbk": "NBK1352",
+   "chapter_title": "Spinal Muscular Atrophy Spinal muscular atrophy (SMA) is characterized by muscle weakness and atrophy resulting from progressive degeneration and irreversible l",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 30,
+   "condition": "Alpha-thalassemia (HbH disease / Hb Bart)",
+   "nbk": "NBK1435",
+   "chapter_title": "Alpha-Thalassemia Alpha-thalassemia (α-thalassemia) has two clinically significant forms: hemoglobin Bart hydrops fetalis (Hb Bart) syndrome, caused by deletion",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 36,
+   "condition": "Beckwith-Wiedemann spectrum",
+   "nbk": "NBK1394",
+   "chapter_title": "Beckwith-Wiedemann Syndrome Beckwith-Wiedemann syndrome (BWS) is a growth disorder variably characterized by macroglossia, hemihyperplasia, omphalocele, neonata",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 40,
+   "condition": "MCAD deficiency",
+   "nbk": "NBK1424",
+   "chapter_title": "Medium-Chain Acyl-Coenzyme A Dehydrogenase Deficiency Individuals with medium-chain acyl-coenzyme A dehydrogenase (MCAD) deficiency typically appear normal at b",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 43,
+   "condition": "Classic congenital adrenal hyperplasia (21-OH)",
+   "nbk": "NBK1171",
+   "chapter_title": "21-Hydroxylase-Deficient Congenital Adrenal Hyperplasia 21-hydroxylase deficiency (21-OHD) is the most common cause of congenital adrenal hyperplasia (CAH), a f",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 45,
+   "condition": "X-linked adrenoleukodystrophy",
+   "nbk": "NBK1315",
+   "chapter_title": "X-Linked Adrenoleukodystrophy X-linked adrenoleukodystrophy (X-ALD) involves the central or peripheral nervous system and the adrenal cortex. The nervous system",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 47,
+   "condition": "KCNQ2-related disorders",
+   "nbk": "NBK32534",
+   "chapter_title": "KCNQ2-Related Disorders KCNQ2-related disorders represent a continuum of overlapping neonatal epileptic phenotypes ranging from self-limited familial neonatal e",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 49,
+   "condition": "Smith-Lemli-Opitz syndrome",
+   "nbk": "NBK1143",
+   "chapter_title": "Smith-Lemli-Opitz Syndrome Smith-Lemli-Opitz syndrome (SLOS) is a congenital multiple-anomaly / cognitive impairment syndrome caused by an abnormality in choles",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 51,
+   "condition": "Classical Ehlers-Danlos syndrome",
+   "nbk": "NBK1244",
+   "chapter_title": "Classic Ehlers-Danlos Syndrome Classic Ehlers-Danlos syndrome (cEDS) is a heritable connective tissue disorder characterized by skin hyperextensibility, atrophi",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 53,
+   "condition": "Autosomal recessive polycystic kidney disease",
+   "nbk": "NBK1326",
+   "chapter_title": "Autosomal Recessive Polycystic Kidney Disease – PKHD1 Autosomal recessive polycystic kidney disease – PKHD1 (ARPKD-PKHD1) is characterized by primary involvemen",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 55,
+   "condition": "Childhood-onset mitochondrial respiratory chain disorders",
+   "nbk": "NBK1224",
+   "chapter_title": "Primary Mitochondrial Disorders Overview The purpose of this overview is to: 1.. Describe the clinical characteristics of primary mitochondrial disorders. 2.. P",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 57,
+   "condition": "Usher syndrome",
+   "nbk": "NBK1341",
+   "chapter_title": "Usher Syndrome Type II Usher syndrome type II (USH2) is characterized by the following: Congenital, bilateral sensorineural hearing loss that is mild to moderat",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 59,
+   "condition": "Phenylketonuria (PAH deficiency)",
+   "nbk": "NBK1504",
+   "chapter_title": "Phenylalanine Hydroxylase Deficiency The phenotypes in individuals with phenylalanine hydroxylase (PAH) deficiency include PAH deficiency treated from birth and",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 60,
+   "condition": "Smith-Magenis syndrome",
+   "nbk": "NBK1310",
+   "chapter_title": "Smith-Magenis Syndrome Smith-Magenis syndrome (SMS) is characterized by distinctive physical features (particularly coarse facial features that progress with ag",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 61,
+   "condition": "Biotinidase deficiency",
+   "nbk": "NBK1322",
+   "chapter_title": "Biotinidase Deficiency Individuals with biotinidase deficiency who are diagnosed before they have developed symptoms (e.g., by newborn screening) and who are tr",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 62,
+   "condition": "Pompe disease",
+   "nbk": "NBK1261",
+   "chapter_title": "Pompe Disease Pompe disease can be classified by age of onset, organ involvement, severity, and rate of progression into infantile-onset Pompe disease (IOPD) (i",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 63,
+   "condition": "Classic galactosemia",
+   "nbk": "NBK1518",
+   "chapter_title": "Classic Galactosemia and Clinical Variant Galactosemia The term \"galactosemia\" refers to disorders of galactose metabolism that include classic galactosemia, cl",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 65,
+   "condition": "Achromatopsia",
+   "nbk": "NBK1418",
+   "chapter_title": "Achromatopsia Achromatopsia is characterized by reduced visual acuity, pendular nystagmus, increased sensitivity to light (photophobia), a small central scotoma",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 67,
+   "condition": "Kabuki syndrome",
+   "nbk": "NBK62111",
+   "chapter_title": "Kabuki Syndrome Kabuki syndrome (KS) is characterized by typical facial features (long palpebral fissures with eversion of the lateral third of the lower eyelid",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 71,
+   "condition": "VLCAD deficiency",
+   "nbk": "NBK6816",
+   "chapter_title": "Very Long-Chain Acyl-Coenzyme A Dehydrogenase Deficiency Deficiency of very long-chain acyl-coenzyme A dehydrogenase (VLCAD), which catalyzes the initial step o",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 74,
+   "condition": "Metachromatic leukodystrophy",
+   "nbk": "NBK1130",
+   "chapter_title": "Arylsulfatase A Deficiency Arylsulfatase A deficiency (also known as metachromatic leukodystrophy or MLD) is characterized by three clinical subtypes: late-infa",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 75,
+   "condition": "Friedreich ataxia",
+   "nbk": "NBK1281",
+   "chapter_title": "Friedreich Ataxia Typical Friedreich ataxia (FRDA) is characterized by progressive ataxia with onset from early childhood to early adulthood with mean age at on",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 76,
+   "condition": "Ataxia-telangiectasia",
+   "nbk": "NBK26468",
+   "chapter_title": "Ataxia-Telangiectasia The phenotypic spectrum of ataxia-telangiectasia (A-T), a multisystem disorder, is a continuum ranging from classic A-T at the severe end ",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 78,
+   "condition": "Waardenburg syndrome",
+   "nbk": "NBK1531",
+   "chapter_title": "Waardenburg Syndrome Type I Waardenburg syndrome type I (WS1) is an auditory-pigmentary disorder comprising congenital sensorineural hearing loss and pigmentary",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 79,
+   "condition": "Leigh syndrome (mtDNA and nuclear)",
+   "nbk": "NBK1173",
+   "chapter_title": "Mitochondrial DNA-Associated Leigh Syndrome Spectrum Mitochondrial DNA-associated Leigh syndrome spectrum (mtDNA-LSS) is part of a continuum of progressive neur",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 80,
+   "condition": "CDKL5 deficiency disorder",
+   "nbk": "NBK602610",
+   "chapter_title": "CDKL5 Deficiency Disorder CDKL5 deficiency disorder (CDD) is a developmental and epileptic encephalopathy (DEE) characterized by severe early-onset intractable ",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 82,
+   "condition": "Severe combined immunodeficiency (SCID)",
+   "nbk": "NBK1410",
+   "chapter_title": "X-Linked Severe Combined Immunodeficiency The phenotypic spectrum of X-linked severe combined immunodeficiency (X-SCID) ranges from typical X-SCID (early-onset ",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 87,
+   "condition": "Hereditary multiple osteochondromas",
+   "nbk": "NBK1235",
+   "chapter_title": "Hereditary Multiple Osteochondromas Hereditary multiple osteochondromas (HMO) (also known as multiple hereditary exostoses [MHE]) is characterized by growths of",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 88,
+   "condition": "Nephronophthisis",
+   "nbk": "NBK368475",
+   "chapter_title": "Nephronophthisis-Related Ciliopathies The purpose of this overview is to: 1.. Briefly describe the clinical characteristics of nephronophthisis-related ciliopat",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 90,
+   "condition": "Beta-thalassemia",
+   "nbk": "NBK1426",
+   "chapter_title": "Beta-Thalassemia Beta-thalassemia (β-thalassemia) has two clinically significant forms, β-thalassemia major and β-thalassemia intermedia, caused by absent or re",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 96,
+   "condition": "Joubert syndrome",
+   "nbk": "NBK1325",
+   "chapter_title": "Joubert Syndrome The purpose of this overview is to: 1.. Briefly describe the clinical characteristics of Joubert syndrome; 2.. Review the genetic causes of Jou",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 100,
+   "condition": "Epidermolysis bullosa (inherited; all types)",
+   "nbk": "NBK1304",
+   "chapter_title": "Dystrophic Epidermolysis Bullosa Dystrophic epidermolysis bullosa (DEB) is characterized by skin fragility manifested by blistering and erosions with minimal tr",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 101,
+   "condition": "Familial hypercholesterolemia",
+   "nbk": "NBK174884",
+   "chapter_title": "Familial Hypercholesterolemia Familial hypercholesterolemia (FH) is characterized by significantly elevated low-density lipoprotein cholesterol (LDL-C) that lea",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 102,
+   "condition": "Multiple endocrine neoplasia type 2",
+   "nbk": "NBK1257",
+   "chapter_title": "Multiple Endocrine Neoplasia Type 2 Multiple endocrine neoplasia type 2 (MEN2) includes the following phenotypes: MEN2A, familial medullary thyroid carcinoma (F",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 103,
+   "condition": "Nonsyndromic hypertrophic cardiomyopathy",
+   "nbk": "NBK1768",
+   "chapter_title": "Nonsyndromic Hypertrophic Cardiomyopathy Overview The purpose of this overview is to: 1.. Define the clinical characteristics of hypertrophic cardiomyopathy (HC",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 104,
+   "condition": "Infantile Krabbe disease",
+   "nbk": "NBK1238",
+   "chapter_title": "Krabbe Disease Individuals with Krabbe disease can present before age 12 months with infantile-onset disease characterized by extreme irritability, feeding diff",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 105,
+   "condition": "Mucopolysaccharidosis type II",
+   "nbk": "NBK1274",
+   "chapter_title": "Mucopolysaccharidosis Type II Mucopolysaccharidosis type II (MPS II; also known as Hunter syndrome) is an X-linked multisystem disorder characterized by glycosa",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 106,
+   "condition": "Guanidinoacetate methyltransferase deficiency",
+   "nbk": "NBK3794",
+   "chapter_title": "Creatine Deficiency Disorders The creatine deficiency disorders (CDDs), inborn errors of creatine metabolism and transport, comprise three disorders: the creati",
+   "title_matches_condition_or_gene": false
+  },
+  {
+   "rank": 107,
+   "condition": "Maple syrup urine disease",
+   "nbk": "NBK1319",
+   "chapter_title": "Maple Syrup Urine Disease Maple syrup urine disease (MSUD) is categorized as classic (severe), intermediate, or intermittent. Neonates with classic MSUD are bor",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 108,
+   "condition": "Homocystinuria due to CBS deficiency",
+   "nbk": "NBK1524",
+   "chapter_title": "Homocystinuria due to Cystathionine Beta-Synthase Deficiency Homocystinuria (HCU) due to cystathionine beta-synthase (CBS) deficiency (HCU-CBS deficiency) is ch",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 109,
+   "condition": "Tyrosinemia type I",
+   "nbk": "NBK1515",
+   "chapter_title": "Tyrosinemia Type I Untreated tyrosinemia type I usually presents either in young infants with severe liver involvement or later in the first year with liver dys",
+   "title_matches_condition_or_gene": true
+  },
+  {
+   "rank": 110,
+   "condition": "Propionic acidemia",
+   "nbk": "NBK92946",
+   "chapter_title": "Propionic Acidemia The spectrum of propionic acidemia (PA) ranges from neonatal onset to late-onset disease. Neonatal-onset PA, the most common form, is charact",
+   "title_matches_condition_or_gene": true
+  }
+ ]
+}

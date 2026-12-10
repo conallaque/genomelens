@@ -1,0 +1,177 @@
+{
+ "schema": "identifier_table_releases/1",
+ "tables": {
+  "data/allele_reconciliation.tsv": {
+   "kind": "derived",
+   "builder": "tools/builders/build_allele_reconciliation.py",
+   "derived_from": [
+    "data/carrier_coordinates.tsv",
+    "data/clinvar_named_variants.tsv",
+    "data/dbsnp_alleles.tsv",
+    "data/hla_tag_plus_strand_ref.tsv",
+    "data/pgx_plus_strand_ref.tsv",
+    "data/rsid_gene_map.tsv",
+    "data/snp_database.json"
+   ],
+   "source": "The program's stored alleles compared with those tables.",
+   "release": "derived",
+   "basis": "Its release is that of the tables it is derived from, each listed in this section."
+  },
+  "data/carrier_coordinates.tsv": {
+   "kind": "hand-edited",
+   "source": "dbSNP SPDI positions and alleles, left-aligned and checked against reference/genome/GRCh38.fa by core/variant_norm.py.",
+   "release": "unknown, rebuild needed",
+   "basis": "No builder is committed (its header says so), so the dbSNP release the SPDI strings came from was not recorded and cannot be recovered. Last changed by commit ea457939 on 2026-11-13. A rebuild needs a builder first."
+  },
+  "data/clinvar_named_variants.tsv": {
+   "kind": "built",
+   "builder": "tools/builders/refresh_clinvar_variants.py",
+   "source": "ClinVar through NCBI E-utilities (esearch and esummary, db=clinvar), with dbSNP esummary for the alleles.",
+   "release": "unknown, rebuild needed",
+   "basis": "No release of the source was recorded when it was written, and none can be recovered from the file. Last changed by commit b6db0803 on 2026-11-24, so it reflects ClinVar as of that day or earlier. A review on 2026-11-28 found one classification (VCV 4288) that differs from ClinVar's current one; the row is unchanged here. The next run of the builder records the release."
+  },
+  "data/coordinate_quality.tsv": {
+   "kind": "derived",
+   "builder": "tools/audit/audit_coordinate_quality.py",
+   "derived_from": [
+    "data/carrier_coordinates.tsv",
+    "data/clinvar_named_variants.tsv",
+    "data/dbsnp_alleles.tsv",
+    "data/hla_tag_plus_strand_ref.tsv",
+    "data/pgx_plus_strand_ref.tsv",
+    "data/snp_database.json"
+   ],
+   "source": "The program's stored coordinates compared with those tables.",
+   "release": "derived",
+   "basis": "Its release is that of the tables it is derived from, each listed in this section."
+  },
+  "data/curated_indel_coordinates.tsv": {
+   "kind": "hand-edited",
+   "source": "Canonical left-aligned GRCh38 positions and alleles for curated insertion and deletion rows, REF-checked against the GRCh38 assembly by core/variant_norm.py (2026-12-03).",
+   "release": "unknown, rebuild needed",
+   "basis": "No builder is committed; the dbSNP release the positions were taken from was not recorded and cannot be recovered. The REF of each row was verified against reference/genome/GRCh38.fa on 2026-12-03 (tests/unit/test_curated_indel_coordinates_e_298.py repeats that check where a public GRCh38 FASTA is named). A rebuild needs a builder first."
+  },
+  "data/curated_row_orientation.tsv": {
+   "kind": "derived",
+   "builder": "tools/builders/build_curated_row_orientation.py",
+   "derived_from": [
+    "data/curated_site_frequencies.tsv",
+    "data/rsid_grch38_coordinates.tsv",
+    "data/snp_database.json"
+   ],
+   "source": "Each curated row's letters against dbSNP's GRCh38 plus-strand alleles; the gene's strand, where the rule needs it, from NCBI Variation API refsnp records read 2026-11-30 (bytes and SHA-256 per record in the table).",
+   "release": "derived",
+   "basis": "Its release is that of the tables it is derived from, each listed in this section; the refsnp records are dbSNP as served on 2026-11-30."
+  },
+  "data/curated_site_frequencies.tsv": {
+   "kind": "self-describing",
+   "builder": "tools/builders/build_curated_site_frequencies.py",
+   "columns": [
+    "source"
+   ],
+   "source": "Ensembl REST /variation/homo_sapiens?pops=1: 1000 Genomes phase 3 allele frequencies (all 2,504 people; Europeans), or gnomAD genomes or exomes where 1000 Genomes lists none, per GRCh38 plus-strand letter.",
+   "release": "per row",
+   "basis": "Each row's `source` column names the dataset its frequencies come from (1000 Genomes phase 3 is a fixed release; the gnomAD version is not recorded), and the header line names the day they were retrieved; the Ensembl release is not recorded."
+  },
+  "data/dbsnp_alleles.tsv": {
+   "kind": "built",
+   "builder": "tools/builders/refresh_dbsnp_alleles.py",
+   "source": "dbSNP through NCBI E-utilities (esummary, db=snp) and the refsnp API: the GRCh38 position, REF and ALTs of each rsID.",
+   "release": "unknown, rebuild needed",
+   "basis": "No release of the source was recorded when it was written, and none can be recovered from the file. The builder's list of GRCh38 accessions is labeled \"as of dbSNP b157\", which is a check on the accessions and not a record of the build the rows came from. Last changed by commit 40adef8c on 2026-11-11. The next run of the builder records the release."
+  },
+  "data/dbsnp_alleles_extra.json": {
+   "kind": "self-describing",
+   "json_keys": [
+    "source"
+   ],
+   "source": "Ensembl REST /variation/human/{rsid}, GRCh38 allele strings.",
+   "release": "per file",
+   "basis": "Its `source` key names the service and the day the alleles were retrieved; the Ensembl release is not recorded."
+  },
+  "data/hla_tag_plus_strand_ref.tsv": {
+   "kind": "hand-edited",
+   "source": "The plus-strand reference base of each HLA tag rsID.",
+   "release": "unknown, rebuild needed",
+   "basis": "No file, header or builder says which reference or database release the bases were read from. Last changed by commit 3298208d on 2026-09-08."
+  },
+  "data/multiallelic_intent.tsv": {
+   "kind": "derived",
+   "builder": "tools/builders/resolve_multiallelic_intent.py",
+   "derived_from": [
+    "data/allele_reconciliation.tsv",
+    "data/carrier_coordinates.tsv",
+    "data/clinvar_named_variants.tsv",
+    "data/dbsnp_alleles.tsv",
+    "data/snp_database.json"
+   ],
+   "source": "Which ALT of a multiallelic site each stored allele stands for.",
+   "release": "derived",
+   "basis": "Its release is that of the tables it is derived from, each listed in this section."
+  },
+  "data/pgx_plus_strand_ref.tsv": {
+   "kind": "hand-edited",
+   "source": "The plus-strand reference base of each pharmacogene rsID.",
+   "release": "unknown, rebuild needed",
+   "basis": "No file, header or builder says which reference or database release the bases were read from. Last changed by commit 5c1e7846 on 2026-11-24."
+  },
+  "data/ref_alt_swap_classification.tsv": {
+   "kind": "derived",
+   "builder": "tools/audit/classify_ref_alt_swaps.py",
+   "derived_from": [
+    "data/allele_reconciliation.tsv",
+    "data/clinvar_named_variants.tsv",
+    "data/dbsnp_alleles.tsv",
+    "data/snp_database.json"
+   ],
+   "source": "How each stored allele that equals the reference base is classified.",
+   "release": "derived",
+   "basis": "Its release is that of the tables it is derived from, each listed in this section."
+  },
+  "data/rsid_gene_map.tsv": {
+   "kind": "built",
+   "builder": "tools/builders/refresh_rsid_map.py",
+   "source": "dbSNP through NCBI E-utilities (esummary, db=snp): the genes each rsID lies in.",
+   "release": "unknown, rebuild needed",
+   "basis": "No release of the source was recorded when it was written, and none can be recovered from the file. Last changed by commit 5c1e7846 on 2026-11-24. The next run of the builder records the release."
+  },
+  "data/rsid_grch37_reference_bases.tsv": {
+   "kind": "derived",
+   "builder": "tools/builders/build_grch37_reference_bases.py",
+   "derived_from": [
+    "data/rsid_grch38_coordinates.tsv"
+   ],
+   "source": "The GRCh37 base at each GRCh37 placement in the coordinate registry, read from the UCSC hg19 sequence.",
+   "release": "derived",
+   "basis": "Its rsIDs, GRCh37 positions and registry REF come from the coordinate registry, whose release is listed in this section. The bases come from a fixed assembly (UCSC hg19, GRCh37), whose archive SHA-256 and chr1 length the file's header records."
+  },
+  "data/rsid_grch38_coordinates.tsv": {
+   "kind": "self-describing",
+   "builder": "tools/builders/build_rsid_coordinates.py",
+   "columns": [
+    "source",
+    "source_version",
+    "source_accession",
+    "source_build"
+   ],
+   "source": "dbSNP esummary, by rsID.",
+   "release": "per row",
+   "basis": "Each row names its source, the version (a date) it was read on, the RefSeq accession and the build, in the columns listed here."
+  },
+  "data/snp_database.json": {
+   "kind": "hand-edited",
+   "source": "Hand-curated rows keyed by dbSNP rsID; the alleles are checked against data/dbsnp_alleles.tsv by core/allele_audit.py.",
+   "release": "unknown, rebuild needed",
+   "basis": "No dbSNP build is recorded for its rsIDs or alleles. The rows are edited by hand and often (last by commit ffd3f17f on 2026-11-27), so a single release would not describe the file; its alleles are checked against data/dbsnp_alleles.tsv, whose release is the one to establish."
+  },
+  "data/strand_register.tsv": {
+   "kind": "self-describing",
+   "columns": [
+    "basis"
+   ],
+   "source": "The plus-strand reference and alternate letters of the rsIDs whose genotype is read once on the plus strand when a file is parsed and, where there is one, the coding-strand change they stand for.",
+   "release": "per row",
+   "basis": "Each row's `basis` column names the dbSNP build its two letters were read from (build 157, GRCh38 plus strand); the table was written by hand (no builder is committed), and `tests/unit/test_genotype_strand.py` checks the letters against the committed `data/dbsnp_alleles.tsv`."
+  }
+ }
+}

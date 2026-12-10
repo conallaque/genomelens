@@ -1,0 +1,1880 @@
+{
+ "_about": "The allele frequencies of the variants in the program's PheWAS trait models (risk/phewas.py), Mendelian randomization instruments (risk/mendelian_randomization.py) and genetic-age panels (wellness/genetic_age.py), read against the observed European frequency of the listed effect allele in 1000 Genomes phase 3, and what was done about each gap (ledger E-163, decision D-P3-15). Aggregate allele frequencies only; no genotype is stored.",
+ "rule": {
+  "flagged_gap_above": 0.1,
+  "swap_suspect_when_af_within": 0.05,
+  "of_one_minus_observed": true,
+  "decided_after_the_numbers": "a flagged entry that is not swap-suspect gets the observed European frequency (rounded to 2 decimals, 3 below 0.10); a swap-suspect entry is a letter or sign question the frequency cannot settle, so it is corrected only where the published direction is certain and otherwise listed as open and left as it is FOLLOW-UP 2026-11-26: six of the eight open entries were settled from the GWAS Catalog's reported effect allele and direction (the `evidence` of each row); two remain open with a `catalog_note`. FOLLOW-UP 2026-11-27 (E-170): of the five `unscorable` entries three were dead letters (a letter that no genotype carries, with its weight still in the expected score): rs143384 is corrected to G, the allele the catalog says raises height, and rs2810226 and rs10925130, which the catalog does not list at all, are removed from the PheWAS table (status `removed`); an insertion (rs1799750) and an rsID dbSNP withdrew (rs909241) stay unscorable."
+ },
+ "source": {
+  "samples": "IGSR 1000 Genomes phase 3, release 20130502, 2,504 samples, GRCh37; the INFO field EUR_AF (503 European samples)",
+  "how": "tabix range requests of https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/release/20130502/ALL.chr<N>.phase3_shapeit2_mvncall_integrated_v5b.20130502.genotypes.vcf.gz at the GRCh37 position of each rsID from data/rsid_grch38_coordinates.tsv (original_pos); the effect allele's frequency is EUR_AF of the ALT that equals it, or one minus the ALT frequencies when it is the REF base",
+  "measured": "2026-11-25",
+  "bytes_received": "about 113 MB",
+  "catalog": "GWAS Catalog REST API v2, https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=<rsID>, read 2026-11-26"
+ },
+ "rows": [
+  {
+   "rsid": "rs1042031",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.2,
+   "eur_af_effect_before": 0.2127,
+   "global_af_effect_before": 0.1278,
+   "gap_before": 0.013,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.2
+  },
+  {
+   "rsid": "rs1042522",
+   "tables": [
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.45,
+   "eur_af_effect_before": 0.2853,
+   "global_af_effect_before": 0.4571,
+   "gap_before": 0.165,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.29,
+   "eur_af_effect_now": 0.2853
+  },
+  {
+   "rsid": "rs10455872",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.07,
+   "eur_af_effect_before": 0.0736,
+   "global_af_effect_before": 0.0222,
+   "gap_before": 0.004,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.07
+  },
+  {
+   "rsid": "rs10468017",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.2833,
+   "global_af_effect_before": 0.1927,
+   "gap_before": 0.017,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.3
+  },
+  {
+   "rsid": "rs1051730",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.34,
+   "eur_af_effect_before": 0.3688,
+   "global_af_effect_before": 0.1681,
+   "gap_before": 0.029,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.34
+  },
+  {
+   "rsid": "rs10741657",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.6193,
+   "global_af_effect_before": 0.6923,
+   "gap_before": 0.219,
+   "status": "af_corrected_by_catalog",
+   "effect_now": "G",
+   "af_now": 0.62,
+   "eur_af_other_allele": 0.3807,
+   "evidence": [
+    {
+     "pmid": "29343764",
+     "author": "Jiang",
+     "year": 2018,
+     "accession": "GCST005367",
+     "trait": "vitamin D levels",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "0.031 SD",
+     "risk_frequency": null
+    },
+    {
+     "pmid": "33382404",
+     "author": "Sallinen",
+     "year": 2020,
+     "accession": "GCST012014",
+     "trait": "serum 25-hydroxyvitamin D",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "2.1",
+     "risk_frequency": 0.421
+    }
+   ],
+   "eur_af_effect_now": 0.6193,
+   "note": "the catalog's effect allele and direction agree with the letter and the sign, so the number was the other allele's frequency and is now the measured European one"
+  },
+  {
+   "rsid": "rs10830963",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.2883,
+   "global_af_effect_before": 0.2602,
+   "gap_before": 0.012,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.3
+  },
+  {
+   "rsid": "rs10925130",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.3,
+   "status": "removed",
+   "effect_now": null,
+   "af_now": null,
+   "why": "effect allele G is neither the REF base C nor an ALT ['T'] at this site (its complement is)",
+   "eur_af_of_complement": 0.9463,
+   "catalog_note": "the GWAS Catalog's REST API has no record of this rsID (HTTP 404, 27 November 2026): no association at any trait, so there is no letter to correct it to; the chronotype entry added its weight times twice its frequency to the expected score and never a dose",
+   "removed_in": "E-170 (2026-11-27, found by Lane A's independent re-run of E-164)"
+  },
+  {
+   "rsid": "rs11206510",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.81,
+   "eur_af_effect_before": 0.828,
+   "global_af_effect_before": 0.8982,
+   "gap_before": 0.018,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.81
+  },
+  {
+   "rsid": "rs1137101",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.55,
+   "eur_af_effect_before": 0.4692,
+   "global_af_effect_before": 0.5843,
+   "gap_before": 0.081,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.55
+  },
+  {
+   "rsid": "rs11584700",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.39,
+   "eur_af_effect_before": 0.2286,
+   "global_af_effect_before": 0.1877,
+   "gap_before": 0.161,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.23,
+   "eur_af_effect_now": 0.2286
+  },
+  {
+   "rsid": "rs11591147",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.02,
+   "eur_af_effect_before": 0.0209,
+   "global_af_effect_before": 0.0064,
+   "gap_before": 0.001,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.02
+  },
+  {
+   "rsid": "rs1229984",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.03,
+   "eur_af_effect_before": 0.0288,
+   "global_af_effect_before": 0.1585,
+   "gap_before": 0.001,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.03
+  },
+  {
+   "rsid": "rs12498742",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.74,
+   "eur_af_effect_before": 0.7674,
+   "global_af_effect_before": 0.6999,
+   "gap_before": 0.027,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.74
+  },
+  {
+   "rsid": "rs1333049",
+   "tables": [
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.49,
+   "eur_af_effect_before": 0.4722,
+   "global_af_effect_before": 0.4181,
+   "gap_before": 0.018,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.49
+  },
+  {
+   "rsid": "rs1354034",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.4006,
+   "global_af_effect_before": 0.5559,
+   "gap_before": 0.101,
+   "status": "af_corrected",
+   "effect_now": "T",
+   "af_now": 0.4,
+   "eur_af_effect_now": 0.4006
+  },
+  {
+   "rsid": "rs1378942",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.36,
+   "eur_af_effect_before": 0.3867,
+   "global_af_effect_before": 0.7554,
+   "gap_before": 0.027,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.36
+  },
+  {
+   "rsid": "rs1421085",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.42,
+   "eur_af_effect_before": 0.4324,
+   "global_af_effect_before": 0.2286,
+   "gap_before": 0.012,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.42
+  },
+  {
+   "rsid": "rs143384",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.66,
+   "status": "letter_corrected_by_catalog",
+   "effect_now": "G",
+   "af_now": 0.41,
+   "eur_af_of_complement": 0.5885,
+   "evidence": [
+    {
+     "pmid": "36224396",
+     "author": "Yengo",
+     "year": 2022,
+     "accession": "GCST90245843",
+     "trait": "height",
+     "effect_allele": "A",
+     "direction": "decrease",
+     "beta": "0.0796 SD",
+     "risk_frequency": 0.5795
+    },
+    {
+     "pmid": "34594039",
+     "author": "Sakaue",
+     "year": 2021,
+     "accession": "GCST90018959",
+     "trait": "height",
+     "effect_allele": "G",
+     "direction": "increase",
+     "beta": "0.0573 SD",
+     "risk_frequency": null
+    },
+    {
+     "pmid": "35831902",
+     "author": "Chiou",
+     "year": 2022,
+     "accession": "GCST90131910",
+     "trait": "height",
+     "effect_allele": "G",
+     "direction": "increase",
+     "beta": "0.074 SD",
+     "risk_frequency": null
+    },
+    {
+     "pmid": "35399580",
+     "author": "Fernandez-Rhodes",
+     "year": 2022,
+     "accession": "GCST90095033",
+     "trait": "height",
+     "effect_allele": "A",
+     "direction": "decrease",
+     "beta": "0.0502 SD",
+     "risk_frequency": 0.6095
+    }
+   ],
+   "eur_af_effect_now": 0.4115,
+   "note": "the site is A/G on the plus strand and the table's T is the reverse-strand letter for A, which no genotype carries (its dose was 0 for everyone while the expected score kept its term) and which LOWERS height in every catalog association that names it; G raises height (frequency 0.41 in Europeans), so the entry names G with the table's own weight and the observed frequency (ledger E-170, found by Lane A's independent re-run of E-164)"
+  },
+  {
+   "rsid": "rs17042171",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.2,
+   "eur_af_effect_before": 0.1551,
+   "global_af_effect_before": 0.2552,
+   "gap_before": 0.045,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.2
+  },
+  {
+   "rsid": "rs17178006",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.9185,
+   "global_af_effect_before": 0.973,
+   "gap_before": 0.518,
+   "status": "af_corrected",
+   "effect_now": "T",
+   "af_now": 0.92,
+   "eur_af_effect_now": 0.9185
+  },
+  {
+   "rsid": "rs17249754",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.85,
+   "eur_af_effect_before": 0.8559,
+   "global_af_effect_before": 0.7905,
+   "gap_before": 0.006,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.85
+  },
+  {
+   "rsid": "rs17321515",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.4592,
+   "global_af_effect_before": 0.4798,
+   "gap_before": 0.059,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.4
+  },
+  {
+   "rsid": "rs17782313",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.24,
+   "eur_af_effect_before": 0.2396,
+   "global_af_effect_before": 0.24,
+   "gap_before": 0.0,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.24
+  },
+  {
+   "rsid": "rs179247",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.6,
+   "eur_af_effect_before": 0.497,
+   "global_af_effect_before": 0.3902,
+   "gap_before": 0.103,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.5,
+   "eur_af_effect_now": 0.497
+  },
+  {
+   "rsid": "rs1799750",
+   "tables": [
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "INS",
+   "af_before": 0.5,
+   "status": "unscorable",
+   "why": "no phase 3 record at that position",
+   "effect_now": "INS",
+   "af_now": 0.5
+  },
+  {
+   "rsid": "rs1799884",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.16,
+   "eur_af_effect_before": 0.1779,
+   "global_af_effect_before": 0.1669,
+   "gap_before": 0.018,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.16
+  },
+  {
+   "rsid": "rs1799941",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.27,
+   "eur_af_effect_before": 0.2555,
+   "global_af_effect_before": 0.0988,
+   "gap_before": 0.015,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.27
+  },
+  {
+   "rsid": "rs1799945",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.16,
+   "eur_af_effect_before": 0.172,
+   "global_af_effect_before": 0.0731,
+   "gap_before": 0.012,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.16
+  },
+  {
+   "rsid": "rs1800012",
+   "tables": [
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.2,
+   "eur_af_effect_before": 0.1889,
+   "global_af_effect_before": 0.0911,
+   "gap_before": 0.011,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.2
+  },
+  {
+   "rsid": "rs1800497",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.41,
+   "eur_af_effect_before": 0.1879,
+   "global_af_effect_before": 0.3257,
+   "gap_before": 0.222,
+   "status": "af_corrected",
+   "effect_now": "A",
+   "af_now": 0.19,
+   "eur_af_effect_now": 0.1879
+  },
+  {
+   "rsid": "rs1800562",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.06,
+   "eur_af_effect_before": 0.0427,
+   "global_af_effect_before": 0.0126,
+   "gap_before": 0.017,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.06
+  },
+  {
+   "rsid": "rs1800629",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.16,
+   "eur_af_effect_before": 0.1342,
+   "global_af_effect_before": 0.0903,
+   "gap_before": 0.026,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.16
+  },
+  {
+   "rsid": "rs1800795",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.43,
+   "eur_af_effect_before": 0.4155,
+   "global_af_effect_before": 0.1412,
+   "gap_before": 0.015,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.43
+  },
+  {
+   "rsid": "rs1800955",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.45,
+   "eur_af_effect_before": 0.5885,
+   "global_af_effect_before": 0.5942,
+   "gap_before": 0.139,
+   "status": "open_letter_unverified",
+   "effect_now": "T",
+   "af_now": 0.45,
+   "eur_af_other_allele": 0.4115,
+   "note": "the table's af matches the OTHER allele's European frequency: the letter (or the sign) may be wrong; the frequency cannot say which, the source paper can",
+   "catalog_note": "Not settled. The GWAS Catalog holds no association of rs1800955 (DRD4 -521) with risk tolerance or any risk trait, and Karlsson Linner 2019 does not list it. A candidate-gene entry: re-source it or drop it."
+  },
+  {
+   "rsid": "rs1801133",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.31,
+   "eur_af_effect_before": 0.3648,
+   "global_af_effect_before": 0.2454,
+   "gap_before": 0.055,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.31
+  },
+  {
+   "rsid": "rs1801198",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.6,
+   "eur_af_effect_before": 0.4284,
+   "global_af_effect_before": 0.4203,
+   "gap_before": 0.172,
+   "status": "open_letter_unverified",
+   "effect_now": "G",
+   "af_now": 0.6,
+   "eur_af_other_allele": 0.5716,
+   "note": "the table's af matches the OTHER allele's European frequency: the letter (or the sign) may be wrong; the frequency cannot say which, the source paper can",
+   "catalog_note": "Not settled. Hazra 2009 (PMID 19744961), the entry's cited source, reports genome-wide significant plasma vitamin B12 loci at FUT2 (19q13), 6p21, 10p12 and 11q11 in its abstract, not TCN2; the GWAS Catalog holds no serum B12 association for rs1801198, only a holo-transcobalamin protein level (Pietzner 2021, PMID 34648354: effect allele C, a decrease). A candidate-gene entry its source does not list: re-source it or drop it."
+  },
+  {
+   "rsid": "rs1801222",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.6,
+   "eur_af_effect_before": 0.7107,
+   "global_af_effect_before": 0.7993,
+   "gap_before": 0.111,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.71,
+   "eur_af_effect_now": 0.7107
+  },
+  {
+   "rsid": "rs1801252",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.15,
+   "eur_af_effect_before": 0.1272,
+   "global_af_effect_before": 0.1777,
+   "gap_before": 0.023,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.15
+  },
+  {
+   "rsid": "rs1801260",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.3052,
+   "global_af_effect_before": 0.2296,
+   "gap_before": 0.005,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.3
+  },
+  {
+   "rsid": "rs1864163",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.7296,
+   "global_af_effect_before": 0.762,
+   "gap_before": 0.43,
+   "status": "af_corrected_by_catalog",
+   "effect_now": "G",
+   "af_now": 0.73,
+   "eur_af_other_allele": 0.2704,
+   "evidence": [
+    {
+     "pmid": "18193043",
+     "author": "Willer",
+     "year": 2008,
+     "accession": "GCST000135",
+     "trait": "HDL cholesterol",
+     "effect_allele": "G",
+     "direction": "increase",
+     "beta": "4.12 mg/dl",
+     "risk_frequency": 0.8
+    }
+   ],
+   "eur_af_effect_now": 0.7296,
+   "note": "the catalog's effect allele and direction agree with the letter and the sign, so the number was the other allele's frequency and is now the measured European one"
+  },
+  {
+   "rsid": "rs2069837",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.1,
+   "eur_af_effect_before": 0.0895,
+   "global_af_effect_before": 0.1198,
+   "gap_before": 0.011,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.1
+  },
+  {
+   "rsid": "rs2070744",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.38,
+   "eur_af_effect_before": 0.4384,
+   "global_af_effect_before": 0.2344,
+   "gap_before": 0.058,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.38
+  },
+  {
+   "rsid": "rs2153960",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.6421,
+   "global_af_effect_before": 0.4762,
+   "gap_before": 0.242,
+   "status": "af_corrected_by_catalog",
+   "effect_now": "A",
+   "af_now": 0.64,
+   "eur_af_other_allele": 0.3579,
+   "evidence": [
+    {
+     "pmid": "39789286",
+     "author": "Loya",
+     "year": 2025,
+     "accession": "GCST90468078",
+     "trait": "IGF-1",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "0.0419 SD",
+     "risk_frequency": 0.713
+    },
+    {
+     "pmid": "27329260",
+     "author": "Teumer",
+     "year": 2016,
+     "accession": "GCST90102623",
+     "trait": "serum IGF-1",
+     "effect_allele": "A",
+     "direction": "(not given)",
+     "beta": "-",
+     "risk_frequency": 0.69
+    }
+   ],
+   "eur_af_effect_now": 0.6421,
+   "note": "the catalog's effect allele and direction agree with the letter and the sign, so the number was the other allele's frequency and is now the measured European one"
+  },
+  {
+   "rsid": "rs2227831",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.27,
+   "eur_af_effect_before": 0.0457,
+   "global_af_effect_before": 0.0144,
+   "gap_before": 0.224,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.046,
+   "eur_af_effect_now": 0.0457
+  },
+  {
+   "rsid": "rs2228145",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.43,
+   "eur_af_effect_before": 0.3598,
+   "global_af_effect_before": 0.2931,
+   "gap_before": 0.07,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.43
+  },
+  {
+   "rsid": "rs2229616",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.02,
+   "eur_af_effect_before": 0.007,
+   "global_af_effect_before": 0.0162,
+   "gap_before": 0.013,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.02
+  },
+  {
+   "rsid": "rs2230806",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.41,
+   "eur_af_effect_before": 0.7575,
+   "global_af_effect_before": 0.5603,
+   "gap_before": 0.347,
+   "status": "af_corrected",
+   "effect_now": "C",
+   "af_now": 0.76,
+   "eur_af_effect_now": 0.7575
+  },
+  {
+   "rsid": "rs2231142",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.11,
+   "eur_af_effect_before": 0.0944,
+   "global_af_effect_before": 0.1194,
+   "gap_before": 0.016,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.11
+  },
+  {
+   "rsid": "rs2275035",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.7207,
+   "global_af_effect_before": 0.644,
+   "gap_before": 0.321,
+   "status": "af_corrected",
+   "effect_now": "C",
+   "af_now": 0.72,
+   "eur_af_effect_now": 0.7207
+  },
+  {
+   "rsid": "rs2282679",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.28,
+   "eur_af_effect_before": 0.2465,
+   "global_af_effect_before": 0.2021,
+   "gap_before": 0.034,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.28
+  },
+  {
+   "rsid": "rs2562784",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.55,
+   "eur_af_effect_before": 0.2664,
+   "global_af_effect_before": 0.3371,
+   "gap_before": 0.284,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.27,
+   "eur_af_effect_now": 0.2664
+  },
+  {
+   "rsid": "rs2651899",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.51,
+   "eur_af_effect_before": 0.4254,
+   "global_af_effect_before": 0.5292,
+   "gap_before": 0.085,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.51
+  },
+  {
+   "rsid": "rs2736100",
+   "tables": [
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.51,
+   "eur_af_effect_before": 0.499,
+   "global_af_effect_before": 0.4846,
+   "gap_before": 0.011,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.51
+  },
+  {
+   "rsid": "rs2802292",
+   "tables": [
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.32,
+   "eur_af_effect_before": 0.4334,
+   "global_af_effect_before": 0.5312,
+   "gap_before": 0.113,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.43,
+   "eur_af_effect_now": 0.4334
+  },
+  {
+   "rsid": "rs2810226",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.55,
+   "status": "removed",
+   "effect_now": null,
+   "af_now": null,
+   "why": "effect allele T is neither the REF base A nor an ALT ['G'] at this site (its complement is)",
+   "eur_af_of_complement": 1.0,
+   "catalog_note": "the GWAS Catalog's REST API has no record of this rsID (HTTP 404, 27 November 2026): no association at any trait, so there is no letter to correct it to; the SBP entry added its weight times twice its frequency to the expected score and never a dose",
+   "removed_in": "E-170 (2026-11-27, found by Lane A's independent re-run of E-164)"
+  },
+  {
+   "rsid": "rs2814778",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.005,
+   "eur_af_effect_before": 0.006,
+   "global_af_effect_before": 0.2664,
+   "gap_before": 0.001,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.005
+  },
+  {
+   "rsid": "rs2943641",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.62,
+   "eur_af_effect_before": 0.6262,
+   "global_af_effect_before": 0.7508,
+   "gap_before": 0.006,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.62
+  },
+  {
+   "rsid": "rs2954029",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.55,
+   "eur_af_effect_before": 0.4483,
+   "global_af_effect_before": 0.405,
+   "gap_before": 0.102,
+   "status": "letter_corrected_by_catalog",
+   "effect_now": "A",
+   "af_now": 0.55,
+   "eur_af_other_allele": 0.5517,
+   "evidence": [
+    {
+     "pmid": "29507422",
+     "author": "Hoffmann",
+     "year": 2018,
+     "accession": "GCST007142",
+     "trait": "triglycerides",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "0.083 SD",
+     "risk_frequency": null
+    },
+    {
+     "pmid": "30926973",
+     "author": "Bentley",
+     "year": 2019,
+     "accession": "GCST008702",
+     "trait": "triglyceride levels",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "0.0298 SD",
+     "risk_frequency": 0.5312
+    },
+    {
+     "pmid": "24097068",
+     "author": "Willer",
+     "year": 2013,
+     "accession": "GCST002216",
+     "trait": "triglycerides",
+     "effect_allele": "T",
+     "direction": "decrease",
+     "beta": "0.076 mg/dL",
+     "risk_frequency": 0.47
+    }
+   ],
+   "eur_af_effect_now": 0.5517,
+   "note": "the catalog's effect allele for a TRIGLYCERIDE-RAISING effect is A (frequency 0.55), the table's own number and sign: the letter was the other allele's"
+  },
+  {
+   "rsid": "rs3135388",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.18,
+   "eur_af_effect_before": 0.1203,
+   "global_af_effect_before": 0.0429,
+   "gap_before": 0.06,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.18
+  },
+  {
+   "rsid": "rs3184504",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.4642,
+   "global_af_effect_before": 0.1474,
+   "gap_before": 0.064,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.4
+  },
+  {
+   "rsid": "rs3798220",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.02,
+   "eur_af_effect_before": 0.0099,
+   "global_af_effect_before": 0.0513,
+   "gap_before": 0.01,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.02
+  },
+  {
+   "rsid": "rs41423247",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.3797,
+   "global_af_effect_before": 0.2546,
+   "gap_before": 0.08,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.3
+  },
+  {
+   "rsid": "rs429358",
+   "tables": [
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.14,
+   "eur_af_effect_before": 0.1551,
+   "global_af_effect_before": 0.1506,
+   "gap_before": 0.015,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.14
+  },
+  {
+   "rsid": "rs4805834",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.6,
+   "eur_af_effect_before": 0.8549,
+   "global_af_effect_before": 0.9301,
+   "gap_before": 0.255,
+   "status": "af_corrected",
+   "effect_now": "C",
+   "af_now": 0.85,
+   "eur_af_effect_now": 0.8549
+  },
+  {
+   "rsid": "rs4926339",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.4195,
+   "global_af_effect_before": 0.2246,
+   "gap_before": 0.019,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.4
+  },
+  {
+   "rsid": "rs5082",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.25,
+   "eur_af_effect_before": 0.3867,
+   "global_af_effect_before": 0.237,
+   "gap_before": 0.137,
+   "status": "af_corrected",
+   "effect_now": "G",
+   "af_now": 0.39,
+   "eur_af_effect_now": 0.3867
+  },
+  {
+   "rsid": "rs524952",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.4,
+   "eur_af_effect_before": 0.4712,
+   "global_af_effect_before": 0.5339,
+   "gap_before": 0.071,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.4
+  },
+  {
+   "rsid": "rs5443",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.31,
+   "eur_af_effect_before": 0.3072,
+   "global_af_effect_before": 0.4922,
+   "gap_before": 0.003,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.31
+  },
+  {
+   "rsid": "rs560887",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.65,
+   "eur_af_effect_before": 0.7008,
+   "global_af_effect_before": 0.887,
+   "gap_before": 0.051,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.65
+  },
+  {
+   "rsid": "rs5882",
+   "tables": [
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.32,
+   "eur_af_effect_before": 0.331,
+   "global_af_effect_before": 0.4661,
+   "gap_before": 0.011,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.32
+  },
+  {
+   "rsid": "rs599839",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.78,
+   "eur_af_effect_before": 0.2217,
+   "global_af_effect_before": 0.3606,
+   "gap_before": 0.558,
+   "status": "letter_corrected",
+   "effect_now": "A",
+   "af_now": 0.78,
+   "eur_af_effect_now": 0.7783,
+   "note": "the listed letter was the minor allele paired with the major allele's frequency and a positive weight; the raising allele is the common one"
+  },
+  {
+   "rsid": "rs602662",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.49,
+   "eur_af_effect_before": 0.4682,
+   "global_af_effect_before": 0.3289,
+   "gap_before": 0.022,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.49
+  },
+  {
+   "rsid": "rs6232",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.07,
+   "eur_af_effect_before": 0.0328,
+   "global_af_effect_before": 0.021,
+   "gap_before": 0.037,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.07
+  },
+  {
+   "rsid": "rs6259",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.12,
+   "eur_af_effect_before": 0.1024,
+   "global_af_effect_before": 0.0653,
+   "gap_before": 0.018,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.12
+  },
+  {
+   "rsid": "rs646776",
+   "tables": [
+    "risk/mendelian_randomization.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.78,
+   "eur_af_effect_before": 0.2127,
+   "global_af_effect_before": 0.2384,
+   "gap_before": 0.567,
+   "status": "letter_corrected",
+   "effect_now": "T",
+   "af_now": 0.78,
+   "eur_af_effect_now": 0.7873,
+   "note": "the listed letter was the minor allele paired with the major allele's frequency and a positive weight; the raising allele is the common one"
+  },
+  {
+   "rsid": "rs6511720",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.1,
+   "eur_af_effect_before": 0.1103,
+   "global_af_effect_before": 0.0917,
+   "gap_before": 0.01,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.1
+  },
+  {
+   "rsid": "rs671",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.002,
+   "eur_af_effect_before": 0.0,
+   "global_af_effect_before": 0.0357,
+   "gap_before": 0.002,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.002
+  },
+  {
+   "rsid": "rs693",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.51,
+   "eur_af_effect_before": 0.4423,
+   "global_af_effect_before": 0.251,
+   "gap_before": 0.068,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.51
+  },
+  {
+   "rsid": "rs7041",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.43,
+   "eur_af_effect_before": 0.4165,
+   "global_af_effect_before": 0.6184,
+   "gap_before": 0.014,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.43
+  },
+  {
+   "rsid": "rs727428",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.5,
+   "eur_af_effect_before": 0.5726,
+   "global_af_effect_before": 0.5158,
+   "gap_before": 0.073,
+   "status": "agrees",
+   "effect_now": "C",
+   "af_now": 0.5
+  },
+  {
+   "rsid": "rs738409",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.23,
+   "eur_af_effect_before": 0.2256,
+   "global_af_effect_before": 0.2622,
+   "gap_before": 0.004,
+   "status": "agrees",
+   "effect_now": "G",
+   "af_now": 0.23
+  },
+  {
+   "rsid": "rs7385804",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.62,
+   "eur_af_effect_before": 0.6223,
+   "global_af_effect_before": 0.6869,
+   "gap_before": 0.002,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.62
+  },
+  {
+   "rsid": "rs7412",
+   "tables": [
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.08,
+   "eur_af_effect_before": 0.0626,
+   "global_af_effect_before": 0.0751,
+   "gap_before": 0.017,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.08
+  },
+  {
+   "rsid": "rs762551",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.65,
+   "eur_af_effect_before": 0.6799,
+   "global_af_effect_before": 0.6298,
+   "gap_before": 0.03,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.65
+  },
+  {
+   "rsid": "rs77924615",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "G",
+   "af_before": 0.2,
+   "eur_af_effect_before": 0.7962,
+   "global_af_effect_before": 0.8431,
+   "gap_before": 0.596,
+   "status": "af_corrected_by_catalog",
+   "effect_now": "G",
+   "af_now": 0.8,
+   "eur_af_other_allele": 0.2038,
+   "evidence": [
+    {
+     "pmid": "39024449",
+     "author": "Verma",
+     "year": 2024,
+     "accession": "GCST90479563",
+     "trait": "creatinine (minimum)",
+     "effect_allele": "G",
+     "direction": "increase",
+     "beta": "0.1282 SD",
+     "risk_frequency": 0.8269
+    },
+    {
+     "pmid": "39024449",
+     "author": "Verma",
+     "year": 2024,
+     "accession": "GCST90479599",
+     "trait": "eGFR (mean)",
+     "effect_allele": "G",
+     "direction": "decrease",
+     "beta": "0.1248 SD",
+     "risk_frequency": 0.8272
+    }
+   ],
+   "eur_af_effect_now": 0.7962,
+   "note": "the catalog's effect allele and direction agree with the letter and the sign, so the number was the other allele's frequency and is now the measured European one"
+  },
+  {
+   "rsid": "rs7799039",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.5,
+   "eur_af_effect_before": 0.4423,
+   "global_af_effect_before": 0.4016,
+   "gap_before": 0.058,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.5
+  },
+  {
+   "rsid": "rs7903146",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "T",
+   "af_before": 0.3,
+   "eur_af_effect_before": 0.3171,
+   "global_af_effect_before": 0.2278,
+   "gap_before": 0.017,
+   "status": "agrees",
+   "effect_now": "T",
+   "af_now": 0.3
+  },
+  {
+   "rsid": "rs855791",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.43,
+   "eur_af_effect_before": 0.3877,
+   "global_af_effect_before": 0.3954,
+   "gap_before": 0.042,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.43
+  },
+  {
+   "rsid": "rs909241",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.55,
+   "status": "unscorable",
+   "why": "no GRCh37 coordinate in the registry",
+   "effect_now": "C",
+   "af_now": 0.55
+  },
+  {
+   "rsid": "rs9320913",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.49,
+   "eur_af_effect_before": 0.5089,
+   "global_af_effect_before": 0.3287,
+   "gap_before": 0.019,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.49
+  },
+  {
+   "rsid": "rs9349379",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.39,
+   "eur_af_effect_before": 0.5994,
+   "global_af_effect_before": 0.6226,
+   "gap_before": 0.209,
+   "status": "af_corrected_by_catalog",
+   "effect_now": "A",
+   "af_now": 0.6,
+   "eur_af_other_allele": 0.4006,
+   "evidence": [
+    {
+     "pmid": "39024449",
+     "author": "Verma",
+     "year": 2024,
+     "accession": "GCST90476338",
+     "trait": "heart rate (mean)",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "0.0206 SD",
+     "risk_frequency": 0.5981
+    },
+    {
+     "pmid": "39024449",
+     "author": "Verma",
+     "year": 2024,
+     "accession": "GCST90476341",
+     "trait": "heart rate (minimum)",
+     "effect_allele": "A",
+     "direction": "increase",
+     "beta": "0.0172 SD",
+     "risk_frequency": 0.5981
+    }
+   ],
+   "eur_af_effect_now": 0.5994,
+   "note": "the catalog's effect allele and direction agree with the letter and the sign, so the number was the other allele's frequency and is now the measured European one"
+  },
+  {
+   "rsid": "rs9420907",
+   "tables": [
+    "risk/phewas.py",
+    "wellness/genetic_age.py"
+   ],
+   "effect_before": "C",
+   "af_before": 0.65,
+   "eur_af_effect_before": 0.1302,
+   "global_af_effect_before": 0.2228,
+   "gap_before": 0.52,
+   "status": "af_corrected",
+   "effect_now": "C",
+   "af_now": 0.13,
+   "eur_af_effect_now": 0.1302
+  },
+  {
+   "rsid": "rs965513",
+   "tables": [
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.34,
+   "eur_af_effect_before": 0.337,
+   "global_af_effect_before": 0.2003,
+   "gap_before": 0.003,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.34
+  },
+  {
+   "rsid": "rs9939609",
+   "tables": [
+    "risk/mendelian_randomization.py",
+    "risk/phewas.py"
+   ],
+   "effect_before": "A",
+   "af_before": 0.42,
+   "eur_af_effect_before": 0.4135,
+   "global_af_effect_before": 0.3401,
+   "gap_before": 0.007,
+   "status": "agrees",
+   "effect_now": "A",
+   "af_now": 0.42
+  }
+ ],
+ "signs": {
+  "_about": "The SIGN of each entry's weight (does the listed letter raise or lower the table's trait?) compared with the effect allele and direction the GWAS Catalog reports for that trait (public REST API v2, read 2026-11-26), for every entry that has a catalog association for its trait with a known effect allele and a stated direction (91 of 142 entries). 78 agree; the first four below were contradicted by every supporting source and are corrected (26 November); the fifth, IL6R rs2228145, was listed as not settled on a wrong reading of the CRP literature and was corrected on 27 November (ledger E-169, after Lane A's independent re-run); the rest are listed as not settled.",
+  "corrected": [
+   {
+    "rsid": "rs1354034",
+    "trait": "Platelets",
+    "tables": [
+     "risk/phewas.py"
+    ],
+    "letter": "T",
+    "sign_before": "+",
+    "sign_now": "-",
+    "why": "T lowers the platelet count in every catalog association for it (11 in one cohort, 0.07 to 0.13 SD, p down to 1e-323) and raises the mean platelet volume",
+    "evidence": [
+     {
+      "pmid": "39024449",
+      "author": "Verma",
+      "year": 2024,
+      "accession": "GCST90476302",
+      "trait": "platelet count (minimum)",
+      "effect_allele": "T",
+      "direction": "decrease",
+      "beta": "0.1278 SD",
+      "risk_frequency": 0.4296
+     },
+     {
+      "pmid": "39024449",
+      "author": "Verma",
+      "year": 2024,
+      "accession": "GCST90480651",
+      "trait": "platelet count (mean)",
+      "effect_allele": "T",
+      "direction": "decrease",
+      "beta": "0.1162 SD",
+      "risk_frequency": 0.5044
+     },
+     {
+      "pmid": "39024449",
+      "author": "Verma",
+      "year": 2024,
+      "accession": "GCST90476296",
+      "trait": "platelet count (maximum)",
+      "effect_allele": "T",
+      "direction": "decrease",
+      "beta": "0.1288 SD",
+      "risk_frequency": 0.4296
+     }
+    ]
+   },
+   {
+    "rsid": "rs1799941",
+    "trait": "Testosterone (men)",
+    "tables": [
+     "risk/phewas.py",
+     "risk/mendelian_randomization.py"
+    ],
+    "mr_exposure": "Genetically predicted serum testosterone (men)",
+    "letter": "A",
+    "sign_before": "-",
+    "sign_now": "+",
+    "why": "the table's trait is total testosterone (ng/dL) and the SHBG-raising allele A raises it; the old sign (and its comment, 'higher SHBG = lower free T') described the free or bioavailable fraction, which A lowers (Ruth 2020)",
+    "evidence": [
+     {
+      "pmid": "34321204",
+      "author": "Harrison",
+      "year": 2021,
+      "accession": "GCST90027095",
+      "trait": "total testosterone",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.76 nmol/L",
+      "risk_frequency": 0.262
+     },
+     {
+      "pmid": "39789286",
+      "author": "Loya",
+      "year": 2025,
+      "accession": "GCST90468103",
+      "trait": "testosterone",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.0616 SD",
+      "risk_frequency": 0.2612
+     },
+     {
+      "pmid": "40229599",
+      "author": "Venkatesh",
+      "year": 2025,
+      "accession": "GCST90483486",
+      "trait": "testosterone",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.0324 SD",
+      "risk_frequency": 0.262
+     },
+     {
+      "pmid": "40316537",
+      "author": "Pagadala",
+      "year": 2025,
+      "accession": "GCST90503313",
+      "trait": "total testosterone",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.1548 SD",
+      "risk_frequency": null
+     }
+    ]
+   },
+   {
+    "rsid": "rs1801222",
+    "trait": "Serum vitamin B12",
+    "tables": [
+     "risk/phewas.py"
+    ],
+    "letter": "G",
+    "sign_before": "-",
+    "sign_now": "+",
+    "why": "G is the higher-B12 allele: it raises B12 in pregnancy, A raises the risk of B12 deficiency anemia, and the effect allele Hazra 2009 reports for CUBN (frequency 0.28, A) lowers B12; the table kept Hazra's sign after changing the letter to the other allele",
+    "evidence": [
+     {
+      "pmid": "42509370",
+      "author": "Liu",
+      "year": 2025,
+      "accession": "GCST90837319",
+      "trait": "vitamin B12 in pregnancy",
+      "effect_allele": "G",
+      "direction": "increase",
+      "beta": "0.1361 SD",
+      "risk_frequency": 0.7961
+     },
+     {
+      "pmid": "39024449",
+      "author": "Verma",
+      "year": 2024,
+      "accession": "GCST90479962",
+      "trait": "other vitamin B12 deficiency anemia",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.1886",
+      "risk_frequency": 0.3043
+     },
+     {
+      "pmid": "19744961",
+      "author": "Hazra",
+      "year": 2009,
+      "accession": "GCST000483",
+      "trait": "folate pathway vitamin levels (B12 locus 10p12)",
+      "effect_allele": "?",
+      "direction": "decrease",
+      "beta": "0.05",
+      "risk_frequency": 0.28
+     }
+    ]
+   },
+   {
+    "rsid": "rs602662",
+    "trait": "Serum vitamin B12",
+    "tables": [
+     "risk/phewas.py"
+    ],
+    "letter": "A",
+    "sign_before": "-",
+    "sign_now": "+",
+    "why": "A raises vitamin B12 at FUT2 in both studies that report a direction",
+    "evidence": [
+     {
+      "pmid": "28334792",
+      "author": "Nongmaithem",
+      "year": 2017,
+      "accession": "GCST004161",
+      "trait": "vitamin B12 levels",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.18 pmol/l",
+      "risk_frequency": null
+     },
+     {
+      "pmid": "19303062",
+      "author": "Tanaka",
+      "year": 2009,
+      "accession": "GCST000358",
+      "trait": "folate pathway vitamin levels (B12, pg/ml)",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "49.77 pg/ml",
+      "risk_frequency": 0.53
+     }
+    ]
+   },
+   {
+    "rsid": "rs2228145",
+    "trait": "C-Reactive Protein, Genetically predicted CRP (chronic inflammation)",
+    "tables": [
+     "risk/phewas.py",
+     "risk/mendelian_randomization.py"
+    ],
+    "mr_exposure": "Genetically predicted CRP (chronic inflammation)",
+    "letter": "C",
+    "sign_before": "+",
+    "sign_now": "-",
+    "why": "C is the Asp358Ala (Ala358) allele of IL6R: it raises circulating IL-6 and REDUCES C-reactive protein, 8.35% per allele (Swerdlow 2012); the catalog's protein-level entry names A, the other allele, as the CRP-raising one (+0.108, risk allele frequency 0.60), and the CRP entry whose allele is not named reports a decrease (Wojcik 2019). E-164 had listed the entry as unsettled on a wrong reading of the CRP literature; found by Lane A's independent re-run (branch lane-a/A37-gwas-check-of-phewas-and-mr-instruments) and confirmed against PubMed and the catalog's REST API on 27 November 2026",
+    "evidence": [
+     {
+      "pmid": "34648354",
+      "author": "Pietzner",
+      "year": 2021,
+      "accession": "GCST90247165",
+      "trait": "C-reactive protein levels",
+      "effect_allele": "A",
+      "direction": "increase",
+      "beta": "0.108 unit",
+      "risk_frequency": 0.6
+     },
+     {
+      "pmid": "31217584",
+      "author": "Wojcik",
+      "year": 2019,
+      "accession": "GCST008055",
+      "trait": "C-reactive protein levels",
+      "effect_allele": "not named",
+      "direction": "decrease",
+      "beta": "0.1092 unit",
+      "risk_frequency": null
+     }
+    ],
+    "literature": [
+     {
+      "pmid": "22421340",
+      "doi": "10.1016/S0140-6736(12)60110-X",
+      "author": "Swerdlow",
+      "year": 2012,
+      "finding": "the IL6R variant rs7529229, which marks the non-synonymous variant rs8192284 (p.Asp358Ala, the same SNP as rs2228145), is associated with higher circulating interleukin-6 (9.45% per allele) and LOWER C-reactive protein (a decrease of 8.35% per allele, 95% CI 7.31 to 9.38) and fibrinogen"
+     }
+    ]
+   }
+  ],
+  "not_settled": [
+   {
+    "rsid": "rs6259",
+    "trait": "Testosterone (men), Genetically predicted serum testosterone (men)",
+    "note": "no catalog association for testosterone or SHBG; the table's own SHBG entry gives A a POSITIVE weight (0.16) while its testosterone entry gives A a negative one: if the SHBG-raising allele raises total testosterone, as rs1799941 does, this sign is inverted too; left until a source says"
+   },
+   {
+    "rsid": "rs602662",
+    "trait": "Folate",
+    "note": "FUT2 is a vitamin B12 locus: according to PubMed, Hazra 2009 (PMID 19744961, DOI 10.1093/hmg/ddp428) found no genome-wide significant locus for plasma folate, and the catalog's folate-pathway entry for this variant is a B12 level in pg/ml; the Folate entry has no support: re-source it or drop it"
+   },
+   {
+    "rsid": "rs727428",
+    "trait": "Estradiol (women)",
+    "note": "mixed: C lowers estradiol in one study (Oppenheimer 2025) and T lowers it in premenopausal women in another (Haas 2022, which implies C raises it); the Testosterone (men) entry (C, +) agrees with the catalog for total testosterone"
+   },
+   {
+    "rsid": "rs7903146",
+    "trait": "HOMA-IR (insulin resistance)",
+    "note": "two of three catalog associations say C raises HOMA-IR (so T lowers it); TCF7L2's T allele acts through insulin secretion and its HOMA-IR effect is small and inconsistent: not changed"
+   },
+   {
+    "rsid": "rs524952",
+    "trait": "Myopia tendency",
+    "note": "a FALSE ALARM of the check: the catalog's 'refractive error' associations run in the opposite direction to 'myopia' (a lower refractive error is more myopic), and the myopia associations agree with the table (A raises it)"
+   },
+   {
+    "rsid": "rs1801198",
+    "trait": "Serum vitamin B12",
+    "note": "see `rows`: open, a candidate-gene entry its source does not list"
+   },
+   {
+    "rsid": "rs1800955",
+    "trait": "Risk tolerance",
+    "note": "see `rows`: open, no catalog association"
+   }
+  ]
+ }
+}

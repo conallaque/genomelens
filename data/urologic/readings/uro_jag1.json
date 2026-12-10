@@ -1,0 +1,72 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_jag1",
+ "record": {
+  "gene": "JAG1",
+  "disease": "Alagille syndrome due to a JAG1 point mutation (ClinGen label; includes deletions in literature)"
+ },
+ "name": "Alagille syndrome (liver, heart and other organs, with kidney involvement in some people), JAG1",
+ "short": "JAG1 Alagille syndrome",
+ "description": {
+  "text": "Alagille syndrome is a dominant condition in which the bile ducts, heart, eyes and skeleton can be affected, to different degrees, and the kidneys are involved in some people. It results from too little working JAG1 protein. In three reported families, adults with a variant had kidney failure without an obvious defect elsewhere.",
+  "claims": [
+   "g5-jag1-01",
+   "g5-jag1-03",
+   "g5-jag1-06"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "why": {
+   "text": "Too little working JAG1 protein (haploinsufficiency) is the cause. In a summary of 233 patients, 72% of the variants were frameshifts and 15% changed splicing, while the missense variants (13%) clustered in the front part of the protein. The screen cannot limit itself to that part, so only truncating and splice-site variants are counted.",
+   "claims": [
+    "g5-jag1-06",
+    "g5-jag1-08"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic truncating or splice-site JAG1 variant",
+   "state": "risk",
+   "headline": "A pathogenic JAG1 variant was found, consistent with Alagille syndrome, which can affect the bile ducts, heart and kidneys.",
+   "text": "One pathogenic JAG1 variant that cuts the protein short or alters a splice site fits the dominant pattern of Alagille syndrome. In a US registry, kidney involvement was found in 73 of 187 people (39%) with a JAG1 variant and kidney information, most often abnormal kidney development, and in 311 of 794 (39.2%) in an international cohort. In three families, 23 adults with a variant had kidney failure with no obvious liver, bile duct, heart, eye or skeletal defect. A clinician needs to confirm this result.",
+   "claims": [
+    "g5-jag1-03",
+    "g5-jag1-04",
+    "g5-jag1-06"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions. Studies disagree on how common they are: gross deletions were 18.5% of JAG1 variants in a Japanese group of 30 people with Alagille syndrome, while total gene deletions were 3 to 7% of 233 patients in an older summary. The two figures count different things.",
+   "claims": [
+    "g5-jag1-07",
+    "g5-jag1-08"
+   ]
+  },
+  {
+   "text": "A JAG1 variant is found in only 60 to 75% of people with a clinical diagnosis of Alagille syndrome, so a result without one does not rule it out.",
+   "claims": [
+    "g5-jag1-08"
+   ]
+  },
+  {
+   "text": "The kidney figures come from registries of people with Alagille syndrome, and the larger cohort was recruited through liver-disease centers, so they cannot show how often a carrier in the general population has kidney disease.",
+   "claims": [
+    "g5-jag1-03",
+    "g5-jag1-04"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER lof_only, four classes. g5-jag1-08 names frameshift (72%) and splicing (15%) changes among 233 patients and g5-jag1-06 states haploinsufficiency; missense is 'reported' in the record (13%, clustered at the 5' end and EGF repeats, g5-jag1-08), a restriction the engine cannot test, so by my rule (any_plp only where the record marks missense 'established') it is left out. COST: 9 of 81 two-star records left out: 6 missense (p.Leu18Arg, p.Leu79Phe, p.Arg184Cys, p.Arg184His, p.Gly386Arg, p.Cys693Tyr: all named Alagille syndrome in ClinVar, so this is a real under-call), start_lost c.3G>A (Alagille-named) and two intron variants, c.886+3A>G (named only for a cardiovascular phenotype) and c.1395+3A>G. To widen, set basis any_plp and delete consequence_in and why; that would also count c.886+3A>G, the one record that is neither Alagille-named nor unspecified and not truncating. Counted without the Alagille name, 3 records: c.2682+1G>T (not provided), c.2270dup (Focal segmental glomerulosclerosis 7 + not provided: a kidney-only name, counted on purpose because g5-jag1-06 documents kidney-only JAG1 haploinsufficiency) and c.1615C>T ('JAG1-related disorder'). DELETIONS: the ClinGen label is 'point mutation' only and the dossier says gross deletions lie outside it; the blind spot carries the conflict kept as stated (18.5% gross deletions among 30 Japanese patients, g5-jag1-07; 3 to 7% total gene deletions among 233, g5-jag1-08; different denominators per the row caveat). cnv_dominant is true, so the builder prints 'deletions not assessed'. STATE risk: the record quotes reduced penetrance for liver disease in relatives (31%, from a secondary source that is in no row), so it is not printed; kidney involvement is 39% (73 of 187, charts selected for renal work-up, g5-jag1-03) and 39.2% (311 of 794, liver-center ascertainment, g5-jag1-04), both printed. 'Renal dysplasia the most common anomaly' is from g5-jag1-03; kidney-only disease is from g5-jag1-06 (23 adults with isolated kidney failure, none with an overt liver, bile duct, heart, eye or skeletal defect). FREQUENCY null."
+}

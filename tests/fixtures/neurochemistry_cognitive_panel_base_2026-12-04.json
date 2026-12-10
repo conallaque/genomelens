@@ -1,0 +1,252 @@
+[
+ {
+  "composite": {
+   "career_neurotype": "Not reported. This module makes no occupational inference. Common neurotransmitter-pathway variants have small average effects and no established predictive value for occupational fit or performance, and presenting them as career guidance would misrepresent the size of the evidence.",
+   "comt_class": "worrier",
+   "meditation_fit": "Not reported. No locus here has been shown to predict which contemplative practice suits a person.",
+   "ssri_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stimulant_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stress_response_profile": "Worrier x unknown - see individual entries."
+  },
+  "findings": [
+   {
+    "action": "Structure high-stakes cognitive work for calm environments. Stress-management practices materially improve performance. Stimulants may over-shoot \u2014 small doses often work better than large.",
+    "category": "Prefrontal Dopamine (COMT axis)",
+    "citation": "Egan 2001 PNAS; Diamond 2007; Meyer-Lindenberg 2006",
+    "confidence": "high",
+    "gene": "COMT",
+    "genotype": "AA",
+    "impact": "informative",
+    "mechanism": "Homozygous Met/Met COMT clears prefrontal dopamine much more slowly. Higher baseline PFC dopamine \u2192 better sustained working memory when calm, but dopamine 'overload' under acute stress \u2192 anxiety, choking under pressure, rumination. Better pain thresholds; often more emotionally reactive.",
+    "name": "COMT Val158Met",
+    "phenotype": "Worrier (Met/Met) \u2014 slow prefrontal dopamine clearance",
+    "rsid": "rs4680"
+   },
+   {
+    "action": "Novelty-seeking is behavioral, not fixed by this variant.",
+    "category": "Reward & Receptor Density",
+    "citation": "Okuyama 2000",
+    "confidence": "moderate",
+    "gene": "DRD4",
+    "genotype": "CC",
+    "impact": "informative",
+    "mechanism": "Lower DRD4 expression.",
+    "name": "DRD4 -521 promoter",
+    "phenotype": "DRD4 -521 C/C \u2014 lower promoter activity",
+    "rsid": "rs1800955"
+   },
+   {
+    "action": "Effect sizes are small and controversial \u2014 do not over-read.",
+    "category": "Serotonin System",
+    "citation": "Hariri 2002; Caspi 2003; meta-analysis debate",
+    "confidence": "low",
+    "gene": "SLC6A4",
+    "genotype": "AA",
+    "impact": "informative",
+    "mechanism": "rs25531 is a partial proxy for the 5-HTTLPR VNTR (which is not on consumer chips). The LA/LG/S polymorphism shifts serotonin transporter expression and has weak, replication-inconsistent associations with depression susceptibility \u00d7 life stress.",
+    "name": "5-HTTLPR proxy (rs25531)",
+    "phenotype": "5-HTT expression variant",
+    "rsid": "rs25531"
+   },
+   {
+    "action": "Small effect; not action-guiding on its own.",
+    "category": "Serotonin System",
+    "citation": "Tsai 2009; multiple candidate-gene studies",
+    "confidence": "low",
+    "gene": "TPH2",
+    "genotype": "GG",
+    "impact": "informative",
+    "mechanism": "TPH2 rate-limits brain serotonin synthesis. rs4570625 T-carriers have modestly altered brain 5-HT levels and some reported associations with anxiety and treatment response.",
+    "name": "TPH2 -703G/T",
+    "phenotype": "TPH2 rs4570625 GG",
+    "rsid": "rs4570625"
+   }
+  ],
+  "genotypes": {
+   "rs1800955": "CC",
+   "rs25531": "AA",
+   "rs4570625": "GG",
+   "rs4680": "AA"
+  }
+ },
+ {
+  "composite": {
+   "career_neurotype": "Not reported. This module makes no occupational inference. Common neurotransmitter-pathway variants have small average effects and no established predictive value for occupational fit or performance, and presenting them as career guidance would misrepresent the size of the evidence.",
+   "comt_class": "middle",
+   "meditation_fit": "Not reported. No locus here has been shown to predict which contemplative practice suits a person.",
+   "ssri_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stimulant_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stress_response_profile": "Val/Met COMT \u2014 the most common genotype at this locus in European-ancestry populations."
+  },
+  "findings": [
+   {
+    "action": "Genuinely favorable for high-performance / high-pressure cognitive work. Handles acute stress well without paying the sustained-cognition tax of Val/Val.",
+    "category": "Prefrontal Dopamine (COMT axis)",
+    "citation": "Egan 2001 PNAS; Diamond 2007; Meyer-Lindenberg 2006",
+    "confidence": "high",
+    "gene": "COMT",
+    "genotype": "AG",
+    "impact": "neutral",
+    "mechanism": "Heterozygous Val/Met is the most common European genotype (~50%). On average, Val/Met carriers score BETTER on complex cognitive tasks under moderate stress than either homozygote (documented heterozygote advantage; Diamond 2007). You retain some Warrior stress-resilience AND some Worrier working-memory sustainment.",
+    "name": "COMT Val158Met",
+    "phenotype": "Adaptive middle (Val/Met) \u2014 heterozygote advantage on cognition",
+    "rsid": "rs4680"
+   },
+   {
+    "action": "Novelty-seeking is behavioral, not fixed by this variant.",
+    "category": "Reward & Receptor Density",
+    "citation": "Okuyama 2000",
+    "confidence": "moderate",
+    "gene": "DRD4",
+    "genotype": "CT",
+    "impact": "informative",
+    "mechanism": "Intermediate DRD4 promoter activity.",
+    "name": "DRD4 -521 promoter",
+    "phenotype": "DRD4 -521 T/C \u2014 intermediate DRD4 expression",
+    "rsid": "rs1800955"
+   },
+   {
+    "action": "Effect sizes are small and controversial \u2014 do not over-read.",
+    "category": "Serotonin System",
+    "citation": "Hariri 2002; Caspi 2003; meta-analysis debate",
+    "confidence": "low",
+    "gene": "SLC6A4",
+    "genotype": "AG",
+    "impact": "informative",
+    "mechanism": "rs25531 is a partial proxy for the 5-HTTLPR VNTR (which is not on consumer chips). The LA/LG/S polymorphism shifts serotonin transporter expression and has weak, replication-inconsistent associations with depression susceptibility \u00d7 life stress.",
+    "name": "5-HTTLPR proxy (rs25531)",
+    "phenotype": "5-HTT expression variant",
+    "rsid": "rs25531"
+   },
+   {
+    "action": "Small effect; not action-guiding on its own.",
+    "category": "Serotonin System",
+    "citation": "Tsai 2009; multiple candidate-gene studies",
+    "confidence": "low",
+    "gene": "TPH2",
+    "genotype": "GT",
+    "impact": "informative",
+    "mechanism": "TPH2 rate-limits brain serotonin synthesis. rs4570625 T-carriers have modestly altered brain 5-HT levels and some reported associations with anxiety and treatment response.",
+    "name": "TPH2 -703G/T",
+    "phenotype": "TPH2 rs4570625 GT",
+    "rsid": "rs4570625"
+   }
+  ],
+  "genotypes": {
+   "rs1800955": "CT",
+   "rs25531": "AG",
+   "rs4570625": "GT",
+   "rs4680": "AG"
+  }
+ },
+ {
+  "composite": {
+   "career_neurotype": "Not reported. This module makes no occupational inference. Common neurotransmitter-pathway variants have small average effects and no established predictive value for occupational fit or performance, and presenting them as career guidance would misrepresent the size of the evidence.",
+   "comt_class": "warrior",
+   "meditation_fit": "Not reported. No locus here has been shown to predict which contemplative practice suits a person.",
+   "ssri_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stimulant_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stress_response_profile": "Warrior x unknown - see individual entries."
+  },
+  "findings": [
+   {
+    "action": "Thrives under moderate/high pressure; can find low-arousal environments unbearable. Prefer variable-intensity work. Stimulants (caffeine, methylphenidate, amphetamine) tend to have stronger cognitive effects than in Met/Met carriers.",
+    "category": "Prefrontal Dopamine (COMT axis)",
+    "citation": "Egan 2001 PNAS; Diamond 2007; Meyer-Lindenberg 2006",
+    "confidence": "high",
+    "gene": "COMT",
+    "genotype": "GG",
+    "impact": "informative",
+    "mechanism": "Homozygous Val158Met = ~3-4\u00d7 COMT enzyme activity in the prefrontal cortex. Lower baseline PFC dopamine, but strong stress resilience and preserved cognition under acute pressure. Reward system needs stimulation gradients; risk-tolerant; often lower anxiety trait but higher sensation-seeking.",
+    "name": "COMT Val158Met",
+    "phenotype": "Warrior (Val/Val) \u2014 fast prefrontal dopamine clearance",
+    "rsid": "rs4680"
+   },
+   {
+    "action": "Novelty-seeking is behavioral, not fixed by this variant.",
+    "category": "Reward & Receptor Density",
+    "citation": "Okuyama 2000",
+    "confidence": "moderate",
+    "gene": "DRD4",
+    "genotype": "TT",
+    "impact": "informative",
+    "mechanism": "Higher DRD4 expression; some link to novelty-seeking and ADHD subphenotypes.",
+    "name": "DRD4 -521 promoter",
+    "phenotype": "DRD4 -521 T/T \u2014 higher promoter activity",
+    "rsid": "rs1800955"
+   },
+   {
+    "action": "Effect sizes are small and controversial \u2014 do not over-read.",
+    "category": "Serotonin System",
+    "citation": "Hariri 2002; Caspi 2003; meta-analysis debate",
+    "confidence": "low",
+    "gene": "SLC6A4",
+    "genotype": "GG",
+    "impact": "informative",
+    "mechanism": "rs25531 is a partial proxy for the 5-HTTLPR VNTR (which is not on consumer chips). The LA/LG/S polymorphism shifts serotonin transporter expression and has weak, replication-inconsistent associations with depression susceptibility \u00d7 life stress.",
+    "name": "5-HTTLPR proxy (rs25531)",
+    "phenotype": "5-HTT expression variant",
+    "rsid": "rs25531"
+   },
+   {
+    "action": "Small effect; not action-guiding on its own.",
+    "category": "Serotonin System",
+    "citation": "Tsai 2009; multiple candidate-gene studies",
+    "confidence": "low",
+    "gene": "TPH2",
+    "genotype": "TT",
+    "impact": "informative",
+    "mechanism": "TPH2 rate-limits brain serotonin synthesis. rs4570625 T-carriers have modestly altered brain 5-HT levels and some reported associations with anxiety and treatment response.",
+    "name": "TPH2 -703G/T",
+    "phenotype": "TPH2 rs4570625 TT",
+    "rsid": "rs4570625"
+   }
+  ],
+  "genotypes": {
+   "rs1800955": "TT",
+   "rs25531": "GG",
+   "rs4570625": "TT",
+   "rs4680": "GG"
+  }
+ },
+ {
+  "composite": {
+   "career_neurotype": "Not reported. This module makes no occupational inference. Common neurotransmitter-pathway variants have small average effects and no established predictive value for occupational fit or performance, and presenting them as career guidance would misrepresent the size of the evidence.",
+   "comt_class": "middle",
+   "meditation_fit": "Not reported. No locus here has been shown to predict which contemplative practice suits a person.",
+   "ssri_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stimulant_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stress_response_profile": "Val/Met COMT \u2014 the most common genotype at this locus in European-ancestry populations."
+  },
+  "findings": [
+   {
+    "action": "Genuinely favorable for high-performance / high-pressure cognitive work. Handles acute stress well without paying the sustained-cognition tax of Val/Val.",
+    "category": "Prefrontal Dopamine (COMT axis)",
+    "citation": "Egan 2001 PNAS; Diamond 2007; Meyer-Lindenberg 2006",
+    "confidence": "high",
+    "gene": "COMT",
+    "genotype": "AG",
+    "impact": "neutral",
+    "mechanism": "Heterozygous Val/Met is the most common European genotype (~50%). On average, Val/Met carriers score BETTER on complex cognitive tasks under moderate stress than either homozygote (documented heterozygote advantage; Diamond 2007). You retain some Warrior stress-resilience AND some Worrier working-memory sustainment.",
+    "name": "COMT Val158Met",
+    "phenotype": "Adaptive middle (Val/Met) \u2014 heterozygote advantage on cognition",
+    "rsid": "rs4680"
+   }
+  ],
+  "genotypes": {
+   "rs4680": "AG"
+  }
+ },
+ {
+  "composite": {
+   "career_neurotype": "Not reported. This module makes no occupational inference. Common neurotransmitter-pathway variants have small average effects and no established predictive value for occupational fit or performance, and presenting them as career guidance would misrepresent the size of the evidence.",
+   "comt_class": "unknown",
+   "meditation_fit": "Not reported. No locus here has been shown to predict which contemplative practice suits a person.",
+   "ssri_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stimulant_response": "Not reported. Common variants at these loci have small average effects measured between groups; they do not predict an individual's response to a medication, a dose, or a stimulant, and this module will not generate one. Medication decisions belong with a prescriber and, where a validated pharmacogenomic marker exists, with the pharmacogenomics section rather than this one.",
+   "stress_response_profile": "Unknown x unknown - see individual entries."
+  },
+  "findings": [],
+  "genotypes": {}
+ }
+]

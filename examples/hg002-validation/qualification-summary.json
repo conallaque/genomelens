@@ -1,0 +1,29 @@
+{
+  "schema": "hg002-qualification-1.0",
+  "code_commit": "4d2fcef",
+  "source": "read directly from qualified_economics in the production run payload; not inferred",
+  "n_results": 36,
+  "by_qualification": {
+    "unresolved": 33,
+    "refused": 3
+  },
+  "bookable": 0,
+  "headline_eligible": 0,
+  "engine_headline": {
+    "evidence_qualified_total": 0,
+    "partially_supported_total": 0,
+    "assumption_driven_total": 0,
+    "scenario_or_synthetic_total": 0,
+    "legacy_unqualified_total": 0,
+    "unresolved_count": 33,
+    "refused_count": 3,
+    "separate_arm_excluded": [
+      {
+        "benefit_id": "benefit:replace:testing",
+        "arm": "replacement_testing",
+        "beneficiary": "payer"
+      }
+    ]
+  },
+  "interpretation": "36 results, zero valuations published. Every result failed at least one evidence gate. This is the economic governance layer behaving as designed, not a gap in it."
+}

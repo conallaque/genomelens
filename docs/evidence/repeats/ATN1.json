@@ -1,0 +1,65 @@
+{
+  "gene": "ATN1",
+  "disease_names": [
+    "Dentatorubral-pallidoluysian atrophy (DRPLA)",
+    "Haw River syndrome (same gene, same repeat)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(CAG)*",
+  "source_motif_and_strand": "GeneReviews counts CAG repeats in ATN1. The catalog also writes CAG (hg38 forward strand), so counts map 1:1. Catalog reference tract is 19 units (57 bp) with CAA-type interruptions near its 5' end (CAGCAACAGCAA...), so the catalog unit count includes interrupting triplets; whether the chapter's counts include them is not stated.",
+  "bands": [
+    [
+      0,
+      5,
+      "indeterminate"
+    ],
+    [
+      6,
+      34,
+      "normal"
+    ],
+    [
+      35,
+      35,
+      "no_consensus"
+    ],
+    [
+      36,
+      47,
+      "reduced_penetrance"
+    ],
+    [
+      48,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, DRPLA (Last Update: September 21, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1491/",
+      "quote": "Normal. 6 to 35 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, DRPLA (Last Update: September 21, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1491/",
+      "quote": "Intermediate. 35 to 47 CAG repeats are reduced in penetrance",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter labels this range Intermediate but describes it as reduced in penetrance with a milder phenotype, so it is banded reduced_penetrance (affected-but-milder), unlike HTT intermediate (non-disease). The chapter's normal (6-35) and intermediate (35-47) ranges both contain 35, so exactly 35 is no_consensus, not rounded into either."
+    },
+    {
+      "source": "GeneReviews, DRPLA (Last Update: September 21, 2023)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1491/",
+      "quote": "Pathogenic (full penetrance). 48 to 93 CAG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. 93 is the largest reported allele, not a stated ceiling; the top band is open-ended because no source sets an upper limit."
+    }
+  ],
+  "caveats": "Intermediate-range (35-47) alleles are unstable on transmission and can expand into the full-penetrance range in the next generation (chapter: very rare). The chapter reports one person with 51 CAG who was asymptomatic at age 81, so 48+ is fully penetrant with at least one documented exception. Counts below 6 are not described by the chapter, hence the indeterminate floor band (an absence of source text, not a clinical statement).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Pathogenic alleles (48+ CAG = 144+ bp) are about the length of one read, so a 150 bp run can flag an expansion from in-repeat and flanking reads but cannot size it precisely; normal and low reduced-penetrance alleles fit inside a read. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Show 35 as no_consensus (source overlap) or ask the owner to pick a convention?",
+    "Top band is open-ended; confirm that is acceptable.",
+    "Does the chapter's CAG count include the CAA-type interruptions that the catalog's unit count includes? Not stated."
+  ]
+}

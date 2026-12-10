@@ -1,0 +1,64 @@
+{
+  "gene": "AR",
+  "disease_names": [
+    "Spinal and bulbar muscular atrophy (SBMA; Kennedy disease)"
+  ],
+  "inheritance": "X-linked",
+  "catalog_motif": "(GCA)*",
+  "source_motif_and_strand": "GeneReviews counts CAG trinucleotide repeats in AR exon 1. AR lies on the plus strand; the catalog's GCA is the CAG tract read in a shifted frame, so one unit = one CAG. Catalog reference tract is 23 units (69 bp), inside the normal range. The adjacent GGN (polyglycine) repeat is not counted.",
+  "bands": [
+    [
+      0,
+      34,
+      "normal"
+    ],
+    [
+      35,
+      35,
+      "no_consensus"
+    ],
+    [
+      36,
+      37,
+      "reduced_penetrance"
+    ],
+    [
+      38,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinal and Bulbar Muscular Atrophy (Last Update: Last Revision: January 8, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1333/",
+      "quote": "Normal alleles. 34 or fewer CAG trinucleotide repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Re-read for this pass; matches the contract's existing AR rule. Chapter: no mutable normal alleles reported."
+    },
+    {
+      "source": "GeneReviews, Spinal and Bulbar Muscular Atrophy (Last Update: Last Revision: January 8, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1333/",
+      "quote": "There is no consensus as to the clinical significance of alleles of 35 CAG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinal and Bulbar Muscular Atrophy (Last Update: Last Revision: January 8, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1333/",
+      "quote": "the clinical significance of alleles with 36-37 CAG repeats should be interpreted within the context of family history",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Reduced penetrance rests on Kuhlenbaumer 2001, who suggested a 37-repeat allele can manifest reduced penetrance."
+    },
+    {
+      "source": "GeneReviews, Spinal and Bulbar Muscular Atrophy (Last Update: Last Revision: January 8, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1333/",
+      "quote": "Full-penetrance alleles. 38 or more CAG trinucleotide repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    }
+  ],
+  "caveats": "X-LINKED and sex-dependent. A hemizygous male with 38 or more is affected; a heterozygous female is usually asymptomatic or mildly affected, so reporting a female carrier with the male phenotype would be an error. The 35 band is a documented no-consensus gap and must not be rounded into a neighbor; 36-37 should be read with family history. Pathogenic alleles are unstable on transmission. The program needs the sample's sex to apply the correct reading.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal and pathogenic alleles (up to about 62 CAG = 186 bp) are mostly within or just beyond one read; the 34/35/36/38 boundaries are only 1-2 units apart, so precision of +-1 matters and a 150 bp run may not resolve it reliably (EH interval at this locus not examined). On chrX, ploidy depends on sex. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Sex must be supplied for the XL reading.",
+    "Open-ended top band; no ceiling in the passage read."
+  ]
+}

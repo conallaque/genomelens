@@ -1,0 +1,147 @@
+{
+  "citations" : [
+    {
+      "id" : 15334002,
+      "title" : "ACKR1/Duffy-null genotype testing for clozapine: A guideline developed by the UK Centre of Excellence in Regulatory Science and Innovation in Pharmacogenomics (CERSI-PGx).",
+      "_sameAs" : "https://www.ncbi.nlm.nih.gov/pubmed/42125771",
+      "authors" : [
+        "Murtough Stephen",
+        "Stellakis Oriella",
+        "Mills Daisy",
+        "Bjourson Blanca",
+        "Chaplin Vicky",
+        "Chauhan Dharmisha",
+        "Chipp Bev",
+        "Cotic Marius",
+        "de Villiers Jana",
+        "Dzahini Olubanké",
+        "Elmslie Frances",
+        "Evans Katie",
+        "Gandhi Shreyans",
+        "Hughes Dyfrig A",
+        "Jin Huajie",
+        "Panconesi Daniele",
+        "Skowronska Anna",
+        "Sisodiya Sanjay M",
+        "Silva Ed",
+        "Stinton Vicky",
+        "Stuart-Smith Sara",
+        "Tarrant Sarah",
+        "Taylor David",
+        "Varney Lauren",
+        "Walters James T R",
+        "Wood Michelle",
+        "Woodley Jessica",
+        "Dello Russo Cinzia",
+        "Pirmohamed Munir",
+        "Bramon Elvira"
+      ],
+      "crossReferences" : [
+        {
+          "id" : 1454893100,
+          "resource" : "PubMed",
+          "resourceId" : "42125771",
+          "_url" : "https://www.ncbi.nlm.nih.gov/pubmed/42125771",
+          "version" : 0
+        },
+        {
+          "id" : 1454893101,
+          "resource" : "DOI",
+          "resourceId" : "10.1002/bcp.70576",
+          "_url" : "http://dx.doi.org/10.1002%2Fbcp.70576",
+          "version" : 0
+        }
+      ],
+      "day" : -1,
+      "hasKeyword" : true,
+      "journal" : "British journal of clinical pharmacology",
+      "meshTerms" : [],
+      "month" : 5,
+      "nonHuman" : false,
+      "objCls" : "Literature",
+      "pediatric" : false,
+      "pgkbPublication" : false,
+      "pubDate" : "2026-05-01T00:00:00-07:00",
+      "pubmedMeshTerms" : [],
+      "summary" : "Clozapine is licenced for treatment-resistant schizophrenia and psychosis in Parkinson's disease. In the United Kingdom, there is a mandatory requirement for absolute neutrophil count (ANC) and white blood cell count (WBC) monitoring to safeguard against agranulocytosis. Some people have naturally low ANCs without increased infection risk, caused by a homozygous T &gt; C variant in ACKR1, commonly called the Duffy-null genotype. This condition is known as ADAN (ACKR1/DARC-associated neutropenia) and synonyms include DANC (Duffy-null associated neutrophil count) and BEN (benign ethnic neutropenia). It is usual UK practice to lower WBC/ANC thresholds for people confirmed to have ADAN. However, ADAN often remains undetected, resulting in unnecessary discontinuation and exclusion from clozapine. This CERSI-PGx guideline provides a framework to offer ACKR1 genotype testing within the existing clinical pathway. We recommend three eligibility criteria, including pre-emptive testing for all people starting clozapine, testing for people registered in the Central Non-Rechallenge Database and reactive testing following a below-threshold blood result (defined as 'amber' or 'red'). We recommend that people with the Duffy-null genotype should be monitored using revised WBC/ANC thresholds for ADAN. Regardless of ACKR1 genotype, haematology input is required for people returning a WBC &lt; 2.0 × 10 9 /L and/or ANC &lt; 1.0 × 10 9 /L who present with a key clinical feature, such as sustained temperature ≥38&deg;C. Finally, we summarize health economic evidence, estimating in the first year of testing, 129 people with the Duffy-null genotype could be identified, resulting in savings ranging from £42 732 to £727 990. We propose ACKR1 testing as a cost-effective approach for facilitating access to clozapine, the optimal therapy for treatment-resistant schizophrenia.",
+      "terms" : [
+        {"id":1451577480,"resource":"PGx Paper Types","term":"Implementation","termId":"pgxPaperTypes:1451577480"},
+        {"id":1451577485,"resource":"PGx Paper Types","term":"Pharmacoeconomics","termId":"pgxPaperTypes:1451577485"}
+      ],
+      "type" : "Literature",
+      "version" : 5,
+      "year" : 2026
+    }
+  ],
+  "guideline" : {
+    "objCls" : "Guideline Annotation",
+    "id" : "PA166442101",
+    "name" : "Annotation of CERSI-PGx Guideline for clozapine and ACKR1",
+    "alternateDrugAvailable" : false,
+    "cancerGenome" : false,
+    "crossReferences" : [],
+    "dosingInformation" : false,
+    "hasTestingInfo" : true,
+    "history" : [
+      {
+        "id" : 1456326620,
+        "date" : "2026-06-04T05:42:35.632-07:00",
+        "description" : "Added new CERSI-PGx tag",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1456326621,
+        "date" : "2026-06-04T05:42:40.620-07:00",
+        "description" : "Published on ClinPGx.org",
+        "type" : "Publish",
+        "version" : 0
+      }
+    ],
+    "literature" : [
+      {"id":15334002,"title":"ACKR1/Duffy-null genotype testing for clozapine: A guideline developed by the UK Centre of Excellence in Regulatory Science and Innovation in Pharmacogenomics (CERSI-PGx).","_sameAs":"https://www.ncbi.nlm.nih.gov/pubmed/42125771","crossReferences":[{"id":1454893100,"resource":"PubMed","resourceId":"42125771","_url":"https://www.ncbi.nlm.nih.gov/pubmed/42125771"},{"id":1454893101,"resource":"DOI","resourceId":"10.1002/bcp.70576","_url":"http://dx.doi.org/10.1002%2Fbcp.70576"}],"objCls":"Literature","pubDate":"2026-05-01T00:00:00-07:00","terms":[{"id":1451577480,"resource":"PGx Paper Types","term":"Implementation","termId":"pgxPaperTypes:1451577480"},{"id":1451577485,"resource":"PGx Paper Types","term":"Pharmacoeconomics","termId":"pgxPaperTypes:1451577485"}],"type":"Literature"}
+    ],
+    "otherPrescribingGuidance" : true,
+    "pediatric" : false,
+    "recommendation" : true,
+    "relatedAlleles" : [
+      {
+        "objCls" : "Variant",
+        "id" : "PA166261281",
+        "symbol" : "rs2814778",
+        "name" : "rs2814778",
+        "version" : 4
+      }
+    ],
+    "relatedChemicals" : [
+      {
+        "objCls" : "Chemical",
+        "id" : "PA449061",
+        "name" : "clozapine",
+        "version" : 11
+      }
+    ],
+    "relatedGenes" : [
+      {
+        "objCls" : "Gene",
+        "id" : "PA28451",
+        "symbol" : "ACKR1",
+        "name" : "atypical chemokine receptor 1 (Duffy blood group)",
+        "version" : 14
+      }
+    ],
+    "source" : "CERSI-PGx",
+    "summaryMarkdown" : {
+      "id" : 1454893620,
+      "html" : "<p>Routine monitoring of absolute neutrophil count ANC is recommended for people prescribed clozapine. The rs2814778T&gt;C variant in the promotor region of ACKR1 is associated with lack of Duffy antigen and lower normal ANC. The CERSI-PGx guideline gives adjusted threshold ANCs for people with rs2814778CC taking clozapine.</p>\n",
+      "version" : 0
+    },
+    "terms" : [],
+    "textMarkdown" : {
+      "id" : 1454893621,
+      "html" : "<p>Clozapine can cause serious adverse drug reactions, including neutropenia (absolute neutrophil count, ANC  &lt; 1.5 × 10<sup>9</sup>/L) and agranulocytosis (ANC &lt; 0.5 × 10<sup>9</sup>/L) with prevalence rates of 3.8% and 0.4%, respectively. Consequently, most countries recommend or mandate routine blood monitoring for people taking clozapine. People with ACKR1/DARC-associated neutropenia (ADAN/DANC) have an ANC below the normal range, but they do not have an increased risk of infection or clozapine-induced agranulocytosis. The rs2814778T&gt;C variant in the promotor region of ACKR1 is associated with lack of Duffy antigen and lower normal ANC, or ADAN/DANC. The CERSI-PGx guideline recommends that all people with the Duffy-null genotype should be monitored using revised thresholds for ADAN and DANC as soon as possible to support fair access to clozapine. The guideline uses &quot;traffic light&quot; terminology of the current UK clinical monitoring of clozapine.</p>\n<p>From Table 1:</p>\n<table class=\"table\">\n<thead>\n<tr>\n<th></th>\n<th>rs2814778 CT or TT (Standard thresholds (×10<sup>9</sup>/L)</th>\n<th>rs2814778 CC (Duffy Null) (DANC/ADAN thresholds (×10<sup>9</sup>/L)</th>\n<th>Clinical actions</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Green</td>\n<td>WBC ≥ 3.5 and ANC ≥ 2.0</td>\n<td>WBC ≥ 3.0 and ANC ≥ 1.5</td>\n<td>Continue clozapine treatment and blood monitoring at the standard frequency.</td>\n</tr>\n<tr>\n<td>Amber</td>\n<td>WBC ≥ 3.0 and &lt;3.5 and/or ANC ≥ 1.5 and &lt;2.0</td>\n<td>WBC ≥ 2.5 and &lt;3.0 and/or ANC ≥ 1.0 and &lt;1.5</td>\n<td>Continue clozapine treatment with caution. Increase blood monitoring frequency to at least twice per week until results return to ‘green’ status.</td>\n</tr>\n<tr>\n<td>Red</td>\n<td>WBC &lt; 3.0 and/or ANC &lt; 1.5</td>\n<td>WBC &lt; 2.5 and/or ANC &lt; 1.0</td>\n<td>Stop clozapine immediately. Monitor for fever or other signs of infection. Follow the ‘red alert’ protocol</td>\n</tr>\n</tbody>\n</table>\n<h4 id=\"testing-info\">Testing Info</h4>\n<p>CERSI-PGx recommends three eligibility criteria for genetic testing that integrates into current UK clinical pathways. These are:</p>\n<p><strong>Criterion 1: pre-emptive testing for people starting clozapine</strong></p>\n<ul>\n<li>All people starting clozapine should be offered ACKR1/Duffy-null genotype testing. Testing should not be restricted to groups based on self-reported ethnicity, as this can be an unreliable measure of genetic ancestry.</li>\n<li>Pre-emptive testing ensures revised thresholds for ADAN/DANC are applied as early as possible.</li>\n<li>People who have discontinued clozapine and are re-starting it should be offered the ACKR1/Duffy-null genotype test, unless they have been tested before.</li>\n</ul>\n<p><strong>Criterion 2: testing for people registered in the Central Non-Rechallenge Database</strong></p>\n<ul>\n<li>People with ADAN can be unnecessarily registered in the Central Non-Rechallenge Database after being incorrectly classified with clozapine-induced neutropenia or agranulocytosis.</li>\n<li>This criterion will identify people with the Duffy-null genotype (and, therefore, people who have or are at risk of ADAN) in the Central Non-Rechallenge Database, who may be considered for clozapine rechallenge.</li>\n</ul>\n<p><strong>Criterion 3: reactive testing for people returning an ‘amber’ or ‘red’ blood result</strong></p>\n<ul>\n<li>People who develop ‘amber’ or ‘red’ blood results (Table 1) are at risk of disruption to/discontinuation of clozapine therapy.</li>\n<li>These people should be considered for testing unless tested via the other two criteria.</li>\n</ul>\n<p>Excerpt from the paper:</p>\n<blockquote class=\"blockquote\">\n<p><strong>OTHER CONSIDERATIONS</strong>\nA genotyping test for the rs2814778 variant in ACKR1 is the preferred method for identifying people with ADAN. However, there may be instances when genotype testing is unavailable. Here, serological testing for a person's Duffy blood group may be considered as an alternative testing method. People who are negative for Duffy antigens (protein products of the ACKR1 gene) on the surface of their erythrocytes may be assumed to be at risk of ADAN, and the clozapine prescriber may consider monitoring using DANC/ADAN-revised thresholds if the person is confirmed to have ADAN. If serological testing is used (in lieu of genotype testing), haematology input should be sought to aid with interpretation of a person's neutrophil count in light of the serological test result. This is important because it is only the T &gt; C variant at rs2814778 in ACKR1 that has been robustly associated with low neutrophil counts and ADAN (to date in the literature), rather than other variants that may also cause a Duffy-null phenotype.</p>\n</blockquote>\n",
+      "version" : 0
+    },
+    "version" : 0
+  }
+}

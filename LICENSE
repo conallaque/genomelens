@@ -1,0 +1,258 @@
+GenomeLens Noncommercial Research and Education License 1.0
+
+
+GL-NCREL 1.0 | LicenseRef-GenomeLens-NCREL-1.0
+
+Copyright © 2026 Conall Aque. All rights reserved except as expressly granted.
+
+IMPORTANT NOTICE
+
+GenomeLens is source-available under a conditional copyright license for authorized noncommercial personal, educational and research use. Accessing, downloading, cloning or forking the repository does not grant commercial rights. Failure to read, review or acknowledge this License does not enlarge the permissions granted. Commercial use requires a separate written agreement signed by the relevant rights holder and the commercial licensee. Rights independently available under applicable law, hosting-platform permissions and third-party licenses are unaffected. GenomeLens is intended for research, education and personal exploration, not clinical decision-making.
+
+SECTION 1. DEFINITIONS
+
+1.1 Licensor means Conall Aque, or a lawful successor or assignee to the applicable rights in Licensed Material. No representation is made that Licensor owns material outside the definition of Licensed Material.
+
+1.2 Software means GenomeLens as distributed by Licensor, including its source and object code, documentation, configurations, models, registries, report templates, tests and other accompanying material.
+
+1.3 Licensed Material means only the portions of a particular release expressly identified as subject to this License in which Licensor owns or is authorized to license copyright or other applicable copyright-like rights. It excludes Third-Party Material and does not include facts, ideas, mathematical principles, methods, or other material to the extent no relevant exclusive right exists.
+
+1.4 Third-Party Material means any separately licensed or externally owned material, including dependencies, reference datasets, variant and score resources, annotations, models, literature, and adaptations governed by another license. Its applicable terms and attribution requirements are identified, where known, in accompanying notices, THIRD-PARTY-NOTICES.md, docs/USE-RIGHTS.md, or component-level notices. The absence of an entry does not make third-party material subject to this License.
+
+1.5 You means the individual or legal entity exercising the licensed rights. Where an individual acts on behalf of an organization, that organization's use must itself be within the scope of the grant. An individual may bind an organization to contractual obligations only with actual authority or as otherwise provided by law. Affiliate means an entity controlling, controlled by, or under common control with another entity; control means the power to direct management or ownership of more than half the voting interests.
+
+1.6 Noncommercial Purpose means a purpose permitted under Section 4 that is not Commercial Use as defined in Section 5.
+
+1.7 Commercial Use has the meaning given in Section 5.
+
+1.8 Separate Commercial Agreement means a written agreement, including an electronically signed agreement, expressly authorizing identified commercial uses of Licensed Material, executed by Licensor or an authorized rights holder's representative and by the commercial licensee through an authorized signatory.
+
+1.9 Distribute means to provide a copy of Licensed Material or a Modified Version to another person or entity by any means. For Sections 5 and 8, making functionality of Licensed Material available for interactive remote use is also covered as specified therein; this definition does not expand any statutory exclusive right.
+
+1.10 Modified Version means a work incorporating changes to Licensed Material, including adaptations or translations, to the extent the creation or distribution of that work requires permission under applicable intellectual property law. Independent works are not Modified Versions merely because they interoperate with GenomeLens or implement similar methods.
+
+1.11 Notices means this License, applicable copyright and attribution notices, applicable third-party notices, and the research-use and safety notices accompanying the Licensed Material or relevant component.
+
+1.12 Material Breach means unauthorized Commercial Use, an uncured violation of a condition in Section 8 that materially impairs Licensor's rights, or another substantial violation of an enforceable contractual obligation under this License. A qualifying inadvertent violation timely cured under Section 15.2 is not a Material Breach for purposes of termination or contractual fee recovery.
+
+SECTION 2. CHARACTER AND APPLICATION OF THIS LICENSE
+
+2.1 This is a custom, conditional copyright license for source-available software, not an OSI-approved open-source license. The commercial restrictions are intentional. Public availability, receipt of a copy, downloading, cloning or forking does not itself grant rights beyond this License, applicable law, other valid grants or hosting-platform permissions. Failure to read or acknowledge this License does not expand the scope of its copyright grant.
+
+2.2 This License applies only to releases or portions expressly designated by Licensor under its terms. The custom license identifier is LicenseRef-GenomeLens-NCREL-1.0. It does not amend third-party licenses, any existing agreement with Licensor, or permissions previously validly granted.
+
+SECTION 3. CONDITIONAL COPYRIGHT GRANT
+
+3.1 Subject to the express copyright-license conditions and limitations in Sections 4, 5 and 8, Licensor grants You a worldwide, royalty-free, nonexclusive, nontransferable and nonsublicensable license under Licensor's applicable copyright and copyright-like rights to reproduce (including copying when installing or running the Software), study, display, perform, modify, create Modified Versions of, and Distribute Licensed Material solely for authorized Noncommercial Purposes. The Noncommercial Purpose limitation is an express condition of, and limitation on the scope of, the grant of permission to exercise Licensor's exclusive rights, not merely an independent contractual covenant. Each lawful recipient receives a license directly from Licensor for Licensor’s material under these terms, not by sublicense from You. Rights in modifications are granted by their respective rights holders as provided in Section 8.2. No other rights are granted except as expressly stated. Activities not requiring Licensor's permission remain unaffected.
+
+3.2 No patent license is expressly granted. All patent rights, if any, are reserved to their respective owners, subject to applicable law. No trademark license is granted except as specified in Section 14.
+
+3.3 Employees, students, volunteers and service providers may act solely on Your behalf to support Your authorized Noncommercial Purpose, within the scope of the grant and subject to applicable law. Ordinary payment for incidental computing, storage, printing or similar infrastructure does not by itself make Your use commercial. This provision does not authorize a provider to independently exploit GenomeLens, market its functionality as a commercial service, or use it for a commercial client's deliverable. You are responsible for compliance by persons acting under Your direction to the extent legally attributable to You.
+
+3.4 No obligation to provide support, updates, maintenance, commercial licensing or continued distribution is assumed.
+
+SECTION 4. PERMITTED NONCOMMERCIAL PURPOSES
+
+4.1 Personal use. You may explore and analyze Your own genetic, genomic or health data, or another individual's data where You have lawful authority and appropriate informed consent, without charge or other commercial consideration for the analysis. This permission includes informal, uncompensated assistance to consenting individuals and is subject to Section 18 and applicable privacy and health laws.
+
+4.2 Education. Teaching, learning, classroom exercises, coursework, student projects, theses, dissertations, capstones and educational material preparation are permitted when not conducted primarily for commercial advantage. Ordinary tuition and institutional salaries do not by themselves make instruction commercial. Fee-based commercial training products or services incorporating Licensed Material require a Separate Commercial Agreement.
+
+4.3 Research. Independent scientific research, and research by or for academic, nonprofit, governmental or other institutions, is permitted when its primary purpose is noncommercial and it is not a commercial deliverable or directed toward commercial product development or operations. Organization type alone is not determinative.
+
+4.4 Scientific scrutiny. Noncommercial reproduction, replication, auditing, validation, peer review, benchmarking, comparison and criticism are permitted. Licensor's approval is not required to publish favorable or unfavorable results. Nothing restricts lawful criticism or use of facts and methods independently permitted by law.
+
+4.5 Publication. Findings, methods, figures and conclusions resulting from permitted use may be published in journals, books, dissertations, preprints, conferences or other scholarly venues, including commercial publishers and venues charging ordinary publication fees. Publication alone does not make the underlying research commercial. Reproduction of Licensed Material itself remains subject to Section 8 except as otherwise permitted by law.
+
+4.6 Modification and redistribution. Noncommercial modifications and distribution of Licensed Material and Modified Versions are permitted subject to Section 8. Noncommercial interactive access may be offered solely for authorized purposes, subject to Section 8 and applicable privacy laws.
+
+4.7 Funding. Ordinary grants, scholarships, stipends, fellowships, tuition, salaries and cost reimbursement do not by themselves make a use commercial. Unrestricted gifts and independent research funding do not by themselves require a commercial license. Section 5.2 governs research directed toward commercial deliverables or advantage.
+
+SECTION 5. COMMERCIAL USE AND SEPARATE AUTHORIZATION
+
+5.1 Commercial Use means exercising rights in Licensed Material for purposes primarily intended for or directed toward commercial advantage, monetary compensation, commercial product or service development, or the business operations of a commercial entity. It includes the following activities when using Licensed Material, directly or indirectly, subject to Sections 4 and 7:
+
+  (a) paid consulting, advisory, analytical or client-deliverable work, including HEOR, real-world evidence, cost-effectiveness, cost-utility, budget-impact, value assessment, pricing, market access and reimbursement work;
+
+  (b) fee-based genomic interpretation, testing, report preparation, laboratory analysis, clinical services, or commercial decision-support services;
+
+  (c) pharmaceutical, biotechnology, diagnostic, medical-device, precision-medicine, genetic-testing, payer or health-technology research and development undertaken for commercial advantage, including validation for a commercial product or service;
+
+  (d) internal commercial operations, including business analytics, product development, operational cost reduction, commercial pilots, proof-of-concept evaluations, employee or customer programs, and commercial deployment planning;
+
+  (e) offering paid, monetized or commercially directed access to GenomeLens or its functionality through hosted services, SaaS, APIs, cloud deployments, managed services, white-label offerings or other platforms;
+
+  (f) selling, leasing, commercially licensing, commercially redistributing, sublicensing or bundling Licensed Material or Modified Versions with a paid product or service;
+
+  (g) incorporating Licensed Material into commercial products, pipelines, systems, devices, data products or proprietary services, whether separately charged or not;
+
+  (h) executing GenomeLens to produce commercial analyses, reports, datasets or other deliverables, including outputs offered without charge to promote, retain or acquire paying customers; and
+
+  (i) any of these activities carried out through an Affiliate, agent, consultant, contractor, intermediary, academic institution, nonprofit or other party on behalf of or at the direction of the commercial beneficiary.
+
+5.2 Sponsored research. Funding by a commercial entity is not alone conclusive. Use that is undertaken at its direction to provide a commercial deliverable, to support its product development or commercial operations, or primarily for its commercial advantage requires a Separate Commercial Agreement. Independent scholarly inquiry with academic control of the research and its publication does not become Commercial Use merely because a commercial donor or sponsor provides unrestricted funds or receives generally available results. Commercial rights in bespoke results, preferential access, sponsor control and other material arrangements should be assessed in context before use.
+
+5.3 No permission to exercise Licensor's exclusive rights for Commercial Use is granted under this License. Commercial Use requiring such permission requires a Separate Commercial Agreement before it begins. For a party contractually bound under Section 23, the independent contractual restriction on Commercial Use also applies to the extent enforceable. An agreement authorizes only its specified users, scope, versions, term and other stated permissions. A payment, donation, informal email or later offer to pay does not itself grant retroactive or prospective commercial rights. Failure to read, review or acknowledge this License does not create a commercial grant. Sections 7, 9 and 23 preserve rights independently available under law or other valid permissions.
+
+5.4 If there is material uncertainty about a proposed use, You may request clarification through the licensing contact designated by Licensor in the official distribution. Only a written authorization executed by the applicable rights holder can expand the commercial grant. No obligation to respond or enter an agreement exists.
+
+5.5 For clarity, merely reading publicly accessible documentation, lawfully viewing a public repository, learning from public scientific methods, or reading a published article is not made Commercial Use by this License. Restrictions on outputs are addressed in Section 12; this Section does not create ownership of facts or outputs not protected by Licensor's rights.
+
+SECTION 6. NO IMPLIED RIGHTS OR EMPLOYER LICENSE
+
+6.1 Except for rights independently arising under applicable law, previously valid permissions, hosting-platform permissions or binding agreements, no commercial license arises by implication, acquiescence, delay, donation, contribution, public availability, downloading, cloning, forking, demonstration, interview, negotiation, publication, or prior personal, professional, academic, consulting or employment relationship. Failure to read or acknowledge this License does not enlarge the copyright grant. A platform's terms are not a separate GenomeLens commercial agreement; rights independently granted through the platform remain effective within their applicable scope.
+
+6.2 An employer, client, institution or other organization receives no additional rights merely because Licensor is affiliated with or performs work for it. Nothing in this License modifies, supersedes or adjudicates ownership or obligations under an existing employment, consulting, confidentiality or other agreement. No organization is represented as an owner, sponsor, partner or endorser merely because of any relationship with Licensor.
+
+SECTION 7. ANTI-CIRCUMVENTION AND PRESERVED FREEDOMS
+
+7.1 Renaming, recompiling, translating, adapting, repackaging, omitting notices, interposing a contractor or interface, or distributing a covered component separately does not remove the applicable restrictions on Licensed Material. For a party contractually bound under Section 23, knowingly arranging an activity to evade the Commercial Use restriction is prohibited to the extent enforceable. This provision does not create a right to prevent conduct otherwise permitted by law.
+
+7.2 Nothing in this License restricts fair use, applicable statutory exceptions, lawful independent development, public-domain material, facts, equations, scientific knowledge, methods, processes, interoperability or reverse engineering to the extent such rights cannot lawfully be restricted. No license is needed for activities not requiring Licensor's permission. Third-Party Material may be used independently under its own terms.
+
+SECTION 8. CONDITIONS OF DISTRIBUTION AND MODIFICATION
+
+8.1 Notices. Copies of Licensed Material that You Distribute must include the applicable Notices and full text of this License. For partial copies, preserve the relevant notices and make the full license and relevant upstream notices available with the copy. Do not remove or misrepresent authorship or licensing information.
+
+8.2 Same terms. Distribute Licensed Material and Modified Versions only under this License insofar as they incorporate or adapt Licensed Material, with no additional restriction that prevents recipients from exercising the noncommercial rights granted here. Do not purport to authorize Commercial Use. For portions of a Modified Version You own and distribute under this License, You grant recipients the corresponding noncommercial rights under these terms, and retain Your own rights in those portions. This does not transfer ownership or grant Licensor additional commercial rights in Your modifications. Separate independent works and Third-Party Material retain their applicable licenses. This condition does not compel disclosure of independent works or of private research data.
+
+8.3 Changes. Identify substantive modifications, their authors or responsible distributor, and date or version, in a reasonably accessible notice. Do not present a Modified Version as an official or certified GenomeLens release.
+
+8.4 Source and remote access. When distributing a Modified Version in executable form, provide recipients the corresponding modifiable source of the covered portions, or a durable means of obtaining that source at no charge, to the extent You have rights to do so. A noncommercial hosted implementation must conspicuously display the applicable license and modification notices and provide users access to the corresponding covered source. Do not disclose private genomic data, credentials, or confidential material to comply with this condition; if lawful source distribution is not possible, do not distribute the affected version. This is a condition of the license for covered reproduction, modification and distribution, and a contractual obligation for assenting parties where enforceable, not a claim that network access itself creates a copyright right.
+
+8.5 Fees. No charge may be imposed for Licensed Material or a Modified Version itself under this public license. Actual, reasonable, documented incidental costs of physical media, shipping or noncommercial infrastructure may be recovered without profit, provided the activity is not otherwise Commercial Use. Ordinary research funding and tuition remain governed by Section 4.
+
+8.6 Third-party rights. Preserve applicable upstream notices and comply with independent third-party terms. This Section does not require applying GL-NCREL 1.0 to material that must be licensed differently under applicable upstream terms.
+
+SECTION 9. THIRD-PARTY MATERIAL
+
+9.1 No third-party rights are conveyed by this License. Separately licensed material remains under its own terms, whether included, adapted, linked, or obtained separately. Those terms govern rights in that material; nothing in this License imposes additional restrictions on exercise of rights granted by an upstream license.
+
+9.2 Material subject to share-alike terms, including material governed by CC BY-SA 4.0, must remain available under the applicable upstream license where required. This License does not relicense or restrict that material or any adaptation required to be licensed under incompatible upstream terms. Component-level notices identify the applicable terms. If obligations cannot be reconciled, this License does not authorize the incompatible distribution.
+
+9.3 Third-party research-only, noncommercial, attribution, access and redistribution requirements apply independently where valid and applicable. The inclusion of an identifier, summary, derived statistic, download instruction or citation is not a representation that commercial or redistribution rights are available.
+
+9.4 A Separate Commercial Agreement authorizes only rights controlled by the grantor. Commercial users must obtain any required rights from upstream rights holders. No guarantee of third-party availability, rights clearance or suitability is given.
+
+SECTION 10. RESERVATION OF RIGHTS
+
+10.1 Licensor reserves all rights lawfully held and not expressly granted, including the right to authorize commercial use; negotiate fees, royalties, scope and other terms; grant exclusive or nonexclusive rights to the extent available; license modules separately; provide enterprise, hosted, API or white-label editions; offer services or support; retain unpublished material; develop and separately license future versions and extensions; register intellectual property; and pursue enforcement.
+
+10.2 Licensor may assign, sell, transfer or contribute rights lawfully owned to a successor, acquirer or entity, subject to existing valid grants and other binding obligations. No rights in third-party material, users' data or independently owned contributions are transferred by this clause.
+
+10.3 No part of this License constitutes an offer of commercial services, a promise to enter a commercial agreement, a grant of exclusivity to any public user, or a representation concerning availability to undertake outside work.
+
+SECTION 11. VERSIONING AND EXISTING RIGHTS
+
+11.1 A valid license to a copy received under version 1.0 continues under these terms unless terminated under Section 15. No automatic expiration arises merely because a later version is released.
+
+11.2 Licensor may change licensing for future releases or stop distributing Software. Later terms do not retroactively reduce valid rights in earlier copies. Permissions under separate agreements, applicable law and platform terms are unaffected. The absence of an earlier general license is not a representation that no other permission or statutory right exists.
+
+SECTION 12. DATA, OUTPUTS AND PRIVACY
+
+12.1 As between You and Licensor, You retain whatever rights You lawfully hold in Your data, independent research, facts and conclusions. Licensor claims no ownership of Your genome, health information, independently generated findings or other user material merely because You used GenomeLens. This License does not determine ownership between You and any other party.
+
+12.2 Commercial execution, reproduction, adaptation or distribution of Licensed Material to create or supply a commercial deliverable requires a Separate Commercial Agreement. Commercial redistribution of protectable GenomeLens content embedded in an output likewise requires permission unless independently authorized by law. For a party bound under Section 23, deliberate use of the Software or commissioning its use to produce outputs for commercial exploitation is prohibited without commercial authorization. Mere downstream use of facts, results or independently authored findings lawfully obtained from permitted research does not itself require a commercial license. No license restriction attaches to independently owned or unprotectable outputs merely because they originated from a GenomeLens run.
+
+12.3 This License grants Licensor no right to receive, access, monitor, alter or collect Your genomic information, reports or other private data. It imposes no requirement to upload such data to Licensor. You are responsible for lawful handling of data and for the security and privacy practices of any external tools, servers or services You elect to use. No remote disablement, surveillance or access to user systems is authorized by this License.
+
+SECTION 13. CONTRIBUTIONS
+
+13.1 You retain ownership of contributions to the extent You own them. No copyright assignment or commercial license arises merely by submitting feedback, code, an issue or a pull request. Any additional rights needed for inclusion in an official commercially licensable release must be obtained by a separate written contributor agreement or another valid grant.
+
+13.2 Licensor may decline contributions and may require evidence of provenance, authority to contribute, and a signed contributor agreement before acceptance. This provision does not diminish permissions already validly granted by contributors or applicable third-party licenses.
+
+SECTION 14. NAMES, ATTRIBUTION AND BRANDING
+
+14.1 No trademark or branding rights are granted except for truthful identification, attribution, scholarly citation, comparative evaluation and other uses independently permitted by law. Do not imply endorsement, affiliation, certification or official status. No registered trademark status is asserted.
+
+14.2 Preserve required attribution notices when distributing Licensed Material. Scholarly citation is encouraged in publications; it is not a condition imposed on independent findings or facts. No restriction on good-faith scientific criticism is intended.
+
+SECTION 15. TERMINATION AND CURE
+
+15.1 The conditional grant never authorizes an exercise of Licensor's exclusive rights outside its scope. Unauthorized Commercial Use involving such rights is outside the grant from the outset, whether or not You read or affirmatively accepted this License. In addition, if You engage in unauthorized Commercial Use in violation of an applicable copyright-license condition or an enforceable contractual obligation, Your rights under this License terminate automatically to the extent permitted by law. No automatic reinstatement applies to such unauthorized Commercial Use, whether inadvertent or deliberate. Reinstatement requires signed written authorization from Licensor. Minor noncommercial violations are treated under Section 15.2. Conduct independently authorized by law or another valid grant is not a violation merely because this License does not authorize it.
+
+15.2 For a first inadvertent and remediable noncommercial violation of Section 8, the affected rights are suspended as to noncompliant conduct and are automatically restored upon full cure within 30 days of the earlier of actual knowledge or written notice, including reasonable efforts to correct affected copies. Licensor waives contractual enforcement expenses for a violation timely cured under this subsection. If the violation is not timely cured, the affected license terminates. Other material violations of Section 8 terminate the license to the extent permitted by law, without automatic reinstatement. Licensor may grant reinstatement in writing.
+
+15.3 For another Material Breach of a contractual obligation, Licensor may terminate rights upon written notice where legally permitted. No termination enlarges Licensor's statutory rights or diminishes nonwaivable user rights.
+
+15.4 Upon termination, stop unauthorized exercise of the licensed rights and cease unauthorized distribution. To the extent required by law or an enforceable agreement, remove or discontinue unauthorized copies, subject to legal preservation obligations. No obligation to destroy user-owned data, independent scientific findings or independently licensed materials is created. Compliant downstream recipients retain their direct licenses.
+
+15.5 Accrued claims, Sections 1, 6, 7, 9–14, 15.4–15.5 and 16–25 survive to the extent relevant. Termination does not itself constitute remote technical revocation.
+
+SECTION 16. ENFORCEMENT AND REMEDIES
+
+16.1 Licensor may pursue all remedies available under applicable law for unauthorized exercise of legally protected rights, including copyright infringement remedies where an act implicating an exclusive right exceeds the scope of the conditional grant and the statutory elements are satisfied. Failure to read or affirmatively accept this License does not itself authorize conduct outside the copyright grant. For a party bound under Section 23, Licensor may also pursue contractual remedies for a proven breach. A violation of a contractual covenant alone does not necessarily constitute copyright infringement.
+
+16.2 Available relief may include cessation of unauthorized activity, temporary or permanent injunctive relief, actual damages, recoverable lost license revenue, attributable infringer profits, statutory damages where eligible, interest, legally recoverable costs and other lawful relief. No remedy is guaranteed; courts determine availability under applicable law.
+
+16.3 Remedies are cumulative only to the extent permitted and without duplicate recovery. Licensor is not required to offer a commercial license, permit retroactive use or settle a dispute before seeking lawful relief. Nothing authorizes entry into another person's computer systems or access to their private data.
+
+SECTION 17. ENFORCEMENT COSTS AND EXPENSES
+
+17.1 For a party contractually bound under Section 23, to the fullest extent permitted by applicable law, if a final judgment by a court of competent jurisdiction establishes that You committed unauthorized Commercial Use, another Material Breach, or infringement of Licensor's legally protected rights in Licensed Material in violation of this License, You shall reimburse Licensor for all reasonable, necessary, documented and legally recoverable costs and expenses directly attributable to investigating, establishing, remedying and enforcing the established violation, including enforcement of this reimbursement obligation. Recoverable categories include reasonable attorneys' fees, court and filing costs, service-of-process expenses, expert witness and consultant fees, lawful investigation and forensic examination costs, discovery and evidence-preservation expenses, reasonable pre-litigation enforcement expenses, trial and appeal expenses, and judgment-collection and enforcement expenses.
+
+17.2 A binding settlement may provide for the reimbursement of these expenses without a final judgment, on the terms expressly agreed in that settlement. A settlement alone does not establish liability or create payment obligations beyond its terms.
+
+17.3 This Section is intended as contractual cost allocation, not a penalty or fixed liquidated damages. It does not limit any statutory fee or cost award, including under 17 U.S.C. § 505, subject to statutory eligibility requirements. There shall be no duplicate recovery. No reimbursement is due under Section 17.1 for a violation timely cured under Section 15.2. Any mandatory reciprocity, consumer protection or other nonwaivable limitation applies. If an expense category or allocation is unenforceable, the remaining lawful provisions remain effective.
+
+SECTION 18. RESEARCH INTENDED USE AND WARRANTY DISCLAIMER
+
+18.1 GenomeLens is distributed for noncommercial research, education and personal genomic exploration. It is not offered as a diagnostic, treatment, prescribing, reproductive decision-making or clinical decision-support service. No regulatory authorization, clinical validation or suitability for clinical care is represented. Regulatory status depends on actual intended use, functionality and applicable law. Do not rely on GenomeLens outputs as the sole or primary basis for healthcare decisions or for starting, stopping or changing medication. Seek confirmation and interpretation from appropriately qualified healthcare professionals and accredited or otherwise appropriate testing services.
+
+18.2 Genomic findings, variant calls, pharmacogenomic interpretations, polygenic risk estimates and AI-generated text can be inaccurate, incomplete, indeterminate or inapplicable to a person's ancestry, clinical context or data quality. Economic estimates depend on assumptions, sources, time horizons and uncertainty; they are not guarantees of costs, coverage, outcomes, reimbursement or financial results. No medical, genetic-counseling, pharmacological, legal or financial advice is provided by this distribution.
+
+18.3 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE AND LICENSED MATERIAL ARE PROVIDED AS IS AND AS AVAILABLE, WITHOUT EXPRESS, IMPLIED OR STATUTORY WARRANTIES, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ACCURACY, COMPLETENESS, RELIABILITY, TITLE AND NON-INFRINGEMENT. LICENSOR DOES NOT WARRANT UNINTERRUPTED OR ERROR-FREE OPERATION, SECURITY, CLINICAL SUITABILITY OR THIRD-PARTY MATERIAL. NONWAIVABLE WARRANTIES AND RIGHTS ARE NOT EXCLUDED.
+
+SECTION 19. LIMITATION OF LIABILITY
+
+19.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, LICENSOR SHALL NOT BE LIABLE FOR DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY OR PUNITIVE DAMAGES ARISING FROM THE SOFTWARE, ITS OUTPUTS OR THIS LICENSE, INCLUDING LOST PROFITS, DATA LOSS, LOSS OF PRIVACY, BUSINESS INTERRUPTION OR HEALTH OUTCOMES, WHETHER BASED ON CONTRACT, TORT OR OTHER THEORY, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+19.2 Where liability cannot lawfully be excluded but can lawfully be limited, Licensor's aggregate liability arising under this License shall not exceed the greater of US$100 or the amount You paid Licensor for the particular Software under this License. Nothing excludes or limits liability for fraud, willful misconduct, gross negligence, death or personal injury, or any other liability to the extent such exclusion or limitation is prohibited by applicable law. Mandatory consumer and other statutory rights remain unaffected. Separate Commercial Agreements govern liability for uses covered by those agreements.
+
+SECTION 20. LIMITED INDEMNIFICATION
+
+20.1 For a party bound under Section 23, to the extent permitted by law, You shall indemnify Licensor for reasonable, documented losses and defense expenses from third-party claims to the extent caused by Your unauthorized Commercial Use, unlawful handling of another person's data, or Your material unauthorized modification or distribution of Licensed Material. This does not impose indemnification solely for compliant personal, educational or research use or compliant redistribution. No indemnity applies to the extent the claim results from Licensor's own wrongdoing or unmodified Software used in compliance with this License.
+
+20.2 Licensor shall give reasonably prompt notice of a covered claim, permit reasonable participation in its defense, and cooperate reasonably. No settlement imposing an admission or nonmonetary obligation on either party may be made without that party's consent. Indemnification is subject to mandatory law and no double recovery.
+
+SECTION 21. GOVERNING LAW
+
+21.1 For contractual matters under this License, Michigan law governs without regard to its choice-of-law rules, subject to applicable federal law and mandatory law that cannot be displaced by agreement. Intellectual property infringement and other noncontractual claims remain governed by the law applicable to the claim. The United Nations Convention on Contracts for the International Sale of Goods does not apply to this License to the extent its exclusion is permitted.
+
+SECTION 22. JURISDICTION AND VENUE
+
+22.1 Licensor may, at Licensor's election, commence legal or equitable proceedings in an appropriate state or federal court in Michigan or any other jurisdiction in which personal jurisdiction, subject-matter jurisdiction and venue are legally proper. Claims within exclusive federal copyright jurisdiction must be brought in an appropriate federal court. This clause does not confer subject-matter jurisdiction or override mandatory venue rules.
+
+22.2 To the fullest extent permitted by applicable law, a party contractually bound under Section 23 consents to personal jurisdiction and venue in competent state and federal courts in Michigan for disputes under or relating to this License. Such a party shall bring contractual actions against Licensor relating to this License in those courts, except where mandatory law provides an alternative forum or the parties expressly agree otherwise in writing. Licensor retains the election in Section 22.1. The foregoing does not prevent a party from asserting defenses or compulsory counterclaims in a court where an action is properly pending.
+
+22.3 Nothing precludes lawful applications for provisional relief, recognition or enforcement of a judgment in another competent court. Nonwaivable consumer rights, mandatory local law and applicable jurisdictional and venue requirements control. If the asymmetric forum provision is unenforceable in whole or part, the remaining consent and forum terms apply to the extent lawful; otherwise jurisdiction and venue are determined under applicable law.
+
+SECTION 23. COPYRIGHT CONDITIONS AND CONTRACTUAL ASSENT
+
+23.1 The grant and scope limitations in Sections 3–5 and the applicable conditions in Section 8 are express conditions of permission to exercise Licensor's exclusive rights in Licensed Material, insofar as they govern conduct implicating those rights. They define the scope of this conditional copyright license independently of contractual assent. No contract is necessary to establish that conduct requiring such permission is outside the grant. Public access, downloading, cloning, forking, receipt of a copy, failure to read the License, or absence of affirmative acceptance does not enlarge the grant. An infringement claim remains subject to statutory requirements, defenses and applicable law. Nothing in this License expands Licensor's statutory rights or restricts independent rights under applicable law, third-party terms or valid hosting-platform permissions.
+
+23.2 Contractual obligations, including the contractual application of Sections 5, 7, 8.4, 12.2, 16, 17, 20–22, 24.2 and other promises that require contractual assent, bind a person or entity only to the extent that person or entity has validly agreed under applicable law. Assent may be evidenced by signature, an affirmative acceptance mechanism presented with reasonably conspicuous access to the complete terms, or another legally recognized act of assent. An organization is bound only through a person with appropriate authority or as otherwise provided by law.
+
+23.3 By affirmatively accepting this License, You agree to its contractual terms. Mere access to a public repository, receipt of a copy, downloading, cloning, forking, or silence is not represented as conclusive evidence of agreement to contractual obligations. An official distribution may request affirmative acceptance without requiring transmission of personal genomic information. Failure to read or affirmatively accept this License does not enlarge the conditional copyright grant. The absence or unenforceability of contractual assent or any separate contractual covenant does not create permission to exercise Licensor's exclusive rights beyond that grant. Nothing restricts rights independently available under law, valid platform permissions or upstream licenses.
+
+SECTION 24. COPYRIGHT AND AUTHORSHIP
+
+24.1 GenomeLens was developed by Conall Aque with substantial AI-assisted engineering under his direction, selection, arrangement, review and modification. Licensor asserts copyright only in qualifying human-authored expression, original selection, coordination and arrangement, human modifications, and other material in which Licensor lawfully holds or is authorized to license the relevant rights. No claim is made to solely AI-generated material lacking legal protection, third-party material or unprotectable scientific knowledge.
+
+24.2 The scope of this License is limited accordingly. A party validly bound under Section 23 agrees not to use the official GenomeLens distribution as an integrated tool for Commercial Use without a Separate Commercial Agreement, to the extent permitted by applicable law. This contractual undertaking is distinct from any claim of copyright and does not restrict separate use of independently licensed third-party materials, lawful independent development, or statutory rights. No statement here guarantees that every portion of Software is independently copyrightable.
+
+SECTION 25. GENERAL PROVISIONS
+
+25.1 Severability. If a provision is invalid or unenforceable, it is severed or limited to the extent permitted by law, without impairing the remaining provisions or expanding the scope of the license grant beyond what applicable law requires. The conditional copyright grant and the supplementary contractual covenants are intended to operate independently to the extent legally permitted; the invalidity or nonacceptance of a contractual covenant does not itself enlarge the copyright permissions granted.
+
+25.2 No waiver. Failure or delay to enforce a right does not by itself waive it. Any waiver or expansion of permission must be expressly authorized in writing, except where applicable law provides otherwise.
+
+25.3 Assignment. You may not assign this License without Licensor's written consent, except as required by applicable law. Licensor may transfer rights and obligations to a lawful successor, subject to valid existing permissions and mandatory law. Direct grants to compliant downstream recipients under Section 3.1 are unaffected.
+
+25.4 Entire agreement. For parties contractually bound under Section 23, this License states the terms governing this public grant. A valid Separate Commercial Agreement controls within its scope. Nothing displaces prior binding agreements, including employment or confidentiality agreements, or the separate terms of Third-Party Material.
+
+25.5 Notices and requests. Commercial inquiries, license clarifications and other notices may be directed to the licensing contact identified by Licensor in the official GenomeLens distribution. This is not a substitute for service of legal process as required by law.
+
+25.6 Construction. Headings aid navigation. References to applicable law include mandatory protections that cannot be waived. The English text controls to the extent permitted by law.
+
+END OF LICENSE

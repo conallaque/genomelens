@@ -1,0 +1,512 @@
+{
+ "build": "GRCh38",
+ "genes": {
+  "ABCD1": {
+   "chrom": "X",
+   "end": 153744755,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 153724495
+  },
+  "ACTA2": {
+   "chrom": "10",
+   "end": 88952773,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 88935074
+  },
+  "ACTC1": {
+   "chrom": "15",
+   "end": 34795549,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 34790230
+  },
+  "ACVRL1": {
+   "chrom": "12",
+   "end": 51923361,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 51907504
+  },
+  "APC": {
+   "chrom": "5",
+   "end": 112846239,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 112707452
+  },
+  "APOB": {
+   "chrom": "2",
+   "end": 21044073,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 21001429
+  },
+  "ATP7B": {
+   "chrom": "13",
+   "end": 52012198,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 51930436
+  },
+  "BAG3": {
+   "chrom": "10",
+   "end": 119677819,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 119651380
+  },
+  "BMPR1A": {
+   "chrom": "10",
+   "end": 86932825,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 86755751
+  },
+  "BRCA1": {
+   "chrom": "17",
+   "end": 43125364,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 43044295
+  },
+  "BRCA2": {
+   "chrom": "13",
+   "end": 32400268,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 32315508
+  },
+  "BTD": {
+   "chrom": "3",
+   "end": 15653714,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 15601745
+  },
+  "CACNA1S": {
+   "chrom": "1",
+   "end": 201112464,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 201039512
+  },
+  "CALM1": {
+   "chrom": "14",
+   "end": 90408268,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 90396502
+  },
+  "CALM2": {
+   "chrom": "2",
+   "end": 47176921,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 47160084
+  },
+  "CALM3": {
+   "chrom": "19",
+   "end": 46610795,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 46601074
+  },
+  "CASQ2": {
+   "chrom": "1",
+   "end": 115837921,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 115697988
+  },
+  "COL3A1": {
+   "chrom": "2",
+   "end": 189012746,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 188974371
+  },
+  "CYP27A1": {
+   "chrom": "2",
+   "end": 218825335,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 218781688
+  },
+  "DES": {
+   "chrom": "2",
+   "end": 219426734,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 219418377
+  },
+  "DSC2": {
+   "chrom": "18",
+   "end": 31102421,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 31058840
+  },
+  "DSG2": {
+   "chrom": "18",
+   "end": 31549008,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 31498177
+  },
+  "DSP": {
+   "chrom": "6",
+   "end": 7586714,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 7541671
+  },
+  "ENG": {
+   "chrom": "9",
+   "end": 127854658,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 127815016
+  },
+  "FBN1": {
+   "chrom": "15",
+   "end": 48645709,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 48408313
+  },
+  "FLNC": {
+   "chrom": "7",
+   "end": 128859272,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 128830406
+  },
+  "GAA": {
+   "chrom": "17",
+   "end": 80119881,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 80101526
+  },
+  "GLA": {
+   "chrom": "X",
+   "end": 101408012,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 101393273
+  },
+  "HFE": {
+   "chrom": "6",
+   "end": 26098343,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 26087429
+  },
+  "HNF1A": {
+   "chrom": "12",
+   "end": 121002512,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 120978543
+  },
+  "KCNH2": {
+   "chrom": "7",
+   "end": 150978394,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 150944064
+  },
+  "KCNQ1": {
+   "chrom": "11",
+   "end": 2849105,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 2444654
+  },
+  "LDLR": {
+   "chrom": "19",
+   "end": 11133820,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 11089463
+  },
+  "LMNA": {
+   "chrom": "1",
+   "end": 156140081,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 156114711
+  },
+  "MAX": {
+   "chrom": "14",
+   "end": 65102695,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 65005398
+  },
+  "MEN1": {
+   "chrom": "11",
+   "end": 64811294,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 64803500
+  },
+  "MLH1": {
+   "chrom": "3",
+   "end": 37050846,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 36993518
+  },
+  "MSH2": {
+   "chrom": "2",
+   "end": 47483223,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 47403156
+  },
+  "MSH6": {
+   "chrom": "2",
+   "end": 47806953,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 47783145
+  },
+  "MUTYH": {
+   "chrom": "1",
+   "end": 45340893,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 45329163
+  },
+  "MYBPC3": {
+   "chrom": "11",
+   "end": 47352702,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 47331406
+  },
+  "MYH11": {
+   "chrom": "16",
+   "end": 15857028,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 15703135
+  },
+  "MYH7": {
+   "chrom": "14",
+   "end": 23435660,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 23412740
+  },
+  "MYL2": {
+   "chrom": "12",
+   "end": 110920579,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 110910845
+  },
+  "MYL3": {
+   "chrom": "3",
+   "end": 46863444,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 46857872
+  },
+  "NF2": {
+   "chrom": "22",
+   "end": 29698598,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 29603520
+  },
+  "OTC": {
+   "chrom": "X",
+   "end": 38424632,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 38327598
+  },
+  "PALB2": {
+   "chrom": "16",
+   "end": 23641342,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 23603158
+  },
+  "PCSK9": {
+   "chrom": "1",
+   "end": 55064852,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 55039548
+  },
+  "PKP2": {
+   "chrom": "12",
+   "end": 32896777,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 32790755
+  },
+  "PLN": {
+   "chrom": "6",
+   "end": 118561716,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 118548296
+  },
+  "PMS2": {
+   "chrom": "7",
+   "end": 6009049,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 5970925
+  },
+  "PRKAG2": {
+   "chrom": "7",
+   "end": 151877563,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 151556010
+  },
+  "PTEN": {
+   "chrom": "10",
+   "end": 87971930,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 87862638
+  },
+  "RB1": {
+   "chrom": "13",
+   "end": 48599436,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 48303710
+  },
+  "RBM20": {
+   "chrom": "10",
+   "end": 110839468,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 110644336
+  },
+  "RET": {
+   "chrom": "10",
+   "end": 43130351,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 43077026
+  },
+  "RPE65": {
+   "chrom": "1",
+   "end": 68451103,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 68428822
+  },
+  "RYR1": {
+   "chrom": "19",
+   "end": 38595273,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 38433691
+  },
+  "RYR2": {
+   "chrom": "1",
+   "end": 237833988,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 237042184
+  },
+  "SCN5A": {
+   "chrom": "3",
+   "end": 38649687,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 38548062
+  },
+  "SDHAF2": {
+   "chrom": "11",
+   "end": 61473614,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 61430032
+  },
+  "SDHB": {
+   "chrom": "1",
+   "end": 17054210,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 17018664
+  },
+  "SDHC": {
+   "chrom": "1",
+   "end": 161363774,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 161314352
+  },
+  "SDHD": {
+   "chrom": "11",
+   "end": 112120016,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 112086361
+  },
+  "SMAD3": {
+   "chrom": "15",
+   "end": 67195169,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 67065602
+  },
+  "SMAD4": {
+   "chrom": "18",
+   "end": 51085042,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 51030213
+  },
+  "STK11": {
+   "chrom": "19",
+   "end": 1228431,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 1177558
+  },
+  "TGFBR1": {
+   "chrom": "9",
+   "end": 99154192,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 99105113
+  },
+  "TGFBR2": {
+   "chrom": "3",
+   "end": 30694142,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 30606601
+  },
+  "TMEM127": {
+   "chrom": "2",
+   "end": 96266082,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 96248500
+  },
+  "TMEM43": {
+   "chrom": "3",
+   "end": 14143681,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 14124998
+  },
+  "TNNC1": {
+   "chrom": "3",
+   "end": 52454071,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 52451082
+  },
+  "TNNI3": {
+   "chrom": "19",
+   "end": 55157732,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 55151767
+  },
+  "TNNT2": {
+   "chrom": "1",
+   "end": 201377680,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 201359014
+  },
+  "TP53": {
+   "chrom": "17",
+   "end": 7687546,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 7661779
+  },
+  "TPM1": {
+   "chrom": "15",
+   "end": 63066178,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 63042747
+  },
+  "TRDN": {
+   "chrom": "6",
+   "end": 123637316,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 123215088
+  },
+  "TSC1": {
+   "chrom": "9",
+   "end": 132946874,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 132891348
+  },
+  "TSC2": {
+   "chrom": "16",
+   "end": 2089491,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 2047345
+  },
+  "TTN": {
+   "chrom": "2",
+   "end": 178807423,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 178525989
+  },
+  "TTR": {
+   "chrom": "18",
+   "end": 31598821,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 31591877
+  },
+  "VHL": {
+   "chrom": "3",
+   "end": 10153676,
+   "source": "Ensembl REST lookup/symbol, GRCh38 gene span, 2026-12-03",
+   "start": 10141764
+  },
+  "WT1": {
+   "chrom": "11",
+   "end": 32435539,
+   "source": "data/gene_detection/transcripts.json (MANE exons)",
+   "start": 32387775
+  }
+ },
+ "note": "Gene spans (transcript exons min..max for genes the gene-detection screen models; Ensembl gene start..end otherwise) for every gene of the ACMG SF list, used to say which structural calls overlap one (risk/acmg_structural.py). A span is where a gene lies, not a call about it.",
+ "retrieved": "2026-12-03",
+ "schema": "genomelens-gene-spans/1"
+}

@@ -1,0 +1,5368 @@
+{
+ "_meta": {
+  "built_by": "tools/builders/build_chip_drivers.py",
+  "min_vaf": 0.02,
+  "source": "Bick et al., Nature 2020;586:763-768 (PMID 33057201), Supplementary Table 2, transcribed in docs/evidence/chip/BICK2020-SUPPLEMENTARY-TABLE-2.tsv"
+ },
+ "genes": {
+  "ASXL1": {
+   "accession": "NM_015338",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "note": "the table's exon 11-12 counts exons without the 3-base exon 3 that today's RefSeq transcript has; read as exons 12-13, the last two exons",
+   "table_exons": [
+    11,
+    12
+   ],
+   "table_name": "ASXL1",
+   "truncating_exons": [
+    12,
+    13
+   ]
+  },
+  "ASXL2": {
+   "accession": "NM_018263",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "note": "the table's exon 11-12 counts exons without the 3-base exon 3 that today's RefSeq transcript has; read as exons 12-13, the last two exons",
+   "table_exons": [
+    11,
+    12
+   ],
+   "table_name": "ASXL2",
+   "truncating_exons": [
+    12,
+    13
+   ]
+  },
+  "BCOR": {
+   "accession": "NM_001123385",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "BCOR"
+  },
+  "BCORL1": {
+   "accession": "NM_021946",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "BCORL1"
+  },
+  "BRAF": {
+   "accession": "NM_004333",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "E",
+      "V"
+     ],
+     "pos": 464,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "E",
+      "V"
+     ],
+     "pos": 466,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "R",
+      "E",
+      "A",
+      "V"
+     ],
+     "pos": 469,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 471,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 472,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 485,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 581,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 582,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "M",
+      "V"
+     ],
+     "pos": 592,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "N",
+      "G",
+      "V",
+      "E"
+     ],
+     "pos": 594,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "L",
+      "S"
+     ],
+     "pos": 595,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 596,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "V",
+      "S",
+      "Q",
+      "R"
+     ],
+     "pos": 597,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 598,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "M",
+      "L",
+      "K",
+      "R",
+      "E",
+      "A",
+      "G",
+      "D"
+     ],
+     "pos": 600,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "E",
+      "N"
+     ],
+     "pos": 601,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "*"
+     ],
+     "pos": 603,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "G"
+     ],
+     "pos": 604,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "G",
+      "F",
+      "N"
+     ],
+     "pos": 605,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "E",
+      "A",
+      "V"
+     ],
+     "pos": 606,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "R",
+      "L"
+     ],
+     "pos": 608,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 615,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "P",
+      "F"
+     ],
+     "pos": 616,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "S",
+      "W"
+     ],
+     "pos": 618,
+     "ref": "L"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "BRAF"
+  },
+  "BRCC3": {
+   "accession": "NM_024332",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "BRCC3"
+  },
+  "CBL": {
+   "accession": "NM_005188",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [
+    [
+     381,
+     421
+    ]
+   ],
+   "table_name": "CBL"
+  },
+  "CBLB": {
+   "accession": "NM_170662",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [
+    [
+     372,
+     412
+    ]
+   ],
+   "table_name": "CBLB"
+  },
+  "CEBPA": {
+   "accession": "NM_004364",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "CEBPA"
+  },
+  "CREBBP": {
+   "accession": "NM_004380",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 1435,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "L",
+      "H",
+      "C"
+     ],
+     "pos": 1446,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 1450,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 1476,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 1482,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 1487,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 1502,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "D",
+      "H",
+      "F"
+     ],
+     "pos": 1503,
+     "ref": "Y"
+    }
+   ],
+   "inframe_positions": [
+    1680
+   ],
+   "missense_ranges": [],
+   "table_name": "CREBBP"
+  },
+  "CSF1R": {
+   "accession": "NM_005211",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "F",
+      "S"
+     ],
+     "pos": 301,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "C",
+      "N",
+      "F",
+      "H",
+      "D"
+     ],
+     "pos": 969,
+     "ref": "Y"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "CSF1R"
+  },
+  "CSF3R": {
+   "accession": "NM_000760",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "A"
+     ],
+     "pos": 615,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 618,
+     "ref": "T"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "note": "the table writes 'truncating c.741-791'; read as codons 741-791, the membrane-proximal truncation cluster of CSF3R",
+   "table_name": "CSF3R",
+   "truncating_protein_range": [
+    741,
+    791
+   ]
+  },
+  "CTCF": {
+   "accession": "NM_006565",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "C",
+      "H"
+     ],
+     "pos": 377,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "A",
+      "L"
+     ],
+     "pos": 378,
+     "ref": "P"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "CTCF"
+  },
+  "CUX1": {
+   "accession": "NM_181552",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "CUX1"
+  },
+  "DNMT3A": {
+   "accession": "NM_022552",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "I",
+      "C"
+     ],
+     "pos": 290,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 296,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "S",
+      "R"
+     ],
+     "pos": 307,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "H",
+      "L",
+      "C",
+      "S"
+     ],
+     "pos": 326,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "E"
+     ],
+     "pos": 332,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "A",
+      "M",
+      "G"
+     ],
+     "pos": 339,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "Q",
+      "P"
+     ],
+     "pos": 344,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "P",
+      "H",
+      "G"
+     ],
+     "pos": 366,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "T",
+      "V"
+     ],
+     "pos": 368,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "H",
+      "C"
+     ],
+     "pos": 379,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "T",
+      "N",
+      "S"
+     ],
+     "pos": 407,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "L",
+      "S",
+      "C"
+     ],
+     "pos": 414,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 462,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 468,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "G",
+      "Y"
+     ],
+     "pos": 497,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "H",
+      "P"
+     ],
+     "pos": 527,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 533,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 535,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "G",
+      "R"
+     ],
+     "pos": 537,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "A",
+      "S",
+      "C"
+     ],
+     "pos": 543,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "H",
+      "P",
+      "F"
+     ],
+     "pos": 547,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "I",
+      "K"
+     ],
+     "pos": 548,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 550,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "R",
+      "G",
+      "C"
+     ],
+     "pos": 581,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "Q",
+      "W"
+     ],
+     "pos": 604,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "W",
+      "Q"
+     ],
+     "pos": 635,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 638,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "V",
+      "E"
+     ],
+     "pos": 646,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "W",
+      "F"
+     ],
+     "pos": 653,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 655,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "A",
+      "M"
+     ],
+     "pos": 657,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 659,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 660,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "G",
+      "L"
+     ],
+     "pos": 665,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 674,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "W",
+      "Q"
+     ],
+     "pos": 676,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "E",
+      "A"
+     ],
+     "pos": 685,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "Y",
+      "G"
+     ],
+     "pos": 686,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 688,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "S",
+      "D"
+     ],
+     "pos": 699,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "L",
+      "S",
+      "R",
+      "Q",
+      "T",
+      "A"
+     ],
+     "pos": 700,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "N",
+      "Y"
+     ],
+     "pos": 702,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "M",
+      "G"
+     ],
+     "pos": 704,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "F",
+      "T",
+      "S",
+      "N"
+     ],
+     "pos": 705,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "D",
+      "V"
+     ],
+     "pos": 707,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "S",
+      "Y"
+     ],
+     "pos": 710,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 714,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "D",
+      "F",
+      "I"
+     ],
+     "pos": 716,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "S",
+      "I"
+     ],
+     "pos": 717,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 718,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "H",
+      "G"
+     ],
+     "pos": 720,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "T"
+     ],
+     "pos": 721,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 724,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "Q",
+      "W",
+      "G"
+     ],
+     "pos": 729,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C",
+      "L",
+      "Y",
+      "I"
+     ],
+     "pos": 731,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "C",
+      "S",
+      "L"
+     ],
+     "pos": 732,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "G",
+      "A"
+     ],
+     "pos": 733,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "L",
+      "C"
+     ],
+     "pos": 734,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "C",
+      "N",
+      "S"
+     ],
+     "pos": 735,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "H",
+      "C",
+      "P"
+     ],
+     "pos": 736,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "H",
+      "V",
+      "F",
+      "R"
+     ],
+     "pos": 737,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 741,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "R",
+      "L"
+     ],
+     "pos": 743,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "C",
+      "L",
+      "H",
+      "G"
+     ],
+     "pos": 749,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L",
+      "C"
+     ],
+     "pos": 751,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "C",
+      "L",
+      "I",
+      "V"
+     ],
+     "pos": 752,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "G",
+      "C",
+      "R"
+     ],
+     "pos": 753,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "P",
+      "R",
+      "H"
+     ],
+     "pos": 754,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "S",
+      "I",
+      "L"
+     ],
+     "pos": 755,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "I",
+      "V"
+     ],
+     "pos": 761,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 762,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 763,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "L",
+      "W",
+      "P"
+     ],
+     "pos": 770,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 771,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "I",
+      "V"
+     ],
+     "pos": 772,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "R",
+      "V"
+     ],
+     "pos": 773,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "K",
+      "D",
+      "G"
+     ],
+     "pos": 774,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 780,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 781,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 792,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C",
+      "L"
+     ],
+     "pos": 795,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "D",
+      "V"
+     ],
+     "pos": 796,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "Y",
+      "H",
+      "S"
+     ],
+     "pos": 797,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "S",
+      "R",
+      "H"
+     ],
+     "pos": 799,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "S",
+      "W"
+     ],
+     "pos": 803,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L",
+      "S"
+     ],
+     "pos": 804,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 826,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 828,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 829,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 835,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 838,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 841,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 842,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 849,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 857,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 860,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 863,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 868,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "S",
+      "V"
+     ],
+     "pos": 869,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 880,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "R",
+      "I"
+     ],
+     "pos": 881,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "H",
+      "P",
+      "C",
+      "G"
+     ],
+     "pos": 882,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "P",
+      "V"
+     ],
+     "pos": 884,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 886,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "P",
+      "R"
+     ],
+     "pos": 889,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "D",
+      "R",
+      "S"
+     ],
+     "pos": 890,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 895,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 896,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "G",
+      "D"
+     ],
+     "pos": 897,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "L",
+      "H",
+      "C"
+     ],
+     "pos": 899,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "H"
+     ],
+     "pos": 901,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "L",
+      "Q"
+     ],
+     "pos": 904,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 909,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 910,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "R",
+      "Y"
+     ],
+     "pos": 911,
+     "ref": "C"
+    }
+   ],
+   "inframe_positions": [
+    732,
+    752
+   ],
+   "missense_ranges": [],
+   "table_name": "DNMT3A"
+  },
+  "EED": {
+   "accession": "NM_003797",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 240,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 363,
+     "ref": "I"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "EED"
+  },
+  "EP300": {
+   "accession": "NM_001429",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "N",
+      "Y"
+     ],
+     "pos": 1399,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 1452,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "C"
+     ],
+     "pos": 1467,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 1627,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 1629,
+     "ref": "A"
+    }
+   ],
+   "inframe_positions": [
+    1148,
+    1149
+   ],
+   "missense_ranges": [],
+   "table_name": "EP300"
+  },
+  "ETNK1": {
+   "accession": "NM_018638",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "S",
+      "T",
+      "K"
+     ],
+     "pos": 244,
+     "ref": "N"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "ETNK1"
+  },
+  "ETV6": {
+   "accession": "NM_001987",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "ETV6"
+  },
+  "EZH2": {
+   "accession": "NM_001203247",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 62,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 102,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "S",
+      "C",
+      "Y",
+      "L"
+     ],
+     "pos": 145,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 159,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 164,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 202,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 238,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 244,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 283,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 292,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 488,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 497,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 561,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 568,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 629,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "S",
+      "C",
+      "F"
+     ],
+     "pos": 641,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "Y",
+      "G"
+     ],
+     "pos": 659,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 674,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "G",
+      "V"
+     ],
+     "pos": 677,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "C",
+      "H"
+     ],
+     "pos": 679,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C",
+      "H"
+     ],
+     "pos": 685,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 687,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "I",
+      "K"
+     ],
+     "pos": 688,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 689,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 690,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "V",
+      "T",
+      "M"
+     ],
+     "pos": 708,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 720,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 740,
+     "ref": "E"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "EZH2"
+  },
+  "FLT3": {
+   "accession": "NM_004119",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "A"
+     ],
+     "pos": 579,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "A",
+      "I"
+     ],
+     "pos": 592,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 594,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "Y",
+      "H",
+      "E"
+     ],
+     "pos": 835,
+     "ref": "D"
+    }
+   ],
+   "inframe_positions": [
+    590,
+    591,
+    835
+   ],
+   "missense_ranges": [],
+   "table_name": "FLT3"
+  },
+  "GATA1": {
+   "accession": "NM_002049",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "GATA1"
+  },
+  "GATA2": {
+   "accession": "NM_001145661",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 293,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 317,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "T",
+      "V",
+      "G"
+     ],
+     "pos": 318,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 320,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "P",
+      "F",
+      "V"
+     ],
+     "pos": 321,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 328,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 330,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 361,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 359,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 372,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "G",
+      "K"
+     ],
+     "pos": 384,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "GATA2"
+  },
+  "GATA3": {
+   "accession": "NM_001002295",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "W",
+      "Q"
+     ],
+     "pos": 276,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 286,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 348,
+     "ref": "L"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "GATA3"
+  },
+  "GNA13": {
+   "accession": "NM_006572",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 34,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 57,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 62,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 68,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 134,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 145,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 152,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 167,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 169,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 264,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 273,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 322,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 362,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 371,
+     "ref": "L"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "GNA13"
+  },
+  "GNAS": {
+   "accession": "NM_000516",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "S",
+      "C",
+      "H",
+      "L"
+     ],
+     "pos": 201,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "K",
+      "R",
+      "L",
+      "H"
+     ],
+     "pos": 227,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 374,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "GNAS"
+  },
+  "GNB1": {
+   "accession": "NM_002074",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "N",
+      "M",
+      "E",
+      "T"
+     ],
+     "pos": 57,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "T",
+      "N"
+     ],
+     "pos": 80,
+     "ref": "I"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "GNB1"
+  },
+  "IDH1": {
+   "accession": "NM_005896",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "C",
+      "G",
+      "H",
+      "L",
+      "P",
+      "V"
+     ],
+     "pos": 132,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 178,
+     "ref": "V"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "IDH1"
+  },
+  "IDH2": {
+   "accession": "NM_002168",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "W",
+      "Q",
+      "L",
+      "G"
+     ],
+     "pos": 140,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "W",
+      "G",
+      "K",
+      "T",
+      "M",
+      "N",
+      "S"
+     ],
+     "pos": 172,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "IDH2"
+  },
+  "IKZF1": {
+   "accession": "NM_006060",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "IKZF1"
+  },
+  "IKZF2": {
+   "accession": "NM_016260",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "IKZF2"
+  },
+  "IKZF3": {
+   "accession": "NM_012481",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "IKZF3"
+  },
+  "JAK1": {
+   "accession": "NM_002227",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "A",
+      "S"
+     ],
+     "pos": 478,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "A"
+     ],
+     "pos": 623,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 634,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 653,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "H",
+      "Q",
+      "P"
+     ],
+     "pos": 724,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 782,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 783,
+     "ref": "L"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "JAK1"
+  },
+  "JAK2": {
+   "accession": "NM_004972",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "D",
+      "Y",
+      "S"
+     ],
+     "pos": 533,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 538,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "E",
+      "L"
+     ],
+     "pos": 539,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "T",
+      "V"
+     ],
+     "pos": 540,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 617,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "S",
+      "G"
+     ],
+     "pos": 683,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [
+    537,
+    538,
+    539,
+    540,
+    541,
+    542,
+    543,
+    544
+   ],
+   "missense_ranges": [],
+   "table_name": "JAK2"
+  },
+  "JAK3": {
+   "accession": "NM_000215",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "T",
+      "I"
+     ],
+     "pos": 511,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "V",
+      "T"
+     ],
+     "pos": 572,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 573,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 657,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "I",
+      "A"
+     ],
+     "pos": 715,
+     "ref": "V"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "JAK3"
+  },
+  "KDM6A": {
+   "accession": "NM_021140",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [
+    419
+   ],
+   "missense_ranges": [],
+   "table_name": "KDM6A"
+  },
+  "KIT": {
+   "accession": "NM_000222",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "A",
+      "D",
+      "G",
+      "I"
+     ],
+     "pos": 559,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "D",
+      "A",
+      "G",
+      "E"
+     ],
+     "pos": 560,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 561,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "L",
+      "T"
+     ],
+     "pos": 627,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 634,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "E",
+      "Q"
+     ],
+     "pos": 642,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "A",
+      "E"
+     ],
+     "pos": 654,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "Y",
+      "D"
+     ],
+     "pos": 697,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 761,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 807,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "H",
+      "Y",
+      "F",
+      "I",
+      "V"
+     ],
+     "pos": 816,
+     "ref": "D"
+    }
+   ],
+   "inframe_positions": [
+    503,
+    551,
+    552,
+    553,
+    554,
+    555,
+    556,
+    557,
+    558,
+    559,
+    560,
+    579
+   ],
+   "missense_ranges": [],
+   "table_name": "KIT"
+  },
+  "KMT2A": {
+   "accession": "NM_005933",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "MLL"
+  },
+  "KMT2D": {
+   "accession": "NM_003482",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "MLL2"
+  },
+  "KRAS": {
+   "accession": "NM_033360",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "D",
+      "A",
+      "E",
+      "V"
+     ],
+     "pos": 12,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "D",
+      "C",
+      "Y",
+      "F",
+      "R",
+      "A",
+      "V",
+      "E"
+     ],
+     "pos": 13,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 14,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 58,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "D",
+      "A",
+      "V"
+     ],
+     "pos": 60,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "K",
+      "E",
+      "P",
+      "R",
+      "L",
+      "H"
+     ],
+     "pos": 61,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "E",
+      "N"
+     ],
+     "pos": 117,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "T",
+      "P",
+      "V"
+     ],
+     "pos": 146,
+     "ref": "A"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "KRAS"
+  },
+  "LUC7L2": {
+   "accession": "NM_016019",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "LUC7L2"
+  },
+  "MPL": {
+   "accession": "NM_005373",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "G",
+      "N",
+      "C"
+     ],
+     "pos": 505,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 510,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "A",
+      "R",
+      "K",
+      "S",
+      "L"
+     ],
+     "pos": 515,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "T",
+      "V"
+     ],
+     "pos": 519,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 591,
+     "ref": "Y"
+    }
+   ],
+   "inframe_positions": [
+    513,
+    515,
+    516,
+    517,
+    518
+   ],
+   "missense_ranges": [],
+   "table_name": "MPL"
+  },
+  "NF1": {
+   "accession": "NM_000267",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "NF1"
+  },
+  "NPM1": {
+   "accession": "NM_002520",
+   "classes": [],
+   "frameshift_positions": [
+    288
+   ],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "NPM1"
+  },
+  "NRAS": {
+   "accession": "NM_002524",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "S",
+      "R",
+      "C",
+      "N",
+      "P",
+      "Y",
+      "D",
+      "A",
+      "V",
+      "E"
+     ],
+     "pos": 12,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "S",
+      "R",
+      "C",
+      "N",
+      "P",
+      "Y",
+      "D",
+      "A",
+      "V",
+      "E"
+     ],
+     "pos": 13,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "E",
+      "R"
+     ],
+     "pos": 60,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "R",
+      "L",
+      "K",
+      "P",
+      "H"
+     ],
+     "pos": 61,
+     "ref": "Q"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "NRAS"
+  },
+  "PDS5B": {
+   "accession": "NM_015032",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 1292,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PDS5B"
+  },
+  "PDSS2": {
+   "accession": "NM_020381",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PDSS2"
+  },
+  "PHF6": {
+   "accession": "NM_001015877",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 40,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 125,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 246,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 263,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 274,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 297,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 302,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 329,
+     "ref": "H"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PHF6"
+  },
+  "PHIP": {
+   "accession": "NM_017934",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PHIP"
+  },
+  "PPM1D": {
+   "accession": "NM_003620",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PPM1D",
+   "truncating_exons": [
+    5,
+    6
+   ]
+  },
+  "PRPF40B": {
+   "accession": "NM_001031698",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 15,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 58,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 405,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 562,
+     "ref": "P"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PRPF40B"
+  },
+  "PRPF8": {
+   "accession": "NM_006445",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 1307,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 1594,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "Y",
+      "N",
+      "V"
+     ],
+     "pos": 1598,
+     "ref": "D"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PRPF8"
+  },
+  "PTEN": {
+   "accession": "NM_000314",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 24,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 47,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 56,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 57,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 61,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 66,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 68,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 71,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 81,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 88,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "G",
+      "V",
+      "E"
+     ],
+     "pos": 92,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "Y",
+      "D",
+      "Q"
+     ],
+     "pos": 93,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 94,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 95,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 101,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "F",
+      "S"
+     ],
+     "pos": 105,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 107,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 112,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 123,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "R",
+      "S"
+     ],
+     "pos": 124,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 125,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 126,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 128,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "G",
+      "Q",
+      "L"
+     ],
+     "pos": 130,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 132,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "V",
+      "K"
+     ],
+     "pos": 135,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "R",
+      "F"
+     ],
+     "pos": 136,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 144,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 151,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "Y",
+      "N"
+     ],
+     "pos": 153,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "H",
+      "C"
+     ],
+     "pos": 155,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "K",
+      "S"
+     ],
+     "pos": 159,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "K",
+      "I"
+     ],
+     "pos": 161,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "E"
+     ],
+     "pos": 165,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "N",
+      "I"
+     ],
+     "pos": 170,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 173,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 174,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 177,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 196,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 234,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 251,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 252,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 271,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 326,
+     "ref": "D"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PTEN"
+  },
+  "PTPN11": {
+   "accession": "NM_002834",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "V",
+      "R",
+      "A"
+     ],
+     "pos": 60,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "Y",
+      "V",
+      "G"
+     ],
+     "pos": 61,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 63,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "K",
+      "G",
+      "D",
+      "Q"
+     ],
+     "pos": 69,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "L",
+      "K"
+     ],
+     "pos": 71,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "T",
+      "V",
+      "D"
+     ],
+     "pos": 72,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 73,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "K",
+      "Q",
+      "M",
+      "A",
+      "G"
+     ],
+     "pos": 76,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "G",
+      "D"
+     ],
+     "pos": 139,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "D",
+      "T"
+     ],
+     "pos": 308,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 339,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 491,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "P",
+      "A",
+      "L"
+     ],
+     "pos": 502,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "V",
+      "A",
+      "E"
+     ],
+     "pos": 503,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 506,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "A",
+      "K"
+     ],
+     "pos": 507,
+     "ref": "T"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "PTPN11"
+  },
+  "RAD21": {
+   "accession": "NM_006265",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 65,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 208,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 474,
+     "ref": "Q"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "RAD21"
+  },
+  "RUNX1": {
+   "accession": "NM_001001890",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 73,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "Q",
+      "L"
+     ],
+     "pos": 78,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "C",
+      "P",
+      "H"
+     ],
+     "pos": 80,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 85,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "L",
+      "H"
+     ],
+     "pos": 86,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 114,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 133,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 134,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "G",
+      "K",
+      "S"
+     ],
+     "pos": 135,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 139,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 142,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 165,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 174,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L",
+      "Q"
+     ],
+     "pos": 177,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 224,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "G",
+      "V",
+      "N"
+     ],
+     "pos": 171,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 205,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 223,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "RUNX1"
+  },
+  "SETBP1": {
+   "accession": "NM_015559",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "N",
+      "T"
+     ],
+     "pos": 868,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 869,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 870,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 871,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "N",
+      "Q"
+     ],
+     "pos": 880,
+     "ref": "D"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SETBP1"
+  },
+  "SETD2": {
+   "accession": "NM_014159",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 1190,
+     "ref": "V"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SETD2"
+  },
+  "SETDB1": {
+   "accession": "NM_001145415",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 715,
+     "ref": "K"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SETDB1"
+  },
+  "SF1": {
+   "accession": "NM_004630",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 454,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 476,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 508,
+     "ref": "A"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SF1"
+  },
+  "SF3A1": {
+   "accession": "NM_005877",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 57,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 117,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 166,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 271,
+     "ref": "Y"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SF3A1"
+  },
+  "SF3B1": {
+   "accession": "NM_012433",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 347,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "W",
+      "Q"
+     ],
+     "pos": 387,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 592,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 622,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 623,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "L",
+      "C",
+      "G"
+     ],
+     "pos": 625,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "Q",
+      "D"
+     ],
+     "pos": 662,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 663,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "N",
+      "T",
+      "E",
+      "R"
+     ],
+     "pos": 666,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 700,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 701,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 708,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "R",
+      "E"
+     ],
+     "pos": 740,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 744,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 781,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 783,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 831,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 833,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 862,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "Q"
+     ],
+     "pos": 957,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SF3B1"
+  },
+  "SMC1A": {
+   "accession": "NM_006306",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 190,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 586,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 689,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 807,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "H",
+      "C"
+     ],
+     "pos": 1090,
+     "ref": "R"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SMC1A"
+  },
+  "SMC3": {
+   "accession": "NM_005445",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 155,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 367,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 392,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 571,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 661,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "C"
+     ],
+     "pos": 662,
+     "ref": "G"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SMC3"
+  },
+  "SRSF2": {
+   "accession": "NM_003016",
+   "classes": [],
+   "frameshift_positions": [
+    95
+   ],
+   "hotspots": [
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 44,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "H",
+      "L",
+      "T",
+      "R",
+      "A"
+     ],
+     "pos": 95,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "H"
+     ],
+     "pos": 107,
+     "ref": "P"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SRSF2"
+  },
+  "STAG1": {
+   "accession": "NM_005862",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 1085,
+     "ref": "H"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "STAG1"
+  },
+  "STAG2": {
+   "accession": "NM_006603",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "STAG2"
+  },
+  "SUZ12": {
+   "accession": "NM_015355",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "SUZ12"
+  },
+  "TET2": {
+   "accession": "NM_001127208",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [
+    [
+     1104,
+     1481
+    ],
+    [
+     1843,
+     2002
+    ]
+   ],
+   "table_name": "TET2"
+  },
+  "TP53": {
+   "accession": "NM_001126112",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 46,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "C",
+      "R",
+      "D"
+     ],
+     "pos": 105,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "S",
+      "C"
+     ],
+     "pos": 108,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "L",
+      "C"
+     ],
+     "pos": 110,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "A",
+      "R",
+      "I"
+     ],
+     "pos": 118,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "F",
+      "Y"
+     ],
+     "pos": 127,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "V",
+      "F"
+     ],
+     "pos": 130,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "Q",
+      "E",
+      "W",
+      "R",
+      "M",
+      "N"
+     ],
+     "pos": 132,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "V",
+      "L",
+      "S"
+     ],
+     "pos": 134,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "W",
+      "S",
+      "F",
+      "G",
+      "Y"
+     ],
+     "pos": 135,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "K",
+      "E",
+      "P",
+      "R",
+      "L",
+      "H"
+     ],
+     "pos": 136,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "P",
+      "V",
+      "T"
+     ],
+     "pos": 138,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 140,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "R",
+      "G",
+      "A",
+      "Y",
+      "S",
+      "F",
+      "W"
+     ],
+     "pos": 141,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "M",
+      "A",
+      "E"
+     ],
+     "pos": 143,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "Q",
+      "R"
+     ],
+     "pos": 145,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "C",
+      "L"
+     ],
+     "pos": 146,
+     "ref": "W"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 147,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "T",
+      "A",
+      "S",
+      "H",
+      "R"
+     ],
+     "pos": 151,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "S",
+      "R",
+      "L"
+     ],
+     "pos": 152,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "P",
+      "A"
+     ],
+     "pos": 155,
+     "ref": "T"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 157,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "H",
+      "L"
+     ],
+     "pos": 158,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "V",
+      "P",
+      "S",
+      "D"
+     ],
+     "pos": 159,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "T",
+      "D"
+     ],
+     "pos": 161,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "D",
+      "S",
+      "C"
+     ],
+     "pos": 163,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "E",
+      "M",
+      "N",
+      "P"
+     ],
+     "pos": 164,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "Y",
+      "P",
+      "R",
+      "L",
+      "Q"
+     ],
+     "pos": 168,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "I",
+      "T",
+      "V"
+     ],
+     "pos": 169,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "K",
+      "Q",
+      "G",
+      "A",
+      "V",
+      "D"
+     ],
+     "pos": 171,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 172,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "M",
+      "L",
+      "G"
+     ],
+     "pos": 173,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 174,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "G",
+      "C",
+      "H"
+     ],
+     "pos": 175,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "G",
+      "Y",
+      "F",
+      "S"
+     ],
+     "pos": 176,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "R",
+      "L"
+     ],
+     "pos": 177,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "D",
+      "P",
+      "Q"
+     ],
+     "pos": 178,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "Y",
+      "R",
+      "Q"
+     ],
+     "pos": 179,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "C",
+      "Y"
+     ],
+     "pos": 181,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 186,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 187,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "L",
+      "T"
+     ],
+     "pos": 190,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "N",
+      "P",
+      "L",
+      "R"
+     ],
+     "pos": 193,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "F",
+      "R"
+     ],
+     "pos": 194,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "F",
+      "N",
+      "T"
+     ],
+     "pos": 195,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 196,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 197,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 199,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "N",
+      "C",
+      "H"
+     ],
+     "pos": 205,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 208,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "Q",
+      "P",
+      "L"
+     ],
+     "pos": 213,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "D",
+      "R"
+     ],
+     "pos": 214,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "G",
+      "I",
+      "R"
+     ],
+     "pos": 215,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "M"
+     ],
+     "pos": 216,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 217,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "S",
+      "C"
+     ],
+     "pos": 220,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "D"
+     ],
+     "pos": 224,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "F",
+      "N",
+      "T",
+      "S"
+     ],
+     "pos": 232,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "S",
+      "C"
+     ],
+     "pos": 234,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "C"
+     ],
+     "pos": 236,
+     "ref": "Y"
+    },
+    {
+     "alts": [
+      "V",
+      "K",
+      "I"
+     ],
+     "pos": 237,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "R",
+      "G",
+      "Y",
+      "W"
+     ],
+     "pos": 238,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "T",
+      "S"
+     ],
+     "pos": 239,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "Y",
+      "C",
+      "F"
+     ],
+     "pos": 241,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "G",
+      "Y",
+      "S",
+      "F"
+     ],
+     "pos": 242,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "S",
+      "C",
+      "D"
+     ],
+     "pos": 244,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "S",
+      "R",
+      "C",
+      "D",
+      "A",
+      "V"
+     ],
+     "pos": 245,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "V",
+      "K",
+      "R",
+      "I"
+     ],
+     "pos": 246,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 247,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "W",
+      "G",
+      "Q"
+     ],
+     "pos": 248,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "G",
+      "W",
+      "T",
+      "M"
+     ],
+     "pos": 249,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 250,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 251,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 252,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "S"
+     ],
+     "pos": 254,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "F",
+      "N",
+      "S"
+     ],
+     "pos": 255,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "Q",
+      "P"
+     ],
+     "pos": 257,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "K",
+      "Q"
+     ],
+     "pos": 258,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 259,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 261,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "D",
+      "V"
+     ],
+     "pos": 262,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 265,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "R",
+      "E",
+      "V"
+     ],
+     "pos": 266,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "W",
+      "Q",
+      "P"
+     ],
+     "pos": 267,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 271,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "M",
+      "L"
+     ],
+     "pos": 272,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "S",
+      "G",
+      "C",
+      "H",
+      "P",
+      "L"
+     ],
+     "pos": 273,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "F",
+      "D",
+      "A",
+      "G",
+      "L"
+     ],
+     "pos": 274,
+     "ref": "V"
+    },
+    {
+     "alts": [
+      "Y",
+      "S",
+      "F"
+     ],
+     "pos": 275,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 276,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "F",
+      "Y"
+     ],
+     "pos": 277,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "T",
+      "A",
+      "S",
+      "H",
+      "R",
+      "L"
+     ],
+     "pos": 278,
+     "ref": "P"
+    },
+    {
+     "alts": [
+      "E"
+     ],
+     "pos": 279,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "G",
+      "K",
+      "T",
+      "I",
+      "S"
+     ],
+     "pos": 280,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "N",
+      "H",
+      "Y",
+      "G",
+      "E"
+     ],
+     "pos": 281,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "G",
+      "W",
+      "Q",
+      "P"
+     ],
+     "pos": 282,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "K",
+      "V"
+     ],
+     "pos": 285,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "G",
+      "V",
+      "K"
+     ],
+     "pos": 286,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 320,
+     "ref": "K"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 330,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 334,
+     "ref": "G"
+    },
+    {
+     "alts": [
+      "C",
+      "L"
+     ],
+     "pos": 337,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "T"
+     ],
+     "pos": 347,
+     "ref": "A"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 348,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 377,
+     "ref": "T"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "TP53"
+  },
+  "U2AF1": {
+   "accession": "NM_006758",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 14,
+     "ref": "D"
+    },
+    {
+     "alts": [
+      "F",
+      "Y"
+     ],
+     "pos": 34,
+     "ref": "S"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 35,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "H",
+      "Q"
+     ],
+     "pos": 156,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "R",
+      "P"
+     ],
+     "pos": 157,
+     "ref": "Q"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "U2AF1"
+  },
+  "U2AF2": {
+   "accession": "NM_007279",
+   "classes": [],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "W"
+     ],
+     "pos": 18,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 143,
+     "ref": "Q"
+    },
+    {
+     "alts": [
+      "I"
+     ],
+     "pos": 144,
+     "ref": "M"
+    },
+    {
+     "alts": [
+      "V"
+     ],
+     "pos": 187,
+     "ref": "L"
+    },
+    {
+     "alts": [
+      "L"
+     ],
+     "pos": 190,
+     "ref": "Q"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "U2AF2"
+  },
+  "WT1": {
+   "accession": "NM_024426",
+   "classes": [
+    "frameshift",
+    "nonsense",
+    "splice"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "WT1"
+  },
+  "ZRSR2": {
+   "accession": "NM_005089",
+   "classes": [
+    "frameshift",
+    "nonsense"
+   ],
+   "frameshift_positions": [],
+   "hotspots": [
+    {
+     "alts": [
+      "P"
+     ],
+     "pos": 126,
+     "ref": "R"
+    },
+    {
+     "alts": [
+      "G"
+     ],
+     "pos": 133,
+     "ref": "E"
+    },
+    {
+     "alts": [
+      "F"
+     ],
+     "pos": 181,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 191,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "N"
+     ],
+     "pos": 202,
+     "ref": "I"
+    },
+    {
+     "alts": [
+      "V",
+      "Y"
+     ],
+     "pos": 239,
+     "ref": "F"
+    },
+    {
+     "alts": [
+      "Y"
+     ],
+     "pos": 261,
+     "ref": "N"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 280,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 302,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 326,
+     "ref": "C"
+    },
+    {
+     "alts": [
+      "R"
+     ],
+     "pos": 330,
+     "ref": "H"
+    },
+    {
+     "alts": [
+      "K"
+     ],
+     "pos": 382,
+     "ref": "N"
+    }
+   ],
+   "inframe_positions": [],
+   "missense_ranges": [],
+   "table_name": "ZRSR2"
+  }
+ },
+ "not_applied": {
+  "DNMT3A": [
+   "P742P (synonymous: never a driver)"
+  ],
+  "GATA3": [
+   "Frameshift/nonsense/splice-site ZNF domain (the qualifier 'znf domain' names no positions, so the truncating rule is withheld)"
+  ],
+  "JAK2": [
+   "ins11546-547"
+  ],
+  "NRAS": [
+   "Q61Q (synonymous: never a driver)"
+  ],
+  "PTPN11": [
+   "G503G (synonymous: never a driver)"
+  ],
+  "TP53": [
+   "A138A (synonymous: never a driver)"
+  ]
+ }
+}

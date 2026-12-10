@@ -1,0 +1,70 @@
+{
+ "reduced_from": "artifacts/hg004-flagmatched/concordance.json",
+ "omitted": [
+  "by_variant_class",
+  "ingestion_profile",
+  "per_locus",
+  "runtime_s",
+  "reference_data_provenance (all but the run's identity)"
+ ],
+ "artifact": "giab-truthset-concordance-1.1",
+ "benchmark": {
+  "giab_id": "HG004",
+  "coriell_id": "NA24143",
+  "pgp_id": null,
+  "pgp_id_provenance": "NOT VERIFIED in this session; not asserted",
+  "role": "mother",
+  "vcf_sample_column": "HG004",
+  "truth_version": "NIST v4.2.1",
+  "assembly": "GRCh38",
+  "scope": "chr1-22 only; no chrX, chrY, chrM"
+ },
+ "denominator_definitions": {
+  "requested_loci": "every entry in core.rsid_coordinates; protocol 6.2 default denominator",
+  "genotype_concordance": "explicit truth records inside the confident region ONLY",
+  "reference_callability": "requested loci with no truth record inside the confident region; scored separately and never folded into genotype concordance"
+ },
+ "requested_loci": 490,
+ "autosomal_benchmark_eligible": 418,
+ "explicit_truth_calls": 170,
+ "genotype_concordance": {
+  "matches": 170,
+  "denominator": 170,
+  "rate_pct": 100.0,
+  "mismatches": 0,
+  "normalization_failures": 0
+ },
+ "reference_callability": {
+  "bed_supported_absences": 230,
+  "resolver_agreed_reference": 230,
+  "rate_pct": 100.0
+ },
+ "absent_but_refused": {
+  "n": 0,
+  "why": "absent inside the confident region and the resolver declined to call reference: the SNV mask does not vouch for indels. A fail-closed refusal (protocol 6.3), not a reference call and not a concordance failure.",
+  "loci": []
+ },
+ "truth_no_call": 1,
+ "outside_truth_scope": 16,
+ "not_assayed_by_benchmark": 72,
+ "unresolved_total": 2,
+ "state_counts": {
+  "TRUE_MATCH": 170,
+  "CONFIDENT_REFERENCE": 230,
+  "NOT_ASSAYED": 72,
+  "OUTSIDE_TRUTH_SCOPE": 16,
+  "UNRESOLVED": 2
+ },
+ "mask": {
+  "region_count": 548306,
+  "vouches_for_indels": true
+ },
+ "run": {
+  "engine_commit": "d15231e2c5f0c736dd6e1214898cad137ede86fd",
+  "engine_commit_short": "d15231e",
+  "engine_tree_dirty": true,
+  "run_utc": "2026-09-17T00:39:27+00:00",
+  "truth_vcf": "HG004_GRCh38_1_22_v4.2.1_benchmark.vcf.gz",
+  "truth_vcf_sha256": "13c113d93eb2884ebb97573cbe558554d3fb0a8748a6d2263cf4616312ac14ff"
+ }
+}

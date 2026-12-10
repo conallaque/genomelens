@@ -1,0 +1,75 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_cyp7b1",
+ "record": {
+  "gene": "CYP7B1",
+  "disease": "Hereditary spastic paraplegia 5A (SPG5A; ClinGen label: CYP7B1-related disorder of oxysterol accumulation)"
+ },
+ "name": "Hereditary spastic paraplegia 5A (recessive), CYP7B1",
+ "short": "CYP7B1 spastic paraplegia",
+ "description": {
+  "text": "Hereditary spastic paraplegia 5A is a recessive condition in which the legs gradually become stiff and walking becomes difficult, usually beginning in childhood or adolescence. It is caused by loss of the activity of an enzyme that processes oxidized forms of cholesterol (oxysterols), which then build up in the blood and spinal fluid. Some patients also have bladder urgency or incontinence.",
+  "claims": [
+   "g6-cyp7b1-02",
+   "g6-cyp7b1-03",
+   "g6-cyp7b1-04",
+   "g6-cyp7b1-05",
+   "g6-cyp7b1-06"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic CYP7B1 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic CYP7B1 variant were found, consistent with hereditary spastic paraplegia 5A, a nervous system condition that can affect the bladder.",
+   "text": "Two copies of one pathogenic CYP7B1 variant fit the recessive pattern of this condition. Bladder urgency or incontinence is one part of this nervous system condition: 7 of 16 patients with data (43.8%) in a small Taiwanese series reported it. No figure was found for how often two copies lead to symptoms. A clinician needs to confirm this result.",
+   "claims": [
+    "g6-cyp7b1-02",
+    "g6-cyp7b1-03",
+    "g6-cyp7b1-06",
+    "g6-cyp7b1-10"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic CYP7B1 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic CYP7B1 variants were found; they may lie on different copies of the gene.",
+   "text": "Hereditary spastic paraplegia 5A needs a pathogenic variant on both copies of CYP7B1. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "g6-cyp7b1-02",
+    "g6-cyp7b1-03"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic CYP7B1 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic CYP7B1 variant was found (carrier state).",
+   "text": "One copy of a pathogenic CYP7B1 variant is not enough to cause this recessive condition. What happens in people with one copy has not been studied in the sources reviewed.",
+   "claims": [
+    "g6-cyp7b1-02",
+    "g6-cyp7b1-03",
+    "g6-cyp7b1-10"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see deletions or duplications of whole exons or of the whole gene, and no figure was found for how often CYP7B1 disease is caused by one, so a second, unseen variant cannot be ruled out.",
+   "claims": [
+    "g6-cyp7b1-09"
+   ]
+  },
+  {
+   "text": "CYP7B1 variants can also cause a separate condition of infants, a defect in making bile acids, and this screen cannot tell which condition a genotype would cause.",
+   "claims": [
+    "g6-cyp7b1-01"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER any_plp (changed from a first lof_only draft after review). Probe: 27 pathogenic two-star records (frameshift 9, stop gain 8, missense 7, splice donor 2, splice acceptor 1); preview counts 27 of 27, nothing left out. WHY: loss of enzyme function is established (row g6-cyp7b1-03 caveat, substrate accumulation); the record's mechanism notes name two missense alleles among the Taiwanese patients (p.A295V, p.L439R; row -05 says six different variants); variant_mechanism codes missense 'reported'; and all 7 two-star missense records carry the spastic paraplegia or HSP5A name in ClinVar: p.Arg486Cys (c.1456C>T), p.Arg417His (c.1250G>A), p.Arg417Cys (c.1249C>T), p.Arg370Cys (c.1108C>T), p.Ser363Phe (c.1088C>T), p.Glu321Lys (c.961G>A), p.Thr297Ala (c.889A>G). This follows the HPSE2 exemplar (missense 'reported', one two-star missense, any_plp). Narrowing would also misread a recessive genotype: a person with one truncating and one pathogenic missense variant would be read as a carrier, not as 'two different variants'. CLINICIAN, PLEASE CHECK: (1) the missense records: the two Taiwanese missense alleles named in the notes are not themselves two-star records (p.Ala295Val and p.Leu439Arg are absent from the probe), so the 7 counted missense rest on ClinVar plus the loss-of-function mechanism, not on a row that names them; to narrow, switch to lof_only (20 of 27 counted); (2) splice: variant_mechanism codes splice 'not_reported', yet 3 canonical splice records are counted (c.259+2T>C, c.260-1G>A, c.1233+1G>A). SECOND DISEASE: ClinGen's label covers both the spastic paraplegia and the infant bile acid synthesis phenotype (row -01 caveat); 14 of the 27 records carry ClinVar's 'Congenital bile acid synthesis defect 3' name (10 of the 20 truncating and 4 of the 7 missense), so neither variant class nor trait gating separates them; the blind spot says the screen cannot tell which one a genotype would cause. Two records (c.1456C>T and c.1254del) also carry a ClinVar label naming CHD7-related CHARGE syndrome, which looks like a ClinVar oddity and does not change the reading. STATE affected as in the exemplar although penetrance is unknown (NOT_FOUND row -10); the text says so. URINARY: 43.8% is 7 of 16 patients with data in one small Taiwanese series, self-reported, with one founder variant in 88.2% of 17 families; the 55% Schols figure reached the dossier only through a quote and is not used. CARRIER: none reported (NOT_FOUND row -10), state carrier; the text says it has not been studied in the sources reviewed. CNV: cnv_dominant is 'unknown' and no deletion mechanism is established (variant_mechanism cnv not_established), so under the current builder rule the none-detected sentence will probably be a clean negative although the record says to treat CNV as unknown; the blind spot says deletions are not seen and no figure was found. Evidence quality in the record is low (small series); ClinGen Definitive. No economics. STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

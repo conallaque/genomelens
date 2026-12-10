@@ -1,0 +1,280 @@
+{
+ "_about": "PharmCAT v3.4.0 gene calls for the public GIAB/1000 Genomes sample NA12878 (the DRAGEN hg38 gVCF of the 1000 Genomes high-coverage DRAGEN reanalysis), run 2026-12-04 by core/pharmcat_calls.py; gene calls only, no drug section",
+ "pharmcat_version": "3.4.0",
+ "data_version": "2026-07-13-11-40",
+ "genes": {
+  "ABCG2": {
+   "diplotypes": [
+    {
+     "label": "rs2231142 reference (G)/rs2231142 reference (G)",
+     "phenotypes": [
+      "Normal Function"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "CACNA1S": {
+   "diplotypes": [
+    {
+     "label": "Reference/Reference",
+     "phenotypes": [
+      "Uncertain Susceptibility"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "CFTR": {
+   "diplotypes": [
+    {
+     "label": "Reference/Reference",
+     "phenotypes": [
+      "ivacaftor non-responsive in CF patients"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "CYP2B6": {
+   "diplotypes": [
+    {
+     "label": "*1/*1",
+     "phenotypes": [
+      "Normal Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "CYP2C19": {
+   "diplotypes": [
+    {
+     "label": "*1/*2",
+     "phenotypes": [
+      "Intermediate Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "CYP2C9": {
+   "diplotypes": [
+    {
+     "label": "*1/*2",
+     "phenotypes": [
+      "Intermediate Metabolizer"
+     ],
+     "activity": "1.5"
+    }
+   ],
+   "phased": false
+  },
+  "CYP2D6": {
+   "diplotypes": [
+    {
+     "label": "Unknown/Unknown",
+     "phenotypes": [
+      "No Result"
+     ],
+     "activity": "No Result"
+    }
+   ],
+   "phased": false
+  },
+  "CYP3A4": {
+   "diplotypes": [
+    {
+     "label": "*1/*1",
+     "phenotypes": [
+      "Normal Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "CYP3A5": {
+   "diplotypes": [
+    {
+     "label": "*3/*3",
+     "phenotypes": [
+      "Poor Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "CYP4F2": {
+   "diplotypes": [
+    {
+     "label": "*1/*1",
+     "phenotypes": [],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "DPYD": {
+   "diplotypes": [
+    {
+     "label": "c.1601G>A (*4)",
+     "phenotypes": [
+      "Indeterminate"
+     ],
+     "activity": "n/a"
+    },
+    {
+     "label": "c.1627A>G (*5)",
+     "phenotypes": [
+      "Indeterminate"
+     ],
+     "activity": "n/a"
+    }
+   ],
+   "phased": false
+  },
+  "G6PD": {
+   "diplotypes": [
+    {
+     "label": "B (reference)/B (reference)",
+     "phenotypes": [
+      "Normal"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "HLA-A": {
+   "diplotypes": [
+    {
+     "label": "Unknown/Unknown",
+     "phenotypes": [],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "HLA-B": {
+   "diplotypes": [
+    {
+     "label": "Unknown/Unknown",
+     "phenotypes": [],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "IFNL3": {
+   "diplotypes": [
+    {
+     "label": "rs12979860 reference (C)/rs12979860 variant (T)",
+     "phenotypes": [],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "MT-RNR1": {
+   "diplotypes": [
+    {
+     "label": "Unknown",
+     "phenotypes": [
+      "No Result"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "NAT2": {
+   "diplotypes": [
+    {
+     "label": "*4/*5",
+     "phenotypes": [
+      "Intermediate Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "NUDT15": {
+   "diplotypes": [
+    {
+     "label": "*1/*1",
+     "phenotypes": [
+      "Normal Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "RYR1": {
+   "diplotypes": [
+    {
+     "label": "Reference/Reference",
+     "phenotypes": [
+      "Uncertain Susceptibility"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "SLCO1B1": {
+   "diplotypes": [
+    {
+     "label": "*1/*15",
+     "phenotypes": [
+      "Decreased Function"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "TPMT": {
+   "diplotypes": [
+    {
+     "label": "*1/*1",
+     "phenotypes": [
+      "Normal Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": true
+  },
+  "UGT1A1": {
+   "diplotypes": [
+    {
+     "label": "*1/*80+*28",
+     "phenotypes": [
+      "Intermediate Metabolizer"
+     ],
+     "activity": null
+    }
+   ],
+   "phased": false
+  },
+  "VKORC1": {
+   "diplotypes": [
+    {
+     "label": "rs9923231 reference (C)/rs9923231 variant (T)",
+     "phenotypes": [],
+     "activity": null
+    }
+   ],
+   "phased": false
+  }
+ }
+}

@@ -1,0 +1,986 @@
+{
+ "rule": "(every threshold is a named constant below, so the owner can move it):\n\n  1. DRIVERS ARE SOURCED. Rank parameters by the swing in full-cost NMB per carrier across their one-way ranges (the tornado the\n     model build writes). Every parameter whose range crosses the sign of the result, and every one of the TOP_DRIVERS largest swings,\n     must be sourced: tier `published` or `proxy_published`, or `derived` with a source token (a PMID or a cited web source) and not\n     a labeled default. A `derived` figure whose counts are the modeler's (its basis says \"labeled default\") is an assumption here.\n  2. EVERY COST STATES ITS PRICE YEAR, or is recorded as unstated with a reason (`PRICE_YEAR_UNSTATED`).\n  3. A PROBABILISTIC SENSITIVITY ANALYSIS EXISTS at the full-cost perspective.\n  4. CROSS-VALIDATION AGAINST A PUBLISHED MODEL: the model reproduces, within VALIDATION_TOLERANCE, the output of a published model it\n     was NOT built from (cross validity, after Eddy et al., 2012). Reproducing the source a model was built from is verification, not\n     this: it shows the code is right, not that the model predicts outcomes it was not fitted to (decision D-031). Agreement with\n     OBSERVED outcomes is external validation, which no rule here asks for; the outcome-targets ledger\n     (`data/validation/outcome_targets.json`) records those comparisons and moves no grade. Recorded in `VALIDATIONS`, which the ledger\n     feeds only from entries marked independent (`research_grade_validations`); none is recorded yet.\n\n  RESEARCH_GRADE              all four\n  RESEARCH_GRADE_UNVALIDATED  1-3, no cross-validation against a published model yet (as for every model, none is validated against\n                              observed outcomes, so the label never says \"validated\")\n  DEVELOPMENTAL               any of 1-3 fails; the reasons name the parameters\n\nPRICE YEARS: every input with a stated price year is restated to the models' price year (2026 since decision D-038, which extended\nthe index through 2026; review F17 had flagged the 2025-2026 fee-schedule prices that passed unrestated while it ended at 2024). An\ninput whose year the index does not cover would be counted and reported as a flag; `cost_factor` refuses such a year, so the count is 0. The discount rate (3%, the US Second Panel's\nreference case, Sanders 2016 JAMA, PMID 27623463) is a CONVENTION in every model and is excluded from rule 1 in all 29 alike; the\nhorizon is not, because a lifetime horizon's length is a modeling choice.",
+ "summary": {
+  "counts": {
+   "RESEARCH_GRADE": 0,
+   "RESEARCH_GRADE_UNVALIDATED": 11,
+   "DEVELOPMENTAL": 18
+  },
+  "models": {
+   "RESEARCH_GRADE": [],
+   "RESEARCH_GRADE_UNVALIDATED": [
+    "apc",
+    "cpvt",
+    "glut1",
+    "hfe",
+    "long_qt",
+    "neonatal_diabetes",
+    "retinoblastoma",
+    "stickler",
+    "tp53",
+    "tsc",
+    "vhl"
+   ],
+   "DEVELOPMENTAL": [
+    "aadc",
+    "alagille",
+    "chi",
+    "ctx",
+    "dravet",
+    "gaucher",
+    "gorlin",
+    "hfi",
+    "hht",
+    "marfan",
+    "nf1",
+    "nf2",
+    "otc",
+    "pcd",
+    "pde",
+    "rpe65",
+    "wilson",
+    "xlh"
+   ]
+  },
+  "unrestated_2025_2026_params": 0,
+  "rule": {
+   "top_drivers": 3,
+   "conventions_excluded": [
+    "disc"
+   ]
+  }
+ },
+ "models": {
+  "aadc": {
+   "model": "aadc",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "p_dx",
+    "price_drug",
+    "w_uk"
+   ],
+   "unsourced_drivers": [
+    "w_uk"
+   ],
+   "sign_crossing": [],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: w_uk"
+   ],
+   "rank": 93,
+   "formulas": "econ.research.pediatric_models::aadc",
+   "names": {
+    "w_uk": "weight on the UK utility valuation set"
+   }
+  },
+  "alagille": {
+   "model": "alagille",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "c_surv_labs",
+    "p_nc",
+    "w_kasai"
+   ],
+   "unsourced_drivers": [
+    "c_surv_labs",
+    "w_kasai"
+   ],
+   "sign_crossing": [
+    "p_nc"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: c_surv_labs, w_kasai"
+   ],
+   "rank": 95,
+   "formulas": "econ.research.pediatric_models_wave1::alagille",
+   "names": {
+    "c_surv_labs": "annual surveillance lab cost",
+    "w_kasai": "weight on the effect of early Kasai surgery",
+    "p_nc": "share of carriers who develop the neonatal form"
+   }
+  },
+  "apc": {
+   "model": "apc",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "share_classic_polyposis",
+    "share_not_otherwise_known",
+    "n_colonoscopies",
+    "crc_death_unscreened",
+    "colonoscopy_cost",
+    "crc_treatment_cost"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "share_classic_polyposis",
+    "share_not_otherwise_known",
+    "n_colonoscopies",
+    "crc_death_unscreened",
+    "colonoscopy_cost",
+    "crc_treatment_cost"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 27,
+   "formulas": "econ.research.pediatric_models::apc",
+   "names": {
+    "share_classic_polyposis": "share of carriers with classic polyposis",
+    "share_not_otherwise_known": "share of families not otherwise identified",
+    "n_colonoscopies": "number of surveillance colonoscopies",
+    "crc_death_unscreened": "colorectal cancer death risk without screening",
+    "colonoscopy_cost": "cost of one surveillance colonoscopy",
+    "crc_treatment_cost": "colorectal cancer treatment cost"
+   }
+  },
+  "chi": {
+   "model": "chi",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "p_subtotal_avoided",
+    "result_return_day",
+    "w_causal",
+    "p_onset_after_return",
+    "rd_ndi",
+    "median_days_expert_care",
+    "anxiety_qaly_loss",
+    "p_act",
+    "dec_severe",
+    "c_counsel"
+   ],
+   "unsourced_drivers": [
+    "p_subtotal_avoided",
+    "w_causal",
+    "rd_ndi",
+    "median_days_expert_care",
+    "anxiety_qaly_loss",
+    "p_act",
+    "dec_severe",
+    "c_counsel"
+   ],
+   "sign_crossing": [
+    "w_causal",
+    "p_onset_after_return",
+    "rd_ndi",
+    "median_days_expert_care",
+    "anxiety_qaly_loss",
+    "p_act",
+    "dec_severe",
+    "c_counsel"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: p_subtotal_avoided, w_causal, rd_ndi, median_days_expert_care, anxiety_qaly_loss, p_act, dec_severe, c_counsel"
+   ],
+   "rank": 86,
+   "formulas": "econ.research.pediatric_models::chi",
+   "names": {
+    "p_subtotal_avoided": "share of infants spared a subtotal pancreatectomy",
+    "w_causal": "share of the observed association treated as causal",
+    "rd_ndi": "risk difference in neurodevelopmental impairment",
+    "median_days_expert_care": "median days to expert care under usual care",
+    "anxiety_qaly_loss": "QALY loss from parental anxiety and labeling",
+    "p_act": "share of infants whose care the result actually changes",
+    "dec_severe": "utility loss for severe impairment",
+    "c_counsel": "genetic counseling cost",
+    "p_onset_after_return": "share presenting after the result is returned"
+   }
+  },
+  "cpvt": {
+   "model": "cpvt",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "surveillance_cost_year",
+    "diagnosed_anyway",
+    "fatal_given_event"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "surveillance_cost_year"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 35,
+   "formulas": "econ.research.pediatric_models::cpvt",
+   "names": {
+    "surveillance_cost_year": "annual surveillance cost"
+   }
+  },
+  "ctx": {
+   "model": "ctx",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "annual_price",
+    "start_age",
+    "child_mg_per_kg"
+   ],
+   "unsourced_drivers": [
+    "start_age"
+   ],
+   "sign_crossing": [
+    "annual_price"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: start_age"
+   ],
+   "rank": 48,
+   "formulas": "econ.research.pediatric_models::ctx",
+   "names": {
+    "start_age": "age at which treatment starts",
+    "annual_price": "annual drug price"
+   }
+  },
+  "dravet": {
+   "model": "dravet",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "years_earlier",
+    "drug_cost_year",
+    "utility_gain_per_year",
+    "preventable_share",
+    "avoided_cost_share"
+   ],
+   "unsourced_drivers": [
+    "utility_gain_per_year",
+    "preventable_share",
+    "avoided_cost_share"
+   ],
+   "sign_crossing": [
+    "years_earlier",
+    "drug_cost_year",
+    "utility_gain_per_year",
+    "preventable_share",
+    "avoided_cost_share"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: utility_gain_per_year, preventable_share, avoided_cost_share"
+   ],
+   "rank": 39,
+   "formulas": "econ.research.pediatric_models::dravet",
+   "names": {
+    "utility_gain_per_year": "annual utility gain from earlier treatment",
+    "preventable_share": "share of deaths that early diagnosis prevents",
+    "avoided_cost_share": "share of seizure-related cost due to delayed treatment",
+    "years_earlier": "years by which the result brings treatment forward",
+    "drug_cost_year": "annual drug cost"
+   }
+  },
+  "gaucher": {
+   "model": "gaucher",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "p_overtreat",
+    "lead_ad",
+    "pen_adult"
+   ],
+   "unsourced_drivers": [
+    "p_overtreat",
+    "lead_ad",
+    "pen_adult"
+   ],
+   "sign_crossing": [],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: p_overtreat, lead_ad, pen_adult"
+   ],
+   "rank": 81,
+   "formulas": "econ.research.pediatric_models_wave1::gaucher",
+   "names": {
+    "p_overtreat": "share of children treated who never needed it",
+    "lead_ad": "years of lead time that surveillance gives",
+    "pen_adult": "probability that disease first arises in adulthood"
+   }
+  },
+  "glut1": {
+   "model": "glut1",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "qaly_per_year_earlier",
+    "diet_support_year",
+    "efficacy_share",
+    "penetrance"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "qaly_per_year_earlier",
+    "diet_support_year",
+    "efficacy_share",
+    "penetrance"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 58,
+   "formulas": "econ.research.pediatric_models::glut1",
+   "names": {
+    "qaly_per_year_earlier": "QALY gain per year of earlier treatment",
+    "diet_support_year": "annual dietary program cost",
+    "efficacy_share": "share of the seizure-related loss that the early diet averts",
+    "penetrance": "penetrance"
+   }
+  },
+  "gorlin": {
+   "model": "gorlin",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "bcc_early_effect",
+    "bcc_disutility_per_year",
+    "bcc_count_ptch1",
+    "yield_sufu"
+   ],
+   "unsourced_drivers": [
+    "bcc_early_effect",
+    "bcc_disutility_per_year"
+   ],
+   "sign_crossing": [
+    "bcc_early_effect",
+    "bcc_disutility_per_year",
+    "yield_sufu"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: bcc_early_effect, bcc_disutility_per_year"
+   ],
+   "rank": 66,
+   "formulas": "econ.research.pediatric_models::gorlin",
+   "names": {
+    "bcc_early_effect": "share of basal cell carcinoma burden that early surveillance avoids",
+    "bcc_disutility_per_year": "annual utility loss from basal cell carcinoma",
+    "yield_sufu": "yield of SUFU carriers at birth"
+   }
+  },
+  "hfe": {
+   "model": "hfe",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "p_child_retain",
+    "util_flat",
+    "a_recall"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 111,
+   "formulas": "econ.research.pediatric_models_hh::hh",
+   "names": {}
+  },
+  "hfi": {
+   "model": "hfi",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "u_diet",
+    "p_present",
+    "p_rv_crisis"
+   ],
+   "unsourced_drivers": [
+    "u_diet",
+    "p_rv_crisis"
+   ],
+   "sign_crossing": [
+    "u_diet"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: u_diet, p_rv_crisis"
+   ],
+   "rank": 50,
+   "formulas": "econ.research.pediatric_models_wave1::hfi",
+   "names": {
+    "u_diet": "annual utility loss from the diet",
+    "p_rv_crisis": "probability that a rotavirus vaccine triggers a crisis"
+   }
+  },
+  "hht": {
+   "model": "hht",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "share_recoverable_early_mgmt",
+    "cost_annual_visit",
+    "harm_qaly_result_anxiety"
+   ],
+   "unsourced_drivers": [
+    "share_recoverable_early_mgmt",
+    "harm_qaly_result_anxiety"
+   ],
+   "sign_crossing": [
+    "share_recoverable_early_mgmt"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: share_recoverable_early_mgmt, harm_qaly_result_anxiety"
+   ],
+   "rank": 18,
+   "formulas": "econ.research.pediatric_models::hht",
+   "names": {
+    "share_recoverable_early_mgmt": "share of the utility loss that early management recovers",
+    "harm_qaly_result_anxiety": "QALY loss from anxiety over a positive result"
+   }
+  },
+  "long_qt": {
+   "model": "long_qt",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "surveillance_cost_year",
+    "qaly_loss_per_event",
+    "diagnosed_anyway"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "surveillance_cost_year"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 5,
+   "formulas": "econ.research.pediatric_models::long_qt",
+   "names": {
+    "surveillance_cost_year": "annual surveillance cost"
+   }
+  },
+  "marfan": {
+   "model": "marfan",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "manifest_fraction",
+    "dissection_prediagnosis",
+    "echo_cost",
+    "screening_qaly_harm",
+    "event_age",
+    "clinic_visit_cost",
+    "counselling_cost",
+    "residual_dissection",
+    "visits_per_year",
+    "case_fatality",
+    "utility_baseline",
+    "post_dissection_decrement",
+    "drug_cost_year",
+    "usual_dx_age",
+    "adherence",
+    "share_known_family",
+    "elective_mortality",
+    "cost_emergency",
+    "cost_elective"
+   ],
+   "unsourced_drivers": [
+    "screening_qaly_harm",
+    "residual_dissection",
+    "post_dissection_decrement",
+    "drug_cost_year"
+   ],
+   "sign_crossing": [
+    "manifest_fraction",
+    "dissection_prediagnosis",
+    "echo_cost",
+    "screening_qaly_harm",
+    "event_age",
+    "clinic_visit_cost",
+    "counselling_cost",
+    "residual_dissection",
+    "visits_per_year",
+    "case_fatality",
+    "utility_baseline",
+    "post_dissection_decrement",
+    "drug_cost_year",
+    "usual_dx_age",
+    "adherence",
+    "share_known_family",
+    "elective_mortality",
+    "cost_emergency",
+    "cost_elective"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: screening_qaly_harm, residual_dissection, post_dissection_decrement, drug_cost_year"
+   ],
+   "rank": 17,
+   "formulas": "econ.research.pediatric_models::marfan",
+   "names": {
+    "screening_qaly_harm": "one-off QALY harm from the carrier label and parental anxiety",
+    "residual_dissection": "residual dissection risk after standard care",
+    "post_dissection_decrement": "annual utility loss after a dissection",
+    "drug_cost_year": "annual drug cost",
+    "manifest_fraction": "share of carriers who develop the disease",
+    "dissection_prediagnosis": "dissections before diagnosis",
+    "echo_cost": "echocardiogram cost",
+    "event_age": "age at the first major event",
+    "clinic_visit_cost": "clinic visit cost",
+    "counselling_cost": "genetic counseling cost",
+    "visits_per_year": "visits per year",
+    "case_fatality": "share of dissections that are fatal",
+    "utility_baseline": "baseline quality of life (utility)",
+    "usual_dx_age": "age at diagnosis under usual care",
+    "adherence": "adherence to treatment started after the result",
+    "share_known_family": "share of carriers born to a known affected parent",
+    "elective_mortality": "operative death risk of elective aortic root repair",
+    "cost_emergency": "hospital cost of an emergency aortic dissection repair",
+    "cost_elective": "hospital cost of an elective aortic root repair"
+   }
+  },
+  "neonatal_diabetes": {
+   "model": "neonatal_diabetes",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "dka_cost",
+    "qaly_loss_dka",
+    "dka_avoided_share"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 99,
+   "formulas": "econ.research.pediatric_models::neonatal_diabetes",
+   "names": {}
+  },
+  "nf1": {
+   "model": "nf1",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "label_harm",
+    "other_benefit",
+    "confirm_cost",
+    "p_usual_gt",
+    "avoidable",
+    "p_vloss_opg"
+   ],
+   "unsourced_drivers": [
+    "label_harm",
+    "other_benefit",
+    "avoidable"
+   ],
+   "sign_crossing": [
+    "other_benefit",
+    "p_usual_gt",
+    "avoidable",
+    "p_vloss_opg"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: label_harm, other_benefit, avoidable"
+   ],
+   "rank": 8,
+   "formulas": "econ.research.pediatric_models_wave1::nf1",
+   "names": {
+    "label_harm": "QALY loss from the diagnostic label",
+    "other_benefit": "QALY gain from other earlier checks",
+    "avoidable": "share of vision-loss cases that annual eye exams avert",
+    "p_usual_gt": "share diagnosed by genetic testing under usual care",
+    "p_vloss_opg": "share of optic pathway gliomas that cause vision loss"
+   }
+  },
+  "nf2": {
+   "model": "nf2",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "extra_bev_years",
+    "cost_bev_year",
+    "cost_brain_mri"
+   ],
+   "unsourced_drivers": [
+    "extra_bev_years"
+   ],
+   "sign_crossing": [],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: extra_bev_years"
+   ],
+   "rank": 68,
+   "formulas": "econ.research.pediatric_models_wave1::nf2",
+   "names": {
+    "extra_bev_years": "extra years of bevacizumab"
+   }
+  },
+  "otc": {
+   "model": "otc",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "early_start_male",
+    "early_start_female",
+    "causal_weight"
+   ],
+   "unsourced_drivers": [
+    "early_start_male",
+    "early_start_female",
+    "causal_weight"
+   ],
+   "sign_crossing": [
+    "early_start_male",
+    "early_start_female"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: early_start_male, early_start_female, causal_weight"
+   ],
+   "rank": 91,
+   "formulas": "econ.research.pediatric_models::otc",
+   "names": {
+    "early_start_male": "share of males started on chronic treatment at birth",
+    "early_start_female": "share of heterozygous females treated early",
+    "causal_weight": "weight on the observational early-treatment effect"
+   }
+  },
+  "pcd": {
+   "model": "pcd",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "treat_disutil",
+    "c_care_other_year",
+    "c_undx_year"
+   ],
+   "unsourced_drivers": [
+    "c_care_other_year",
+    "c_undx_year"
+   ],
+   "sign_crossing": [
+    "treat_disutil",
+    "c_undx_year"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: c_care_other_year, c_undx_year"
+   ],
+   "rank": 23,
+   "formulas": "econ.research.pediatric_models_wave1::pcd",
+   "names": {
+    "c_care_other_year": "annual care cost other than visits",
+    "c_undx_year": "annual cost while undiagnosed",
+    "treat_disutil": "annual utility loss from daily treatment"
+   }
+  },
+  "pde": {
+   "model": "pde",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "p_death_pre_dx",
+    "pen",
+    "f_fast",
+    "f_mid",
+    "d_early"
+   ],
+   "unsourced_drivers": [
+    "p_death_pre_dx",
+    "pen"
+   ],
+   "sign_crossing": [
+    "pen",
+    "f_fast",
+    "f_mid",
+    "d_early"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: p_death_pre_dx, pen"
+   ],
+   "rank": 92,
+   "formulas": "econ.research.pediatric_models::pde",
+   "names": {
+    "p_death_pre_dx": "probability of death before diagnosis",
+    "pen": "share of carriers who manifest the disease",
+    "f_fast": "share diagnosed within about 3 weeks under usual care",
+    "f_mid": "share diagnosed between 3 weeks and 6 months under usual care",
+    "d_early": "IQ gain from early treatment"
+   }
+  },
+  "retinoblastoma": {
+   "model": "retinoblastoma",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "surveillance_cost",
+    "penetrance",
+    "death_preventable_share",
+    "qaly_loss_per_enucleation"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "surveillance_cost",
+    "penetrance",
+    "death_preventable_share",
+    "qaly_loss_per_enucleation"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 44,
+   "formulas": "econ.research.pediatric_models::retinoblastoma",
+   "names": {
+    "surveillance_cost": "surveillance cost",
+    "penetrance": "penetrance",
+    "death_preventable_share": "share of cancer deaths that surveillance prevents",
+    "qaly_loss_per_enucleation": "QALY loss per enucleated eye"
+   }
+  },
+  "rpe65": {
+   "model": "rpe65",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "a_u",
+    "w_vf",
+    "price_drug"
+   ],
+   "unsourced_drivers": [
+    "w_vf"
+   ],
+   "sign_crossing": [
+    "w_vf"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: w_vf"
+   ],
+   "rank": 69,
+   "formulas": "econ.research.pediatric_models::rpe65",
+   "names": {
+    "w_vf": "weight on the visual-field preservation scenario"
+   }
+  },
+  "stickler": {
+   "model": "stickler",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "p_poor_eye",
+    "rrr",
+    "d_bil",
+    "pen"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "rrr",
+    "pen"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 22,
+   "formulas": "econ.research.pediatric_models_wave1::stickler",
+   "names": {
+    "rrr": "relative risk reduction from prophylactic laser",
+    "pen": "share of carriers who manifest the disease"
+   }
+  },
+  "tp53": {
+   "model": "tp53",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "surv_cost_0_17",
+    "p_child_cancer",
+    "stage_shift"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 11,
+   "formulas": "econ.research.pediatric_models::tp53_child",
+   "names": {}
+  },
+  "tsc": {
+   "model": "tsc",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "eeg_monitoring_cost",
+    "trial_weight",
+    "vigabatrin_cost"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "eeg_monitoring_cost",
+    "trial_weight",
+    "vigabatrin_cost"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 19,
+   "formulas": "econ.research.pediatric_models::tsc",
+   "names": {
+    "eeg_monitoring_cost": "cost of EEG monitoring",
+    "trial_weight": "weight on the trial effect estimate",
+    "vigabatrin_cost": "preventive vigabatrin cost"
+   }
+  },
+  "vhl": {
+   "model": "vhl",
+   "level": "RESEARCH_GRADE_UNVALIDATED",
+   "drivers": [
+    "share_not_otherwise_known",
+    "share_prevented",
+    "surveillance_cost_year"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "share_prevented",
+    "surveillance_cost_year"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "no cross-validation against a published model it was not built from yet"
+   ],
+   "rank": 70,
+   "formulas": "econ.research.pediatric_models::vhl",
+   "names": {
+    "share_prevented": "share of the survival gap that early care closes",
+    "surveillance_cost_year": "annual surveillance cost"
+   }
+  },
+  "wilson": {
+   "model": "wilson",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "zinc_cost_year",
+    "penetrance",
+    "share_prevented"
+   ],
+   "unsourced_drivers": [],
+   "sign_crossing": [
+    "zinc_cost_year",
+    "penetrance",
+    "share_prevented"
+   ],
+   "missing_price_year": [
+    "zinc_cost_year",
+    "transplant_cost"
+   ],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "costs with no price year: zinc_cost_year, transplant_cost"
+   ],
+   "rank": 64,
+   "formulas": "econ.research.pediatric_models::wilson",
+   "names": {
+    "zinc_cost_year": "annual zinc cost",
+    "penetrance": "penetrance",
+    "share_prevented": "share of the survival gap that early care closes"
+   }
+  },
+  "xlh": {
+   "model": "xlh",
+   "level": "DEVELOPMENTAL",
+   "drivers": [
+    "qaly_per_sds",
+    "share_attributable",
+    "share_no_family_history"
+   ],
+   "unsourced_drivers": [
+    "qaly_per_sds",
+    "share_attributable"
+   ],
+   "sign_crossing": [
+    "qaly_per_sds"
+   ],
+   "missing_price_year": [],
+   "unrestated_2025_2026": 0,
+   "psa": true,
+   "validated": false,
+   "reasons": [
+    "unsourced drivers: qaly_per_sds, share_attributable"
+   ],
+   "rank": 52,
+   "formulas": "econ.research.pediatric_models::xlh",
+   "names": {
+    "qaly_per_sds": "QALYs per standard deviation of adult height",
+    "share_attributable": "share of the height gap due to treatment timing"
+   }
+  }
+ }
+}

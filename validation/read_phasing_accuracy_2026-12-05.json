@@ -1,0 +1,165 @@
+{
+ "what": "Read-backed phasing of two heterozygous single-base variants from the fragments that span both (core/read_phasing.py), against the 1000 Genomes 2019 statistically phased panel, on public high-coverage genomes. Thresholds unchanged: at least 3 informative fragments, at most 10% discordance, unknown below.",
+ "genes": [
+  "UGT1A1",
+  "SLCO1B1",
+  "TPMT",
+  "NUDT15",
+  "CYP2C9",
+  "CYP2B6"
+ ],
+ "development": {
+  "all": {
+   "pairs": 32972,
+   "called": 15482,
+   "coverage": 0.47,
+   "errors": 50,
+   "error_rate": 0.0032
+  },
+  "by_distance": {
+   "<=150": {
+    "pairs": 5912,
+    "called": 5803,
+    "coverage": 0.982,
+    "errors": 14,
+    "error_rate": 0.0024
+   },
+   "151-400": {
+    "pairs": 8370,
+    "called": 7697,
+    "coverage": 0.92,
+    "errors": 26,
+    "error_rate": 0.0034
+   },
+   "401-1000": {
+    "pairs": 18690,
+    "called": 1982,
+    "coverage": 0.106,
+    "errors": 10,
+    "error_rate": 0.005
+   }
+  },
+  "by_gene": {
+   "CYP2B6": {
+    "pairs": 4255,
+    "called": 2183,
+    "coverage": 0.513,
+    "errors": 7,
+    "error_rate": 0.0032
+   },
+   "CYP2C9": {
+    "pairs": 5036,
+    "called": 2241,
+    "coverage": 0.445,
+    "errors": 14,
+    "error_rate": 0.0062
+   },
+   "NUDT15": {
+    "pairs": 201,
+    "called": 77,
+    "coverage": 0.383,
+    "errors": 0,
+    "error_rate": 0.0
+   },
+   "SLCO1B1": {
+    "pairs": 21195,
+    "called": 10081,
+    "coverage": 0.476,
+    "errors": 23,
+    "error_rate": 0.0023
+   },
+   "TPMT": {
+    "pairs": 2212,
+    "called": 880,
+    "coverage": 0.398,
+    "errors": 6,
+    "error_rate": 0.0068
+   },
+   "UGT1A1": {
+    "pairs": 73,
+    "called": 20,
+    "coverage": 0.274,
+    "errors": 0,
+    "error_rate": 0.0
+   }
+  },
+  "samples": 75
+ },
+ "held_out": {
+  "all": {
+   "pairs": 15824,
+   "called": 7490,
+   "coverage": 0.473,
+   "errors": 14,
+   "error_rate": 0.0019
+  },
+  "by_distance": {
+   "<=150": {
+    "pairs": 2835,
+    "called": 2767,
+    "coverage": 0.976,
+    "errors": 8,
+    "error_rate": 0.0029
+   },
+   "151-400": {
+    "pairs": 4029,
+    "called": 3750,
+    "coverage": 0.931,
+    "errors": 6,
+    "error_rate": 0.0016
+   },
+   "401-1000": {
+    "pairs": 8960,
+    "called": 973,
+    "coverage": 0.109,
+    "errors": 0,
+    "error_rate": 0.0
+   }
+  },
+  "by_gene": {
+   "CYP2B6": {
+    "pairs": 2557,
+    "called": 1265,
+    "coverage": 0.495,
+    "errors": 7,
+    "error_rate": 0.0055
+   },
+   "CYP2C9": {
+    "pairs": 1716,
+    "called": 793,
+    "coverage": 0.462,
+    "errors": 1,
+    "error_rate": 0.0013
+   },
+   "NUDT15": {
+    "pairs": 106,
+    "called": 44,
+    "coverage": 0.415,
+    "errors": 0,
+    "error_rate": 0.0
+   },
+   "SLCO1B1": {
+    "pairs": 10323,
+    "called": 4909,
+    "coverage": 0.476,
+    "errors": 4,
+    "error_rate": 0.0008
+   },
+   "TPMT": {
+    "pairs": 1057,
+    "called": 458,
+    "coverage": 0.433,
+    "errors": 1,
+    "error_rate": 0.0022
+   },
+   "UGT1A1": {
+    "pairs": 65,
+    "called": 21,
+    "coverage": 0.323,
+    "errors": 1,
+    "error_rate": 0.0476
+   }
+  },
+  "samples": 41
+ }
+}

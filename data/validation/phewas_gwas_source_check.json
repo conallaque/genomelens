@@ -1,0 +1,173 @@
+{
+ "_about": "D-A-506: for each named biomarker-profile trait, whether its variants are reported by the GWAS it cites, from the GWAS Catalog's associations per variant. Aggregate only. The rules are in tools/research/build_phewas_gwas_source_check.py.",
+ "source": {
+  "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=<rsid> (EMBL-EBI GWAS Catalog REST API v2)",
+  "retrieved": "2026-12-03"
+ },
+ "traits": {
+  "Waist-Hip Ratio (BMI-adjusted)": {
+   "reference": "GIANT WHR 2019",
+   "cited_pmids": [
+    "30239722"
+   ],
+   "variants": [
+    {
+     "rsid": "rs6232",
+     "associations": 1,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "Body mass index (MTAG)"
+     ]
+    },
+    {
+     "rsid": "rs1421085",
+     "associations": 223,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "Abdominal adipose tissue volumes to gluteofemoral adipose ti",
+      "Abdominal fat ratio",
+      "Abdominal subcutaneous adipose tissue"
+     ]
+    }
+   ]
+  },
+  "C-Reactive Protein": {
+   "reference": "Ligthart 2018",
+   "cited_pmids": [
+    "30388399"
+   ],
+   "variants": [
+    {
+     "rsid": "rs1800795",
+     "associations": 7,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "Cerebrospinal fluid clusterin levels in APOEe4- carriers",
+      "Pulse pressure",
+      "Sarcopenia index"
+     ]
+    },
+    {
+     "rsid": "rs2228145",
+     "associations": 36,
+     "from_cited_study": 0,
+     "for_this_trait": 2,
+     "verdict": "TRAIT_REPORTED_ELSEWHERE",
+     "catalog_traits_example": [
+      "Allergic disease (asthma, hay fever or eczema)",
+      "Atopic dermatitis",
+      "Blood protein levels"
+     ]
+    },
+    {
+     "rsid": "rs2069837",
+     "associations": 6,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "COVID-19 (critical illness vs population)",
+      "Longevity",
+      "Longevity (age >90th survival percentile)"
+     ]
+    },
+    {
+     "rsid": "rs1800629",
+     "associations": 7,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "Docosahexaenoic acid levels",
+      "MHC class I polypeptide-related sequence B levels",
+      "Omega-3 fatty acid levels"
+     ]
+    }
+   ]
+  },
+  "Risk tolerance": {
+   "reference": "Karlsson Linner 2019",
+   "cited_pmids": [
+    "30643258"
+   ],
+   "variants": [
+    {
+     "rsid": "rs1800497",
+     "associations": 0,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": []
+    },
+    {
+     "rsid": "rs1800955",
+     "associations": 1,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "Internet addiction disorder"
+     ]
+    }
+   ]
+  },
+  "Hearing loss tendency": {
+   "reference": "Wells 2019",
+   "cited_pmids": [
+    "31564434"
+   ],
+   "variants": [
+    {
+     "rsid": "rs3135388",
+     "associations": 4,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": [
+      "CD22/FCRL1 protein level ratio",
+      "Multiple sclerosis",
+      "Oligoclonal band status in multiple sclerosis"
+     ]
+    }
+   ]
+  },
+  "Chronotype (morningness)": {
+   "reference": "Jones 2019 (UKBB)",
+   "cited_pmids": [
+    "30696823"
+   ],
+   "variants": [
+    {
+     "rsid": "rs1801260",
+     "associations": 0,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": []
+    }
+   ]
+  },
+  "Cortisol (proxy)": {
+   "reference": "Bolton 2014",
+   "cited_pmids": [
+    "25010111"
+   ],
+   "variants": [
+    {
+     "rsid": "rs41423247",
+     "associations": 0,
+     "from_cited_study": 0,
+     "for_this_trait": 0,
+     "verdict": "NOT_FROM_THE_CITED_GWAS",
+     "catalog_traits_example": []
+    }
+   ]
+  }
+ }
+}

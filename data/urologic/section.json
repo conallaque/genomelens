@@ -1,0 +1,446 @@
+{
+ "category_names": {
+  "A": "Structural and developmental (kidney and urinary tract)",
+  "B": "Functional bladder",
+  "C": "Neuro-urologic",
+  "D": "Syndromic (urinary involvement is one feature)",
+  "F": "Kidney stones, nephrocalcinosis and renal tubular disease",
+  "G": "Hereditary predisposition to urologic cancer"
+ },
+ "not_assessed": [
+  {
+   "blind_spots": [
+    {
+     "claims": [
+      "g3-hnf1b-32",
+      "g3-hnf1b-21",
+      "g3-hnf1b-26"
+     ],
+     "pmids": [
+      "27234567",
+      "21055719",
+      "17924346"
+     ],
+     "text": "This screen reads single-letter changes and short insertions or deletions, so it cannot see this deletion, a missing stretch of genetic material that studies measure at between 1.3 and 1.5 million letters. A file with no HNF1B variant says nothing about it."
+    },
+    {
+     "claims": [
+      "g3-hnf1b-32",
+      "g3-hnf1b-57"
+     ],
+     "pmids": [
+      "27234567",
+      "32778765"
+     ],
+     "text": "In one study of people with HNF1B-related kidney disease, about half carried this deletion, so a result with no HNF1B variant leaves much of the disease unassessed. One Norwegian study estimated that about one in 4000 newborns carries it, higher than earlier reports."
+    },
+    {
+     "claims": [
+      "g3-hnf1b-63",
+      "g3-hnf1b-52"
+     ],
+     "pmids": [
+      "36109160",
+      "26420380"
+     ],
+     "text": "The matching duplication of the same stretch is a different condition: in a large biobank it was not linked to diabetes, though it was linked to lower kidney function. This screen cannot see it either."
+    }
+   ],
+   "category": "D",
+   "description": {
+    "claims": [
+     "g3-hnf1b-32",
+     "g3-hnf1b-26",
+     "g3-hnf1b-27",
+     "g3-hnf1b-58",
+     "g3-hnf1b-22",
+     "g3-hnf1b-23",
+     "g3-hnf1b-24"
+    ],
+    "pmids": [
+     "27234567",
+     "17924346",
+     "37632214",
+     "36109160",
+     "36969268",
+     "31481685"
+    ],
+    "text": "The 17q12 deletion syndrome is caused by a missing stretch of chromosome 17 that contains HNF1B and 14 other genes. It can cause kidney cysts and diabetes, as HNF1B variants do, and some people also have learning, developmental or behavioral differences. These extra features are reported more often with the deletion than with small HNF1B variants."
+   },
+   "gene": "HNF1B (17q12 region, 15 genes)",
+   "id": "uro_hnf1b_17q12",
+   "name": "17q12 recurrent deletion syndrome (HNF1B and neighboring genes)",
+   "short": "17q12 deletion syndrome",
+   "validity": "MODERATE"
+  },
+  {
+   "blind_spots": [
+    {
+     "claims": [
+      "g5-wt1wagr-02"
+     ],
+     "pmids": [
+      "41968606"
+     ],
+     "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see the larger deletion of part of chromosome 11 that causes this condition, so it cannot say whether the deletion is present or absent."
+    },
+    {
+     "claims": [
+      "g5-wt1wagr-02"
+     ],
+     "pmids": [
+      "41968606"
+     ],
+     "text": "Every person with this condition has the deletion, so a result with no WT1 variant found says nothing about it."
+    },
+    {
+     "claims": [
+      "g5-wt1wagr-03",
+      "g5-wt1wagr-02"
+     ],
+     "pmids": [
+      "34970513",
+      "41968606"
+     ],
+     "text": "The urinary figures come from a registry in which families reported the findings themselves, and they were not checked against medical records. A later combined study of 114 patients reports that such frequencies are in line with those of a medically validated group."
+    }
+   ],
+   "category": "D",
+   "description": {
+    "claims": [
+     "g5-wt1wagr-02",
+     "g5-wt1wagr-03"
+    ],
+    "pmids": [
+     "41968606",
+     "34970513"
+    ],
+    "text": "WAGR spectrum disorder is caused by a deletion of part of chromosome 11, in the region called 11p13, that removes the WT1 gene and the neighboring PAX6 gene, and sometimes other genes. In a registry, families reported kidney and urinary tract malformations in 30 of 78 people (38.5%) and kidney failure in 17 of 68 (25.0%)."
+   },
+   "gene": "WT1",
+   "id": "uro_wt1_wagr",
+   "name": "WAGR spectrum disorder (deletion of the 11p13 region including WT1 and PAX6)",
+   "short": "WAGR spectrum disorder (11p13 deletion)",
+   "validity": "STRONG"
+  }
+ ],
+ "records_without_reading": [],
+ "research_only": [
+  {
+   "category": "B",
+   "disease": "Prune-belly-like congenital bladder disease with impaired pupillary constriction (CHRM3-related)",
+   "gene": "CHRM3",
+   "inheritance": "autosomal recessive",
+   "name": "Prune-belly-like congenital bladder disease with impaired pupillary constriction",
+   "reasons": [
+    "MODERATE grade on low-quality evidence (deviation D1: a MODERATE pair with low evidence quality is research-only)"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "C",
+   "disease": "Familial autonomic ganglionopathy with diffuse autonomic failure (CHRNA3-related)",
+   "gene": "CHRNA3",
+   "inheritance": "autosomal recessive",
+   "name": "Familial autonomic ganglionopathy with diffuse autonomic failure",
+   "reasons": [
+    "validity LIMITED is below MODERATE",
+    "neuro-urologic pair needs urinary involvement defining/common/late-stage in a cited cohort; bin is None"
+   ],
+   "validity": "LIMITED"
+  },
+  {
+   "category": "B",
+   "disease": "ACTG2-related visceral myopathy, autosomal recessive / biallelic hypomorphic (megacystis-microcolon-intestinal hypoperistalsis syndrome 5 label in ClinVar)",
+   "gene": "ACTG2",
+   "inheritance": "autosomal recessive",
+   "name": "ACTG2-related visceral myopathy, autosomal recessive / biallelic hypomorphic",
+   "reasons": [
+    "validity LIMITED is below MODERATE",
+    "urinary feature bin is rare; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "LIMITED"
+  },
+  {
+   "category": "B",
+   "disease": "Visceral myopathy 2 (MYH11, autosomal dominant; C-terminal protein-elongating frameshifts such as c.5819del p.Pro1940HisfsTer91)",
+   "gene": "MYH11",
+   "inheritance": "autosomal dominant",
+   "name": "Visceral myopathy 2",
+   "reasons": [
+    "urinary feature bin is rare; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "D",
+   "disease": "Familial thoracic aortic aneurysm and aortic dissection (MYH11; AD; with patent ductus arteriosus) - kept separate from MMIHS; no urinary phenotype",
+   "gene": "MYH11",
+   "inheritance": "autosomal dominant",
+   "name": "Familial thoracic aortic aneurysm and aortic dissection",
+   "reasons": [
+    "urinary feature bin is rare; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "B",
+   "disease": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 3 (LMOD1, autosomal recessive)",
+   "gene": "LMOD1",
+   "inheritance": "autosomal recessive",
+   "name": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 3",
+   "reasons": [
+    "urinary feature bin is rare; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "B",
+   "disease": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 1 (MYLK, autosomal recessive) - kept separate from AD aortic disease",
+   "gene": "MYLK",
+   "inheritance": "autosomal recessive",
+   "name": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 1",
+   "reasons": [
+    "validity LIMITED is below MODERATE"
+   ],
+   "validity": "LIMITED"
+  },
+  {
+   "category": "D",
+   "disease": "Familial thoracic aortic aneurysm and aortic dissection (MYLK; AD) - no urinary phenotype",
+   "gene": "MYLK",
+   "inheritance": "autosomal dominant",
+   "name": "Familial thoracic aortic aneurysm and aortic dissection",
+   "reasons": [
+    "urinary feature bin is rare; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "STRONG"
+  },
+  {
+   "category": "D",
+   "disease": "Genitourinary and/or brain malformation syndrome (PPP1R12A; AD, de novo loss of function)",
+   "gene": "PPP1R12A",
+   "inheritance": "autosomal dominant",
+   "name": "Genitourinary and/or brain malformation syndrome",
+   "reasons": [
+    "urinary feature bin is None; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "STRONG"
+  },
+  {
+   "category": "B",
+   "disease": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 4 (MYL9, autosomal recessive)",
+   "gene": "MYL9",
+   "inheritance": "autosomal recessive",
+   "name": "Megacystis-microcolon-intestinal hypoperistalsis syndrome 4",
+   "reasons": [
+    "MODERATE grade on low-quality evidence (deviation D1: a MODERATE pair with low evidence quality is research-only)"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "B",
+   "disease": "Candidate autosomal recessive megacystis-microcolon (PDCL3)",
+   "gene": "PDCL3",
+   "inheritance": "autosomal recessive",
+   "name": "Candidate autosomal recessive megacystis-microcolon",
+   "reasons": [
+    "validity LIMITED is below MODERATE"
+   ],
+   "validity": "LIMITED"
+  },
+  {
+   "category": "B",
+   "disease": "FLNA-related chronic intestinal pseudo-obstruction / megacystis / congenital lower urinary tract obstruction (X-linked)",
+   "gene": "FLNA",
+   "inheritance": "X-linked",
+   "name": "FLNA-related chronic intestinal pseudo-obstruction / megacystis / congenital lower urinary tract obstruction",
+   "reasons": [
+    "validity LIMITED is below MODERATE"
+   ],
+   "validity": "LIMITED"
+  },
+  {
+   "category": "A",
+   "disease": "renal dysplasia, cystic, susceptibility to",
+   "gene": "BICC1",
+   "inheritance": "autosomal dominant",
+   "name": "renal dysplasia, cystic, susceptibility to",
+   "reasons": [
+    "MODERATE grade on low-quality evidence (deviation D1: a MODERATE pair with low evidence quality is research-only)"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "D",
+   "disease": "bifid nose with or without anorectal and renal anomalies (BNAR) / Manitoba-oculo-tricho-anal (MOTA) syndrome",
+   "gene": "FREM1",
+   "inheritance": "autosomal recessive",
+   "name": "bifid nose with or without anorectal and renal anomalies",
+   "reasons": [
+    "urinary feature bin is None; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "STRONG"
+  },
+  {
+   "category": "D",
+   "disease": "neurooculorenal syndrome / syndromic CAKUT (biallelic ROBO1)",
+   "gene": "ROBO1",
+   "inheritance": "autosomal recessive",
+   "name": "neurooculorenal syndrome / syndromic CAKUT",
+   "reasons": [
+    "urinary feature bin is None; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "D",
+   "disease": "Branchio-oto-renal syndrome (SIX1)",
+   "gene": "SIX1",
+   "inheritance": "autosomal dominant",
+   "name": "Branchio-oto-renal syndrome",
+   "reasons": [
+    "urinary feature bin is rare; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "D",
+   "disease": "Kabuki syndrome 1 (KMT2D)",
+   "gene": "KMT2D",
+   "inheritance": "autosomal dominant",
+   "name": "Kabuki syndrome 1",
+   "reasons": [
+    "urinary feature bin is occasional; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "D",
+   "disease": "Kabuki syndrome 2 (KDM6A)",
+   "gene": "KDM6A",
+   "inheritance": "X-linked",
+   "name": "Kabuki syndrome 2",
+   "reasons": [
+    "urinary feature bin is occasional; a documented, quantified urinary phenotype is required"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "C",
+   "disease": "Hereditary spastic paraplegia 7 (SPG7), autosomal recessive (ClinGen umbrella label: mitochondrial disease)",
+   "gene": "SPG7",
+   "inheritance": "autosomal recessive",
+   "name": "Hereditary spastic paraplegia 7",
+   "reasons": [
+    "neuro-urologic pair needs urinary involvement defining/common/late-stage in a cited cohort; bin is None"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "C",
+   "disease": "Hereditary spastic paraplegia 15 (SPG15; Kjellin-type features)",
+   "gene": "ZFYVE26",
+   "inheritance": "autosomal recessive",
+   "name": "Hereditary spastic paraplegia 15",
+   "reasons": [
+    "neuro-urologic pair needs urinary involvement defining/common/late-stage in a cited cohort; bin is None"
+   ],
+   "validity": "STRONG"
+  },
+  {
+   "category": "C",
+   "disease": "Familial dysautonomia (Riley-Day syndrome; HSAN type 3)",
+   "gene": "ELP1",
+   "inheritance": "autosomal recessive",
+   "name": "Familial dysautonomia",
+   "reasons": [
+    "MODERATE grade on low-quality evidence (deviation D1: a MODERATE pair with low evidence quality is research-only)"
+   ],
+   "validity": "MODERATE"
+  },
+  {
+   "category": "G",
+   "disease": "Von Hippel-Lindau disease (VHL; clinical types 1, 2A, 2B, 2C). Kidney feature: clear cell renal cell carcinoma",
+   "gene": "VHL",
+   "inheritance": "autosomal dominant",
+   "name": "Von Hippel-Lindau disease",
+   "reasons": [
+    "feature bin is occasional; PREREGISTRATION section 5 routes only defining or common stone, tubular or cancer features (the owner ruled on 2026-10-13, D8, that the occasional bin does not route for any category)"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "G",
+   "disease": "Birt-Hogg-Dube syndrome (BHD; ClinGen label 'obsolete Birt-Hogg-Dube syndrome'). Kidney feature: renal cell carcinoma (hybrid oncocytic/chromophobe, chromophobe, clear cell) and oncocytoma",
+   "gene": "FLCN",
+   "inheritance": "autosomal dominant",
+   "name": "Birt-Hogg-Dube syndrome",
+   "reasons": [
+    "feature bin is occasional; PREREGISTRATION section 5 routes only defining or common stone, tubular or cancer features (the owner ruled on 2026-10-13, D8, that the occasional bin does not route for any category)"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "G",
+   "disease": "Hereditary leiomyomatosis and renal cell cancer (HLRCC; FH tumor predisposition syndrome; heterozygous FH). Kidney feature: aggressive type 2 papillary / collecting duct / FH-deficient renal cell carcinoma",
+   "gene": "FH",
+   "inheritance": "autosomal dominant",
+   "name": "Hereditary leiomyomatosis and renal cell cancer",
+   "reasons": [
+    "feature bin is occasional; PREREGISTRATION section 5 routes only defining or common stone, tubular or cancer features (the owner ruled on 2026-10-13, D8, that the occasional bin does not route for any category)"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "G",
+   "disease": "BAP1 tumor predisposition syndrome (BAP1-TPDS). Kidney feature: renal cell carcinoma (clear cell and other), one of five core tumor types",
+   "gene": "BAP1",
+   "inheritance": "autosomal dominant",
+   "name": "BAP1 tumor predisposition syndrome",
+   "reasons": [
+    "feature bin is rare; PREREGISTRATION section 5 routes only defining or common stone, tubular or cancer features (the owner ruled on 2026-10-13, D8, that the occasional bin does not route for any category)"
+   ],
+   "validity": "DEFINITIVE"
+  },
+  {
+   "category": "A",
+   "disease": "vesicoureteral reflux 2 / CAKUT (as listed by PanelApp)",
+   "gene": "ROBO2",
+   "inheritance": "complex",
+   "name": "vesicoureteral reflux 2 / CAKUT",
+   "reasons": [
+    "validity LIMITED is below MODERATE"
+   ],
+   "validity": "LIMITED"
+  }
+ ],
+ "schema": "genomelens-urologic-section/1",
+ "section": "urologic",
+ "see_also": [
+  {
+   "condition": "alport_col4",
+   "name": "Alport syndrome and related COL4A3, COL4A4 and COL4A5 kidney disease"
+  },
+  {
+   "condition": "adpkd",
+   "name": "Autosomal dominant polycystic kidney disease (PKD1, PKD2)"
+  },
+  {
+   "condition": "apol1_nephropathy",
+   "name": "APOL1 kidney-disease risk genotype"
+  },
+  {
+   "condition": "hboc_brca2",
+   "name": "BRCA2 (prostate and other cancer risk)"
+  },
+  {
+   "condition": "lynch",
+   "name": "Lynch syndrome (urothelial and other cancer risk)"
+  },
+  {
+   "condition": "mody",
+   "name": "Monogenic diabetes (HNF1A and related genes)"
+  }
+ ]
+}

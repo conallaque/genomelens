@@ -1,0 +1,68 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_chd7",
+ "record": {
+  "gene": "CHD7",
+  "disease": "CHARGE syndrome (CHD7)"
+ },
+ "name": "CHARGE syndrome (a multi-system condition with kidney and genital anomalies in some people), CHD7",
+ "short": "CHD7 CHARGE syndrome",
+ "description": {
+  "text": "CHARGE syndrome is a dominant condition with many possible features, including anomalies of the kidneys, urinary tract and genitals. It is diagnosed mainly from the clinical picture, and a CHD7 variant is found in most, but not all, of the people diagnosed.",
+  "claims": [
+   "g5-chd7-01",
+   "g5-chd7-03",
+   "g5-chd7-04",
+   "g5-chd7-08"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained"
+  ],
+  "why": {
+   "text": "Losing one working copy of CHD7 is the likely cause: 47 of 64 variants (73%) found in people with CHARGE syndrome were predicted to cut the protein short, through nonsense or frameshift changes. The other variants found in that study were of other kinds, and the reviewed studies do not settle which of them cause the syndrome. So only nonsense and frameshift variants are counted, and every other pathogenic CHD7 variant is listed in the table but not read as this condition.",
+   "claims": [
+    "g5-chd7-06"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic truncating CHD7 variant",
+   "state": "risk",
+   "headline": "A pathogenic CHD7 variant was found, consistent with CHARGE syndrome, whose features vary widely.",
+   "text": "One pathogenic CHD7 variant that cuts the protein short fits the dominant pattern of CHARGE syndrome. Features vary widely, and the same variant can give different pictures even in brothers and sisters, so the variant does not predict them. In an older series of 32 people diagnosed from their signs before the CHD7 gene was known, so their gene status is unknown, 24 had a kidney ultrasound and 10 of them (42%) had urinary tract anomalies. A clinician needs to confirm this result.",
+   "claims": [
+    "g5-chd7-03",
+    "g5-chd7-05",
+    "g5-chd7-08"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions of whole exons or of the whole gene. In one study, an exon deletion was found in 1.9% (1 of 54) of people with CHARGE features who had no variant on sequencing, and whole-gene deletions have been described in case reports.",
+   "claims": [
+    "g5-chd7-07"
+   ]
+  },
+  {
+   "text": "A CHD7 variant is found in 60 to 70% of people suspected of having CHARGE syndrome and in over 90% of those with the typical form, so a result with no variant does not rule it out.",
+   "claims": [
+    "g5-chd7-08"
+   ]
+  },
+  {
+   "text": "A variant carried in only some cells (mosaicism) can be present in an unaffected parent, as reported in one study, and may be missed by this screen.",
+   "claims": [
+    "g5-chd7-05"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER lof_only with nonsense and frameshift only (consequence_in frameshift_variant, stop_gained), narrower than the four-class default. Reason: the record marks loss of function 'established', missense 'reported' and splice 'not_established', and the only row that names a variant class is g5-chd7-06 ('nonsense/frameshift', 47 of 64, 73%); no row names a missense or a splice variant as causing CHARGE. g5-chd7-05 and -08 (no genotype-phenotype correlation; phenotype cannot be predicted from genotype) are about the phenotype, not about which classes cause the syndrome, so the dossier does not settle the class and I took the narrower filter. COST: 48 of 153 two-star records are left out: 14 splice donor and 10 splice acceptor (the biggest under-call; add splice_donor_variant and splice_acceptor_variant to consequence_in to count them), 17 missense, 6 intronic (non-canonical splice region) and 1 in-frame deletion. 143 of the 153 records carry a CHARGE name (all 17 missense do), so basis any_plp would count every one of them; I did not, because the rows do not name missense or splice. Counted but without a CHARGE name, 8 records: 6 'not provided' only (c.559C>T, c.613C>T, c.664C>T, c.1465C>T, c.6175G>T, c.8062dup), c.961G>T ('CHD7-related disorder') and c.1808_1811del, whose only named condition is hypogonadotropic hypogonadism 5 with or without anosmia, the milder CHD7 condition (g5-chd7-04 attributes the genital findings of carriers to hypogonadotropic hypogonadism); a reviewer may prefer to drop that one. STATE risk: penetrance unknown, expressivity 'extremely variable' in the record. The urinary figure is the cited one: 10 of 24 (42%) with urinary tract anomalies on ultrasound, in a 32-patient clinical series from the pre-CHD7 era (the gene was not yet known), not genotyped (g5-chd7-03 caveat); the text says so. The genital figure (8 of 14, g5-chd7-04) is not printed: it is genital, not urinary, from a deeply phenotyped referral series. FREQUENCY null. cnv_dominant is false (exon deletions 1.9% of sequence-negative patients, under 2% of all alleles, g5-chd7-07), so the builder prints the clean negative; the first blind spot still gives the cited figure. The mosaicism blind spot rests on one sentence of g5-chd7-05 ('somatic mosaicism in an unaffected mother')."
+}

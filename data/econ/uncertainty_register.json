@@ -1,0 +1,365 @@
+{
+ "about": "The uncertainty assessment for the pooled reference case (HEMA report 2, section 3.5 and Table 3.1), curated. Each row records the source, what it affects, its likely direction, how it is represented in the analysis and whether it could be reduced. Rows marked auto are completed at run time from the parameter registry and the provenance audit (econ/uncertainty_register.py), so their counts cannot go stale. Scenario values are the parameter's own registered low/high: none is invented here.",
+ "version": "2026-10-14",
+ "categories": {
+  "sampling": "Sampling uncertainty from well-designed, relevant studies",
+  "bias": "Estimates from studies at risk of bias",
+  "transferability": "Estimates that do not generalize to the decision setting",
+  "assumption": "Assumptions in the absence of evidence",
+  "elicitation": "Judgments from structured expert elicitation",
+  "extrapolation": "Extrapolation beyond observed follow-up",
+  "omission": "Omission of aspects of the disease or treatment",
+  "change_over_time": "Changes over time",
+  "method_problem": "A methodological problem to correct, not an uncertainty (HEMA 3.3)",
+  "convention": "A method convention or decision threshold, not evidence uncertainty"
+ },
+ "representations": {
+  "psa": "In the probabilistic analysis",
+  "scenario": "Scenario analysis, with the PSA rerun inside each scenario",
+  "across_thresholds": "Shown across a range of thresholds",
+  "not_represented": "Not represented quantitatively; stated for deliberation",
+  "corrected": "Corrected in the model"
+ },
+ "rows": [
+  {
+   "id": "U01",
+   "category": "sampling",
+   "auto": "sampleable_count",
+   "title": "Sampling uncertainty in the registered parameters",
+   "why": "Each registered parameter with a distribution and a published spread is drawn in every PSA iteration.",
+   "affects": "the registered parameters listed in econ/params.py with a beta, gamma or lognormal distribution",
+   "direction": "either",
+   "could_change_decision": "measured: see the probability that each option is best and the EVPI",
+   "representation": "psa",
+   "scenarios": [],
+   "already_reflected_in": "the PSA distribution",
+   "resolvability": "research",
+   "evidence_needed": "larger or more relevant studies of the parameters with the highest EVPPI"
+  },
+  {
+   "id": "U02",
+   "category": "assumption",
+   "auto": "unregistered_count",
+   "title": "Per-finding curated parameters held at their point estimates",
+   "why": "The per-finding tables in econ/health_economics.py carry literature-attributed values that are not in the parameter registry, so the PSA never varies them.",
+   "affects": "penetrance, event rates and costs of individual pathways",
+   "direction": "unknown: pinning narrows the distribution, so decision uncertainty and EVPI are understated; it need not move the mean",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "nowhere; the PSA note says the interval understates true uncertainty",
+   "resolvability": "research",
+   "evidence_needed": "register each curated value with its published spread so the PSA can draw it"
+  },
+  {
+   "id": "U03",
+   "category": "assumption",
+   "auto": "assumption_count",
+   "title": "Analyst judgments, not structured elicitation",
+   "why": "Registered parameters at the assumption tier are judgments with no published anchor. None was obtained by a structured elicitation protocol such as SHELF (HEMA 3.8).",
+   "affects": "the assumption-tier parameters in econ/params.py",
+   "direction": "unknown",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the declared-assumptions list in the report",
+   "resolvability": "research",
+   "evidence_needed": "a published estimate, or structured elicitation with the experts, method and pooling reported"
+  },
+  {
+   "id": "U04",
+   "category": "extrapolation",
+   "title": "The personal reporting horizon",
+   "why": "Costs and health effects are counted over a 10-year window (horizon_years_personal, an assumption). Prevention whose effects fall later is not counted.",
+   "affects": "horizon_years_personal",
+   "direction": "either: a longer window counts more prevention benefit and more intervention cost; the scenarios show which dominates for this genome",
+   "could_change_decision": "computed by scenario",
+   "representation": "scenario",
+   "scenarios": [
+    "S_HORIZON_LOW",
+    "S_HORIZON_HIGH"
+   ],
+   "already_reflected_in": "the registered range 5 to 30 years",
+   "resolvability": "persists",
+   "evidence_needed": "none can settle it: it is a reporting choice; the lifetime state-transition model is the cross-check"
+  },
+  {
+   "id": "U05",
+   "category": "convention",
+   "title": "The discount rate",
+   "why": "3% for costs and effects (Second Panel reference case). A method convention, not evidence uncertainty; carried as a sensitivity at the registered 0% and 5%.",
+   "affects": "discount_rate",
+   "direction": "either: a lower rate weights later costs and later benefits more; the scenarios show the net effect for this genome",
+   "could_change_decision": "computed by scenario",
+   "representation": "scenario",
+   "scenarios": [
+    "S_DISCOUNT_LOW",
+    "S_DISCOUNT_HIGH"
+   ],
+   "already_reflected_in": "the registered range 0% to 5%",
+   "resolvability": "persists",
+   "evidence_needed": "not an evidence question"
+  },
+  {
+   "id": "U06",
+   "category": "convention",
+   "title": "The cost-effectiveness threshold",
+   "why": "$100,000 per QALY (derived; registered range $51,000 to $209,000). The threshold is not an uncertainty about the technology; results are shown across thresholds (HEMA 6.2: state the threshold or range).",
+   "affects": "wtp_per_qaly",
+   "direction": "a higher threshold favors testing when it gains health",
+   "could_change_decision": "shown across thresholds",
+   "representation": "across_thresholds",
+   "scenarios": [],
+   "already_reflected_in": "the curves across thresholds",
+   "resolvability": "persists",
+   "evidence_needed": "not an evidence question"
+  },
+  {
+   "id": "U07",
+   "category": "method_problem",
+   "title": "Draws clipped to each parameter's range (corrected 2026-10-14)",
+   "why": "Every draw was clamped to its parameter's [low, high] after being drawn from a distribution fitted as if [low, high] were a 95% interval, which turned the tails into point masses on the bounds. A method problem, corrected rather than carried as uncertainty (HEMA 3.3): the clamp was removed on 2026-10-14 at the owner's decision, so [low, high] has one role, an approximate 95% interval, and about one draw in twenty falls outside it.",
+   "affects": "every sampled parameter",
+   "direction": "narrows the distribution; can shift means",
+   "could_change_decision": "not assessed",
+   "representation": "corrected",
+   "scenarios": [],
+   "already_reflected_in": "econ/params.py draw(); docs/evidence/PSA-SAMPLING-AUDIT.md, findings D1 and F1",
+   "resolvability": "correct_now",
+   "evidence_needed": "none: corrected. Measured before the change on the BRCA1 reference scenario: the mean was unchanged and EVPI more than doubled (docs/evidence/PSA-SAMPLING-AUDIT.md)."
+  },
+  {
+   "id": "U08",
+   "category": "method_problem",
+   "title": "List prices sampled as if they had sampling error (corrected 2026-10-14)",
+   "why": "Consumer list prices and fee-schedule costs have no sampling distribution; HEMA 3.6.4 says to examine them by scenario. Four list prices (cost_chip, cost_wgs, cost_analysis_bundle, cost_partner_carrier_panel) were drawn from gamma distributions and are now held at their value, with the test price varied by scenario (U17). cost_statin_10yr keeps its distribution because its range also covers monitoring visits its price leaves out, which is resource use; intervention_cost_standard and intervention_cost_pgx are resource use and keep theirs.",
+   "affects": "cost_chip, cost_wgs, cost_analysis_bundle, cost_partner_carrier_panel",
+   "direction": "either",
+   "could_change_decision": "not assessed",
+   "representation": "corrected",
+   "scenarios": [],
+   "already_reflected_in": "econ/params.py (dist=fixed, with the reason in each note)",
+   "resolvability": "correct_now",
+   "evidence_needed": "none: corrected"
+  },
+  {
+   "id": "U09",
+   "category": "assumption",
+   "auto": "correlation_groups",
+   "title": "Correlated inputs sampled independently",
+   "why": "Every parameter is drawn independently. Parameters estimated from the same study are the ones whose correlation could be estimated (HEMA 4.4); an assumed correlation of zero is itself a judgment. The technical layer bounds the effect: it reruns the analysis with each shared-source group moving together perfectly, with common random numbers.",
+   "affects": "sampled parameters that share a source citation",
+   "direction": "either: ignoring a positive correlation between benefit inputs understates spread; a negative one overstates it",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the correlation bound in the technical layer (a bound, not an estimate)",
+   "resolvability": "research",
+   "evidence_needed": "the joint distribution from the shared source, or a stated, justified correlation"
+  },
+  {
+   "id": "U10",
+   "category": "transferability",
+   "title": "Population evidence applied to one person, and who the evidence came from",
+   "why": "Effect sizes, risks and costs come from published cohorts, trials and US cost sources. For each registered parameter, the technical layer records the population or setting its citation states (data/econ/parameter_populations.json): most name the United States, a few name a specific population, and the trial-based effect sizes do not name one. The curated per-finding tables do not record populations per pathway, so under-representation cannot be listed pathway by pathway (HEMA 3.2).",
+   "affects": "every pathway",
+   "direction": "unknown, and not assumed (HEMA 3.2)",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the allergy registry records studied populations per entry; the curated econ tables do not",
+   "resolvability": "research",
+   "evidence_needed": "record the studied population for each pathway; ancestry-matched evidence where it exists",
+   "auto": "evidence_populations"
+  },
+  {
+   "id": "U11",
+   "category": "bias",
+   "title": "Trial efficacy versus real-world effectiveness, and ascertainment",
+   "why": "Relative risk reductions come largely from trials; adherence archetypes convert trial efficacy to routine-care effectiveness. Residual bias in observational inputs is not parameterized.",
+   "affects": "actionable_rrr and related effect sizes; the adherence parameters",
+   "direction": "trial efficacy usually overstates routine-care benefit",
+   "could_change_decision": "not assessed",
+   "representation": "psa",
+   "scenarios": [],
+   "already_reflected_in": "the adherence parameters, which are sampled",
+   "resolvability": "research",
+   "evidence_needed": "effectiveness studies in routine care; population-based penetrance"
+  },
+  {
+   "id": "U12",
+   "category": "assumption",
+   "title": "The usual-care comparator",
+   "why": "Some pathways compare against a usual care that splits between practices (for clopidogrel, conventional therapy versus universal potent P2Y12; TAILOR-PCI missed its primary endpoint). The pooled model uses one comparator per pathway.",
+   "affects": "pharmacogenomic pathways with a split comparator (econ/usual_care_comparator.py)",
+   "direction": "either",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the CHEERS comparator row",
+   "resolvability": "research",
+   "evidence_needed": "the share of each practice in the decision setting"
+  },
+  {
+   "id": "U13",
+   "category": "omission",
+   "title": "Consequences the model leaves out",
+   "why": "The reference case is the healthcare-sector perspective. The engine's own impact inventory lists what it does not count; psychological effects of learning a result are not listed there and are not modeled in the pooled reference case.",
+   "affects": "the model structure",
+   "direction": "either: some omissions are harms, some benefits",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the separately reported arms (not additive to the reference case)",
+   "resolvability": "research",
+   "evidence_needed": "outcome studies that measure these consequences",
+   "auto": "impact_inventory"
+  },
+  {
+   "id": "U14",
+   "category": "change_over_time",
+   "title": "Evidence that changes after the assessment",
+   "why": "Variant classifications change between ClinVar releases; drug prices fall at generic entry; guidelines are revised. The analysis is conditional on the data versions used.",
+   "affects": "variant classifications, drug costs, guideline-based actions",
+   "direction": "either",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the data versions recorded with each run",
+   "resolvability": "resolves_over_time",
+   "evidence_needed": "reassess when a trigger fires (see the reassessment triggers)"
+  },
+  {
+   "id": "U15",
+   "category": "assumption",
+   "title": "Values outside the reference case that decide another output's sign",
+   "why": "bia_annual_offset_per_actionable and pgx_value_per_person are unsourced assumptions with no range, held fixed. Each decides whether its own output (budget impact; the value of sequencing over an array) is a cost or a saving. Neither enters the reference-case INMB.",
+   "affects": "bia_annual_offset_per_actionable, pgx_value_per_person",
+   "direction": "either",
+   "could_change_decision": "not for the reference case",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the declared-assumptions list",
+   "resolvability": "research",
+   "evidence_needed": "a payer offset study with a price year; a published per-person value of pharmacogenomic information"
+  },
+  {
+   "id": "U16",
+   "category": "assumption",
+   "title": "Testing strategy, uptake and the number tested to find one actionable result",
+   "why": "The reference case prices one person who is tested. For a testing program, HEMA 3.6.4 notes that uncertainty can sit in the testing strategy, uptake, test performance and which costs fall within the perspective, where many people are tested to identify one who benefits. These program quantities are not modeled in the pooled reference case; the sequencing-decision block reports a number needed to sequence.",
+   "affects": "the test cost and the yield of actionable findings at program scale",
+   "direction": "unknown",
+   "could_change_decision": "not assessed",
+   "representation": "not_represented",
+   "scenarios": [],
+   "already_reflected_in": "the sequencing-decision block (number needed to sequence)",
+   "resolvability": "research",
+   "evidence_needed": "program-level uptake and yield data for the testing strategy under consideration"
+  },
+  {
+   "id": "U17",
+   "category": "transferability",
+   "title": "The test's list price varies by vendor and over time",
+   "why": "The reference case charges the test at a consumer list price. Prices differ between vendors and change; the price paid in a given decision setting may differ from the registered value.",
+   "affects": "cost_chip, cost_wgs (whichever the input type uses)",
+   "direction": "a lower price raises expected net benefit one-for-one",
+   "could_change_decision": "computed by scenario",
+   "representation": "scenario",
+   "scenarios": [
+    "S_TEST_PRICE_LOW",
+    "S_TEST_PRICE_HIGH"
+   ],
+   "already_reflected_in": "the registered price range",
+   "resolvability": "persists",
+   "evidence_needed": "the price actually paid in the decision setting"
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "S_HORIZON_LOW",
+   "row": "U04",
+   "title": "Reporting horizon 5 years",
+   "overrides": [
+    {
+     "param": "horizon_years_personal",
+     "use": "low"
+    }
+   ]
+  },
+  {
+   "id": "S_HORIZON_HIGH",
+   "row": "U04",
+   "title": "Reporting horizon 30 years",
+   "overrides": [
+    {
+     "param": "horizon_years_personal",
+     "use": "high"
+    }
+   ]
+  },
+  {
+   "id": "S_DISCOUNT_LOW",
+   "row": "U05",
+   "title": "Discount rate 0%",
+   "overrides": [
+    {
+     "param": "discount_rate",
+     "use": "low"
+    }
+   ]
+  },
+  {
+   "id": "S_DISCOUNT_HIGH",
+   "row": "U05",
+   "title": "Discount rate 5%",
+   "overrides": [
+    {
+     "param": "discount_rate",
+     "use": "high"
+    }
+   ]
+  },
+  {
+   "id": "S_TEST_PRICE_LOW",
+   "row": "U17",
+   "title": "Test at its registered low price",
+   "overrides": [
+    {
+     "param": "cost_chip",
+     "use": "low"
+    },
+    {
+     "param": "cost_wgs",
+     "use": "low"
+    }
+   ]
+  },
+  {
+   "id": "S_TEST_PRICE_HIGH",
+   "row": "U17",
+   "title": "Test at its registered high price",
+   "overrides": [
+    {
+     "param": "cost_chip",
+     "use": "high"
+    },
+    {
+     "param": "cost_wgs",
+     "use": "high"
+    }
+   ]
+  }
+ ],
+ "reassessment_triggers": [
+  "A ClinVar release reclassifies a variant that a priced finding rests on (the gene-detection data records the release used).",
+  "A comparator drug goes generic, or a list price in the registry changes.",
+  "A CPIC, DPWG or professional guideline behind an action is revised.",
+  "The parameter registry or a curated table changes version."
+ ],
+ "positions": {
+  "risk_aversion": "Expected population net health benefit is the objective. No adjustment is made for the risk attitudes of decision makers or individuals (HEMA 2.4, 6.2): individual risk tolerance concerns variability, not uncertainty about expected effects, and differing attitudes are described rather than modeled.",
+  "heterogeneity": "Differences between identifiable groups (age, sex) are heterogeneity, reported by the subgroup analysis, not uncertainty (HEMA 3.1).",
+  "variability": "Outcomes differ between individuals with the same inputs; the PSA describes uncertainty about expected values, not that variation."
+ }
+}

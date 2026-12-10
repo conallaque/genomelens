@@ -1,0 +1,242 @@
+# PMS2 versus PMS2CL: the single-base differences in the block of at least 20 kb the two share (PMS2 chr7:5,969,000-5,989,052, PMS2CL chr7:6,735,638-6,755,793; opposite strands; 98.82% identity), from the product's GRCh38
+# (tools/builders/build_paralog_sites.py, bwa mem). The gene is PMS2, the paralog PMS2CL, which lies on the other strand: gene_allele and paralog_allele are the bases in the PMS2 orientation, par_gene_like and par_own
+# their plus-strand counterparts at the PMS2CL position. Only 7 of the 236 sites lie in PMS2 exon 15 (its 3' UTR), 24 in exon 11, one each in exons 13 and 14 and none in exon 12: the coding sequence of exons 12 to 15 carries
+# almost no site that tells the loci apart. stable: judged on the B21 panel of 52 public 1000 Genomes genomes (two per population of 26): the median pooled fraction lies in 0.38-0.62 (a site that conversion shifts in a
+# fifth of the genomes is kept: that shift is the signal); the sites with stable=0 are never used.
+site_id	gene_pos	paralog_pos	gene_allele	paralog_allele	par_gene_like	par_own	stable	origin	note
+PMS2_5970455	5970455	6754337	G	A	C	T	1	reference difference	
+PMS2_5970591	5970591	6754201	C	G	G	C	1	reference difference	
+PMS2_5971636	5971636	6753156	A	G	T	C	0	reference difference	the gene-like base is never seen in the panel (the GRCh38 PMS2 carries a base here that people do not)
+PMS2_5972260	5972260	6752532	G	A	C	T	1	reference difference	
+PMS2_5972749	5972749	6752043	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.25, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5972750	5972750	6752042	A	G	T	C	0	reference difference	the panel's median pooled fraction is 0.24, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5972833	5972833	6751959	T	G	A	C	0	reference difference	the panel's median pooled fraction is 0.30, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5972874	5972874	6751918	T	C	A	G	0	reference difference	the gene-like base is never seen in the panel (the GRCh38 PMS2 carries a base here that people do not)
+PMS2_5973085	5973085	6751707	C	T	G	A	1	reference difference	
+PMS2_5975262	5975262	6749528	T	C	A	G	0	reference difference	the gene-like base is never seen in the panel (the GRCh38 PMS2 carries a base here that people do not)
+PMS2_5976004	5976004	6748787	A	G	T	C	0	reference difference	the panel's median pooled fraction is 0.35, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5976068	5976068	6748724	A	G	T	C	1	reference difference	
+PMS2_5976505	5976505	6748287	C	A	G	T	0	reference difference	the panel's median pooled fraction is 0.76, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977136	5977136	6747657	G	C	C	G	0	reference difference	the panel's median pooled fraction is 0.74, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977418	5977418	6747375	G	A	C	T	1	reference difference	
+PMS2_5977709	5977709	6747084	T	C	A	G	0	reference difference	the panel's median pooled fraction is 0.64, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977857	5977857	6746936	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.69, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977862	5977862	6746931	G	A	C	T	0	reference difference	the panel's median pooled fraction is 0.69, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977885	5977885	6746908	T	C	A	G	0	reference difference	the panel's median pooled fraction is 0.68, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977886	5977886	6746907	G	A	C	T	0	reference difference	the panel's median pooled fraction is 0.68, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977891	5977891	6746902	C	A	G	T	0	reference difference	the panel's median pooled fraction is 0.69, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977892	5977892	6746901	A	G	T	C	1	reference difference	
+PMS2_5977895	5977895	6746898	G	A	C	T	0	reference difference	the panel's median pooled fraction is 0.68, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5977916	5977916	6746877	C	G	G	C	0	reference difference	the panel's median pooled fraction is 0.67, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978033	5978033	6746760	T	C	A	G	0	reference difference	the panel's median pooled fraction is 0.65, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978076	5978076	6746718	G	A	C	T	0	reference difference	the panel's median pooled fraction is 0.65, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978085	5978085	6746709	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.69, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978099	5978099	6746695	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.73, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978141	5978141	6746646	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.65, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978155	5978155	6746632	A	C	T	G	1	reference difference	
+PMS2_5978157	5978157	6746630	C	G	G	C	1	reference difference	
+PMS2_5978176	5978176	6746611	A	G	T	C	1	reference difference	
+PMS2_5978202	5978202	6746584	T	A	A	T	1	reference difference	
+PMS2_5978211	5978211	6746575	C	A	G	T	0	reference difference	the panel's median pooled fraction is 0.62, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978212	5978212	6746574	T	C	A	G	0	reference difference	the panel's median pooled fraction is 0.64, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978213	5978213	6746573	G	A	C	T	0	reference difference	the panel's median pooled fraction is 0.63, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978271	5978271	6746515	G	A	C	T	0	reference difference	the gene-like base is never seen in the panel (the GRCh38 PMS2 carries a base here that people do not)
+PMS2_5978427	5978427	6746357	C	G	G	C	1	reference difference	
+PMS2_5978479	5978479	6746305	C	G	G	C	1	reference difference	
+PMS2_5978618	5978618	6746166	A	G	T	C	0	reference difference	the panel's median pooled fraction is 0.68, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5978813	5978813	6745971	A	G	T	C	1	reference difference	
+PMS2_5978824	5978824	6745960	C	T	G	A	1	reference difference	
+PMS2_5978825	5978825	6745959	T	A	A	T	1	reference difference	
+PMS2_5978827	5978827	6745957	C	T	G	A	1	reference difference	
+PMS2_5978904	5978904	6745880	G	A	C	T	1	reference difference	
+PMS2_5978958	5978958	6745826	C	G	G	C	1	reference difference	
+PMS2_5978960	5978960	6745824	C	T	G	A	1	reference difference	
+PMS2_5978997	5978997	6745787	C	T	G	A	1	reference difference	
+PMS2_5978999	5978999	6745785	G	A	C	T	1	reference difference	
+PMS2_5979013	5979013	6745771	A	G	T	C	1	reference difference	
+PMS2_5979021	5979021	6745763	A	C	T	G	1	reference difference	
+PMS2_5979230	5979230	6745549	T	C	A	G	0	reference difference	the panel's median pooled fraction is 0.36, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5979387	5979387	6745392	T	A	A	T	0	reference difference	the panel's median pooled fraction is 0.68, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5979409	5979409	6745369	C	A	G	T	1	reference difference	
+PMS2_5979519	5979519	6745259	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.62, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5979532	5979532	6745246	C	G	G	C	0	reference difference	the panel's median pooled fraction is 0.64, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5979593	5979593	6745185	T	A	A	T	0	reference difference	the gene-like base is never seen in the panel (the GRCh38 PMS2 carries a base here that people do not)
+PMS2_5979622	5979622	6745156	G	C	C	G	0	reference difference	the panel's median pooled fraction is 0.67, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5979643	5979643	6745135	C	T	G	A	1	reference difference	
+PMS2_5979665	5979665	6745113	T	A	A	T	1	reference difference	
+PMS2_5979666	5979666	6745112	T	G	A	C	1	reference difference	
+PMS2_5980498	5980498	6744277	A	G	T	C	0	reference difference	the panel's median pooled fraction is 0.23, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5980943	5980943	6743736	T	C	A	G	1	reference difference	
+PMS2_5981042	5981042	6743637	G	T	C	A	1	reference difference	
+PMS2_5981080	5981080	6743599	C	A	G	T	1	reference difference	
+PMS2_5981127	5981127	6743552	C	T	G	A	1	reference difference	
+PMS2_5981150	5981150	6743529	G	A	C	T	1	reference difference	
+PMS2_5981165	5981165	6743514	T	C	A	G	1	reference difference	
+PMS2_5981391	5981391	6743288	C	T	G	A	1	reference difference	
+PMS2_5981399	5981399	6743280	C	G	G	C	1	reference difference	
+PMS2_5981719	5981719	6742960	G	A	C	T	1	reference difference	
+PMS2_5981725	5981725	6742954	T	G	A	C	1	reference difference	
+PMS2_5981726	5981726	6742953	A	G	T	C	1	reference difference	
+PMS2_5981727	5981727	6742952	C	T	G	A	1	reference difference	
+PMS2_5981838	5981838	6742841	C	T	G	A	1	reference difference	
+PMS2_5981839	5981839	6742840	C	G	G	C	1	reference difference	
+PMS2_5981841	5981841	6742838	T	C	A	G	1	reference difference	
+PMS2_5981910	5981910	6742769	C	T	G	A	1	reference difference	
+PMS2_5981912	5981912	6742767	G	A	C	T	1	reference difference	
+PMS2_5981980	5981980	6742696	A	T	T	A	0	reference difference	the panel's median pooled fraction is 0.73, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5982354	5982354	6742322	C	T	G	A	1	reference difference	
+PMS2_5982479	5982479	6742197	T	C	A	G	1	reference difference	
+PMS2_5982629	5982629	6742047	G	A	C	T	1	reference difference	
+PMS2_5982645	5982645	6742031	A	C	T	G	1	reference difference	
+PMS2_5982721	5982721	6741955	G	A	C	T	1	reference difference	
+PMS2_5982763	5982763	6741913	T	C	A	G	1	reference difference	
+PMS2_5983142	5983142	6741535	T	C	A	G	1	reference difference	
+PMS2_5983278	5983278	6741399	T	C	A	G	1	reference difference	
+PMS2_5983281	5983281	6741396	T	C	A	G	0	reference difference	the panel's median pooled fraction is 0.74, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5983527	5983527	6741150	C	T	G	A	1	reference difference	
+PMS2_5983607	5983607	6741071	C	G	G	C	1	reference difference	
+PMS2_5983609	5983609	6741069	A	C	T	G	1	reference difference	
+PMS2_5983615	5983615	6741063	C	T	G	A	1	reference difference	
+PMS2_5983651	5983651	6741027	C	T	G	A	1	reference difference	
+PMS2_5983652	5983652	6741026	T	C	A	G	1	reference difference	
+PMS2_5983681	5983681	6740997	A	T	T	A	1	reference difference	
+PMS2_5983714	5983714	6740964	T	C	A	G	1	reference difference	
+PMS2_5983947	5983947	6740731	T	C	A	G	1	reference difference	
+PMS2_5983949	5983949	6740729	G	C	C	G	1	reference difference	
+PMS2_5984006	5984006	6740672	T	C	A	G	1	reference difference	
+PMS2_5984025	5984025	6740653	A	G	T	C	1	reference difference	
+PMS2_5984040	5984040	6740638	A	G	T	C	1	reference difference	
+PMS2_5984061	5984061	6740617	C	T	G	A	1	reference difference	
+PMS2_5984138	5984138	6740540	G	C	C	G	1	reference difference	
+PMS2_5984142	5984142	6740536	G	T	C	A	1	reference difference	
+PMS2_5984161	5984161	6740517	C	T	G	A	1	reference difference	
+PMS2_5984295	5984295	6740382	T	C	A	G	1	reference difference	
+PMS2_5984387	5984387	6740290	C	T	G	A	1	reference difference	
+PMS2_5984440	5984440	6740237	T	C	A	G	1	reference difference	
+PMS2_5984498	5984498	6740179	C	T	G	A	1	reference difference	
+PMS2_5984517	5984517	6740160	C	G	G	C	1	reference difference	
+PMS2_5984522	5984522	6740155	G	A	C	T	1	reference difference	
+PMS2_5984646	5984646	6740031	A	G	T	C	1	reference difference	
+PMS2_5984721	5984721	6739956	C	G	G	C	1	reference difference	
+PMS2_5984727	5984727	6739950	G	A	C	T	1	reference difference	
+PMS2_5984763	5984763	6739914	C	T	G	A	1	reference difference	
+PMS2_5984794	5984794	6739883	A	G	T	C	1	reference difference	
+PMS2_5984796	5984796	6739881	C	G	G	C	1	reference difference	
+PMS2_5984999	5984999	6739678	G	A	C	T	1	reference difference	
+PMS2_5985038	5985038	6739639	C	T	G	A	0	reference difference	the panel's median pooled fraction is 0.71, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5985039	5985039	6739638	A	G	T	C	1	reference difference	
+PMS2_5985046	5985046	6739631	G	T	C	A	1	reference difference	
+PMS2_5985055	5985055	6739622	G	A	C	T	1	reference difference	
+PMS2_5985105	5985105	6739567	C	T	G	A	1	reference difference	
+PMS2_5985147	5985147	6739525	G	A	C	T	1	reference difference	
+PMS2_5985245	5985245	6739427	A	G	T	C	1	reference difference	
+PMS2_5985251	5985251	6739421	A	G	T	C	1	reference difference	
+PMS2_5985270	5985270	6739407	T	C	A	G	1	reference difference	
+PMS2_5985299	5985299	6739378	C	T	G	A	1	reference difference	
+PMS2_5985400	5985400	6739277	T	C	A	G	1	reference difference	
+PMS2_5985430	5985430	6739247	G	A	C	T	1	reference difference	
+PMS2_5985447	5985447	6739230	T	C	A	G	1	reference difference	
+PMS2_5985500	5985500	6739177	T	C	A	G	1	reference difference	
+PMS2_5985622	5985622	6739068	C	T	G	A	1	reference difference	
+PMS2_5986072	5986072	6738618	A	G	T	C	0	reference difference	the panel's median pooled fraction is 0.26, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5986325	5986325	6738365	T	A	A	T	1	reference difference	
+PMS2_5986326	5986326	6738364	T	C	A	G	1	reference difference	
+PMS2_5986329	5986329	6738361	C	T	G	A	1	reference difference	
+PMS2_5986343	5986343	6738347	G	A	C	T	1	reference difference	
+PMS2_5986345	5986345	6738345	A	G	T	C	1	reference difference	
+PMS2_5986359	5986359	6738331	T	C	A	G	1	reference difference	
+PMS2_5986443	5986443	6738247	G	A	C	T	1	reference difference	
+PMS2_5986461	5986461	6738229	G	A	C	T	1	reference difference	
+PMS2_5986569	5986569	6738121	G	A	C	T	1	reference difference	
+PMS2_5986595	5986595	6738095	G	A	C	T	1	reference difference	
+PMS2_5986605	5986605	6738085	A	T	T	A	1	reference difference	
+PMS2_5986617	5986617	6738073	G	A	C	T	1	reference difference	
+PMS2_5986646	5986646	6738044	C	T	G	A	1	reference difference	
+PMS2_5986647	5986647	6738043	A	G	T	C	1	reference difference	
+PMS2_5986668	5986668	6738022	C	T	G	A	1	reference difference	
+PMS2_5986683	5986683	6738008	C	T	G	A	1	reference difference	
+PMS2_5986718	5986718	6737970	T	A	A	T	1	reference difference	
+PMS2_5986731	5986731	6737964	G	A	C	T	1	reference difference	
+PMS2_5986733	5986733	6737962	G	T	C	A	1	reference difference	
+PMS2_5986813	5986813	6737882	T	C	A	G	1	reference difference	
+PMS2_5986910	5986910	6737787	C	T	G	A	1	reference difference	
+PMS2_5986959	5986959	6737738	G	A	C	T	1	reference difference	
+PMS2_5986967	5986967	6737730	T	C	A	G	1	reference difference	
+PMS2_5986970	5986970	6737727	C	T	G	A	1	reference difference	
+PMS2_5986994	5986994	6737703	A	G	T	C	1	reference difference	
+PMS2_5987005	5987005	6737692	C	T	G	A	1	reference difference	
+PMS2_5987025	5987025	6737672	T	C	A	G	1	reference difference	
+PMS2_5987033	5987033	6737664	G	A	C	T	1	reference difference	
+PMS2_5987048	5987048	6737648	T	A	A	T	1	reference difference	
+PMS2_5987051	5987051	6737645	C	T	G	A	1	reference difference	
+PMS2_5987076	5987076	6737620	T	C	A	G	1	reference difference	
+PMS2_5987077	5987077	6737619	C	T	G	A	1	reference difference	
+PMS2_5987144	5987144	6737552	T	C	A	G	0	reference difference	the gene-like base is never seen in the panel (the GRCh38 PMS2 carries a base here that people do not)
+PMS2_5987198	5987198	6737498	A	T	T	A	1	reference difference	
+PMS2_5987206	5987206	6737490	G	A	C	T	1	reference difference	
+PMS2_5987209	5987209	6737487	T	C	A	G	1	reference difference	
+PMS2_5987277	5987277	6737419	G	A	C	T	1	reference difference	
+PMS2_5987328	5987328	6737368	G	C	C	G	1	reference difference	
+PMS2_5987386	5987386	6737310	C	T	G	A	1	reference difference	
+PMS2_5987404	5987404	6737292	A	G	T	C	1	reference difference	
+PMS2_5987405	5987405	6737291	G	A	C	T	1	reference difference	
+PMS2_5987526	5987526	6737170	T	C	A	G	1	reference difference	
+PMS2_5987527	5987527	6737169	T	C	A	G	1	reference difference	
+PMS2_5987742	5987742	6736954	A	G	T	C	1	reference difference	
+PMS2_5987790	5987790	6736906	T	C	A	G	1	reference difference	
+PMS2_5987841	5987841	6736855	G	A	C	T	1	reference difference	
+PMS2_5987843	5987843	6736853	C	A	G	T	1	reference difference	
+PMS2_5987858	5987858	6736838	T	C	A	G	1	reference difference	
+PMS2_5987875	5987875	6736821	T	C	A	G	1	reference difference	
+PMS2_5987925	5987925	6736771	T	C	A	G	1	reference difference	
+PMS2_5987961	5987961	6736735	G	A	C	T	0	reference difference	the panel's median pooled fraction is 0.74, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5988076	5988076	6736620	A	C	T	G	0	reference difference	the panel's median pooled fraction is 0.62, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5988079	5988079	6736617	C	A	G	T	1	reference difference	
+PMS2_5988081	5988081	6736615	A	C	T	G	1	reference difference	
+PMS2_5988093	5988093	6736603	A	G	T	C	1	reference difference	
+PMS2_5988164	5988164	6736531	A	C	T	G	1	reference difference	
+PMS2_5988172	5988172	6736523	C	T	G	A	1	reference difference	
+PMS2_5988297	5988297	6736398	T	C	A	G	1	reference difference	
+PMS2_5988314	5988314	6736381	C	A	G	T	1	reference difference	
+PMS2_5988316	5988316	6736379	C	T	G	A	1	reference difference	
+PMS2_5988332	5988332	6736363	C	T	G	A	1	reference difference	
+PMS2_5988372	5988372	6736323	G	C	C	G	1	reference difference	
+PMS2_5988382	5988382	6736313	A	G	T	C	1	reference difference	
+PMS2_5988403	5988403	6736294	A	G	T	C	1	reference difference	
+PMS2_5988410	5988410	6736287	T	C	A	G	1	reference difference	
+PMS2_5988506	5988506	6736190	C	T	G	A	1	reference difference	
+PMS2_5988541	5988541	6736155	C	T	G	A	1	reference difference	
+PMS2_5988571	5988571	6736120	G	A	C	T	1	reference difference	
+PMS2_5988581	5988581	6736110	C	T	G	A	1	reference difference	
+PMS2_5988626	5988626	6736064	A	G	T	C	1	reference difference	
+PMS2_5988646	5988646	6736044	C	G	G	C	1	reference difference	
+PMS2_5988677	5988677	6736013	G	T	C	A	1	reference difference	
+PMS2_5988695	5988695	6735995	T	C	A	G	1	reference difference	
+PMS2_5988715	5988715	6735975	G	A	C	T	1	reference difference	
+PMS2_5988718	5988718	6735972	T	A	A	T	1	reference difference	
+PMS2_5988733	5988733	6735957	A	G	T	C	1	reference difference	
+PMS2_5988744	5988744	6735946	G	A	C	T	1	reference difference	
+PMS2_5988779	5988779	6735911	C	G	G	C	1	reference difference	
+PMS2_5988837	5988837	6735853	C	T	G	A	1	reference difference	
+PMS2_5988845	5988845	6735845	G	T	C	A	1	reference difference	
+PMS2_5988850	5988850	6735840	T	G	A	C	1	reference difference	
+PMS2_5988860	5988860	6735830	T	G	A	C	1	reference difference	
+PMS2_5988868	5988868	6735822	T	G	A	C	0	reference difference	the panel's median pooled fraction is 0.68, not 0.5: a population-level shift (a common converted haplotype or a reference difference), so the site is not used
+PMS2_5988872	5988872	6735818	T	C	A	G	1	reference difference	
+PMS2_5988879	5988879	6735811	G	A	C	T	1	reference difference	
+PMS2_5988887	5988887	6735803	G	C	C	G	1	reference difference	
+PMS2_5988890	5988890	6735800	T	C	A	G	1	reference difference	
+PMS2_5988899	5988899	6735791	A	G	T	C	1	reference difference	
+PMS2_5988919	5988919	6735771	A	G	T	C	1	reference difference	
+PMS2_5988934	5988934	6735756	C	T	G	A	1	reference difference	
+PMS2_5988939	5988939	6735751	C	T	G	A	1	reference difference	
+PMS2_5988942	5988942	6735748	T	G	A	C	1	reference difference	
+PMS2_5988957	5988957	6735733	G	A	C	T	1	reference difference	
+PMS2_5988969	5988969	6735721	A	C	T	G	1	reference difference	
+PMS2_5988970	5988970	6735720	G	C	C	G	1	reference difference	
+PMS2_5988980	5988980	6735710	T	C	A	G	1	reference difference	
+PMS2_5989000	5989000	6735690	C	T	G	A	1	reference difference	
+PMS2_5989013	5989013	6735677	G	A	C	T	1	reference difference	
+PMS2_5989029	5989029	6735661	G	A	C	T	1	reference difference	
+PMS2_5989046	5989046	6735644	A	G	T	C	1	reference difference	
+PMS2_5989048	5989048	6735642	A	G	T	C	1	reference difference	

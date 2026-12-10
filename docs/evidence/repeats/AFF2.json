@@ -1,0 +1,60 @@
+{
+  "gene": "AFF2",
+  "disease_names": [
+    "FRAXE-associated intellectual developmental disorder (FRAXE; X-linked, mild)"
+  ],
+  "inheritance": "X-linked",
+  "catalog_motif": "(GCC)*",
+  "source_motif_and_strand": "The papers count CCG (AFF2 5' UTR); GCC is a frame of the same strand (CCG, CGC, GCC), so catalog units map 1:1. Catalog reference tract is 20 units (60 bp) with one GCT interruption near the 5' end (GCCGCTGCCGCC...), consistent with the 2021 J Mol Diagn abstract that expanded alleles carry non-CCG interruptions toward the 5' end. That abstract also says SNP rs868914124(C) 'effectively adds two CCG repeats at the 5'-end', so counts can differ by two units between methods.",
+  "band_basis": "Two sources give a normal range and a full-mutation floor; the premutation range is NOT given by any source read.",
+  "bands": [
+    [
+      0,
+      5,
+      "indeterminate"
+    ],
+    [
+      6,
+      25,
+      "normal"
+    ],
+    [
+      26,
+      200,
+      "indeterminate"
+    ],
+    [
+      201,
+      null,
+      "full_mutation"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "Am J Hum Genet 1994, 'Triplet repeat expansion at the FRAXE locus and X-linked mild mental handicap' (title checked via Europe PMC)",
+      "pmid_or_url": "PMID 8023854 (PMC1918210)",
+      "quote": "normal individuals ... have 6-25 copies of the repeat, whereas affected individuals have > 200 copies",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. Author names were not checked against the page; the title matched the PMID."
+    },
+    {
+      "source": "Wellcome Open Research 2024, '[...] psychiatric, and cognitive phenotypes associated with numbers of repeats of the FRAXE allele on the X chromosome' (first word omitted to keep this file in American English) (title checked)",
+      "pmid_or_url": "PMID 40708890 (PMC12287684)",
+      "quote": "The rare condition Fragile XE has >200 repeats, but most X chromosomes have <60 such repeats",
+      "how_read": "Read directly: full text of the PMC copy loaded in the Browser pane (or Europe PMC) and the sentence extracted verbatim. The paper also reports a bimodal repeat distribution with modes at 15 and 24 in its cohort of boys. This is population distribution, not a clinical cutoff."
+    },
+    {
+      "source": "Case series, J Hum Genet 2026, 'FRAXE-associated intellectual disability: clinical and molecular insights into an underdiagnosed condition' (title checked)",
+      "pmid_or_url": "PMID 41087597",
+      "quote": "usually through expansion of more than 200 CCG repeats and subsequent hypermethylation",
+      "how_read": "Abstract only (PubMed/Europe PMC); the full text was not read. The abstract adds that mothers of all three patients were premutation carriers, without stating the premutation range."
+    }
+  ],
+  "caveats": "X-LINKED: males are hemizygous; the full mutation is defined with hypermethylation, which a count cannot show, and size mosaicism occurs (one of three reported patients). The premutation (carrier mother) range is not stated in any source read, so 26-200 is indeterminate rather than banded; most X chromosomes have fewer than 60 repeats in the population paper, so common alleles up to about 60 are not rare. The CCG tract has non-CCG interruptions and a SNP that shifts the unit count by two, so an exact count depends on method.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (6-25 = up to 75 bp) fit in a read; full mutations (more than 200 = over 600 bp) are far beyond a read and likely the fragment, so only 'expanded, lower bound' is possible. Methylation is not visible. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "partial",
+  "open_questions": [
+    "Find the premutation range for FRAXE from a primary source; none was read.",
+    "The normal range of 6-25 is from 1994 (a primary report); the population paper suggests common alleles to about 60.",
+    "Open-ended top band (no ceiling given)."
+  ]
+}

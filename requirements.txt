@@ -1,0 +1,33 @@
+# Runtime dependencies — pinned to the versions the test suite last passed on (v1.11 final audit, 2026-10-21).
+# Strict-equal pins, so a fresh `pip install -r requirements.txt` reproduces that environment.
+# Tested on: Python 3.13.9 (Anaconda), macOS 27 arm64. pyproject.toml declares `>=3.12`, and CI runs the suite on Python 3.12
+# and 3.13 on Linux. The complete installed-package list of the tested environment is
+# validation/v1_11_final_audit/environment_pip_freeze.txt.
+# History: these pins read pandas 2.2.3, numpy 2.0.2, scipy 1.13.1, scikit-learn 1.5.2, snps 2.10.0, requests 2.32.3, pydantic 2.9.2
+# and matplotlib 3.9.2, none of which was the environment the suite actually ran in.
+
+pandas==2.3.3
+numpy==2.3.5
+scipy==1.16.3
+scikit-learn==1.7.2
+snps==2.12.1
+requests==2.32.5
+pydantic==2.12.4
+matplotlib==3.10.6
+
+# Optional — only needed for `--pdf` export. The audited environment renders PDFs with Playwright + Chromium
+# (playwright==1.62.0, `python -m playwright install chromium`, Chromium 151.0.7922.34); weasyprint==69.0 is also installed.
+# playwright==1.62.0
+# weasyprint==69.0
+
+# Optional — lab PDFs (core/bloodwork_ingest.py, core/pdf_lab_tables.py) and the PDF contents page (core/pdf_export.py).
+# Not installed by default because PyMuPDF is AGPL-3.0 (or an Artifex commercial license): a build that is sold or
+# served to others must leave it out or license it. Without it, lab PDFs are refused as an unsupported format and the
+# contents page prints without page numbers; its 16 tests skip. The audited environment had pymupdf 1.28.0.
+# pymupdf==1.28.0
+
+# Optional — Phase-3 WGS predictor screen (novel_variants.py); install via `pip install .[wgs]`
+pysam==0.24.0
+# Optional — read-level CYP2D6 calls (--bam): Cyrius runs in this interpreter and needs statsmodels (it brings patsy).
+# The version of the audited environment; install via `pip install .[reads]`.
+statsmodels==0.14.5

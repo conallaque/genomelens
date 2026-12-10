@@ -1,0 +1,295 @@
+{
+ "_what_this_is": "What a search for a published economic model to reproduce found, for each of the 29 graded pediatric models (2026-11-02; PubMed, open web and the engine's own validation record; Embase not searched). A model is entered in econ/audit/research_grade.VALIDATIONS only when a printed output of a published model is reproduced within 10%; none qualified. The search was done by read-only research agents; sources noted 'abstract read' or 'open full text read' were read at that depth, all others were not. 'comparator' is the citation and what the source is; where the source prints dollar amounts they are kept in 'printed', not in the page, because the parity audit (tools/audit/econ_parity.py) requires every dollar amount on a report page to trace to the payload.",
+ "verdicts": {
+  "NO_COMPARATOR": "no published economic model of this decision was found",
+  "CROSS_CHECK_ONLY": "a published model of a related decision exists, but this model cannot be run in its configuration",
+  "RECOMPUTATION_ONLY": "this model's parameters are the source's own printed outputs, so matching it would be circular",
+  "REPRODUCTION_ATTEMPTED": "a reproduction was tried and does not pass cleanly; recorded as a cross-check"
+ },
+ "models": {
+  "aadc": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Zhang 2026 (PMID 40991122, open text read): incremental QALYs, incremental cost and cost per QALY of eladocagene exuparvovec",
+   "why_not_a_validation": "run in that configuration (treatment at age 4 against supportive care) this model gives 15.0 to 16.7 QALYs (-21% to -28%); Simons 2023 (PMID 37803205) matches within 3.6% but only because this model's survival hazards are Simons' printed medians",
+   "printed": "Zhang 2026 (PMID 40991122, open text read): 20.83 incremental QALYs, $4.14M incremental cost, $199,007 per QALY"
+  },
+  "alagille": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "only drug HTAs for maralixibat",
+   "why_not_a_validation": "no model of the Kasai-avoidance decision"
+  },
+  "apc": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Yeh 2021, PreEMPT 11-gene model (PMID 33767345); a Spanish Markov model (PMID 18942899, abstract only)",
+   "why_not_a_validation": "PreEMPT's APC outcome is hepatoblastoma (penetrance 3.2%); this model values colorectal cancer and colectomy timing",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): familial adenomatous polyposis with cost-effectiveness and genetic testing, 9 hits, none an economic model of presymptomatic APC testing in children valued in QALYs",
+    "found_not_usable": [
+     "PMID 18942899 (Olry de Labry Lima 2008, Spain): a Markov model, in QALYs and euros of 2005, of testing first-degree relatives of colon cancer patients for APC mutations against no testing (its abstract says testing is dominant); the closest comparator found to the mechanism the registry's APC row values, but only its abstract has been read: the journal's open-access host returned an error page on 2026-11-24 (one attempt)",
+     "PMID 16612060 (Breheny 2006): a decision model of predictive testing in first-degree relatives of FAP carriers in Western Australia, reporting savings and years to cancer onset, not QALYs",
+     "PMID 25940718 (Gallego 2015): next-generation sequencing panels in a genetics clinic, not APC testing in children"
+    ],
+    "missing": "the Spanish model's full text and inputs, so that the mapping from the registry's per-carrier function to its relatives-testing setting can be written down before any number is computed (the registry function takes the share of classic polyposis and the share of carriers not otherwise known as parameters, so that setting is a set of parameter values, not a new model) and the result recorded as found; without them no reproduction can be attempted",
+    "owner_could_supply": "the full text of PMID 18942899 (open access in SciELO Spain; the host returned an error page on 2026-11-24, so a later visit in a browser may work)",
+    "next_rung": "cross_validity"
+   }
+  },
+  "chi": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Glasgow 2021 (PMID 33546675, open full text read) is a neonatal-hypoglycemia burden model",
+   "why_not_a_validation": "this model's c_ndi_pv and dec_severe come from it, so matching them is circular"
+  },
+  "cpvt": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Perez 2011 (PMID 21139095) covers long QT relatives",
+   "why_not_a_validation": "a conference abstract's CPVT figure of 0.04 life-years is a coincidence, not a match: different quantity, population and comparator",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): catecholaminergic polymorphic ventricular tachycardia with cost-effectiveness, 3 hits (two reviews and a molecular-autopsy review), none an economic evaluation",
+    "found_not_usable": [
+     "PMID 21139095 (Perez 2011): genetic testing of relatives for long QT, not CPVT"
+    ],
+    "missing": "any economic model of CPVT testing, exercise testing or beta-blocker initiation; none exists in PubMed",
+    "owner_could_supply": "nothing known; a clinic registry of age at diagnosis and events on treatment would allow a check against observed outcomes (rung 3), not a model comparison",
+    "next_rung": "cross_validity"
+   }
+  },
+  "ctx": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "PMIDs 32523054 and 36529270 are biomarker feasibility studies with no cost or QALY",
+   "why_not_a_validation": "no economic model of chenodiol or CTX newborn screening and no HTA found"
+  },
+  "dravet": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Elliott 2018 (PMID 29761351) is a drug cost-utility analysis; Howell 2018 (PMID 29750358) counts diagnoses without QALYs",
+   "why_not_a_validation": "provenance of the avoided-cost share (Whittington 2018, PMID 29414539) was not checked against the full text"
+  },
+  "gaucher": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "a Dutch ERT-versus-no-ERT model (PMC4022049): EUR 432,540 per QALY discounted; Connock 2006 (PMID 16796930): GBP 380,000-476,000 per QALY",
+   "why_not_a_validation": "neither covers early start or screening; no comparator for the early-start decision itself"
+  },
+  "glut1": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Wijnen 2017 (PMID 28364726): ketogenic diet versus usual care in mixed intractable epilepsy, about 46,564 EUR per responder",
+   "why_not_a_validation": "no cost per QALY; two of this model's inputs are taken from published figures, so matching them proves nothing",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): GLUT1 deficiency syndrome with cost-effectiveness, ketogenic diet and early diagnosis, 0 hits",
+    "found_not_usable": [
+     "PMID 28364726 (Wijnen 2017): the ketogenic diet against usual care in mixed intractable epilepsy, cost per responder, no QALYs"
+    ],
+    "missing": "an economic model of earlier GLUT1 deficiency diagnosis or of the ketogenic diet in this condition, with QALYs; none found",
+    "owner_could_supply": "nothing known",
+    "next_rung": "cross_validity"
+   }
+  },
+  "gorlin": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Li-Fraumeni surveillance models (PMID 30719841, 36776423)",
+   "why_not_a_validation": "a different syndrome counted in life-years; this model's late-minus-early cost is derived from PMID 30719841, so matching it is circular"
+  },
+  "hfe": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "de Graaff 2017 (PMIDs 28035629, 29442300)",
+   "why_not_a_validation": "this model's Markov core calls the same functions as the adult module, which reproduces 0.00414 QALY per man screened (-0.12%) at 5% discounting and age 30; its own headline (0.2842 QALY, 3% to birth, with uptake 0.688 and retention 0.38) does not reproduce it"
+  },
+  "hfi": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "none",
+   "why_not_a_validation": "no hereditary fructose intolerance economic evaluation found; the model is held (modelled_not_wired)"
+  },
+  "hht": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Cohen 2005 (PMID 16059938) and Bernhardt 2012 (PMID 22281938) are cost-only family-testing models",
+   "why_not_a_validation": "no QALYs; the bevacizumab study is a different decision"
+  },
+  "long_qt": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Perez 2011 (PMID 21139095): genetic testing of 10-year-old relatives, cost per QALY (abstract read); Quaglini 2006 (PMID 16840497): neonatal ECG, cost per life-year saved (abstract read)",
+   "why_not_a_validation": "this model has no testing, pretest-probability or empirical-treatment arm, so it cannot be run in those configurations",
+   "printed": "Perez 2011 (PMID 21139095): genetic testing of 10-year-old relatives, $67,400 per QALY (abstract read); Quaglini 2006 (PMID 16840497): neonatal ECG, EUR 11,740 per life-year saved (abstract read)",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): long QT syndrome with cost-effectiveness and genetic screening, 12 hits, all opened by title and abstract: four are models of testing or screening (below), one a systematic review of them, and the rest are reviews, a registry report, an editorial, a psychiatric-inpatient screening model and unrelated papers",
+    "found_not_usable": [
+     "PMID 21139095 (Perez 2011): genetic testing of 10-year-old relatives, cost per QALY, abstract read",
+     "PMID 16840497 (Quaglini 2006): neonatal electrocardiogram screening, cost per life-year saved, abstract read (not among the 2026-11-24 hits; recorded 2026-11-02)",
+     "PMID 16360080 (Phillips 2005): genetic testing of symptomatic index cases against no testing, a decision tree, cost per life-year saved; new in this pass, abstract read",
+     "PMID 24005901 (Anderson 2014): electrocardiogram screening of 12-year-olds for hypertrophic cardiomyopathy and long QT in a Markov model, cost per life-year saved, with no long QT input among its drivers; new in this pass, abstract read",
+     "PMID 26297099 (Gonzalez 2015): a systematic review that found four eligible evaluations, all of testing or screening strategies"
+    ],
+    "missing": "a testing, pretest-probability and treatment-initiation arm in the registry model (a model change, not a data gap), after which the published models above could be run in their own configurations; their full texts, since only abstracts were read",
+    "owner_could_supply": "the full texts of PMIDs 21139095, 16840497, 16360080 and 24005901",
+    "next_rung": "cross_validity"
+   }
+  },
+  "marfan": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Achelrod 2014 (PMID 24954169) is cost of illness only",
+   "why_not_a_validation": "no economic model of earlier Marfan diagnosis"
+  },
+  "neonatal_diabetes": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Greeley 2011 (PMID 21273495, open text read): tests at age 6 over 30 years, QALY gain and cost saving",
+   "why_not_a_validation": "this model's 10-week and DKA terms have no counterpart; the discount-equivalent check only recomputes Greeley's own inputs",
+   "printed": "Greeley 2011 (PMID 21273495, open text read): tests at age 6 over 30 years, 0.70 QALY and a $30,437 saving",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): neonatal diabetes with cost-effectiveness, genetic testing and sulfonylurea, 1 hit, the model already recorded",
+    "found_not_usable": [
+     "PMID 21273495 (Greeley 2011, open text read 2026-11-02): testing at age 6 over 30 years; the registry model's 10-week and ketoacidosis terms have no counterpart in it, and a check on its configuration only recomputes its own inputs"
+    ],
+    "missing": "an independent published model of genetic testing and sulfonylurea transfer in neonatal diabetes; Greeley's is the only one found",
+    "owner_could_supply": "nothing known",
+    "next_rung": "cross_validity"
+   }
+  },
+  "nf1": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Tsang 2011 (PMID 22014292) is a cost-only genetic-test model",
+   "why_not_a_validation": "no model values optic pathway glioma surveillance or early NF1 detection"
+  },
+  "nf2": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "an Ontario HTA (PMID 32190165) found no economic studies of NF2 auditory brainstem implants",
+   "why_not_a_validation": "no model of presymptomatic NF2 testing or surveillance"
+  },
+  "otc": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "a state newborn-screening cost-benefit analysis (gray literature): benefit/cost ratio 0.69",
+   "why_not_a_validation": "it values a life in dollars, not QALYs, covers neonatal onset only, and its printed deaths-averted figures contradict each other"
+  },
+  "pcd": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Kouis 2019 (PMID 31196140): test algorithms in referred patients",
+   "why_not_a_validation": "not newborn results or earlier care; its QALY inputs are in an unread file; this model's adjunct-test cost cites it"
+  },
+  "pde": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "an HTA monograph (PMID 41358591, abstract only) found none of 86 sequencing economic evaluations set in a screening context",
+   "why_not_a_validation": "no economic model of ALDH7A1 screening, early diagnosis or the lysine diet"
+  },
+  "retinoblastoma": {
+   "verdict": "RECOMPUTATION_ONLY",
+   "comparator": "Yeh 2021, PreEMPT (PMID 33767345)",
+   "why_not_a_validation": "this model's penetrance (75.3%) and death-preventable share (-62.2%) ARE PreEMPT's printed RB1 values, and its death counts are rounded; PreEMPT excludes the enucleation avoidance that is 0.404 of this model's 0.915 QALY",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): retinoblastoma with RB1, genetic testing and cost-effectiveness, 2 hits (one cost comparison, one mouse study)",
+    "found_not_usable": [
+     "PMID 33767345 (Yeh 2021, PreEMPT): its printed RB1 penetrance and death-preventable share are the registry model's own parameters, so matching its outputs would be circular, and it excludes the enucleation avoidance that is 0.404 of the registry model's 0.915 QALY",
+     "PMID 15887979 (Joseph 2004): India; a cost comparison of genetic testing with clinical examination of relatives, with no QALYs or outcomes"
+    ],
+    "missing": "an independent published model of RB1 testing with the avoided enucleation valued in QALYs; none found. A recomputation of PreEMPT's printed RB1 outputs from the registry function was considered and not entered: the printed outputs are small rounded integers and the inputs are the model's own, so it could not fail by more than rounding",
+    "owner_could_supply": "nothing known",
+    "next_rung": "cross_validity"
+   }
+  },
+  "rpe65": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "Johnson 2019 (PMID 31318398, open full text, Tables 1-2): incremental QALYs, drug cost and cost per QALY excluding indirect costs",
+   "why_not_a_validation": "it treats a prevalent cohort at mean age 15, not newborn screening or timing; the cost side cannot be configured",
+   "printed": "Johnson 2019 (PMID 31318398, open full text, Tables 1-2): 9.4 incremental QALYs, drug $854,535, $79,618 per QALY excluding indirect costs"
+  },
+  "stickler": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "NETSCC 2011 is a clinical systematic review with no costs or QALYs",
+   "why_not_a_validation": "no economic study found",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): Stickler syndrome with cost-effectiveness and prophylactic retinal treatment, 0 hits; Stickler syndrome with economics, 1 hit, an archaeology paper on skeletons from a Swiss asylum cemetery",
+    "found_not_usable": [
+     "NETSCC 2011 (recorded 2026-11-02): a clinical systematic review with no costs or QALYs"
+    ],
+    "missing": "any economic study of Stickler syndrome, whether of screening for it or of prophylactic retinal treatment; none found",
+    "owner_could_supply": "nothing known",
+    "next_rung": "cross_validity"
+   }
+  },
+  "tp53": {
+   "verdict": "REPRODUCTION_ATTEMPTED",
+   "comparator": "Kunst 2022, PreEMPT TP53 model (PMID 35043946, open full text read): 14 deaths averted and 361 life-years among 894 carriers",
+   "why_not_a_validation": "run on PreEMPT's settings this model gives 15.4 deaths (+10.2%) and 407 life-years (+12.7%); at its own base life-years factor, 326 (-9.8%). The source does not fix which setting applies, and its costs are in an unread supplement, so this is a cross-check, not a pass",
+   "path": {
+    "rung_reached": "verification (a recorded miss)",
+    "ledger_entry": "tp53_on_preempt_inputs",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): Li-Fraumeni with TP53, surveillance and cost-effectiveness, 4 hits (the surveillance models of 2019 and PMID 36776423 already recorded, Kunst 2022, and a 2026 review); R337H newborn screening with cost-effectiveness returned only that review",
+    "found_not_usable": [
+     "PMID 35043946 (Kunst 2022, PreEMPT TP53): the registry model's drivers are arithmetic on its Table 1, so it is the source the model is built from; run on its own inputs the model gives 15.4 deaths averted and 407 life-years against the printed 14 and 361 (ledger entry tp53_on_preempt_inputs)",
+     "PMID 30719841 (Tak 2019): the Li-Fraumeni surveillance model from which the registry takes its stage-shift and early-stage inputs, counted in life-years",
+     "PMID 36776423 (Frankenthal 2022, open access, PMC9904006): a Markov model of Toronto-protocol surveillance in diagnosed TP53 R337H carriers in Brazil, lifetime, cost per life-year gained, abstract read; a different population (diagnosed carriers) and horizon from the registry's childhood newborn row, and from the same lineage as Tak 2019 (a co-author is shared), so it cannot be run in its configuration and would not be independent of the inputs the registry already takes from Tak",
+     "PMID 42538617 (a 2026 review): its abstract says newborn screening for TP53 R337H in Brazil has shown cost-effectiveness; no model of it is among the PubMed hits"
+    ],
+    "missing": "an independent published model of TP53 newborn screening (Kunst 2022 is the source the registry's terms come from); Kunst's supplement (cost tables and Table 3), listed in docs/research/pediatric/PAYWALLED_REQUESTS.md",
+    "owner_could_supply": "the supplement of PMID 35043946 (cost tables and Table 3)",
+    "next_rung": "cross_validity"
+   }
+  },
+  "tsc": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Fallah 2016 (PMID 27591681) and a 2024 cannabidiol cost-utility study (PMID 38441854) model treatment after drug resistance",
+   "why_not_a_validation": "none values prevention or earlier diagnosis",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): tuberous sclerosis with early diagnosis and economic evaluation, 2 hits (a review of preventive neurosurgery, and a case series with a rough remark on the cost of further investigation), neither a model of this decision",
+    "found_not_usable": [
+     "PMID 27591681 (Fallah 2016) and PMID 38441854 (a 2024 cannabidiol cost-utility study): treatment after drug resistance, not prevention or earlier diagnosis (recorded 2026-11-02)"
+    ],
+    "missing": "an economic model of presymptomatic TSC diagnosis with preventive treatment; none found",
+    "owner_could_supply": "nothing known",
+    "next_rung": "cross_validity"
+   }
+  },
+  "vhl": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "Australian MSAC application 1153 (2012) is a testing-strategy HTA",
+   "why_not_a_validation": "its economic section was not read; all 13 PubMed hits for VHL with cost-effectiveness were opened and none is a model of this decision",
+   "path": {
+    "rung_reached": "none",
+    "ledger_entry": "",
+    "searched": "2026-11-24, PubMed (Embase and paywalled databases not searched): von Hippel-Lindau with cost-effectiveness, genetic testing and surveillance, 0 hits",
+    "found_not_usable": [
+     "MSAC Application 1153 (2011 to 2012): an assessment of genetic testing for VHL; its economic section has still not been read (the public report could not be fetched on 2026-11-24: an HTTP/2 error, then a timeout)"
+    ],
+    "missing": "a published model of VHL testing or surveillance valued in QALYs; MSAC 1153's economic section, to see what it models",
+    "owner_could_supply": "the MSAC 1153 assessment report, which is public (https://www.msac.gov.au/applications/1153); its economic section is a few minutes in a browser",
+    "next_rung": "cross_validity"
+   }
+  },
+  "wilson": {
+   "verdict": "NO_COMPARATOR",
+   "comparator": "none",
+   "why_not_a_validation": "only burden-of-illness and assay papers; an AASLD note says cost-effectiveness studies of Wilson screening are absent"
+  },
+  "xlh": {
+   "verdict": "CROSS_CHECK_ONLY",
+   "comparator": "NICE HST8 burosumab lifetime Markov model (an ISPOR 2019 abstract, no PMID): base ICER 149,565 GBP; CADTH record PMID 33301277",
+   "why_not_a_validation": "it values a drug against conventional therapy, not the timing of conventional therapy, so this model cannot be run in its configuration"
+  }
+ },
+ "path_ladder": {
+  "_what_this_is": "The ladder the `path` record on each of ten models uses (A20, 2026-11-24; decision D-031). Rung 1, verification: the model's code reproduces its own source's printed outputs. Rung 2, cross validity: it reproduces the printed outputs of an independent published model of the same decision, the only rung `econ/audit/research_grade.VALIDATIONS` accepts. Rung 3, external validity: it agrees with observed outcomes. Rung 4, predictive validity: it forecasts outcomes observed later. None of the ten is above rung 1.",
+  "models": [
+   "apc",
+   "cpvt",
+   "glut1",
+   "long_qt",
+   "neonatal_diabetes",
+   "retinoblastoma",
+   "stickler",
+   "tp53",
+   "tsc",
+   "vhl"
+  ]
+ }
+}

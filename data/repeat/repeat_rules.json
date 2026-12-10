@@ -1,0 +1,1417 @@
+{
+ "_meta": {
+  "built_from": "docs/evidence/repeats/*.json and docs/evidence/repeats/STRCHIVE-SUBSET.json",
+  "rule": "1. A PRIMARY SOURCE READ DIRECTLY: one file per catalog locus in docs/evidence/repeats/ (each category read from GeneReviews or a guideline, with the quoted sentence,\n     `verification_status` read_directly). Not for a locus on UNMAPPED, where the source counts a different unit from the catalog.\n  2. STRCHIVE for a locus tier 1 cannot cover: the expert-curated database of repeat disease loci (Hiatt et al., Genome Med 2025; CC BY 4.0), the fields for these 31 loci vendored in\n     docs/evidence/repeats/STRCHIVE-SUBSET.json at a recorded commit. Used only when its evidence grade is Definitive or Moderate (never Disputed) and the locus is not on\n     STRCHIVE_EXCLUDED. STRchive records the reference copy number of the tract it counts; where that differs from the catalog's reference tract by d units the two may count\n     differently, so the top ceil(d) units of the normal band become \"indeterminate\": a count that might be misplaced is never called normal. A difference larger than MAX_UNIT_GAP\n     refuses the locus.\nTHE POPULATION CHECK (when scans are given): the median allele measured confidently in the healthy public genomes must lie in the normal band, and no such allele may lie in a pathogenic\nor full-mutation band. Intermediate, reduced-penetrance and premutation alleles occur in healthy people and are counted, not held against the rule. A rule that disagrees with healthy\npeople's alleles is a unit mismatch until shown otherwise, and tier 2 also needs at least MIN_POPULATION_ALLELES confident alleles."
+ },
+ "rules": {
+  "ATN1": {
+   "tier": "primary",
+   "diseases": [
+    "Dentatorubral-pallidoluysian atrophy (DRPLA)",
+    "Haw River syndrome (same gene, same repeat)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(CAG)*",
+   "bands": [
+    [
+     0,
+     5,
+     "indeterminate"
+    ],
+    [
+     6,
+     34,
+     "normal"
+    ],
+    [
+     35,
+     35,
+     "no_consensus"
+    ],
+    [
+     36,
+     47,
+     "reduced_penetrance"
+    ],
+    [
+     48,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Intermediate-range (35-47) alleles are unstable on transmission and can expand into the full-penetrance range in the next generation (chapter: very rare). The chapter reports one person with 51 CAG who was asymptomatic at age 81, so 48+ is fully penetrant with at least one documented exception. Counts below 6 are not described by the chapter, hence the indeterminate floor band (an absence of source text, not a clinical statement).",
+   "source": "GeneReviews, DRPLA (Last Update: September 21, 2023) (https://www.ncbi.nlm.nih.gov/books/NBK1491/), read directly; the threshold sentences are quoted in docs/evidence/repeats/ATN1.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/ATN1.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 12,
+    "median": 19.0,
+    "max": 27,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     6,
+     35
+    ],
+    "strchive_pathogenic_min": 48,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 19.0,
+    "catalog_ref_units": 19.0
+   }
+  },
+  "ATXN1": {
+   "tier": "primary",
+   "diseases": [
+    "Spinocerebellar ataxia type 1 (SCA1)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(TGC)*",
+   "bands": [
+    [
+     0,
+     5,
+     "indeterminate"
+    ],
+    [
+     6,
+     35,
+     "normal"
+    ],
+    [
+     36,
+     null,
+     "indeterminate"
+    ]
+   ],
+   "caveat": "Count alone cannot classify 36 or more repeats: CAT interruptions decide normal versus pathogenic in the 36-44 range, and complex alleles (for example a 58-repeat allele interrupted by two CAT with a 45-CAT stretch; 46-70 CAG alleles with CAT interruptions and additional CAGs) are reported, where the uninterrupted CAG stretch, not total length, tracks onset. Mutable-normal alleles (36-38 uninterrupted) are a REPRODUCTIVE finding, not a personal-risk one. Reduced penetrance is described (a woman with 44 interrupted CAG, asymptomatic at 66). Infantile-onset alleles can reach the hundreds of repeats.",
+   "source": "GeneReviews, Spinocerebellar Ataxia Type 1 (Last Update: February 2, 2023) (https://www.ncbi.nlm.nih.gov/books/NBK1184/), read directly; the threshold sentences are quoted in docs/evidence/repeats/ATXN1.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/ATXN1.json",
+   "population_check": {
+    "n_alleles": 76,
+    "min": 27,
+    "median": 30.0,
+    "max": 37,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 75,
+     "indeterminate": 1
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     6,
+     35
+    ],
+    "strchive_pathogenic_min": 39,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 30.3,
+    "catalog_ref_units": 30.0
+   }
+  },
+  "ATXN10": {
+   "tier": "primary",
+   "diseases": [
+    "Spinocerebellar ataxia type 10 (SCA10)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(ATTCT)*",
+   "bands": [
+    [
+     0,
+     9,
+     "indeterminate"
+    ],
+    [
+     10,
+     32,
+     "normal"
+    ],
+    [
+     33,
+     279,
+     "indeterminate"
+    ],
+    [
+     280,
+     799,
+     "reduced_penetrance"
+    ],
+    [
+     800,
+     850,
+     "no_consensus"
+    ],
+    [
+     851,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Reduced versus full penetrance is NOT defined by the chapter between about 280 and 850 repeats, and large alleles can still be reduced-penetrance (1,400 pure repeats, onset at 83). Repeat purity matters: the chapter notes a 'pure' 1,400-ATTCT allele; literature reports interruption motifs (for example ATCCT) that modify phenotype, but that was NOT read in this session and is unverified here. Counts in the 33-279 range have not been observed in people and cannot be classed.",
+   "source": "GeneReviews, Spinocerebellar Ataxia Type 10 (Last Update: September 19, 2019) (https://www.ncbi.nlm.nih.gov/books/NBK1175/), read directly; the threshold sentences are quoted in docs/evidence/repeats/ATXN10.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/ATXN10.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 11,
+    "median": 14.0,
+    "max": 18,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     10,
+     32
+    ],
+    "strchive_pathogenic_min": 800,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 14.0,
+    "catalog_ref_units": 14.0
+   }
+  },
+  "ATXN2": {
+   "tier": "primary",
+   "diseases": [
+    "Spinocerebellar ataxia type 2 (SCA2)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD (the chapter also lists homozygous 31/31 alleles as recessive SCA2-causing)",
+   "catalog_motif": "(GCT)*",
+   "bands": [
+    [
+     0,
+     31,
+     "normal"
+    ],
+    [
+     32,
+     32,
+     "indeterminate"
+    ],
+    [
+     33,
+     34,
+     "reduced_penetrance"
+    ],
+    [
+     35,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "The chapter lists homozygous 31/31 alleles as recessive SCA2-causing (Tojima 2018), so a 'normal' 31 on both alleles is not automatically reassuring. A CAA interruption inside an expanded allele does NOT lessen pathogenicity (both CAG and CAA code glutamine) but may stabilize transmission; interruptions are not visible in a count. Longer normal alleles have length-dependent meiotic instability.",
+   "source": "GeneReviews, Spinocerebellar Ataxia Type 2 (Last Update: February 14, 2019) (https://www.ncbi.nlm.nih.gov/books/NBK1275/), read directly; the threshold sentences are quoted in docs/evidence/repeats/ATXN2.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/ATXN2.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 11,
+    "median": 22.0,
+    "max": 24,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     14,
+     28
+    ],
+    "strchive_pathogenic_min": 35,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 23.3,
+    "catalog_ref_units": 23.0
+   }
+  },
+  "ATXN3": {
+   "tier": "strchive",
+   "diseases": [
+    "Spinocerebellar ataxia type 3/Machado-Joseph disease"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(GCT)*",
+   "bands": [
+    [
+     0,
+     10,
+     "indeterminate"
+    ],
+    [
+     11,
+     41,
+     "normal"
+    ],
+    [
+     42,
+     44,
+     "indeterminate"
+    ],
+    [
+     45,
+     59,
+     "intermediate"
+    ],
+    [
+     60,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Intermediate (45 to about 59) alleles are unstable and can show variable expressivity; some are not associated with classic SCA3, and the chapter says reduced-penetrance sizes are not firmly defined (an asymptomatic 66-year-old with 68 CAG is reported). Expansion on transmission is more common than contraction (anticipation); paternal bias is mild. Somatic instability makes expanded alleles appear smeared. Homozygosity has been linked to more severe disease in a few families. STRchive's reference tract differs from the catalog's by 3.0 units, so the top 3 of its normal range is shown with no category.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), SCA3_ATXN3, evidence Definitive: benign 11-44, intermediate 45-59, pathogenic from 60; its references include genereviews:NBK1196, pmid:40004498, pmid:30414314, pmid:36169768",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 3.0,
+   "population_check": {
+    "n_alleles": 78,
+    "min": 11,
+    "median": 20.0,
+    "max": 37,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "primary_source_status": "the catalog's reference tract is below the chapter's smallest normal allele, so the cut points sit at an unresolved offset; the chapter also gives two different top values"
+  },
+  "ATXN7": {
+   "tier": "primary",
+   "diseases": [
+    "Spinocerebellar ataxia type 7 (SCA7)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(GCA)*(GCC)+",
+   "bands": [
+    [
+     0,
+     6,
+     "indeterminate"
+    ],
+    [
+     7,
+     27,
+     "normal"
+    ],
+    [
+     28,
+     33,
+     "intermediate"
+    ],
+    [
+     34,
+     36,
+     "reduced_penetrance"
+    ],
+    [
+     37,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "SCA7 is described as the most unstable CAG disorder: marked expansion on transmission, especially from affected fathers, with dramatic anticipation (a child may present years before the transmitting parent). Within the classic adult-onset range of 38 to 50 repeats the chapter says repeat size cannot give sufficient predictive value for prognosis. PCR often underestimates very large alleles (a true 200-400 may report under 150).",
+   "source": "GeneReviews, Spinocerebellar Ataxia Type 7 (Last Update: July 23, 2020) (https://www.ncbi.nlm.nih.gov/books/NBK1256/), read directly; the threshold sentences are quoted in docs/evidence/repeats/ATXN7.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/ATXN7.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 7,
+    "median": 10.0,
+    "max": 12,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     4,
+     27
+    ],
+    "strchive_pathogenic_min": 37,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 10.7,
+    "catalog_ref_units": 10.0
+   }
+  },
+  "C9orf72": {
+   "tier": "primary",
+   "diseases": [
+    "C9orf72-related frontotemporal dementia and/or amyotrophic lateral sclerosis (C9orf72-FTD/ALS)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD, with age-dependent reduced penetrance",
+   "catalog_motif": "(GGCCCC)*",
+   "bands": [
+    [
+     0,
+     1,
+     "indeterminate"
+    ],
+    [
+     2,
+     24,
+     "normal"
+    ],
+    [
+     25,
+     60,
+     "indeterminate"
+    ],
+    [
+     61,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "GeneReviews: repeat size measured in leukocyte DNA does not provide prognostic information (presence of disease, age of onset or severity). Expansions show somatic instability and marked between-tissue differences, so blood is not neuronal length; size also drifts with age. Short expansions can be tissue mosaics of short and very long alleles. Pure-G4C2 versus interrupted structure has not been demonstrated for expansions. The chapter notes that sequence-based panels, exome and genome sequencing cannot detect the expansion.",
+   "source": "GeneReviews, C9orf72 Frontotemporal Dementia and/or Amyotrophic Lateral Sclerosis (Last Update: December 17, 2020) (https://www.ncbi.nlm.nih.gov/books/NBK268647/), read directly; the threshold sentences are quoted in docs/evidence/repeats/C9ORF72.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/C9ORF72.json",
+   "population_check": {
+    "n_alleles": 76,
+    "min": 2,
+    "median": 2.0,
+    "max": 16,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 76
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     2,
+     23
+    ],
+    "strchive_pathogenic_min": 31,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 10.8,
+    "catalog_ref_units": 3.0
+   }
+  },
+  "CACNA1A": {
+   "tier": "primary",
+   "diseases": [
+    "Spinocerebellar ataxia type 6 (SCA6)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(CTG)*",
+   "bands": [
+    [
+     0,
+     18,
+     "normal"
+    ],
+    [
+     19,
+     19,
+     "indeterminate"
+    ],
+    [
+     20,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Expansions are small and stable: anticipation has not been observed and expansions are not commonly seen in parent-to-child transmission. Penetrance is nearly 100% but onset can be as late as the seventh decade. Homozygotes for the expansion have been reported with slightly earlier onset. Age of onset cannot be predicted from repeat size within the pathogenic range per the chapter. The 19-repeat allele is a reproductive-and-clinical gray zone (mutable normal versus rarely pathogenic).",
+   "source": "GeneReviews, Spinocerebellar Ataxia Type 6 (Last Update: November 21, 2019) (https://www.ncbi.nlm.nih.gov/books/NBK1140/), read directly; the threshold sentences are quoted in docs/evidence/repeats/CACNA1A.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/CACNA1A.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 4,
+    "median": 11.0,
+    "max": 15,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     4,
+     18
+    ],
+    "strchive_pathogenic_min": 21,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 13.3,
+    "catalog_ref_units": 13.0
+   }
+  },
+  "CBL": {
+   "tier": "strchive",
+   "diseases": [
+    "Jacobsen syndrome (FRAX11B fragile site)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(CGG)*",
+   "bands": [
+    [
+     0,
+     4,
+     "indeterminate"
+    ],
+    [
+     5,
+     79,
+     "normal"
+    ],
+    [
+     80,
+     100,
+     "intermediate"
+    ],
+    [
+     101,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "No clinical or cytogenetic threshold was found, so no category is assigned. Context only: the 2021 survey observed 6-52 units in a population cohort; FRA11B expression requires expansion, but the expansion size and the relationship to Jacobsen syndrome deletions are not stated in the sources read.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), JBS_CBL, evidence Definitive: benign 5-79, intermediate 80-100, pathogenic from 101; its references include pmid:38467784, pmid:7603564, pmid:10767345, pmid:19267933",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 0.3,
+   "population_check": {
+    "n_alleles": 78,
+    "min": 10,
+    "median": 11.0,
+    "max": 18,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status not_found"
+  },
+  "CNBP": {
+   "tier": "primary",
+   "diseases": [
+    "Myotonic dystrophy type 2 (DM2; PROMM)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(CAGG)*(CAGA)*(CA)*",
+   "bands": [
+    [
+     0,
+     10,
+     "indeterminate"
+    ],
+    [
+     11,
+     26,
+     "normal"
+    ],
+    [
+     27,
+     30,
+     "no_consensus"
+    ],
+    [
+     31,
+     54,
+     "premutation"
+    ],
+    [
+     55,
+     74,
+     "indeterminate"
+    ],
+    [
+     75,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Count of the CCTG tract alone is not enough: the chapter says normal alleles are usually interrupted (GCTG/TCTG) and fewer than 26 CCTG units, that the stable/unstable boundary is estimated at 30 CCTG, and that near any boundary sequence analysis is recommended because total tract size in bp is often what is measured and the CCTG length is estimated. 84% of pathogenic expansions carry an extra distal (TCTG')n tract of unknown relevance. The expansion shows extended somatic mosaicism in blood, so a blood size is a distribution, not a number. Routine PCR sees only one allele in 15% of unaffected homozygotes and in all affected people, so homozygous-normal cannot be told from normal-plus-expanded without repeat-primed PCR or Southern. 'Premutation' here is the chapter's term for unstable alleles. No size-to-onset correlation, and anticipation is not confirmed (repeat tends to contract on transmission).",
+   "source": "GeneReviews, Myotonic Dystrophy Type 2 (Last Update: September 25, 2025) (https://www.ncbi.nlm.nih.gov/books/NBK1466/), read directly; the threshold sentences are quoted in docs/evidence/repeats/CNBP.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/CNBP.json",
+   "population_check": {
+    "n_alleles": 74,
+    "min": 7,
+    "median": 15.0,
+    "max": 26,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 73,
+     "indeterminate": 1
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     11,
+     26
+    ],
+    "strchive_pathogenic_min": 75,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 20.8,
+    "catalog_ref_units": 20.0
+   }
+  },
+  "CSTB": {
+   "tier": "primary",
+   "diseases": [
+    "Progressive myoclonic epilepsy type 1 (EPM1; Unverricht-Lundborg disease)"
+   ],
+   "inheritance": "AR",
+   "inheritance_text": "AR",
+   "catalog_motif": "(CGCGGGGCGGGG)*",
+   "bands": [
+    [
+     0,
+     1,
+     "indeterminate"
+    ],
+    [
+     2,
+     3,
+     "normal"
+    ],
+    [
+     4,
+     29,
+     "indeterminate"
+    ],
+    [
+     30,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "RECESSIVE: disease needs two disease-causing alleles, usually two expanded alleles; the chapter says sequence analysis finds a pathogenic point variant in about 10% (so some patients carry one expansion plus a point variant), and a single expansion in a heterozygote is a carrier state. Apparent homozygosity of a normal repeat by conventional PCR does not rule out an expansion. Alleles of 12-17 repeats are unstable but not characterized (a reproductive uncertainty).",
+   "source": "GeneReviews, Progressive Myoclonic Epilepsy Type 1 (Last Update: July 2, 2020) (https://www.ncbi.nlm.nih.gov/books/NBK1142/), read directly; the threshold sentences are quoted in docs/evidence/repeats/CSTB.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/CSTB.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 2,
+    "median": 3.0,
+    "max": 3,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     2,
+     3
+    ],
+    "strchive_pathogenic_min": 30,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": null,
+    "catalog_ref_units": 3.0
+   }
+  },
+  "DMPK": {
+   "tier": "primary",
+   "diseases": [
+    "Myotonic dystrophy type 1 (DM1; Steinert disease)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(CAG)*",
+   "bands": [
+    [
+     0,
+     4,
+     "indeterminate"
+    ],
+    [
+     5,
+     34,
+     "normal"
+    ],
+    [
+     35,
+     49,
+     "premutation"
+    ],
+    [
+     50,
+     50,
+     "no_consensus"
+    ],
+    [
+     51,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "'Premutation' here is REPRODUCTIVE ONLY: the chapter says 35-49 carriers have not been reported with symptoms but their children are at increased risk of a larger repeat. It is NOT the FMR1 sense (FMR1 premutation carriers can themselves develop FXTAS or FXPOI). Above 50 the chapter's Table 2 gives mild 50-~150, classic ~100-~1,000 and congenital >1,000 and states the ranges overlap and repeat size should not be used to predict severity. Parent-of-origin effects on the congenital form are not in the passages read. PCR reliably detects only about 100-150 repeats; Southern blot is needed for larger.",
+   "source": "GeneReviews, Myotonic Dystrophy Type 1 (Last Revision: November 14, 2024) (https://www.ncbi.nlm.nih.gov/books/NBK1165/), read directly; the threshold sentences are quoted in docs/evidence/repeats/DMPK.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/DMPK.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 5,
+    "median": 11.0,
+    "max": 20,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     5,
+     34
+    ],
+    "strchive_pathogenic_min": 50,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 20.7,
+    "catalog_ref_units": 20.0
+   }
+  },
+  "FMR1": {
+   "tier": "primary",
+   "diseases": [
+    "Fragile X syndrome (FXS)",
+    "Fragile X-associated tremor/ataxia syndrome (FXTAS)",
+    "Fragile X-associated primary ovarian insufficiency (FXPOI)"
+   ],
+   "inheritance": "XL",
+   "inheritance_text": "X-linked (full mutation: males affected; females variable by X-inactivation; premutation conveys FXTAS/FXPOI risk and risk of children with FXS)",
+   "catalog_motif": "(CGG)*",
+   "bands": [
+    [
+     0,
+     4,
+     "indeterminate"
+    ],
+    [
+     5,
+     44,
+     "normal"
+    ],
+    [
+     45,
+     54,
+     "intermediate"
+    ],
+    [
+     55,
+     200,
+     "premutation"
+    ],
+    [
+     201,
+     null,
+     "full_mutation"
+    ]
+   ],
+   "caveat": "A repeat count does NOT decide FMR1 disease. (1) METHYLATION: the full mutation is defined with promoter hypermethylation, which a count cannot measure; methylation mosaics and size mosaics exist (ACMG). (2) AGG INTERSPERSIONS: stability of alleles under 90 repeats, risk of size change in intermediate and small premutation alleles, and expansion to a full mutation for premutations above about 60 repeats are heavily influenced by AGG count (GeneReviews); a count has no AGG information. (3) BOUNDARIES ARE NOT SHARP: ranges are 'approximately'; lab precision is plus or minus 2-3 repeats, so a count of 55 may be a premutation. (4) X-LINKED: males are hemizygous (one allele); females have two with X-inactivation, so a female with a full mutation can be mildly or unaffected, and a female with 20 and 44 repeats can look like 35 and 59 in a PCR gel (ACMG). (5) PREMUTATION CARRIERS may themselves be affected (FXTAS risk; FXPOI in about 20% of women), unlike DM1's reproductive-only premutation. (6) Intermediate alleles do not cause FXS and are not known to expand to a full mutation in one generation, but can expand to a premutation. (7) Size mosaicism in blood is expected for full mutations (a range of several hundred repeats).",
+   "source": "GeneReviews, FMR1 Disorders (Last Revision: May 16, 2024) (https://www.ncbi.nlm.nih.gov/books/NBK1384/), read directly; the threshold sentences are quoted in docs/evidence/repeats/FMR1.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/FMR1.json",
+   "population_check": {
+    "n_alleles": 52,
+    "min": 17,
+    "median": 29.0,
+    "max": 37,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 52
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     5,
+     44
+    ],
+    "strchive_pathogenic_min": 201,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 20.6667,
+    "catalog_ref_units": 20.0
+   }
+  },
+  "FXN": {
+   "tier": "primary",
+   "diseases": [
+    "Friedreich ataxia (FRDA)"
+   ],
+   "inheritance": "AR",
+   "inheritance_text": "AR (biallelic GAA expansion, or one expansion plus an FXN pathogenic variant or deletion in about 4%)",
+   "catalog_motif": "(A)*(GAA)*",
+   "bands": [
+    [
+     0,
+     4,
+     "indeterminate"
+    ],
+    [
+     5,
+     33,
+     "normal"
+    ],
+    [
+     34,
+     43,
+     "intermediate"
+    ],
+    [
+     44,
+     65,
+     "no_consensus"
+    ],
+    [
+     66,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "RECESSIVE: a single allele's category cannot decide disease; two full-penetrance alleles (or one plus a null or partial-loss-of-function FXN variant, about 4% of cases) are needed, and one expanded allele in a heterozygote is a carrier state. Borderline alleles (44-65) mostly matter in compound heterozygosity with a full-penetrance allele (late- and very-late-onset, milder disease). Only PURE GAA tracts are pathogenic: the chapter notes an allele with about 65 GAAGGA hexanucleotide units (about 130 GAA-equivalents) is non-pathogenic, and 3' interruptions are associated with shorter alleles and later onset. Expansion size modulates onset; alleles under 500 triplets give milder disease even with a null variant.",
+   "source": "GeneReviews, Friedreich Ataxia (Last Revision: June 26, 2025) (https://www.ncbi.nlm.nih.gov/books/NBK1281/), read directly; the threshold sentences are quoted in docs/evidence/repeats/FXN.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/FXN.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 5,
+    "median": 9.0,
+    "max": 20,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     5,
+     33
+    ],
+    "strchive_pathogenic_min": 56,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 6.0,
+    "catalog_ref_units": 6.0
+   }
+  },
+  "GIPC1": {
+   "tier": "strchive",
+   "diseases": [
+    "Oculopharyngodistal myopathy type 2"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(CCG)*",
+   "bands": [
+    [
+     0,
+     28,
+     "normal"
+    ],
+    [
+     29,
+     72,
+     "indeterminate"
+    ],
+    [
+     73,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "No cutoff is stated in the paper: bands are observed ranges (controls 12-32; affected 73-164). The paper reports one unaffected family member (F1-5) who carried an expansion of more than 500 repeats in one allele that RP-PCR and AL-PCR missed and long-read sequencing found, so penetrance may be incomplete or age-dependent and PCR sizing misses very long alleles. Inheritance pattern is not settled (AD or AR). Counts 33-72 are unobserved in either group. STRchive's reference tract differs from the catalog's by 3.7 units, so the top 4 of its normal range is shown with no category.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), OPDM2_GIPC1, evidence Definitive: benign 0-32, intermediate None-None, pathogenic from 73; its references include pmid:32413282, pmid:41975469, pmid:33374016, pmid:41121761",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 3.7,
+   "population_check": {
+    "n_alleles": 78,
+    "min": 4,
+    "median": 11.0,
+    "max": 20,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status partial"
+  },
+  "GLS": {
+   "tier": "strchive",
+   "diseases": [
+    "Glutaminase deficiency"
+   ],
+   "inheritance": "AR",
+   "inheritance_text": [
+    "AR"
+   ],
+   "catalog_motif": "(GCA)*",
+   "bands": [
+    [
+     0,
+     4,
+     "indeterminate"
+    ],
+    [
+     5,
+     38,
+     "normal"
+    ],
+    [
+     39,
+     679,
+     "indeterminate"
+    ],
+    [
+     680,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Only three patients are described, so there is no validated threshold: bands are the observed normal range (5-26, with 26-38 outliers of unknown significance) and everything above is indeterminate. A short-read count above 90 is a LOWER BOUND, since PCR gave 680-1500 in the patients; one unaffected person among 8,295 genomes carried a similarly large expansion, so a large count alone is not proof of disease. Expansions show somatic heterogeneity (400-1100 repeats in fibroblasts versus larger in blood).",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), GDPAG_GLS, evidence Definitive: benign 5-38, intermediate None-None, pathogenic from 680; its references include pmid:30970188, pmid:35913761, omim:618412, genereviews:NBK535148",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 0.0,
+   "population_check": {
+    "n_alleles": 78,
+    "min": 8,
+    "median": 14.0,
+    "max": 23,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status partial"
+  },
+  "HOXD13": {
+   "tier": "primary",
+   "diseases": [
+    "Synpolydactyly type 1 (SPD1; syndactyly of fingers 3-4 and toes 4-5 with polydactyly), caused by expansion of the HOXD13 alanine repeat"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD (incompletely penetrant, variably expressive; often inherited from an affected or unaffected carrier parent)",
+   "catalog_motif": "(GCN)*",
+   "bands": [
+    [
+     0,
+     14,
+     "indeterminate"
+    ],
+    [
+     15,
+     15,
+     "normal"
+    ],
+    [
+     16,
+     21,
+     "indeterminate"
+    ],
+    [
+     22,
+     22,
+     "reduced_penetrance"
+    ],
+    [
+     23,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "The count is of the alanine tract only: other HOXD13 variants (missense, nonsense, frameshift, deletions) also cause the condition and are invisible to a repeat count, so a normal count does not exclude it. 22 or more alanines (+7 or more) is pathogenic; at exactly +7 the condition is incompletely penetrant (3 of the 4 clinically unaffected heterozygotes in the source's cohort carried +7), and severity rises from +7 to +9 in that cohort. The source calls +1 or +2 benign (from an earlier report) and says the effect of +3 to +6 is unclear (none was found in its cohort or in the public databases it checked), so 16 to 21 get no category; a shorter tract (a partial deletion of the repeat) has uncertain relevance and gets none either. The rule reads the LONGER allele. The condition is autosomal dominant, so a result matters for family planning and for confirming a diagnosis, not for treatment; the finding is unpriced (no sourced US cost).",
+   "source": "Gottschalk et al., HOXD13-associated synpolydactyly, Genetics in Medicine 2023;25:100928 (PMID 37427568; doi:10.1016/j.gim.2023.100928), read directly; the threshold sentences are quoted in docs/evidence/repeats/HOXD13.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/HOXD13.json",
+   "population_check": {
+    "n_alleles": 100,
+    "min": 15,
+    "median": 15.0,
+    "max": 19,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 99,
+     "indeterminate": 1
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     15,
+     15
+    ],
+    "strchive_pathogenic_min": 22,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 14.0,
+    "catalog_ref_units": 15.0
+   }
+  },
+  "JPH3": {
+   "tier": "primary",
+   "diseases": [
+    "Huntington disease-like 2 (HDL2)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD",
+   "catalog_motif": "(CTG)*",
+   "bands": [
+    [
+     0,
+     5,
+     "indeterminate"
+    ],
+    [
+     6,
+     28,
+     "normal"
+    ],
+    [
+     29,
+     39,
+     "indeterminate"
+    ],
+    [
+     40,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Laboratory sizing can be off by about one triplet, which matters near 28/29 and 39/40. An allele of 39 was reported with an HDL2 phenotype, so the 40 cutoff is not absolute. Alleles of 33-35 showed apparent instability between a mother and son in the chapter's examples. Mutable-normal versus reduced-penetrance status of 29-39 is unknown (a reproductive uncertainty).",
+   "source": "GeneReviews, Huntington Disease-Like 2 (Last Update: April 10, 2025) (https://www.ncbi.nlm.nih.gov/books/NBK1529/), read directly; the threshold sentences are quoted in docs/evidence/repeats/JPH3.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/JPH3.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 8,
+    "median": 14.0,
+    "max": 18,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     6,
+     28
+    ],
+    "strchive_pathogenic_min": 40,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 15.6667,
+    "catalog_ref_units": 14.0
+   }
+  },
+  "NOP56": {
+   "tier": "strchive",
+   "diseases": [
+    "Spinocerebellar ataxia type 36"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(GGCCTG)*(CGCCTG)*",
+   "bands": [
+    [
+     0,
+     2,
+     "indeterminate"
+    ],
+    [
+     3,
+     10,
+     "normal"
+    ],
+    [
+     11,
+     14,
+     "indeterminate"
+    ],
+    [
+     15,
+     649,
+     "intermediate"
+    ],
+    [
+     650,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "The only chapter is retired; the 650 lower bound and the 3-14 normal range are from that retired text, with Kobayashi's Japanese controls (3-8) and patients (about 1500-2500) consistent with it but not a cutoff. The chapter notes normal-range differences between populations may reflect genotyping protocols. Conventional PCR only sees normal alleles; if only one allele is seen, a large second allele must be excluded by repeat-primed PCR. Penetrance is complete but age-dependent (per the retired chapter). STRchive's reference tract differs from the catalog's by 3.2 units, so the top 4 of its normal range is shown with no category.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), SCA36_NOP56, evidence Definitive: benign 3-14, intermediate 15-649, pathogenic from 650; its references include pmid:25101480, pmid:37810464, pmid:37332636, pmid:21683323",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 3.2,
+   "population_check": {
+    "n_alleles": 78,
+    "min": 4,
+    "median": 6.0,
+    "max": 11,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 77,
+     "indeterminate": 1
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status partial"
+  },
+  "NOTCH2NL": {
+   "tier": "strchive",
+   "diseases": [
+    "Neuronal intranuclear inclusion disease, Alzheimer disease and parkinsonism phenotype, Oculopharyngodistal myopathy (OPDM) type 3, hereditary essential tremor type 6"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(GGC)*",
+   "bands": [
+    [
+     0,
+     6,
+     "indeterminate"
+    ],
+    [
+     7,
+     37,
+     "normal"
+    ],
+    [
+     38,
+     65,
+     "intermediate"
+    ],
+    [
+     66,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "No published cutoff was read: the bands are the observed control range (5-38; under 40) and the observed affected range (66-517). Counts 39-65 are indeterminate because the paper's own data have neither controls nor patients there. The paper notes expansions in a few people who looked unaffected, so penetrance is not complete. Expansions are unstable with some anticipation. Interruptions (GGA) are present in the reference tract; whether interruptions change interpretation was NOT read (unverified), and no interruption rule is given.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), NIID_NOTCH2NLC, evidence Definitive: benign 7-37, intermediate 38-65, pathogenic from 66; its references include omim:603472, pmid:37090934, pmid:37305750, pmid:36169768",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 0.3,
+   "population_check": {
+    "n_alleles": 68,
+    "min": 13,
+    "median": 18.0,
+    "max": 28,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 68
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status partial"
+  },
+  "PHOX2B": {
+   "tier": "primary",
+   "diseases": [
+    "Congenital central hypoventilation syndrome (CCHS; Ondine curse), including late-onset CCHS",
+    "Hirschsprung disease and neuroblastoma association in CCHS"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD (usually de novo; affected people are described as having a 20/N genotype)",
+   "catalog_motif": "(GCN)*",
+   "bands": [
+    [
+     0,
+     19,
+     "indeterminate"
+    ],
+    [
+     20,
+     20,
+     "normal"
+    ],
+    [
+     21,
+     23,
+     "indeterminate"
+    ],
+    [
+     24,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Count is only part of the picture: non-polyalanine repeat expansion mutations (frameshift, missense, nonsense, splice and stop variants, plus partial or whole-gene deletions) also cause CCHS and are invisible to a repeat count, so a normal 20/20 does not exclude CCHS. Severity tracks size: 24 and a subset of 25 repeats can cause very mild or delayed-onset disease (sometimes unmasked only by respiratory depressants or severe lung illness); 26-33 and most 25 present in the newborn period. Affected people carry a 20/N genotype by convention. Associated Hirschsprung disease and neural-crest tumors vary with genotype.",
+   "source": "GeneReviews, Congenital Central Hypoventilation Syndrome (Last Update: January 28, 2021) (https://www.ncbi.nlm.nih.gov/books/NBK1427/), read directly; the threshold sentences are quoted in docs/evidence/repeats/PHOX2B.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/PHOX2B.json",
+   "population_check": {
+    "n_alleles": 78,
+    "min": 20,
+    "median": 20.0,
+    "max": 20,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     9,
+     20
+    ],
+    "strchive_pathogenic_min": 26,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 15.7,
+    "catalog_ref_units": 20.0
+   }
+  },
+  "PPP2R2B": {
+   "tier": "strchive",
+   "diseases": [
+    "Spinocerebellar ataxia type 12"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(GCT)*",
+   "bands": [
+    [
+     0,
+     5,
+     "indeterminate"
+    ],
+    [
+     6,
+     32,
+     "normal"
+    ],
+    [
+     33,
+     39,
+     "indeterminate"
+    ],
+    [
+     40,
+     49,
+     "intermediate"
+    ],
+    [
+     50,
+     50,
+     "indeterminate"
+    ],
+    [
+     51,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "The pathogenic cutoff is disputed in the abstracts read: the older convention is more than 51 repeats; the 2017 paper proposes 43 as pathogenic, so 43-51 is no_consensus (51 is called both 'more than 51' and the 'typical pathogenic threshold length of 51' in the same abstract). Alleles of 36-51 have been reported with atypical presentations. No normal range was read: 0-29 is banded normal only because 26 non-SCA12 patients had fewer than 30, and the commonly cited normal range from the discovery paper was NOT read and is not used. Biallelic expansion carriers exist.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), SCA12_PPP2R2B, evidence Moderate: benign 6-32, intermediate 40-49, pathogenic from 51; its references include omim:604326, pmid:42105155, pmid:38467784, pmid:37906407",
+   "verification": "strchive_moderate",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 0.7,
+   "population_check": {
+    "n_alleles": 78,
+    "min": 9,
+    "median": 10.0,
+    "max": 21,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 78
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status partial"
+  },
+  "TBP": {
+   "tier": "primary",
+   "diseases": [
+    "Spinocerebellar ataxia type 17 (SCA17; Huntington disease-like 4)"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": "AD (digenic TBP/STUB1 form also described)",
+   "catalog_motif": "(GCA)*",
+   "bands": [
+    [
+     0,
+     24,
+     "indeterminate"
+    ],
+    [
+     25,
+     40,
+     "normal"
+    ],
+    [
+     41,
+     48,
+     "reduced_penetrance"
+    ],
+    [
+     49,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "41 and 44 repeats are called particularly controversial (about 50% penetrance). A digenic form is described: TBP alleles of 41-46 repeats combined with a heterozygous STUB1 pathogenic variant cause SCA17-like disease (SCA17-DI), so a reduced-penetrance TBP count can be disease-relevant depending on STUB1. The CAA-CAG-CAA interruption is present in all stably transmitted expanded alleles and absent in two families with instability; interruptions are invisible in a count. Phenotype shifts with size (parkinsonian at 43-47; ataxia plus intellectual decline at 50-60).",
+   "source": "GeneReviews, Spinocerebellar Ataxia Type 17 (Last Revision: July 28, 2022) (https://www.ncbi.nlm.nih.gov/books/NBK1438/), read directly; the threshold sentences are quoted in docs/evidence/repeats/TBP.json",
+   "verification": "read_directly",
+   "evidence_file": "docs/evidence/repeats/TBP.json",
+   "population_check": {
+    "n_alleles": 72,
+    "min": 32,
+    "median": 36.0,
+    "max": 42,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 70,
+     "reduced_penetrance": 2
+    },
+    "agrees": true
+   },
+   "strchive_cross_check": {
+    "strchive_benign": [
+     25,
+     40
+    ],
+    "strchive_pathogenic_min": 49,
+    "strchive_evidence": [
+     "Definitive"
+    ],
+    "strchive_ref_copies": 37.0,
+    "catalog_ref_units": 37.0
+   }
+  },
+  "TCF4": {
+   "tier": "strchive",
+   "diseases": [
+    "Fuchs endothelial corneal dystrophy 3"
+   ],
+   "inheritance": "AD",
+   "inheritance_text": [
+    "AD"
+   ],
+   "catalog_motif": "(CAG)*",
+   "bands": [
+    [
+     0,
+     9,
+     "indeterminate"
+    ],
+    [
+     10,
+     37,
+     "normal"
+    ],
+    [
+     38,
+     39,
+     "indeterminate"
+    ],
+    [
+     40,
+     50,
+     "intermediate"
+    ],
+    [
+     51,
+     null,
+     "pathogenic"
+    ]
+   ],
+   "caveat": "Authorities disagree on the cutoff: Wieben 2012 uses more than 50, Mootha 2014 uses 40 or more, Mootha 2015 calls more than 40 expanded and puts the threshold of causality for a single allele at more than 103. The bands therefore mark 40-50 no_consensus, 51-103 reduced_penetrance (expanded by every definition, below the stated causal threshold) and 104+ pathogenic. Penetrance is incomplete and age-dependent (some families show incomplete penetrance); about 3% of controls had more than 50 repeats in Wieben's series; about 21% of cases had under 50, so a short allele does not exclude FECD from other causes. Expansion shows somatic instability (a blood count can differ from corneal endothelium). A biallelic expansion is reported as sufficient. The condition is an adult-onset eye disease; a count is a risk marker, not a diagnosis. STRchive's reference tract differs from the catalog's by 1.3 units, so the top 2 of its normal range is shown with no category.",
+   "source": "STRchive (Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4; CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT), FECD3_TCF4, evidence Definitive: benign 10-39, intermediate 40-50, pathogenic from 51; its references include pmid:1676829, pmid:21245398, pmid:39998965, pmid:25593321",
+   "verification": "strchive_definitive",
+   "evidence_file": "docs/evidence/repeats/STRCHIVE-SUBSET.json",
+   "unit_gap": 1.3,
+   "population_check": {
+    "n_alleles": 70,
+    "min": 7,
+    "median": 16.0,
+    "max": 42,
+    "median_band": "normal",
+    "alleles_by_band": {
+     "normal": 68,
+     "indeterminate": 1,
+     "intermediate": 1
+    },
+    "agrees": true
+   },
+   "primary_source_status": "primary source status partial"
+  }
+ },
+ "not_applied": {
+  "AFF2": "primary source status partial; STRchive: STRchive's reference tract holds 50.3 copies against the catalog's 20.0: the two count different spans",
+  "AR": "kept in core/repeat_calls.py (the rule written and re-read there)",
+  "ATXN8OS": "the chapter's ranges apply to the combined CTA and CTG length; the scan reports one catalog segment at a time; STRchive: GeneReviews applies the ranges to the combined CTA and CTG length, while STRchive places the same numbers on the CTG tract alone; the two sources disagree on what is counted",
+  "DIP2B": "primary source status partial; STRchive: STRchive grades the disease association Disputed",
+  "HTT": "kept in core/repeat_calls.py (the rule written and re-read there)",
+  "NIPA1": "primary source status partial; STRchive: STRchive grades the disease association Disputed",
+  "PABPN1": "the chapter counts all GCN codons (normal is exactly 10) while the catalog counts the GCG run; the offset was derived from the reference, not verified against a control; STRchive: GeneReviews counts all GCN codons with normal exactly 10, STRchive's reference tract holds 7 copies and the catalog's 6 GCG units: three counting conventions, none verified against a control",
+  "RFC1": "pathogenicity is decided by motif identity and by having two expanded alleles, which a unit count of the degenerate catalog motif cannot show; STRchive: pathogenicity is decided by motif identity and by having two expanded alleles, which a unit count of the degenerate catalog motif cannot show"
+ }
+}

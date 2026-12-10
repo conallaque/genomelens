@@ -1,0 +1,879 @@
+rsid	canonical_rsid	chrom	pos_grch38	ref	alt	source	source_version	source_accession	source_build	transform	original_chrom	original_pos	original_build	validation_status	notes
+rs10010131	rs10010131	4	6291188	A	G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	6292915	GRCh37	validated	
+rs1001179	rs1001179	11	34438684	C	A,G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	34460231	GRCh37	validated	multiallelic: several ALT alleles
+rs10033464	rs10033464	4	110799605	T	G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	111720761	GRCh37	validated	
+rs10046	rs10046	15	51210789	G	A,C,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	51502986	GRCh37	validated	multiallelic: several ALT alleles
+rs1004819	rs1004819	1	67204530	G	A	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	67670213	GRCh37	validated	
+rs1006737	rs1006737	12	2236129	G	A	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	2345295	GRCh37	validated	
+rs10069690	rs10069690	5	1279675	C	T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	1279790	GRCh37	validated	
+rs10086908	rs10086908	8	126999692	T	C	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	128011937	GRCh37	validated	
+rs1011970	rs1011970	9	22062135	G	T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	22062134	GRCh37	validated	
+rs10156191	rs10156191	7	150856517	C	T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	150553605	GRCh37	validated	
+rs10174949	rs10174949	2	8302118	G	A,T	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	8442248	GRCh37	validated	multiallelic: several ALT alleles
+rs10189629	rs10189629	2	102263004	C	A,T	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	102879464	GRCh37	validated	multiallelic: several ALT alleles
+rs10214237	rs10214237	5	35883632	T	C	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	35883734	GRCh37	validated	
+rs10214273	rs10214273	5	35883884	T	A,G	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	35883986	GRCh37	validated	multiallelic: several ALT alleles
+rs1024611	rs1024611	17	34252769	A	G	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	32579788	GRCh37	validated	
+rs10246939	rs10246939	7	141972804	T	C	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	141672604	GRCh37	validated	
+rs10380	rs10380	5	7897078	C	T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	7897191	GRCh37	validated	
+rs10411210	rs10411210	19	33041394	C	T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	33532300	GRCh37	validated	
+rs1041981	rs1041981	6	31573007	C	A	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	31540784	GRCh37	validated	
+rs1041983	rs1041983	8	18400285	C	T	dbSNP esummary	2026-11-10	NC_000008.11	GRCh38	direct_grch38	8	18257795	GRCh37	validated	
+rs1042026	rs1042026	4	99307309	T	A,C,G	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	100228466	GRCh37	validated	multiallelic: several ALT alleles
+rs1042031	rs1042031	2	21002881	C	A,G,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	21225753	GRCh37	validated	multiallelic: several ALT alleles
+rs1042522	rs1042522	17	7676154	G	A,C,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	7579472	GRCh37	validated	multiallelic: several ALT alleles
+rs1042602	rs1042602	11	89178528	C	A	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	88911696	GRCh37	validated	
+rs1042615	rs1042615	12	63150429	A	C,G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	63544209	GRCh37	validated	multiallelic: several ALT alleles
+rs1042636	rs1042636	3	122284922	A	G	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	122003769	GRCh37	validated	
+rs1042713	rs1042713	5	148826877	G	A,C	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	148206440	GRCh37	validated	multiallelic: several ALT alleles
+rs1042714	rs1042714	5	148826910	G	A,C,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	148206473	GRCh37	validated	multiallelic: several ALT alleles
+rs10427255	rs10427255	2	145367955	C	T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	146125523	GRCh37	validated	
+rs10440833	rs10440833	6	20687890	T	A,G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	20688121	GRCh37	validated	multiallelic: several ALT alleles
+rs10455872	rs10455872	6	160589086	A	G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	161010118	GRCh37	validated	
+rs1045642	rs1045642	7	87509329	A	C,G,T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	87138645	GRCh37	validated	multiallelic: several ALT alleles
+rs10462020	rs10462020	1	7820623	T	G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	7880683	GRCh37	validated	
+rs10468017	rs10468017	15	58386313	C	T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	58678512	GRCh37	validated	
+rs10484554	rs10484554	6	31306778	C	T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31274555	GRCh37	validated	
+rs10488631	rs10488631	7	128954129	T	C	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	128594183	GRCh37	validated	
+rs1048943	rs1048943	15	74720644	T	A,C,G	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	75012985	GRCh37	validated	multiallelic: several ALT alleles
+rs10490924	rs10490924	10	122454932	G	C,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	124214448	GRCh37	validated	multiallelic: several ALT alleles
+rs1049742	rs1049742	7	150857465	C	T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	150554553	GRCh37	validated	
+rs10497813	rs10497813	2	198049348	G	T	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	198914072	GRCh37	validated	
+rs10498633	rs10498633	14	92460608	G	T	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	92926952	GRCh37	validated	
+rs10500170	rs10500170	7	147151159	A	G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	146848251	GRCh37	validated	
+rs1050450	rs1050450	3	49357401	G	A,C,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	49394834	GRCh37	validated	multiallelic: several ALT alleles
+rs10505477	rs10505477	8	127395198	A	C,G,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	128407443	GRCh37	validated	multiallelic: several ALT alleles
+rs1050828	rs1050828	X	154536002	C	T	dbSNP esummary	2026-09-12	NC_000023.11	GRCh38	direct_grch38	X	153764217	GRCh37	validated	
+rs1050829	rs1050829	X	154535277	T	A,C	dbSNP esummary	2026-11-10	NC_000023.11	GRCh38	direct_grch38	X	153763492	GRCh37	validated	multiallelic: several ALT alleles
+rs1051266	rs1051266	21	45537880	T	A,C,G	dbSNP esummary	2026-11-10	NC_000021.9	GRCh38	direct_grch38	21	46957794	GRCh37	validated	multiallelic: several ALT alleles
+rs1051730	rs1051730	15	78601997	G	A,C,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	78894339	GRCh37	validated	multiallelic: several ALT alleles
+rs1051740	rs1051740	1	225831932	T	C	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	226019633	GRCh37	validated	
+rs1052133	rs1052133	3	9757089	C	G,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	9798773	GRCh37	validated	multiallelic: several ALT alleles
+rs1056827	rs1056827	2	38075034	C	A	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	38302177	GRCh37	validated	
+rs1056836	rs1056836	2	38071060	G	A,C	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	38298203	GRCh37	validated	multiallelic: several ALT alleles
+rs1057868	rs1057868	7	75985688	C	T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	75615006	GRCh37	validated	
+rs1057910	rs1057910	10	94981296	A	C,G	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	96741053	GRCh37	validated	multiallelic: several ALT alleles
+rs1058808	rs1058808	17	39727784	C	A,G,T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	37884037	GRCh37	validated	multiallelic: several ALT alleles
+rs1059144	rs1059144	9	86264610	G	A,C	dbSNP esummary	2026-09-25	NC_000009.12	GRCh38	direct_grch38	9	88879525	GRCh37	validated	multiallelic: several ALT alleles
+rs1061170	rs1061170	1	196690107	C	A,G,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	196659237	GRCh37	validated	multiallelic: several ALT alleles
+rs1061235	rs1061235	6	29945521	A	T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	29913298	GRCh37	validated	
+rs1061472	rs1061472	13	51950352	T	A,C,G	dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	52524488	GRCh37	validated	multiallelic: several ALT alleles
+rs10636	rs10636	16	56609431	G	C,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	56643343	GRCh37	validated	multiallelic: several ALT alleles
+rs1065852	rs1065852	22	42130692	G	A,C	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	42526694	GRCh37	validated	multiallelic: several ALT alleles
+rs10741657	rs10741657	11	14893332	A	C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	14914878	GRCh37	validated	multiallelic: several ALT alleles
+rs10757274	rs10757274	9	22096056	A	C,G,T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	22096055	GRCh37	validated	multiallelic: several ALT alleles
+rs10757278	rs10757278	9	22124478	A	C,G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	22124477	GRCh37	validated	multiallelic: several ALT alleles
+rs10791824	rs10791824	11	65791795	A	C,G,T	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	65559266	GRCh37	validated	multiallelic: several ALT alleles
+rs10792832	rs10792832	11	86156833	A	C,G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	85867875	GRCh37	validated	multiallelic: several ALT alleles
+rs10811661	rs10811661	9	22134095	T	A,C	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	22134094	GRCh37	validated	multiallelic: several ALT alleles
+rs10822873	rs10822873	10	66685678	C	G,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	68445436	GRCh37	validated	multiallelic: several ALT alleles
+rs10830963	rs10830963	11	92975544	C	G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	92708710	GRCh37	validated	multiallelic: several ALT alleles
+rs10885122	rs10885122	10	111282335	T	C,G	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	113042093	GRCh37	validated	multiallelic: several ALT alleles
+rs10893845	rs10893845	11	128316987	T	A,G	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	128186882	GRCh37	validated	multiallelic: several ALT alleles
+rs10911021	rs10911021	1	182112825	C	A,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	182081960	GRCh37	validated	multiallelic: several ALT alleles
+rs10936599	rs10936599	3	169774313	C	G,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	169492101	GRCh37	validated	multiallelic: several ALT alleles
+rs10938397	rs10938397	4	45180510	A	G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	45182527	GRCh37	validated	
+rs10954213	rs10954213	7	128949373	G	A	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	128589427	GRCh37	validated	
+rs10993994	rs10993994	10	46046326	A	G	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	51549496	GRCh37	validated	
+rs10994336	rs10994336	10	60420054	C	T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	62179812	GRCh37	validated	
+rs10994337	rs10994337	10	60421123	A	G	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	62180881	GRCh37	validated	
+rs11024102	rs11024102	11	16987058	T	A,C	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	17008605	GRCh37	validated	multiallelic: several ALT alleles
+rs110402	rs110402	17	45802681	G	A,C,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	43880047	GRCh37	validated	multiallelic: several ALT alleles
+rs11046205	rs11046205	12	21839392	G	A	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	21992326	GRCh37	validated	
+rs111033195	rs111033195	11	77190041	G	A	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	76901086	GRCh37	validated	
+rs1110400	rs1110400	16	89919722	T	C	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	89986130	GRCh37	validated	
+rs1111875	rs1111875	10	92703125	C	G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	94462882	GRCh37	validated	multiallelic: several ALT alleles
+rs11136000	rs11136000	8	27607002	T	A,C	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	27464519	GRCh37	validated	multiallelic: several ALT alleles
+rs111911698	rs111911698	16	1224401	A	G	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	1274401	GRCh37	validated	
+rs11191439	rs11191439	10	102878966	T	A,C	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	104638723	GRCh37	validated	multiallelic: several ALT alleles
+rs11206510	rs11206510	1	55030366	T	A,C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	55496039	GRCh37	validated	multiallelic: several ALT alleles
+rs11209026	rs11209026	1	67240275	G	A,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	67705958	GRCh37	validated	multiallelic: several ALT alleles
+rs11218343	rs11218343	11	121564878	T	A,C	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	121435587	GRCh37	validated	multiallelic: several ALT alleles
+rs1123285	rs1123285	14	56807801	C	A,G	dbSNP esummary	2026-09-25	NC_000014.9	GRCh38	direct_grch38	14	57274519	GRCh37	validated	multiallelic: several ALT alleles
+rs112707890	rs112707890	Y	12384958	G	A	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14496753	GRCh37	validated	
+rs1129038	rs1129038	15	28111713	C	A,G,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	28356859	GRCh37	validated	multiallelic: several ALT alleles
+rs1131665	rs1131665	11	613208	T	C	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	613208	GRCh37	validated	
+rs1135840	rs1135840	22	42126611	C	A,G,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	42522613	GRCh37	validated	multiallelic: several ALT alleles
+rs113686221	rs113686221	Y	12363663	C	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14484394	GRCh37	validated	
+rs1137101	rs1137101	1	65592830	A	C,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	66058513	GRCh37	validated	multiallelic: several ALT alleles
+rs113993959	rs113993959	7	117587778	G	A,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117227832	GRCh37	validated	multiallelic: several ALT alleles
+rs113993960	rs113993960	7	117559591	TCTT	T,TCTTCTT	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117199645	GRCh37	validated	multiallelic: several ALT alleles
+rs1142345	rs1142345	6	18130687	T	A,C,G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	18130918	GRCh37	validated	multiallelic: several ALT alleles
+rs1143634	rs1143634	2	112832813	G	A,C,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	113590390	GRCh37	validated	multiallelic: several ALT alleles
+rs1143679	rs1143679	16	31265490	G	A,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	31276811	GRCh37	validated	multiallelic: several ALT alleles
+rs11549407	rs11549407	11	5226774	G	A,C,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	5248004	GRCh37	validated	multiallelic: several ALT alleles
+rs11549465	rs11549465	14	61740839	C	T	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	62207557	GRCh37	validated	
+rs11558538	rs11558538	2	138002079	C	T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	138759649	GRCh37	validated	
+rs11584700	rs11584700	1	204607855	A	G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	204576983	GRCh37	validated	
+rs11591147	rs11591147	1	55039974	G	A,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	55505647	GRCh37	validated	multiallelic: several ALT alleles
+rs11614913	rs11614913	12	53991815	C	G,T	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	54385599	GRCh37	validated	multiallelic: several ALT alleles
+rs116799036	rs76546355	6	31381371	G	A	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31349148	GRCh37	validated	requested rs116799036 answered by rs76546355 (dbSNP merge)
+rs116855232	rs116855232	13	48045719	C	T	dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	48619855	GRCh37	validated	
+rs117910193	rs117910193	7	5361781	G	A,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	5401412	GRCh37	validated	multiallelic: several ALT alleles
+rs118204456	rs118204456	5	177404231	G	A,C,T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	176831232	GRCh37	validated	multiallelic: several ALT alleles
+rs11887534	rs11887534	2	43839108	G	A,C	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	44066247	GRCh37	validated	multiallelic: several ALT alleles
+rs11932595	rs11932595	4	55457430	A	G,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	56323597	GRCh37	validated	multiallelic: several ALT alleles
+rs11949166	rs11949166	5	132691989	A	T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	132027681	GRCh37	validated	
+rs120074118	rs120074118	11	6394537	GCCGCC	GCC	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	6415767	GRCh37	validated	
+rs1205	rs1205	1	159712443	C	T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	159682233	GRCh37	validated	
+rs1208	rs1208	8	18400806	G	A,C,T	dbSNP esummary	2026-11-10	NC_000008.11	GRCh38	direct_grch38	8	18258316	GRCh37	validated	multiallelic: several ALT alleles
+rs12123821	rs12123821	1	152206676	C	T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152179152	GRCh37	validated	
+rs12133641	rs12133641	1	154455807	A	G	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	154428283	GRCh37	validated	
+rs12150660	rs12150660	17	7618597	G	T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	7521915	GRCh37	validated	
+rs12188917	rs12188917	5	132655393	T	C,G	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	131991085	GRCh37	validated	multiallelic: several ALT alleles
+rs121907968	rs121907968	15	72345519	A	G	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	72637860	GRCh37	validated	
+rs121908769	rs121908769	7	117509128	TTTTT	TTT,TTTT,TTTTTTT	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117149182	GRCh37	validated	multiallelic: several ALT alleles
+rs121909001	rs121909001	7	117559593	TTT		dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117199647	GRCh37	validated	
+rs121909626	rs121909626	1	152307225	G	A,C,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152279701	GRCh37	validated	multiallelic: several ALT alleles
+rs121912442	rs121912442	21	31659783	C	T	dbSNP esummary	2026-11-10	NC_000021.9	GRCh38	direct_grch38	21	33032096	GRCh37	validated	
+rs121912617	rs121912617	12	26122364	G	A,C,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	26275297	GRCh37	validated	multiallelic: several ALT alleles
+rs121912745	rs121912745	17	44255708	G	A,C,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	42333076	GRCh37	validated	multiallelic: several ALT alleles
+rs121912747	rs121912745	17	44255708	G	A,C,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	42333076	GRCh37	validated	requested rs121912747 answered by rs121912745 (dbSNP merge); multiallelic: several ALT alleles
+rs1219648	rs1219648	10	121586676	A	G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	123346190	GRCh37	validated	multiallelic: several ALT alleles
+rs121964939	rs121964939	13	113129541	G	A,C,T	dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	113783855	GRCh37	validated	multiallelic: several ALT alleles
+rs12203592	rs12203592	6	396321	C	G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	396321	GRCh37	validated	multiallelic: several ALT alleles
+rs12248560	rs12248560	10	94761900	C	A,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	96521657	GRCh37	validated	multiallelic: several ALT alleles
+rs12251307	rs12251307	10	6081532	C	G,T	dbSNP esummary	2026-10-14	NC_000010.11	GRCh38	direct_grch38	10	6123495	GRCh37	validated	multiallelic: several ALT alleles
+rs12252	rs12252	11	320772	A	G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	320772	GRCh37	validated	
+rs12255372	rs12255372	10	113049143	G	A,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	114808902	GRCh37	validated	multiallelic: several ALT alleles
+rs1229984	rs1229984	4	99318162	T	A,C,G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	100239319	GRCh37	validated	multiallelic: several ALT alleles
+rs1243064	rs1243064	18	63846741	T	A	dbSNP esummary	2026-10-14	NC_000018.10	GRCh38	direct_grch38	18	61513975	GRCh37	validated	
+rs12493005	rs12493005	3	177195111	C	T	dbSNP esummary	2026-10-14	NC_000003.12	GRCh38	direct_grch38	3	176912899	GRCh37	validated	
+rs12498742	rs12498742	4	9942428	A	C,G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	9944052	GRCh37	validated	multiallelic: several ALT alleles
+rs12552	rs12552	13	53051646	A	C,G,T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	53625781	GRCh37	validated	multiallelic: several ALT alleles
+rs1256778304	rs1256778304	10	93408865	C	A,T	dbSNP esummary	2026-10-14	NC_000010.11	GRCh38	direct_grch38	10	95168622	GRCh37	validated	multiallelic: several ALT alleles
+rs1260326	rs1260326	2	27508073	T	A,C,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	27730940	GRCh37	validated	multiallelic: several ALT alleles
+rs12649507	rs12649507	4	55514317	G	A,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	56380484	GRCh37	validated	multiallelic: several ALT alleles
+rs1265181	rs1265181	6	31188008	G	C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	31155785	GRCh37	validated	
+rs12722	rs12722	9	134842570	C	G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	137734416	GRCh37	validated	multiallelic: several ALT alleles
+rs12730935	rs12730935	1	154447416	G	A,C,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	154419892	GRCh37	validated	multiallelic: several ALT alleles
+rs12740374	rs12740374	1	109274968	G	T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	109817590	GRCh37	validated	
+rs12785878	rs12785878	11	71456403	G	A,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	71167449	GRCh37	validated	multiallelic: several ALT alleles
+rs12821256	rs12821256	12	88934558	T	A,C,G	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	89328335	GRCh37	validated	multiallelic: several ALT alleles
+rs12896399	rs12896399	14	92307319	G	A,T	dbSNP esummary	2026-11-10	NC_000014.9	GRCh38	direct_grch38	14	92773663	GRCh37	validated	multiallelic: several ALT alleles
+rs12913832	rs12913832	15	28120472	A	C,G	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	28365618	GRCh37	validated	multiallelic: several ALT alleles
+rs12934922	rs12934922	16	81268089	A	G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	81301694	GRCh37	validated	multiallelic: several ALT alleles
+rs12964116	rs12964116	18	63775385	A	G	dbSNP esummary	2026-10-14	NC_000018.10	GRCh38	direct_grch38	18	61442619	GRCh37	validated	
+rs12979860	rs12979860	19	39248147	C	G,T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	39738787	GRCh37	validated	multiallelic: several ALT alleles
+rs13098911	rs13098911	3	46193709	C	G,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	46235201	GRCh37	validated	multiallelic: several ALT alleles
+rs13107325	rs13107325	4	102267552	C	A,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	103188709	GRCh37	validated	multiallelic: several ALT alleles
+rs13118928	rs13118928	4	144565237	A	G	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	145486389	GRCh37	validated	
+rs13202464	rs13202464	6	31376806	A	G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31344583	GRCh37	validated	
+rs13266634	rs13266634	8	117172544	C	A,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	118184783	GRCh37	validated	multiallelic: several ALT alleles
+rs1333049	rs1333049	9	22125504	G	A,C	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	22125503	GRCh37	validated	multiallelic: several ALT alleles
+rs13387042	rs13387042	2	217041109	A	C,G,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	217905832	GRCh37	validated	multiallelic: several ALT alleles
+rs1344706	rs1344706	2	184913701	A	C,G,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	185778428	GRCh37	validated	multiallelic: several ALT alleles
+rs13447345	rs13447345	Y	20584803	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	22746689	GRCh37	validated	
+rs13447352	rs13447352	Y	20587967	A	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	22749853	GRCh37	validated	
+rs13447367	rs13447367	Y	19716876	G	A,T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21878762	GRCh37	validated	multiallelic: several ALT alleles
+rs13447368	rs13447368	Y	19716822	G	A	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21878708	GRCh37	validated	
+rs13447374	rs13447374	Y	12918855	T	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15030767	GRCh37	validated	
+rs1354034	rs1354034	3	56815721	T	C	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	56849749	GRCh37	validated	
+rs1360780	rs1360780	6	35639794	T	A,C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	35607571	GRCh37	validated	multiallelic: several ALT alleles
+rs137852870	rs137852870	19	41424582	T	A,C	dbSNP esummary	2026-11-28	NC_000019.10	GRCh38	direct_grch38	19	41930487	GRCh37	validated	multiallelic: several ALT alleles
+rs1378942	rs1378942	15	74785026	C	A,G,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	75077367	GRCh37	validated	multiallelic: several ALT alleles
+rs138213197	rs138213197	17	48728343	C	T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	46805705	GRCh37	validated	
+rs1387153	rs1387153	11	92940662	C	G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	92673828	GRCh37	validated	multiallelic: several ALT alleles
+rs138726443	rs138726443	1	152307547	G	A,C,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152280023	GRCh37	validated	multiallelic: several ALT alleles
+rs1393350	rs1393350	11	89277878	G	A	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	89011046	GRCh37	validated	
+rs140803	rs140803	6	16753899	TTA	TTAAATTA,TTAAGTTA,TTAATTA	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	16754130	GRCh37	validated	multiallelic: several ALT alleles coordinate corrected 16753898->16753899 on 2026-09-12: the stored position did not validate against GRCh38 (REF disagreed with the assembly) while 16753899 does. Consistent with a 0-based dbSNP position written without conversion to the VCF anchor convention. Verified by reference-aware normalization, not inferred from the offset.
+rs1408799	rs1408799	9	12672097	T	C	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	12672097	GRCh37	validated	
+rs1421085	rs1421085	16	53767042	T	C	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	53800954	GRCh37	validated	
+rs1426654	rs1426654	15	48134287	A	C,G,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	48426484	GRCh37	validated	multiallelic: several ALT alleles
+rs143383	rs143383	20	35438203	G	A,C,T	dbSNP esummary	2026-09-12	NC_000020.11	GRCh38	direct_grch38	20	34025983	GRCh37	validated	multiallelic: several ALT alleles
+rs143384	rs143384	20	35437976	G	A,C,T	dbSNP esummary	2026-09-12	NC_000020.11	GRCh38	direct_grch38	20	34025756	GRCh37	validated	multiallelic: several ALT alleles
+rs1438673	rs1438673	5	111131801	C	A,G,T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	110467499	GRCh37	validated	multiallelic: several ALT alleles
+rs1447295	rs1447295	8	127472793	A	C,G,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	128485038	GRCh37	validated	multiallelic: several ALT alleles
+rs146466242	rs146466242	1	152302822	T	A,C	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152275298	GRCh37	validated	multiallelic: several ALT alleles
+rs1476679	rs1476679	7	100406823	C	A,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	100004446	GRCh37	validated	multiallelic: several ALT alleles
+rs1495741	rs1495741	8	18415371	G	A	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	18272881	GRCh37	validated	
+rs1501299	rs1501299	3	186853334	G	A,C,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	186571123	GRCh37	validated	multiallelic: several ALT alleles
+rs150597413	rs150597413	1	152305146	G	A,C,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152277622	GRCh37	validated	multiallelic: several ALT alleles
+rs1525892	rs1525892	3	133765868	G	A,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	133484712	GRCh37	validated	multiallelic: several ALT alleles
+rs1530440	rs1530440	10	61764833	C	T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	63524591	GRCh37	validated	
+rs1544410	rs1544410	12	47846052	C	A,G,T	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	48239835	GRCh37	validated	multiallelic: several ALT alleles
+rs1545843	rs1545843	12	84170289	G	A	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	84564068	GRCh37	validated	
+rs1554286236	rs1554286236	6	166528808	A	C,G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	166942296	GRCh37	validated	multiallelic: several ALT alleles
+rs1558843	rs1558843	Y	20588697	A	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	22750583	GRCh37	validated	
+rs1572312	rs1572312	1	60952057	G	T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	61417729	GRCh37	validated	
+rs1611115	rs1611115	9	133635393	T	A,C,G	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	136500515	GRCh37	validated	multiallelic: several ALT alleles
+rs1633021	rs1633021	6	29779092	T	A,C,G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	29746869	GRCh37	validated	multiallelic: several ALT alleles
+rs16891982	rs16891982	5	33951588	C	A,G	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	33951693	GRCh37	validated	multiallelic: several ALT alleles
+rs1693482	rs1693482	4	99342808	C	T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	100263965	GRCh37	validated	
+rs16944	rs16944	2	112837290	A	G	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	113594867	GRCh37	validated	
+rs16947	rs16947	22	42127941	G	A,C,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	42523943	GRCh37	validated	multiallelic: several ALT alleles
+rs1695	rs1695	11	67585218	A	G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	67352689	GRCh37	validated	multiallelic: several ALT alleles
+rs16969968	rs16969968	15	78590583	G	A	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	78882925	GRCh37	validated	
+rs17036101	rs17036101	3	12236345	G	A,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	12277845	GRCh37	validated	multiallelic: several ALT alleles
+rs17042171	rs17042171	4	110787131	C	A	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	111708287	GRCh37	validated	
+rs17132590	rs17132590	5	110996200	T	C	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	110331899	GRCh37	validated	
+rs17178006	rs17178006	12	65324519	T	G	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	65718299	GRCh37	validated	
+rs17228058	rs17228058	15	67157967	A	G,T	dbSNP esummary	2026-10-14	NC_000015.10	GRCh38	direct_grch38	15	67450305	GRCh37	validated	multiallelic: several ALT alleles
+rs17228212	rs17228212	15	67166301	T	A,C	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	67458639	GRCh37	validated	multiallelic: several ALT alleles
+rs17249754	rs17249754	12	89666809	G	A	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	90060586	GRCh37	validated	
+rs17250121	rs17250121	Y	18675667	T	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	20837553	GRCh37	validated	
+rs17250535	rs17250535	Y	21311315	T	A	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	23473201	GRCh37	validated	
+rs1726866	rs1726866	7	141972905	G	A,C,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	141672705	GRCh37	validated	multiallelic: several ALT alleles
+rs17306699	rs17306699	Y	12023887	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14144593	GRCh37	validated	
+rs17307070	rs17307070	Y	13478462	T	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15590342	GRCh37	validated	
+rs17307294	rs17307294	Y	14526924	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	16638804	GRCh37	validated	
+rs17307398	rs17307398	Y	15174113	T	A,C,G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	17285993	GRCh37	validated	multiallelic: several ALT alleles
+rs17315821	rs17315821	Y	17054981	T	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	19166861	GRCh37	validated	
+rs17321515	rs17321515	8	125474167	A	G,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	126486409	GRCh37	validated	multiallelic: several ALT alleles
+rs17367504	rs17367504	1	11802721	A	G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	11862778	GRCh37	validated	
+rs17388568	rs17388568	4	122408207	G	A	dbSNP esummary	2026-10-14	NC_000004.12	GRCh38	direct_grch38	4	123329362	GRCh37	validated	
+rs174537	rs174537	11	61785208	G	C,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	61552680	GRCh37	validated	multiallelic: several ALT alleles
+rs174546	rs174546	11	61802358	C	T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	61569830	GRCh37	validated	
+rs174547	rs174547	11	61803311	T	C	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	61570783	GRCh37	validated	
+rs174575	rs174575	11	61834531	C	G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	61602003	GRCh37	validated	
+rs1746048	rs1746048	10	44280376	C	T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	44775824	GRCh37	validated	
+rs17465637	rs17465637	1	222650187	A	C,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	222823529	GRCh37	validated	multiallelic: several ALT alleles
+rs1748195	rs1748195	1	62583922	C	G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	63049593	GRCh37	validated	multiallelic: several ALT alleles
+rs17533090	rs17533090	6	32622945	G	T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32590722	GRCh37	validated	
+rs17561	rs17561	2	112779646	C	A,G,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	113537223	GRCh37	validated	multiallelic: several ALT alleles
+rs17580	rs17580	14	94380925	T	A	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	94847262	GRCh37	validated	
+rs17602729	rs17602729	1	114693436	G	A,C,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	115236057	GRCh37	validated	multiallelic: several ALT alleles
+rs17609940	rs17609940	6	35067023	G	A,C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	35034800	GRCh37	validated	multiallelic: several ALT alleles
+rs1761667	rs1761667	7	80615623	G	A,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	80244939	GRCh37	validated	multiallelic: several ALT alleles
+rs17632542	rs17632542	19	50858501	T	C	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	51361757	GRCh37	validated	
+rs17713054	rs17713054	3	45818159	G	A	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	45859651	GRCh37	validated	
+rs17716942	rs17716942	2	162404181	T	C	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	163260691	GRCh37	validated	
+rs17782313	rs17782313	18	60183864	T	A,C	dbSNP esummary	2026-09-12	NC_000018.10	GRCh38	direct_grch38	18	57851097	GRCh37	validated	multiallelic: several ALT alleles
+rs17822931	rs17822931	16	48224287	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	48258198	GRCh37	validated	multiallelic: several ALT alleles
+rs17879961	rs17879961	22	28725099	A	C,G,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	29121087	GRCh37	validated	multiallelic: several ALT alleles
+rs179247	rs179247	14	80966202	A	G	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	81432546	GRCh37	validated	
+rs1799724	rs1799724	6	31574705	C	T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	31542482	GRCh37	validated	
+rs1799750	rs1799750	11	102799765	CC	C	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	102670496	GRCh37	validated	
+rs1799752	rs1799752	17	63488530	ATACAGTCACTTTT	ATACAGTCACTTTTTTTTTTTTTTTGAGACGGAGTCTCGCTCTGTCGCCCATACAGTCACTTTT	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	61565891	GRCh37	validated	coordinate corrected 63488529->63488530 on 2026-09-12: the stored position did not validate against GRCh38 (REF disagreed with the assembly) while 63488530 does. Consistent with a 0-based dbSNP position written without conversion to the VCF anchor convention. Verified by reference-aware normalization, not inferred from the offset.
+rs1799782	rs1799782	19	43553422	G	A,C,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	44057574	GRCh37	validated	multiallelic: several ALT alleles
+rs1799807	rs1799807	3	165830741	T	A,C	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	165548529	GRCh37	validated	multiallelic: several ALT alleles
+rs1799853	rs1799853	10	94942290	C	A,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	96702047	GRCh37	validated	multiallelic: several ALT alleles
+rs1799864	rs1799864	3	46357717	G	A,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	46399208	GRCh37	validated	multiallelic: several ALT alleles
+rs1799884	rs1799884	7	44189469	C	A,G,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	44229068	GRCh37	validated	multiallelic: several ALT alleles
+rs1799929	rs1799929	8	18400484	C	T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	18257994	GRCh37	validated	
+rs1799930	rs1799930	8	18400593	G	A,C,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	18258103	GRCh37	validated	multiallelic: several ALT alleles
+rs1799931	rs1799931	8	18400860	G	A,C	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	18258370	GRCh37	validated	multiallelic: several ALT alleles
+rs1799941	rs1799941	17	7630105	G	A,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	7533423	GRCh37	validated	multiallelic: several ALT alleles
+rs1799945	rs1799945	6	26090951	C	G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	26091179	GRCh37	validated	multiallelic: several ALT alleles
+rs1799963	rs1799963	11	46739505	G	A	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	46761055	GRCh37	validated	
+rs1799966	rs1799966	17	43071077	T	A,C,G	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	41223094	GRCh37	validated	multiallelic: several ALT alleles
+rs1799971	rs1799971	6	154039662	A	G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	154360797	GRCh37	validated	
+rs1799977	rs1799977	3	37012077	A	C,G,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	37053568	GRCh37	validated	multiallelic: several ALT alleles
+rs1799978	rs1799978	11	113475629	T	A,C,G	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	113346351	GRCh37	validated	multiallelic: several ALT alleles
+rs1799983	rs1799983	7	150999023	T	A,G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	150696111	GRCh37	validated	multiallelic: several ALT alleles
+rs1799990	rs1799990	20	4699605	A	G	dbSNP esummary	2026-09-12	NC_000020.11	GRCh38	direct_grch38	20	4680251	GRCh37	validated	
+rs1800012	rs1800012	17	50200388	C	A,G	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	48277749	GRCh37	validated	multiallelic: several ALT alleles
+rs1800206	rs1800206	22	46218377	C	G	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	46614274	GRCh37	validated	
+rs1800435	rs1800435	9	113391611	C	G	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	116153891	GRCh37	validated	
+rs1800460	rs1800460	6	18138997	C	A,G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	18139228	GRCh37	validated	multiallelic: several ALT alleles
+rs1800462	rs1800462	6	18143724	C	G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	18143955	GRCh37	validated	
+rs1800468	rs1800468	19	41354682	C	T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	41860587	GRCh37	validated	
+rs1800469	rs1800469	19	41354391	A	C,G,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	41860296	GRCh37	validated	multiallelic: several ALT alleles
+rs1800497	rs1800497	11	113400106	G	A,C,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	113270828	GRCh37	validated	multiallelic: several ALT alleles
+rs1800532	rs1800532	11	18026269	G	A,C,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	18047816	GRCh37	validated	multiallelic: several ALT alleles
+rs1800544	rs1800544	10	111076745	G	A,C	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	112836503	GRCh37	validated	multiallelic: several ALT alleles
+rs1800546	rs1800546	9	101427574	C	G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	104189856	GRCh37	validated	multiallelic: several ALT alleles
+rs1800562	rs1800562	6	26092913	G	A,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	26093141	GRCh37	validated	multiallelic: several ALT alleles
+rs1800566	rs1800566	16	69711242	G	A,C,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	69745145	GRCh37	validated	multiallelic: several ALT alleles
+rs1800588	rs1800588	15	58431476	C	A,G,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	58723675	GRCh37	validated	multiallelic: several ALT alleles
+rs1800592	rs1800592	4	140572807	T	A,C,G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	141493961	GRCh37	validated	multiallelic: several ALT alleles
+rs1800629	rs1800629	6	31575254	G	A	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31543031	GRCh37	validated	
+rs1800734	rs1800734	3	36993455	G	A,C,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	37034946	GRCh37	validated	multiallelic: several ALT alleles
+rs1800775	rs1800775	16	56961324	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	56995236	GRCh37	validated	multiallelic: several ALT alleles
+rs1800795	rs1800795	7	22727026	C	G,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	22766645	GRCh37	validated	multiallelic: several ALT alleles
+rs1800849	rs1800849	11	74009120	G	A,C,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	73720165	GRCh37	validated	multiallelic: several ALT alleles
+rs1800872	rs1800872	1	206773062	T	G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	206946407	GRCh37	validated	
+rs1800896	rs1800896	1	206773552	T	A,C,G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	206946897	GRCh37	validated	multiallelic: several ALT alleles
+rs1800955	rs1800955	11	636784	T	C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	636784	GRCh37	validated	multiallelic: several ALT alleles
+rs1801028	rs1801028	11	113412762	G	C	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	113283484	GRCh37	validated	
+rs1801131	rs1801131	1	11794419	T	A,C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	11854476	GRCh37	validated	multiallelic: several ALT alleles
+rs1801133	rs1801133	1	11796321	G	A,C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	11856378	GRCh37	validated	multiallelic: several ALT alleles
+rs1801155	rs1801155	5	112839514	T	A,C,G	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	112175211	GRCh37	validated	multiallelic: several ALT alleles
+rs1801197	rs1801197	7	93426441	A	C,G,T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	93055753	GRCh37	validated	multiallelic: several ALT alleles
+rs1801198	rs1801198	22	30615623	G	A,C,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	31011610	GRCh37	validated	multiallelic: several ALT alleles
+rs1801214	rs1801214	4	6301295	C	A,G,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	6303022	GRCh37	validated	multiallelic: several ALT alleles
+rs1801222	rs1801222	10	17114152	A	C,G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	17156151	GRCh37	validated	multiallelic: several ALT alleles
+rs1801252	rs1801252	10	114044277	A	G	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	115804036	GRCh37	validated	
+rs1801253	rs1801253	10	114045297	G	A,C	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	115805056	GRCh37	validated	multiallelic: several ALT alleles
+rs1801260	rs1801260	4	55435202	A	C,G,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	56301369	GRCh37	validated	multiallelic: several ALT alleles
+rs1801270	rs1801270	6	36684194	C	A,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	36651971	GRCh37	validated	multiallelic: several ALT alleles
+rs1801272	rs1801272	19	40848628	A	T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	41354533	GRCh37	validated	
+rs1801275	rs1801275	16	27363079	A	C,G,T	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	27374400	GRCh37	validated	multiallelic: several ALT alleles
+rs1801280	rs1801280	8	18400344	T	A,C	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	18257854	GRCh37	validated	multiallelic: several ALT alleles
+rs1801282	rs1801282	3	12351626	C	A,G,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	12393125	GRCh37	validated	multiallelic: several ALT alleles
+rs1801320	rs1801320	15	40695330	G	C	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	40987528	GRCh37	validated	
+rs1801394	rs1801394	5	7870860	A	G	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	7870973	GRCh37	validated	
+rs1801516	rs1801516	11	108304735	G	A,C,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	108175462	GRCh37	validated	multiallelic: several ALT alleles
+rs1805007	rs1805007	16	89919709	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	89986117	GRCh37	validated	multiallelic: several ALT alleles
+rs1805008	rs1805008	16	89919736	C	A,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	89986144	GRCh37	validated	multiallelic: several ALT alleles
+rs1805009	rs1805009	16	89920138	G	A,C,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	89986546	GRCh37	validated	multiallelic: several ALT alleles
+rs1805086	rs1805086	2	190060351	T	A,C,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	190925077	GRCh37	validated	multiallelic: several ALT alleles
+rs1805087	rs1805087	1	236885200	A	G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	237048500	GRCh37	validated	
+rs1815739	rs1815739	11	66560624	C	A,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	66328095	GRCh37	validated	multiallelic: several ALT alleles
+rs182549	rs182549	2	135859184	C	T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	136616754	GRCh37	validated	
+rs1837253	rs1837253	5	111066174	T	C	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	110401872	GRCh37	validated	
+rs1864163	rs1864163	16	56963321	G	A	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	56997233	GRCh37	validated	
+rs1893590	rs1893590	21	42199485	A	C	dbSNP esummary	2026-09-12	NC_000021.9	GRCh38	direct_grch38	21	43619595	GRCh37	validated	
+rs1893592	rs1893592	21	42434957	A	C,G	dbSNP esummary	2026-11-10	NC_000021.9	GRCh38	direct_grch38	21	43855067	GRCh37	validated	multiallelic: several ALT alleles
+rs190982	rs190982	5	88927603	G	A,C	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	88223420	GRCh37	validated	multiallelic: several ALT alleles
+rs193302980	rs193302980	MT	14766	C	T	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	14766	GRCh37	validated	
+rs1979277	rs1979277	17	18328782	G	A,T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	18232096	GRCh37	validated	multiallelic: several ALT alleles
+rs1990760	rs1990760	2	162267541	C	T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	163124051	GRCh37	validated	
+rs199476104	rs199476104	MT	14484	T	C,G	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	14484	GRCh37	validated	multiallelic: several ALT alleles
+rs199476112	rs199476112	MT	11778	G	A	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	11778	GRCh37	validated	
+rs199476118	rs199476118	MT	3460	G	A	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	3460	GRCh37	validated	
+rs1998359	rs1998359	14	37607943	C	G,T	dbSNP esummary	2026-10-14	NC_000014.9	GRCh38	direct_grch38	14	38077148	GRCh37	validated	multiallelic: several ALT alleles
+rs200519781	rs200519781	1	152311565	T		dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152284041	GRCh37	validated	
+rs2010963	rs2010963	6	43770613	C	G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	43738350	GRCh37	validated	multiallelic: several ALT alleles
+rs2023239	rs2023239	6	88150763	T	C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	88860482	GRCh37	validated	
+rs2031920	rs2031920	10	133526341	C	T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	135339845	GRCh37	validated	
+rs2032582	rs2032582	7	87531302	A	C,T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	87160618	GRCh37	validated	multiallelic: several ALT alleles
+rs2032595	rs2032595	Y	12702062	T	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14813991	GRCh37	validated	
+rs2032597	rs2032597	Y	12735858	A	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14847792	GRCh37	validated	
+rs2032604	rs2032604	Y	12857709	T	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14969634	GRCh37	validated	
+rs2032607	rs2032607	Y	12792926	C	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14904859	GRCh37	validated	
+rs2032624	rs2032624	Y	12914512	C	A	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15026424	GRCh37	validated	
+rs2032626	rs2032626	Y	19741497	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21903383	GRCh37	validated	
+rs2032627	rs2032627	Y	19719687	A	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21881573	GRCh37	validated	
+rs2032636	rs2032636	Y	12915617	G	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15027529	GRCh37	validated	
+rs2032644	rs2032644	Y	19744223	T	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21906109	GRCh37	validated	
+rs2032652	rs2032652	Y	19755427	T	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21917313	GRCh37	validated	
+rs2032658	rs2032658	Y	13470103	G	A	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15581983	GRCh37	validated	
+rs2032672	rs2032672	Y	19731995	A	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21893881	GRCh37	validated	
+rs2033003	rs2033003	Y	21389038	C	A	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	23550924	GRCh37	validated	
+rs2036914	rs2036914	4	186271327	T	A,C,G	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	187192481	GRCh37	validated	multiallelic: several ALT alleles
+rs20417	rs20417	1	186681189	C	G,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	186650321	GRCh37	validated	multiallelic: several ALT alleles
+rs2041733	rs2041733	16	11135732	T	C,G	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	11229589	GRCh37	validated	multiallelic: several ALT alleles
+rs20541	rs20541	5	132660272	A	C,G,T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	131995964	GRCh37	validated	multiallelic: several ALT alleles
+rs2056417	rs2056417	1	10521601	G	A,C,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	10581658	GRCh37	validated	multiallelic: several ALT alleles
+rs2058276	rs2058276	Y	2800415	T	A,C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	2668456	GRCh37	validated	multiallelic: several ALT alleles
+rs2059807	rs2059807	19	7166098	A	C,G,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	7166109	GRCh37	validated	multiallelic: several ALT alleles
+rs2066479	rs2066479	9	96235528	C	A,G,T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	98997810	GRCh37	validated	multiallelic: several ALT alleles
+rs2066844	rs2066844	16	50712015	C	T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	50745926	GRCh37	validated	
+rs2066845	rs2066845	16	50722629	G	C,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	50756540	GRCh37	validated	multiallelic: several ALT alleles
+rs2066853	rs2066853	7	17339486	G	A	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	17379110	GRCh37	validated	
+rs2069837	rs2069837	7	22728408	A	C,G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	22768027	GRCh37	validated	multiallelic: several ALT alleles
+rs2070673	rs2070673	10	133527063	A	T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	135340567	GRCh37	validated	
+rs2070676	rs2070676	10	133537633	G	A,C,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	135351137	GRCh37	validated	multiallelic: several ALT alleles
+rs2070744	rs2070744	7	150992991	C	G,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	150690079	GRCh37	validated	multiallelic: several ALT alleles
+rs2070874	rs2070874	5	132674018	C	T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	132009710	GRCh37	validated	
+rs2070951	rs2070951	4	148436862	G	A,C,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	149358014	GRCh37	validated	multiallelic: several ALT alleles
+rs2071746	rs2071746	22	35380679	A	T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	35776672	GRCh37	validated	
+rs2072499	rs2072499	1	156199819	A	C,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	156169610	GRCh37	validated	multiallelic: several ALT alleles
+rs2074158	rs2074158	17	42105145	T	C	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	40257163	GRCh37	validated	
+rs2101521	rs2101521	4	38809930	G	A,T	dbSNP esummary	2026-10-14	NC_000004.12	GRCh38	direct_grch38	4	38811551	GRCh37	validated	multiallelic: several ALT alleles
+rs2104286	rs2104286	10	6057082	T	A,C,G	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	6099045	GRCh37	validated	multiallelic: several ALT alleles
+rs2106261	rs2106261	16	73017721	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	73051620	GRCh37	validated	multiallelic: several ALT alleles
+rs2107357	rs2107357	16	27399508	A	C,G,T	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	27410829	GRCh37	validated	multiallelic: several ALT alleles
+rs2107595	rs2107595	7	19009765	G	A,C,T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	19049388	GRCh37	validated	multiallelic: several ALT alleles
+rs2108622	rs2108622	19	15879621	C	A,G,T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	15990431	GRCh37	validated	multiallelic: several ALT alleles
+rs2153960	rs2153960	6	108666981	G	A,C,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	108988184	GRCh37	validated	multiallelic: several ALT alleles
+rs2155219	rs2155219	11	76588150	G	T	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	76299194	GRCh37	validated	
+rs2164983	rs2164983	19	8679120	C	A,G	dbSNP esummary	2026-10-14	NC_000019.10	GRCh38	direct_grch38	19	8789381	GRCh37	validated	multiallelic: several ALT alleles
+rs2187668	rs2187668	6	32638107	C	A,G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32605884	GRCh37	validated	multiallelic: several ALT alleles
+rs2190242	rs2190242	7	30669859	C	A,G	dbSNP esummary	2026-09-25	NC_000007.14	GRCh38	direct_grch38	7	30709475	GRCh37	validated	multiallelic: several ALT alleles
+rs2191349	rs2191349	7	15024684	G	C,T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	15064309	GRCh37	validated	multiallelic: several ALT alleles
+rs219780	rs219780	21	36461009	C	A,G,T	dbSNP esummary	2026-09-12	NC_000021.9	GRCh38	direct_grch38	21	37833307	GRCh37	validated	multiallelic: several ALT alleles
+rs2200733	rs2200733	4	110789013	C	G,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	111710169	GRCh37	validated	multiallelic: several ALT alleles
+rs2212434	rs2212434	11	76570549	C	T	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	76281593	GRCh37	validated	
+rs2227491	rs2227491	12	68252741	T	A,C,G	dbSNP esummary	2026-10-14	NC_000012.12	GRCh38	direct_grch38	12	68646521	GRCh37	validated	multiallelic: several ALT alleles
+rs2227831	rs2227831	5	76727669	A	G	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	76023494	GRCh37	validated	
+rs2228145	rs2228145	1	154454494	A	C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	154426970	GRCh37	validated	multiallelic: several ALT alleles
+rs2228570	rs2228570	12	47879112	A	C,G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	48272895	GRCh37	validated	multiallelic: several ALT alleles
+rs2228671	rs2228671	19	11100236	C	A,G,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	11210912	GRCh37	validated	multiallelic: several ALT alleles
+rs2229616	rs2229616	18	60372043	C	A,G,T	dbSNP esummary	2026-09-12	NC_000018.10	GRCh38	direct_grch38	18	58039276	GRCh37	validated	multiallelic: several ALT alleles
+rs2229870	rs2229870					dbSNP esummary	2026-09-12			none				unresolved	dbsnp returned no record
+rs2230806	rs2230806	9	104858586	C	A,G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	107620867	GRCh37	validated	multiallelic: several ALT alleles
+rs2230912	rs2230912	12	121184393	A	G	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	121622196	GRCh37	validated	
+rs2231142	rs2231142	4	88131171	G	A,C,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	89052323	GRCh37	validated	multiallelic: several ALT alleles
+rs2234693	rs2234693	6	151842200	T	C,G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	152163335	GRCh37	validated	multiallelic: several ALT alleles
+rs2234922	rs2234922	1	225838705	A	G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	226026406	GRCh37	validated	multiallelic: several ALT alleles
+rs2235544	rs2235544	1	53909897	C	A,G,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	54375570	GRCh37	validated	multiallelic: several ALT alleles
+rs2236225	rs2236225	14	64442127	G	A,C,T	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	64908845	GRCh37	validated	multiallelic: several ALT alleles
+rs2237892	rs2237892	11	2818521	C	T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	2839751	GRCh37	validated	
+rs2237895	rs2237895	11	2835964	A	C,T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	2857194	GRCh37	validated	multiallelic: several ALT alleles
+rs2241766	rs2241766	3	186853103	T	A,C,G	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	186570892	GRCh37	validated	multiallelic: several ALT alleles
+rs2241880	rs2241880	2	233274722	A	C,G,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	234183368	GRCh37	validated	multiallelic: several ALT alleles
+rs2243250	rs2243250	5	132673462	C	G,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	132009154	GRCh37	validated	multiallelic: several ALT alleles
+rs2244613	rs2244613	16	55810697	G	A,C,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	55844609	GRCh37	validated	multiallelic: several ALT alleles
+rs2249105	rs2249105	2	65060762	A	G	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	65287896	GRCh37	validated	
+rs225014	rs225014	14	80203237	T	C	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	80669580	GRCh37	validated	
+rs2251219	rs2251219	3	52550771	T	A,C,G	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	52584787	GRCh37	validated	multiallelic: several ALT alleles
+rs2251746	rs2251746	1	159302270	T	C	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	159272060	GRCh37	validated	
+rs2272128	rs2272128	2	102423469	G	A,C,T	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	103039929	GRCh37	validated	multiallelic: several ALT alleles
+rs2272676	rs2272676	4	102502169	G	A,T	dbSNP esummary	2026-10-14	NC_000004.12	GRCh38	direct_grch38	4	103423326	GRCh37	validated	multiallelic: several ALT alleles
+rs2274223	rs2274223	10	94306584	A	C,G,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	96066341	GRCh37	validated	multiallelic: several ALT alleles
+rs2275035	rs2275035	1	94079604	C	A,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	94545160	GRCh37	validated	multiallelic: several ALT alleles
+rs2275913	rs2275913	6	52186235	G	A,C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	52051033	GRCh37	validated	multiallelic: several ALT alleles
+rs2280330	rs2280330	11	45918090	C	T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	45939641	GRCh37	validated	
+rs2282679	rs2282679	4	71742666	T	A,C,G	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	72608383	GRCh37	validated	multiallelic: several ALT alleles
+rs2284033	rs2284033	22	37137994	G	A,C	dbSNP esummary	2026-11-10	NC_000022.11	GRCh38	direct_grch38	22	37534034	GRCh37	validated	multiallelic: several ALT alleles
+rs2284063	rs2284063	22	38148291	A	C,G	dbSNP esummary	2026-11-10	NC_000022.11	GRCh38	direct_grch38	22	38544298	GRCh37	validated	multiallelic: several ALT alleles
+rs2284665	rs2284665	10	122467114	G	A,C,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	124226630	GRCh37	validated	multiallelic: several ALT alleles
+rs228697	rs228697	1	7827519	C	A,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	7887579	GRCh37	validated	multiallelic: several ALT alleles
+rs2287019	rs2287019	19	45698914	C	A,T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	46202172	GRCh37	validated	multiallelic: several ALT alleles
+rs2287780	rs2287780	5	7889191	C	T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	7889304	GRCh37	validated	
+rs2289252	rs2289252	4	186286227	C	T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	187207381	GRCh37	validated	
+rs2289823	rs2289823	15	22945116	G	A,C,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	22927952	GRCh37	validated	multiallelic: several ALT alleles
+rs2298301	rs2298301	X	135579930	G	A	dbSNP esummary	2026-09-12	NC_000023.11	GRCh38	direct_grch38	X	134713855	GRCh37	validated	
+rs2304672	rs2304672	2	238277948	G	C	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	239186589	GRCh37	validated	
+rs2305480	rs2305480	17	39905943	G	A,C,T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	38062196	GRCh37	validated	multiallelic: several ALT alleles
+rs2306283	rs2306283	12	21176804	A	C,G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	21329738	GRCh37	validated	multiallelic: several ALT alleles
+rs231775	rs231775	2	203867991	A	G,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	204732714	GRCh37	validated	multiallelic: several ALT alleles
+rs2363956	rs2363956	19	17283315	T	G	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	17394124	GRCh37	validated	
+rs2383206	rs2383206	9	22115027	A	G	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	22115026	GRCh37	validated	
+rs2395029	rs2395029	6	31464003	T	G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31431780	GRCh37	validated	
+rs2395185	rs2395185	6	32465390	G	T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32433167	GRCh37	validated	
+rs2402130	rs2402130	14	92334859	G	A,C,T	dbSNP esummary	2026-11-10	NC_000014.9	GRCh38	direct_grch38	14	92801203	GRCh37	validated	multiallelic: several ALT alleles
+rs2430561	rs2430561	12	68158742	T	A,G	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	68552522	GRCh37	validated	multiallelic: several ALT alleles
+rs2472297	rs2472297	15	74735539	C	A,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	75027880	GRCh37	validated	multiallelic: several ALT alleles
+rs2476601	rs2476601	1	113834946	A	G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	114377568	GRCh37	validated	multiallelic: several ALT alleles
+rs2522833	rs2522833	7	82824392	A	C	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	82453708	GRCh37	validated	
+rs2542151	rs2542151	18	12779948	G	T	dbSNP esummary	2026-11-10	NC_000018.10	GRCh38	direct_grch38	18	12779947	GRCh37	validated	
+rs2549794	rs2549794	5	96908845	C	A,G,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	96244549	GRCh37	validated	multiallelic: several ALT alleles
+rs25531	rs25531	17	30237328	T	C,G	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	28564346	GRCh37	validated	multiallelic: several ALT alleles
+rs2562784	rs2562784	15	83617740	A	C,G,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	84286492	GRCh37	validated	multiallelic: several ALT alleles
+rs2651899	rs2651899	1	3167148	T	A,C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	3083712	GRCh37	validated	multiallelic: several ALT alleles
+rs2652511	rs2652511	5	1446274	A	C,G,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	1446389	GRCh37	validated	multiallelic: several ALT alleles
+rs2660	rs2660	12	112919637	G	A,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	113357442	GRCh37	validated	multiallelic: several ALT alleles
+rs267606614	rs267606614	MT	9532	CCCCCC	CCCCCCC	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	9532	GRCh37	validated	coordinate corrected 9531->9532 on 2026-09-12: the stored position did not validate against GRCh38 (REF disagreed with the assembly) while 9532 does. Consistent with a 0-based dbSNP position written without conversion to the VCF anchor convention. Verified by reference-aware normalization, not inferred from the offset.
+rs27072	rs27072	5	1394407	C	A,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	1394522	GRCh37	validated	multiallelic: several ALT alleles
+rs2733831	rs2733831	9	12703484	A	G	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	12703484	GRCh37	validated	
+rs2733832	rs2733832	9	12704725	C	A,G,T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	12704725	GRCh37	validated	multiallelic: several ALT alleles
+rs2735839	rs2735839	19	50861367	A	C,G,T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	51364623	GRCh37	validated	multiallelic: several ALT alleles
+rs2735940	rs2735940	5	1296371	A	G,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	1296486	GRCh37	validated	multiallelic: several ALT alleles
+rs2736098	rs2736098	5	1293971	C	A,G,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	1294086	GRCh37	validated	multiallelic: several ALT alleles
+rs2736100	rs2736100	5	1286401	C	A,G,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	1286516	GRCh37	validated	multiallelic: several ALT alleles
+rs2740574	rs2740574	7	99784473	C	A,G,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	99382096	GRCh37	validated	multiallelic: several ALT alleles
+rs2794520	rs2794520	1	159709026	C	A,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	159678816	GRCh37	validated	multiallelic: several ALT alleles
+rs279858	rs279858	4	46312576	T	A,C	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	46314593	GRCh37	validated	multiallelic: several ALT alleles
+rs2802292	rs2802292	6	108587315	G	T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	108908518	GRCh37	validated	
+rs2810226	rs2810226	9	41049904	A	C,G	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	69123133	GRCh37	validated	multiallelic: several ALT alleles
+rs2811712	rs2811712	9	21998036	G	A,C,T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	21998035	GRCh37	validated	multiallelic: several ALT alleles
+rs2814778	rs2814778	1	159204893	T	A,C	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	159174683	GRCh37	validated	multiallelic: several ALT alleles
+rs28358279	rs28358279	MT	10463	T	A,C	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	10463	GRCh37	validated	multiallelic: several ALT alleles
+rs28358571	rs28358571	MT	1189	T	C	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	1189	GRCh37	validated	
+rs28358580	rs28358580	MT	2416	T	C	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	2416	GRCh37	validated	
+rs28359175	rs28359175	MT	13263	A	G	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	13263	GRCh37	validated	
+rs28359178	rs28359178	MT	13708	G	A	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	13708	GRCh37	validated	
+rs28362590	rs28362590	5	177304451	G	A,C,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	176731452	GRCh37	validated	multiallelic: several ALT alleles
+rs28366003	rs28366003	16	56608579	A	C,G	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	56642491	GRCh37	validated	multiallelic: several ALT alleles
+rs28371686	rs28371686	10	94981301	C	A,G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	96741058	GRCh37	validated	multiallelic: several ALT alleles
+rs28371725	rs28371725	22	42127803	C	A,G,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	42523805	GRCh37	validated	multiallelic: several ALT alleles
+rs28383330	rs28383330	6	32632563	A	G	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32600340	GRCh37	validated	
+rs2845570	rs2845570	11	66023056	G	T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	65790527	GRCh37	validated	
+rs2853669	rs2853669	5	1295234	A	C,G,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	1295349	GRCh37	validated	multiallelic: several ALT alleles
+rs2853677	rs2853677	5	1287079	G	A,C,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	1287194	GRCh37	validated	multiallelic: several ALT alleles
+rs2853826	rs2853826	MT	10398	A	G,T	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	10398	GRCh37	validated	multiallelic: several ALT alleles
+rs2854122	rs267606893	MT	12706	T	C	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	12706	GRCh37	validated	requested rs2854122 answered by rs267606893 (dbSNP merge)
+rs2854464	rs2854464	12	51995107	A	C,G	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	52388891	GRCh37	validated	multiallelic: several ALT alleles
+rs2858331	rs2858331	6	32713500	A	C,G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32681277	GRCh37	validated	multiallelic: several ALT alleles
+rs2858884	rs2858884	6	32732306	A	C,G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32700083	GRCh37	validated	multiallelic: several ALT alleles
+rs28834970	rs28834970	8	27337604	T	C	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	27195121	GRCh37	validated	
+rs28897696	rs28897696	17	43063903	G	A,C,T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	41215920	GRCh37	validated	multiallelic: several ALT alleles
+rs28929474	rs28929474	14	94378610	C	A,G,T	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	94844947	GRCh37	validated	multiallelic: several ALT alleles
+rs28940279	rs28940279	17	3499000	A	C	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	3402294	GRCh37	validated	
+rs28940579	rs28940579	16	3243310	A	C,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	3293310	GRCh37	validated	multiallelic: several ALT alleles
+rs2897442	rs2897442	5	132713335	C	A,G,T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	132049027	GRCh37	validated	multiallelic: several ALT alleles
+rs2943641	rs2943641	2	226229029	T	A,C	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	227093745	GRCh37	validated	multiallelic: several ALT alleles
+rs2954029	rs2954029	8	125478730	A	T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	126490972	GRCh37	validated	
+rs2967677	rs2967677	19	8679457	C	T	dbSNP esummary	2026-10-14	NC_000019.10	GRCh38	direct_grch38	19	8789721	GRCh37	validated	
+rs2972146	rs2972146	2	226235982	G	A,C,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	227100698	GRCh37	validated	multiallelic: several ALT alleles
+rs2981579	rs2981579	10	121577821	A	C,G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	123337335	GRCh37	validated	multiallelic: several ALT alleles
+rs2981582	rs2981582	10	121592803	A	C,G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	123352317	GRCh37	validated	multiallelic: several ALT alleles
+rs3024505	rs3024505	1	206766559	G	A,C,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	206939904	GRCh37	validated	multiallelic: several ALT alleles
+rs3024971	rs3024971	12	57099944	T	G	dbSNP esummary	2026-10-14	NC_000012.12	GRCh38	direct_grch38	12	57493727	GRCh37	validated	
+rs3027178	rs3027178	17	8149767	T	G	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	8053085	GRCh37	validated	
+rs3088309	rs3088309					dbSNP esummary	2026-09-12			none				unresolved	dbsnp returned no record
+rs3093024	rs3093024	6	167119305	A	G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	167532793	GRCh37	validated	multiallelic: several ALT alleles
+rs3104373	rs3104373	6	32632598	T	A,C,G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32600375	GRCh37	validated	multiallelic: several ALT alleles
+rs3128965	rs3128965	6	33088122	G	A,T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	33055899	GRCh37	validated	multiallelic: several ALT alleles
+rs3129934	rs3129934	6	32368410	T	A,C,G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32336187	GRCh37	validated	multiallelic: several ALT alleles
+rs3135388	rs3135388	6	32445274	A	C,G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32413051	GRCh37	validated	multiallelic: several ALT alleles
+rs3184504	rs3184504	12	111446804	T	A,C,G	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	111884608	GRCh37	validated	multiallelic: several ALT alleles
+rs3218536	rs3218536	7	152648922	C	A,G,T	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	152346007	GRCh37	validated	multiallelic: several ALT alleles
+rs324420	rs324420	1	46405089	C	A	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	46870761	GRCh37	validated	
+rs328	rs328	8	19962213	C	A,G	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	19819724	GRCh37	validated	multiallelic: several ALT alleles
+rs333	rs333	3	46373453	ACAGTCAGTATCAATTCTGGAAGAATTTCCAGACA	ACA	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	46414944	GRCh37	validated	
+rs334	rs334	11	5227002	T	A,C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	5248232	GRCh37	validated	multiallelic: several ALT alleles
+rs33930165	rs33930165	11	5227003	C	A,G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	5248233	GRCh37	validated	multiallelic: several ALT alleles
+rs33972313	rs33972313	5	139379813	C	A,G,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	138715502	GRCh37	validated	multiallelic: several ALT alleles
+rs34637584	rs34637584	12	40340400	G	A	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	40734202	GRCh37	validated	
+rs35044562	rs35044562	3	45867532	A	G	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	45909024	GRCh37	validated	
+rs35547782	rs35547782	Y	16588270	C	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	18700150	GRCh37	validated	
+rs356219	rs356219	4	89716450	G	A	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	90637601	GRCh37	validated	
+rs35742686	rs35742686	22	42128242	T		dbSNP esummary	2026-10-06	NC_000022.11	GRCh38	direct_grch38	22	42524244	GRCh37	validated	
+rs35767	rs35767	12	102481791	A	C,G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	102875569	GRCh37	validated	multiallelic: several ALT alleles
+rs36017	rs36017	16	55684906	G	A,C	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	55718818	GRCh37	validated	multiallelic: several ALT alleles
+rs363050	rs363050	20	10253609	G	A	dbSNP esummary	2026-11-10	NC_000020.11	GRCh38	direct_grch38	20	10234257	GRCh37	validated	
+rs366631	rs366631	1	109709850	A	G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	110252472	GRCh37	validated	
+rs3736228	rs3736228	11	68433827	C	T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	68201295	GRCh37	validated	
+rs3743930	rs3743930	16	3254626	C	A,G,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	3304626	GRCh37	validated	multiallelic: several ALT alleles
+rs3745274	rs3745274	19	41006936	G	A,C,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	41512841	GRCh37	validated	multiallelic: several ALT alleles
+rs3760138	rs3760138	17	76467027	G	A,T	dbSNP esummary	2026-09-25	NC_000017.11	GRCh38	direct_grch38	17	74463109	GRCh37	validated	multiallelic: several ALT alleles
+rs3764261	rs3764261	16	56959412	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	56993324	GRCh37	validated	multiallelic: several ALT alleles
+rs3764650	rs3764650	19	1046521	T	A,C,G	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	1046520	GRCh37	validated	multiallelic: several ALT alleles
+rs3771166	rs3771166	2	102369762	G	A,C,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	102986222	GRCh37	validated	multiallelic: several ALT alleles
+rs3789612	rs3789612	1	113871486	C	A,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	114414108	GRCh37	validated	multiallelic: several ALT alleles
+rs3798220	rs3798220	6	160540105	T	C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	160961137	GRCh37	validated	
+rs3802842	rs3802842	11	111300984	C	A	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	111171709	GRCh37	validated	
+rs3803662	rs3803662	16	52552429	A	C,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	52586341	GRCh37	validated	multiallelic: several ALT alleles
+rs3817198	rs3817198	11	1887776	T	C	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	1909006	GRCh37	validated	
+rs3818361	rs3818361	1	207611623	A	C,G,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	207784968	GRCh37	validated	multiallelic: several ALT alleles
+rs3825942	rs3825942	15	73927241	G	A,C,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	74219582	GRCh37	validated	multiallelic: several ALT alleles
+rs3827760	rs3827760	2	108897145	A	C,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	109513601	GRCh37	validated	multiallelic: several ALT alleles
+rs3851179	rs3851179	11	86157598	T	A,C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	85868640	GRCh37	validated	multiallelic: several ALT alleles
+rs3853054	rs3853054	Y	8811802	T	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	8679843	GRCh37	validated	
+rs386480	rs386480	6	31979060	C	G,T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	31946837	GRCh37	validated	multiallelic: several ALT alleles
+rs387906309	rs387906309	15	72346580	GATA	GATAGATA	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	72638921	GRCh37	validated	coordinate corrected 72346579->72346580 on 2026-09-12: the stored position did not validate against GRCh38 (REF disagreed with the assembly) while 72346580 does. Consistent with a 0-based dbSNP position written without conversion to the VCF anchor convention. Verified by reference-aware normalization, not inferred from the offset.
+rs3892097	rs3892097	22	42128945	C	A,G,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	42524947	GRCh37	validated	multiallelic: several ALT alleles
+rs3902	rs3902	Y	19568761	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21730647	GRCh37	validated	
+rs3911	rs3911	Y	19571568	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21733454	GRCh37	validated	
+rs391300	rs391300	17	2312964	T	A,C,G	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	2216258	GRCh37	validated	multiallelic: several ALT alleles
+rs3918242	rs3918242	20	46007337	C	T	dbSNP esummary	2026-11-10	NC_000020.11	GRCh38	direct_grch38	20	44635976	GRCh37	validated	
+rs3918290	rs3918290	1	97450058	C	A,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	97915614	GRCh37	validated	multiallelic: several ALT alleles
+rs3923809	rs3923809	6	38473194	A	G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	38440970	GRCh37	validated	
+rs3928306	rs3928306	MT	3010	G	A	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	3010	GRCh37	validated	
+rs3937033	rs3937033	MT	16519	T	C,G	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	16519	GRCh37	validated	multiallelic: several ALT alleles
+rs3939286	rs3939286	9	6210099	T	A,C	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	6210099	GRCh37	validated	multiallelic: several ALT alleles
+rs3957357	rs3957357	6	52803889	A	G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	52668687	GRCh37	validated	multiallelic: several ALT alleles
+rs397507563	rs397507563	1	152311184	CCC	CC	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152283660	GRCh37	validated	
+rs401681	rs401681	5	1321972	C	T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	1322087	GRCh37	validated	
+rs4073	rs4073	4	73740307	A	C,G,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	74606024	GRCh37	validated	multiallelic: several ALT alleles
+rs4074995	rs4074995	5	177370342	G	A	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	176797343	GRCh37	validated	
+rs41293876	rs41293876	6	31498759	G	A,C,T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	31466536	GRCh37	validated	multiallelic: several ALT alleles
+rs41302905	rs41302905	9	133255929	C	G,T	dbSNP esummary	2026-10-14	NC_000009.12	GRCh38	direct_grch38	9	136131316	GRCh37	validated	multiallelic: several ALT alleles
+rs41323649	rs41323649	MT	228	G	A,T	dbSNP esummary	2026-09-12	NC_012920.1	GRCh38	direct_grch38	MT	228	GRCh37	validated	multiallelic: several ALT alleles
+rs4141886	rs4141886	Y	12077161	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14197867	GRCh37	validated	
+rs41423247	rs41423247	5	143399010	G	C	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	142778575	GRCh37	validated	
+rs4147565	rs4147565	1	109689155	G	A,C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	110231777	GRCh37	validated	multiallelic: several ALT alleles
+rs4148323	rs4148323	2	233760498	G	A,C	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	234669144	GRCh37	validated	multiallelic: several ALT alleles
+rs4149056	rs4149056	12	21178615	T	A,C	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	21331549	GRCh37	validated	multiallelic: several ALT alleles
+rs41544112	rs41544112	6	32662143	C	T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32629920	GRCh37	validated	
+rs421016	rs421016	1	155235252	A	C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	155205043	GRCh37	validated	multiallelic: several ALT alleles
+rs4244285	rs4244285	10	94781859	G	A,C,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	96541616	GRCh37	validated	multiallelic: several ALT alleles
+rs4253778	rs4253778	22	46234737	G	C,T	dbSNP esummary	2026-11-10	NC_000022.11	GRCh38	direct_grch38	22	46630634	GRCh37	validated	multiallelic: several ALT alleles
+rs429358	rs429358	19	44908684	T	C	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	45411941	GRCh37	validated	
+rs4324715	rs4324715	5	142289942	C	T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	141669507	GRCh37	validated	
+rs4341	rs4341	17	63488629	G	A,C,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	61565990	GRCh37	validated	multiallelic: several ALT alleles
+rs4343	rs4343	17	63488670	G	A,T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	61566031	GRCh37	validated	multiallelic: several ALT alleles
+rs4349859	rs4349859	6	31398010	G	A,C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31365787	GRCh37	validated	multiallelic: several ALT alleles
+rs4410077	rs4410077	16	1253082	C	T	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	1303083	GRCh37	validated	
+rs4410790	rs4410790	7	17244953	T	C	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	17284577	GRCh37	validated	
+rs4444235	rs4444235	14	53944201	T	C	dbSNP esummary	2026-11-10	NC_000014.9	GRCh38	direct_grch38	14	54410919	GRCh37	validated	
+rs4446909	rs4446909	X	1614890	G	A,T	dbSNP esummary	2026-09-25	NC_000023.11	GRCh38	direct_grch38	X	1733783	GRCh37	validated	multiallelic: several ALT alleles; pseudoautosomal: dbSNP primary placement Y:1614890 (NC_000024.10); chrX placement recorded because GRCh38 callsets report PAR on X
+rs4481887	rs4481887	1	248333561	A	G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	248496863	GRCh37	validated	multiallelic: several ALT alleles
+rs4506565	rs4506565	10	112996282	A	G,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	114756041	GRCh37	validated	multiallelic: several ALT alleles
+rs4516035	rs4516035	12	47906043	T	C	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	48299826	GRCh37	validated	
+rs45599938	rs45599938	4	122465565	G	A,C	dbSNP esummary	2026-10-14	NC_000004.12	GRCh38	direct_grch38	4	123386720	GRCh37	validated	multiallelic: several ALT alleles
+rs4570625	rs4570625	12	71938143	G	A,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	72331923	GRCh37	validated	multiallelic: several ALT alleles
+rs4588	rs4588	4	71752606	G	A,C,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	72618323	GRCh37	validated	multiallelic: several ALT alleles
+rs4630	rs4630			G	A	dbSNP esummary	2026-09-12	NT_187633.1	GRCh38	direct_grch38	NT_187633.1	24376322	GRCh37	unresolved	placed on NT_187633.1 (not a primary chromosome); not addressable in a chromosome-keyed callset
+rs4633	rs4633	22	19962712	C	T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	19950235	GRCh37	validated	
+rs4646	rs4646	15	51210647	A	C,G	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	51502844	GRCh37	validated	multiallelic: several ALT alleles
+rs4646903	rs4646903	15	74719300	A	G,T	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	75011641	GRCh37	validated	multiallelic: several ALT alleles
+rs4680	rs4680	22	19963748	G	A	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	19951271	GRCh37	validated	
+rs469390	rs469390	21	41446003	G	A	dbSNP esummary	2026-09-12	NC_000021.9	GRCh38	direct_grch38	21	42817930	GRCh37	validated	
+rs4713555	rs4713555	6	32607747	G	T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32575524	GRCh37	validated	
+rs4773144	rs4773144	13	110308365	A	G,T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	110960712	GRCh37	validated	multiallelic: several ALT alleles
+rs4778138	rs4778138	15	28090674	A	C,G,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	28335820	GRCh37	validated	multiallelic: several ALT alleles
+rs4778232	rs4778232	15	28036619	C	A,G,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	28281765	GRCh37	validated	multiallelic: several ALT alleles
+rs4779584	rs4779584	15	32702555	T	C,G	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	32994756	GRCh37	validated	multiallelic: several ALT alleles
+rs4796909	rs4796909	18	1102652	A	C,G,T	dbSNP esummary	2026-11-10	NC_000018.10	GRCh38	direct_grch38	18	1102653	GRCh37	validated	multiallelic: several ALT alleles
+rs479844	rs479844	11	65784486	A	C,G,T	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	65551957	GRCh37	validated	multiallelic: several ALT alleles
+rs4805834	rs4805834	19	32962753	T	A,C	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	33453659	GRCh37	validated	multiallelic: several ALT alleles
+rs4809219	rs4809219	20	63671762	C	A,G,T	dbSNP esummary	2026-10-14	NC_000020.11	GRCh38	direct_grch38	20	62303115	GRCh37	validated	multiallelic: several ALT alleles
+rs4820268	rs4820268	22	37073551	G	A,C,T	dbSNP esummary	2026-11-10	NC_000022.11	GRCh38	direct_grch38	22	37469591	GRCh37	validated	multiallelic: several ALT alleles
+rs4833095	rs4833095	4	38798089	T	A,C	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	38799710	GRCh37	validated	multiallelic: several ALT alleles
+rs4848534	rs4848534	2	119062148	C	T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	119819724	GRCh37	validated	
+rs4880	rs4880	6	159692840	A	C,G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	160113872	GRCh37	validated	multiallelic: several ALT alleles
+rs4915077	rs4915077	1	107823394	T	C,G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	108366016	GRCh37	validated	multiallelic: several ALT alleles
+rs492602	rs492602	19	48703160	A	C,G,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	49206417	GRCh37	validated	multiallelic: several ALT alleles
+rs4926339	rs4926339	1	68456608	C	T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	68922291	GRCh37	validated	
+rs4939827	rs4939827	18	48927093	T	A,C	dbSNP esummary	2026-11-10	NC_000018.10	GRCh38	direct_grch38	18	46453463	GRCh37	validated	multiallelic: several ALT alleles
+rs4977574	rs4977574	9	22098575	A	G,T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	22098574	GRCh37	validated	multiallelic: several ALT alleles
+rs4986790	rs4986790	9	117713024	A	G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	120475302	GRCh37	validated	multiallelic: several ALT alleles
+rs4986791	rs4986791	9	117713324	C	T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	120475602	GRCh37	validated	
+rs4986893	rs4986893	10	94780653	G	A,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	96540410	GRCh37	validated	multiallelic: several ALT alleles
+rs4988235	rs4988235	2	135851076	G	A,C,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	136608646	GRCh37	validated	multiallelic: several ALT alleles
+rs4988300	rs4988300	11	68321363	G	T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	68088831	GRCh37	validated	
+rs4994	rs4994	8	37966280	A	C,G,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	37823798	GRCh37	validated	multiallelic: several ALT alleles
+rs5025825	rs5025825	6	33058047	C	A,T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	33025824	GRCh37	validated	multiallelic: several ALT alleles
+rs5030655	rs5030655	22	42129084	A		dbSNP esummary	2026-10-06	NC_000022.11	GRCh38	direct_grch38	22	42525086	GRCh37	validated	
+rs5030849	rs5030849	12	102852875	C	A,G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	103246653	GRCh37	validated	multiallelic: several ALT alleles
+rs5030858	rs5030858	12	102840493	G	A	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	103234271	GRCh37	validated	
+rs5030868	rs5030868	X	154534419	G	A	dbSNP esummary	2026-09-12	NC_000023.11	GRCh38	direct_grch38	X	153762634	GRCh37	validated	
+rs505922	rs505922	9	133273813	C	T	dbSNP esummary	2026-11-10	NC_000009.12	GRCh38	direct_grch38	9	136149229	GRCh37	validated	
+rs5068	rs5068	1	11845917	A	G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	11905974	GRCh37	validated	multiallelic: several ALT alleles
+rs5082	rs5082	1	161223893	G	A,C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	161193683	GRCh37	validated	multiallelic: several ALT alleles
+rs5186	rs5186	3	148742201	A	C	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	148459988	GRCh37	validated	
+rs5215	rs5215	11	17387083	C	T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	17408630	GRCh37	validated	
+rs5219	rs5219	11	17388025	T	A,C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	17409572	GRCh37	validated	multiallelic: several ALT alleles
+rs523349	rs523349	2	31580636	G	A,C,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	31805706	GRCh37	validated	multiallelic: several ALT alleles
+rs524952	rs524952	15	34713685	T	A,C	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	35005886	GRCh37	validated	multiallelic: several ALT alleles
+rs53576	rs53576	3	8762685	A	G,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	8804371	GRCh37	validated	multiallelic: several ALT alleles
+rs5400	rs5400	3	171014511	G	A,C,T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	170732300	GRCh37	validated	multiallelic: several ALT alleles
+rs5443	rs5443	12	6845711	C	G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	6954875	GRCh37	validated	multiallelic: several ALT alleles
+rs558269137	rs558269137	1	152312601	ACTGACTG	ACTG	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152285077	GRCh37	validated	
+rs55886062	rs55886062	1	97515787	A	C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	97981343	GRCh37	validated	multiallelic: several ALT alleles
+rs56038477	rs56038477	1	97573863	C	A,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	98039419	GRCh37	validated	multiallelic: several ALT alleles
+rs56043070	rs56043070	1	247556467	G	A,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	247719769	GRCh37	validated	multiallelic: several ALT alleles
+rs560887	rs560887	2	168906638	T	A,C,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	169763148	GRCh37	validated	multiallelic: several ALT alleles
+rs56404800	rs56404800	16	88449304	T	A,C,G	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	88515712	GRCh37	validated	multiallelic: several ALT alleles
+rs5742904	rs5742904	2	21006288	C	A,G,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	21229160	GRCh37	validated	multiallelic: several ALT alleles
+rs5743293	rs2066847	16	50729868	CCC	CC,CCCC	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	50763779	GRCh37	validated	requested rs5743293 answered by rs2066847 (dbSNP merge); multiallelic: several ALT alleles
+rs5746136	rs5746136	6	159682052	C	A,G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	160103084	GRCh37	validated	multiallelic: several ALT alleles
+rs5751876	rs5751876	22	24441333	T	C	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	24837301	GRCh37	validated	
+rs57875989	rs57875989					dbSNP esummary	2026-09-12			none				unresolved	no GRCh38 placement in dbSNP
+rs586178	rs586178	1	25420739	G	A,C	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	25747230	GRCh37	validated	multiallelic: several ALT alleles
+rs5882	rs5882	16	56982180	G	A,C	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	57016092	GRCh37	validated	multiallelic: several ALT alleles
+rs590787	rs590787	1	25303452	A	C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	25629943	GRCh37	validated	multiallelic: several ALT alleles
+rs5918	rs5918	17	47283364	T	C	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	45360730	GRCh37	validated	
+rs5989681	rs5989681	X	1614999	G	A,C	dbSNP esummary	2026-09-25	NC_000023.11	GRCh38	direct_grch38	X	1733892	GRCh37	validated	multiallelic: several ALT alleles; pseudoautosomal: dbSNP primary placement Y:1614999 (NC_000024.10); chrX placement recorded because GRCh38 callsets report PAR on X
+rs599839	rs599839	1	109279544	G	A,C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	109822166	GRCh37	validated	multiallelic: several ALT alleles
+rs601338	rs601338	19	48703417	G	A	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	49206674	GRCh37	validated	
+rs6017342	rs6017342	20	44436388	A	C,G,T	dbSNP esummary	2026-11-10	NC_000020.11	GRCh38	direct_grch38	20	43065028	GRCh37	validated	multiallelic: several ALT alleles
+rs6021270	rs6021270	20	51524725	T	C	dbSNP esummary	2026-10-14	NC_000020.11	GRCh38	direct_grch38	20	50141264	GRCh37	validated	
+rs6025	rs6025	1	169549811	C	A,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	169519049	GRCh37	validated	multiallelic: several ALT alleles
+rs602633	rs602633	1	109278889	T	A,C,G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	109821511	GRCh37	validated	multiallelic: several ALT alleles
+rs602662	rs602662	19	48703728	G	A	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	49206985	GRCh37	validated	
+rs6046	rs6046	13	113118845	G	A,C,T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	113773159	GRCh37	validated	multiallelic: several ALT alleles
+rs6058017	rs6058017	20	34269192	A	C,G,T	dbSNP esummary	2026-11-10	NC_000020.11	GRCh38	direct_grch38	20	32856998	GRCh37	validated	multiallelic: several ALT alleles
+rs6060369	rs6060369	20	35319358	T	C	dbSNP esummary	2026-09-12	NC_000020.11	GRCh38	direct_grch38	20	33907161	GRCh37	validated	
+rs6062486	rs6062486	20	63671186	G	A,T	dbSNP esummary	2026-10-14	NC_000020.11	GRCh38	direct_grch38	20	62302539	GRCh37	validated	multiallelic: several ALT alleles
+rs610932	rs610932	11	60171834	T	A,C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	59939307	GRCh37	validated	multiallelic: several ALT alleles
+rs6152	rs6152	X	67545785	G	A,T	dbSNP esummary	2026-09-12	NC_000023.11	GRCh38	direct_grch38	X	66765627	GRCh37	validated	multiallelic: several ALT alleles
+rs6166	rs6166	2	48962782	C	A,G,T	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	49189921	GRCh37	validated	multiallelic: several ALT alleles
+rs61748181	rs61748181	5	1294051	C	G,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	1294166	GRCh37	validated	multiallelic: several ALT alleles
+rs61748438	rs61748438	19	47836338	G	A,T	dbSNP esummary	2026-09-25	NC_000019.10	GRCh38	direct_grch38	19	48339595	GRCh37	validated	multiallelic: several ALT alleles
+rs61750900	rs61750900	4	68816218	G	A,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	69681936	GRCh37	validated	multiallelic: several ALT alleles
+rs61752717	rs61752717	16	3243407	T	A,C,G	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	3293407	GRCh37	validated	multiallelic: several ALT alleles
+rs61816761	rs61816761	1	152313385	G	A,C,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	152285861	GRCh37	validated	multiallelic: several ALT alleles
+rs6232	rs6232	5	96416081	T	A,C,G	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	95751785	GRCh37	validated	multiallelic: several ALT alleles
+rs6259	rs6259	17	7633209	G	A,C	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	7536527	GRCh37	validated	multiallelic: several ALT alleles
+rs6265	rs6265	11	27658369	C	A,G,T	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	27679916	GRCh37	validated	multiallelic: several ALT alleles
+rs6275	rs6275	11	113412755	A	C,G,T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	113283477	GRCh37	validated	multiallelic: several ALT alleles
+rs6280	rs6280	3	114171968	C	T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	113890815	GRCh37	validated	
+rs6295	rs6295	5	63962738	C	A,G	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	63258565	GRCh37	validated	multiallelic: several ALT alleles
+rs6311	rs6311	13	46897343	C	A,T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	47471478	GRCh37	validated	multiallelic: several ALT alleles
+rs6313	rs6313	13	46895805	G	A,C,T	dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	47469940	GRCh37	validated	multiallelic: several ALT alleles
+rs6323	rs6323	X	43731789	G	T	dbSNP esummary	2026-09-12	NC_000023.11	GRCh38	direct_grch38	X	43591036	GRCh37	validated	
+rs6347	rs6347	5	1411297	T	A,C,G	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	1411412	GRCh37	validated	multiallelic: several ALT alleles
+rs63750449	rs63750449	3	37047640	A	C,G,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	37089131	GRCh37	validated	multiallelic: several ALT alleles
+rs6413432	rs6413432	10	133535040	T	A	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	135348544	GRCh37	validated	
+rs6419573	rs6419573	2	102410643	T	C	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	103027103	GRCh37	validated	
+rs642961	rs642961	1	209815925	A	C,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	209989270	GRCh37	validated	multiallelic: several ALT alleles
+rs644242	rs644242	11	31791253	C	A,G,T	dbSNP esummary	2026-09-25	NC_000011.10	GRCh38	direct_grch38	11	31812801	GRCh37	validated	multiallelic: several ALT alleles
+rs6457617	rs6457617	6	32696074	C	A,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32663851	GRCh37	validated	multiallelic: several ALT alleles
+rs6467	rs6467	6	32039081	C	A,G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32006858	GRCh37	validated	multiallelic: several ALT alleles
+rs646776	rs646776	1	109275908	C	A,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	109818530	GRCh37	validated	multiallelic: several ALT alleles
+rs6473223	rs6473223	8	80355920	T	A,C	dbSNP esummary	2026-10-14	NC_000008.11	GRCh38	direct_grch38	8	81268155	GRCh37	validated	multiallelic: several ALT alleles
+rs6498169	rs6498169	16	11155472	G	A	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	11249329	GRCh37	validated	
+rs6511720	rs6511720	19	11091630	G	T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	11202306	GRCh37	validated	
+rs6548238	rs6548238	2	634905	T	C,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	634905	GRCh37	validated	multiallelic: several ALT alleles
+rs6551665	rs6551665	4	61873823	G	A	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	62739541	GRCh37	validated	
+rs6557168	rs6557168	6	151880066	C	T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	152201201	GRCh37	validated	
+rs6596473	rs6596473	5	139374887	G	A,C,T	dbSNP esummary	2026-09-12	NC_000005.10	GRCh38	direct_grch38	5	138710576	GRCh37	validated	multiallelic: several ALT alleles
+rs660	rs660					dbSNP esummary	2026-09-12			none				unresolved	dbsnp returned no record
+rs662	rs662	7	95308134	T	A,C,G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	94937446	GRCh37	validated	multiallelic: several ALT alleles
+rs662799	rs662799	11	116792991	G	A,C	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	116663707	GRCh37	validated	multiallelic: several ALT alleles
+rs6656401	rs6656401	1	207518704	A	G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	207692049	GRCh37	validated	multiallelic: several ALT alleles
+rs6703348	rs6703348	1	159321893	C	A,G,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	159291683	GRCh37	validated	multiallelic: several ALT alleles
+rs671	rs671	12	111803962	G	A	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	112241766	GRCh37	validated	
+rs6721961	rs6721961	2	177265309	T	A,C,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	178130037	GRCh37	validated	multiallelic: several ALT alleles
+rs6725887	rs6725887	2	202881162	T	C	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	203745885	GRCh37	validated	
+rs67376798	rs67376798	1	97082391	T	A	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	97547947	GRCh37	validated	
+rs675209	rs675209	6	7101851	T	C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	7102084	GRCh37	validated	
+rs676785	rs676785	1	25408711	G	A	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	25735202	GRCh37	validated	
+rs679620	rs679620	11	102842889	T	A,C,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	102713620	GRCh37	validated	multiallelic: several ALT alleles
+rs6815464	rs6815464	4	1316113	C	G,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	1309901	GRCh37	validated	multiallelic: several ALT alleles
+rs6822844	rs6822844	4	122588266	G	C,T	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	123509421	GRCh37	validated	multiallelic: several ALT alleles
+rs6857	rs6857	19	44888997	C	A,G,T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	45392254	GRCh37	validated	multiallelic: several ALT alleles
+rs688	rs688	19	11116926	C	T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	11227602	GRCh37	validated	
+rs6897932	rs6897932	5	35874473	C	A,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	35874575	GRCh37	validated	multiallelic: several ALT alleles
+rs6905288	rs6905288	6	43791136	G	A,C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	43758873	GRCh37	validated	multiallelic: several ALT alleles
+rs6906021	rs6906021	6	32658534	T	C	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32626311	GRCh37	validated	
+rs693	rs693	2	21009323	G	A,C,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	21232195	GRCh37	validated	multiallelic: several ALT alleles
+rs6983267	rs6983267	8	127401060	G	T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	128413305	GRCh37	validated	
+rs699	rs699	1	230710048	A	C,G,T	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	230845794	GRCh37	validated	multiallelic: several ALT alleles
+rs7032572	rs7032572	9	6172380	A	C,G	dbSNP esummary	2026-10-14	NC_000009.12	GRCh38	direct_grch38	9	6172380	GRCh37	validated	multiallelic: several ALT alleles
+rs7041	rs7041	4	71752617	A	C,G,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	72618334	GRCh37	validated	multiallelic: several ALT alleles
+rs7067496	rs7067496	Y	12720687	G	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	14832620	GRCh37	validated	
+rs7086803	rs7086803	10	112738717	G	A	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	114498476	GRCh37	validated	
+rs7127307	rs7127307	11	128317488	T	C	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	128187383	GRCh37	validated	
+rs713598	rs713598	7	141973545	C	A,G,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	141673345	GRCh37	validated	multiallelic: several ALT alleles
+rs7170869	rs7170869	15	28043602	A	G	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	28288748	GRCh37	validated	
+rs7173743	rs7173743	15	78849442	T	A,C	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	79141784	GRCh37	validated	multiallelic: several ALT alleles
+rs7176464	rs7176464	15	93047111	C	A,G,T	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	93590341	GRCh37	validated	multiallelic: several ALT alleles
+rs7178572	rs7178572	15	77454848	A	C,G	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	77747190	GRCh37	validated	multiallelic: several ALT alleles
+rs7181866	rs7181866	15	50318595	A	G	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	50610792	GRCh37	validated	
+rs7192	rs7192	6	32443869	T	C,G	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32411646	GRCh37	validated	multiallelic: several ALT alleles
+rs7203459	rs7203459	16	11136846	T	C	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	11230703	GRCh37	validated	
+rs7216389	rs7216389	17	39913696	C	T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	38069949	GRCh37	validated	
+rs7224550	rs7224550	17	22755752	T	A,C	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	22255079	GRCh37	validated	multiallelic: several ALT alleles
+rs727428	rs727428	17	7634474	T	A,C,G	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	7537792	GRCh37	validated	multiallelic: several ALT alleles
+rs7274581	rs7274581	20	56443204	T	A,C	dbSNP esummary	2026-09-12	NC_000020.11	GRCh38	direct_grch38	20	55018260	GRCh37	validated	multiallelic: several ALT alleles
+rs72921001	rs72921001	11	6868417	C	A,G	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	6889648	GRCh37	validated	multiallelic: several ALT alleles
+rs73075571	rs73075571	3	46608221	A	G	dbSNP esummary	2026-10-14	NC_000003.12	GRCh38	direct_grch38	3	46649711	GRCh37	validated	
+rs731236	rs731236	12	47844974	A	C,G,T	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	48238757	GRCh37	validated	multiallelic: several ALT alleles
+rs7359397	rs7359397	16	28874338	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	28885659	GRCh37	validated	multiallelic: several ALT alleles
+rs73598374	rs73598374	20	44651586	C	A,G,T	dbSNP esummary	2026-09-12	NC_000020.11	GRCh38	direct_grch38	20	43280227	GRCh37	validated	multiallelic: several ALT alleles
+rs738409	rs738409	22	43928847	C	A,G,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	44324727	GRCh37	validated	multiallelic: several ALT alleles
+rs7385804	rs7385804	7	100638347	C	A,G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	100235970	GRCh37	validated	multiallelic: several ALT alleles
+rs73921499	rs73921499	2	29731540	C	T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	29954406	GRCh37	validated	
+rs7412	rs7412	19	44908822	C	T	dbSNP esummary	2026-09-12	NC_000019.10	GRCh38	direct_grch38	19	45412079	GRCh37	validated	
+rs7436962	rs7436962	4	68549837	T	A,C	dbSNP esummary	2026-11-10	NC_000004.12	GRCh38	direct_grch38	4	69415555	GRCh37	validated	multiallelic: several ALT alleles
+rs744166	rs744166	17	42362183	A	C,G,T	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	40514201	GRCh37	validated	multiallelic: several ALT alleles
+rs744373	rs744373	2	127137039	A	C,G,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	127894615	GRCh37	validated	multiallelic: several ALT alleles
+rs7454108	rs7454108	6	32713706	T	C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32681483	GRCh37	validated	
+rs746467957	rs746467957	16	1912189	T	A	dbSNP esummary	2026-10-14	NC_000016.10	GRCh38	direct_grch38	16	1962190	GRCh37	validated	
+rs747650	rs747650	11	47154454	C	A,G,T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	47176005	GRCh37	validated	multiallelic: several ALT alleles
+rs74995702	rs74995702	6	32622463	A	G	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32590240	GRCh37	validated	
+rs7501331	rs7501331	16	81280891	C	T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	81314496	GRCh37	validated	
+rs7517847	rs7517847	1	67215986	T	A,C,G	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	67681669	GRCh37	validated	multiallelic: several ALT alleles
+rs7521902	rs7521902	1	22164231	C	A,G,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	22490724	GRCh37	validated	multiallelic: several ALT alleles
+rs7522462	rs7522462	1	200912467	G	A	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	200881595	GRCh37	validated	
+rs75391579	rs75391579	9	34648170	A	G	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	34648167	GRCh37	validated	
+rs7560163	rs7560163	2	150781422	C	G	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	151637936	GRCh37	validated	
+rs7570971	rs7570971	2	135080336	C	A,G,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	135837906	GRCh37	validated	multiallelic: several ALT alleles
+rs7574	rs7574	7	56176132	T	C	dbSNP esummary	2026-11-10	NC_000007.14	GRCh38	direct_grch38	7	56243825	GRCh37	validated	
+rs7574865	rs7574865	2	191099907	T	A,G	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	191964633	GRCh37	validated	multiallelic: several ALT alleles
+rs759133376	rs759133376	1	152311213	G		dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	152283689	GRCh37	validated	
+rs75932628	rs75932628	6	41161514	C	A,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	41129252	GRCh37	validated	multiallelic: several ALT alleles
+rs75961395	rs75961395	7	117509123	G	A,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117149177	GRCh37	validated	multiallelic: several ALT alleles
+rs760216249	rs760216249	6	160388073	C	A,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	160809105	GRCh37	validated	multiallelic: several ALT alleles
+rs76151636	rs76151636	13	51944145	G	A,T	dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	52518281	GRCh37	validated	multiallelic: several ALT alleles
+rs7619173	rs7619173	3	181279171	C	T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	180996959	GRCh37	validated	
+rs762551	rs762551	15	74749576	C	A,G	dbSNP esummary	2026-09-12	NC_000015.10	GRCh38	direct_grch38	15	75041917	GRCh37	validated	multiallelic: several ALT alleles
+rs763035	rs763035	6	32427068	G	A	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32394845	GRCh37	validated	
+rs763361	rs763361	18	69864406	T	A,C,G	dbSNP esummary	2026-11-10	NC_000018.10	GRCh38	direct_grch38	18	67531642	GRCh37	validated	multiallelic: several ALT alleles
+rs763780	rs763780	6	52236941	T	C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	52101739	GRCh37	validated	
+rs7639618	rs7639618	3	15174922	C	T	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	15216429	GRCh37	validated	
+rs764987358	rs764987358	8	107347040	C	A	dbSNP esummary	2026-10-14	NC_000008.11	GRCh38	direct_grch38	8	108359268	GRCh37	validated	
+rs765933558	rs765933558	3	186741532	T	A,C,G	dbSNP esummary	2026-10-14	NC_000003.12	GRCh38	direct_grch38	3	186459321	GRCh37	validated	multiallelic: several ALT alleles
+rs76763715	rs76763715	1	155235843	T	C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	155205634	GRCh37	validated	multiallelic: several ALT alleles
+rs77010898	rs77010898	7	117642566	G	A,C	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117282620	GRCh37	validated	multiallelic: several ALT alleles
+rs77036831	rs77036831					dbSNP esummary	2026-11-10			none	NT_187361.1	143119660	GRCh37	unresolved	placed on NT_187361.1 (not a primary chromosome); not addressable in a chromosome-keyed callset
+rs77086077	rs77086077	X	97330081	G	T	dbSNP esummary	2026-09-12	NC_000023.11	GRCh38	direct_grch38	X	96585080	GRCh37	validated	
+rs7720838	rs7720838	5	40486794	G	T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	40486896	GRCh37	validated	
+rs7754840	rs7754840	6	20661019	G	A,C,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	20661250	GRCh37	validated	multiallelic: several ALT alleles
+rs776746	rs776746	7	99672916	T	A,C,G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	99270539	GRCh37	validated	multiallelic: several ALT alleles
+rs7775228	rs7775228	6	32690302	T	A,C	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32658079	GRCh37	validated	multiallelic: several ALT alleles
+rs7779	rs7779	1	246767262	G	A,C,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	246930564	GRCh37	validated	multiallelic: several ALT alleles
+rs77924615	rs77924615	16	20381010	G	A	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	20392332	GRCh37	validated	
+rs77931234	rs77931234	1	75761161	A	C,G	dbSNP esummary	2026-09-12	NC_000001.11	GRCh38	direct_grch38	1	76226846	GRCh37	validated	multiallelic: several ALT alleles
+rs7799039	rs7799039	7	128238730	G	A,C	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	127878783	GRCh37	validated	multiallelic: several ALT alleles
+rs78378222	rs78378222	17	7668434	T	A,G	dbSNP esummary	2026-11-10	NC_000017.11	GRCh38	direct_grch38	17	7571752	GRCh37	validated	multiallelic: several ALT alleles
+rs7853989	rs7853989	9	133256205	G	A,C	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	136131592	GRCh37	validated	multiallelic: several ALT alleles
+rs78655421	rs78655421	7	117530975	G	A,C,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117171029	GRCh37	validated	multiallelic: several ALT alleles
+rs7892893	rs7892893	Y	8722711	C	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	8590752	GRCh37	validated	
+rs7892927	rs7892927	Y	7760859	A	G,T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	7628900	GRCh37	validated	multiallelic: several ALT alleles
+rs7902091	rs7902091	10	66838534	C	A,T	dbSNP esummary	2026-11-10	NC_000010.11	GRCh38	direct_grch38	10	68598292	GRCh37	validated	multiallelic: several ALT alleles
+rs7903146	rs7903146	10	112998590	C	G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	114758349	GRCh37	validated	multiallelic: several ALT alleles
+rs7927894	rs7927894	11	76590272	C	T	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	76301316	GRCh37	validated	
+rs7936323	rs7936323	11	76582714	G	A	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	76293758	GRCh37	validated	
+rs7946	rs7946	17	17506246	C	T	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	17409560	GRCh37	validated	
+rs7975232	rs7975232	12	47845054	C	A	dbSNP esummary	2026-11-10	NC_000012.12	GRCh38	direct_grch38	12	48238837	GRCh37	validated	
+rs79761867	rs79761867	6	80168945	G	A,C,T	dbSNP esummary	2026-11-28	NC_000006.12	GRCh38	direct_grch38	6	80878662	GRCh37	validated	multiallelic: several ALT alleles
+rs7997012	rs7997012	13	46837850	A	C,G,T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	47411985	GRCh37	validated	multiallelic: several ALT alleles
+rs80034486	rs80034486	7	117652877	C	G,T	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	117292931	GRCh37	validated	multiallelic: several ALT alleles
+rs80338685	rs80338685	3	15645224	A	C	dbSNP esummary	2026-10-06	NC_000003.12	GRCh38	direct_grch38	3	15686731	GRCh37	validated	
+rs80338686	rs80338686	3	15645468	C	A,T	dbSNP esummary	2026-09-12	NC_000003.12	GRCh38	direct_grch38	3	15686975	GRCh37	validated	multiallelic: several ALT alleles
+rs80338939	rs80338939	13	20189547	CCCCCC	CCCCC,CCCCCCC	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	20763686	GRCh37	validated	multiallelic: several ALT alleles
+rs80357906	rs80357906	17	43057063	GGG	GGGG	dbSNP esummary	2026-09-12	NC_000017.11	GRCh38	direct_grch38	17	41209080	GRCh37	validated	coordinate corrected 43057062->43057063 on 2026-09-12: the stored position did not validate against GRCh38 (REF disagreed with the assembly) while 43057063 does. Consistent with a 0-based dbSNP position written without conversion to the VCF anchor convention. Verified by reference-aware normalization, not inferred from the offset.
+rs80359550	rs80359550	13	32340301	T		dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	32914438	GRCh37	validated	
+rs8050136	rs8050136	16	53782363	C	A	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	53816275	GRCh37	validated	
+rs8052394	rs8052394	16	56639916	A	G	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	56673828	GRCh37	validated	
+rs8175347	rs3064744	2	233760234	ATATATATATATATA	ATATATATATA,ATATATATATATA,ATATATATATATATATA,ATATATATATATATATATA,ATATATATATATATATATATA,ATATATATATATATATATATATA	dbSNP esummary	2026-11-10	NC_000002.12	GRCh38	direct_grch38	2	234668880	GRCh37	validated	requested rs8175347 answered by rs3064744 (dbSNP merge); multiallelic: several ALT alleles
+rs8176719	rs8176719	9	133257521		C	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	136132909	GRCh37	validated	insertion: reference carries no base at this point, so there is no substitutable REF to validate. Representation confirmed against Ensembl REST 2026-09-12: allele_string '-/C', variant class insertion, GRCh38 9:133257522-133257521. Validated as an insertion, not as a substitution.
+rs8176743	rs8176743	9	133256028	C	A,G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	136131415	GRCh37	validated	multiallelic: several ALT alleles
+rs8176746	rs8176746	9	133255935	G	A,C,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	136131322	GRCh37	validated	multiallelic: several ALT alleles
+rs8176747	rs8176747	9	133255928	C	A,G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	136131315	GRCh37	validated	multiallelic: several ALT alleles
+rs8179021	rs8179021	Y	12906671	C	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15018582	GRCh37	validated	
+rs8192678	rs8192678	4	23814039	C	A,G,T	dbSNP esummary	2026-09-12	NC_000004.12	GRCh38	direct_grch38	4	23815662	GRCh37	validated	multiallelic: several ALT alleles
+rs823118	rs823118	1	205754444	C	A,T	dbSNP esummary	2026-11-10	NC_000001.11	GRCh38	direct_grch38	1	205723572	GRCh37	validated	multiallelic: several ALT alleles
+rs838133	rs838133	19	48756272	A	C,G,T	dbSNP esummary	2026-11-10	NC_000019.10	GRCh38	direct_grch38	19	49259529	GRCh37	validated	multiallelic: several ALT alleles
+rs855791	rs855791	22	37066896	A	C,G,T	dbSNP esummary	2026-09-12	NC_000022.11	GRCh38	direct_grch38	22	37462936	GRCh37	validated	multiallelic: several ALT alleles
+rs861539	rs861539	14	103699416	G	A,C,T	dbSNP esummary	2026-09-12	NC_000014.9	GRCh38	direct_grch38	14	104165753	GRCh37	validated	multiallelic: several ALT alleles
+rs864745	rs864745	7	28140937	T	A,C,G	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	28180556	GRCh37	validated	multiallelic: several ALT alleles
+rs869312953	rs869312953	1	64846735	G	A,C,T	dbSNP esummary	2026-10-14	NC_000001.11	GRCh38	direct_grch38	1	65312418	GRCh37	validated	multiallelic: several ALT alleles
+rs885479	rs885479	16	89919746	G	A,C,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	89986154	GRCh37	validated	multiallelic: several ALT alleles
+rs887829	rs887829	2	233759924	C	A,G,T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	234668570	GRCh37	validated	multiallelic: several ALT alleles
+rs889312	rs889312	5	56736057	C	A,T	dbSNP esummary	2026-11-10	NC_000005.10	GRCh38	direct_grch38	5	56031884	GRCh37	validated	multiallelic: several ALT alleles
+rs889957249	rs889957249	6	160718730	A	G	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	161139762	GRCh37	validated	
+rs895530	rs895530	Y	8094990	G	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	7963031	GRCh37	validated	
+rs896378	rs896378	8	22404808	T	A,C,G	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	22262321	GRCh37	validated	multiallelic: several ALT alleles
+rs909241	rs909241					dbSNP esummary	2026-09-12			none				unresolved	dbsnp returned no record
+rs909253	rs909253	6	31572536	A	C,G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	31540313	GRCh37	validated	multiallelic: several ALT alleles
+rs910873	rs910873	20	34583968	G	A,C	dbSNP esummary	2026-11-10	NC_000020.11	GRCh38	direct_grch38	20	33171772	GRCh37	validated	multiallelic: several ALT alleles
+rs916977	rs916977	15	28268218	T	A,C,G	dbSNP esummary	2026-11-10	NC_000015.10	GRCh38	direct_grch38	15	28513364	GRCh37	validated	multiallelic: several ALT alleles
+rs921451	rs921451	7	50555587	T	C	dbSNP esummary	2026-09-12	NC_000007.14	GRCh38	direct_grch38	7	50623285	GRCh37	validated	
+rs9263726	rs9263726	6	31138722	G	A,C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	31106499	GRCh37	validated	multiallelic: several ALT alleles
+rs9266772	rs9266772	6	31384336	T	A,C	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	31352113	GRCh37	validated	multiallelic: several ALT alleles
+rs9268839	rs9268839	6	32460995	A	C,G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32428772	GRCh37	validated	multiallelic: several ALT alleles
+rs9271100	rs9271100	6	32608701	T	A,C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32576478	GRCh37	validated	multiallelic: several ALT alleles
+rs9271192	rs9271192	6	32610753	C	A,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32578530	GRCh37	validated	multiallelic: several ALT alleles
+rs9272346	rs9272346	6	32636595	G	A,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	32604372	GRCh37	validated	multiallelic: several ALT alleles
+rs9273440	rs9273440	6	32659784	T	A,C	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32627561	GRCh37	validated	multiallelic: several ALT alleles
+rs9275595	rs9275595	6	32713578	T	A,C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	32681355	GRCh37	validated	multiallelic: several ALT alleles
+rs9275596	rs9275596	6	32713854	C	A,G,T	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	32681631	GRCh37	validated	multiallelic: several ALT alleles
+rs9277535	rs9277535	6	33087084	A	G	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	33054861	GRCh37	validated	
+rs9282858	rs9282858	2	31580756	C	T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	31805826	GRCh37	validated	
+rs9282861	rs1042028	16	28606193	C	T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	28617514	GRCh37	validated	requested rs9282861 answered by rs1042028 (dbSNP merge)
+rs9300039	rs9300039	11	41893816	C	A,T	dbSNP esummary	2026-11-10	NC_000011.10	GRCh38	direct_grch38	11	41915366	GRCh37	validated	multiallelic: several ALT alleles
+rs9303280	rs9303280	17	39917778	T	A,C	dbSNP esummary	2026-10-14	NC_000017.11	GRCh38	direct_grch38	17	38074031	GRCh37	validated	multiallelic: several ALT alleles
+rs9320913	rs9320913	6	98136857	C	A	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	98584733	GRCh37	validated	
+rs9331896	rs9331896	8	27610169	C	A,G,T	dbSNP esummary	2026-09-12	NC_000008.11	GRCh38	direct_grch38	8	27467686	GRCh37	validated	multiallelic: several ALT alleles
+rs9340799	rs9340799	6	151842246	A	G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	152163381	GRCh37	validated	
+rs9341273	rs9341273	Y	13479565	T	A,C,G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15591445	GRCh37	validated	multiallelic: several ALT alleles
+rs9341278	rs9341278	Y	13357844	G	A,T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15469724	GRCh37	validated	multiallelic: several ALT alleles
+rs9341296	rs9341296	Y	12910796	C	T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15022707	GRCh37	validated	
+rs9341308	rs9341308	Y	20576889	A	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	22738775	GRCh37	validated	
+rs9341313	rs9341313	Y	20579932	T	G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	22741818	GRCh37	validated	
+rs9344026	rs9344026	6	80621196	G	A,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	81330913	GRCh37	validated	multiallelic: several ALT alleles
+rs9349379	rs9349379	6	12903725	A	C,G,T	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	12903957	GRCh37	validated	multiallelic: several ALT alleles
+rs934945	rs934945	2	238246412	C	T	dbSNP esummary	2026-09-12	NC_000002.12	GRCh38	direct_grch38	2	239155053	GRCh37	validated	
+rs9378141	rs9378141	6	29970591	A	C	dbSNP esummary	2026-10-14	NC_000006.12	GRCh38	direct_grch38	6	29938368	GRCh37	validated	
+rs9379832	rs9379832	6	26185972	A	C,G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	26186200	GRCh37	validated	multiallelic: several ALT alleles
+rs9402576	rs9402576	6	134232421	A	G	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	134553559	GRCh37	validated	
+rs9420907	rs9420907	10	103916707	C	A,G,T	dbSNP esummary	2026-09-12	NC_000010.11	GRCh38	direct_grch38	10	105676465	GRCh37	validated	multiallelic: several ALT alleles
+rs943080	rs943080	6	43858890	C	A,G,T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	43826627	GRCh37	validated	multiallelic: several ALT alleles
+rs9472138	rs9472138	6	43844025	C	T	dbSNP esummary	2026-11-10	NC_000006.12	GRCh38	direct_grch38	6	43811762	GRCh37	validated	
+rs9530139	rs9530139	13	31273187	C	T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	31847324	GRCh37	validated	
+rs953413	rs953413	6	11012626	G	A,C	dbSNP esummary	2026-09-12	NC_000006.12	GRCh38	direct_grch38	6	11012859	GRCh37	validated	multiallelic: several ALT alleles
+rs9536314	rs9536314	13	33054001	T	A,G	dbSNP esummary	2026-09-12	NC_000013.11	GRCh38	direct_grch38	13	33628138	GRCh37	validated	multiallelic: several ALT alleles
+rs9543325	rs9543325	13	73342491	C	G,T	dbSNP esummary	2026-11-10	NC_000013.11	GRCh38	direct_grch38	13	73916628	GRCh37	validated	multiallelic: several ALT alleles
+rs962993	rs962993	10	9011169	C	T	dbSNP esummary	2026-10-14	NC_000010.11	GRCh38	direct_grch38	10	9053132	GRCh37	validated	
+rs964184	rs964184	11	116778201	G	C	dbSNP esummary	2026-09-12	NC_000011.10	GRCh38	direct_grch38	11	116648917	GRCh37	validated	
+rs965513	rs965513	9	97793827	A	C,G,T	dbSNP esummary	2026-09-12	NC_000009.12	GRCh38	direct_grch38	9	100556109	GRCh37	validated	multiallelic: several ALT alleles
+rs9657904	rs9657904	3	105867870	T	A,C,G	dbSNP esummary	2026-11-10	NC_000003.12	GRCh38	direct_grch38	3	105586714	GRCh37	validated	multiallelic: several ALT alleles
+rs9786043	rs9786043	Y	13360983	T	C,G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	15472863	GRCh37	validated	multiallelic: several ALT alleles
+rs9786139	rs9786139	Y	6885478	G	A,C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	6753519	GRCh37	validated	multiallelic: several ALT alleles
+rs9786153	rs9786153	Y	20577481	C	G,T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	22739367	GRCh37	validated	multiallelic: several ALT alleles
+rs9786184	rs9786184	Y	3019783	A	C,G	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	2887824	GRCh37	validated	multiallelic: several ALT alleles
+rs9786502	rs9786502	Y	19456970	T	C	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	21618856	GRCh37	validated	
+rs9786714	rs9786714	Y	7305102	A	G,T	dbSNP esummary	2026-09-12	NC_000024.10	GRCh38	direct_grch38	Y	7173143	GRCh37	validated	multiallelic: several ALT alleles
+rs9860547	rs9860547	3	188411191	G	A,T	dbSNP esummary	2026-10-14	NC_000003.12	GRCh38	direct_grch38	3	188128979	GRCh37	validated	multiallelic: several ALT alleles
+rs9923231	rs9923231	16	31096368	C	A,G,T	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	31107689	GRCh37	validated	multiallelic: several ALT alleles
+rs9929218	rs9929218	16	68787043	G	A,C	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	68820946	GRCh37	validated	multiallelic: several ALT alleles
+rs9939609	rs9939609	16	53786615	T	A	dbSNP esummary	2026-09-12	NC_000016.10	GRCh38	direct_grch38	16	53820527	GRCh37	validated	
+rs995030	rs995030	12	88496894	A	G	dbSNP esummary	2026-09-12	NC_000012.12	GRCh38	direct_grch38	12	88890671	GRCh37	validated	
+rs1059513	rs1059513	12	57095926	T	A,C,G	dbSNP esummary	2026-10-14	NC_000012.12	GRCh38	direct_grch38	12	57489709	GRCh37	validated	multiallelic: several ALT alleles
+rs11071559	rs11071559	15	60777789	C	T	dbSNP esummary	2026-10-14	NC_000015.10	GRCh38	direct_grch38	15	61069988	GRCh37	validated	
+rs143457388	rs143457388	2	31179504	T	A,G	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	31402370	GRCh37	validated	multiallelic: several ALT alleles
+rs149864795	rs149864795	2	31179541	G	A	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	31402407	GRCh37	validated	
+rs167769	rs167769	12	57109992	C	T	dbSNP esummary	2026-10-14	NC_000012.12	GRCh38	direct_grch38	12	57503775	GRCh37	validated	
+rs17513503	rs17513503	5	110810746	C	A,G	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	110146446	GRCh37	validated	multiallelic: several ALT alleles
+rs3806933	rs3806933	5	111071044	C	A,T	dbSNP esummary	2026-10-14	NC_000005.10	GRCh38	direct_grch38	5	110406742	GRCh37	validated	multiallelic: several ALT alleles
+rs61894547	rs61894547	11	76537586	C	G,T	dbSNP esummary	2026-10-14	NC_000011.10	GRCh38	direct_grch38	11	76248630	GRCh37	validated	multiallelic: several ALT alleles
+rs77569859	rs77569859	2	31188421	T	C,G	dbSNP esummary	2026-10-14	NC_000002.12	GRCh38	direct_grch38	2	31411287	GRCh37	validated	multiallelic: several ALT alleles
+rs4654748	rs4654748	1	21459575	C	A,G,T	dbSNP esummary	2026-11-30	NC_000001.11	GRCh38	direct_grch38	1	21786068	GRCh37	validated	multiallelic: several ALT alleles; added 2026-11-30 (NBPF3 re-keyed, ledger E-185) from the dbSNP esummary record (4,264 bytes, SHA-256 db40d26a4ac240c38fbfc4eea4947648fa9045acf8713e754a0c2dc39c5f3762), which agrees with the NCBI Variation API refsnp record (73,152 bytes, SHA-256 da7c885974004f375faff6019618b0f26a7e1d6939eb55c6ae9999bf1e342d88)
+rs111033313	rs111033313	7	107683453	A	C,G	dbSNP esummary	2026-11-30	NC_000007.14	GRCh38	direct_grch38	7	107323898	GRCh37	validated	multiallelic: several ALT alleles; added 2026-11-30 (P1.1b, SLC26A4 re-keyed from rs111033195) from the dbSNP esummary record (2,162 bytes, SHA-256 df9194f88f90e4b208a02bb548617caf75e43101cc6e5438d0a0586bc2a81488); refsnp record 33,893 bytes, SHA-256 f3f2fac5629b9e5129e35ec6ce39cda00b2714d5fb6f0d057264953be3c8b40e
+rs555607708	rs555607708	22	28695868	AG	A	dbSNP esummary	2026-12-01	NC_000022.11	GRCh38	direct_grch38	22	29091856	GRCh37	validated	added 2026-12-01 (RC4a re-key) from the dbSNP esummary record (3,559 bytes, SHA-256 d936f3732b404b45987b78f6ad1f035771618d302064e0b7d3b0ecb0a454b1b7); refsnp record 148,697 bytes, SHA-256 5f5af6bda5f56eadf23a043c24a7e77ebd448e467d4901db869be18a105206e3; VCF-style with the anchor base before the deleted base
+rs80338942	rs80338942	13	20189414	CA	C	dbSNP esummary	2026-12-01	NC_000013.11	GRCh38	direct_grch38	13	20763553	GRCh37	validated	added 2026-12-01 (RC4a re-key) from the dbSNP esummary record (1,891 bytes, SHA-256 bcf8e05f97d479774cceb85d03841e0eb41df36b0230393dec5389debdee81f6); refsnp record 48,944 bytes, SHA-256 0b1975fddf4b64a39271a12719f18c41cbe2fe999f7a3b92081dca4b8bbade16; VCF-style with the anchor base before the deleted base
+rs20455	rs20455	6	39357302	A	C,G,T	dbSNP esummary	2026-12-01	NC_000006.12	GRCh38	direct_grch38	6	39325078	GRCh37	validated	multiallelic: several ALT alleles; added 2026-12-01 (RC4a re-key) from the dbSNP esummary record (8,277 bytes, SHA-256 ddc66ac1e2c2c9294d177786bbd80642e5506f237da3de9239c7618ea7165d1c); refsnp record 164,642 bytes, SHA-256 57d991f73a696a16c5b5f932768e40e85e2ddbed6e4c6ff4f530e0af2e19d057
+rs1902023	rs1902023	4	68670366	A	C	dbSNP esummary	2026-12-01	NC_000004.12	GRCh38	direct_grch38	4	69536084	GRCh37	validated	added 2026-12-01 (RC4a re-key) from the dbSNP esummary record (3,778 bytes, SHA-256 a3ec6a7e91257e90bd6590b3cd765c962d7bca98afd95d003539143359fa4d26); refsnp record 56,653 bytes, SHA-256 81c5d21d15563daecd818287ede056c9635f52ed93e18676c9254b1da3c1a15d
+rs743572	rs743572	10	102837395	A	G,T	dbSNP esummary	2026-12-01	NC_000010.11	GRCh38	direct_grch38	10	104597152	GRCh37	validated	multiallelic: several ALT alleles; added 2026-12-01 (RC4a re-key) from the dbSNP esummary record (4,722 bytes, SHA-256 faa8c1937f7dac7efec982c2231369287f5366c716c4e814f5e03c8936b4f746); refsnp record 76,962 bytes, SHA-256 75ea1041689e8b7904f85d65a3245b3541fc1a6e2164439f0ca3844ab5aa3ca5
+rs2066847	rs2066847	16	50729868	CCC	CC,CCCC	dbSNP esummary	2026-12-01	NC_000016.10	GRCh38	direct_grch38	16	50763779	GRCh37	validated	multiallelic: several ALT alleles; added 2026-12-01 (RC4a re-key) from the dbSNP esummary record (4,530 bytes, SHA-256 419d258fb063dbf28c3e3533ac5916e41771949a276bf6ee8e36121ce09bd827); refsnp record 99,565 bytes, SHA-256 2e421684fa8d19b4cc8ffdcc95c68574699143657135229999f51103c5cd3f91
+rs2549513	rs2549513	16	79516830	C	A,G,T	dbSNP esummary	2026-11-10	NC_000016.10	GRCh38	direct_grch38	16	79550727	GRCh37	validated	multiallelic: several ALT alleles
+rs115232898	rs115232898	1	97699474	T	A,C	dbSNP esummary	2026-12-05	NC_000001.11	GRCh38	direct_grch38	1	98165030	GRCh37	validated	multiallelic: several ALT alleles

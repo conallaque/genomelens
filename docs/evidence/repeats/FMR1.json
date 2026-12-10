@@ -1,0 +1,96 @@
+{
+  "gene": "FMR1",
+  "disease_names": [
+    "Fragile X syndrome (FXS)",
+    "Fragile X-associated tremor/ataxia syndrome (FXTAS)",
+    "Fragile X-associated primary ovarian insufficiency (FXPOI)"
+  ],
+  "inheritance": "X-linked (full mutation: males affected; females variable by X-inactivation; premutation conveys FXTAS/FXPOI risk and risk of children with FXS)",
+  "catalog_motif": "(CGG)*",
+  "source_motif_and_strand": "Both sources count CGG repeats in the 5' UTR of FMR1 (plus strand; same string as the catalog). The standard repeat number counts all triplets including AGG interspersions (ACMG: in stable normal alleles an AGG follows every 9 or 10 CGG). The catalog's reference tract is 20 triplets (60 bp) with ONE AGG inside (CGGx10 AGG CGGx9), so catalog counts include the AGG triplet; whether EH counts across an AGG the same way was NOT verified. Catalog variant type is RareRepeat.",
+  "bands": [
+    [
+      0,
+      4,
+      "indeterminate"
+    ],
+    [
+      5,
+      44,
+      "normal"
+    ],
+    [
+      45,
+      54,
+      "intermediate"
+    ],
+    [
+      55,
+      200,
+      "premutation"
+    ],
+    [
+      201,
+      null,
+      "full_mutation"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, FMR1 Disorders (Last Update: Last Revision: May 16, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/",
+      "quote": "Normal alleles. Approximately 5-44 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, FMR1 Disorders (Last Update: Last Revision: May 16, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/",
+      "quote": "Intermediate alleles (also termed \"gray zone\" or \"borderline\"). Approximately 45-54 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: intermediate alleles do not cause FXS; about 14% are unstable and may expand into the premutation range through the mother; not known to expand to full mutations."
+    },
+    {
+      "source": "GeneReviews, FMR1 Disorders (Last Update: Last Revision: May 16, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/",
+      "quote": "Premutation alleles. Approximately 55-200 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: the upper limit is sometimes noted as about 230; both 200 and 230 are Southern-blot estimates."
+    },
+    {
+      "source": "GeneReviews, FMR1 Disorders (Last Update: Last Revision: May 16, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/",
+      "quote": "Full-mutation alleles. More than 200 CGG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Associated with aberrant FMR1 promoter hypermethylation in most cases; extensive somatic size variation in blood."
+    },
+    {
+      "source": "GeneReviews, FMR1 Disorders (Last Update: Last Revision: May 16, 2024)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1384/",
+      "quote": "it may be prudent to consider reported test results with 55 repeats as potential premutations",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter attributes this to laboratory imprecision usually stated as plus or minus 2-3 repeats."
+    },
+    {
+      "source": "ACMG Standards and Guidelines for fragile X testing, Monaghan KG, Lyon E, Spector EB, Genet Med 2013;15:575-86 (title checked against PMID)",
+      "pmid_or_url": "PMID 23765048; https://www.nature.com/articles/gim201361",
+      "quote": "The range from ~45 to ~54 repeats is intermediate",
+      "how_read": "Read directly: the full text loaded in the Browser pane (about 76k characters of article text) and the sentence was extracted verbatim."
+    },
+    {
+      "source": "ACMG Standards and Guidelines for fragile X testing, Monaghan KG, Lyon E, Spector EB, Genet Med 2013;15:575-86 (title checked against PMID)",
+      "pmid_or_url": "PMID 23765048; https://www.nature.com/articles/gim201361",
+      "quote": "Premutation alleles range from ~55 to ~200 repeats.",
+      "how_read": "Read directly: the full text loaded in the Browser pane (about 76k characters of article text) and the sentence was extracted verbatim."
+    },
+    {
+      "source": "ACMG Standards and Guidelines for fragile X testing, Monaghan KG, Lyon E, Spector EB, Genet Med 2013;15:575-86 (title checked against PMID)",
+      "pmid_or_url": "PMID 23765048; https://www.nature.com/articles/gim201361",
+      "quote": "Normal alleles have a range of ~5 to ~44 repeats.",
+      "how_read": "Read directly: the full text loaded in the Browser pane (about 76k characters of article text) and the sentence was extracted verbatim. ACMG and GeneReviews agree on all three boundaries (about 44/45, 54/55, 200). The full-mutation sentence was not captured verbatim from ACMG; GeneReviews supplies it, and ACMG's text refers to a '>200 repeats' compression product."
+    }
+  ],
+  "caveats": "A repeat count does NOT decide FMR1 disease. (1) METHYLATION: the full mutation is defined with promoter hypermethylation, which a count cannot measure; methylation mosaics and size mosaics exist (ACMG). (2) AGG INTERSPERSIONS: stability of alleles under 90 repeats, risk of size change in intermediate and small premutation alleles, and expansion to a full mutation for premutations above about 60 repeats are heavily influenced by AGG count (GeneReviews); a count has no AGG information. (3) BOUNDARIES ARE NOT SHARP: ranges are 'approximately'; lab precision is plus or minus 2-3 repeats, so a count of 55 may be a premutation. (4) X-LINKED: males are hemizygous (one allele); females have two with X-inactivation, so a female with a full mutation can be mildly or unaffected, and a female with 20 and 44 repeats can look like 35 and 59 in a PCR gel (ACMG). (5) PREMUTATION CARRIERS may themselves be affected (FXTAS risk; FXPOI in about 20% of women), unlike DM1's reproductive-only premutation. (6) Intermediate alleles do not cause FXS and are not known to expand to a full mutation in one generation, but can expand to a premutation. (7) Size mosaicism in blood is expected for full mutations (a range of several hundred repeats).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal and intermediate alleles (5-54 = up to 162 bp) are mostly within or at the edge of one read; premutations (55-200 = 165-600 bp) are beyond a read but may be within a fragment, so estimated; full mutations (over 200, typically hundreds to thousands) exceed the fragment: lower bound only (the program's own OUTSIDE_CALLER_RANGE case). Methylation and AGG interruptions are invisible to a short-read repeat caller. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "How does EH count a tract with an internal AGG (reference has one) against a pure (CGG)* graph? Not verified; this matters at the 44/45 and 54/55 boundaries.",
+    "The program cannot see methylation, so every full_mutation call is 'expansion size only'; consider labeling it so.",
+    "Open-ended top band; largest reported size not read."
+  ]
+}

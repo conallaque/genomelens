@@ -1,0 +1,183 @@
+region	rsid	period	start_ce	end_ce	mean_ce	n_people	effect_reads	reads
+Scandinavia	rs4988235	Mesolithic	-8470	-4062	-5610	55	0	32
+Scandinavia	rs4988235	Neolithic	-3907	-2071	-3034	190	0	65
+Scandinavia	rs4988235	Bronze Age	-2047	-662	-1710	42	0	12
+Scandinavia	rs4988235	Iron Age	50	600	372	15	3	8
+Scandinavia	rs4988235	Viking Age	720	1094	952	259	79	138
+Scandinavia	rs4988235	Medieval	1125	1550	1288	79	15	23
+Britain and Ireland	rs4988235	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs4988235	Neolithic	-3981	-2521	-3464	233	0	175
+Britain and Ireland	rs4988235	Beaker and Early Bronze Age	-2483	-1504	-2018	118	3	82
+Britain and Ireland	rs4988235	Middle and Late Bronze Age	-1482	-839	-1194	84	8.5	61
+Britain and Ireland	rs4988235	Iron Age	-694	308	-219	368	133	273
+Britain and Ireland	rs4988235	Roman	164	373	232	13	6	9
+Britain and Ireland	rs4988235	Early medieval	412	950	668	239	105	158
+Britain and Ireland	rs4988235	Medieval	1000	1250	1190	196	41	60
+Scandinavia	rs12913832	Mesolithic	-8470	-4062	-5610	55	32	34
+Scandinavia	rs12913832	Neolithic	-3907	-2071	-3034	190	57	74
+Scandinavia	rs12913832	Bronze Age	-2047	-662	-1710	42	10	12
+Scandinavia	rs12913832	Iron Age	50	600	372	15	10	10
+Scandinavia	rs12913832	Viking Age	720	1094	952	259	109	131
+Scandinavia	rs12913832	Medieval	1125	1550	1288	79	24	28
+Britain and Ireland	rs12913832	Mesolithic	-8596	-4340	-7381	5	3	3
+Britain and Ireland	rs12913832	Neolithic	-3981	-2521	-3464	233	55.5	170
+Britain and Ireland	rs12913832	Beaker and Early Bronze Age	-2483	-1504	-2018	118	45.5	83
+Britain and Ireland	rs12913832	Middle and Late Bronze Age	-1482	-839	-1194	84	17	53
+Britain and Ireland	rs12913832	Iron Age	-694	308	-219	368	134	274
+Britain and Ireland	rs12913832	Roman	164	373	232	13	4	7
+Britain and Ireland	rs12913832	Early medieval	412	950	668	239	136	160
+Britain and Ireland	rs12913832	Medieval	1000	1250	1190	196	46	71
+Scandinavia	rs16891982	Mesolithic	-8470	-4062	-5610	55	5	29
+Scandinavia	rs16891982	Neolithic	-3907	-2071	-3034	190	41	65
+Scandinavia	rs16891982	Bronze Age	-2047	-662	-1710	42	12	17
+Scandinavia	rs16891982	Iron Age	50	600	372	15	9	9
+Scandinavia	rs16891982	Viking Age	720	1094	952	259	146	151
+Scandinavia	rs16891982	Medieval	1125	1550	1288	79	30	30
+Britain and Ireland	rs16891982	Mesolithic	-8596	-4340	-7381	5	0	3
+Britain and Ireland	rs16891982	Neolithic	-3981	-2521	-3464	233	39	172
+Britain and Ireland	rs16891982	Beaker and Early Bronze Age	-2483	-1504	-2018	118	58	85
+Britain and Ireland	rs16891982	Middle and Late Bronze Age	-1482	-839	-1194	84	40.5	62
+Britain and Ireland	rs16891982	Iron Age	-694	308	-219	368	250	292
+Britain and Ireland	rs16891982	Roman	164	373	232	13	9	9
+Britain and Ireland	rs16891982	Early medieval	412	950	668	239	158	168
+Britain and Ireland	rs16891982	Medieval	1000	1250	1190	196	66	69
+Scandinavia	rs1426654	Mesolithic	-8470	-4062	-5610	55	6	31
+Scandinavia	rs1426654	Neolithic	-3907	-2071	-3034	190	69	73
+Scandinavia	rs1426654	Bronze Age	-2047	-662	-1710	42	18	18
+Scandinavia	rs1426654	Iron Age	50	600	372	15	12	12
+Scandinavia	rs1426654	Viking Age	720	1094	952	259	147	148
+Scandinavia	rs1426654	Medieval	1125	1550	1288	79	26	27
+Britain and Ireland	rs1426654	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs1426654	Neolithic	-3981	-2521	-3464	233	147	154
+Britain and Ireland	rs1426654	Beaker and Early Bronze Age	-2483	-1504	-2018	118	61	61
+Britain and Ireland	rs1426654	Middle and Late Bronze Age	-1482	-839	-1194	84	44	45
+Britain and Ireland	rs1426654	Iron Age	-694	308	-219	368	197	197
+Britain and Ireland	rs1426654	Roman	164	373	232	13	10	10
+Britain and Ireland	rs1426654	Early medieval	412	950	668	239	122	122
+Britain and Ireland	rs1426654	Medieval	1000	1250	1190	196	57	57
+Scandinavia	rs12203592	Mesolithic	-8470	-4062	-5610	55	26	29
+Scandinavia	rs12203592	Neolithic	-3907	-2071	-3034	190	19	82
+Scandinavia	rs12203592	Bronze Age	-2047	-662	-1710	42	1	18
+Scandinavia	rs12203592	Iron Age	50	600	372	15	0	12
+Scandinavia	rs12203592	Viking Age	720	1094	952	259	9	144
+Scandinavia	rs12203592	Medieval	1125	1550	1288	79	1	32
+Britain and Ireland	rs12203592	Mesolithic	-8596	-4340	-7381	5	2	2
+Britain and Ireland	rs12203592	Neolithic	-3981	-2521	-3464	233	27.5	163
+Britain and Ireland	rs12203592	Beaker and Early Bronze Age	-2483	-1504	-2018	118	9	69
+Britain and Ireland	rs12203592	Middle and Late Bronze Age	-1482	-839	-1194	84	19	51
+Britain and Ireland	rs12203592	Iron Age	-694	308	-219	368	58	246
+Britain and Ireland	rs12203592	Roman	164	373	232	13	2	11
+Britain and Ireland	rs12203592	Early medieval	412	950	668	239	15	141
+Britain and Ireland	rs12203592	Medieval	1000	1250	1190	196	13	72
+Scandinavia	rs12821256	Mesolithic	-8470	-4062	-5610	55	1	26
+Scandinavia	rs12821256	Neolithic	-3907	-2071	-3034	190	2	69
+Scandinavia	rs12821256	Bronze Age	-2047	-662	-1710	42	0	12
+Scandinavia	rs12821256	Iron Age	50	600	372	15	3	9
+Scandinavia	rs12821256	Viking Age	720	1094	952	259	19	122
+Scandinavia	rs12821256	Medieval	1125	1550	1288	79	3	26
+Britain and Ireland	rs12821256	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs12821256	Neolithic	-3981	-2521	-3464	233	0	142
+Britain and Ireland	rs12821256	Beaker and Early Bronze Age	-2483	-1504	-2018	118	3	51
+Britain and Ireland	rs12821256	Middle and Late Bronze Age	-1482	-839	-1194	84	4	43
+Britain and Ireland	rs12821256	Iron Age	-694	308	-219	368	22	208
+Britain and Ireland	rs12821256	Roman	164	373	232	13	1	6
+Britain and Ireland	rs12821256	Early medieval	412	950	668	239	21	127
+Britain and Ireland	rs12821256	Medieval	1000	1250	1190	196	7	50
+Scandinavia	rs1805008	Mesolithic	-8470	-4062	-5610	55	2	38
+Scandinavia	rs1805008	Neolithic	-3907	-2071	-3034	190	0	92
+Scandinavia	rs1805008	Bronze Age	-2047	-662	-1710	42	0	21
+Scandinavia	rs1805008	Iron Age	50	600	372	15	1	11
+Scandinavia	rs1805008	Viking Age	720	1094	952	259	7	159
+Scandinavia	rs1805008	Medieval	1125	1550	1288	79	6	41
+Britain and Ireland	rs1805008	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs1805008	Neolithic	-3981	-2521	-3464	233	5	183
+Britain and Ireland	rs1805008	Beaker and Early Bronze Age	-2483	-1504	-2018	118	2	83
+Britain and Ireland	rs1805008	Middle and Late Bronze Age	-1482	-839	-1194	84	0	65
+Britain and Ireland	rs1805008	Iron Age	-694	308	-219	368	14	298
+Britain and Ireland	rs1805008	Roman	164	373	232	13	0	10
+Britain and Ireland	rs1805008	Early medieval	412	950	668	239	13	179
+Britain and Ireland	rs1805008	Medieval	1000	1250	1190	196	7	81
+Scandinavia	rs1805009	Mesolithic	-8470	-4062	-5610	55	0	36
+Scandinavia	rs1805009	Neolithic	-3907	-2071	-3034	190	0	86
+Scandinavia	rs1805009	Bronze Age	-2047	-662	-1710	42	0	18
+Scandinavia	rs1805009	Iron Age	50	600	372	15	0	11
+Scandinavia	rs1805009	Viking Age	720	1094	952	259	3	151
+Scandinavia	rs1805009	Medieval	1125	1550	1288	79	0	32
+Britain and Ireland	rs1805009	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs1805009	Neolithic	-3981	-2521	-3464	233	0	176
+Britain and Ireland	rs1805009	Beaker and Early Bronze Age	-2483	-1504	-2018	118	0	91
+Britain and Ireland	rs1805009	Middle and Late Bronze Age	-1482	-839	-1194	84	0	59
+Britain and Ireland	rs1805009	Iron Age	-694	308	-219	368	2	284
+Britain and Ireland	rs1805009	Roman	164	373	232	13	0	9
+Britain and Ireland	rs1805009	Early medieval	412	950	668	239	2	175
+Britain and Ireland	rs1805009	Medieval	1000	1250	1190	196	1	64
+Scandinavia	rs1800562	Mesolithic	-8470	-4062	-5610	55	0	26
+Scandinavia	rs1800562	Neolithic	-3907	-2071	-3034	190	2	70
+Scandinavia	rs1800562	Bronze Age	-2047	-662	-1710	42	0	12
+Scandinavia	rs1800562	Iron Age	50	600	372	15	0	10
+Scandinavia	rs1800562	Viking Age	720	1094	952	259	10	121
+Scandinavia	rs1800562	Medieval	1125	1550	1288	79	3	26
+Britain and Ireland	rs1800562	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs1800562	Neolithic	-3981	-2521	-3464	233	0	152
+Britain and Ireland	rs1800562	Beaker and Early Bronze Age	-2483	-1504	-2018	118	1	65
+Britain and Ireland	rs1800562	Middle and Late Bronze Age	-1482	-839	-1194	84	9	50
+Britain and Ireland	rs1800562	Iron Age	-694	308	-219	368	25	222
+Britain and Ireland	rs1800562	Roman	164	373	232	13	2	7
+Britain and Ireland	rs1800562	Early medieval	412	950	668	239	13	135
+Britain and Ireland	rs1800562	Medieval	1000	1250	1190	196	0	54
+Scandinavia	rs174546	Mesolithic	-8470	-4062	-5610	55	3	29
+Scandinavia	rs174546	Neolithic	-3907	-2071	-3034	190	15	68
+Scandinavia	rs174546	Bronze Age	-2047	-662	-1710	42	9	13
+Scandinavia	rs174546	Iron Age	50	600	372	15	4	10
+Scandinavia	rs174546	Viking Age	720	1094	952	259	89	147
+Scandinavia	rs174546	Medieval	1125	1550	1288	79	17	26
+Britain and Ireland	rs174546	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs174546	Neolithic	-3981	-2521	-3464	233	51.5	170
+Britain and Ireland	rs174546	Beaker and Early Bronze Age	-2483	-1504	-2018	118	31	82
+Britain and Ireland	rs174546	Middle and Late Bronze Age	-1482	-839	-1194	84	29	62
+Britain and Ireland	rs174546	Iron Age	-694	308	-219	368	151	290
+Britain and Ireland	rs174546	Roman	164	373	232	13	2	10
+Britain and Ireland	rs174546	Early medieval	412	950	668	239	91	167
+Britain and Ireland	rs174546	Medieval	1000	1250	1190	196	38	68
+Scandinavia	rs7940244	Mesolithic	-8470	-4062	-5610	55	13	29
+Scandinavia	rs7940244	Neolithic	-3907	-2071	-3034	190	50	76
+Scandinavia	rs7940244	Bronze Age	-2047	-662	-1710	42	10	13
+Scandinavia	rs7940244	Iron Age	50	600	372	15	8	10
+Scandinavia	rs7940244	Viking Age	720	1094	952	259	89	131
+Scandinavia	rs7940244	Medieval	1125	1550	1288	79	22	27
+Britain and Ireland	rs7940244	Mesolithic	-8596	-4340	-7381	5	1	3
+Britain and Ireland	rs7940244	Neolithic	-3981	-2521	-3464	233	119	183
+Britain and Ireland	rs7940244	Beaker and Early Bronze Age	-2483	-1504	-2018	118	57	86
+Britain and Ireland	rs7940244	Middle and Late Bronze Age	-1482	-839	-1194	84	33	63
+Britain and Ireland	rs7940244	Iron Age	-694	308	-219	368	220	291
+Britain and Ireland	rs7940244	Roman	164	373	232	13	4	7
+Britain and Ireland	rs7940244	Early medieval	412	950	668	239	113	157
+Britain and Ireland	rs7940244	Medieval	1000	1250	1190	196	45	62
+Scandinavia	rs1050152	Mesolithic	-8470	-4062	-5610	55	1	29
+Scandinavia	rs1050152	Neolithic	-3907	-2071	-3034	190	13	73
+Scandinavia	rs1050152	Bronze Age	-2047	-662	-1710	42	2	14
+Scandinavia	rs1050152	Iron Age	50	600	372	15	5	10
+Scandinavia	rs1050152	Viking Age	720	1094	952	259	43	140
+Scandinavia	rs1050152	Medieval	1125	1550	1288	79	17	31
+Britain and Ireland	rs1050152	Mesolithic	-8596	-4340	-7381	5	0	2
+Britain and Ireland	rs1050152	Neolithic	-3981	-2521	-3464	233	28	164
+Britain and Ireland	rs1050152	Beaker and Early Bronze Age	-2483	-1504	-2018	118	11.5	71
+Britain and Ireland	rs1050152	Middle and Late Bronze Age	-1482	-839	-1194	84	15.5	60
+Britain and Ireland	rs1050152	Iron Age	-694	308	-219	368	66	245
+Britain and Ireland	rs1050152	Roman	164	373	232	13	2	11
+Britain and Ireland	rs1050152	Early medieval	412	950	668	239	56	135
+Britain and Ireland	rs1050152	Medieval	1000	1250	1190	196	26	63
+Scandinavia	rs2549794	Mesolithic	-8470	-4062	-5610	55	16	25
+Scandinavia	rs2549794	Neolithic	-3907	-2071	-3034	190	37	69
+Scandinavia	rs2549794	Bronze Age	-2047	-662	-1710	42	5	14
+Scandinavia	rs2549794	Iron Age	50	600	372	15	3	9
+Scandinavia	rs2549794	Viking Age	720	1094	952	259	55	137
+Scandinavia	rs2549794	Medieval	1125	1550	1288	79	10	32
+Britain and Ireland	rs2549794	Mesolithic	-8596	-4340	-7381	5	2	3
+Britain and Ireland	rs2549794	Neolithic	-3981	-2521	-3464	233	43	114
+Britain and Ireland	rs2549794	Beaker and Early Bronze Age	-2483	-1504	-2018	118	7.5	31
+Britain and Ireland	rs2549794	Middle and Late Bronze Age	-1482	-839	-1194	84	10	22
+Britain and Ireland	rs2549794	Iron Age	-694	308	-219	368	25	85
+Britain and Ireland	rs2549794	Roman	164	373	232	13	4	9
+Britain and Ireland	rs2549794	Early medieval	412	950	668	239	30	70
+Britain and Ireland	rs2549794	Medieval	1000	1250	1190	196	21	45

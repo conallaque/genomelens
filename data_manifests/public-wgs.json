@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "unverified-wgs-30x",
+  "title": "Unverified 30x whole-genome VCF (public status not established)",
+  "expected_filename": "unverified-wgs-30x.snp-indel.genome.vcf.gz",
+  "companion_files": [
+    "unverified-wgs-30x.snp-indel.genome.vcf.gz.tbi"
+  ],
+  "classification": "optional_external_benchmark",
+  "public_status": "operator_attested",
+  "public_status_detail": "NOT verifiable from the file. Carried forward verbatim in substance from benchmarks/2026-09-10-wgs-run-01/MANIFEST.md, which recorded that a full VCF header scan found ZERO public-cohort identifiers: no PGP, Harvard, 'Personal Genome', huXXXXXX participant id, openhumans, Coriell, GIAB, NA#####, HG00#, consent statement, accession or DOI. 'PGP' appears only in the filename, not in the file. The only in-file provenance is the sequencing/analysis provider and an opaque per-customer sample id. Any public release of results derived from this genome rests on the operator's external listing, not on in-file evidence.",
+  "reference_build": "GRCh38.p13",
+  "caller": "bcftools mpileup + call, v1.11+htslib-1.11 (-g 0,100 -a AD,DP -Q 5)",
+  "sequencing_provider": "a commercial sequencing provider (30x WGS)",
+  "sample_label": "public-wgs-30x",
+  "sample_label_note": "Neutral label. The provider-assigned per-customer sample id IS recorded locally in benchmarks/2026-09-10-wgs-run-01/MANIFEST.md (gitignored) and is deliberately NOT tracked here: it is a customer identifier at a consumer sequencing service, and version control is the wrong place for it.",
+  "source_note": "Obtained from a publicly available listing; the exact URL was not recoverable from local metadata and is NOT guessed here. No automatic download is configured or attempted.",
+  "auto_download": false,
+  "substitutable": false,
+  "substitutable_note": "Its per-locus tests are withheld from this release; no value from this file is published.",
+  "needed_by": [
+    "tests/unit/test_reads_layer.py::test_real_unrelated_pair_is_called_a_mismatch (1 test)"
+  ],
+  "coverage_status": "SKIPPED_NOT_ELIGIBLE",
+  "coverage_status_note": "The tests under `needed_by` CANNOT RUN and are not coverage this suite has. resolve_public_benchmark refuses this fixture for unverified provenance before it reaches the filesystem, so the skip is constant and installing the file does not change it. `needed_by` records what the fixture WOULD enable if its public origin were ever established; it is not a claim about the current suite. core.benchmarks.coverage_report() computes this rather than restating it, so the two cannot drift."
+}

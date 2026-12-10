@@ -1,0 +1,54 @@
+{
+ "analog_markers": 166703,
+ "built": "2026-12-03",
+ "by_population": {
+  "CEU": {
+   "median_f_ge_1_5mb": 0.0089,
+   "median_f_roh": 0.022,
+   "n": 99
+  },
+  "FIN": {
+   "median_f_ge_1_5mb": 0.0146,
+   "median_f_roh": 0.0297,
+   "n": 99
+  },
+  "GBR": {
+   "median_f_ge_1_5mb": 0.0102,
+   "median_f_roh": 0.0244,
+   "n": 91
+  },
+  "IBS": {
+   "median_f_ge_1_5mb": 0.0097,
+   "median_f_roh": 0.0223,
+   "n": 107
+  },
+  "TSI": {
+   "median_f_ge_1_5mb": 0.0078,
+   "median_f_roh": 0.0207,
+   "n": 107
+  }
+ },
+ "check": "NA12878 (one of the 503): total F_ROH 0.0287 on the analog, 0.0348 on the production path in the smoke runs (GRCh38 backbone, DRAGEN callset)",
+ "label": "Calculated from published data (1000 Genomes phase 3 EUR, n=503)",
+ "method": "bcftools roh (pysam 1.23.1, -G30 --AF-tag AF) on an analog of data/roh_backbone built by its own rule (biallelic SNVs, 0.1 < AF < 0.9, >= 15 kb apart) from the 1000 Genomes phase 3 GRCh37 genotypes of the 503 EUR samples; runs cut at marker gaps over 1 Mb and kept from 1 Mb, as risk/roh_hmm.py does",
+ "metric": "F_ROH from runs of at least 1.5 Mb",
+ "old_rule": {
+  "metric": "total F_ROH (runs >= 1 Mb)",
+  "share_above": {
+   "CEU": 0.737,
+   "FIN": 0.98,
+   "GBR": 0.89,
+   "IBS": 0.72,
+   "TSI": 0.598
+  },
+  "threshold": 0.02
+ },
+ "production_backbone_markers": 168832,
+ "share_above": {
+  "fin": 0.505,
+  "outbred_eur": 0.101
+ },
+ "source": "validation-public/roh-calib (roh_tier_calibration.py, per_sample.json)",
+ "threshold": 0.0146,
+ "threshold_rule": "90th percentile of the 404 outbred EUR genomes (CEU, GBR, IBS, TSI); Finland (FIN, a founder population) as the comparison"
+}

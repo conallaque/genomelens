@@ -1,0 +1,1190 @@
+{
+ "_meta": {
+  "unit": "CHIP driver genes and the variant classes that count as putative driver",
+  "date_read": "2026-11-07",
+  "headline": "The two most explicit, readable rule sets for \"putative driver\" are the ARCH-PD rules in Abelson 2018 and the near-identical but longer rules in Jakobsen 2024. Both come from AML-focused curation, not from the Jaiswal/Bick CHIP consensus. The Jaiswal 2014, Genovese 2014, Jaiswal 2017 and Bick 2020 gene/variant lists live in supplementary files that I could not open (the PMC supplement server returned a CAPTCHA to scripted requests, which I did not bypass). The Vlasschaert 2023 consensus gene list is behind a paywalled full text (PMC record has no readable body): NOT FOUND.",
+  "brief_pmid_correction": "Brief gave PMID 33177708 for Bick 2020; that is Chen MB et al. (Nature 2020, \"Persistent transcriptional programmes are associated with remote memory\"). Bick 2020 = PMID 33057201 (PMC7944936).",
+  "sources_status": {
+   "Jaiswal 2014 PMID 25426837": "main text read (PMC4306669); supplement with the 160-gene list not read; text says \"we limited our examination to variants that had been described previously in the literature in 160 recurrently mutated candidate genes in myeloid and lymphoid cancers\"",
+   "Genovese 2014 PMID 25426838": "main text read (PMC4290021); supplement not read",
+   "Jaiswal 2017 PMID 28636844": "main text read (PMC6717509); supplement not read",
+   "Steensma 2015 PMID 25931582": "abstract only (PMC record has no readable body); defines the concept, no gene list expected",
+   "Bick 2020 PMID 33057201": "main text read (PMC7944936); the \"pre-specified list of leukemogenic driver mutations\" is in supplementary tables I could not open",
+   "Vlasschaert 2023 PMID 36652671": "abstract only; consensus gene list NOT FOUND",
+   "Abelson 2018 PMID 29988082": "full text read (PMC6485381), source of rule set A",
+   "Jakobsen 2024 PMID 38917807": "full text read (PMC11512683), source of rule set B",
+   "McKerrell 2015 PMID 25732814": "full text read (PMC4542313), source of Table 1 hot spots"
+  },
+  "owner_attested_needed": "To complete the list the owner would need to read: Jaiswal 2014 supplement (160 genes and variants), Bick 2020 supplementary tables (pre-specified CHIP variant list, gene list), and Vlasschaert 2023 (consensus gene list and filters). Until then nothing from those documents is entered here; if the owner supplies it, label it exactly \"owner-attested\".",
+  "caution_cosmic": "Rules 6 to 8 in both rule sets depend on COSMIC occurrence counts. COSMIC has its own license terms for commercial use; they were not checked here. The program cannot apply those three rules without a COSMIC-derived table, so the explicit gene/position rules above are the usable core.",
+  "caution_scope": "These rules were written to flag leukemogenic drivers in blood or marrow. Whether each gene belongs to the Jaiswal/Bick CHIP gene list could not be verified, except that Bick 2020 names DNMT3A, TET2, ASXL1, PPM1D, JAK2, SF3B1, SRSF2 and TP53 as its eight most frequent genes.",
+  "no_numbers_from_memory": "No gene, codon or range in this file was filled from memory; every entry traces to one of the nine sources above, and the verbatim rule blocks are included so each can be checked."
+ },
+ "rule_sets": {
+  "A_Abelson2018_ARCH_PD": {
+   "source": "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+   "verbatim": "Variants were annotated as likely driver events if they fulfilled any of the following criteria: 1) Truncating mutations (nonsense, essential splice site or frameshift indel) in the following genes implicated in AML pathogenesis by loss-of-function: NF1 , DNMT3A , TET2 , IKZF1 , RAD21 , WT1 , KMT2D , SH2B3 , TP53 , CEBPA , ASXL1 , RUNX1 , BCOR , KDM6A , STAG2 , PHF6 , KMT2C . 2) Truncating variants in CALR exon 9. 3) JAK2 V617F 4) FLT3 ITD 5) Non-synonymous variants at the following hotspot residues: CBL E366, L380, C384, C404, R420, C396 DNMT3A R882 FLT3 D835 IDH1 R132 IDH2 R172, R140 KIT W557, V559, D816 KRAS A146, Q61, G13, G12 MPL W515 NRAS Q61, G12, G13 SF3B1 K700, K666 SRSF2 P95 U2AF1 Q157, R156, S34 6) Non-synonymous variants reported at least 10 times in COSMIC with VAF < 42% and population allele frequency < 0.003. 7) Non-synonymous variants clustering within a functionally validated locus or within 4 amino acids of a hotspot variant with population allele frequency < 0.003 and VAF < 42%. 8) Non-synonymous variants reported in COSMIC > 100 times with population allele frequency < 0.003 regardless of VAF.",
+   "note": "Abelson 2018 says these were \"previously described and used to define ARCH-PD\" (age-related clonal hematopoiesis, putative driver)."
+  },
+  "B_Jakobsen2024": {
+   "source": "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods",
+   "verbatim": "Variants were annotated as pathogenic driver mutations using the following criteria: 1. Truncating mutations (nonsense, splice site or frameshift indel) in the following genes: DNMT3A , TET2 , ASXL1 , NF1 , IKZF1 , RAD21 , WT1 , KMT2D , SH2B3 , TP53 , CEBPA , RUNX1 , BCOR , KDM6A , STAG2 , PHF6 , KMT2C , KMT2E , PPM1D , ATRX , EZH2 , CREBBP , NOTCH1 , CUX1 and ZRSR2 . 2. Non-synonymous variants at the following hotspot residues: CBL E366, L380, C384, C396, C404 and R420; DNMT3A R882; FLT3 D835; IDH1 R132; IDH2 R140 and R172; JAK2 V617F; KIT W557, V559 and D816; KRAS G12, G13, Q61 and A146; MPL W515; NRAS G12, G13 and Q61; SF3B1 K666 and K700; SRSF2 P95; U2AF1 S34, R156 and Q157. 3. Non-synonymous variants occurring within the following residues of DNMT3A : p.292-350, p.482-614 and p.634-912; TET2 : p.1104-1481 and p.1843-2002; or NOTCH1 : p.1574-1620, p.1671-1721. 4. Truncating variants in CALR exon 9. 5. FLT3 internal tandem duplications. 6. Non-synonymous variants reported at least 10 times in COSMIC with VAF < 0.4. 7. Non-synonymous variants falling within an annotated InterPro domain with VAF < 0.4. 8. Non-synonymous variants reported in COSMIC > 100 times. If a variant did not meet these criteria, it was annotated as a variant of unknown significance (VUS).",
+   "note": "Applied there to bone marrow at VAF of 0.01 or more (\"Samples were annotated as having CH based on the presence of at least one driver mutation in bone marrow sequencing at VAF ≥ 0.01\")."
+  },
+  "C_McKerrell2015_table1_hotspot_codons": {
+   "source": "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)",
+   "codons": {
+    "DNMT3A": "R882",
+    "JAK2": "V617",
+    "NPM1": "L287",
+    "SRSF2": "P95",
+    "SF3B1": "K666 and K700",
+    "IDH1": "R132",
+    "IDH2": "R140 and R172",
+    "KRAS": "G12",
+    "NRAS": "G12 and Q61",
+    "KIT": "D816",
+    "FLT3": "D835 and N676"
+   },
+   "detection": "McKerrell: \"This reliably detected mutation-associated circulating blood cell clones with a variant allele fraction (VAF) ≥ 0.008\" (the paper gives this as 0.8%)."
+  },
+  "D_Bick2020": {
+   "source": "Bick 2020 (Nature 586:763-768, PMID 33057201)",
+   "statements": [
+    "We identified CHIP carriers on the basis of a pre-specified list of leukemogenic driver mutations",
+    "Samples were annotated as having CHIP if the Mutect2 output contained one or more of a pre-specified list of putative CHIP variants as previously described , () at a VAF >2%.",
+    "Capture probes were designed to tile all coding exons (+/− 5 bp) for 12 of the mostly highly prevalent CHIP genes plus four recurrent mutation hotspots, totaling 44.5 kb."
+   ],
+   "list": "not found (supplementary tables not readable)"
+  },
+  "E_Jaiswal2014": {
+   "source": "Jaiswal 2014 (NEJM 371:2488-2498, PMID 25426837)",
+   "statements": [
+    "we limited our examination to variants that had been described previously in the literature in 160 recurrently mutated candidate genes in myeloid and lymphoid cancers",
+    "The majority of the variants occurred in three genes: DNMT3A, TET2, and ASXL1."
+   ],
+   "list": "not found (supplement not readable)"
+  },
+  "F_Jaiswal2017": {
+   "source": "Jaiswal 2017 (NEJM 377:111-121, PMID 28636844)",
+   "statements": [
+    "Mutations in DNMT3A, TET2, ASXL1, and JAK2 were each individually associated with coronary heart disease."
+   ],
+   "list": "not found"
+  },
+  "G_Vlasschaert2023": {
+   "source": "Vlasschaert C et al., Blood 2023;141:2214-2223, PMID 36652671, DOI 10.1182/blood.2022018825",
+   "statements": [
+    "We present a stepwise method that combines filtering based on sequencing metrics, variant annotation, and population-based associations to increase the accuracy of CHIP calls."
+   ],
+   "list": "NOT FOUND (full text not readable); the consensus gene list cannot be reproduced here"
+  }
+ },
+ "genes": [
+  {
+   "gene": "ASXL1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [
+    "Bick 2020: \"ASXL1 CHIP mutations, which are exclusively loss-of-function single nucleotide stop-gain mutations or frameshift mutations\". The PMC text of Jaiswal 2014 also says only part of ASXL1 exon 12 (about 50% of its mutations) had poor coverage depth in that exome study.",
+    "Genovese 2014: \"the somatic mutations observed in DNMT3A, TET2, ASXL1, and PPM1D had a strong tendency to disrupt gene protein-coding sequences by introducing a frame-shift, nonsense, or splice-site disruption\".",
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\"."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "ATRX",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "BCOR",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "CALR",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "truncating variants in exon 9 only"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": "not applicable (CALR exon 9 truncation only; GNB1 and NPM1 appear only in single-source screens)",
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "CBL",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "E366",
+      "L380",
+      "C384",
+      "C396",
+      "C404",
+      "R420"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "CEBPA",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "CREBBP",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "CUX1",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "DNMT3A",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "R882"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "B only",
+     "classes": [
+      "non-synonymous within protein ranges"
+     ],
+     "positions": [
+      "p.292-350",
+      "p.482-614",
+      "p.634-912"
+     ],
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "R882"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [
+    "Genovese 2014: \"the somatic mutations observed in DNMT3A, TET2, ASXL1, and PPM1D had a strong tendency to disrupt gene protein-coding sequences by introducing a frame-shift, nonsense, or splice-site disruption\".",
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\"."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "EZH2",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "FLT3",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "D835"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "internal tandem duplication (ITD)"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "D835 and N676"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [
+    "FLT3 N676 appears only in the McKerrell screen."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "GNB1",
+   "rules": [
+    {
+     "rule_set": "Arends 2024 (Leukemia 38:1378-1389, PMID 38637689)",
+     "classes": [
+      "recurrent hotspot retained"
+     ],
+     "positions": [
+      "K57E"
+     ],
+     "sources": [
+      "Arends 2024 Methods: \"Highly recurrent single nucleotide variants ( DNMT3A codon R882, GNB1 K57E, JAK2 V617F, SF3B1 codons K666 and K700, SFRS2 codon P95, and U2AF1 codons S34 and Q157) were retained.\""
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": "not applicable (CALR exon 9 truncation only; GNB1 and NPM1 appear only in single-source screens)",
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": false
+  },
+  {
+   "gene": "IDH1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "R132"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "R132"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "IDH2",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "R140",
+      "R172"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "R140 and R172"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "IKZF1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "JAK2",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "V617F"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "Abelson lists it as the single criterion \"JAK2 V617F\"; Jakobsen lists it as a hotspot residue. Only V617F; no other JAK2 change counts under these rules."
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "V617"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\".",
+    "Genovese 2014 names JAK2 p.V617F, DNMT3A p.R882H and SF3B1 p.K700E as the commonest recurring changes: \"including JAK2 mutation p.V617F in 24 participants, DNMT3A mutation p.R882H in 15 participants, and SF3B1 mutation p.K700E in 9 participants.\""
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "KDM6A",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "KIT",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "W557",
+      "V559",
+      "D816"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "D816"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "KMT2C",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "KMT2D",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "KMT2E",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "KRAS",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "G12",
+      "G13",
+      "Q61",
+      "A146"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "G12"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "MPL",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "W515"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "NF1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "NOTCH1",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    },
+    {
+     "rule_set": "B only",
+     "classes": [
+      "non-synonymous within protein ranges"
+     ],
+     "positions": [
+      "p.1574-1620",
+      "p.1671-1721"
+     ],
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "NPM1",
+   "rules": [
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "L287"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": "not applicable (CALR exon 9 truncation only; GNB1 and NPM1 appear only in single-source screens)",
+   "notes": [
+    "NPM1 L287 was screened by McKerrell 2015; McKerrell reports that \"no samples with NPM1 mutations of VAF ≥ 0.008 were identified\". NPM1 is not in the Abelson or Jakobsen rules."
+   ],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": false
+  },
+  {
+   "gene": "NRAS",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "G12",
+      "G13",
+      "Q61"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "G12 and Q61"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "PHF6",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "PPM1D",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [
+    "Genovese 2014: \"Of the 15 protein-truncating mutations observed in PPM1D, 12 occurred in the last exon, which is also the site of protein-truncating mutations described in patients with cancer.\" Bick 2020 names PPM1D among the eight most frequent CHIP genes.",
+    "Genovese 2014: \"the somatic mutations observed in DNMT3A, TET2, ASXL1, and PPM1D had a strong tendency to disrupt gene protein-coding sequences by introducing a frame-shift, nonsense, or splice-site disruption\".",
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\"."
+   ],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "RAD21",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "RUNX1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "SF3B1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "K666",
+      "K700"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "K666 and K700"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\"."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "SH2B3",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "SRSF2",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "P95"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "McKerrell 2015 Table 1 (hot spot codons interrogated)",
+     "classes": [
+      "hot-spot codon screened"
+     ],
+     "positions": [
+      "P95"
+     ],
+     "sources": [
+      "McKerrell 2015 (Cell Rep 10:1239-1245, PMID 25732814, DOI 10.1016/j.celrep.2015.02.005): Table 1, hot spots interrogated (a screening design, not a CHIP definition)"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\"."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "STAG2",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "TET2",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    },
+    {
+     "rule_set": "B only",
+     "classes": [
+      "non-synonymous within protein ranges"
+     ],
+     "positions": [
+      "p.1104-1481",
+      "p.1843-2002"
+     ],
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [
+    "Genovese 2014: \"the somatic mutations observed in DNMT3A, TET2, ASXL1, and PPM1D had a strong tendency to disrupt gene protein-coding sequences by introducing a frame-shift, nonsense, or splice-site disruption\".",
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\"."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "TP53",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [
+    "Named among the eight most frequent genes in Bick 2020: \">75% of these CHIP mutations were in one of three genes, DNMT3A, TET2, and ASXL1. Approximately 15% of these CHIP mutations were in the five next most frequent genes (PPM1D, JAK2, SF3B1, SRSF2 and TP53\".",
+    "Abelson 2018: TP53 hazard ratio for AML progression 12.5 (95% CI 5.0-160.5); see risk.json."
+   ],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "U2AF1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "non-synonymous (missense) at the listed residues only"
+     ],
+     "positions": [
+      "S34",
+      "R156",
+      "Q157"
+     ],
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": true,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "WT1",
+   "rules": [
+    {
+     "rule_set": "A+B",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "essential/canonical splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Abelson 2018 (Nature 559:400-404, PMID 29988082, DOI 10.1038/s41586-018-0317-6): \"ARCH-PD\" driver curation rules, Methods section 4",
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ]
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": true,
+   "in_Jakobsen_B": true
+  },
+  {
+   "gene": "ZRSR2",
+   "rules": [
+    {
+     "rule_set": "B only",
+     "classes": [
+      "nonsense",
+      "frameshift indel",
+      "splice site"
+     ],
+     "positions": null,
+     "sources": [
+      "Jakobsen 2024 (Cell Stem Cell 31:1127-1144, PMID 38917807): \"Annotation of pathogenic driver variants\" Methods"
+     ],
+     "note": "not in the Abelson 2018 truncating list"
+    }
+   ],
+   "counted_only_at_hotspots": false,
+   "notes": [],
+   "in_ARCH_PD_A": false,
+   "in_Jakobsen_B": true
+  }
+ ]
+}

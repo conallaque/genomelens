@@ -1,0 +1,356 @@
+{
+ "_about": "Pairwise linkage disequilibrium (r2) between the variants of each PheWAS trait model (risk/phewas.py::PHEWAS_TRAITS) that sit within 500 kb of each other, in the European group of 1000 Genomes phase 3, and the decision of the rule below (E-101 and E-061: a locus is counted once). Aggregate r2 and counts only; no genotype is stored.",
+ "rule": {
+  "edge_r2_in": "EUR",
+  "edge_r2_at_least": 0.5,
+  "partial_r2_from": 0.2,
+  "kept": "the member with the largest absolute effect (beta in the trait's own units); ties go to the first in the trait's order"
+ },
+ "source": {
+  "samples": "IGSR 1000 Genomes phase 3, 2,504 samples, phased (Nature 2015, PMID 26432245), GRCh38 liftover release 20190312; the European group (503) by the pedigree file's superpopulation",
+  "how": "tabix range requests of https://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data_collections/1000_genomes_project/release/20190312_biallelic_SNV_and_INDEL/ALL.chr<N>.shapeit2_integrated_snvindels_v2a_27022019.GRCh38.phased.vcf.gz; r2 is the squared Pearson correlation of the 0/1/2 allele counts; a record is matched by position and alleles from the registry",
+  "measured": "2026-11-25"
+ },
+ "pairs": [
+  {
+   "trait": "LDL cholesterol",
+   "a": "rs646776",
+   "b": "rs599839",
+   "beta_a": 0.1,
+   "beta_b": 0.11,
+   "distance": 3636,
+   "r2_eur": 0.947,
+   "n_eur": 503
+  },
+  {
+   "trait": "LDL cholesterol",
+   "a": "rs11591147",
+   "b": "rs11206510",
+   "beta_a": -0.5,
+   "beta_b": 0.1,
+   "distance": 9608,
+   "r2_eur": 0.05,
+   "n_eur": 503
+  },
+  {
+   "trait": "LDL cholesterol",
+   "a": "rs429358",
+   "b": "rs7412",
+   "beta_a": 0.2,
+   "beta_b": -0.3,
+   "distance": 138,
+   "r2_eur": 0.001,
+   "n_eur": 503
+  },
+  {
+   "trait": "HDL cholesterol",
+   "a": "rs5882",
+   "b": "rs1864163",
+   "beta_a": 0.13,
+   "beta_b": 0.07,
+   "distance": 18859,
+   "r2_eur": 0.127,
+   "n_eur": 503
+  },
+  {
+   "trait": "Triglycerides",
+   "a": "rs2954029",
+   "b": "rs17321515",
+   "beta_a": 0.06,
+   "beta_b": 0.04,
+   "distance": 4563,
+   "r2_eur": 0.957,
+   "n_eur": 503
+  },
+  {
+   "trait": "Lipoprotein(a)",
+   "a": "rs10455872",
+   "b": "rs3798220",
+   "beta_a": 0.55,
+   "beta_b": 0.5,
+   "distance": 48981,
+   "r2_eur": 0.003,
+   "n_eur": 503
+  },
+  {
+   "trait": "Fasting glucose",
+   "a": "rs10830963",
+   "b": "rs1387153",
+   "beta_a": 0.07,
+   "beta_b": 0.07,
+   "distance": 34882,
+   "r2_eur": 0.719,
+   "n_eur": 503
+  },
+  {
+   "trait": "HbA1c (predicted)",
+   "a": "rs10830963",
+   "b": "rs1387153",
+   "beta_a": 0.06,
+   "beta_b": 0.05,
+   "distance": 34882,
+   "r2_eur": 0.719,
+   "n_eur": 503
+  },
+  {
+   "trait": "Body Mass Index (BMI)",
+   "a": "rs9939609",
+   "b": "rs1421085",
+   "beta_a": 0.1,
+   "beta_b": 0.1,
+   "distance": 19573,
+   "r2_eur": 0.929,
+   "n_eur": 503
+  },
+  {
+   "trait": "Body Mass Index (BMI)",
+   "a": "rs9939609",
+   "b": "rs8050136",
+   "beta_a": 0.1,
+   "beta_b": 0.09,
+   "distance": 4252,
+   "r2_eur": 0.993,
+   "n_eur": 503
+  },
+  {
+   "trait": "Body Mass Index (BMI)",
+   "a": "rs1421085",
+   "b": "rs8050136",
+   "beta_a": 0.1,
+   "beta_b": 0.09,
+   "distance": 15321,
+   "r2_eur": 0.929,
+   "n_eur": 503
+  },
+  {
+   "trait": "Body Mass Index (BMI)",
+   "a": "rs17782313",
+   "b": "rs2229616",
+   "beta_a": 0.07,
+   "beta_b": -0.08,
+   "distance": 188179,
+   "r2_eur": 0.002,
+   "n_eur": 503
+  },
+  {
+   "trait": "Height",
+   "a": "rs143384",
+   "b": "rs6060369",
+   "beta_a": 0.1,
+   "beta_b": 0.07,
+   "distance": 118618,
+   "r2_eur": 0.786,
+   "n_eur": 503
+  },
+  {
+   "trait": "C-Reactive Protein",
+   "a": "rs1800795",
+   "b": "rs2069837",
+   "beta_a": 0.1,
+   "beta_b": 0.05,
+   "distance": 1382,
+   "r2_eur": 0.087,
+   "n_eur": 503
+  },
+  {
+   "trait": "25-OH Vitamin D",
+   "a": "rs2282679",
+   "b": "rs7041",
+   "beta_a": -0.13,
+   "beta_b": -0.06,
+   "distance": 9951,
+   "r2_eur": 0.433,
+   "n_eur": 503
+  },
+  {
+   "trait": "25-OH Vitamin D",
+   "a": "rs2282679",
+   "b": "rs4588",
+   "beta_a": -0.13,
+   "beta_b": -0.06,
+   "distance": 9940,
+   "r2_eur": 0.983,
+   "n_eur": 503
+  },
+  {
+   "trait": "25-OH Vitamin D",
+   "a": "rs7041",
+   "b": "rs4588",
+   "beta_a": -0.06,
+   "beta_b": -0.06,
+   "distance": 11,
+   "r2_eur": 0.434,
+   "n_eur": 503
+  },
+  {
+   "trait": "Iron / ferritin",
+   "a": "rs1800562",
+   "b": "rs1799945",
+   "beta_a": 0.3,
+   "beta_b": 0.1,
+   "distance": 1962,
+   "r2_eur": 0.005,
+   "n_eur": 503
+  },
+  {
+   "trait": "Testosterone (men)",
+   "a": "rs727428",
+   "b": "rs1799941",
+   "beta_a": 0.1,
+   "beta_b": -0.1,
+   "distance": 4369,
+   "r2_eur": 0.223,
+   "n_eur": 503
+  },
+  {
+   "trait": "Testosterone (men)",
+   "a": "rs727428",
+   "b": "rs6259",
+   "beta_a": 0.1,
+   "beta_b": -0.08,
+   "distance": 1265,
+   "r2_eur": 0.158,
+   "n_eur": 503
+  },
+  {
+   "trait": "Testosterone (men)",
+   "a": "rs1799941",
+   "b": "rs6259",
+   "beta_a": -0.1,
+   "beta_b": -0.08,
+   "distance": 3104,
+   "r2_eur": 0.03,
+   "n_eur": 503
+  },
+  {
+   "trait": "SHBG",
+   "a": "rs1799941",
+   "b": "rs6259",
+   "beta_a": 0.2,
+   "beta_b": 0.16,
+   "distance": 3104,
+   "r2_eur": 0.03,
+   "n_eur": 503
+  },
+  {
+   "trait": "Smoking initiation",
+   "a": "rs1051730",
+   "b": "rs16969968",
+   "beta_a": 0.1,
+   "beta_b": 0.1,
+   "distance": 11414,
+   "r2_eur": 0.988,
+   "n_eur": 503
+  },
+  {
+   "trait": "Parental lifespan (proxy)",
+   "a": "rs429358",
+   "b": "rs7412",
+   "beta_a": -0.1,
+   "beta_b": 0.05,
+   "distance": 138,
+   "r2_eur": 0.001,
+   "n_eur": 503
+  }
+ ],
+ "clusters": {
+  "LDL cholesterol": [
+   {
+    "members": [
+     "rs646776",
+     "rs599839"
+    ],
+    "kept": "rs599839",
+    "dropped": [
+     "rs646776"
+    ]
+   }
+  ],
+  "Triglycerides": [
+   {
+    "members": [
+     "rs2954029",
+     "rs17321515"
+    ],
+    "kept": "rs2954029",
+    "dropped": [
+     "rs17321515"
+    ]
+   }
+  ],
+  "Fasting glucose": [
+   {
+    "members": [
+     "rs10830963",
+     "rs1387153"
+    ],
+    "kept": "rs10830963",
+    "dropped": [
+     "rs1387153"
+    ]
+   }
+  ],
+  "HbA1c (predicted)": [
+   {
+    "members": [
+     "rs10830963",
+     "rs1387153"
+    ],
+    "kept": "rs10830963",
+    "dropped": [
+     "rs1387153"
+    ]
+   }
+  ],
+  "Body Mass Index (BMI)": [
+   {
+    "members": [
+     "rs9939609",
+     "rs1421085",
+     "rs8050136"
+    ],
+    "kept": "rs9939609",
+    "dropped": [
+     "rs1421085",
+     "rs8050136"
+    ]
+   }
+  ],
+  "Height": [
+   {
+    "members": [
+     "rs143384",
+     "rs6060369"
+    ],
+    "kept": "rs143384",
+    "dropped": [
+     "rs6060369"
+    ]
+   }
+  ],
+  "25-OH Vitamin D": [
+   {
+    "members": [
+     "rs2282679",
+     "rs4588"
+    ],
+    "kept": "rs2282679",
+    "dropped": [
+     "rs4588"
+    ]
+   }
+  ],
+  "Smoking initiation": [
+   {
+    "members": [
+     "rs1051730",
+     "rs16969968"
+    ],
+    "kept": "rs1051730",
+    "dropped": [
+     "rs16969968"
+    ]
+   }
+  ]
+ }
+}

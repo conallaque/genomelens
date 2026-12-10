@@ -1,0 +1,59 @@
+{
+  "gene": "ATXN8OS",
+  "disease_names": [
+    "Spinocerebellar ataxia type 8 (SCA8)"
+  ],
+  "inheritance": "AD, with markedly reduced and poorly understood penetrance",
+  "catalog_motif": "(CTA)*(CTG)*",
+  "source_motif_and_strand": "GeneReviews counts the COMBINED (CTA.TAG)n(CTG.CAG)n tract: its ranges are on the sum of the CTA units and the CTG units, even though only the CTG part expands. The catalog writes the same two segments on the ATXN8OS sense strand as separate variants (ATXN8OS_CTA and ATXN8OS). APPLY THE BANDS TO CTA_count + CTG_count, NOT to either segment alone. Reference tract: CTA x10 + CTG x15 = 25 combined, inside the chapter's normal range.",
+  "count_to_apply": "sum of the catalog's two segments (ATXN8OS_CTA + ATXN8OS)",
+  "bands": [
+    [
+      0,
+      14,
+      "indeterminate"
+    ],
+    [
+      15,
+      50,
+      "normal"
+    ],
+    [
+      51,
+      53,
+      "indeterminate"
+    ],
+    [
+      54,
+      null,
+      "reduced_penetrance"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 8 (Last Update: April 22, 2021)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1268/",
+      "quote": "reference ranges are based on the combined total length",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 8 (Last Update: April 22, 2021)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1268/",
+      "quote": "Normal. 15 to 50 (CTA·TAG)n(CTG·CAG)n repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Counts 51-53 are covered by neither the normal nor the pathogenic range and are banded indeterminate."
+    },
+    {
+      "source": "GeneReviews, Spinocerebellar Ataxia Type 8 (Last Update: April 22, 2021)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1268/",
+      "quote": "Pathogenic (higher penetrance). 54 to 250",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The same paragraph says repeat sizes from 71 to more than 1300 have been found in people who develop ataxia and in people who do not, and the chapter states reduced penetrance occurs at all sizes. For that reason the 54+ band is reduced_penetrance rather than pathogenic: labeling a count of 70 'pathogenic' would overstate a risk the chapter itself says is poorly defined. The chapter also says more than 90 combined repeats are more often found in ataxia than in unaffected controls."
+    }
+  ],
+  "caveats": "True penetrance is not understood and differs between families for the same size. Combined repeat length shows no correlation with age of onset or severity. Homozygous expansion carriers are reported more often than for other SCAs. The CTG part is highly unstable: it tends to lengthen on maternal transmission and contract on paternal transmission. The CTA flank is polymorphic and counts toward the chapter's ranges.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal combined lengths (15-50 units = 45-150 bp) are at or above one read, so even the upper normal range is borderline for spanning; the pathogenic range (54-250 = 160-750 bp) is beyond a read and is estimated from in-repeat reads at best. EH reports the two segments separately, so the caller must sum them and sizing error on each segment adds. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Confirm the downstream code sums the two catalog segments before categorizing.",
+    "Is a reduced_penetrance label for 54+ acceptable, or does the owner prefer the chapter's literal 'pathogenic (higher penetrance)'?"
+  ]
+}

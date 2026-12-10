@@ -1,0 +1,50 @@
+{
+  "_note": "HISTORICAL COMPARISON SCENARIOS, NOT TARGETS. Frozen 2026-09-09.",
+  "_weight": {
+    "p_partner_carrier": 0.04,
+    "p_affected_both_carriers": 0.25,
+    "penetrance": 0.975,
+    "p_avert_given_screened": 0.667,
+    "product": 0.006503
+  },
+  "_wtp": 100000.0,
+  "scenarios": {
+    "A_averted_list": {
+      "cost_term": 50198.13,
+      "qaly_term": 8285.34,
+      "screen_cost": 386.75,
+      "nmb": 58096.71
+    },
+    "B_averted_net50": {
+      "cost_term": 25099.06,
+      "qaly_term": 8285.34,
+      "screen_cost": 386.75,
+      "nmb": 32997.65
+    },
+    "C_averted_cost_only": {
+      "cost_term": 50198.13,
+      "qaly_term": 0.0,
+      "screen_cost": 386.75,
+      "nmb": 49811.38
+    },
+    "D_carrier_economics": {
+      "cost_term": 1950.98,
+      "qaly_term": 3251.63,
+      "screen_cost": 386.75,
+      "nmb": 4815.85
+    },
+    "E_affected_child_cost": {
+      "cost_term": 1950.98,
+      "qaly_term": 0.0,
+      "screen_cost": 386.75,
+      "nmb": 1564.23
+    },
+    "F_acc_own_framework": {
+      "cost_term": 1950.98,
+      "qaly_term": 325.16,
+      "screen_cost": 700.0,
+      "nmb": 1576.14
+    }
+  },
+  "live_arm_total_nmb": 58096.68
+}

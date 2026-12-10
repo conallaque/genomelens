@@ -1,0 +1,720 @@
+{
+ "_about": "The PubMed record of each study the `reference` typed in `risk/prs.py` (`PRS_PANELS`) and `risk/phewas.py` (`PHEWAS_TRAITS`) identifies, found from its first author, year and subject and checked against its title (E-426, review round R8-10, 2026-11-28). `identified_by` says how, `unresolved` what the reference names that was not identified, and `not_findable` why a reference has no record. A record is the study the effect sizes were typed from, not a check of the typed number (see `prs_gwas_check.json` and `table_af_check.json` for letters, signs and frequencies). Built by tools/research/build_effect_size_sources.py. Public bibliographic data only.",
+ "source": "NCBI PubMed (E-utilities esearch and esummary), 2026-11-28",
+ "prs": {
+  "Coronary Artery Disease": {
+   "reference": "CARDIoGRAMplusC4D Consortium 2015 + Inouye 2018 + Klarin 2017",
+   "pmids": [
+    "26343387",
+    "30309464",
+    "28714974"
+   ],
+   "identified_by": "the author and year named in the reference; the record of that year on the panel's subject (the author has more than one that year)"
+  },
+  "Type 2 Diabetes": {
+   "reference": "DIAGRAM Consortium 2018 + Mahajan 2018",
+   "pmids": [
+    "29632382",
+    "30297969"
+   ],
+   "identified_by": "the author and year named in the reference; the record of that year on the panel's subject (the author has more than one that year); both of Mahajan et al.'s 2018 Nature Genetics papers are the DIAGRAM Consortium's"
+  },
+  "Breast Cancer": {
+   "reference": "BCAC + DRIVE 2017 + Mavaddat 2019 (313-SNP PRS basis)",
+   "pmids": [
+    "29059683",
+    "30554720"
+   ],
+   "identified_by": "the author and year named in the reference (BCAC and DRIVE 2017 is Michailidou et al.)"
+  },
+  "Prostate Cancer": {
+   "reference": "PRACTICAL Consortium 2018 + Schumacher 2018",
+   "pmids": [
+    "29892016"
+   ],
+   "identified_by": "the author and year named in the reference (the PRACTICAL Consortium's 2018 paper is Schumacher et al.'s)"
+  },
+  "Alzheimer's Disease (Late-onset)": {
+   "reference": "IGAP 2019 + Lambert 2013 + Kunkle 2019",
+   "pmids": [
+    "30820047",
+    "24162737"
+   ],
+   "identified_by": "the author and year named in the reference (IGAP 2019 is Kunkle et al.)"
+  },
+  "Atrial Fibrillation": {
+   "reference": "AFGen 2017 + Roselli 2018",
+   "pmids": [
+    "28416818",
+    "29892015"
+   ],
+   "identified_by": "the author and year named in the reference (AFGen 2017 is Christophersen et al.)"
+  },
+  "BMI / Obesity Tendency": {
+   "reference": "GIANT Consortium 2018 + Locke 2015",
+   "pmids": [
+    "30124842",
+    "25673413"
+   ],
+   "identified_by": "the author and year named in the reference (GIANT 2018 is Yengo et al.)"
+  }
+ },
+ "phewas": {
+  "LDL cholesterol": {
+   "reference": "Willer 2013 GLGC + Klarin 2017",
+   "pmids": [
+    "24097068"
+   ],
+   "identified_by": "the author and year named in the reference",
+   "unresolved": [
+    "Klarin 2017 (the author's 2017 first-author paper is on coronary disease, PMID 28714974, and his lipid paper is 2018, PMID 30275531: the year or the author in the reference may be mistyped, so neither is attached)"
+   ]
+  },
+  "HDL cholesterol": {
+   "reference": "GLGC 2017",
+   "pmids": [
+    "29083408"
+   ],
+   "identified_by": "the consortium and year named in the reference; the consortium's paper of that year"
+  },
+  "Triglycerides": {
+   "reference": "GLGC 2017",
+   "pmids": [
+    "29083408"
+   ],
+   "identified_by": "the consortium and year named in the reference; the consortium's paper of that year"
+  },
+  "Lipoprotein(a)": {
+   "reference": "Coassin 2022; Trinder 2021",
+   "pmids": [
+    "35606073"
+   ],
+   "identified_by": "the author and year named in the reference; the record of that year on the panel's subject (the author has more than one that year)",
+   "unresolved": [
+    "Trinder 2021 (no PubMed record by that first author and year on lipoprotein(a))"
+   ]
+  },
+  "Fasting glucose": {
+   "reference": "MAGIC consortium",
+   "pmids": [
+    "20081858"
+   ],
+   "identified_by": "a consortium named without a year; its main paper for the trait (approximate)"
+  },
+  "HbA1c (predicted)": {
+   "reference": "Wheeler 2017 (MAGIC)",
+   "pmids": [
+    "28898252"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "HOMA-IR (insulin resistance)": {
+   "reference": "Dupuis 2010",
+   "pmids": [
+    "20081858"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Body Mass Index (BMI)": {
+   "reference": "GIANT 2018 (Yengo et al.)",
+   "pmids": [
+    "30124842"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Height": {
+   "reference": "Yengo 2022",
+   "pmids": [
+    "36224396"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Waist-Hip Ratio (BMI-adjusted)": {
+   "reference": "GIANT WHR 2019",
+   "pmids": [
+    "30239722"
+   ],
+   "identified_by": "the consortium and year named in the reference; the consortium's paper of that year (Pulit et al.)"
+  },
+  "Systolic Blood Pressure": {
+   "reference": "Evangelou 2018 + ICBP",
+   "pmids": [
+    "30224653"
+   ],
+   "identified_by": "the author and year named in the reference",
+   "unresolved": [
+    "ICBP (a consortium named without a year)"
+   ]
+  },
+  "Diastolic Blood Pressure": {
+   "reference": "Evangelou 2018",
+   "pmids": [
+    "30224653"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Resting Heart Rate": {
+   "reference": "Eppinga 2016",
+   "pmids": [
+    "27798624"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Hemoglobin": {
+   "reference": "UK Biobank blood-cell GWAS",
+   "pmids": [],
+   "unresolved": [
+    "a data set named, not a paper: more than one UK Biobank blood-cell GWAS exists"
+   ],
+   "not_findable": "a data set named, not a paper: more than one UK Biobank blood-cell GWAS exists"
+  },
+  "Mean Corpuscular Volume": {
+   "reference": "Astle 2016",
+   "pmids": [
+    "27863252"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Platelets": {
+   "reference": "Astle 2016",
+   "pmids": [
+    "27863252"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "White Blood Cell Count": {
+   "reference": "Astle 2016",
+   "pmids": [
+    "27863252"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "C-Reactive Protein": {
+   "reference": "Ligthart 2018",
+   "pmids": [
+    "30388399"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Uric acid / urate": {
+   "reference": "Köttgen 2013",
+   "pmids": [
+    "23263486"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Serum creatinine / eGFR": {
+   "reference": "Wuttke 2019",
+   "pmids": [
+    "31152163"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "ALT (liver function)": {
+   "reference": "Chambers 2011",
+   "pmids": [
+    "22001757"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "TSH": {
+   "reference": "Porcu 2013",
+   "pmids": [
+    "23408906"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "25-OH Vitamin D": {
+   "reference": "Manousaki 2017",
+   "pmids": [
+    "28757204"
+   ],
+   "identified_by": "the author and year named in the reference; the record of that year on the panel's subject (the author has more than one that year) (the CYP2R1 vitamin D study; the others are Mendelian randomization studies)"
+  },
+  "Serum vitamin B12": {
+   "reference": "Hazra 2009",
+   "pmids": [
+    "19744961"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Folate": {
+   "reference": "Tanaka 2009",
+   "pmids": [
+    "19303062"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Iron / ferritin": {
+   "reference": "Benyamin 2014",
+   "pmids": [
+    "25352340"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Testosterone (men)": {
+   "reference": "Ruth 2020 (UK Biobank)",
+   "pmids": [
+    "32042192"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Estradiol (women)": {
+   "reference": "Schmitz 2021",
+   "pmids": [
+    "34255042"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "SHBG": {
+   "reference": "Coviello 2012",
+   "pmids": [
+    "22829776"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "IGF-1": {
+   "reference": "Teumer 2016",
+   "pmids": [
+    "27329260"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Cortisol (proxy)": {
+   "reference": "Bolton 2014",
+   "pmids": [
+    "25010111"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Educational attainment (PRS)": {
+   "reference": "Okbay 2022 (EA4, 3M variants)",
+   "pmids": [
+    "35361970"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Risk tolerance": {
+   "reference": "Karlsson Linner 2019",
+   "pmids": [
+    "30643258"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Chronotype (morningness)": {
+   "reference": "Jones 2019 (UKBB)",
+   "pmids": [
+    "30696823"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Coffee consumption": {
+   "reference": "Cornelis 2015",
+   "pmids": [
+    "25288136"
+   ],
+   "identified_by": "the author and year named in the reference (the Coffee and Caffeine Genetics Consortium's paper)"
+  },
+  "Alcohol consumption": {
+   "reference": "Liu 2019 GSCAN",
+   "pmids": [
+    "30643251"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Smoking initiation": {
+   "reference": "Liu 2019 GSCAN",
+   "pmids": [
+    "30643251"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Parental lifespan (proxy)": {
+   "reference": "Timmers 2019",
+   "pmids": [
+    "30642433"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Telomere length (genetic)": {
+   "reference": "Codd 2021",
+   "pmids": [
+    "34611362"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Brain volume (proxy)": {
+   "reference": "Adams 2016 / ENIGMA",
+   "pmids": [
+    "27694991"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Migraine score": {
+   "reference": "Hautakangas 2022",
+   "pmids": [
+    "35115687"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Myopia tendency": {
+   "reference": "Tedja 2018 CREAM",
+   "pmids": [
+    "29808027"
+   ],
+   "identified_by": "the author and year named in the reference"
+  },
+  "Hearing loss tendency": {
+   "reference": "Wells 2019",
+   "pmids": [
+    "31564434"
+   ],
+   "identified_by": "the author and year named in the reference"
+  }
+ },
+ "works": [
+  {
+   "pmid": "19303062",
+   "first_author": "Tanaka T",
+   "year": "2009",
+   "journal": "Am J Hum Genet",
+   "title": "Genome-wide association study of vitamin B6, vitamin B12, folate, and homocysteine blood concentrations."
+  },
+  {
+   "pmid": "19744961",
+   "first_author": "Hazra A",
+   "year": "2009",
+   "journal": "Hum Mol Genet",
+   "title": "Genome-wide significant predictors of metabolites in the one-carbon metabolism pathway."
+  },
+  {
+   "pmid": "20081858",
+   "first_author": "Dupuis J",
+   "year": "2010",
+   "journal": "Nat Genet",
+   "title": "New genetic loci implicated in fasting glucose homeostasis and their impact on type 2 diabetes risk."
+  },
+  {
+   "pmid": "22001757",
+   "first_author": "Chambers JC",
+   "year": "2011",
+   "journal": "Nat Genet",
+   "title": "Genome-wide association study identifies loci influencing concentrations of liver enzymes in plasma."
+  },
+  {
+   "pmid": "22829776",
+   "first_author": "Coviello AD",
+   "year": "2012",
+   "journal": "PLoS Genet",
+   "title": "A genome-wide association meta-analysis of circulating sex hormone-binding globulin reveals multiple Loci implicated in sex steroid hormone regulation."
+  },
+  {
+   "pmid": "23263486",
+   "first_author": "Köttgen A",
+   "year": "2013",
+   "journal": "Nat Genet",
+   "title": "Genome-wide association analyses identify 18 new loci associated with serum urate concentrations."
+  },
+  {
+   "pmid": "23408906",
+   "first_author": "Porcu E",
+   "year": "2013",
+   "journal": "PLoS Genet",
+   "title": "A meta-analysis of thyroid-related traits reveals novel loci and gender-specific differences in the regulation of thyroid function."
+  },
+  {
+   "pmid": "24097068",
+   "first_author": "Willer CJ",
+   "year": "2013",
+   "journal": "Nat Genet",
+   "title": "Discovery and refinement of loci associated with lipid levels."
+  },
+  {
+   "pmid": "24162737",
+   "first_author": "Lambert JC",
+   "year": "2013",
+   "journal": "Nat Genet",
+   "title": "Meta-analysis of 74,046 individuals identifies 11 new susceptibility loci for Alzheimer's disease."
+  },
+  {
+   "pmid": "25010111",
+   "first_author": "Bolton JL",
+   "year": "2014",
+   "journal": "PLoS Genet",
+   "title": "Genome wide association identifies common variants at the SERPINA6/SERPINA1 locus influencing plasma cortisol and corticosteroid binding globulin."
+  },
+  {
+   "pmid": "25288136",
+   "first_author": "Coffee and Caffeine Genetics Consortium",
+   "year": "2015",
+   "journal": "Mol Psychiatry",
+   "title": "Genome-wide meta-analysis identifies six novel loci associated with habitual coffee consumption."
+  },
+  {
+   "pmid": "25352340",
+   "first_author": "Benyamin B",
+   "year": "2014",
+   "journal": "Nat Commun",
+   "title": "Novel loci affecting iron homeostasis and their effects in individuals at risk for hemochromatosis."
+  },
+  {
+   "pmid": "25673413",
+   "first_author": "Locke AE",
+   "year": "2015",
+   "journal": "Nature",
+   "title": "Genetic studies of body mass index yield new insights for obesity biology."
+  },
+  {
+   "pmid": "26343387",
+   "first_author": "Nikpay M",
+   "year": "2015",
+   "journal": "Nat Genet",
+   "title": "A comprehensive 1,000 Genomes-based genome-wide association meta-analysis of coronary artery disease."
+  },
+  {
+   "pmid": "27329260",
+   "first_author": "Teumer A",
+   "year": "2016",
+   "journal": "Aging Cell",
+   "title": "Genomewide meta-analysis identifies loci associated with IGF-I and IGFBP-3 levels with impact on age-related traits."
+  },
+  {
+   "pmid": "27694991",
+   "first_author": "Adams HH",
+   "year": "2016",
+   "journal": "Nat Neurosci",
+   "title": "Novel genetic loci underlying human intracranial volume identified through genome-wide association."
+  },
+  {
+   "pmid": "27798624",
+   "first_author": "Eppinga RN",
+   "year": "2016",
+   "journal": "Nat Genet",
+   "title": "Identification of genomic loci associated with resting heart rate and shared genetic predictors with all-cause mortality."
+  },
+  {
+   "pmid": "27863252",
+   "first_author": "Astle WJ",
+   "year": "2016",
+   "journal": "Cell",
+   "title": "The Allelic Landscape of Human Blood Cell Trait Variation and Links to Common Complex Disease."
+  },
+  {
+   "pmid": "28416818",
+   "first_author": "Christophersen IE",
+   "year": "2017",
+   "journal": "Nat Genet",
+   "title": "Large-scale analyses of common and rare variants identify 12 new loci associated with atrial fibrillation."
+  },
+  {
+   "pmid": "28714974",
+   "first_author": "Klarin D",
+   "year": "2017",
+   "journal": "Nat Genet",
+   "title": "Genetic analysis in UK Biobank links insulin resistance and transendothelial migration pathways to coronary artery disease."
+  },
+  {
+   "pmid": "28757204",
+   "first_author": "Manousaki D",
+   "year": "2017",
+   "journal": "Am J Hum Genet",
+   "title": "Low-Frequency Synonymous Coding Variation in CYP2R1 Has Large Effects on Vitamin D Levels and Risk of Multiple Sclerosis."
+  },
+  {
+   "pmid": "28898252",
+   "first_author": "Wheeler E",
+   "year": "2017",
+   "journal": "PLoS Med",
+   "title": "Impact of common genetic determinants of Hemoglobin A1c on type 2 diabetes risk and diagnosis in ancestrally diverse populations: A transethnic genome-wide meta-analysis."
+  },
+  {
+   "pmid": "29059683",
+   "first_author": "Michailidou K",
+   "year": "2017",
+   "journal": "Nature",
+   "title": "Association analysis identifies 65 new breast cancer risk loci."
+  },
+  {
+   "pmid": "29083408",
+   "first_author": "Liu DJ",
+   "year": "2017",
+   "journal": "Nat Genet",
+   "title": "Exome-wide association study of plasma lipids in >300,000 individuals."
+  },
+  {
+   "pmid": "29632382",
+   "first_author": "Mahajan A",
+   "year": "2018",
+   "journal": "Nat Genet",
+   "title": "Refining the accuracy of validated target identification through coding variant fine-mapping in type 2 diabetes."
+  },
+  {
+   "pmid": "29808027",
+   "first_author": "Tedja MS",
+   "year": "2018",
+   "journal": "Nat Genet",
+   "title": "Genome-wide association meta-analysis highlights light-induced signaling as a driver for refractive error."
+  },
+  {
+   "pmid": "29892015",
+   "first_author": "Roselli C",
+   "year": "2018",
+   "journal": "Nat Genet",
+   "title": "Multi-ethnic genome-wide association study for atrial fibrillation."
+  },
+  {
+   "pmid": "29892016",
+   "first_author": "Schumacher FR",
+   "year": "2018",
+   "journal": "Nat Genet",
+   "title": "Association analyses of more than 140,000 men identify 63 new prostate cancer susceptibility loci."
+  },
+  {
+   "pmid": "30124842",
+   "first_author": "Yengo L",
+   "year": "2018",
+   "journal": "Hum Mol Genet",
+   "title": "Meta-analysis of genome-wide association studies for height and body mass index in ∼700000 individuals of European ancestry."
+  },
+  {
+   "pmid": "30224653",
+   "first_author": "Evangelou E",
+   "year": "2018",
+   "journal": "Nat Genet",
+   "title": "Genetic analysis of over 1 million people identifies 535 new loci associated with blood pressure traits."
+  },
+  {
+   "pmid": "30239722",
+   "first_author": "Pulit SL",
+   "year": "2019",
+   "journal": "Hum Mol Genet",
+   "title": "Meta-analysis of genome-wide association studies for body fat distribution in 694 649 individuals of European ancestry."
+  },
+  {
+   "pmid": "30297969",
+   "first_author": "Mahajan A",
+   "year": "2018",
+   "journal": "Nat Genet",
+   "title": "Fine-mapping type 2 diabetes loci to single-variant resolution using high-density imputation and islet-specific epigenome maps."
+  },
+  {
+   "pmid": "30309464",
+   "first_author": "Inouye M",
+   "year": "2018",
+   "journal": "J Am Coll Cardiol",
+   "title": "Genomic Risk Prediction of Coronary Artery Disease in 480,000 Adults: Implications for Primary Prevention."
+  },
+  {
+   "pmid": "30388399",
+   "first_author": "Ligthart S",
+   "year": "2018",
+   "journal": "Am J Hum Genet",
+   "title": "Genome Analyses of >200,000 Individuals Identify 58 Loci for Chronic Inflammation and Highlight Pathways that Link Inflammation and Complex Disorders."
+  },
+  {
+   "pmid": "30554720",
+   "first_author": "Mavaddat N",
+   "year": "2019",
+   "journal": "Am J Hum Genet",
+   "title": "Polygenic Risk Scores for Prediction of Breast Cancer and Breast Cancer Subtypes."
+  },
+  {
+   "pmid": "30642433",
+   "first_author": "Timmers PR",
+   "year": "2019",
+   "journal": "Elife",
+   "title": "Genomics of 1 million parent lifespans implicates novel pathways and common diseases and distinguishes survival chances."
+  },
+  {
+   "pmid": "30643251",
+   "first_author": "Liu M",
+   "year": "2019",
+   "journal": "Nat Genet",
+   "title": "Association studies of up to 1.2 million individuals yield new insights into the genetic etiology of tobacco and alcohol use."
+  },
+  {
+   "pmid": "30643258",
+   "first_author": "Karlsson Linnér R",
+   "year": "2019",
+   "journal": "Nat Genet",
+   "title": "Genome-wide association analyses of risk tolerance and risky behaviors in over 1 million individuals identify hundreds of loci and shared genetic influences."
+  },
+  {
+   "pmid": "30696823",
+   "first_author": "Jones SE",
+   "year": "2019",
+   "journal": "Nat Commun",
+   "title": "Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms."
+  },
+  {
+   "pmid": "30820047",
+   "first_author": "Kunkle BW",
+   "year": "2019",
+   "journal": "Nat Genet",
+   "title": "Genetic meta-analysis of diagnosed Alzheimer's disease identifies new risk loci and implicates Aβ, tau, immunity and lipid processing."
+  },
+  {
+   "pmid": "31152163",
+   "first_author": "Wuttke M",
+   "year": "2019",
+   "journal": "Nat Genet",
+   "title": "A catalog of genetic loci associated with kidney function from analyses of a million individuals."
+  },
+  {
+   "pmid": "31564434",
+   "first_author": "Wells HRR",
+   "year": "2019",
+   "journal": "Am J Hum Genet",
+   "title": "GWAS Identifies 44 Independent Associated Genomic Loci for Self-Reported Adult Hearing Difficulty in UK Biobank."
+  },
+  {
+   "pmid": "32042192",
+   "first_author": "Ruth KS",
+   "year": "2020",
+   "journal": "Nat Med",
+   "title": "Using human genetics to understand the disease impacts of testosterone in men and women."
+  },
+  {
+   "pmid": "34255042",
+   "first_author": "Schmitz D",
+   "year": "2021",
+   "journal": "J Clin Endocrinol Metab",
+   "title": "Genome-wide Association Study of Estradiol Levels and the Causal Effect of Estradiol on Bone Mineral Density."
+  },
+  {
+   "pmid": "34611362",
+   "first_author": "Codd V",
+   "year": "2021",
+   "journal": "Nat Genet",
+   "title": "Polygenic basis and biomedical consequences of telomere length variation."
+  },
+  {
+   "pmid": "35115687",
+   "first_author": "Hautakangas H",
+   "year": "2022",
+   "journal": "Nat Genet",
+   "title": "Genome-wide analysis of 102,084 migraine cases identifies 123 risk loci and subtype-specific risk alleles."
+  },
+  {
+   "pmid": "35361970",
+   "first_author": "Okbay A",
+   "year": "2022",
+   "journal": "Nat Genet",
+   "title": "Polygenic prediction of educational attainment within and between families from genome-wide association analyses in 3 million individuals."
+  },
+  {
+   "pmid": "35606073",
+   "first_author": "Coassin S",
+   "year": "2022",
+   "journal": "Atherosclerosis",
+   "title": "Lipoprotein(a) beyond the kringle IV repeat polymorphism: The complexity of genetic variation in the LPA gene."
+  },
+  {
+   "pmid": "36224396",
+   "first_author": "Yengo L",
+   "year": "2022",
+   "journal": "Nature",
+   "title": "A saturated map of common genetic variants associated with human height."
+  }
+ ]
+}

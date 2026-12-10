@@ -1,0 +1,46 @@
+{
+ "baseline_v4_2_1": {
+  "explicit_truth_calls": 333,
+  "mismatches": 0
+ },
+ "explicit_truth_calls": 350,
+ "files": [
+  {
+   "bytes": 42067644,
+   "file": "HG002_GRCh38_v5.0q_smvar.vcf.gz",
+   "sha256": "c7f9d7a4781f1f0a8a42ec54b051d6b95db1935c5e12318bae219740f9c50dc8"
+  },
+  {
+   "bytes": 685544,
+   "file": "HG002_GRCh38_v5.0q_smvar.benchmark.bed",
+   "sha256": "ef7d898dd421ea357bb9db915894ab3e5c6c1689e36ccf619befda4bbf1cef5b"
+  },
+  {
+   "bytes": 16920,
+   "file": "NIST_HG002_v5.0q_variant-benchmarksets_README.md",
+   "sha256": "14d71c9f54a7a9fcf93cb1eabe5298468e8f0bb8f60844345a6f08a53cbfb4b0"
+  }
+ ],
+ "license": "NIST open license: free use, acknowledge NIST, note modifications",
+ "measured_on": {
+  "cpic_diplotype_tables_retrieved": "2026-11-30",
+  "program_commit": "1e3cc276"
+ },
+ "mismatch_rows": [],
+ "mismatches": 0,
+ "requested_loci": 871,
+ "scope": "chr1-22, chrX and chrY (male: haploid outside the PARs); no chrM",
+ "state_counts": {
+  "ABSENT_REFUSED": 471,
+  "NOT_ASSAYED": 15,
+  "OUTSIDE_TRUTH_SCOPE": 34,
+  "TRUE_MATCH": 350,
+  "UNRESOLVED": 1
+ },
+ "truth": "GIAB HG002 v5.0q GRCh38 small-variant benchmark (NIST; built from the T2T-HG002 Q100 assembly)",
+ "unresolved_rows": [
+  "rs140803"
+ ],
+ "url": "https://ftp-trace.ncbi.nlm.nih.gov/ReferenceSamples/giab/release/AshkenazimTrio/HG002_NA24385_son/v5.0q/",
+ "xy_explicit": 20
+}

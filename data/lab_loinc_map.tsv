@@ -1,0 +1,72 @@
+loinc_num	marker_id	long_common_name	shortname	loinc_version	qualifier
+2093-3	total_cholesterol	Cholesterol [Mass/volume] in Serum or Plasma	Cholest SerPl-mCnc	2.83	
+2089-1	ldl	Cholesterol in LDL [Mass/volume] in Serum or Plasma	LDLc SerPl-mCnc	2.83	
+13457-7	ldl	Cholesterol in LDL [Mass/volume] in Serum or Plasma by calculation	LDLc SerPl Calc-mCnc	2.83	
+18262-6	ldl	Cholesterol in LDL [Mass/volume] in Serum or Plasma by Direct assay	LDLc SerPl Direct Assay-mCnc	2.83	
+2085-9	hdl	Cholesterol in HDL [Mass/volume] in Serum or Plasma	HDLc SerPl-mCnc	2.83	
+2571-8	triglycerides	Triglyceride [Mass/volume] in Serum or Plasma	Trigl SerPl-mCnc	2.83	
+1884-6	apob	Apolipoprotein B [Mass/volume] in Serum or Plasma	Apo B SerPl-mCnc	2.83	
+10835-7	lp_a	Lipoprotein a [Mass/volume] in Serum or Plasma	LPa SerPl-mCnc	2.83	
+43583-4	lp_a	Lipoprotein a [Moles/volume] in Serum or Plasma	LPa SerPl-sCnc	2.83	
+1869-7	apoa1	Apolipoprotein A-I [Mass/volume] in Serum or Plasma	Apo A-I SerPl-mCnc	2.83	
+1558-6	fasting_glucose	Fasting glucose [Mass/volume] in Serum or Plasma	Glucose p fast SerPl-mCnc	2.83	
+2345-7	fasting_glucose	Glucose [Mass/volume] in Serum or Plasma	Glucose SerPl-mCnc	2.83	the code does not say fasting; the catalog reads plain glucose as fasting glucose, as its label rule does
+4548-4	hba1c	Hemoglobin A1c/Hemoglobin.total in Blood	HbA1c MFr Bld	2.83	
+17856-6	hba1c	Hemoglobin A1c/Hemoglobin.total in Blood by HPLC	HbA1c MFr Bld HPLC	2.83	
+59261-8	hba1c	Hemoglobin A1c/Hemoglobin.total standardized per IFCC-RMP for CDT in Blood	HbA1c per IFCC-RMP for CDT SFr Bld	2.83	
+20448-7	fasting_insulin	Insulin [Units/volume] in Serum or Plasma	Insulin SerPl-aCnc	2.83	the code does not say fasting; the catalog reads plain insulin as fasting insulin, as its label rule does
+1986-9	c_peptide	C peptide [Mass/volume] in Serum or Plasma	C peptide SerPl-mCnc	2.83	
+30522-7	crp	C reactive protein [Mass/volume] in Serum or Plasma by High sensitivity method	CRP SerPl HS-mCnc	2.83	
+76486-0	crp	C reactive protein [Moles/volume] in Serum or Plasma by High sensitivity method	CRP SerPl HS-sCnc	2.83	
+13965-9	homocysteine	Homocysteine [Moles/volume] in Serum or Plasma	Hcys SerPl-sCnc	2.83	
+4537-7	esr	Erythrocyte [Sedimentation Rate] in Blood by Westergren method	Erythrocyte Sed Rat Bld Westrgrn	2.83	
+30341-2	esr	Erythrocyte [Sedimentation Rate] in Blood	Erythrocyte Sed Rat Bld	2.83	
+3084-1	uric_acid	Urate [Mass/volume] in Serum or Plasma	Urate SerPl-mCnc	2.83	
+1742-6	alt	Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma	ALT SerPl-cCnc	2.83	
+1743-4	alt	Alanine aminotransferase [Enzymatic activity/volume] in Serum or Plasma by With P-5'-P	ALT SerPl w P-5'-P-cCnc	2.83	
+1920-8	ast	Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma	AST SerPl-cCnc	2.83	
+30239-8	ast	Aspartate aminotransferase [Enzymatic activity/volume] in Serum or Plasma by With P-5'-P	AST SerPl w P-5'-P-cCnc	2.83	
+2324-2	ggt	Gamma glutamyl transferase [Enzymatic activity/volume] in Serum or Plasma	GGT SerPl-cCnc	2.83	
+6768-6	alp	Alkaline phosphatase [Enzymatic activity/volume] in Serum or Plasma	ALP SerPl-cCnc	2.83	
+1975-2	bilirubin_total	Bilirubin.total [Mass/volume] in Serum or Plasma	Bilirub SerPl-mCnc	2.83	
+1751-7	albumin	Albumin [Mass/volume] in Serum or Plasma	Albumin SerPl-mCnc	2.83	
+2160-0	creatinine	Creatinine [Mass/volume] in Serum or Plasma	Creat SerPl-mCnc	2.83	
+3094-0	bun	Urea nitrogen [Mass/volume] in Serum or Plasma	BUN SerPl-mCnc	2.83	
+33863-2	cystatin_c	Cystatin C [Mass/volume] in Serum or Plasma	Cystatin C SerPl-mCnc	2.83	
+3016-3	tsh	Thyrotropin [Units/volume] in Serum or Plasma	TSH SerPl-aCnc	2.83	
+3024-7	free_t4	Thyroxine (T4) free [Mass/volume] in Serum or Plasma	T4 Free SerPl-mCnc	2.83	
+3051-0	free_t3	Triiodothyronine (T3) Free [Mass/volume] in Serum or Plasma	T3Free SerPl-mCnc	2.83	
+8099-4	tpo_ab	Thyroperoxidase Ab [Units/volume] in Serum or Plasma	Thyroperoxidase Ab SerPl-aCnc	2.83	
+2276-4	ferritin	Ferritin [Mass/volume] in Serum or Plasma	Ferritin SerPl-mCnc	2.83	
+2498-4	iron	Iron [Mass/volume] in Serum or Plasma	Iron SerPl-mCnc	2.83	
+2500-7	tibc	Iron binding capacity [Mass/volume] in Serum or Plasma	TIBC SerPl-mCnc	2.83	
+718-7	hemoglobin	Hemoglobin [Mass/volume] in Blood	Hgb Bld-mCnc	2.83	
+4544-3	hematocrit	Hematocrit [Volume Fraction] of Blood by Automated count	Hct VFr Bld Auto	2.83	
+20570-8	hematocrit	Hematocrit [Volume Fraction] of Blood by calculation	Hct VFr Bld Calc	2.83	
+6690-2	wbc	Leukocytes [#/volume] in Blood by Automated count	WBC # Bld Auto	2.83	
+751-8	neutrophils	Neutrophils [#/volume] in Blood by Automated count	Neutrophils # Bld Auto	2.83	
+26499-4	neutrophils	Neutrophils [#/volume] in Blood	Neutrophils # Bld	2.83	
+731-0	lymphocytes	Lymphocytes [#/volume] in Blood by Automated count	Lymphocytes # Bld Auto	2.83	
+26474-7	lymphocytes	Lymphocytes [#/volume] in Blood	Lymphocytes # Bld	2.83	
+777-3	platelets	Platelets [#/volume] in Blood by Automated count	Platelet # Bld Auto	2.83	
+26515-7	platelets	Platelets [#/volume] in Blood	Platelet # Bld	2.83	
+787-2	mcv	MCV [Entitic mean volume] in Red Blood Cells by Automated count	MCV RBC Auto	2.83	
+788-0	rdw	Erythrocyte [DistWidth] in Blood by Automated count	Erythrocyte DistWidth Bld Auto	2.83	
+2951-2	sodium	Sodium [Moles/volume] in Serum or Plasma	Sodium SerPl-sCnc	2.83	
+2823-3	potassium	Potassium [Moles/volume] in Serum or Plasma	Potassium SerPl-sCnc	2.83	
+17861-6	calcium	Calcium [Mass/volume] in Serum or Plasma	Calcium SerPl-mCnc	2.83	
+2000-8	calcium	Calcium [Moles/volume] in Serum or Plasma	Calcium SerPl-sCnc	2.83	
+19123-9	magnesium	Magnesium [Mass/volume] in Serum or Plasma	Magnesium SerPl-mCnc	2.83	
+2986-8	testosterone	Testosterone [Mass/volume] in Serum or Plasma	Testost SerPl-mCnc	2.83	
+14913-8	testosterone	Testosterone [Moles/volume] in Serum or Plasma	Testost SerPl-sCnc	2.83	
+13967-5	shbg	Sex hormone binding globulin [Moles/volume] in Serum or Plasma	SHBG SerPl-sCnc	2.83	
+2243-4	estradiol	Estradiol (E2) [Mass/volume] in Serum or Plasma	Estradiol SerPl-mCnc	2.83	
+2191-5	dhea_s	Dehydroepiandrosterone sulfate (DHEA-S) [Mass/volume] in Serum or Plasma	DHEA-S SerPl-mCnc	2.83	
+2484-4	igf1	Insulin-like growth factor-I [Mass/volume] in Serum or Plasma	IGF-I SerPl-mCnc	2.83	
+2143-6	cortisol	Cortisol [Mass/volume] in Serum or Plasma	Cortis SerPl-mCnc	2.83	the code does not say morning; the catalog's cortisol marker is the morning value
+62292-8	vitamin_d	25-Hydroxyvitamin D3+25-Hydroxyvitamin D2 [Mass/volume] in Serum or Plasma	25(OH)D3+25(OH)D2 SerPl-mCnc	2.83	
+2132-9	vitamin_b12	Cobalamin (Vitamin B12) [Mass/volume] in Serum or Plasma	Vit B12 SerPl-mCnc	2.83	
+2284-8	folate	Folate [Mass/volume] in Serum or Plasma	Folate SerPl-mCnc	2.83	
+8480-6	systolic_bp	Systolic blood pressure	BP sys	2.83	
+8462-4	diastolic_bp	Diastolic blood pressure	BP dias	2.83	
+8867-4	resting_hr	Heart rate	Heart rate	2.83	the code does not say resting; the catalog's heart rate marker is the resting rate

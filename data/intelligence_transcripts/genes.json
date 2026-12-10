@@ -1,0 +1,223 @@
+{
+ "schema": 1,
+ "flank": 1000,
+ "clinvar_release": "20260923",
+ "genes": {
+  "FOXP2": {
+   "ensembl_transcript": "ENST00000350908",
+   "expected_version": 9,
+   "refseq_transcript": "NM_014491.4",
+   "refseq_protein": "NP_055306.1"
+  },
+  "TBR1": {
+   "ensembl_transcript": "ENST00000389554",
+   "expected_version": 8,
+   "refseq_transcript": "NM_006593.4",
+   "refseq_protein": "NP_006584.1"
+  },
+  "PAX6": {
+   "ensembl_transcript": "ENST00000640368",
+   "expected_version": 2,
+   "refseq_transcript": "NM_001368894.2",
+   "refseq_protein": "NP_001355823.1"
+  },
+  "TSHZ3": {
+   "ensembl_transcript": "ENST00000240587",
+   "expected_version": 5,
+   "refseq_transcript": "NM_020856.4",
+   "refseq_protein": "NP_065907.2"
+  },
+  "GRIN2A": {
+   "ensembl_transcript": "ENST00000330684",
+   "expected_version": 4,
+   "refseq_transcript": "NM_001134407.3",
+   "refseq_protein": "NP_001127879.1"
+  },
+  "CHRNA4": {
+   "ensembl_transcript": "ENST00000370263",
+   "expected_version": 9,
+   "refseq_transcript": "NM_000744.7",
+   "refseq_protein": "NP_000735.1"
+  },
+  "SLC17A7": {
+   "ensembl_transcript": "ENST00000221485",
+   "expected_version": 8,
+   "refseq_transcript": "NM_020309.4",
+   "refseq_protein": "NP_064705.1"
+  },
+  "KHDRBS3": {
+   "ensembl_transcript": "ENST00000355849",
+   "expected_version": 10,
+   "refseq_transcript": "NM_006558.3",
+   "refseq_protein": "NP_006549.1"
+  },
+  "RAB10": {
+   "ensembl_transcript": "ENST00000264710",
+   "expected_version": 5,
+   "refseq_transcript": "NM_016131.5",
+   "refseq_protein": "NP_057215.3"
+  },
+  "CNTNAP2": {
+   "ensembl_transcript": "ENST00000361727",
+   "expected_version": 8,
+   "refseq_transcript": "NM_014141.6",
+   "refseq_protein": "NP_054860.1"
+  },
+  "CNTN4": {
+   "ensembl_transcript": "ENST00000418658",
+   "expected_version": 6,
+   "refseq_transcript": "NM_175607.3",
+   "refseq_protein": "NP_783200.1"
+  },
+  "CNTN5": {
+   "ensembl_transcript": "ENST00000524871",
+   "expected_version": 6,
+   "refseq_transcript": "NM_014361.4",
+   "refseq_protein": "NP_055176.1"
+  },
+  "NRXN1": {
+   "ensembl_transcript": "ENST00000401669",
+   "expected_version": 7,
+   "refseq_transcript": "NM_001330078.2",
+   "refseq_protein": "NP_001317007.1"
+  },
+  "DLG4": {
+   "ensembl_transcript": "ENST00000399506",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001321075.3",
+   "refseq_protein": "NP_001308004.1"
+  },
+  "PTEN": {
+   "ensembl_transcript": "ENST00000371953",
+   "expected_version": 8,
+   "refseq_transcript": "NM_000314.8",
+   "refseq_protein": "NP_000305.3"
+  },
+  "SYNGAP1": {
+   "ensembl_transcript": "ENST00000646630",
+   "expected_version": 1,
+   "refseq_transcript": "NM_006772.3",
+   "refseq_protein": "NP_006763.2"
+  },
+  "ARID1B": {
+   "ensembl_transcript": "ENST00000636930",
+   "expected_version": 2,
+   "refseq_transcript": "NM_001374828.1",
+   "refseq_protein": "NP_001361757.1"
+  },
+  "BDNF": {
+   "ensembl_transcript": "ENST00000356660",
+   "expected_version": 9,
+   "refseq_transcript": "NM_001709.5",
+   "refseq_protein": "NP_001700.2"
+  },
+  "GABRA2": {
+   "ensembl_transcript": "ENST00000381620",
+   "expected_version": 9,
+   "refseq_transcript": "NM_000807.4",
+   "refseq_protein": "NP_000798.2"
+  },
+  "CHRM2": {
+   "ensembl_transcript": "ENST00000680005",
+   "expected_version": 1,
+   "refseq_transcript": "NM_001006630.2",
+   "refseq_protein": "NP_001006631.1"
+  },
+  "CRTC1": {
+   "ensembl_transcript": "ENST00000321949",
+   "expected_version": 13,
+   "refseq_transcript": "NM_015321.3",
+   "refseq_protein": "NP_056136.2"
+  },
+  "NTRK2": {
+   "ensembl_transcript": "ENST00000277120",
+   "expected_version": 8,
+   "refseq_transcript": "NM_006180.6",
+   "refseq_protein": "NP_006171.2"
+  },
+  "CUX1": {
+   "ensembl_transcript": "ENST00000292535",
+   "expected_version": 12,
+   "refseq_transcript": "NM_181552.4",
+   "refseq_protein": "NP_853530.2"
+  },
+  "RAB3B": {
+   "ensembl_transcript": "ENST00000371655",
+   "expected_version": 4,
+   "refseq_transcript": "NM_002867.4",
+   "refseq_protein": "NP_002858.2"
+  },
+  "RAB11B": {
+   "ensembl_transcript": "ENST00000328024",
+   "expected_version": 11,
+   "refseq_transcript": "NM_004218.4",
+   "refseq_protein": "NP_004209.2"
+  },
+  "TSHZ1": {
+   "ensembl_transcript": "ENST00000580243",
+   "expected_version": 3,
+   "refseq_transcript": "NM_001308210.2",
+   "refseq_protein": "NP_001295139.1"
+  },
+  "TARDBP": {
+   "ensembl_transcript": "ENST00000240185",
+   "expected_version": 8,
+   "refseq_transcript": "NM_007375.4",
+   "refseq_protein": "NP_031401.1"
+  },
+  "MTHFD1": {
+   "ensembl_transcript": "ENST00000652337",
+   "expected_version": 1,
+   "refseq_transcript": "NM_005956.4",
+   "refseq_protein": "NP_005947.3"
+  },
+  "MTHFD2": {
+   "ensembl_transcript": "ENST00000394053",
+   "expected_version": 7,
+   "refseq_transcript": "NM_006636.4",
+   "refseq_protein": "NP_006627.2"
+  },
+  "SPATA16": {
+   "ensembl_transcript": "ENST00000351008",
+   "expected_version": 4,
+   "refseq_transcript": "NM_031955.6",
+   "refseq_protein": "NP_114161.3"
+  },
+  "OVOL2": {
+   "ensembl_transcript": "ENST00000278780",
+   "expected_version": 7,
+   "refseq_transcript": "NM_021220.4",
+   "refseq_protein": "NP_067043.2"
+  },
+  "SP140": {
+   "ensembl_transcript": "ENST00000392045",
+   "expected_version": 8,
+   "refseq_transcript": "NM_007237.5",
+   "refseq_protein": "NP_009168.4"
+  },
+  "ZNF580": {
+   "ensembl_transcript": "ENST00000325333",
+   "expected_version": 10,
+   "refseq_transcript": "NM_207115.2",
+   "refseq_protein": "NP_996998.1"
+  },
+  "KDM5C": {
+   "ensembl_transcript": "ENST00000375401",
+   "expected_version": 8,
+   "refseq_transcript": "NM_004187.5",
+   "refseq_protein": "NP_004178.2"
+  },
+  "ATP2B1": {
+   "ensembl_transcript": "ENST00000428670",
+   "expected_version": 8,
+   "refseq_transcript": "NM_001366521.1",
+   "refseq_protein": "NP_001353450.1"
+  },
+  "CPEB2": {
+   "ensembl_transcript": "ENST00000538197",
+   "expected_version": 7,
+   "refseq_transcript": "NM_001177382.2",
+   "refseq_protein": "NP_001170853.1"
+  }
+ }
+}

@@ -1,0 +1,1397 @@
+{
+ "_comment": "CPIC level A gene-drug pairs. Built by scripts/build_cpic_level_a_pairs.py; never hand-edited.",
+ "source": "https://api.cpicpgx.org/v1/pair_view?cpiclevel=eq.A&order=genesymbol,drugname",
+ "license": "CC0 1.0 Universal (CPIC curated content; CPIC database and API bound by the same terms)",
+ "license_url": "https://www.clinpgx.org/page/dataUsagePolicy",
+ "attribution": "Clinical Pharmacogenetics Implementation Consortium (CPIC) database, https://api.cpicpgx.org/v1/, accessed 2026-11-24. CPIC content is updated over time; confirm current guidance at https://www.clinpgx.org.",
+ "date_accessed": "2026-11-24",
+ "raw_sha256": {
+  "pair_view_level_a.json": "2593e2498ef0baca143bc53dc83d3d08f16792f67800331b0a6fd0b1beb900f5"
+ },
+ "n_pairs": 96,
+ "pairs": [
+  {
+   "gene": "ABCG2",
+   "drug": "rosuvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "desflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "enflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "halothane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "isoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "methoxyflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "sevoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CACNA1S",
+   "drug": "succinylcholine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CFTR",
+   "drug": "ivacaftor",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": "CFTR and Ivacaftor",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251449",
+   "pmids": [
+    "24598717"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2B6",
+   "drug": "efavirenz",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2B6 and efavirenz",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251463",
+   "pmids": [
+    "31006110"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "amitriptyline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251445",
+   "pmids": [
+    "23486447",
+    "27997040"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "citalopram",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251452",
+   "pmids": [
+    "25974703",
+    "37032427"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "clopidogrel",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C19 and Clopidogrel",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251443",
+   "pmids": [
+    "21716271",
+    "23698643",
+    "35034351"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "escitalopram",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251452",
+   "pmids": [
+    "25974703",
+    "37032427"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "lansoprazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251441",
+   "pmids": [
+    "32770672"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "omeprazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251441",
+   "pmids": [
+    "32770672"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "pantoprazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C19 and Proton Pump Inhibitors",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251441",
+   "pmids": [
+    "32770672"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "sertraline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251452",
+   "pmids": [
+    "25974703",
+    "37032427"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C19",
+   "drug": "voriconazole",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2C19 and Voriconazole",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251456",
+   "pmids": [
+    "27981572"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "celecoxib",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "flurbiprofen",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "fluvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "fosphenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251461",
+   "pmids": [
+    "25099164",
+    "32779747"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "ibuprofen",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "lornoxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "meloxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "phenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251461",
+   "pmids": [
+    "25099164",
+    "32779747"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "piroxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "siponimod",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": null,
+   "guideline_url": null,
+   "pmids": [],
+   "provisional": true,
+   "used_for_recommendation": "n/a"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "tenoxicam",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2C9 and NSAIDs",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251464",
+   "pmids": [
+    "32189324"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2C9",
+   "drug": "warfarin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9, VKORC1, CYP4F2 and Warfarin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251465",
+   "pmids": [
+    "21900891",
+    "28198005"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "amitriptyline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251445",
+   "pmids": [
+    "23486447",
+    "27997040"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "atomoxetine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2D6 and Atomoxetine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251459",
+   "pmids": [
+    "30801677"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "codeine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251454",
+   "pmids": [
+    "22205192",
+    "24458010",
+    "33387367"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "nortriptyline",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2D6, CYP2C19 and Tricyclic Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251445",
+   "pmids": [
+    "23486447",
+    "27997040"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "ondansetron",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "No Clinical PGx",
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251457",
+   "pmids": [
+    "28002639",
+    "41979467"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "paroxetine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251452",
+   "pmids": [
+    "25974703",
+    "37032427"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "pitolisant",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": "Actionable PGx",
+   "guideline": null,
+   "guideline_url": null,
+   "pmids": [],
+   "provisional": true,
+   "used_for_recommendation": "n/a"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tamoxifen",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "CYP2D6 and Tamoxifen",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251458",
+   "pmids": [
+    "29385237"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tramadol",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2D6, OPRM1, COMT, and Opioids",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251454",
+   "pmids": [
+    "33387367"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "tropisetron",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2D6 and Ondansetron and Tropisetron",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251457",
+   "pmids": [
+    "28002639",
+    "41979467"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP2D6",
+   "drug": "vortioxetine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2D6, CYP2C19, CYP2B6, SLC6A4, HTR2A and Serotonin Reuptake Inhibitor Antidepressants",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251452",
+   "pmids": [
+    "37032427"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP3A5",
+   "drug": "tacrolimus",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP3A5 and Tacrolimus",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251451",
+   "pmids": [
+    "25801146"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "CYP4F2",
+   "drug": "warfarin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "CYP2C9, VKORC1, CYP4F2 and Warfarin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251465",
+   "pmids": [
+    "21900891",
+    "28198005"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "DPYD",
+   "drug": "capecitabine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": "DPYD and Fluoropyrimidines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251462",
+   "pmids": [
+    "23988873",
+    "29152729"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "DPYD",
+   "drug": "fluorouracil",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": "DPYD and Fluoropyrimidines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251462",
+   "pmids": [
+    "23988873",
+    "29152729"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "dapsone",
+   "cpic_level": "A",
+   "clinpgx_level": "4",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "methylene blue",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "nitrofurantoin",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "pegloticase",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "pgx_testing": "Testing Required",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "primaquine",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "pgx_testing": "Testing Required",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "rasburicase",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "24787449",
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "tafenoquine",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": "Testing Required",
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "G6PD",
+   "drug": "toluidine blue",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": null,
+   "guideline": "G6PD",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251450",
+   "pmids": [
+    "36049896"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-A",
+   "drug": "carbamazepine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251448",
+   "pmids": [
+    "23695185",
+    "29392710"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "abacavir",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": "HLA-B and Abacavir",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251444",
+   "pmids": [
+    "24561393",
+    "22378157"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "allopurinol",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "HLA-B and Allopurinol",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251446",
+   "pmids": [
+    "23232549",
+    "26094938"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "carbamazepine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Required",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251448",
+   "pmids": [
+    "23695185",
+    "29392710"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "fosphenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251461",
+   "pmids": [
+    "25099164",
+    "32779747"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "oxcarbazepine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "HLA-A, HLA-B and Carbamazepine and Oxcarbazepine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251448",
+   "pmids": [
+    "29392710"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "HLA-B",
+   "drug": "phenytoin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9, HLA-B and Phenytoin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251461",
+   "pmids": [
+    "25099164",
+    "32779747"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "amikacin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "dibekacin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "gentamicin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "kanamycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "neomycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "netilmicin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "paromomycin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "plazomicin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": "Actionable PGx",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "ribostamycin",
+   "cpic_level": "A",
+   "clinpgx_level": null,
+   "pgx_testing": null,
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "streptomycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "MT-RNR1",
+   "drug": "tobramycin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "MT-RNR1 and Aminoglycosides",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251466",
+   "pmids": [
+    "34032273"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "NAT2",
+   "drug": "hydralazine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "NAT2 and Hydralazine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166416361",
+   "pmids": [],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "NUDT15",
+   "drug": "azathioprine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251442",
+   "pmids": [
+    "21270794",
+    "23422873",
+    "30447069",
+    "41618934"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "NUDT15",
+   "drug": "mercaptopurine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251442",
+   "pmids": [
+    "21270794",
+    "23422873",
+    "30447069",
+    "41618934"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "NUDT15",
+   "drug": "thioguanine",
+   "cpic_level": "A",
+   "clinpgx_level": "3",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251442",
+   "pmids": [
+    "21270794",
+    "23422873",
+    "30447069",
+    "41618934"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "desflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "enflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "halothane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "isoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "methoxyflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "sevoflurane",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "RYR1",
+   "drug": "succinylcholine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "RYR1, CACNA1S and Volatile anesthetic agents and Succinylcholine",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251460",
+   "pmids": [
+    "30499100"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "atorvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "fluvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "lovastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "pitavastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "pravastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "rosuvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Informative PGx",
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "SLCO1B1",
+   "drug": "simvastatin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "SLCO1B1, ABCG2, CYP2C9, and Statins",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166264281",
+   "pmids": [
+    "22617227",
+    "24918167",
+    "35152405"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "TPMT",
+   "drug": "azathioprine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251442",
+   "pmids": [
+    "21270794",
+    "23422873",
+    "30447069",
+    "41618934"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "TPMT",
+   "drug": "mercaptopurine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251442",
+   "pmids": [
+    "21270794",
+    "23422873",
+    "30447069",
+    "41618934"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "TPMT",
+   "drug": "thioguanine",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": "TPMT, NUDT15 and Thiopurines",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251442",
+   "pmids": [
+    "21270794",
+    "23422873",
+    "30447069",
+    "41618934"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "atazanavir",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": null,
+   "guideline": "UGT1A1 and Atazanavir",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251453",
+   "pmids": [
+    "26417955"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  },
+  {
+   "gene": "UGT1A1",
+   "drug": "irinotecan",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Testing Recommended",
+   "guideline": null,
+   "guideline_url": null,
+   "pmids": [],
+   "provisional": true,
+   "used_for_recommendation": "n/a"
+  },
+  {
+   "gene": "VKORC1",
+   "drug": "warfarin",
+   "cpic_level": "A",
+   "clinpgx_level": "1A",
+   "pgx_testing": "Actionable PGx",
+   "guideline": "CYP2C9, VKORC1, CYP4F2 and Warfarin",
+   "guideline_url": "https://www.clinpgx.org/guideline/PA166251465",
+   "pmids": [
+    "21900891",
+    "28198005"
+   ],
+   "provisional": false,
+   "used_for_recommendation": "Yes"
+  }
+ ]
+}

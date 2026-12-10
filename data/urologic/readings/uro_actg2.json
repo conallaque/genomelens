@@ -1,0 +1,68 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_actg2",
+ "record": {
+  "gene": "ACTG2",
+  "disease": "ACTG2-related visceral myopathy, autosomal dominant (megacystis-microcolon-intestinal hypoperistalsis syndrome, chronic intestinal pseudo-obstruction and milder visceral myopathy presentations)"
+ },
+ "name": "ACTG2-related visceral myopathy, dominant (enlarged bladder and slow bowel)",
+ "short": "ACTG2 visceral myopathy",
+ "description": {
+  "text": "ACTG2-related visceral myopathy is a condition in which the muscle of the bladder and the bowel works poorly. In reported severe cases it often shows before birth as a very large bladder that does not empty, and the bowel can fail to move its contents along. Milder forms also occur. It is dominant, so one changed copy of the gene can be enough.",
+  "claims": [
+   "g2-actg2-04",
+   "g2-actg2-06",
+   "g2-actg2-07",
+   "g2-actg2-27"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "missense_only",
+  "consequence_in": [
+   "missense_variant"
+  ],
+  "why": {
+   "text": "Missense variants change one building block of the muscle protein. In laboratory tests, changed protein mixed half and half with normal protein stayed defective, which fits a dominant effect. Variants that simply switch off one copy of the gene are seen in the general population and have not been shown to cause it. Causal missense variants occur both at the best-known positions and away from them.",
+   "claims": [
+    "g2-actg2-03",
+    "g2-actg2-23",
+    "g2-actg2-33"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic ACTG2 variant",
+   "state": "risk",
+   "headline": "A pathogenic ACTG2 variant was found, consistent with dominant ACTG2-related visceral myopathy.",
+   "text": "One changed copy of ACTG2 can cause this condition. In the first reported group, 10 of 15 people with an ACTG2 variant had one that appeared to be new rather than inherited, and the same variants have also been found in families with a milder bowel form. In reported groups, severity differed with the position in the protein that is changed. Forms limited to the bowel, to the bladder or to the womb have been reported, so a clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "g2-actg2-05",
+    "g2-actg2-06",
+    "g2-actg2-11",
+    "g2-actg2-16",
+    "g2-actg2-18",
+    "g2-actg2-28"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "Many ACTG2 missense variants away from the best-known positions are listed in ClinVar only as uncertain, from a single submitter. Some such changes have caused disease in reported patients, so a result with no pathogenic ACTG2 variant does not rule this condition out.",
+   "claims": [
+    "g2-actg2-32",
+    "g2-actg2-33"
+   ]
+  },
+  {
+   "text": "Other genes cause a similar picture. In a group of 53 families with visceral myopathy, 34 had a molecular diagnosis and 33 of those 34 were in ACTG2, but a fetal series also found causes in MYH11 and MYL9. A result with no ACTG2 variant therefore does not rule out a similar condition caused by another gene.",
+   "claims": [
+    "g2-actg2-10",
+    "g2-actg2-30"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER (the call the brief asked for): missense_only with consequence_in missense_variant, NOT an allowlist. The probe lists 16 two-star P/LP records, all missense: Arg40Cys/His, Met45Thr, Arg63Gly/Leu, Tyr134Asn, Arg148Cys, Arg178Cys/His/Leu, Glu196Asp, Gly198Asp, Ala205Thr, Arg211Gln, Arg257Cys/His. The filter counts all 16 and leaves out none, so today it behaves like any_plp. It is kept at missense_only so that a truncating or in-frame record added by a later ClinVar release is NOT read as this condition: the record says missense is established and loss of function is not (g2-actg2-03: 16 loss-of-function alleles seen in the population, pLI 0.18, missense strongly constrained; g2-actg2-23: 50/50 mixtures with normal protein stay defective). In-frame classes are left out of consequence_in on purpose (no row names one); the builder's filter sentence is built from consequence_in, so the page says 'missense variants of ACTG2'. WHY NOT AN ALLOWLIST: the brief defines an allowlist as 'named hotspot variants only' and the rows contradict that. Rows g2-actg2-33, -29, -16, -15 name causal variants away from the five CpG arginines (Met45Thr, Tyr133Asn and Gly198Asp as new variants, Thr195Ile, Pro39Leu, Arg148Cys), and c.134T>C, c.593G>A and c.442C>T are two-star records in the snapshot; an allowlist of the five arginines would drop variants the rows say ARE causal. An allowlist of every variant a row names would still drop c.588G>C Glu196Asp and c.613G>A Ala205Thr, which no row mentions: ClinVar files both as P/LP (two stars, multiple submitters, no conflict) under Visceral myopathy 1, the name of this disease, so they are counted, and a variant left out would have to be one the rows say does NOT cause the disease. CHECKS FOR A CLINICIAN: (1) c.588G>C and c.613G>A have no evidence row. (2) The rows write p.Tyr133Asn (g2-actg2-33); the snapshot's c.400T>A is p.Tyr134Asn, one residue apart; I could not verify they are the same variant. (3) c.632G>A Arg211Gln: the snapshot (ClinVar release 2026-09-23) holds it as Pathogenic/Likely pathogenic, two stars, no conflict, while g2-actg2-31 and the record's negative evidence quote 'Conflicting classifications' (last evaluated 2026/02/11, read 2026-10-05) for the same accession VCV000495145. I did NOT put the conflict in the user text because the engine reads the snapshot and WILL count the variant; if the conflict is real a refreshed snapshot drops it by itself. (4) Variants named in the rows that the two-star rule does not count, so a person with one gets no headline and the table lists it: Pro39Leu, Arg148Ser, Arg63Gln, Arg211Leu, Val10Met (one star each), Arg148Leu and Arg38His (zero stars), Thr195Ile (conflicting, one star). Val10Met belongs to the separate recessive record (research-only). STATE risk, not affected: penetrance is qualitative only (g2-actg2-06 milder familial disease; g2-actg2-18 and -28 bowel-only, bladder-only and womb-only forms). The sentence about the first reported group uses 10 of 15 (g2-actg2-05, denominator ACTG2-positive probands); the 20 of 53 families figure (all families, g2-actg2-12) is a different denominator and was not used. NOT USED: the 91% megacystis figure is derived (20 + 71) and not printed; twin-pair expressivity (PMID 40819312 has no row); survival and parenteral-nutrition figures; recurrence and mosaicism risk (not found in the record). BLIND SPOTS: cnv_dominant is false, so no deletion statement is required; the row figure (no copy-number change in 76 patients, g2-actg2-21) was not used."
+}

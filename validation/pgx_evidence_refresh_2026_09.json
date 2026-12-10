@@ -1,0 +1,73 @@
+{
+ "_artifact": "PGx evidence refresh, September 2026",
+ "_question": "Does newer authoritative guidance unlock any new defensible medication action, QALY/life-year gain, or economic value? Dates were NOT edited to clear the freshness warning, and no parameter was invented to create value.",
+ "_date": "2026-09-22",
+ "drug_database": {
+  "vendored_export": "cpic_data/, newest marker CREATED_2026-05-05.txt",
+  "age_days": 140,
+  "status": "STILL STALE \u2014 BLOCKED, NOT RESOLVED",
+  "why_not_refreshed": "The CPIC/ClinPGx export licence is recorded FORBIDDEN / DO_NOT_BUNDLE, so the export cannot be fetched or redistributed by this process. It needs a manual download by the operator into cpic_data/.",
+  "what_was_done_instead": "The refresh question was answered from primary peer-reviewed sources for the one pathway where new guidance could plausibly change a recommendation, rather than by re-dating the existing export."
+ },
+ "new_defensible_clinical_action": {
+  "pathway": "DPYD / fluoropyrimidines",
+  "result": "YES \u2014 and it is now wired and rendered",
+  "detail": "EMA/PRAC 2020 (EMA/125891/2020) recommends DPYD pre-treatment testing, and the repository already held identity-verified DPYD alleles with a dosing table while pgx.core.GENES had no DPYD entry. The clinical action (50% starting dose for an intermediate metabolizer; avoid for a poor metabolizer) is now produced from a real genotype call. Coverage is 3 of 4 guideline alleles; HapB3 is declared unreadable and rendered as a coverage limit.",
+  "capability_record": "validation/production_reachability.json capabilities[29]",
+  "coverage_disclosure": "Rendered on the actionable row itself, not only on the gene card. A *2A heterozygote who is also HapB3 heterozygous is truly a poor metabolizer (activity 0.5, avoid fluoropyrimidines) but scores 1.0 on this panel and is told to reduce to 50%. The panel cannot read HapB3, so the limit is stated where the recommendation is."
+ },
+ "effect_evidence_located": {
+  "_note": "Fetched from NCBI E-utilities, not from search snippets or secondary summaries. Recorded here so the review exists even though it was deliberately NOT entered into econ.intervention_effect.EFFECTS in this phase \u2014 see _why_the_effect_gate_was_not_flipped.",
+  "sources": [
+   {
+    "pmid": "26573078",
+    "citation": "Deenen MJ et al. J Clin Oncol 2016;34(3):227-234",
+    "design": "prospective upfront genotyping, n=2038 screened, 22 heterozygous carriers; comparator is HISTORICAL (*2A carriers on standard dose from the literature, n=48)",
+    "estimate": "grade >=3 toxicity 73% (95% CI 58-85) historical vs 28% (95% CI 10-53) genotype-guided, P<.001; drug-induced death 10% -> 0%",
+    "implied_relative_reduction": 0.616,
+    "economics_in_source": "total treatment cost per patient EUR 2772 screening vs EUR 2817 non-screening \u2014 a model-based COST analysis showing screening roughly cost-neutral to cost-saving. It reports NO utility and NO per-event ADR cost, so it does not supply qaly_gain or adr_cost."
+   },
+   {
+    "pmid": "30348537",
+    "citation": "Henricks LM et al. Lancet Oncol 2018;19(11):1459-1467",
+    "design": "prospective multicentre safety analysis, 17 Dutch hospitals, n=1103 evaluable, 85 heterozygous carriers; single arm with historical comparison",
+    "estimate": "RR for severe toxicity 1.31 (95% CI 0.63-2.73) under genotype-guided dosing vs 2.87 (2.14-3.86) historically for *2A carriers",
+    "note": "Covers all four alleles including HapB3. States that for c.1236G>A and c.2846A>T carriers a 50% reduction instead of 25% REQUIRES INVESTIGATION \u2014 relevant because this panel cannot read HapB3 at all."
+   },
+   {
+    "pmid": "39614408",
+    "citation": "Glewis S et al. (PACIFIC-PGx) Clin Transl Sci 2024;17(12):e70083",
+    "design": "prospective single-arm multicentre implementation trial, 4 Australian hospitals, 462 genotyped for DPYD; comparator HISTORICAL",
+    "estimate": "high-grade toxicity in DPYD variant carriers 7% vs 39% historical, OR 0.11 (95% CI 0.01-0.97), p=0.024",
+    "internal_control": "The strongest feature of this study for the historical-comparator objection: wild-type patients showed NO change (14% vs 14%, OR 0.99, 95% CI 0.64-1.54, p=0.490). A secular improvement in supportive care would have moved the wild-type arm too, and it did not."
+   }
+  ]
+ },
+ "_why_the_effect_gate_was_not_flipped": {
+  "the_mechanism": "econ.pgx_cea_resolution.priceable() is the single pricing decision and has TWO independent locks: resolve() must return EFFECT_SUPPORTED, and may_monetise_cost/may_monetise_health must pass.",
+  "lock_1_effect": {
+   "current": "PATHWAY_UNREVIEWED",
+   "cause": "the KeyRecord for DPYD/fluoropyrimidine carries pathway=\"\", and gate_for() returns EFFECT_UNREVIEWED for anything absent from EFFECTS. Opening it requires edits in TWO authorities, not one.",
+   "admissibility_finding": "EffectEvidence.gate() inspects kind and significance but NOT study design, so an entry with kind=GUIDED_VS_USUAL_CARE_EVENT and significant=True would return SUPPORTED on a historical-control cohort. Measured precedent: all existing entries admitted as SUPPORTED are randomised trials with concurrent comparator arms (abacavir PREDICT-1 PMID 18256392; thiopurines TOPIC PMID 26072396). No DPYD randomised comparison exists. Admitting one here would silently widen the registry's evidentiary standard for every future pathway."
+  },
+  "lock_2_parameters": {
+   "current": "qaly_provenance UNSOURCED, cost_provenance UNSOURCED",
+   "consequence": "Lock 2 is shut INDEPENDENTLY of lock 1. Even a SUPPORTED effect would yield priceable() == (False, 'PARAMETERS_UNSOURCED'). So flipping lock 1 would unlock no money today while leaving a latent hazard: the first sourced utility would release dollars on an evidentiary standard no other SUPPORTED entry meets.",
+   "what_is_missing": "a published utility for an averted grade >=3 fluoropyrimidine toxicity event, and a sourced per-event cost. Neither is in the three sources above; the CPIC dosing guideline contains no utilities."
+  },
+  "decision": "Left both locks shut and recorded the review instead. The governing objective is not violated: no defensible dollar is being withheld, because no sourced utility exists to price. The blocker is narrowed from 'nobody has reviewed this' to 'the effect is documented from primary sources; the utility is not'."
+ },
+ "measured_value_delta": {
+  "method": "econ.health_economics.analyze_health_economics with a DPYD poor-metabolizer pgx_summary, against a CYP2C9 poor-metabolizer positive control that books $180 and 0.0036 QALY, so the measurement is not vacuous.",
+  "delta_dollars": 0,
+  "delta_qaly": 0.0,
+  "delta_clinical_actions": 1,
+  "interpretation": "The clinical half of the wiring is delivered and traceable; the economic half is blocked by the two locks above and by PGX_ECONOMICS having no DPYD key. Reported as measured rather than engineered upward.",
+  "tool_only_frontier_ledger": "tools/coverage_frontier_v5.build_ledger, which is TOOL_ONLY and does not feed the report, now admits the DPYD row that its genotype gate previously removed: genomic_incremental_value $38.91, not the $11,600 payoff_if_triggered headline, once the 1.05% SEER trigger probability, the 0.4776 discount factor and the counterfactual uptake are applied. The companion avoided-assay row (benefit:replace:dpyd_fluoropyrimidine, $174.81) stays blocked as NOT a valid substitute while HapB3 is unreadable."
+ },
+ "_structural_finding_not_fixed_here": {
+  "defect": "econ.health_economics._pgx_findings prices from PGX_ECONOMICS and never consults econ.pgx_cea_resolution.priceable() or econ.intervention_effect.may_publish(). The repository's own CEA gate is therefore off the production pricing path.",
+  "consequence": "Adding PGX_ECONOMICS['DPYD'] would have produced dollars while the CEA layer still reported PATHWAY_UNREVIEWED \u2014 the same 'policy declared in one place, honoured in only some of the paths it governs' class this freeze has been closing.",
+  "why_not_fixed_now": "Making _pgx_findings consult the gate would retroactively gate CYP2C9, VKORC1 and CYP2C19 and would very likely REDUCE currently reported value. That is a deliberate scope and value decision for the operator, not a side effect of wiring DPYD."
+ }
+}

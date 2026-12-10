@@ -1,0 +1,75 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_met",
+ "record": {
+  "gene": "MET",
+  "disease": "Hereditary papillary renal carcinoma (HPRC; papillary renal cell carcinoma, type 1). Kidney feature: bilateral multifocal papillary type 1 renal cell carcinoma"
+ },
+ "name": "Hereditary papillary kidney cancer (MET)",
+ "short": "MET hereditary papillary kidney cancer",
+ "description": {
+  "text": "Hereditary papillary renal carcinoma is a rare dominant condition, meaning one altered copy of the MET gene is enough. It causes kidney tumors of one type (papillary) in both kidneys, and one kidney can hold more than 3,000 microscopic tumors. Fewer than 35 families have been reported worldwide. Tumors develop most often in the sixth and seventh decades of life, though some families are affected earlier.",
+  "claims": [
+   "G11B-D-01",
+   "G11B-D-06"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "allowlist",
+  "hgvs_c": [
+   "c.3274G>A",
+   "c.3281A>G",
+   "c.3392T>C",
+   "c.3658G>A"
+  ],
+  "why": {
+   "text": "The condition has been tied to missense changes in the kinase part of the MET protein, which switch it on. Cutting the gene short has not been shown to cause it: two such variants are of uncertain significance in ClinVar. Other MET conditions, such as a bone condition and a recessive form of hearing loss, are different diseases. ClinVar mixes the condition names of these on MET variants, so the names cannot be used to sort variants.",
+   "claims": [
+    "G11B-D-09",
+    "G11B-D-10",
+    "G11B-D-12",
+    "G11B-D-02",
+    "G11B-D-16"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic MET kinase-domain variant",
+   "state": "risk",
+   "headline": "A pathogenic MET variant was found, consistent with hereditary papillary renal carcinoma, an inherited kidney cancer syndrome.",
+   "text": "One pathogenic variant in the kinase part of MET fits the dominant pattern of this condition. A review of affected families states that nearly all carriers develop tumors by age 80, whereas the first ten families studied were described as having reduced penetrance, meaning not every carrier had the disease; both statements rest on very few families. In three families with two different variants, kidney tumors developed at a median age of 46 to 63 years. A clinician needs to confirm this result.",
+   "claims": [
+    "G11B-D-06",
+    "G11B-D-07",
+    "G11B-D-08"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "Classic variants of this condition are not all counted. ClinVar classifies p.Tyr1230Cys as conflicting and p.Asp1228Asn as uncertain, so a person with either would not be flagged here.",
+   "claims": [
+    "G11B-D-15",
+    "G11B-D-20"
+   ]
+  },
+  {
+   "text": "This screen cannot see deletions or duplications of the gene. None has been described as a cause of this condition in the sources searched, and the mechanism is a switched-on protein rather than a lost gene.",
+   "claims": [
+    "G11B-D-14",
+    "G11B-D-10",
+    "G11B-D-05"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "MET is also linked to other conditions through different changes: a bone condition, osteofibrous dysplasia, caused by changes that make the cell skip one section of the protein, and recessive hearing loss, for which the evidence is limited. This screen does not read those, and a MET variant read here is not shown to explain them.",
+  "claims": [
+   "G11B-D-12",
+   "G11B-D-02"
+  ]
+ },
+ "reviewer_notes": "FILTER allowlist of the four kinase-domain missense records (p.Val1092Ile, p.His1094Arg, p.Met1131Thr, p.Val1220Ile; the probe prints exactly these as the only P/LP records with two or more stars). missense_only would have counted the same four today; the allowlist is the narrowest and cannot widen if ClinVar later adds a P/LP missense outside the kinase domain (G11B-D-10: only kinase-domain missense is the HPRC mechanism; G11B-D-12: exon-14 variants are osteofibrous dysplasia). ClinVar condition names are unusable for routing (G11B-D-16 lists osteofibrous dysplasia and DFNB97 on the HPRC variant), so trait_gated was rejected. STATE risk, not affected: the record keeps side by side 'nearly complete penetrance by age 80' (review, G11B-D-06) and 'reduced penetrance' (first ten families, G11B-D-08); fewer than 35 families are known. The 3,000 microscopic tumors figure is in the description because it is the defining feature in the same row as the family count. The classic residues p.Tyr1230Cys (conflicting) and p.Asp1228Asn (uncertain) are named in a blind spot because a clinician will expect them. cnv_dominant is false (ClinGen haploinsufficiency 0, NOT_FOUND for copy-number causes), so the clean sentence 'No pathogenic MET variant detected' is printed when nothing is found. NO surveillance or surgery advice is written although rows G11B-D-22 and G11B-D-23 describe it."
+}

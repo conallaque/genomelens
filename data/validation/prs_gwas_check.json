@@ -1,0 +1,1171 @@
+{
+ "_about": "The GWAS Catalog's risk allele and direction for each polygenic panel variant, against the panel's effect allele and the sign of its log OR (A36, E-109). The rules were fixed before the file was read and are in tools/research/build_prs_gwas_check.py. Aggregate only: per variant a verdict, the counts of rows and the strongest row; no catalog file. SUPPORTS means the catalog agrees with the panel; NONE means the catalog does not list the variant for the trait (a candidate-gene variant: not verified).",
+ "source": {
+  "file": "gwas-catalog-associations_ontology-annotated-full.zip (EMBL-EBI GWAS Catalog, https://ftp.ebi.ac.uk/pub/databases/gwas/releases/latest/, Last-Modified 2026-11-19), the TSV inside it",
+  "zip_bytes": 72941965,
+  "zip_sha256": "9267a9bf22809a2bffd8c630438625bb699a85203262d7cdf32d7cbc1c655f93",
+  "tsv_bytes": 750493712,
+  "tsv_sha256": "5c698752614f5b06533eb9f3ffb86226843ab7d1f3f4b0c3f5bcdce0277a7984",
+  "retrieved": "2026-11-26",
+  "alleles": "the ref and alt of the 1000 Genomes phase 3 record of each variant (GRCh37), as for prs_panel_fit.json"
+ },
+ "reviewed": {
+  "rs10811661": "CDKN2A/B: the strongest row (p 2e-262, one multi-ancestry study) gives the T allele a 'unit decrease' in type 2 diabetes against 27 rows that raise it and a T frequency of 0.83 in Europeans with an odds ratio of about 1.2 in the literature: a curation outlier, the panel stands"
+ },
+ "variants": [
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs10455872",
+   "gene": "LPA",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 28,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-234,
+    "verdict": "supports",
+    "pubmed": "39024449",
+    "risk_allele": "rs10455872-A",
+    "or_or_beta": "0.2816",
+    "risk_allele_frequency": "0.9309"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs3798220",
+   "gene": "LPA",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-11,
+    "verdict": "supports",
+    "pubmed": "21378990",
+    "risk_allele": "rs3798220-C",
+    "or_or_beta": "1.51",
+    "risk_allele_frequency": "0.02"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs10757278",
+   "gene": "9p21",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-20,
+    "verdict": "supports",
+    "pubmed": "17478679",
+    "risk_allele": "rs10757278-G",
+    "or_or_beta": "1.28",
+    "risk_allele_frequency": "0.45"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs12740374",
+   "gene": "CELSR2",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 9,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-85,
+    "verdict": "supports",
+    "pubmed": "39024449",
+    "risk_allele": "rs12740374-G",
+    "or_or_beta": "0.1058",
+    "risk_allele_frequency": "0.7815"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs11591147",
+   "gene": "PCSK9 R46L",
+   "effect_allele": "T",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 14,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 6e-29,
+    "verdict": "supports",
+    "pubmed": "39024449",
+    "risk_allele": "rs11591147-G",
+    "or_or_beta": "0.2466",
+    "risk_allele_frequency": "0.9849"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs11206510",
+   "gene": "PCSK9",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 6,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-09,
+    "verdict": "supports",
+    "pubmed": "39537608",
+    "risk_allele": "rs11206510-C",
+    "or_or_beta": "0.02555606",
+    "risk_allele_frequency": "NR"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs6511720",
+   "gene": "LDLR",
+   "effect_allele": "T",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 3,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 5e-41,
+    "verdict": "supports",
+    "pubmed": "29212778",
+    "risk_allele": "rs6511720-T",
+    "or_or_beta": "0.1359",
+    "risk_allele_frequency": "0.1167"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs693",
+   "gene": "APOB",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs17465637",
+   "gene": "MIA3",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 5,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 8e-31,
+    "verdict": "supports",
+    "pubmed": "29212778",
+    "risk_allele": "rs17465637-A",
+    "or_or_beta": "0.0817",
+    "risk_allele_frequency": "0.2903"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs7173743",
+   "gene": "MORF4L1",
+   "effect_allele": "C",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 3,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-44,
+    "verdict": "supports",
+    "pubmed": "36474045",
+    "risk_allele": "rs7173743-T",
+    "or_or_beta": "1.071",
+    "risk_allele_frequency": "0.554"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs17228212",
+   "gene": "SMAD3",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 2e-07,
+    "verdict": "supports",
+    "pubmed": "17634449",
+    "risk_allele": "rs17228212-C",
+    "or_or_beta": "1.21",
+    "risk_allele_frequency": "0.30"
+   }
+  },
+  {
+   "panel": "Coronary Artery Disease",
+   "rsid": "rs5882",
+   "gene": "CETP I405V",
+   "effect_allele": "G",
+   "log_or_sign": -1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs7903146",
+   "gene": "TCF7L2",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 64,
+   "rows_opposing": 4,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 0.0,
+    "verdict": "supports",
+    "pubmed": "32541925",
+    "risk_allele": "rs7903146-C",
+    "or_or_beta": "0.28",
+    "risk_allele_frequency": "0.7079"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs9939609",
+   "gene": "FTO",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 2,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-20,
+    "verdict": "supports",
+    "pubmed": "22693455",
+    "risk_allele": "rs9939609-A",
+    "or_or_beta": "1.25",
+    "risk_allele_frequency": "0.40"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10830963",
+   "gene": "MTNR1B",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 19,
+   "rows_opposing": 0,
+   "rows_ambiguous": 3,
+   "strongest": {
+    "p_value": 5e-68,
+    "verdict": "supports",
+    "pubmed": "32541925",
+    "risk_allele": "rs10830963-G",
+    "or_or_beta": "0.0885",
+    "risk_allele_frequency": "0.2781"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs13266634",
+   "gene": "SLC30A8",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 35,
+   "rows_opposing": 3,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 4e-136,
+    "verdict": "supports",
+    "pubmed": "32541925",
+    "risk_allele": "rs13266634-C",
+    "or_or_beta": "0.1024",
+    "risk_allele_frequency": "0.6814"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs5219",
+   "gene": "KCNJ11",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 6,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-48,
+    "verdict": "supports",
+    "pubmed": "32541925",
+    "risk_allele": "rs5219-C",
+    "or_or_beta": "0.0685",
+    "risk_allele_frequency": "0.6272"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs7754840",
+   "gene": "CDKAL1",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 6,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 2e-56,
+    "verdict": "supports",
+    "pubmed": "28869590",
+    "risk_allele": "rs7754840-C",
+    "or_or_beta": "0.127",
+    "risk_allele_frequency": "0.3181"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs1111875",
+   "gene": "HHEX",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 14,
+   "rows_opposing": 1,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-128,
+    "verdict": "supports",
+    "pubmed": "32541925",
+    "risk_allele": "rs1111875-C",
+    "or_or_beta": "0.0928",
+    "risk_allele_frequency": "0.549"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10811661",
+   "gene": "CDKN2A/B",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 27,
+   "rows_opposing": 1,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 2e-262,
+    "verdict": "opposes",
+    "pubmed": "42816531",
+    "risk_allele": "rs10811661-T",
+    "or_or_beta": "0.17",
+    "risk_allele_frequency": "0.347"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs2241766",
+   "gene": "ADIPOQ",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs1501299",
+   "gene": "ADIPOQ",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs864745",
+   "gene": "JAZF1",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 7,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-70,
+    "verdict": "supports",
+    "pubmed": "39379762",
+    "risk_allele": "rs864745-C",
+    "or_or_beta": "0.1372",
+    "risk_allele_frequency": "0.495456"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs2943641",
+   "gene": "IRS1",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 9e-12,
+    "verdict": "supports",
+    "pubmed": "19734900",
+    "risk_allele": "rs2943641-C",
+    "or_or_beta": "1.19",
+    "risk_allele_frequency": "0.63"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs2287019",
+   "gene": "GIPR",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10010131",
+   "gene": "WFS1",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 6e-06,
+    "verdict": "supports",
+    "pubmed": "38278947",
+    "risk_allele": "rs10010131-G",
+    "or_or_beta": "1.16",
+    "risk_allele_frequency": "0.676"
+   }
+  },
+  {
+   "panel": "Type 2 Diabetes",
+   "rsid": "rs10885122",
+   "gene": "ADRA2A",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs2981582",
+   "gene": "FGFR2",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 4,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 2e-76,
+    "verdict": "supports",
+    "pubmed": "17529967",
+    "risk_allele": "rs2981582-A",
+    "or_or_beta": "1.26",
+    "risk_allele_frequency": "0.38"
+   }
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs3803662",
+   "gene": "TOX3",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 11,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 4e-117,
+    "verdict": "supports",
+    "pubmed": "25751625",
+    "risk_allele": "rs3803662-A",
+    "or_or_beta": "1.24",
+    "risk_allele_frequency": "0.26"
+   }
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs17879961",
+   "gene": "CHEK2 I157T",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 2,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-08,
+    "verdict": "supports",
+    "pubmed": "29059683",
+    "risk_allele": "rs17879961-G",
+    "or_or_beta": "1.26",
+    "risk_allele_frequency": "0.005"
+   }
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1799966",
+   "gene": "BRCA1 common",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1801516",
+   "gene": "ATM D1853N",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1042522",
+   "gene": "TP53 P72R",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs1801320",
+   "gene": "RAD51 G135C",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Breast Cancer",
+   "rsid": "rs861539",
+   "gene": "XRCC3 T241M",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs1447295",
+   "gene": "8q24",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 7,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-179,
+    "verdict": "supports",
+    "pubmed": "29892016",
+    "risk_allele": "rs1447295-A",
+    "or_or_beta": "1.41",
+    "risk_allele_frequency": "0.11"
+   }
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs6983267",
+   "gene": "8q24",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 22,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 0.0,
+    "verdict": "supports",
+    "pubmed": "37945903",
+    "risk_allele": "rs6983267-G",
+    "or_or_beta": "1.23",
+    "risk_allele_frequency": "NR"
+   }
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs10993994",
+   "gene": "MSMB",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 27,
+   "rows_opposing": 1,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 0.0,
+    "verdict": "supports",
+    "pubmed": "37945903",
+    "risk_allele": "rs10993994-T",
+    "or_or_beta": "1.21",
+    "risk_allele_frequency": "NR"
+   }
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs2735839",
+   "gene": "KLK3 (PSA)",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 6,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-47,
+    "verdict": "supports",
+    "pubmed": "29892016",
+    "risk_allele": "rs2735839-G",
+    "or_or_beta": "1.18",
+    "risk_allele_frequency": "0.85"
+   }
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs401681",
+   "gene": "CLPTM1L/TERT",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs2736098",
+   "gene": "TERT",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 4,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 9e-49,
+    "verdict": "supports",
+    "pubmed": "37945903",
+    "risk_allele": "rs2736098-T",
+    "or_or_beta": "1.09",
+    "risk_allele_frequency": "NR"
+   }
+  },
+  {
+   "panel": "Prostate Cancer",
+   "rsid": "rs10086908",
+   "gene": "8q24",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 3,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 7e-14,
+    "verdict": "supports",
+    "pubmed": "31562322",
+    "risk_allele": "rs10086908-T",
+    "or_or_beta": "1.269",
+    "risk_allele_frequency": "0.797"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs429358",
+   "gene": "APOE ε4",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 52,
+   "rows_opposing": 3,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-323,
+    "verdict": "supports",
+    "pubmed": "39024449",
+    "risk_allele": "rs429358-T",
+    "or_or_beta": "0.4344",
+    "risk_allele_frequency": "0.8537"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs7412",
+   "gene": "APOE ε2",
+   "effect_allele": "T",
+   "log_or_sign": -1,
+   "verdict": "MIXED",
+   "rows_supporting": 11,
+   "rows_opposing": 1,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 4e-106,
+    "verdict": "supports",
+    "pubmed": "40676597",
+    "risk_allele": "rs7412-T",
+    "or_or_beta": "0.54",
+    "risk_allele_frequency": "NR"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs75932628",
+   "gene": "TREM2 R47H",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 12,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-38,
+    "verdict": "supports",
+    "pubmed": "42237039",
+    "risk_allele": "rs75932628-T",
+    "or_or_beta": "2.22",
+    "risk_allele_frequency": "0.0041"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs744373",
+   "gene": "BIN1",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs3851179",
+   "gene": "PICALM",
+   "effect_allele": "T",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 4,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-48,
+    "verdict": "supports",
+    "pubmed": "35379992",
+    "risk_allele": "rs3851179-T",
+    "or_or_beta": "0.9",
+    "risk_allele_frequency": "0.3584"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs6656401",
+   "gene": "CR1",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 5,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 6e-24,
+    "verdict": "supports",
+    "pubmed": "24162737",
+    "risk_allele": "rs6656401-A",
+    "or_or_beta": "1.18",
+    "risk_allele_frequency": "0.197"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs9331896",
+   "gene": "CLU",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 7,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-42,
+    "verdict": "supports",
+    "pubmed": "42237039",
+    "risk_allele": "rs9331896-C",
+    "or_or_beta": "0.9",
+    "risk_allele_frequency": "0.3967"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs3764650",
+   "gene": "ABCA7",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs610932",
+   "gene": "MS4A6A",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs11218343",
+   "gene": "SORL1",
+   "effect_allele": "C",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 15,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 1e-22,
+    "verdict": "supports",
+    "pubmed": "42237039",
+    "risk_allele": "rs11218343-C",
+    "or_or_beta": "0.85",
+    "risk_allele_frequency": "0.0365"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs10498633",
+   "gene": "SLC24A4",
+   "effect_allele": "T",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 4,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 6e-09,
+    "verdict": "supports",
+    "pubmed": "24162737",
+    "risk_allele": "rs10498633-G",
+    "or_or_beta": "1.0989",
+    "risk_allele_frequency": "0.783"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs1476679",
+   "gene": "ZCWPW1",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 4,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 6e-14,
+    "verdict": "supports",
+    "pubmed": "30617256",
+    "risk_allele": "rs1476679-C",
+    "or_or_beta": "7.51",
+    "risk_allele_frequency": "0.3085"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs28834970",
+   "gene": "PTK2B",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "MIXED",
+   "rows_supporting": 5,
+   "rows_opposing": 1,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 7e-14,
+    "verdict": "supports",
+    "pubmed": "24162737",
+    "risk_allele": "rs28834970-C",
+    "or_or_beta": "1.1",
+    "risk_allele_frequency": "0.366"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs7274581",
+   "gene": "CASS4",
+   "effect_allele": "C",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 3,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-08,
+    "verdict": "supports",
+    "pubmed": "30617256",
+    "risk_allele": "rs7274581-C",
+    "or_or_beta": "5.53",
+    "risk_allele_frequency": "0.084"
+   }
+  },
+  {
+   "panel": "Alzheimer's Disease (Late-onset)",
+   "rsid": "rs9275595",
+   "gene": "HLA-DRB1",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "Atrial Fibrillation",
+   "rsid": "rs2200733",
+   "gene": "PITX2 (4q25)",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 3e-41,
+    "verdict": "supports",
+    "pubmed": "17603472",
+    "risk_allele": "rs2200733-T",
+    "or_or_beta": "1.72",
+    "risk_allele_frequency": "0.11"
+   }
+  },
+  {
+   "panel": "Atrial Fibrillation",
+   "rsid": "rs2106261",
+   "gene": "ZFHX3",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 12,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 2e-305,
+    "verdict": "supports",
+    "pubmed": "40645996",
+    "risk_allele": "rs2106261-T",
+    "or_or_beta": "0.1755",
+    "risk_allele_frequency": "0.1948"
+   }
+  },
+  {
+   "panel": "Atrial Fibrillation",
+   "rsid": "rs10033464",
+   "gene": "KCNN3",
+   "effect_allele": "T",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 7e-11,
+    "verdict": "supports",
+    "pubmed": "17603472",
+    "risk_allele": "rs10033464-T",
+    "or_or_beta": "1.39",
+    "risk_allele_frequency": "0.08"
+   }
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs9939609",
+   "gene": "FTO",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 3,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 4e-51,
+    "verdict": "supports",
+    "pubmed": "19079261",
+    "risk_allele": "rs9939609-A",
+    "or_or_beta": "0.33",
+    "risk_allele_frequency": "0.41"
+   }
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs17782313",
+   "gene": "MC4R",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 6,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 5e-18,
+    "verdict": "supports",
+    "pubmed": "19079261",
+    "risk_allele": "rs17782313-C",
+    "or_or_beta": "0.2",
+    "risk_allele_frequency": "0.21"
+   }
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs2229616",
+   "gene": "MC4R V103I",
+   "effect_allele": "T",
+   "log_or_sign": -1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 4,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 2e-78,
+    "verdict": "supports",
+    "pubmed": "36581621",
+    "risk_allele": "rs2229616-C",
+    "or_or_beta": "0.0996",
+    "risk_allele_frequency": "NR"
+   }
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs7799039",
+   "gene": "LEP",
+   "effect_allele": "A",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs1137101",
+   "gene": "LEPR Q223R",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs5082",
+   "gene": "APOA2",
+   "effect_allele": "G",
+   "log_or_sign": 1,
+   "verdict": "NONE",
+   "rows_supporting": 0,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": null
+  },
+  {
+   "panel": "BMI / Obesity Tendency",
+   "rsid": "rs6232",
+   "gene": "PCSK1",
+   "effect_allele": "C",
+   "log_or_sign": 1,
+   "verdict": "SUPPORTS",
+   "rows_supporting": 1,
+   "rows_opposing": 0,
+   "rows_ambiguous": 0,
+   "strongest": {
+    "p_value": 5e-11,
+    "verdict": "supports",
+    "pubmed": "36376304",
+    "risk_allele": "rs6232-T",
+    "or_or_beta": "0.02596",
+    "risk_allele_frequency": "NR"
+   }
+  }
+ ],
+ "summary": {
+  "variants": 67,
+  "by_verdict": {
+   "SUPPORTS": 40,
+   "MIXED": 8,
+   "OPPOSES": 0,
+   "AMBIGUOUS": 0,
+   "NONE": 19
+  },
+  "mixed_with_the_strongest_row_supporting": 7,
+  "opposing": [
+   "Type 2 Diabetes|rs10811661"
+  ]
+ }
+}

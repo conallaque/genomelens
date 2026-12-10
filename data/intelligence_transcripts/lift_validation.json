@@ -1,0 +1,24 @@
+{
+ "by_kind": {
+  "indel/different": 1,
+  "indel/equal": 3597,
+  "snv/equal": 23686
+ },
+ "clinvar_release": "2026-09-28 (clinvar_20260928_GRCh37.vcf.gz and clinvar_20260928_GRCh38.vcf.gz, public, not vendored)",
+ "derived_by": "lane-d-scratch/d28/lift_truth.py, 2026-11-27",
+ "different_from_clinvars_grch38_allele": 1,
+ "equal_to_clinvars_grch38_allele": 27283,
+ "grch37_records_in_spans": 27286,
+ "grch38_records_in_spans": 27686,
+ "in_both": 27284,
+ "left_out_by_reason": {
+  "no_contig": 0,
+  "no_segment": 0,
+  "reference_differs": 0
+ },
+ "moved": 27284,
+ "not_moved": 0,
+ "records": "ACGT alleles of at most 50 bases inside the 38 genes' spans of the build in question",
+ "the_one_difference": "CUX1 Variation 1255433: GRCh37 T>TCC (two bases inserted) against ClinVar's GRCh38 T>TC (one base inserted): the two assemblies' references differ in a run of C there, so the same event is written differently",
+ "what": "The GRCh37-to-GRCh38 move (risk/grch37_lift.py with data/intelligence_transcripts/lift_grch37_to_grch38.tsv.gz) checked against ClinVar's own two assemblies: the same Variation ID in the GRCh37 and the GRCh38 VCF of one release."
+}

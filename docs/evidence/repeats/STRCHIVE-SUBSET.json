@@ -1,0 +1,1421 @@
+{
+ "_meta": {
+  "source": "STRchive (strchive.org), data/STRchive-loci.json at commit 84a798a36d63c9916faa7f6a47c683342c60ec85 of github.com/dashnowlab/STRchive, read 2026-11-07",
+  "license": "CC BY 4.0 (the repository README: 'STRchive by Harriet Dashnow is licensed under CC BY 4.0'); code MIT",
+  "citation": "Hiatt L, Weisburd B, Dolzhenko E, et al. STRchive: a dynamic resource detailing population-level and locus-specific insights at tandem repeat disease loci. Genome Med 2025. doi:10.1186/s13073-025-01454-4",
+  "subset": "the 31 loci of the ExpansionHunter GRCh38 catalog (NOTCH2NL there is NOTCH2NLC here); only the fields the program reads; plus HOXD13, the one locus this program adds to that catalog (data/repeat/extra_catalog_loci.json), from the same commit"
+ },
+ "loci": [
+  {
+   "id": "FRAXE_AFF2",
+   "gene": "AFF2",
+   "disease": "Intellectual developmental disorder, Fragile X intellectual disability",
+   "inheritance": [
+    "XR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CCG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CCG"
+   ],
+   "ref_copies": 50.3,
+   "start_hg38": 148500604,
+   "stop_hg38": 148500753,
+   "benign_min": 4,
+   "benign_max": 39,
+   "intermediate_min": 40,
+   "intermediate_max": 200,
+   "pathogenic_min": 201,
+   "pathogenic_max": 2000,
+   "references": [
+    "pmid:11246464",
+    "omim:309548",
+    "pmid:16205714",
+    "pmid:36169768",
+    "genereviews:NBK535148",
+    "pmid:23914978",
+    "pmid:35245110",
+    "pmid:34111553",
+    "url:medlineplus.gov/genetics/condition/fragile-xe-syndrome",
+    "pmid:8334699",
+    "mondo:0010659",
+    "pmid:34282157"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "SBMA_AR",
+   "gene": "AR",
+   "disease": "Spinal and bulbar muscular atrophy, Kennedy Disease",
+   "inheritance": [
+    "XR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 34.0,
+   "start_hg38": 67545316,
+   "stop_hg38": 67545419,
+   "benign_min": 9,
+   "benign_max": 34,
+   "intermediate_min": 36,
+   "intermediate_max": 37,
+   "pathogenic_min": 38,
+   "pathogenic_max": 68,
+   "references": [
+    "pmid:11436124",
+    "pmid:15851746",
+    "doi:10.17161/2tmg0f25",
+    "pmid:29398703",
+    "pmid:36169768",
+    "pmid:22609045",
+    "genereviews:NBK1333",
+    "pmid:24041967",
+    "pmid:35245110",
+    "pmid:36797998",
+    "pmid:10398229",
+    "pmid:34922802",
+    "pmid:20184516",
+    "pmid:37628685",
+    "orphanet:481",
+    "pmid:37578398",
+    "pmid:2062380",
+    "pmid:15313856",
+    "mondo:0010735"
+   ],
+   "genereviews": [
+    "NBK1333"
+   ]
+  },
+  {
+   "id": "DRPLA_ATN1",
+   "gene": "ATN1",
+   "disease": "Dentatorubral-Pallidoluysian Atrophy",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 19.0,
+   "start_hg38": 6936716,
+   "stop_hg38": 6936775,
+   "benign_min": 6,
+   "benign_max": 35,
+   "intermediate_min": 36,
+   "intermediate_max": 47,
+   "pathogenic_min": 48,
+   "pathogenic_max": 93,
+   "references": [
+    "pmid:6808417",
+    "genereviews:NBK1491",
+    "pmid:11160976",
+    "pmid:35245110",
+    "pmid:41147955",
+    "pmid:42359808",
+    "pmid:7842016",
+    "mondo:0007435"
+   ],
+   "genereviews": [
+    "NBK1491"
+   ]
+  },
+  {
+   "id": "SCA1_ATXN1",
+   "gene": "ATXN1",
+   "disease": "Spinocerebellar ataxia type 1",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 30.3,
+   "start_hg38": 16327633,
+   "stop_hg38": 16327724,
+   "benign_min": 6,
+   "benign_max": 35,
+   "intermediate_min": 36,
+   "intermediate_max": 38,
+   "pathogenic_min": 39,
+   "pathogenic_max": 91,
+   "references": [
+    "url:https://www.uptodate.com/contents/autosomal-dominant-spinocerebellar-ataxias",
+    "pmid:3165612",
+    "pmid:8825276",
+    "genereviews:NBK1184",
+    "pmid:35573049",
+    "pmid:37906407",
+    "pmid:35245110",
+    "pmid:23935513",
+    "pmid:8358429",
+    "mondo:0008119",
+    "pmid:34635619"
+   ],
+   "genereviews": [
+    "NBK1184"
+   ]
+  },
+  {
+   "id": "SCA10_ATXN10",
+   "gene": "ATXN10",
+   "disease": "Spinocerebellar ataxia type 10",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "ATTCT"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "ATTCT"
+   ],
+   "ref_copies": 14.0,
+   "start_hg38": 45795354,
+   "stop_hg38": 45795424,
+   "benign_min": 10,
+   "benign_max": 32,
+   "intermediate_min": 33,
+   "intermediate_max": 850,
+   "pathogenic_min": 800,
+   "pathogenic_max": 4500,
+   "references": [
+    "genereviews:NBK1175",
+    "pmid:38467784",
+    "pmid:36199580",
+    "pmid:19234597",
+    "pmid:24318420",
+    "pmid:41229449",
+    "pmid:36092952",
+    "pmid:42320256",
+    "pmid:11017075",
+    "mondo:0011330",
+    "pmid:26295943",
+    "pmid:32160188"
+   ],
+   "genereviews": [
+    "NBK1175"
+   ]
+  },
+  {
+   "id": "SCA2_ATXN2",
+   "gene": "ATXN2",
+   "disease": "Spinocerebellar ataxia type 2",
+   "inheritance": [
+    "AD",
+    "AR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 23.3,
+   "start_hg38": 111598949,
+   "stop_hg38": 111599019,
+   "benign_min": 14,
+   "benign_max": 28,
+   "intermediate_min": 29,
+   "intermediate_max": 34,
+   "pathogenic_min": 35,
+   "pathogenic_max": 500,
+   "references": [
+    "genereviews:NBK1275",
+    "omim:183090",
+    "pmid:37906407",
+    "pmid:12116207",
+    "pmid:30533529",
+    "pmid:25285812",
+    "pmid:32954321",
+    "pmid:39956874",
+    "pmid:42539086",
+    "pmid:24122064",
+    "pmid:42396269",
+    "pmid:29100084",
+    "pmid:8896556",
+    "mondo:0008458"
+   ],
+   "genereviews": [
+    "NBK1275"
+   ]
+  },
+  {
+   "id": "SCA3_ATXN3",
+   "gene": "ATXN3",
+   "disease": "Spinocerebellar ataxia type 3/Machado-Joseph disease",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 14.0,
+   "start_hg38": 92071010,
+   "stop_hg38": 92071052,
+   "benign_min": 11,
+   "benign_max": 44,
+   "intermediate_min": 45,
+   "intermediate_max": 59,
+   "pathogenic_min": 60,
+   "pathogenic_max": 87,
+   "references": [
+    "genereviews:NBK1196",
+    "pmid:40004498",
+    "pmid:30414314",
+    "pmid:36169768",
+    "pmid:42483834",
+    "pmid:37906407",
+    "pmid:35245110",
+    "pmid:39731318",
+    "pmid:39699045",
+    "pmid:29100084",
+    "genereviews:NBK557816",
+    "pmid:7874163",
+    "mondo:0007182",
+    "pmid:40684213",
+    "pmid:40890629"
+   ],
+   "genereviews": [
+    "NBK1196"
+   ]
+  },
+  {
+   "id": "SCA7_ATXN7",
+   "gene": "ATXN7",
+   "disease": "Spinocerebellar ataxia type 7",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 10.7,
+   "start_hg38": 63912684,
+   "stop_hg38": 63912715,
+   "benign_min": 4,
+   "benign_max": 27,
+   "intermediate_min": 28,
+   "intermediate_max": 35,
+   "pathogenic_min": 37,
+   "pathogenic_max": 460,
+   "references": [
+    "pmid:20739808",
+    "genereviews:NBK1256",
+    "pmid:14571264",
+    "pmid:18418675",
+    "pmid:37906407",
+    "pmid:35245110",
+    "pmid:42340810",
+    "pmid:8908515",
+    "omim:164500"
+   ],
+   "genereviews": [
+    "NBK1256"
+   ]
+  },
+  {
+   "id": "SCA8_ATXN8OS",
+   "gene": "ATXN8OS",
+   "disease": "Spinocerebellar ataxia type 8",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 15.3,
+   "start_hg38": 70139383,
+   "stop_hg38": 70139429,
+   "benign_min": 15,
+   "benign_max": 50,
+   "intermediate_min": 50,
+   "intermediate_max": 70,
+   "pathogenic_min": 71,
+   "pathogenic_max": 1300,
+   "references": [
+    "genereviews:NBK1268",
+    "pmid:40015980",
+    "omim:608768",
+    "pmid:16804541",
+    "pmid:20373340",
+    "pmid:28451643",
+    "pmid:34632710",
+    "pmid:29100084",
+    "pmid:10192387",
+    "mondo:0012116"
+   ],
+   "genereviews": [
+    "NBK1268"
+   ]
+  },
+  {
+   "id": "FTDALS1_C9orf72",
+   "gene": "C9orf72",
+   "disease": "Frontotemporal dementia (FTD) and/or amyotrophic lateral sclerosis (ALS)",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "GGCCCC"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CCCCGG"
+   ],
+   "ref_copies": 10.8,
+   "start_hg38": 27573484,
+   "stop_hg38": 27573546,
+   "benign_min": 2,
+   "benign_max": 23,
+   "intermediate_min": 24,
+   "intermediate_max": 30,
+   "pathogenic_min": 31,
+   "pathogenic_max": 4088,
+   "references": [
+    "genereviews:NBK268647",
+    "pmid:37847372",
+    "pmid:42145639",
+    "omim:105500",
+    "pmid:24129584",
+    "pmid:24248382",
+    "pmid:23415312",
+    "pmid:23393093",
+    "pmid:40790269",
+    "pmid:36271076",
+    "pmid:34949835",
+    "pmid:42316301",
+    "pmid:39999167",
+    "pmid:37388914",
+    "pmid:22406228",
+    "stripy:C9ORF72",
+    "pmid:41951733",
+    "pmid:28319737",
+    "pmid:31315673",
+    "pmid:38099605",
+    "pmid:31048495",
+    "pmid:39709476",
+    "pmid:41986690",
+    "pmid:28522837",
+    "pmid:42222887",
+    "pmid:39226712",
+    "pmid:42095061",
+    "pmid:42158267",
+    "pmid:38149039",
+    "pmid:39315390",
+    "pmid:21944778",
+    "pmid:39349043",
+    "pmid:41074692",
+    "pmid:41957010",
+    "pmid:23566336",
+    "pmid:30126445"
+   ],
+   "genereviews": [
+    "NBK268647"
+   ]
+  },
+  {
+   "id": "SCA6_CACNA1A",
+   "gene": "CACNA1A",
+   "disease": "Spinocerebellar ataxia type 6",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 13.3,
+   "start_hg38": 13207858,
+   "stop_hg38": 13207898,
+   "benign_min": 4,
+   "benign_max": 18,
+   "intermediate_min": 19,
+   "intermediate_max": 20,
+   "pathogenic_min": 21,
+   "pathogenic_max": 33,
+   "references": [
+    "genereviews:NBK1140",
+    "pmid:23331413",
+    "pmid:39996131",
+    "pmid:41951733",
+    "pmid:29100084",
+    "pmid:8988170",
+    "mondo:0008457",
+    "pmid:41358280",
+    "pmid:35573049"
+   ],
+   "genereviews": [
+    "NBK1140"
+   ]
+  },
+  {
+   "id": "JBS_CBL",
+   "gene": "CBL",
+   "disease": "Jacobsen syndrome (FRAX11B fragile site)",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CGG"
+   ],
+   "ref_copies": 11.3,
+   "start_hg38": 119206289,
+   "stop_hg38": 119206323,
+   "benign_min": 5,
+   "benign_max": 79,
+   "intermediate_min": 80,
+   "intermediate_max": 100,
+   "pathogenic_min": 101,
+   "pathogenic_max": 300,
+   "references": [
+    "pmid:38467784",
+    "pmid:7603564",
+    "pmid:10767345",
+    "pmid:19267933",
+    "omim:147791",
+    "mondo:0007838"
+   ],
+   "genereviews": []
+  },
+  {
+   "id": "DM2_CNBP",
+   "gene": "CNBP",
+   "disease": "Myotonic dystrophy type 2",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAGG"
+   ],
+   "ref_copies": 20.8,
+   "start_hg38": 129172576,
+   "stop_hg38": 129172656,
+   "benign_min": 11,
+   "benign_max": 26,
+   "intermediate_min": 27,
+   "intermediate_max": 74,
+   "pathogenic_min": 75,
+   "pathogenic_max": 11000,
+   "references": [
+    "pmid:29086017",
+    "pmid:31159885",
+    "pmid:22140091",
+    "pmid:38467784",
+    "pmid:42003432",
+    "genereviews:NBK1466",
+    "pmid:35245110",
+    "pmid:39703464",
+    "pmid:35483324",
+    "pmid:11486088",
+    "mondo:0011266",
+    "pmid:36018009",
+    "pmid:41937177"
+   ],
+   "genereviews": [
+    "NBK1466"
+   ]
+  },
+  {
+   "id": "EPM1_CSTB",
+   "gene": "CSTB",
+   "disease": "Progressive Myoclonic Epilepsy Type 1 (EPM1), a.k.a. Unverricht-Lundborg Disease (ULD)",
+   "inheritance": [
+    "AR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CGCGGGGCGGGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CGCGGGGCGGGG"
+   ],
+   "ref_copies": null,
+   "start_hg38": 43776442,
+   "stop_hg38": 43776479,
+   "benign_min": 2,
+   "benign_max": 3,
+   "intermediate_min": null,
+   "intermediate_max": null,
+   "pathogenic_min": 30,
+   "pathogenic_max": 125,
+   "references": [
+    "genereviews:NBK1142",
+    "pmid:18325013",
+    "pmid:9126745",
+    "mondo:0009698"
+   ],
+   "genereviews": [
+    "NBK1142"
+   ]
+  },
+  {
+   "id": "FRA12A_DIP2B",
+   "gene": "DIP2B",
+   "disease": "Intellectual developmental disorder, FRA12A type",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Disputed"
+   ],
+   "reference_motif_reference_orientation": [
+    "CGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CGG"
+   ],
+   "ref_copies": 7.0,
+   "start_hg38": 50505001,
+   "stop_hg38": 50505024,
+   "benign_min": 6,
+   "benign_max": 23,
+   "intermediate_min": 139,
+   "intermediate_max": 206,
+   "pathogenic_min": 273,
+   "pathogenic_max": 306,
+   "references": [
+    "pmid:3742859",
+    "pmid:4042396",
+    "omim:136630",
+    "pmid:37248219",
+    "pmid:17236128",
+    "pmid:39854091",
+    "pmid:34622207",
+    "pmid:38418263",
+    "pmid:42205056",
+    "url:https://strchive.org/critria/FRA12A_DIP2B"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "DM1_DMPK",
+   "gene": "DMPK",
+   "disease": "Myotonic dystrophy type 1",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 20.7,
+   "start_hg38": 45770204,
+   "stop_hg38": 45770266,
+   "benign_min": 5,
+   "benign_max": 34,
+   "intermediate_min": 35,
+   "intermediate_max": 49,
+   "pathogenic_min": 50,
+   "pathogenic_max": 4000,
+   "references": [
+    "genereviews:NBK1165",
+    "pmid:38454488",
+    "pmid:36169768",
+    "pmid:42182465",
+    "pmid:39932794",
+    "pmid:40259070",
+    "pmid:41929128",
+    "pmid:42227335",
+    "pmid:42261605",
+    "pmid:27991661",
+    "pmid:32851192",
+    "pmid:39710066",
+    "pmid:42450630",
+    "pmid:31680381",
+    "pmid:28689059",
+    "pmid:39679849",
+    "pmid:29100084",
+    "pmid:31159885",
+    "pmid:35483324",
+    "pmid:1310900",
+    "mondo:0008056",
+    "pmid:29361396",
+    "pmid:8810716",
+    "pmid:27695335",
+    "pmid:29871899",
+    "pmid:37209486",
+    "pmid:24795756",
+    "pmid:22643181",
+    "pmid:41974889"
+   ],
+   "genereviews": [
+    "NBK1165"
+   ]
+  },
+  {
+   "id": "FXS_FMR1",
+   "gene": "FMR1",
+   "disease": "Fragile X syndrome (FXS), fragile X-associated tremor/ataxia syndrome (FXTAS), and fragile X-associated primary ovarian insufficiency FXPOI/POF1",
+   "inheritance": [
+    "XD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CGG"
+   ],
+   "ref_copies": 20.6667,
+   "start_hg38": 147912049,
+   "stop_hg38": 147912111,
+   "benign_min": 5,
+   "benign_max": 44,
+   "intermediate_min": 45,
+   "intermediate_max": 200,
+   "pathogenic_min": 201,
+   "pathogenic_max": 2000,
+   "references": [
+    "genereviews:NBK1384",
+    "url:https://www.uptodate.com/contents/fragile-x-syndrome-clinical-features-and-diagnosis-in-children-and-adolescents",
+    "pmid:17427188",
+    "isbn:978-3-031-66932-3",
+    "pmid:16205714",
+    "pmid:36169768",
+    "pmid:42301916",
+    "pmid:41507195",
+    "pmid:32463542",
+    "pmid:29868108",
+    "pmid:41555826",
+    "pmid:7987398",
+    "pmid:42001465",
+    "pmid:34828275",
+    "pmid:42456893",
+    "pmid:24700618",
+    "pmid:29100084",
+    "pmid:39320553",
+    "pmid:1605194",
+    "pmid:1710175",
+    "mondo:0010383",
+    "mondo:0010706",
+    "mondo:0010382",
+    "pmid:31740840",
+    "pmid:42353815"
+   ],
+   "genereviews": [
+    "NBK1384"
+   ]
+  },
+  {
+   "id": "FRDA_FXN",
+   "gene": "FXN",
+   "disease": "Friedreich ataxia",
+   "inheritance": [
+    "AR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "GAA"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "AAG"
+   ],
+   "ref_copies": 6.0,
+   "start_hg38": 69037286,
+   "stop_hg38": 69037304,
+   "benign_min": 5,
+   "benign_max": 33,
+   "intermediate_min": 34,
+   "intermediate_max": 55,
+   "pathogenic_min": 56,
+   "pathogenic_max": 1700,
+   "references": [
+    "genereviews:NBK1281",
+    "pmid:16205714",
+    "pmid:36169768",
+    "pmid:28474131",
+    "pmid:11748752",
+    "pmid:8815938",
+    "pmid:41432640",
+    "omim:229300",
+    "pmid:29100084",
+    "pmid:8596916",
+    "pmid:35595154"
+   ],
+   "genereviews": [
+    "NBK1281"
+   ]
+  },
+  {
+   "id": "OPDM2_GIPC1",
+   "gene": "GIPC1",
+   "disease": "Oculopharyngodistal myopathy type 2",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CCG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CCG"
+   ],
+   "ref_copies": 14.7,
+   "start_hg38": 14496041,
+   "stop_hg38": 14496075,
+   "benign_min": 0,
+   "benign_max": 32,
+   "intermediate_min": null,
+   "intermediate_max": null,
+   "pathogenic_min": 73,
+   "pathogenic_max": 164,
+   "references": [
+    "pmid:32413282",
+    "pmid:41975469",
+    "pmid:33374016",
+    "pmid:41121761",
+    "gnomad:GIPC1",
+    "genereviews:NBK535148",
+    "pmid:38876750",
+    "pmid:35245110",
+    "pmid:38467784",
+    "pmid:39349043"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "GDPAG_GLS",
+   "gene": "GLS",
+   "disease": "Glutaminase deficiency",
+   "inheritance": [
+    "AR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 16.0,
+   "start_hg38": 190880872,
+   "stop_hg38": 190880920,
+   "benign_min": 5,
+   "benign_max": 38,
+   "intermediate_min": null,
+   "intermediate_max": null,
+   "pathogenic_min": 680,
+   "pathogenic_max": 1500,
+   "references": [
+    "pmid:30970188",
+    "pmid:35913761",
+    "omim:618412",
+    "genereviews:NBK535148",
+    "mondo:0600001"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "SPD1_HOXD13",
+   "gene": "HOXD13",
+   "disease": "Synpolydactyly 1",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "GCN"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "GCN"
+   ],
+   "ref_copies": 14.0,
+   "start_hg38": 176093058,
+   "stop_hg38": 176093103,
+   "benign_min": 15,
+   "benign_max": 15,
+   "intermediate_min": null,
+   "intermediate_max": null,
+   "pathogenic_min": 22,
+   "pathogenic_max": 23,
+   "references": [
+    "pmid:38467784",
+    "pmid:8614804",
+    "pmid:22406499",
+    "genereviews:NBK535148",
+    "pmid:24038517",
+    "omim:186000",
+    "pmid:9223304"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "HD_HTT",
+   "gene": "HTT",
+   "disease": "Huntington disease",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 21.3,
+   "start_hg38": 3074876,
+   "stop_hg38": 3074933,
+   "benign_min": 6,
+   "benign_max": 26,
+   "intermediate_min": 27,
+   "intermediate_max": 35,
+   "pathogenic_min": 36,
+   "pathogenic_max": 250,
+   "references": [
+    "genereviews:NBK1305",
+    "pmid:39441074",
+    "pmid:21171977",
+    "pmid:27940602",
+    "pmid:31398342",
+    "pmid:40490511",
+    "pmid:41959367",
+    "pmid:39572770",
+    "pmid:35245110",
+    "pmid:39673793",
+    "pmid:19507258",
+    "doi:https://doi.org/10.64898/2026.05.08.26352223",
+    "pmid:41926793",
+    "pmid:39824182",
+    "pmid:33579861",
+    "pmid:29100084",
+    "pmid:8458085",
+    "mondo:0007739",
+    "pmid:41512049"
+   ],
+   "genereviews": [
+    "NBK1305"
+   ]
+  },
+  {
+   "id": "HDL2_JPH3",
+   "gene": "JPH3",
+   "disease": "Huntington disease-like 2",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 15.6667,
+   "start_hg38": 87604282,
+   "stop_hg38": 87604329,
+   "benign_min": 6,
+   "benign_max": 28,
+   "intermediate_min": 29,
+   "intermediate_max": 39,
+   "pathogenic_min": 40,
+   "pathogenic_max": 60,
+   "references": [
+    "genereviews:NBK1529",
+    "orphanet:98934",
+    "pmid:40187026",
+    "pmid:11694876",
+    "mondo:0011671"
+   ],
+   "genereviews": [
+    "NBK1529"
+   ]
+  },
+  {
+   "id": "ALS_NIPA1",
+   "gene": "NIPA1",
+   "disease": "Amyotrophic lateral sclerosis",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Disputed"
+   ],
+   "reference_motif_reference_orientation": [
+    "CGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CGG"
+   ],
+   "ref_copies": 10.7,
+   "start_hg38": 22786677,
+   "stop_hg38": 22786703,
+   "benign_min": 6,
+   "benign_max": 10,
+   "intermediate_min": null,
+   "intermediate_max": null,
+   "pathogenic_min": 11,
+   "pathogenic_max": 56,
+   "references": [
+    "pmid:26777436",
+    "pmid:22378146",
+    "stripy:NIPA1",
+    "pmid:31286297",
+    "pmid:40585427",
+    "pmid:30342764",
+    "pmid:34179866",
+    "omim:105400"
+   ],
+   "genereviews": []
+  },
+  {
+   "id": "SCA36_NOP56",
+   "gene": "NOP56",
+   "disease": "Spinocerebellar ataxia type 36",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "GGCCTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CCTGGG"
+   ],
+   "ref_copies": 7.2,
+   "start_hg38": 2652732,
+   "stop_hg38": 2652757,
+   "benign_min": 3,
+   "benign_max": 14,
+   "intermediate_min": 15,
+   "intermediate_max": 649,
+   "pathogenic_min": 650,
+   "pathogenic_max": 2500,
+   "references": [
+    "pmid:25101480",
+    "pmid:37810464",
+    "pmid:37332636",
+    "pmid:21683323",
+    "pmid:32375043",
+    "pmid:40015643",
+    "pmid:37051597",
+    "pmid:28761930",
+    "omim:614153",
+    "mondo:0013594",
+    "pmid:23140984"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "NIID_NOTCH2NLC",
+   "gene": "NOTCH2NLC",
+   "disease": "Neuronal intranuclear inclusion disease, Alzheimer disease and parkinsonism phenotype, Oculopharyngodistal myopathy (OPDM) type 3, hereditary essential tremor type 6",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CGG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CGG"
+   ],
+   "ref_copies": 13.3,
+   "start_hg38": 149390802,
+   "stop_hg38": 149390842,
+   "benign_min": 7,
+   "benign_max": 37,
+   "intermediate_min": 38,
+   "intermediate_max": 65,
+   "pathogenic_min": 66,
+   "pathogenic_max": 517,
+   "references": [
+    "omim:603472",
+    "pmid:37090934",
+    "pmid:37305750",
+    "pmid:36169768",
+    "pmid:38467784",
+    "pmid:42058219",
+    "pmid:39920690",
+    "pmid:41539185",
+    "pmid:41942455",
+    "pmid:42489345",
+    "genereviews:NBK535148",
+    "pmid:39055960",
+    "pmid:39496005",
+    "pmid:31178126",
+    "pmid:38377026",
+    "pmid:34718964",
+    "pmid:35245110",
+    "pmid:37371433",
+    "pmid:38876750",
+    "pmid:31332380",
+    "mondo:0011327",
+    "pmid:36150844",
+    "pmid:35411397",
+    "pmid:41929501",
+    "pmid:42005169",
+    "pmid:42001002",
+    "pmid:34034831",
+    "pmid:42411677",
+    "pmid:34774111"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "OPMD_PABPN1",
+   "gene": "PABPN1",
+   "disease": "Oculopharyngeal muscular dystrophy",
+   "inheritance": [
+    "AD",
+    "AR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "GCN"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "GCN"
+   ],
+   "ref_copies": 7.0,
+   "start_hg38": 23321472,
+   "stop_hg38": 23321503,
+   "benign_min": 10,
+   "benign_max": 10,
+   "intermediate_min": 11,
+   "intermediate_max": 11,
+   "pathogenic_min": 12,
+   "pathogenic_max": 18,
+   "references": [
+    "pmid:37519616",
+    "pmid:35112761",
+    "genereviews:NBK1126",
+    "pmid:28011929",
+    "pmid:9462747",
+    "pmid:39349043",
+    "pmid:29100084",
+    "pmid:42157275",
+    "omim:164300",
+    "pmid:38876750",
+    "pmid:27980005"
+   ],
+   "genereviews": [
+    "NBK1126"
+   ]
+  },
+  {
+   "id": "CCHS_PHOX2B",
+   "gene": "PHOX2B",
+   "disease": "Congenital central hypoventilation syndrome",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "GCN"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "NGC"
+   ],
+   "ref_copies": 15.7,
+   "start_hg38": 41745972,
+   "stop_hg38": 41746032,
+   "benign_min": 9,
+   "benign_max": 20,
+   "intermediate_min": 21,
+   "intermediate_max": 25,
+   "pathogenic_min": 26,
+   "pathogenic_max": 33,
+   "references": [
+    "genereviews:NBK1427",
+    "pmid:15121777",
+    "pmid:16873766",
+    "pmid:38467784",
+    "pmid:15888479",
+    "pmid:12640453",
+    "mondo:0800026",
+    "pmid:41531556"
+   ],
+   "genereviews": [
+    "NBK1427"
+   ]
+  },
+  {
+   "id": "SCA12_PPP2R2B",
+   "gene": "PPP2R2B",
+   "disease": "Spinocerebellar ataxia type 12",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Moderate"
+   ],
+   "reference_motif_reference_orientation": [
+    "CTG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CTG"
+   ],
+   "ref_copies": 10.7,
+   "start_hg38": 146878727,
+   "stop_hg38": 146878759,
+   "benign_min": 6,
+   "benign_max": 32,
+   "intermediate_min": 40,
+   "intermediate_max": 49,
+   "pathogenic_min": 51,
+   "pathogenic_max": 78,
+   "references": [
+    "omim:604326",
+    "pmid:42105155",
+    "pmid:38467784",
+    "pmid:37906407",
+    "pmid:11198281",
+    "pmid:34711523",
+    "pmid:10581021",
+    "mondo:0011439",
+    "pmid:35262663"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  },
+  {
+   "id": "CANVAS_RFC1",
+   "gene": "RFC1",
+   "disease": "Cerebellar ataxia, neuropathy, and vestibular areflexia syndrome",
+   "inheritance": [
+    "AR"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "AAAAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "AAGGG",
+    "ACAGG",
+    "AAAGG",
+    "CAGGG"
+   ],
+   "ref_copies": 11.8,
+   "start_hg38": 39348424,
+   "stop_hg38": 39348483,
+   "benign_min": 0,
+   "benign_max": 11,
+   "intermediate_min": 11,
+   "intermediate_max": 200,
+   "pathogenic_min": 400,
+   "pathogenic_max": 2750,
+   "references": [
+    "genereviews:NBK564656",
+    "pmid:38467784",
+    "pmid:30926972",
+    "pmid:39231235",
+    "pmid:32851396",
+    "pmid:38627134",
+    "pmid:37450567",
+    "doi:10.1136/jnnp-2024-ABN.259",
+    "pmid:39833204",
+    "pmid:39811557",
+    "pmid:41964406",
+    "pmid:42473260",
+    "pmid:39230846",
+    "pmid:38876750",
+    "pmid:31230722",
+    "pmid:39349043",
+    "pmid:42402724",
+    "pmid:41177915",
+    "pmid:37892228"
+   ],
+   "genereviews": [
+    "NBK564656"
+   ]
+  },
+  {
+   "id": "SCA17_TBP",
+   "gene": "TBP",
+   "disease": "Spinocerebellar ataxia type 17",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 37.0,
+   "start_hg38": 170561906,
+   "stop_hg38": 170562017,
+   "benign_min": 25,
+   "benign_max": 40,
+   "intermediate_min": 41,
+   "intermediate_max": 48,
+   "pathogenic_min": 49,
+   "pathogenic_max": 66,
+   "references": [
+    "pmid:18418687",
+    "omim:607136",
+    "pmid:35053321",
+    "genereviews:NBK1438",
+    "pmid:12805114",
+    "pmid:35245110",
+    "pmid:29100084",
+    "pmid:10484774",
+    "mondo:0011781",
+    "pmid:37906407"
+   ],
+   "genereviews": [
+    "NBK1438"
+   ]
+  },
+  {
+   "id": "FECD3_TCF4",
+   "gene": "TCF4",
+   "disease": "Fuchs endothelial corneal dystrophy 3",
+   "inheritance": [
+    "AD"
+   ],
+   "evidence": [
+    "Definitive"
+   ],
+   "reference_motif_reference_orientation": [
+    "CAG"
+   ],
+   "pathogenic_motif_reference_orientation": [
+    "CAG"
+   ],
+   "ref_copies": 25.3,
+   "start_hg38": 55586153,
+   "stop_hg38": 55586229,
+   "benign_min": 10,
+   "benign_max": 39,
+   "intermediate_min": 40,
+   "intermediate_max": 50,
+   "pathogenic_min": 51,
+   "pathogenic_max": 2600,
+   "references": [
+    "pmid:1676829",
+    "pmid:21245398",
+    "pmid:39998965",
+    "pmid:25593321",
+    "pmid:38467784",
+    "genereviews:NBK535148",
+    "pmid:25168903",
+    "omim:613267",
+    "pmid:20825314",
+    "pmid:16769829",
+    "pmid:39669694",
+    "pmid:23185296",
+    "pmid:40374208",
+    "pmid:32735996"
+   ],
+   "genereviews": [
+    "NBK535148"
+   ]
+  }
+ ]
+}

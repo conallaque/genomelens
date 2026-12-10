@@ -1,0 +1,89 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_slc3a1",
+ "record": {
+  "gene": "SLC3A1",
+  "disease": "Cystinuria type A (SLC3A1; ClinGen label 'cystinuria')"
+ },
+ "name": "Cystinuria type A (SLC3A1)",
+ "short": "SLC3A1 cystinuria",
+ "description": {
+  "text": "Cystinuria is a recessive condition, meaning both copies of the gene are usually altered. The kidneys do not take cystine, an amino acid, back into the blood, so it collects in the urine and forms hard kidney stones that tend to come back. The first stone often forms in the first two decades of life. In one study, SLC3A1 changes on both copies accounted for 45.2% of genotyped patients.",
+  "claims": [
+   "G10A-A-07",
+   "G10A-A-08",
+   "G10A-A-10"
+  ]
+ },
+ "frequency": {
+  "text": "Cystinuria has been estimated to affect 1 in 7,000 newborns, but a calculation from 1000 Genomes and a disease-variant database gave 1 in 30,585. Estimates differ between populations, for example 1 in 15,000 in Americans and 1 in 100,000 in Sweden.",
+  "population": "worldwide estimate (review), the general population in 1000 Genomes, and populations compared in the same review",
+  "claims": [
+   "G10A-A-13",
+   "G10A-A-16",
+   "G10A-A-14"
+  ]
+ },
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic SLC3A1 variant",
+   "state": "affected",
+   "headline": "Two copies of a pathogenic SLC3A1 variant were found, consistent with cystinuria type A, a recessive condition that causes cystine kidney stones.",
+   "text": "Two copies of one pathogenic SLC3A1 variant fit the recessive pattern of cystinuria. One review states that more than 95% of people with two altered copies of SLC3A1 or SLC7A9 form kidney stones in their lives, and the same review puts the share of patients who never form stones at about 6%. In an international series of patients with either type, kidney function was clearly reduced in 17%. A clinician needs to confirm this result.",
+   "claims": [
+    "G10A-A-01",
+    "G10A-A-45",
+    "G10A-A-23",
+    "G10A-A-26"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic SLC3A1 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic SLC3A1 variants were found; they may lie on different copies of the gene.",
+   "text": "Cystinuria type A needs a pathogenic SLC3A1 variant on both copies of the gene. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "G10A-A-01",
+    "G10A-A-09"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic SLC3A1 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic SLC3A1 variant was found (carrier state).",
+   "text": "One copy of a pathogenic SLC3A1 variant is not enough to cause cystinuria, which is recessive. Among 189 people with one altered copy of either cystinuria gene, all of those with an SLC3A1 variant had a normal urinary amino acid pattern. This screen cannot see a second variant that is a large deletion or duplication, so one variant found here does not exclude the condition.",
+   "claims": [
+    "G10A-A-01",
+    "G10A-A-29",
+    "G10A-A-41"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see large deletions or duplications, which made up 22% of the disease-causing variants of SLC3A1 and SLC7A9 together in a UK group of 76 patients. One duplication of exons 5 to 9 alone accounts for at least 11% of altered SLC3A1 copies. A person shown here with one variant may therefore carry a second, unseen change.",
+   "claims": [
+    "G10A-A-47",
+    "G10A-A-48"
+   ]
+  },
+  {
+   "text": "Large deletions on chromosome 2 that remove SLC3A1 together with the neighboring PREPL gene cause a different recessive condition, hypotonia-cystinuria syndrome, with weak muscle tone in newborns, kidney stones and growth hormone deficiency. This screen cannot see those deletions.",
+   "claims": [
+    "G10A-A-53",
+    "G10A-A-56"
+   ]
+  },
+  {
+   "text": "This screen reads SLC3A1 and SLC7A9 separately. In 2 of 164 families, a person with one altered copy of each gene had more amino acids in the urine than relatives with one altered copy of a single gene, so this screen cannot rule out an effect of carrying one variant in each gene.",
+   "claims": [
+    "G10A-A-31"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER any_plp: the probe counts 40 pathogenic or likely pathogenic records of two or more stars (14 missense, 9 frameshift, 8 stop-gain, 8 splice, 1 intron). The record states loss of function AND trafficking-defective missense both established (variant_mechanism), more than 130 pathogenic variants across all classes (G10A-A-67), and the recurrent p.Met467Thr and p.Thr216Met are missense, so a lof_only filter would leave out recurrent causal variants. STATE for two copies is risk, not affected: stones are the defining feature but the record keeps conflicting figures side by side (more than 95% form stones, G10A-A-45; about 6% never do, G10A-A-23; 15% of Libyan Jewish homozygotes asymptomatic, G10A-A-24, which is an SLC7A9 founder figure and is therefore NOT used in this SLC3A1 reading). CARRIER state carrier: SLC3A1 point-variant heterozygotes are biochemically silent in the international series (G10A-A-29) and in the Swiss cohort (G10A-A-41); the dupE5E9 exception is a copy-number allele and is placed in a blind spot, not in the carrier text. The number 189 in the carrier text is the series' total of genotyped heterozygotes of BOTH genes; the sentence says so. CNV: cnv_dominant true with a cited UK figure (22%, both genes combined, G10A-A-47). Digenic type AB is described in a blind spot because the engine reads each gene separately. REVIEW 2026-10-10 (independent): the frequency text had used the Libyan Jewish figure, which is an SLC7A9 founder figure (G10A-A-14); it now gives the gene-neutral comparison (Americans, Sweden) from the same row. The two figures of the two-copies text (more than 95% form stones; about 6% never do) are from ONE review, and the text now says so."
+}

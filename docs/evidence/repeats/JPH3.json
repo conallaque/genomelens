@@ -1,0 +1,58 @@
+{
+  "gene": "JPH3",
+  "disease_names": [
+    "Huntington disease-like 2 (HDL2)"
+  ],
+  "inheritance": "AD",
+  "catalog_motif": "(CTG)*",
+  "source_motif_and_strand": "GeneReviews counts CTG repeats in JPH3 (exon 2A). The catalog writes CTG too (hg38-forward string identical), so counts map 1:1. Catalog reference tract is 14 pure units (42 bp), inside the chapter's normal range (6-28).",
+  "bands": [
+    [
+      0,
+      5,
+      "indeterminate"
+    ],
+    [
+      6,
+      28,
+      "normal"
+    ],
+    [
+      29,
+      39,
+      "indeterminate"
+    ],
+    [
+      40,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Huntington Disease-Like 2 (Last Update: Last Update: April 10, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1529/",
+      "quote": "Normal. Six to 28 CTG repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: the diagnosis can be excluded if neither allele has more than 28."
+    },
+    {
+      "source": "GeneReviews, Huntington Disease-Like 2 (Last Update: Last Update: April 10, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1529/",
+      "quote": "Alleles of questionable significance. 29 to 39 CTG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: pathogenicity unknown; could be mutable normal alleles or reduced-penetrance alleles (whether the latter occur is unknown). An allele of 39 has been reported in a person with an HDL2 phenotype."
+    },
+    {
+      "source": "GeneReviews, Huntington Disease-Like 2 (Last Update: Last Update: April 10, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1529/",
+      "quote": "Pathogenic (full-penetrance) HDL2-causing alleles. 40 or more CTG repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Longest reported is 63; open-ended top band."
+    }
+  ],
+  "caveats": "Laboratory sizing can be off by about one triplet, which matters near 28/29 and 39/40. An allele of 39 was reported with an HDL2 phenotype, so the 40 cutoff is not absolute. Alleles of 33-35 showed apparent instability between a mother and son in the chapter's examples. Mutable-normal versus reduced-penetrance status of 29-39 is unknown (a reproductive uncertainty).",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (6-28 = up to 84 bp) fit inside a read; pathogenic alleles (40-63 = 120-189 bp) sit at or just above read length but within a typical fragment, so they are estimated from flanking and in-repeat reads with a real interval that may straddle the 39/40 boundary. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Open-ended top band.",
+    "The +-1 triplet lab imprecision applies to EH too (EH's interval at this locus not examined)."
+  ]
+}

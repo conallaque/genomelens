@@ -1,0 +1,131 @@
+{
+  "recorded": "2026-10-01",
+  "note": "reference/ is gitignored. This manifest pins the reference data the pathway models read; scripts/verify_pathways.py checks it. A path that cannot be re-created from a public source is marked so.",
+  "files": [
+    {
+      "path": "reference/clinvar/clinvar_plp_grch38.tsv.gz",
+      "required_for": [
+        "COL4A5",
+        "BTK",
+        "BRCA1 detection"
+      ],
+      "source": "NCBI ClinVar weekly VCF GRCh38 (https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/clinvar.vcf.gz)",
+      "source_version": "source last modified Thu, 24 Sep 2026 09:06:59 GMT",
+      "distilled": "2026-09-26T11:08:59",
+      "rows": 448592,
+      "sha256": "da9d29d5c8cfd646b737b86c7d9ee978939281bc00cc3785839c5b9c62e7bbfb",
+      "licence": "NCBI public domain data; ClinVar asks for citation",
+      "redistributable": true,
+      "generated": true,
+      "generate_command": "python setup.py --clinvar",
+      "reproducibility": "The distilled table is the pinned artifact. NCBI replaces the weekly VCF, so a later download will differ; keep a private copy of this file. Not verified that the 2026-09-24 release can be re-fetched from the NCBI archive.",
+      "current_location": "symlink -> <GENOMELENS_HOME>/reference/clinvar (not repository-tracked)"
+    },
+    {
+      "path": "reference/clinvar/clinvar_plp_grch37.tsv.gz",
+      "required_for": [
+        "GRCh37 inputs"
+      ],
+      "source": "NCBI ClinVar weekly VCF GRCh37",
+      "source_version": "source last modified Thu, 24 Sep 2026 09:06:57 GMT",
+      "distilled": "2026-09-26T11:08:27",
+      "rows": 448573,
+      "sha256": "0e0cc1f1651fed1d8bd62ee7a2bf7a40934bc6b462cba02c35bddab443c29ea9",
+      "licence": "NCBI public domain data; ClinVar asks for citation",
+      "redistributable": true,
+      "generated": true,
+      "generate_command": "python setup.py --clinvar",
+      "reproducibility": "as above"
+    },
+    {
+      "path": "reference/genome/GRCh38.fa",
+      "required_for": [
+        "indel normalization of curated GRCh38 loci (not the ClinVar screen)"
+      ],
+      "source": "GRCh38 primary assembly FASTA (provenance of this copy not recorded in the repository)",
+      "sha256": "1e74081a49ceb9739cc14c812fbb8b3db978eb80ba8e5350beb80d8ad8dfef3b",
+      "size_bytes": 3151425851,
+      "licence": "UNCLEAR \u2014 REVIEW REQUIRED (assembly is public; the copy's source is unrecorded)",
+      "redistributable": false,
+      "generated": false,
+      "generate_command": null,
+      "current_location": "symlink -> <GENOMELENS_HOME>/reference/genome"
+    },
+    {
+      "path": "reference/alphamissense/AlphaMissense_hg38.tsv.gz",
+      "required_for": [
+        "novel predicted-variant screen (not used by the pathway findings)"
+      ],
+      "source": "AlphaMissense (Cheng et al. 2023), hg38 predictions",
+      "sha256": "0516cfd71c0767ac8f9c469252d429000e94e02c008b6e3a46d4b4646fcd3475",
+      "size_bytes": 642961469,
+      "licence": "CC BY 4.0 per Google DeepMind release (commercial use permitted with attribution; confirm before use)",
+      "redistributable": true,
+      "generated": false,
+      "generate_command": "python setup.py --predictors --commercial-safe",
+      "current_location": "symlink -> <GENOMELENS_HOME>/reference/alphamissense"
+    },
+    {
+      "path": "data/LifeTable_USA_Mx_2015.csv",
+      "required_for": [
+        "Alport model (male mortality from age 0)"
+      ],
+      "source": "US life table, mortality rate by age and sex, 2015 (vendored)",
+      "sha256": "b6599a1521081ae7630ef79d81f93c01d8884153fdbba045566f8c9dd6802390",
+      "licence": "US government statistics",
+      "redistributable": true,
+      "generated": false,
+      "tracked": true
+    },
+    {
+      "path": "data/clinvar_sample_subset_grch38.tsv.gz",
+      "required_for": [
+        "fallback only; contains none of COL4A5, BTK or GRCh38 BRCA1"
+      ],
+      "sha256": "4d1b96baa019dedcf3ff1b3e0fc9ffcf117efa91b825255fc9d321bb6e5506d9",
+      "licence": "derived from ClinVar",
+      "redistributable": true,
+      "tracked": true
+    },
+    {
+      "path": "data/clinvar_sample_subset_grch37.tsv.gz",
+      "required_for": [
+        "fallback only"
+      ],
+      "sha256": "4de5f3739ea44c441f1248ce9e44a2c7fccea0146523c8c44acc61ae4df8bad2",
+      "licence": "derived from ClinVar",
+      "redistributable": true,
+      "tracked": true
+    },
+    {
+      "path": "data/drug_database.json",
+      "required_for": [
+        "drug-gene list (NOT loaded in a commercial build)"
+      ],
+      "source": "derived from the ClinPGx bulk export",
+      "licence": "RESTRICTED \u2014 CC BY-SA 4.0 plus a publisher no-sale clause",
+      "redistributable": false,
+      "tracked": true,
+      "note": "gated by core/data_licence.py 'pgx_drug_database'"
+    },
+    {
+      "path": "data/evidence/pathway_evidence.json",
+      "required_for": [
+        "evidence ledger"
+      ],
+      "tracked": true
+    }
+  ],
+  "clean_environment_procedure": [
+    "git clone and check out the pathways branch",
+    "python -m venv && pip install -r requirements.txt (snps pinned 2.10.0 in requirements.txt; 2.12.1 was used for these results)",
+    "python setup.py --clinvar    # rebuilds reference/clinvar; compare row counts and expect a different hash unless the pinned file is restored",
+    "restore the pinned clinvar files from a private copy to reproduce these results exactly",
+    "python scripts/verify_pathways.py"
+  ],
+  "known_gaps": [
+    "ClinVar release is not recoverable from the repository alone",
+    "GRCh38.fa provenance unrecorded",
+    "no clean-clone reproduction has been run"
+  ]
+}

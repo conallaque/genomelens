@@ -1,0 +1,124 @@
+{
+  "citations" : [],
+  "guideline" : {
+    "objCls" : "Guideline Annotation",
+    "id" : "PA166182809",
+    "name" : "Annotation of DPWG Guideline for gefitinib and CYP2D6",
+    "alternateDrugAvailable" : true,
+    "cancerGenome" : false,
+    "crossReferences" : [],
+    "dosingInformation" : true,
+    "hasTestingInfo" : true,
+    "history" : [
+      {
+        "id" : 1450414931,
+        "date" : "2019-05-23T00:00:00-07:00",
+        "description" : "Annotation current with November 2018 DPWG Guideline release",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1450820663,
+        "date" : "2019-10-03T14:33:59.263-07:00",
+        "description" : "No changes based on August 2019 guideline",
+        "type" : "Note",
+        "version" : 0
+      },
+      {
+        "id" : 1450963520,
+        "date" : "2020-02-11T06:00:27.787-08:00",
+        "description" : "Fixed links to 2018 guideline pdfs.",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1451704247,
+        "date" : "2022-03-03T16:33:34.325-08:00",
+        "description" : "Annotation current with May 2021 DPWG Guideline release",
+        "type" : "Note",
+        "version" : 0
+      },
+      {
+        "id" : 1451732887,
+        "date" : "2022-03-28T09:57:48.498-07:00",
+        "description" : "Annotation current with February 2022 DPWG guideline release",
+        "type" : "Note",
+        "version" : 0
+      },
+      {
+        "id" : 1451884248,
+        "date" : "2022-09-16T10:20:38.712-07:00",
+        "description" : "Fixed link to gene information document and added explanatory note",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1452146482,
+        "date" : "2023-07-03T13:39:57.047-07:00",
+        "description" : "Annotation current with May 2023 DPWG Guideline release",
+        "type" : "Note",
+        "version" : 0
+      },
+      {
+        "id" : 1452411662,
+        "date" : "2024-03-18T11:49:52.688-07:00",
+        "description" : "Updated links for risk analysis pdf.",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1452424567,
+        "date" : "2024-03-29T11:43:54.018-07:00",
+        "description" : "Removed message about gene information document availability.",
+        "type" : "Update",
+        "version" : 0
+      },
+      {
+        "id" : 1454748360,
+        "date" : "2026-04-27T12:20:38.586-07:00",
+        "description" : "updated based on pharmacogenetic_recommendation_text_20250501",
+        "type" : "Update",
+        "version" : 0
+      }
+    ],
+    "literature" : [
+      {"id":15333442,"title":"Dutch Pharmacogenetics Working Group Guidelines April 2026","_sameAs":"https://api.clinpgx.org/v1/preview/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf","crossReferences":[{"id":1454748320,"resource":"URL","resourceId":"https://api.clinpgx.org/v1/preview/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf","_url":"https://api.clinpgx.org/v1/preview/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf"}],"objCls":"Literature","terms":[{"id":1452267780,"resource":"ClinPGx Tags","term":"Has PGx","termId":"pgkbTags:1452267780"}],"type":"Literature"},
+      {"id":15103288,"title":"Dutch Pharmacogenetics Working Group Guidelines August 2019","_sameAs":"https://api.pharmgkb.org/v1/preview/download/file/attachment/DPWG_August_2019.pdf","crossReferences":[{"id":1450815695,"resource":"URL","resourceId":"https://api.pharmgkb.org/v1/preview/download/file/attachment/DPWG_August_2019.pdf","_url":"https://api.pharmgkb.org/v1/preview/download/file/attachment/DPWG_August_2019.pdf"}],"objCls":"Literature","terms":[],"type":"Literature"},
+      {"id":15102465,"title":"Dutch Pharmacogenetics Working Group Guidelines November 2018","_sameAs":"https://api.pharmgkb.org/v1/preview/download/file/attachment/DPWG_November_2018.pdf","crossReferences":[{"id":1450415575,"resource":"URL","resourceId":"https://api.pharmgkb.org/v1/preview/download/file/attachment/DPWG_November_2018.pdf","_url":"https://api.pharmgkb.org/v1/preview/download/file/attachment/DPWG_November_2018.pdf"}],"objCls":"Literature","terms":[],"type":"Literature"}
+    ],
+    "otherPrescribingGuidance" : true,
+    "pediatric" : false,
+    "recommendation" : true,
+    "relatedAlleles" : [],
+    "relatedChemicals" : [
+      {
+        "objCls" : "Chemical",
+        "id" : "PA131301952",
+        "name" : "gefitinib",
+        "version" : 20
+      }
+    ],
+    "relatedGenes" : [
+      {
+        "objCls" : "Gene",
+        "id" : "PA128",
+        "symbol" : "CYP2D6",
+        "name" : "cytochrome P450 family 2 subfamily D member 6",
+        "version" : 7891
+      }
+    ],
+    "source" : "DPWG",
+    "summaryMarkdown" : {
+      "id" : 1450414927,
+      "html" : "<p>The Dutch Pharmacogenetics Working Group Guideline for gefitinib recommends to determine the trough concentration of gefitinib for CYP2D6 ultrarapid metabolizers and increase the dose or choose an alternative if the trough concentration is below 200 µg/l.</p>\n",
+      "version" : 1
+    },
+    "terms" : [],
+    "textMarkdown" : {
+      "id" : 1450414928,
+      "html" : "<h3 id=\"april-2026-guideline-update\">April 2026 Guideline update</h3>\n<p>The Royal Dutch Pharmacists Association - Pharmacogenetics Working Group (<a href=\"/page/dpwg\">DPWG</a>) released an updated version of the <a download=\"pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\">Pharmacogenetic_recommendation_text</a> dated with 20250501. It includes CYP2D6-gefitinib guideline updates which are dated within the document as 27-01-2025.</p>\n<p>DPWG has evaluated therapeutic dose recommendations for gefitinib based on CYP2D6 genotypes and conclude that no action is required for PM and IM phenotypes. For CYP2D6 UMs, it is recommended to determine the trough concentration of gefitinib and increase the dose or choose an alternative if the trough concentration is below 200 µg/l.</p>\n<p><em>Wording in table taken from the DPWG <a download=\"pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/pharmacogenetic_recommendation_text_20250501_downloaded042726.pdf\">Pharmacogenetic_recommendation_text</a> accessed 04272026</em></p>\n<table class=\"table\">\n<thead>\n<tr>\n<th>ALLELE/GENOTYPE/PHENOTYPE</th>\n<th>DRUG</th>\n<th>DESCRIPTION</th>\n<th>RECOMMENDATION</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>CYP2D6 PM</td>\n<td>gefitinib</td>\n<td>The gefitinib plasma concentration may increase due to reduced CYP2D6 activity. However, there is no evidence to suggest that side effects increase to an extent that adjustment of therapy is needed.</td>\n<td>NO action is needed</td>\n</tr>\n<tr>\n<td>CYP2D6 IM</td>\n<td>gefitinib</td>\n<td>Side effects can occur more frequently, as the gene variation increases the gefitinib plasma concentration. However, the side effects are reversible and manageable, to an extent that adjustment of the therapy in advance is not necessary. Furthermore, there is insufficient evidence to suggest that effectiveness is diminished.</td>\n<td>NO action is needed</td>\n</tr>\n<tr>\n<td>CYP2D6 UM</td>\n<td>gefitinib</td>\n<td>On theoretical grounds, there is an increased risk of the drug being ineffective. Genetic variation increases the activity of CYP2D6, one of the enzymes that converts gefitinib into a much less active metabolite.</td>\n<td>Determine the trough concentration of gefitinib and increase the dose or choose an alternative if the trough concentration is below 200 µg/l. Erlotinib is not metabolised by CYP2D6.</td>\n</tr>\n</tbody>\n</table>\n<p><a download=\"DPWG_CYP2D6-gefitinib_4634-4636.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/DPWG_CYP2D6-gefitinib_4634-4636.pdf\">Read for more information about this recommendation</a></p>\n<h4 id=\"preemptive-genotyping\">Preemptive genotyping</h4>\n<p>Excerpts from the <a download=\"DPWG_CYP2D6-gefitinib_4634-4636.pdf\" href=\"https://api.clinpgx.org/v1/download/file/attachment/DPWG_CYP2D6-gefitinib_4634-4636.pdf\">DPWG risk analysis document</a> for gefitinib and CYP2D6:</p>\n<blockquote class=\"blockquote\">\n<p>The KNMP Pharmacogenetics Working Group considers genotyping before starting gefitinib to be potentially beneficial for drug efficacy. Genotyping can be considered on an individual patient basis. If, however, the genotype is available, the KNMP Pharmacogenetics Working Group recommends adhering to the gene-drug guideline.</p>\n</blockquote>\n<p><a href=\"/page/dpwgPreemptiveGenotyping\">Read more about how DPWG assigns their recommendations for preemptive genotyping.</a></p>\n",
+      "version" : 8
+    },
+    "version" : 10
+  }
+}

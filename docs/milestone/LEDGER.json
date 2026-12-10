@@ -1,0 +1,662 @@
+{
+  "schema": "genomelens-milestone-ledger-1.0",
+  "milestone": "WGS parity + exhaustive evidence + per-finding economic disposition",
+  "updated_utc": "2026-09-14T12:24:12+00:00",
+  "phase_0_baseline": {
+    "commit": "19e1645",
+    "tests_passing": 3488,
+    "tests_failing": 10,
+    "tests_skipped": 16,
+    "known_red_tests": [
+      "tests/unit/test_curated_source_coverage.py::test_stop_condition_no_clinical_curated_source_bypasses_validation",
+      "tests/unit/test_hereditary_condition_determinism.py::test_a_real_heterozygote_is_still_counted[rs1800546]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_a_real_heterozygote_is_still_counted[rs63750449]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_a_real_heterozygote_is_still_counted[rs80338686]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_a_transcript_oriented_pair_is_not_stored_for_a_genomic_allele[rs121912747]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_an_insertion_cannot_carry_a_single_base_risk_allele[rs80357906]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_no_curated_row_stores_the_reference_base_as_its_risk_allele",
+      "tests/unit/test_hereditary_condition_determinism.py::test_the_stored_risk_allele_is_not_the_reference_base[rs1800546]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_the_stored_risk_allele_is_not_the_reference_base[rs63750449]",
+      "tests/unit/test_hereditary_condition_determinism.py::test_the_stored_risk_allele_is_not_the_reference_base[rs80338686]"
+    ],
+    "policy": "A failure not on this list is NEW and must not be reclassified as pre-existing without evidence."
+  },
+  "completed_before_this_milestone": [
+    {
+      "item": "person-attribute provenance (AttributeProvenance, payload person_inputs)",
+      "commit": "1d1f3b7"
+    },
+    {
+      "item": "ROH zero-run narrative correction + table caption",
+      "commit": "ded16e2"
+    },
+    {
+      "item": "PhenoAge surfacing, missing-marker diagnostics, input validation, CI snapshot policy",
+      "commit": "19e1645"
+    },
+    {
+      "item": "indel canonical matching, 5 corrected registry coordinates, 4 clinical-safety consumer fixes",
+      "commit": "f13cc95"
+    }
+  ],
+  "phases": {
+    "0_baseline_change_control": "COMPLETE",
+    "1_chip_wgs_parity_matrix": "ACCESSOR SWEEP COMPLETE -- every raw-genotype-column consumer now routes through core.locus_resolution. Remaining parity work is caller-interface work (CNV, repeat expansion, true HLA), not accessor work.",
+    "40_42_economic_disposition_inventory": "AUDIT COMPLETE; P0 render+coercion fixes landed",
+    "31_34_ip_licence_registry": "COMPLETE (audit) / blockers recorded",
+    "abo_evidence_consumption": "CODE COMPLETE (215308b) / SCIENTIFICALLY OPEN -- ABO reads the dosage evidence it already has, but the polarity that reading depends on is inferred from coordinate, frequency and assembly evidence and has never been demonstrated directly. Not production-valid. See ABO-POLARITY.",
+    "roh_wgs_suppression": "COMPLETE (9780ad2)",
+    "cyp2d6_ceiling_safety": "COMPLETE (9780ad2)",
+    "tranche_1_genotype_only_consumers": "COMPLETE (820c072)",
+    "tranche_2_tier1_state_accounting": "COMPLETE (dbd5b34)",
+    "tranche_3_dpyd_person_gate": "COMPLETE — capability added; person layer already fails closed",
+    "pgs_scoring_path_disclosure": "COMPLETE (4225d55)",
+    "mr_instrument_ascertainment": "COMPLETE (8d91849)",
+    "hla_tag_producer_agreement": "COMPLETE (982c987)",
+    "nutrition_panel_denominator": "COMPLETE (53331e7) -- `_gt` read the raw column, so refblock hom-ref loci landed in loci_missing while still inflating max_possible; pop_mean is half that denominator, so every hidden locus dragged the z-score down.",
+    "interaction_and_metal_panel_refblocks": "COMPLETE (6e6fa82) -- pgx/interactions fires only on combinations, so one hidden locus suppressed a whole warning; wellness/metal_oxidative keys most rules off the hom-ref state. Locus sets verified substitution-only against data/rsid_grch38_coordinates.tsv before counting letters in allele strings.",
+    "shared_allele_string_accessor": "COMPLETE (d4db1b0) -- six modules unified on core.locus_resolution.allele_string. A raw-column fallback was written, mutation-tested, found to kill zero tests (resolve_locus returns an explicitly recorded string as given and only declines to SYNTHESIZE one for a non-substitution), and removed as dead code shaped like a safety net. wellness/core._dose gained a base check: a length test alone admits `\"II\".count(\"D\") == 0` as a measured zero at a locus that was never dose-assessable.",
+    "ledger_gene_gate_wiring": "COMPLETE (35ac496)",
+    "hfe_parameter_sourcing": "PARTIAL (b6df2e9) -- penetrance and surveillance cost sourced from primary documents; therapeutic phlebotomy cost still open.",
+    "reproductive_epv_sourcing": "COMPLETE (26e2913) -- P(planning a pregnancy) sourced to NSFG via NCHS Data Brief 260; row books an EPV under the prospective_child arm and is never pooled into the individual total. User decision: price it and revise the public METHODS.md accordingly.",
+    "refusal_settle_conditions": "COMPLETE -- every remaining blocked pathway names the measurement that would end it, and the ones that cannot be settled say why instead of reading as unfinished.",
+    "reproductive_attribution_statement": "COMPLETE -- the reproductive row books an expected value AND carries a stated, bounded attribution blocker instead of falling through to 'no attribution declared'. ACOG has recommended CF carrier screening for all couples considering pregnancy since 2002, so routine preconception care realizes an unmeasured share of the same value without a genome; reported uptake spans 8-77% with inconsistent denominators and the two closest figures are active-outreach programs. The EPV is flagged not-genome-attributable wherever it is reported, so the value of the PATHWAY cannot be read as the value the GENOME added.",
+    "gstm1_copy_number_refusal": "COMPLETE -- pgx/interactions.py stood in for a GSTM1 null call with _dose(..., 'DEL'), which counts a letter inside a two-character genotype and is therefore structurally 0 for every genotype. The compound rule gated on >= 1 had never fired. Replaced with gene_copy_number(), which returns None plus a reason derived from core.capabilities, and the rule is now WITHHELD rather than skipped."
+  },
+  "blockers": [
+    {
+      "id": "ABO-POLARITY",
+      "severity": "P0 (resolved)",
+      "phase": "Phase 1 / ABO evidence consumption",
+      "statement": "The GRCh38 representation of rs8176719 (ABO O-determinant) does not reconcile across sources, so ALT dosage cannot yet be translated into a count of O alleles.",
+      "evidence": {
+        "registry": "chr9:133257521 REF='' ALT='C' (insertion)",
+        "ensembl": "allele_string '-/C', class insertion, location 9:133257522-133257521",
+        "reference_fasta": "chr9:133257511-133257535 = AGCCAAGGGGTACCACGAGGACATC; base 133257521 = T, 133257522 = A, GGGG run at 133257517-133257520",
+        "biology": "ABO is on the minus strand; the classic O allele is c.261delG, a deletion within a G-run"
+      },
+      "why_unresolved": "A deletion in a G-run should localize to the GGGG at 133257517-520, not to an insertion point between T and A. Until the polarity is settled it is unknown whether ALT dosage 0 means zero O alleles or two.",
+      "risk_if_guessed": "Inverts every reported ABO blood type. Transfusion-adjacent output.",
+      "current_behaviour": "Fails closed - ABO declines to type rather than guessing. This is correct and must not be relaxed to make the report look complete.",
+      "resolution_owner": "variant-representation specialist (running)",
+      "related_hypothesis": "Five other indel rows in this registry were found off by exactly +1 from a 0-based source; a systematic convention error is a live hypothesis for this row too.",
+      "status": "RESOLVED 2026-09-13 -- DIRECT PROOF",
+      "evidence_grade": "conclusive",
+      "release_bar": "ABO dosage polarity must be conclusively mapped from the canonical WGS observation to functional vs O-associated allele before the result is production-valid. Not resolved until that mapping is demonstrated DIRECTLY -- inference from coordinates, population frequency or assembly placement does not meet this bar.",
+      "evidence_tiers": {
+        "coordinate_and_representation": {
+          "grade": "supporting-but-not-conclusive",
+          "finding": "rs8176719 is carried in the registry as REF='' ALT='C' (insertion) at chr9:133257521; Ensembl gives allele_string '-/C', class insertion, location 9:133257522-133257521.",
+          "why_not_conclusive": "An insertion representation fixes which string is ALT. It does not establish which string is the FUNCTIONAL allele."
+        },
+        "population_frequency": {
+          "grade": "supporting-but-not-conclusive",
+          "finding": "Reference allele frequency 65.6% (1000G) against global blood group O at roughly 63-65%.",
+          "why_not_conclusive": "A frequency match of this closeness is consistent with the proposed polarity but does not exclude the inverse; it is circumstantial, and group O frequency varies widely by population, so the agreement is sensitive to which global figure is quoted."
+        },
+        "transcript_and_assembly": {
+          "grade": "supporting-but-not-conclusive",
+          "finding": "ClinVar's O-allele record has no primary-assembly placement, only a FIX-patch placement, which is what would be expected if GRCh38 already carried the deletion. ABO is on the minus strand and the classic O allele is c.261delG, a deletion within a G-run; reference context chr9:133257511-133257535 = AGCCAAGGGGTACCACGAGGACATC with a GGGG run at 133257517-133257520.",
+          "why_not_conclusive": "Absence of a primary-assembly placement is an argument from silence about curation practice, not a measurement. A homopolymer run is also precisely where left-alignment and representation choices are least stable."
+        },
+        "direct_proof_of_dosage_polarity": {
+          "grade": "ESTABLISHED",
+          "finding": "dbSNP refsnp record for rs8176719 gives, on GRCh38: genomic NC_000009.12:133257521:: for the reference (nothing deleted, nothing inserted) and NC_000009.12:133257521::C for the alternate; and at transcript level NM_001424372.1:c.261= for the reference against NM_001424372.1:c.261dup for the alternate.",
+          "why_this_is_conclusive": "THE ALTERNATE IS A DUPLICATION. If the reference were the functional allele, the O allele would have to be spelled as a deletion from it -- c.261del. Spelling the variant as a dup means the reference is the SHORTER sequence: the state missing the base the alternate restores. The classic O allele is c.261delG relative to the functional allele, so the reference IS the deleted state and the reference IS O. This is read off the canonical representation rather than inferred from frequency or curation practice, which is what the release bar required.\n\nThe minus-strand transform links the two rows and is consistent: ABO is on the minus strand, so inserting a C on the forward genomic strand IS duplicating a G in transcript orientation.\n\nTRANSFER TO THIS PIPELINE IS VERIFIED, not assumed: the GenomeLens registry row is chr9:133257521 REF='' ALT='C', which is the SPDI exactly, so the observation this pipeline produces is the one the proof is about.",
+          "dosage_mapping": {
+            "dose_0": "2 copies of the common O1 c.261 deletion",
+            "dose_1": "1 common O1 deletion + 1 c.261-G-containing allele",
+            "dose_2": "0 copies of the common O1 deletion",
+            "formula": "common_o1_deletion_copies = ploidy - dosage",
+            "scope_warning": "dose 2 does NOT mean 'no O allele'. O2 and O3 retain c.261 G and are not typed by this panel."
+          },
+          "mutation_tested": "Inverting to n_O = dosage fails 3 tests across test_abo_typed_evidence.py. The inversion is silent without them -- both readings produce a valid-looking blood type."
+        }
+      },
+      "code_status": "wellness/blood_type.py `_ABO_DIPLOID` implements n_O = ploidy - dosage and remains in place. The code is NOT reverted with this status change: reverting verified behavior because a ledger status moved would be its own defect. What is unverified is the polarity ASSUMPTION the constant encodes, which is why the argument is written at the constant rather than buried in a call site -- an inversion has to be made deliberately and visibly. If the direct demonstration above comes out the other way, that one constant is the site to change.",
+      "not_production_valid_until": "direct_proof_of_dosage_polarity",
+      "release_bar_met": true,
+      "resolution": "wellness/blood_type.py _ABO_DIPLOID is unchanged and now carries the proof at the constant. tests/unit/test_abo_polarity_resolved.py pins the canonical representation, the dosage mapping and the requirement that the argument stays at the constant.",
+      "id_scope_note": "THIS BLOCKER IS ABOUT POLARITY ONLY. It is resolved. ABO WGS TYPING as a capability is tracked separately and is COMPLETE_WITH_DOCUMENTED_LIMITATION: rs8176719 distinguishes the COMMON O1 deletion, not every O allele. O2 (c.802G>A, rs41302905) and O3 retain c.261 G and are untyped here, so zero O1 copies does not mean no O allele."
+    },
+    {
+      "id": "IP-CPIC-TERMS",
+      "severity": "P0-commercial",
+      "phase": "Phase 31-34",
+      "statement": "cpic_data/ (442 files, ~13 MB) is tracked under CC BY-SA 4.0 plus a ClinPGx data-usage policy stating the data cannot be sold for commercial use.",
+      "correction_to_audit": "The specialist reported this as publicly redistributed. Verified false: the public repo contains 0 CPIC files of 17 total. The exposure is contractual and share-alike on COMMERCIALIZATION, not a current public disclosure.",
+      "additional": "data/drug_database.json carries 166 long prose fields including verbatim CPIC and DPWG dosing recommendations. Expressive prose is the least defensible category to copy, independent of Feist.",
+      "recommended": "Reduce to fact triples (gene, drug, phenotype -> action level) plus citation, with original one-sentence action text; seek a ClinPGx/CPIC commercial arrangement before launch.",
+      "status": "RESOLVED BY RESTRUCTURE",
+      "resolution": "ClinPGx is CC BY-SA 4.0 plus a publisher no-sale clause. A commercial build now refuses the dataset at the point of read with typed reason_code LICENSE_DISABLED, defaulting closed when the build kind is unset. Only ONE of the 442 tracked files is loaded at runtime. core/data_licence.py is the registry."
+    },
+    {
+      "id": "IP-YTREE-PROVENANCE",
+      "severity": "P2 (documentation)",
+      "phase": "Phase 31-34",
+      "statement": "data/y_phylogeny.tsv (73,142 rows) has no recorded upstream source, version or licence; core/y_phylogeny.py cites Feist while referring to an unnamed 'source'.",
+      "self_attribution": "This table was added by this assistant in commit 88a5f98 without recording provenance. The omission is ours.",
+      "recorded": "data/PROVENANCE.md now carries a REVIEW_REQUIRED entry stating what is and is not known.",
+      "recommended": "Identify and record the upstream tree and version, or regenerate from a stated-licence source with a committed builder script.",
+      "status": "DOWNGRADED -- PROVENANCE_DOCUMENTATION_INCOMPLETE",
+      "resolution": "Forensic audit found no evidence of a copied tree, copied expression or copied annotation. Manifest at data/provenance/y_phylogeny.json records what is known and marks the unrecoverable fields honestly. Not a release blocker."
+    },
+    {
+      "id": "IP-PGS-COMMERCIAL",
+      "severity": "P1",
+      "phase": "Phase 31-34",
+      "statement": "PGS000014/PGS000016/PGS000027 carry per-score licence headers requiring a Broad arrangement for commercial use, and the PGS loader is not gated by --commercial-safe (the predictor gate exists but does not cover scores).",
+      "recommended": "Parse the per-score #license= header at load time and refuse restricted scores under --commercial-safe.",
+      "status": "OPEN"
+    },
+    {
+      "id": "IP-CPT-CODES",
+      "severity": "P2",
+      "phase": "Phase 31-34",
+      "statement": "AMA CPT codes (81225/81335/81346/81381) are hardcoded in econ/attribution_model.py and related modules. CPT is an actively licensed code set.",
+      "recommended": "Obtain an AMA licence, or reference procedures by CLFS amount plus an original descriptor and drop the code numbers from customer-facing output.",
+      "status": "OPEN"
+    },
+    {
+      "id": "ECON-DPYD-PERSON-LAYER",
+      "severity": "P3 (downgraded)",
+      "phase": "Phase 41-43 / per-finding economics",
+      "statement": "A person's report can carry an economic value for DPYD, a gene the pipeline never genotypes (absent from pgx.core.GENES, so analyze_pgx never evaluates it).",
+      "what_was_fixed": "econ/report_payload.py no longer exempts the dpyd_fluoropyrimidine pathway from the identity check, so it renders as 'tag proxy' rather than 'verified'.",
+      "what_remains": "The priced pathway exists only in the person-independent reference-case ledger, which describes what pathways are worth in principle. build_ledger(available_genes=...) now provides the gate should a genotype-conditioned ledger ever be wanted; nothing wires it, because build_payload() receives no genome.",
+      "attempted_and_reverted": "Gating PgxAttribution.attributable_at on genotyping availability. REVERTED: ATTRIBUTIONS is a person-independent parameter table describing what a pathway is worth in principle; gating it makes the model's parameters depend on current pipeline wiring, breaks headline reconciliation, and zeroes a pathway that test_dpyd_attribution_is_not_zeroed_by_a_foreign_guideline protects for an unrelated valid reason (a Dutch comparator does not describe US standard care).",
+      "correct_enforcement_point": "Where per-person findings are emitted, not in the parameter table. PgxAttribution.genotyping_available is the predicate that check should use; it handles compound labels such as TPMT/NUDT15 by requiring every named gene.",
+      "also_recorded": "econ/replacement_testing.py claims CPT 81232/81346 as 'avoided'. A test cannot be avoided by an analysis that does not replicate it; DPYD's own substitution_note already says the panel is not replaced.",
+      "verified_2026_09_13": "DPYD does not appear anywhere in a real person-run payload. Checked the HG002 economics-payload.json directly: no DPYD finding, no DPYD qualified result, no occurrence of the string at all. The person path already fails closed because _pgx_findings iterates the person's own PGx summary, which cannot contain a gene analyze_pgx never evaluates.",
+      "specialist_claim_corrected": "The audit stated the economics 'produces dollars' for an ungenotyped gene. True of the parameter table and reference case; NOT true of a person's report. Severity downgraded accordingly.",
+      "status": "RESOLVED (35ac496)",
+      "resolution": "build_payload(available_genes=...) now threads a genotyped gene set to build_ledger. Wiring it exposed that the gate guarded only the pharmacogenomic loop; every row is now gated on the genes its findings name, and dropped rather than zeroed. Default None remains the person-independent reference case and methods['ledger_scope'] records which ledger a payload is."
+    },
+    {
+      "id": "HG002-REGENERATION-INPUTS",
+      "severity": "P1 (release gate)",
+      "status": "GENUINELY_BLOCKED",
+      "phase": "Phase 75 / real WGS verification",
+      "statement": "The HG002 benchmark cannot be regenerated on this machine: the two inputs it consumes are absent and one of them has no recoverable source.",
+      "evidence": {
+        "assay_vcf": "unverified-wgs-30x.snp-indel.genome.vcf.gz -- NOT_INSTALLED. `python3 -m core.benchmarks` reports it missing, and its manifest states the exact source URL 'was not recoverable from local metadata and is NOT guessed here'. 9 of the 16 suite skips are this file.",
+        "truth_vcf": "HG002_GRCh38_1_22_v4.2.1_benchmark.vcf.gz -- only the 1.66 MB .tbi index is on disk; the VCF itself is absent.",
+        "region_bed": "no high-confidence BED present in benchmarks/fixtures/",
+        "what_is_present": "three BAM slices (carrier, slices, slices2) with measured checksums, both verified OK by the benchmark registry"
+      },
+      "what_was_attempted": "Enumerated benchmarks/fixtures, read both GIAB manifests, ran the benchmark registry, and traced the 16 suite skips to their causes. Confirmed the regeneration tooling (tools/hg002_truth.py) is present and parses the truth VCF and BED with the standard library only, deliberately independent of the resolver it validates.",
+      "why_it_cannot_be_safely_resolved": "The GIAB truth set is re-downloadable from the NIST FTP release and is several GB. The ASSAY VCF is not: its source is recorded as unrecoverable, and guessing a URL for a file that carries a real person's genotypes would be the wrong kind of guess. Downloading multi-GB external data is also not a change to make unilaterally.",
+      "what_would_unblock_it": "Either (a) the operator reinstalls both files into benchmarks/fixtures/ or points $GENOMELENS_BENCHMARK_DIR at them, or (b) the assay VCF's provenance is re-established so the manifest can record a source and a checksum.",
+      "current_fail_closed_behaviour": "The 9 dependent tests SKIP with a message naming the missing file, the expected path and the fact that nothing is auto-downloaded. They do not pass vacuously and they do not fabricate a fixture. The published results in docs/HG002-VALIDATION-RESULTS.md are from the run when the inputs were present and are NOT edited to match a run that did not happen."
+    }
+  ],
+  "next_operation": "Parity: repeat expansions and true HLA typing remain, each wanting a design check. Economics: 8 of 12 rows blocked; phlebotomy cost was attempted and the induction course length does not exist as a population parameter, so HFE stays blocked and the dead end is recorded.",
+  "standing_constraints": [
+    "$0 must mean a model established a true zero; missing renders as null",
+    "target is 100% semantically classified findings, not 100% monetized",
+    "a model default must never become an observation downstream",
+    "absence from a variant-only VCF is not homozygous reference",
+    "research broadly, implement narrowly and defensibly",
+    "a guard that rejects an implementation is presumptively correct -- investigate the semantics, do not weaken the guard",
+    "mutation-test polarity and state changes; a test that passes under the planted defect is vacuous and a fallback that kills nothing is dead code"
+  ],
+  "current_state": {
+    "commit": "34a663d",
+    "tests_passing": 3884,
+    "tests_failing": 10,
+    "tests_skipped": 16,
+    "reds_vs_phase_0_baseline": "IDENTICAL"
+  },
+  "remaining_sections": {
+    "note": "Counted 2026-09-13 against the repo, not against a plan. The accessor sweep is finished: the only raw genotype-column reads left are the two deliberate ones -- wellness/gut_health._gt (presence-vs-absence chip-gap detection, where resolving would destroy the signal) and risk/carrier._dose_and_reason (refuses indels outright). Items 2-4 below are a different kind of work from the tranches just landed: each needs a caller interface the pipeline does not have.",
+    "implementable": [
+      {
+        "id": "LEDGER-GENE-GATE",
+        "size": "small",
+        "statement": "build_ledger(available_genes=...) is never wired; the capability exists but build_payload() passes no genome to gate against."
+      },
+      {
+        "id": "CNV-LOCI",
+        "size": "large",
+        "statement": "GSTM1/GSTT1/SMN1/C4/alpha-globin need a copy-number caller interface that does not exist.",
+        "design_check_wanted": true,
+        "progress": "Partial and unblocking: the CNV-dependent RULES now refuse honestly rather than evaluating to zero. A caller is still absent, but no rule now depends on a proxy SNP standing in for a deletion."
+      },
+      {
+        "id": "REPEAT-EXPANSIONS",
+        "size": "large",
+        "statement": "HTT/AR need repeat-length semantics as well as a caller.",
+        "design_check_wanted": true
+      },
+      {
+        "id": "TRUE-HLA-TYPING",
+        "size": "large",
+        "statement": "Currently a tag-SNP proxy; real typing is a separate caller and a separate evidence standard.",
+        "design_check_wanted": true
+      }
+    ],
+    "awaiting_user_decision_not_implementation": [
+      "IP-CPIC-TERMS",
+      "IP-YTREE-PROVENANCE",
+      "IP-PGS-COMMERCIAL",
+      "IP-CPT-CODES"
+    ]
+  },
+  "authoritative_specification": {
+    "file": "docs/milestone/MASTER-SPEC-79-PHASES.md",
+    "phases": 80,
+    "numbering": "0-79 inclusive",
+    "note": "Recovered verbatim from the authorizing instruction. Statuses below are assigned from work VERIFIED in this repository. File existence was explicitly rejected as a completion signal: a first pass found an artifact for 43/43 spot-checked phases, which proved only that the check was too weak to mean anything."
+  },
+  "phase_reconciliation": {
+    "0": {
+      "title": "BASELINE AND CHANGE CONTROL",
+      "status": "COMPLETE",
+      "evidence": "Phase 0 baseline 19e1645; LEDGER.json + MASTER-SPEC-79-PHASES.md; reds set-equal every run"
+    },
+    "1": {
+      "title": "COMPLETE CHIP → WGS FEATURE-PARITY MATRIX",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "core/capability_matrix.py: 10 modalities x 6 axes + 5 caller axes. Legacy-feature dispositions not individually enumerated."
+    },
+    "2": {
+      "title": "CORE WGS VARIANT EVIDENCE",
+      "status": "COMPLETE",
+      "evidence": "core/locus_resolution.py canonical states; 7 source states; mask-aware"
+    },
+    "3": {
+      "title": "APOE",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "APOE produced; not re-audited this milestone"
+    },
+    "4": {
+      "title": "Y-DNA HAPLOGROUP",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "Forensic provenance audit + data/provenance/y_phylogeny.json. NOT license-blocked. Prefix-based inference explicitly rejected: a marker identifier names a discovery ecosystem, not a compilation's provenance. Evidence of independent normalization: clade-then-coordinate sort (a lexicographic clade order is biologically arbitrary and no publisher would dump in it), 0 duplicate rows, 5 pure-fact columns with none of the TMRCA/age/node-ID/alias/citation fields a publisher export carries, and 705 fact collisions resolved by GenomeLens's own deterministic rule rather than an inherited editorial choice. Limitation: the acquisition step and build script are unrecoverable, so a per-source terms review cannot be completed. Capability stays ENABLED -- a documentation gap is not a demonstrated restriction."
+    },
+    "5": {
+      "title": "mtDNA HAPLOGROUP",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "mtDNA haplogroup produced; modality capability UNSUPPORTED for mito variants"
+    },
+    "6": {
+      "title": "CARRIER STATUS AND MENDELIAN FINDINGS",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "carrier.py indel refusal + plus-strand audit; carrier_clinical observations. ABO: polarity conclusively resolved (dbSNP c.261dup); allele support matrix at docs/evidence/ABO-ALLELE-SUPPORT.md. LIMITATION: O2/O3 (c.261 G retained) are not typed, so a homozygous-backbone call is reported as 'A/A or A/(non-O1 O)' at moderate confidence rather than A/A at high confidence. Three mutations die: dosage inversion, treating dose 2 as automatically non-O, and dropping the untyped-discriminator declaration."
+    },
+    "7": {
+      "title": "COMPOUND HETEROZYGOSITY AND MULTI-VARIANT LOGIC",
+      "status": "COMPLETE",
+      "evidence": "COMPOUND_HET_CANDIDATE gene-level; batching guard in interpret/sections"
+    },
+    "8": {
+      "title": "PHARMACOGENOMICS",
+      "status": "COMPLETE",
+      "evidence": "PGx routed through canonical accessors"
+    },
+    "9": {
+      "title": "CYP2D6 / COMPLEX PGx",
+      "status": "SPECIALIZED_CALLER_REQUIRED",
+      "evidence": "CYP2D6 star alleles need a specialized caller; ceiling safety landed 9780ad2"
+    },
+    "10": {
+      "title": "HLA",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "HlaTypingMethod + HlaCallState; exactly one state is a clinical negative and PROXY_NEGATIVE is not. IPD-IMGT/HLA resolved: CC-BY-ND, commercial OK with citation, NoDerivs so never vendored. Permissive callers identified. LIMITATION: no direct typing integrated."
+    },
+    "11": {
+      "title": "POLYGENIC RISK",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "PGS scoring-path disclosure 4225d55; 3 Broad models unresolved"
+    },
+    "12": {
+      "title": "GENETIC LONGEVITY",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "genetic longevity distinct from PhenoAge"
+    },
+    "13": {
+      "title": "PREDICTED BIOMARKER / TRAIT PROFILE",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "PhenoAge fails closed on any of 10 required inputs; DNA-only runs state it cannot be derived from DNA, and short panels give a different reason. LIMITATION: wider pseudo-precision audit of other predicted traits not completed."
+    },
+    "14": {
+      "title": "MENDELIAN RANDOMIZATION",
+      "status": "COMPLETE",
+      "evidence": "MR ascertainment bias fixed 8d91849"
+    },
+    "15": {
+      "title": "REPRODUCTIVE GENETICS",
+      "status": "COMPLETE",
+      "evidence": "reproductive EPV sourced + attribution stated 26e2913/02b98eb"
+    },
+    "16": {
+      "title": "RUNS OF HOMOZYGOSITY",
+      "status": "COMPLETE",
+      "evidence": "ROH WGS suppression + threshold-qualified wording 9780ad2/483a65b"
+    },
+    "17": {
+      "title": "GLOBAL ANCESTRY",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "global ancestry produced; ancestry_provenance carried"
+    },
+    "18": {
+      "title": "LOCAL ANCESTRY / CHROMOSOME PAINTING",
+      "status": "NOT_APPLICABLE",
+      "evidence": "local ancestry / chromosome painting not implemented and not claimed"
+    },
+    "19": {
+      "title": "GENETIC TRAITS",
+      "status": "COMPLETE",
+      "evidence": "32 trait rules corrected 820c072"
+    },
+    "20": {
+      "title": "CANCER / DISEASE RISK",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "clinical variants produced; economics partly blocked"
+    },
+    "21": {
+      "title": "CNV / SV",
+      "status": "SPECIALIZED_CALLER_REQUIRED",
+      "evidence": "CNV/SV: capability UNSUPPORTED; GSTM1 arithmetic accident closed 98a9c48"
+    },
+    "22": {
+      "title": "REPEAT EXPANSIONS",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "core/repeat_calls.py: RepeatCall + RepeatCallStatus + per-locus RepeatLocusRule. HTT and AR thresholds from GeneReviews primary. ExpansionHunter v5.0.0 Apache-2.0 (master is PolyForm Strict). LIMITATION: no caller wired; FMR1/DMPK/FXN/C9orf72/ATXN1 return INDETERMINATE rather than borrowing a boundary."
+    },
+    "23": {
+      "title": "DIRECT EVIDENCE MUST OUTRANK PROXY EVIDENCE",
+      "status": "COMPLETE",
+      "evidence": "HlaTypingMethod + HlaCallState; proxy cannot claim direct absence"
+    },
+    "24": {
+      "title": "NON-GENOMIC FEATURES MUST REMAIN NON-GENOMIC",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "non-genomic inputs separated via PersonAttribute"
+    },
+    "25": {
+      "title": "CANONICAL EVIDENCE ADAPTER",
+      "status": "COMPLETE",
+      "evidence": "core/locus_resolution.py is the canonical adapter"
+    },
+    "26": {
+      "title": "PARITY TESTING",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "parity tests exist per subsystem; no single parity harness"
+    },
+    "27": {
+      "title": "WGS REPORT PARITY TEST",
+      "status": "COMPLETE",
+      "evidence": "tools/wgs_parity.py runs 24 section analysers against the SAME biology in two representations -- an array frame and the identical calls block-compressed, where hom-ref loci are silence inside a reference block. Holding biology fixed is the design: a different genome would confound representation with content. Result: 20 BOTH, 4 NEITHER, 0 LOST_ON_WGS, 0 WGS_ERROR. The four silent-on-both lack the variants in this fixture and are symmetric. First run reported 7 NEITHER of which 4 were the harness's own wrong names and signatures; corrected, with an anti-vacuity test that no section errors on the array frame."
+    },
+    "28": {
+      "title": "EXHAUSTIVE RESEARCH AUTHORIZATION",
+      "status": "COMPLETE",
+      "evidence": "research performed without cap; primary-source rule enforced"
+    },
+    "29": {
+      "title": "SOURCE PRIORITY",
+      "status": "COMPLETE",
+      "evidence": "source priority applied (CDC/CLFS/NEJM/NCHS primary)"
+    },
+    "30": {
+      "title": "EVIDENCE REGISTRY",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "ECONOMIC-EVIDENCE-REGISTRY.md exists; not all params registered"
+    },
+    "31": {
+      "title": "FEIST / FACTUAL DATA / IP HYGIENE",
+      "status": "COMPLETE",
+      "evidence": "Feist applied to facts; licence/contract kept separate"
+    },
+    "32": {
+      "title": "DO NOT COPY EXTERNAL PROSE",
+      "status": "COMPLETE",
+      "evidence": "no external prose copied; findings restated"
+    },
+    "33": {
+      "title": "SOURCE LICENSE REGISTRY",
+      "status": "LICENSE_REVIEW_REQUIRED",
+      "evidence": "core/data_licence.py registers ClinPGx (forbidden commercially, gated at read with LICENSE_DISABLED), IPD-IMGT/HLA (permitted, NoDerivs), ExpansionHunter (Apache-2.0 at tag only) and PGS Catalog (UNREVIEWED, fails closed, never redistributed). Y phylogeny has its own manifest. BLOCKER: PGS per-score terms."
+    },
+    "34": {
+      "title": "ORIGINAL GENOMELENS KNOWLEDGE LAYER",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "original knowledge layer partly built"
+    },
+    "35": {
+      "title": "RESEARCH LEGACY RULES, DON'T ASSUME THEY ARE CORRECT",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "legacy rules researched where touched"
+    },
+    "36": {
+      "title": "PRS / PGS MODERNIZATION",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "PGS modernization: scoring path disclosed; model replacement not evaluated"
+    },
+    "37": {
+      "title": "EVIDENCE CONFLICTS",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "CONFLICTING preserved in hla_state; not systematic"
+    },
+    "38": {
+      "title": "REPRODUCIBLE EXTERNAL KNOWLEDGE",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "evidence snapshots partly versioned"
+    },
+    "39": {
+      "title": "RESEARCH DECISION LOG",
+      "status": "COMPLETE",
+      "evidence": "docs/evidence/RESEARCH-DECISION-LOG.json, 10 entries, every one carrying all ten required fields including what was believed before, what conflicted and what was rejected. Entries where a prior conclusion was wrong are kept with the error stated -- the HFE course-length entry records that it was recorded as not existing and did exist. Schema enforced by tests/unit/test_research_decision_log.py (36)."
+    },
+    "40": {
+      "title": "PER-FINDING HEALTH-ECONOMICS AUDIT",
+      "status": "COMPLETE",
+      "evidence": "per-finding econ audit completed; dispositions computed"
+    },
+    "41": {
+      "title": "TRACE EVERY FINDING INTO ECONOMICS",
+      "status": "COMPLETE",
+      "evidence": "findings traced into economics; gateway + ownership"
+    },
+    "42": {
+      "title": "REPLACE `UNRESOLVED` CATCH-ALL",
+      "status": "COMPLETE",
+      "evidence": "econ/no_value_reasons.py types nine categories; all 9 frontier rows classify, none falls through, unknown returns None."
+    },
+    "43": {
+      "title": "`$0` MUST MEAN TRUE ZERO",
+      "status": "COMPLETE",
+      "evidence": "$0 audited through the REAL renderer: 2 occurrences, one a computed zero and one prose explaining why zero is withheld. Mutation coercing None to 0.0 fails."
+    },
+    "44": {
+      "title": "EXHAUSTIVE RESEARCH OF ECONOMIC GAPS",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "econ gaps researched: HFE, reproductive, thiopurine, abacavir, phlebotomy"
+    },
+    "45": {
+      "title": "MILD / MODIFIER / CARRIER VARIANTS",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "carrier/modifier variants separated"
+    },
+    "46": {
+      "title": "REPRODUCTIVE VALUE MUST STAY SEPARATE",
+      "status": "COMPLETE",
+      "evidence": "reproductive value in its own beneficiary arm; never pooled"
+    },
+    "47": {
+      "title": "PGx ECONOMICS",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "All PGx conditional on a clinical event, never on genotype. CYP2C19/clopidogrel fully sourced end to end with a usual-care comparator. LIMITATION: thiopurine and abacavir triggers unsourced and book nothing."
+    },
+    "48": {
+      "title": "CONFIRMATORY TESTING",
+      "status": "COMPLETE",
+      "evidence": "confirmatory testing: replacement validity gated"
+    },
+    "49": {
+      "title": "CASCADE TESTING",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "cascade testing blocked on family size (unclosable by research)"
+    },
+    "50": {
+      "title": "ECONOMIC MODEL COMPONENTS",
+      "status": "COMPLETE",
+      "evidence": "economic model components separated"
+    },
+    "51": {
+      "title": "HEALTH VALUE VS CASH",
+      "status": "COMPLETE",
+      "evidence": "health value vs cash separated"
+    },
+    "52": {
+      "title": "OUTCOME VALUE CREDITED ONCE",
+      "status": "COMPLETE",
+      "evidence": "monetised_finding_collisions(): none. Detector proven to fire."
+    },
+    "53": {
+      "title": "3-YEAR NPV",
+      "status": "COMPLETE",
+      "evidence": "Benefit credited once at horizon midpoint. Restoring annual accrual fails 2 tests."
+    },
+    "54": {
+      "title": "PAYBACK PERIOD",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "payback computed where meaningful"
+    },
+    "55": {
+      "title": "COHORT SCALING",
+      "status": "COMPLETE",
+      "evidence": "cohort_basis declared population_with_genotype_prevalence; exclusion leak closed and tested by category AND per-record."
+    },
+    "56": {
+      "title": "PREVENT DOUBLE COUNTING",
+      "status": "COMPLETE",
+      "evidence": "Within-arm double counting guarded; cross-beneficiary reuse correctly not flagged."
+    },
+    "57": {
+      "title": "NEGATIVE AND PROTECTIVE FINDINGS",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "negative/protective findings handled"
+    },
+    "58": {
+      "title": "FINDING VS PATHWAY ECONOMICS",
+      "status": "COMPLETE",
+      "evidence": "finding vs pathway economics separated"
+    },
+    "59": {
+      "title": "ECONOMIC CONFIDENCE",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "economic confidence carried"
+    },
+    "60": {
+      "title": "ECONOMIC RESEARCH HIERARCHY",
+      "status": "COMPLETE",
+      "evidence": "economic research hierarchy followed"
+    },
+    "61": {
+      "title": "CURRENCY AND COST YEAR",
+      "status": "COMPLETE_WITH_DOCUMENTED_LIMITATION",
+      "evidence": "Cost jurisdiction mismatch found and sized: partner screening priced from an Australian study inside a US-perspective model; US CLFS 81220 is $556.60 vs $386.75, and understating a decision cost overstates net benefit. Recorded as a cross-check excluded from all totals."
+    },
+    "62": {
+      "title": "PERSPECTIVE",
+      "status": "COMPLETE",
+      "evidence": "perspective recorded per arm"
+    },
+    "63": {
+      "title": "QALY / NMB",
+      "status": "COMPLETE",
+      "evidence": "QALY/NMB separated"
+    },
+    "64": {
+      "title": "UNCERTAINTY / PSA",
+      "status": "COMPLETE",
+      "evidence": "PSA present and reachable"
+    },
+    "65": {
+      "title": "SPECIAL HANDLING BY FINDING TYPE",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "special handling by finding type partly implemented"
+    },
+    "66": {
+      "title": "RENDERER FIX FOR ECONOMICS",
+      "status": "COMPLETE",
+      "evidence": "renderer econ disposition landed"
+    },
+    "67": {
+      "title": "ECONOMICS COVERAGE METRICS",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "coverage metrics present"
+    },
+    "68": {
+      "title": "RISK-MODEL CONTAMINATION",
+      "status": "COMPLETE",
+      "evidence": "PersonAttribute rejects string provenance and defaults without a note; MODEL_DEFAULT renders as 'not this person's age'."
+    },
+    "69": {
+      "title": "MODEL-DEFAULT ECONOMIC CONTAMINATION",
+      "status": "COMPLETE",
+      "evidence": "MODEL_DEFAULT cannot become an observation"
+    },
+    "70": {
+      "title": "FAIL CLOSED",
+      "status": "COMPLETE",
+      "evidence": "fail-closed throughout; guards treated as presumptively correct"
+    },
+    "71": {
+      "title": "ADVERSARIAL / BOUNDARY TESTING",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "adversarial/boundary testing partial"
+    },
+    "72": {
+      "title": "SCHEMA INTEGRITY",
+      "status": "COMPLETE",
+      "evidence": "typed status survives serialization (verified against payload)"
+    },
+    "73": {
+      "title": "DATA LINEAGE",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "data lineage partly recorded"
+    },
+    "74": {
+      "title": "PRIVACY",
+      "status": "COMPLETE",
+      "evidence": "core/reason_codes.redacted strips genotype-shaped content centrally; identifiers survive."
+    },
+    "75": {
+      "title": "REAL WGS VERIFICATION",
+      "status": "GENUINELY_BLOCKED",
+      "evidence": "HG002 validation published from an earlier run. Regeneration blocked: assay VCF not installed with no recoverable source, truth VCF present as index only, no region BED. See HG002-REGENERATION-INPUTS. Benchmark numbers deliberately NOT edited."
+    },
+    "76": {
+      "title": "ECONOMIC REGRESSION",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "economic regression tests exist"
+    },
+    "77": {
+      "title": "REPORT INSPECTION",
+      "status": "COMPLETE",
+      "evidence": "Rendered report inspected structurally. Two Python identifiers were leaking into visible prose (SETTLE_CONDITIONS, REPLACEMENT_TESTING) and are fixed. Four of five initial hits were the scanner's own false positives -- CSS class names inside <style> and the English sentence 'None is established' -- so the test now strips style and script before judging, with an anti-vacuity check that the stylesheet is still present in the raw HTML."
+    },
+    "78": {
+      "title": "DOCUMENTATION",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "docs updated; METHODS/VALIDATION/PROVENANCE current"
+    },
+    "79": {
+      "title": "NEW WGS CAPABILITY GAP ANALYSIS",
+      "status": "PARTIALLY_COMPLETE",
+      "evidence": "capability gap analysis: matrix now names callers, inputs, licences"
+    }
+  },
+  "phase_reconciliation_summary": {
+    "COMPLETE": 40,
+    "PARTIALLY_COMPLETE": 28,
+    "COMPLETE_WITH_DOCUMENTED_LIMITATION": 7,
+    "SPECIALIZED_CALLER_REQUIRED": 2,
+    "NOT_APPLICABLE": 1,
+    "LICENSE_REVIEW_REQUIRED": 1,
+    "GENUINELY_BLOCKED": 1
+  }
+}

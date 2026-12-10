@@ -1,0 +1,110 @@
+{
+  "_about": "What a person has read and accepted (decision D-034: nothing the product cannot carry). `packages` is keyed by the normalized package name: `reason` for a `review` license, `acknowledged_mentions` for the copyleft licenses its license files mention (they bundle other people's libraries under their own terms). `tools/dev/supply_chain.py check` fails when a package has a mention or a review license that is not here. Reviewed 2026-11-23 (Lane C, C12) on the wheels of requirements.lock; each acknowledgment names the version it was read for, so a bump is read again.",
+  "packages": {
+    "certifi": {
+      "reviewed_version": "2026.11.20",
+      "acknowledged_mentions": [
+        "MPL"
+      ],
+      "reason": "MPL-2.0 is weak, file-level copyleft: it covers certifi's own files, which are used unmodified (the CA bundle `requests` reads) and are not part of product code. It was in the product's closure through `requests` before this review."
+    },
+    "numpy": {
+      "reviewed_version": "2.3.5",
+      "acknowledged_mentions": [
+        "AGPL",
+        "GPL",
+        "LGPL"
+      ],
+      "reason": "The macOS wheel bundles the GCC runtime libraries (libgfortran, libgcc) under GPL-3.0-or-later WITH GCC-exception-3.1, which permits conveying them with a program under other terms, and libquadmath under LGPL-2.1-or-later: separate, unmodified dynamic libraries in the wheel's .dylibs folder, whose license texts (the GPL's own text mentions the AGPL) the wheel's license file reproduces. Product code does not link them itself. A distributed bundle carries them, so the LGPL notice and a way to replace libquadmath belong on the bundle's release checklist (C16)."
+    },
+    "scipy": {
+      "reviewed_version": "1.16.3",
+      "acknowledged_mentions": [
+        "AGPL",
+        "GPL",
+        "LGPL"
+      ],
+      "reason": "The same bundled GCC runtime libraries as numpy (GPL-3.0-or-later WITH GCC-exception-3.1 for libgfortran and libgcc, LGPL-2.1-or-later for libquadmath), unmodified in the wheel's .dylibs folder; see numpy."
+    },
+    "pysam": {
+      "reviewed_version": "0.24.0",
+      "acknowledged_mentions": [
+        "AGPL",
+        "GPL",
+        "LGPL"
+      ],
+      "reason": "Its bundled bcftools is offered under the MIT/Expat license or the GPL, and is governed by the GPL only if compiled with the GNU Scientific Library, which is optional and off by default. Checked 2026-11-23 with `otool -L` on the wheel's 13 compiled modules: they link only system libraries (zlib, lzma, libcurl, bz2, libSystem) and each other, no libgsl, so the MIT/Expat terms apply. The GPL and LGPL texts in its license files are the alternative terms offered. Optional dependency (the `wgs` and `reads` extras). Re-check the linkage on a version bump."
+    },
+    "pillow": {
+      "reviewed_version": "13.0.0",
+      "acknowledged_mentions": [
+        "GPL",
+        "LGPL"
+      ],
+      "reason": "Its license file reproduces the licenses of the libraries it bundles. The GPL and LGPL mentions are XZ Utils' own command-line tools and getopt code, which that text says do not end up in the binary; the libraries are under permissive terms. Reached only through matplotlib (the optional `plot` extra)."
+    },
+    "pandas": {
+      "reviewed_version": "2.3.3",
+      "acknowledged_mentions": [
+        "GPL"
+      ],
+      "reason": "The Python Software Foundation license history table in its license file says releases have been 'GPL-compatible'; no GPL code."
+    },
+    "typing-extensions": {
+      "reviewed_version": "4.16.0",
+      "acknowledged_mentions": [
+        "GPL"
+      ],
+      "reason": "The same Python Software Foundation license history table ('GPL-compatible'); no GPL code."
+    },
+    "scikit-learn": {
+      "reviewed_version": "1.7.2",
+      "acknowledged_mentions": [
+        "GPL"
+      ],
+      "reason": "The Apache-2.0 with LLVM-exception notice for the OpenMP runtime its macOS wheel bundles: the exception allows combining it with GPLv2 software. It adds permissions and no copyleft terms."
+    }
+  },
+  "reported_not_added": [
+    {
+      "name": "PyMuPDF",
+      "license": "AGPL-3.0 or an Artifex commercial license",
+      "reason": "Reads lab PDFs and numbers the PDF contents page. Not in the lock and not in any bundle (D-034); the code uses it only when the person installs it, and without it lab PDFs are refused and the contents page prints without page numbers."
+    },
+    {
+      "name": "PLINK 1.9 and PLINK 2",
+      "license": "GPL-3.0-or-later",
+      "reason": "External executables used only as comparators (validation/third_party_manifest.json): the person installs them, the product neither bundles nor links them, and it degrades without them."
+    },
+    {
+      "name": "bcftools builds linked with GSL",
+      "license": "GPL-3.0-or-later",
+      "reason": "An external executable, never bundled (validation/third_party_manifest.json). The bcftools inside the pysam wheel is built without GSL and falls under the MIT/Expat terms (see pysam)."
+    },
+    {
+      "name": "External callers under GPL-3.0 or PolyForm terms",
+      "license": "GPL-3.0, PolyForm Noncommercial and similar",
+      "reason": "Manta, HLA*LA and the callers in core/caller_licensing.py that carry a restricted bucket are separate programs the person installs at a pinned tag; none is bundled or in the lock, and the restricted ones are refused in a commercial build."
+    }
+  ],
+  "optional_external_programs": [
+    {
+      "name": "PharmCAT",
+      "version": "v3.4.0",
+      "license": "MPL-2.0",
+      "use": "a second pharmacogenomic allele caller shown beside the product's own calls (an optional external program run on the person's machine; the product's calls and text do not depend on it)."
+    },
+    {
+      "name": "Eclipse Temurin JRE 17",
+      "version": "jdk-17.0.21.1+2",
+      "license": "GPL-2.0-only WITH Classpath-exception-2.0",
+      "use": "the Java 17 runtime that PharmCAT, mutserve, HaploGrep, Haplocheck and GATK need; the Classpath Exception keeps the programs run on it outside the GPL."
+    },
+    {
+      "name": "minimap2",
+      "version": "v2.31",
+      "license": "MIT",
+      "use": "aligns public assemblies for the public-truth checks (tools/benchmark/public_truth_hprc.py); never run on a person's genome."
+    }
+  ]
+}

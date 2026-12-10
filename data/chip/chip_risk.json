@@ -1,0 +1,51 @@
+{
+ "_meta": {
+  "written": "2026-11-07",
+  "source_file": "docs/evidence/chip/CHIP-RISK-FIGURES.json (every quote and figure read there, with its population)",
+  "caution": "These are associations measured in cohorts sequenced at depths that find small clones, with a detected clone as the exposure. They are not risks conditional on a 30-35x call, which sees only large clones, and they are not a prediction for one person."
+ },
+ "figures": [
+  {
+   "id": "jaiswal2014_hr_any_mutation",
+   "outcome": "hematologic cancer",
+   "hazard_ratio": 11.1,
+   "ci95": [
+    3.9,
+    32.6
+   ],
+   "source": "Jaiswal et al., N Engl J Med 2014, PMID 25426837"
+  },
+  {
+   "id": "jaiswal2014_hr_vaf_10",
+   "outcome": "hematologic cancer, clone at 10% of cells or more",
+   "hazard_ratio": 49,
+   "ci95": [
+    21,
+    120
+   ],
+   "source": "Jaiswal et al., N Engl J Med 2014, PMID 25426837"
+  },
+  {
+   "id": "jaiswal2014_annual_rate",
+   "outcome": "hematologic cancer per year among carriers",
+   "percent_per_year": 0.5,
+   "percent_per_year_vaf_over_10": 1.0,
+   "source": "Jaiswal et al., N Engl J Med 2014, PMID 25426837"
+  },
+  {
+   "id": "jaiswal2017_chd_hr",
+   "outcome": "coronary heart disease",
+   "hazard_ratio": 1.9,
+   "ci95": [
+    1.4,
+    2.7
+   ],
+   "source": "Jaiswal et al., N Engl J Med 2017, PMID 28636844"
+  }
+ ],
+ "guidance": "No society guideline recommending screening for CHIP, routine monitoring of it in otherwise healthy people, or a CHIP-specific intervention was found (a 2026 American Heart Association scientific statement, PMID 41664921, abstract read, says there are no proven therapies specific to clonal hematopoiesis). NCCN, ESMO and ASH documents were not reachable, so their absence is not established.",
+ "report_lines": [
+  "In large cohorts, people with a detectable clone had about 11 times the risk of a later blood cancer (95% CI 3.9 to 32.6) and about 1.9 times the risk of coronary heart disease (95% CI 1.4 to 2.7), but the absolute risk of blood cancer was about 0.5% a year, and about 1% a year when the clone held 10% of cells or more (Jaiswal 2014 and 2017, New England Journal of Medicine).",
+  "Those figures come from studies that could find small clones; they are associations, not a prediction for one person. No guideline found recommends screening for clonal hematopoiesis or a specific action once it is found."
+ ]
+}

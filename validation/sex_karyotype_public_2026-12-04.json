@@ -1,0 +1,40 @@
+{
+ "date": "2026-12-04",
+ "samples": {
+  "HG00096": {
+   "autosomal_median_depth": 35.0,
+   "autosomal_positions": 244,
+   "call": {
+    "aneuploid": false,
+    "confidence": "high",
+    "karyotype": "XY",
+    "mosaic_possible": false,
+    "sex": "male",
+    "x_copies": 1,
+    "y_copies": 1
+   },
+   "x_positions": 56,
+   "x_ratio": 0.457,
+   "y_positions": 19,
+   "y_ratio": 0.457
+  },
+  "NA12878": {
+   "autosomal_median_depth": 33.0,
+   "autosomal_positions": 244,
+   "call": {
+    "aneuploid": false,
+    "confidence": "high",
+    "karyotype": "XX",
+    "mosaic_possible": false,
+    "sex": "female",
+    "x_copies": 2,
+    "y_copies": 0
+   },
+   "x_positions": 55,
+   "x_ratio": 0.97,
+   "y_positions": 0,
+   "y_ratio": null
+  }
+ },
+ "source": "1000 Genomes DRAGEN 3.7.6 30x gVCF (public); depth at evenly spaced positions"
+}

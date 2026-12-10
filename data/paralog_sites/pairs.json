@@ -1,0 +1,107 @@
+{
+  "GBA1_GBAP1": {
+    "chrom": "chr1",
+    "gene": "GBA1",
+    "paralog": "GBAP1",
+    "reference_build": "GRCh38",
+    "sites_file": "gba1_gbap1.tsv",
+    "gene_window": [
+      155232500,
+      155237500
+    ],
+    "paralog_window": [
+      155212500,
+      155216500
+    ],
+    "gene_unique": [
+      155238000,
+      155245500
+    ],
+    "paralog_unique": [
+      155216600,
+      155219500
+    ],
+    "controls": [
+      [
+        155160000,
+        155165000
+      ],
+      [
+        155255000,
+        155260000
+      ]
+    ],
+    "windows_note": "gene_window holds the 3,113 bp block that GBA1 shares with GBAP1 (chr1:155,233,627-155,236,739) and paralog_window its counterpart (chr1:155,213,001-155,216,061), each with a margin; gene_unique is GBA1's other half (exons 1 to 7 and their introns), paralog_unique GBAP1's other half (no window overlaps another); the two controls are stretches of unique sequence on either side of the pair (the B21 panel read 32 to 46x there)."
+  },
+  "HBA2_HBA1": {
+    "chrom": "chr16",
+    "gene": "HBA2",
+    "paralog": "HBA1",
+    "reference_build": "GRCh38",
+    "sites_file": "hba2_hba1.tsv",
+    "gene_window": [
+      171900,
+      173900
+    ],
+    "paralog_window": [
+      175700,
+      177650
+    ],
+    "gene_unique": null,
+    "paralog_unique": null,
+    "gene_block": [
+      171989,
+      173729
+    ],
+    "paralog_block": [
+      175795,
+      177541
+    ],
+    "controls": [
+      [
+        260000,
+        270000
+      ]
+    ],
+    "windows_note": "gene_window and paralog_window hold the 1,741 bp block HBA2 and HBA1 share (chr16:171,989-173,729 and chr16:175,795-177,541) with margins; neither gene has a window of its own, so the copies of the shared stretch are counted against ONE control of unique sequence on the same chromosome arm (chr16:260,000-270,000): of six candidates (100, 120, 190, 205, 235 and 260 kb) it gave the narrowest spread of the copy number over 52 public genomes (robust SD 0.21 at four copies; the others 0.30 to 0.40) and a median of 4.01. A genome with a deletion at that control would be misread; the pooled fraction is read beside the depth for that reason."
+  },
+  "PMS2_PMS2CL": {
+    "chrom": "chr7",
+    "gene": "PMS2",
+    "paralog": "PMS2CL",
+    "reference_build": "GRCh38",
+    "sites_file": "pms2_pms2cl.tsv",
+    "gene_window": [
+      5969000,
+      5990400
+    ],
+    "paralog_window": [
+      6733000,
+      6758000
+    ],
+    "gene_unique": [
+      5990500,
+      6009500
+    ],
+    "paralog_unique": null,
+    "gene_block": [
+      5969000,
+      5989052
+    ],
+    "paralog_block": [
+      6735638,
+      6755793
+    ],
+    "controls": [
+      [
+        6200000,
+        6210000
+      ],
+      [
+        6500000,
+        6510000
+      ]
+    ],
+    "windows_note": "gene_block is the part of the block inside the window (PMS2 chr7:5,969,000-5,989,052, PMS2CL chr7:6,735,638-6,755,793, opposite strands); gene_unique is PMS2's other half (exons 1 to 10, unique); PMS2CL has no window of its own, so its copies are what the shared stretch holds beyond PMS2's. Controls chr7:6,200,000-6,210,000 and 6,500,000-6,510,000 gave the narrowest spread of the shared stretch's copy number over 52 public genomes (robust SD 0.12 at four copies, range 3.8 to 4.3)."
+  }
+}

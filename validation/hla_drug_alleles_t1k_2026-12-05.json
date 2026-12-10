@@ -1,0 +1,479 @@
+{
+ "samples": 99,
+ "typed": 99,
+ "alleles": {
+  "HLA-B*57:01": {
+   "sensitivity": 1.0,
+   "sensitivity_lower95": 0.8609,
+   "specificity": 1.0,
+   "specificity_lower95": 0.9628,
+   "carriers_never_called_not_carried": true,
+   "carriers_present": 20,
+   "carriers_found": 20,
+   "carriers_not_determined": 0,
+   "carriers_missed_as_not_carried": 0,
+   "non_carriers": 79,
+   "non_carriers_called_not_carried": 79,
+   "non_carriers_not_determined": 0,
+   "non_carriers_called_carried": 0
+  },
+  "HLA-B*58:01": {
+   "sensitivity": 1.0,
+   "sensitivity_lower95": 0.8609,
+   "specificity": 1.0,
+   "specificity_lower95": 0.9628,
+   "carriers_never_called_not_carried": true,
+   "carriers_present": 20,
+   "carriers_found": 20,
+   "carriers_not_determined": 0,
+   "carriers_missed_as_not_carried": 0,
+   "non_carriers": 79,
+   "non_carriers_called_not_carried": 79,
+   "non_carriers_not_determined": 0,
+   "non_carriers_called_carried": 0
+  },
+  "HLA-B*15:02": {
+   "sensitivity": 1.0,
+   "sensitivity_lower95": 0.8609,
+   "specificity": 1.0,
+   "specificity_lower95": 0.9628,
+   "carriers_never_called_not_carried": true,
+   "carriers_present": 20,
+   "carriers_found": 20,
+   "carriers_not_determined": 0,
+   "carriers_missed_as_not_carried": 0,
+   "non_carriers": 79,
+   "non_carriers_called_not_carried": 79,
+   "non_carriers_not_determined": 0,
+   "non_carriers_called_carried": 0
+  },
+  "HLA-A*31:01": {
+   "sensitivity": 1.0,
+   "sensitivity_lower95": 0.8609,
+   "specificity": 1.0,
+   "specificity_lower95": 0.9628,
+   "carriers_never_called_not_carried": true,
+   "carriers_present": 20,
+   "carriers_found": 20,
+   "carriers_not_determined": 0,
+   "carriers_missed_as_not_carried": 0,
+   "non_carriers": 79,
+   "non_carriers_called_not_carried": 79,
+   "non_carriers_not_determined": 0,
+   "non_carriers_called_carried": 0
+  }
+ },
+ "samples_list": [
+  {
+   "sample": "HG00100",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00101",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00111",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00122",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00244",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00253",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00473",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00475",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00406",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00463",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00536",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00560",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00140",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00173",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00188",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00242",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00096",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00097",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00099",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00102",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00123",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00131",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00142",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00143",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00155",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00250",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00261",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00267",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00284",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00326",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00330",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00341",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00357",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00472",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00534",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00542",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00559",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00566",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00607",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00622",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00631",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00650",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00653",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00675",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00698",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00699",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG01028",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01795",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01797",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01798",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01800",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG00595",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00671",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00701",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00879",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01599",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01796",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01807",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01813",
+   "population": "CDX"
+  },
+  {
+   "sample": "HG01844",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01848",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01850",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01852",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01857",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01859",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG01861",
+   "population": "KHV"
+  },
+  {
+   "sample": "HG00277",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00329",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00346",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00353",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00365",
+   "population": "FIN"
+  },
+  {
+   "sample": "HG00403",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00533",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00672",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG01047",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01048",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01049",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01072",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01082",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01102",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01105",
+   "population": "PUR"
+  },
+  {
+   "sample": "HG01122",
+   "population": "CLM"
+  },
+  {
+   "sample": "HG00404",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00407",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00409",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00410",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00419",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00421",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00422",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00428",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00436",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00437",
+   "population": "CHS"
+  },
+  {
+   "sample": "HG00103",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00105",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00106",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00107",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00108",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG00109",
+   "population": "GBR"
+  },
+  {
+   "sample": "HG02186",
+   "population": "CDX"
+  }
+ ],
+ "population_counts": {
+  "GBR": 25,
+  "CHS": 35,
+  "FIN": 13,
+  "CDX": 10,
+  "KHV": 8,
+  "PUR": 7,
+  "CLM": 1
+ },
+ "replacement": {
+  "dropped": "HG00620",
+  "reason": "its CRAM is absent from the public S3 mirror (HTTP 404), so no reads were typed; it was never called",
+  "replacement": "HG02186",
+  "how_chosen": "the first East Asian B*15:02 carrier by sample id, not among those chosen, whose CRAM exists on the mirror; chosen before typing"
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "gene": "FXN",
+  "disease_names": [
+    "Friedreich ataxia (FRDA)"
+  ],
+  "inheritance": "AR (biallelic GAA expansion, or one expansion plus an FXN pathogenic variant or deletion in about 4%)",
+  "catalog_motif": "(A)*(GAA)*",
+  "source_motif_and_strand": "GeneReviews counts GAA repeats in FXN intron 1 (plus strand); the catalog's second segment GAA is the same string (variant id FXN). APPLY THE BANDS ONLY TO THE GAA SEGMENT, not to the upstream poly-A segment (variant id FXN_A). Reference GAA count is 6, inside the chapter's short-normal class (fewer than 12 repeats).",
+  "count_to_apply": "the GAA segment only (catalog variant FXN), evaluated per allele; interpretation needs BOTH alleles",
+  "bands": [
+    [
+      0,
+      4,
+      "indeterminate"
+    ],
+    [
+      5,
+      33,
+      "normal"
+    ],
+    [
+      34,
+      43,
+      "intermediate"
+    ],
+    [
+      44,
+      65,
+      "no_consensus"
+    ],
+    [
+      66,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Friedreich Ataxia (Last Update: Last Revision: June 26, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1281/",
+      "quote": "Normal. 5-33 GAA repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: more than 80-85% of alleles have fewer than 12 repeats; normal alleles above 27 are rare."
+    },
+    {
+      "source": "GeneReviews, Friedreich Ataxia (Last Update: Last Revision: June 26, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1281/",
+      "quote": "Intermediate (also considered mutable normal). 34-65 GAA repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Friedreich Ataxia (Last Update: Last Revision: June 26, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1281/",
+      "quote": "Borderline. 44-65 GAA repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter: the exact demarcation between normal and full-penetrance alleles has not been clearly determined, and an affected person with 56 repeats (Tai 2015) makes the upper limit of the mutable normal range less definitive. The 'Intermediate' and 'Borderline' ranges overlap on 44-65, so 44-65 is no_consensus; 34-43 is the part of the intermediate range not claimed by 'Borderline'."
+    },
+    {
+      "source": "GeneReviews, Friedreich Ataxia (Last Update: Last Revision: June 26, 2025)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1281/",
+      "quote": "Pathogenic (full penetrance). 66 to approximately 1,300 GAA repeats.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Most reported expanded alleles have 600-1,200. Open-ended top band."
+    }
+  ],
+  "caveats": "RECESSIVE: a single allele's category cannot decide disease; two full-penetrance alleles (or one plus a null or partial-loss-of-function FXN variant, about 4% of cases) are needed, and one expanded allele in a heterozygote is a carrier state. Borderline alleles (44-65) mostly matter in compound heterozygosity with a full-penetrance allele (late- and very-late-onset, milder disease). Only PURE GAA tracts are pathogenic: the chapter notes an allele with about 65 GAAGGA hexanucleotide units (about 130 GAA-equivalents) is non-pathogenic, and 3' interruptions are associated with shorter alleles and later onset. Expansion size modulates onset; alleles under 500 triplets give milder disease even with a null variant.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal (5-33 = up to 99 bp) fits in a read; the intermediate/borderline range (34-65 = 102-195 bp) straddles the read length; full-penetrance alleles (66 to about 1,300; typically 600-1,200 = 1.8-3.6 kb) exceed the fragment, so only 'expanded, lower bound' is possible and GAAGGA-type interruptions cannot be seen. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Both-alleles logic must live in the caller, not the band table.",
+    "Open question: whether 44-65 should be labeled no_consensus (the chapter's 'borderline') rather than intermediate."
+  ]
+}

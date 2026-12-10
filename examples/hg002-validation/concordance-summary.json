@@ -1,0 +1,114 @@
+{
+  "schema": "hg002-concordance-2.1",
+  "supersedes": "hg002-concordance-1.0 (measured before the confident-region mask existed; its 169 denominator and 239 UNRESOLVED reflect a variant-only callset with no external callability evidence)",
+  "generated_utc": "2026-09-12T23:11:12+00:00",
+  "code_commit": "4d2fcef",
+  "subject": {
+    "giab_id": "HG002",
+    "coriell_id": "NA24385",
+    "pgp_id": "huAA53E0"
+  },
+  "benchmark": {
+    "name": "GIAB / NIST benchmark truth set",
+    "version": "NISTv4.2.1",
+    "assembly": "GRCh38 (no-alt analysis set)",
+    "scope": "chr1-22 only; no chrX, chrY, chrM",
+    "confident_regions": 481622,
+    "terminology_note": "High-confidence benchmark truth set, NOT a complete whole-genome variant representation. Never described as 'full WGS'."
+  },
+  "requested_loci": {
+    "total": 490,
+    "denominator_policy": "Rates are reported over the SCOREABLE denominator and the requested total is always shown beside it."
+  },
+  "results": {
+    "explicit_record_concordance": {
+      "loci_compared": 169,
+      "agreements": 169,
+      "concordance_pct": 100.0,
+      "mismatches": 0,
+      "normalization_failures": 0
+    },
+    "confident_reference_resolution": {
+      "loci_resolved": 239,
+      "by_class": {
+        "snv": 229,
+        "deletion": 4,
+        "insertion": 4,
+        "multiallelic": 2
+      },
+      "reported_as": "callability result, NOT concordance"
+    },
+    "independent_cross_assay_concordance": {
+      "mutually_scoreable_loci": 316,
+      "agreements": 315,
+      "concordance_pct": 99.68,
+      "genuine_discordances": 1,
+      "representation_artefacts": 3,
+      "worst_case_pct": 98.75,
+      "scoreable_classes": "exclusively SNV"
+    },
+    "no_call_record_present_unreconcilable": 1,
+    "outside_truth_scope": 9,
+    "not_assayed_outside_benchmark_chroms": 72,
+    "locus_accounting_total": 490
+  },
+  "by_variant_class": {
+    "snv": {
+      "match_explicit": 169,
+      "match_confident_ref": 229,
+      "not_assayed": 71,
+      "outside": 9
+    },
+    "multiallelic": {
+      "match_confident_ref": 2,
+      "unresolved": 1
+    },
+    "deletion": {
+      "match_confident_ref": 4
+    },
+    "insertion": {
+      "match_confident_ref": 4,
+      "not_assayed": 1
+    }
+  },
+  "raw_category_counts": {
+    "TRUE_MATCH explicit": 169,
+    "TRUE_MATCH confident_ref (snv)": 229,
+    "NOT_ASSAYED (outside benchmark chroms)": 72,
+    "TRUE_MATCH confident_ref (multiallelic)": 2,
+    "TRUE_MATCH confident_ref (deletion)": 4,
+    "OUTSIDE_TRUTH_SCOPE": 9,
+    "UNRESOLVED (NO_CALL)": 1,
+    "TRUE_MATCH confident_ref (insertion)": 4
+  },
+  "mask_effect": {
+    "loci_resolved_from_unresolved": 239,
+    "note": "A variant-only callset carries 0 reference blocks, so absence was not evidence. The high-confidence region definition supplies it. This is a callability gain and is not expressed as a change in a concordance rate."
+  },
+  "loci_of_record": {
+    "rs140803": {
+      "status": "NO_CALL",
+      "why": "A record exists; the registry stores REF 'TTA' while the callset spells the same event 'T'. Representation difference, not a coordinate error (registry agrees with benchmark REF at 169/170 co-located loci). Excluded from the scoreable denominator. Previously produced a false confident-reference call."
+    },
+    "rs80359550": {
+      "status": "dosage-only",
+      "why": "BRCA2 deletion stored REF='T', ALT=''. Correct variant class; no fabricated allele string."
+    },
+    "rs8176719": {
+      "status": "CONFIDENT_REF dosage 0",
+      "why": "ABO O-determinant insertion. Coordinate confirmed against Ensembl REST ('-/C', insertion, GRCh38 9:133257522-133257521) and validated AS AN INSERTION; the coordinate-validation gate is unchanged and still rejects all 7 unresolved entries."
+    },
+    "rs1135840": {
+      "status": "TRUE_MISMATCH, resolved against the array",
+      "why": "GIAB Q100 v5.0q, derived from a diploid assembly rather than short-read mapping, independently calls G/G inside its benchmark BED, agreeing with v4.2.1. dbSNP gives G as the major global allele. CYP2D7 is ~94% identical to CYP2D6 and cross-hybridization is documented to yield spurious heterozygous array calls. The array probe is the corrupted side, not the benchmark."
+    }
+  },
+  "what_this_does_not_establish": [
+    "Clinical validity or efficacy of any interpretation",
+    "Correctness of the economic model",
+    "Any chrX, chrY or chrM behavior (outside benchmark scope)",
+    "Upstream authenticity of the downloaded files (no upstream checksums are published)",
+    "That any WGS-specific analysis path was exercised (0 of 21 findings were WGS-only)"
+  ],
+  "correction_note": "2.0 reported a single 100.00% concordance over a 408 scoreable denominator. That blended genotype concordance against explicit records with confident-reference resolution, which is not independent: both the engine and the truth definition derive homozygous reference from the same two facts (no record, inside the confident region). Measured: 0 of 239 coincided with a truth record. The measurements are now reported separately."
+}

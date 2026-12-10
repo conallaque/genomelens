@@ -1,0 +1,71 @@
+{
+  "gene": "PABPN1",
+  "disease_names": [
+    "Oculopharyngeal muscular dystrophy (OPMD)"
+  ],
+  "inheritance": "AD in about 95% (heterozygous expansion); about 5% biallelic (recessive-type or homozygous expansions)",
+  "catalog_motif": "(GCG)*",
+  "source_motif_and_strand": "UNIT MISMATCH, MAPPING IS DERIVED. GeneReviews counts TOTAL GCN codons in the PABPN1 exon 1 polyalanine tract ('N in GCN represents any nucleotide'): normal GCN[10], expanded GCN[11_18]. The catalog counts only the pure GCG run (plus strand). The hg38 reference around the catalog region reads ATG, then GCG x6 (the catalog's 18 bp), then GCA x3, then GCG x1: 6 + 3 + 1 = 10 total GCN, matching the chapter's normal. So, assuming expansions add pure GCG units ahead of the fixed GCA x3 + GCG tail, chapter_GCN = catalog_GCG_count + 4. The offset is derived from the reference sequence, not quoted from a source, and the chapter says all four N have been observed, so rare non-GCG expansions would be missed by a GCG-only count. bands below are in CATALOG (GCG) units; bands_source_units are the chapter's.",
+  "bands": [
+    [
+      0,
+      5,
+      "indeterminate"
+    ],
+    [
+      6,
+      6,
+      "normal"
+    ],
+    [
+      7,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "bands_source_units": [
+    [
+      0,
+      9,
+      "indeterminate"
+    ],
+    [
+      10,
+      10,
+      "normal"
+    ],
+    [
+      11,
+      null,
+      "pathogenic"
+    ]
+  ],
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, Oculopharyngeal Muscular Dystrophy (Last Update: Last Update: November 5, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1126/",
+      "quote": "Normal alleles have ten GCN repeats: GCN[10].",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, Oculopharyngeal Muscular Dystrophy (Last Update: Last Update: November 5, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1126/",
+      "quote": "Expanded alleles have 11-18 GCN repeats: GCN[11_18].",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. The chapter's diagnostic statement: a heterozygous expansion of 11-18 repeats (about 95%) or biallelic expansions (about 5%): compound heterozygous GCN[11] with a second expanded allele, or homozygous (for example GCN[11]+[11], [12]+[12], [13]+[13])."
+    },
+    {
+      "source": "GeneReviews, Oculopharyngeal Muscular Dystrophy (Last Update: Last Update: November 5, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK1126/",
+      "quote": "A parent who is heterozygous for the GCN[11] repeat expansion may have been previously unrecognized, presenting with only mild OPMD.",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. So GCN[11] (catalog 7) is the mildest expanded allele; it is banded pathogenic because the chapter classes 11-18 as expanded, with this caveat."
+    }
+  ],
+  "caveats": "Penetrance depends on size AND zygosity: longer repeats give earlier onset; two expanded alleles (homozygous or compound heterozygous) give earlier, more severe disease; GCN[11] often matters mainly with a second expanded allele or as mild disease. The count rule depends on the +4 offset and on a pure GCG expansion mechanism. Only exactly GCN[10] (catalog 6) is listed as normal; the chapter does not describe 0-9 total GCN alleles.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 3-bp motif, a 150 bp read holds at most about 50 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. All relevant alleles are tiny (catalog 6-14 GCG = 18-42 bp, plus a short fixed tail) and fit well inside a read, so spanning reads should size them to the unit (not tested here); the difficulty is the units offset and the GC-rich sequence, not read length. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "CALIBRATE THE +4 OFFSET with a known OPMD control (or a clinical report with GCN size) before use; the offset rests on the hg38 reference and an assumed expansion mechanism.",
+    "Whether EH's GCG-only count follows a GCN[11] (catalog 7) correctly given the adjacent GCA tail.",
+    "Open-ended top band (chapter lists 11-18)."
+  ]
+}

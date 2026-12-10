@@ -1,0 +1,34 @@
+{
+  "dataset_id": "us_resident_population_by_age_2025",
+  "source_agency": "US Census Bureau, Population Division",
+  "publication_title": "National resident population by sex and single year of age, vintage 2025 (nc-est2025-agesex-res.csv)",
+  "vintage_stamp_verbatim": "POPESTIMATE2025",
+  "data_year": "2025",
+  "source_url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/national/asrh/nc-est2025-agesex-res.csv",
+  "retrieval_date": "2026-11-23",
+  "retrieval_method": "curl against the Census file server, which serves it to programs without a login; read as data only",
+  "measure_type": "RESIDENT_POPULATION_ESTIMATE",
+  "unit_verbatim_from_source": "persons, July 1, 2025 estimate (column POPESTIMATE2025)",
+  "age_interval": "single year of age",
+  "age_min": 0,
+  "age_max": 64,
+  "row_count": 65,
+  "sex_categories": [
+    "total",
+    "male",
+    "female"
+  ],
+  "population_all_ages": 341784857,
+  "population_under_65": 277167769,
+  "population_65_and_over": 64617088,
+  "license": "US Government work, public domain (17 U.S.C. 105); the file states no license of its own",
+  "source_file_sha256": "6436d4f6972d415caf14cb20776807bc031fc9f1bfc9d6ff26055d592a2b0230",
+  "source_file_bytes": 18282,
+  "sha256": "934fe00bea361f5f6c1b35fdd803b7e031cc0f3c36512529eb224c37aa66fdd5",
+  "extraction_script": "tools/builders/pin_census_population.py",
+  "caveats": [
+    "NATIONAL, NOT A PLAN'S. A commercial plan's age mix differs from the national under-65 mix (employer plans skew toward working ages); a plan replaces it with its own member counts.",
+    "ESTIMATES, REVISED EVERY YEAR. The Census Bureau revises each vintage, so the pin is this vendored file and its checksum, never the URL.",
+    "AGES 65 AND OVER ARE LEFT OUT ON PURPOSE: they are Medicare ages, out of a commercial plan's budget. Their total is recorded above so the share of the whole population can be recomputed."
+  ]
+}

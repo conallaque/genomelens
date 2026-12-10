@@ -1,0 +1,911 @@
+{
+ "date": "2026-11-24",
+ "samples": [
+  {
+   "sample": "HG01502",
+   "haplogroup": "H1bw",
+   "mean_depth": 9454.4,
+   "variants": 16,
+   "heteroplasmic": 8
+  },
+  {
+   "sample": "HG01625",
+   "haplogroup": "U1a1a2",
+   "mean_depth": 10814.7,
+   "variants": 51,
+   "heteroplasmic": 19
+  },
+  {
+   "sample": "HG01627",
+   "haplogroup": "T2a1b1a1b",
+   "mean_depth": 7630.8,
+   "variants": 49,
+   "heteroplasmic": 10
+  },
+  {
+   "sample": "HG02089",
+   "haplogroup": "B2",
+   "mean_depth": 8190.7,
+   "variants": 48,
+   "heteroplasmic": 10
+  },
+  {
+   "sample": "HG03800",
+   "haplogroup": "M35a1",
+   "mean_depth": 8994.6,
+   "variants": 45,
+   "heteroplasmic": 13
+  },
+  {
+   "sample": "NA18516",
+   "haplogroup": "L2b1a3",
+   "mean_depth": 8195.8,
+   "variants": 82,
+   "heteroplasmic": 13
+  }
+ ],
+ "rows": [
+  {
+   "target_depth": 5000,
+   "scans": 6,
+   "samples": 6,
+   "median_scan_depth": 5008.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "contamination_not_determined": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.3903
+   },
+   "homoplasmic_recall": {
+    "k": 217,
+    "n": 218,
+    "rate": 0.9954,
+    "low": 0.9745,
+    "high": 0.9992
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 23,
+     "n": 23,
+     "rate": 1.0,
+     "low": 0.8569,
+     "high": 1.0
+    },
+    "0.02-0.05": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "low": 0.7225,
+     "high": 1.0
+    },
+    "0.05-0.10": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "low": 0.6756,
+     "high": 1.0
+    },
+    "0.10-0.50": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "low": 0.6756,
+     "high": 1.0
+    },
+    "0.50-0.95": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "low": 0.6097,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.001,
+   "level_error_p95": 0.007,
+   "spurious_variants_per_scan": 1.67,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.3903
+   }
+  },
+  {
+   "target_depth": 2000,
+   "scans": 6,
+   "samples": 6,
+   "median_scan_depth": 2004.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "contamination_not_determined": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.3903
+   },
+   "homoplasmic_recall": {
+    "k": 217,
+    "n": 218,
+    "rate": 0.9954,
+    "low": 0.9745,
+    "high": 0.9992
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 20,
+     "n": 23,
+     "rate": 0.8696,
+     "low": 0.6787,
+     "high": 0.9546
+    },
+    "0.02-0.05": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "low": 0.7225,
+     "high": 1.0
+    },
+    "0.05-0.10": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "low": 0.6756,
+     "high": 1.0
+    },
+    "0.10-0.50": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "low": 0.6756,
+     "high": 1.0
+    },
+    "0.50-0.95": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "low": 0.6097,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.002,
+   "level_error_p95": 0.013,
+   "spurious_variants_per_scan": 3.5,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 1,
+    "n": 6,
+    "rate": 0.1667,
+    "low": 0.0301,
+    "high": 0.5635
+   }
+  },
+  {
+   "target_depth": 1000,
+   "scans": 6,
+   "samples": 6,
+   "median_scan_depth": 1001.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "contamination_not_determined": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.3903
+   },
+   "homoplasmic_recall": {
+    "k": 218,
+    "n": 218,
+    "rate": 1.0,
+    "low": 0.9827,
+    "high": 1.0
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 18,
+     "n": 23,
+     "rate": 0.7826,
+     "low": 0.581,
+     "high": 0.9034
+    },
+    "0.02-0.05": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "low": 0.7225,
+     "high": 1.0
+    },
+    "0.05-0.10": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "low": 0.6756,
+     "high": 1.0
+    },
+    "0.10-0.50": {
+     "k": 8,
+     "n": 8,
+     "rate": 1.0,
+     "low": 0.6756,
+     "high": 1.0
+    },
+    "0.50-0.95": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "low": 0.6097,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.004,
+   "level_error_p95": 0.017,
+   "spurious_variants_per_scan": 6.83,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 1,
+    "n": 6,
+    "rate": 0.1667,
+    "low": 0.0301,
+    "high": 0.5635
+   }
+  },
+  {
+   "target_depth": 500,
+   "scans": 6,
+   "samples": 6,
+   "median_scan_depth": 500.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "low": 0.6097,
+    "high": 1.0
+   },
+   "contamination_not_determined": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.3903
+   },
+   "homoplasmic_recall": {
+    "k": 218,
+    "n": 218,
+    "rate": 1.0,
+    "low": 0.9827,
+    "high": 1.0
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 11,
+     "n": 23,
+     "rate": 0.4783,
+     "low": 0.2924,
+     "high": 0.6704
+    },
+    "0.02-0.05": {
+     "k": 10,
+     "n": 10,
+     "rate": 1.0,
+     "low": 0.7225,
+     "high": 1.0
+    },
+    "0.05-0.10": {
+     "k": 7,
+     "n": 8,
+     "rate": 0.875,
+     "low": 0.5291,
+     "high": 0.9776
+    },
+    "0.10-0.50": {
+     "k": 7,
+     "n": 8,
+     "rate": 0.875,
+     "low": 0.5291,
+     "high": 0.9776
+    },
+    "0.50-0.95": {
+     "k": 6,
+     "n": 6,
+     "rate": 1.0,
+     "low": 0.6097,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.006,
+   "level_error_p95": 0.021,
+   "spurious_variants_per_scan": 5.5,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 1,
+    "n": 6,
+    "rate": 0.1667,
+    "low": 0.0301,
+    "high": 0.5635
+   }
+  },
+  {
+   "target_depth": 200,
+   "scans": 18,
+   "samples": 6,
+   "median_scan_depth": 199.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "contamination_not_determined": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.1759
+   },
+   "homoplasmic_recall": {
+    "k": 654,
+    "n": 654,
+    "rate": 1.0,
+    "low": 0.9942,
+    "high": 1.0
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 5,
+     "n": 69,
+     "rate": 0.0725,
+     "low": 0.0313,
+     "high": 0.1587
+    },
+    "0.02-0.05": {
+     "k": 18,
+     "n": 30,
+     "rate": 0.6,
+     "low": 0.4232,
+     "high": 0.7541
+    },
+    "0.05-0.10": {
+     "k": 17,
+     "n": 24,
+     "rate": 0.7083,
+     "low": 0.5083,
+     "high": 0.8509
+    },
+    "0.10-0.50": {
+     "k": 18,
+     "n": 24,
+     "rate": 0.75,
+     "low": 0.551,
+     "high": 0.88
+    },
+    "0.50-0.95": {
+     "k": 18,
+     "n": 18,
+     "rate": 1.0,
+     "low": 0.8241,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.012,
+   "level_error_p95": 0.048,
+   "spurious_variants_per_scan": 0.56,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 5,
+    "n": 18,
+    "rate": 0.2778,
+    "low": 0.125,
+    "high": 0.5087
+   }
+  },
+  {
+   "target_depth": 100,
+   "scans": 18,
+   "samples": 6,
+   "median_scan_depth": 99.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "contamination_not_determined": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.1759
+   },
+   "homoplasmic_recall": {
+    "k": 654,
+    "n": 654,
+    "rate": 1.0,
+    "low": 0.9942,
+    "high": 1.0
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 1,
+     "n": 69,
+     "rate": 0.0145,
+     "low": 0.0026,
+     "high": 0.0776
+    },
+    "0.02-0.05": {
+     "k": 5,
+     "n": 30,
+     "rate": 0.1667,
+     "low": 0.0734,
+     "high": 0.3356
+    },
+    "0.05-0.10": {
+     "k": 13,
+     "n": 24,
+     "rate": 0.5417,
+     "low": 0.3507,
+     "high": 0.7211
+    },
+    "0.10-0.50": {
+     "k": 18,
+     "n": 24,
+     "rate": 0.75,
+     "low": 0.551,
+     "high": 0.88
+    },
+    "0.50-0.95": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.9444,
+     "low": 0.7424,
+     "high": 0.9901
+    }
+   },
+   "level_error_median": 0.022,
+   "level_error_p95": 0.074,
+   "spurious_variants_per_scan": 0.17,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 3,
+    "n": 18,
+    "rate": 0.1667,
+    "low": 0.0584,
+    "high": 0.3922
+   }
+  },
+  {
+   "target_depth": 50,
+   "scans": 18,
+   "samples": 6,
+   "median_scan_depth": 50.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 17,
+    "n": 18,
+    "rate": 0.9444,
+    "low": 0.7424,
+    "high": 0.9901
+   },
+   "contamination_not_determined": {
+    "k": 1,
+    "n": 18,
+    "rate": 0.0556,
+    "low": 0.0099,
+    "high": 0.2576
+   },
+   "homoplasmic_recall": {
+    "k": 654,
+    "n": 654,
+    "rate": 1.0,
+    "low": 0.9942,
+    "high": 1.0
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 1,
+     "n": 69,
+     "rate": 0.0145,
+     "low": 0.0026,
+     "high": 0.0776
+    },
+    "0.02-0.05": {
+     "k": 1,
+     "n": 30,
+     "rate": 0.0333,
+     "low": 0.0059,
+     "high": 0.1667
+    },
+    "0.05-0.10": {
+     "k": 6,
+     "n": 24,
+     "rate": 0.25,
+     "low": 0.12,
+     "high": 0.449
+    },
+    "0.10-0.50": {
+     "k": 13,
+     "n": 24,
+     "rate": 0.5417,
+     "low": 0.3507,
+     "high": 0.7211
+    },
+    "0.50-0.95": {
+     "k": 18,
+     "n": 18,
+     "rate": 1.0,
+     "low": 0.8241,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.031,
+   "level_error_p95": 0.14,
+   "spurious_variants_per_scan": 0.17,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 3,
+    "n": 18,
+    "rate": 0.1667,
+    "low": 0.0584,
+    "high": 0.3922
+   }
+  },
+  {
+   "target_depth": 20,
+   "scans": 18,
+   "samples": 6,
+   "median_scan_depth": 20.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 2,
+    "n": 18,
+    "rate": 0.1111,
+    "low": 0.031,
+    "high": 0.328
+   },
+   "contamination_not_determined": {
+    "k": 16,
+    "n": 18,
+    "rate": 0.8889,
+    "low": 0.672,
+    "high": 0.969
+   },
+   "homoplasmic_recall": {
+    "k": 654,
+    "n": 654,
+    "rate": 1.0,
+    "low": 0.9942,
+    "high": 1.0
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 0,
+     "n": 69,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0527
+    },
+    "0.02-0.05": {
+     "k": 0,
+     "n": 30,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.1135
+    },
+    "0.05-0.10": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.138
+    },
+    "0.10-0.50": {
+     "k": 2,
+     "n": 24,
+     "rate": 0.0833,
+     "low": 0.0232,
+     "high": 0.2585
+    },
+    "0.50-0.95": {
+     "k": 18,
+     "n": 18,
+     "rate": 1.0,
+     "low": 0.8241,
+     "high": 1.0
+    }
+   },
+   "level_error_median": 0.079,
+   "level_error_p95": 0.16,
+   "spurious_variants_per_scan": 0.17,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 3,
+    "n": 18,
+    "rate": 0.1667,
+    "low": 0.0584,
+    "high": 0.3922
+   }
+  },
+  {
+   "target_depth": 10,
+   "scans": 18,
+   "samples": 6,
+   "median_scan_depth": 10.0,
+   "not_assessed": 0,
+   "same_haplogroup": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_lineage": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "same_contamination_status": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "low": 0.0,
+    "high": 0.1759
+   },
+   "contamination_not_determined": {
+    "k": 18,
+    "n": 18,
+    "rate": 1.0,
+    "low": 0.8241,
+    "high": 1.0
+   },
+   "homoplasmic_recall": {
+    "k": 652,
+    "n": 654,
+    "rate": 0.9969,
+    "low": 0.9889,
+    "high": 0.9992
+   },
+   "heteroplasmic_recall_by_full_depth_level": {
+    "0.01-0.02": {
+     "k": 0,
+     "n": 69,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.0527
+    },
+    "0.02-0.05": {
+     "k": 0,
+     "n": 30,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.1135
+    },
+    "0.05-0.10": {
+     "k": 0,
+     "n": 24,
+     "rate": 0.0,
+     "low": 0.0,
+     "high": 0.138
+    },
+    "0.10-0.50": {
+     "k": 1,
+     "n": 24,
+     "rate": 0.0417,
+     "low": 0.0074,
+     "high": 0.2024
+    },
+    "0.50-0.95": {
+     "k": 17,
+     "n": 18,
+     "rate": 0.9444,
+     "low": 0.7424,
+     "high": 0.9901
+    }
+   },
+   "level_error_median": 0.093,
+   "level_error_p95": 0.204,
+   "spurious_variants_per_scan": 0.22,
+   "scans_with_a_spurious_variant_at_5_percent_or_more": {
+    "k": 4,
+    "n": 18,
+    "rate": 0.2222,
+    "low": 0.09,
+    "high": 0.4522
+   }
+  }
+ ],
+ "depths": [
+  5000,
+  2000,
+  1000,
+  500,
+  200,
+  100,
+  50,
+  20,
+  10
+ ],
+ "detection_floor": 0.01,
+ "engine_line": 100,
+ "always_missed_at_100_and_200": [
+  {
+   "sample": "HG01625",
+   "variant": "m.515A>G",
+   "level_at_full_depth": 0.15,
+   "scans_missed": 6
+  },
+  {
+   "sample": "NA18516",
+   "variant": "m.515A>G",
+   "level_at_full_depth": 0.158,
+   "scans_missed": 6
+  }
+ ],
+ "seen_only_below_full_depth": [
+  {
+   "sample": "HG01625",
+   "variant": "m.16189T>C",
+   "scans": 9,
+   "levels": [
+    0.997,
+    1.0,
+    1.0,
+    1.0,
+    0.992,
+    1.0,
+    1.0,
+    0.985,
+    1.0
+   ]
+  },
+  {
+   "sample": "HG01627",
+   "variant": "m.539T>A",
+   "scans": 1,
+   "levels": [
+    0.051
+   ]
+  },
+  {
+   "sample": "NA18516",
+   "variant": "m.13780A>C",
+   "scans": 1,
+   "levels": [
+    0.061
+   ]
+  }
+ ]
+}

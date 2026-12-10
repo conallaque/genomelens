@@ -1,0 +1,11 @@
+name	clade	tree_marker	note
+L51	R1b1a1b1a	M412	L51, M412 and S167 name the same branch
+U152	R1b1a1b1a1a2b	S28	U152, S28 and PF6570 name the same branch
+L2	R1b1a1b1a1a2b1	S139	L2 and S139 name the same branch
+L21	R1b1a1b1a1a2c1	M529	L21, M529 and S145 name the same branch
+DF13	R1b1a1b1a1a2c1a	S521	DF13 and S521 name the same branch
+L1335	R1b1a1b1a1a2c1a1f	S530	L1335 and S530 name the same branch
+L151	R1b1a1b1a1a	L151	the usual name of this branch (also P310, P311, L11)
+Z290	R1b1a1b1a1a2c	Z290	the usual name of this branch
+M222	R1b1a1b1a1a2c1a1a1a1a1	Page84	M222 and Page84 are the same mutation (chrY 12,790,481 G>A on YBrowse)
+DF27	R1b1a1b1a1a2a	DF27	the usual name of this branch (also S250)

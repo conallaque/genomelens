@@ -1,0 +1,693 @@
+{
+ "by_allele": {
+  "HLA-A*31:01": {
+   "AFR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 230,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "ALL": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 894,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 119,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 168,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 202,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 175,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   }
+  },
+  "HLA-B*15:02": {
+   "AFR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 230,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "ALL": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 894,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 119,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 168,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 202,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 175,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   }
+  },
+  "HLA-B*27": {
+   "AFR": {
+    "fn": 4,
+    "fp": 3,
+    "no_call": 0,
+    "ppv": 0.4,
+    "sensitivity": 0.3333,
+    "specificity": 0.9866,
+    "tn": 221,
+    "tp": 2
+   },
+   "ALL": {
+    "fn": 5,
+    "fp": 95,
+    "no_call": 0,
+    "ppv": 0.2083,
+    "sensitivity": 0.8333,
+    "specificity": 0.89,
+    "tn": 769,
+    "tp": 25
+   },
+   "AMR": {
+    "fn": 1,
+    "fp": 17,
+    "no_call": 0,
+    "ppv": 0.1053,
+    "sensitivity": 0.6667,
+    "specificity": 0.8534,
+    "tn": 99,
+    "tp": 2
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 20,
+    "no_call": 0,
+    "ppv": 0.1667,
+    "sensitivity": 1.0,
+    "specificity": 0.878,
+    "tn": 144,
+    "tp": 4
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 9,
+    "no_call": 0,
+    "ppv": 0.5714,
+    "sensitivity": 1.0,
+    "specificity": 0.9526,
+    "tn": 181,
+    "tp": 12
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 46,
+    "no_call": 0,
+    "ppv": 0.098,
+    "sensitivity": 1.0,
+    "specificity": 0.7294,
+    "tn": 124,
+    "tp": 5
+   }
+  },
+  "HLA-B*51": {
+   "AFR": {
+    "fn": 5,
+    "fp": 1,
+    "no_call": 0,
+    "ppv": 0.5,
+    "sensitivity": 0.1667,
+    "specificity": 0.9955,
+    "tn": 223,
+    "tp": 1
+   },
+   "ALL": {
+    "fn": 7,
+    "fp": 26,
+    "no_call": 0,
+    "ppv": 0.7658,
+    "sensitivity": 0.9239,
+    "specificity": 0.9676,
+    "tn": 776,
+    "tp": 85
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 5,
+    "no_call": 0,
+    "ppv": 0.7368,
+    "sensitivity": 1.0,
+    "specificity": 0.9524,
+    "tn": 100,
+    "tp": 14
+   },
+   "EAS": {
+    "fn": 1,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 0.9412,
+    "specificity": 1.0,
+    "tn": 151,
+    "tp": 16
+   },
+   "EUR": {
+    "fn": 1,
+    "fp": 6,
+    "no_call": 0,
+    "ppv": 0.7778,
+    "sensitivity": 0.9545,
+    "specificity": 0.9667,
+    "tn": 174,
+    "tp": 21
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 14,
+    "no_call": 0,
+    "ppv": 0.7021,
+    "sensitivity": 1.0,
+    "specificity": 0.9014,
+    "tn": 128,
+    "tp": 33
+   }
+  },
+  "HLA-B*57:01": {
+   "AFR": {
+    "fn": 0,
+    "fp": 2,
+    "no_call": 0,
+    "ppv": 0.3333,
+    "sensitivity": 1.0,
+    "specificity": 0.9913,
+    "tn": 227,
+    "tp": 1
+   },
+   "ALL": {
+    "fn": 0,
+    "fp": 6,
+    "no_call": 0,
+    "ppv": 0.9167,
+    "sensitivity": 1.0,
+    "specificity": 0.9928,
+    "tn": 822,
+    "tp": 66
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 2,
+    "no_call": 0,
+    "ppv": 0.8182,
+    "sensitivity": 1.0,
+    "specificity": 0.9818,
+    "tn": 108,
+    "tp": 9
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 1,
+    "no_call": 0,
+    "ppv": 0.8,
+    "sensitivity": 1.0,
+    "specificity": 0.9939,
+    "tn": 163,
+    "tp": 4
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "tn": 177,
+    "tp": 25
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 1,
+    "no_call": 0,
+    "ppv": 0.9643,
+    "sensitivity": 1.0,
+    "specificity": 0.9932,
+    "tn": 147,
+    "tp": 27
+   }
+  },
+  "HLA-B*58:01": {
+   "AFR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 230,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "ALL": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 894,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 119,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 168,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 202,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 175,
+    "ppv": null,
+    "sensitivity": null,
+    "specificity": null,
+    "tn": 0,
+    "tp": 0
+   }
+  },
+  "HLA-C*06:02": {
+   "AFR": {
+    "fn": 2,
+    "fp": 4,
+    "no_call": 0,
+    "ppv": 0.8857,
+    "sensitivity": 0.9394,
+    "specificity": 0.9797,
+    "tn": 193,
+    "tp": 31
+   },
+   "ALL": {
+    "fn": 2,
+    "fp": 48,
+    "no_call": 0,
+    "ppv": 0.75,
+    "sensitivity": 0.9863,
+    "specificity": 0.9358,
+    "tn": 700,
+    "tp": 144
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 3,
+    "no_call": 0,
+    "ppv": 0.85,
+    "sensitivity": 1.0,
+    "specificity": 0.9706,
+    "tn": 99,
+    "tp": 17
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 7,
+    "no_call": 0,
+    "ppv": 0.65,
+    "sensitivity": 1.0,
+    "specificity": 0.9548,
+    "tn": 148,
+    "tp": 13
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 14,
+    "no_call": 0,
+    "ppv": 0.7407,
+    "sensitivity": 1.0,
+    "specificity": 0.9136,
+    "tn": 148,
+    "tp": 40
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 20,
+    "no_call": 0,
+    "ppv": 0.6825,
+    "sensitivity": 1.0,
+    "specificity": 0.8485,
+    "tn": 112,
+    "tp": 43
+   }
+  },
+  "HLA-DQ2.5 (DQA1*05:01 / DQB1*02:01)": {
+   "AFR": {
+    "fn": 0,
+    "fp": 2,
+    "no_call": 0,
+    "ppv": 0.9259,
+    "sensitivity": 1.0,
+    "specificity": 0.9901,
+    "tn": 201,
+    "tp": 25
+   },
+   "ALL": {
+    "fn": 1,
+    "fp": 25,
+    "no_call": 0,
+    "ppv": 0.8,
+    "sensitivity": 0.9901,
+    "specificity": 0.9635,
+    "tn": 659,
+    "tp": 100
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 13,
+    "no_call": 0,
+    "ppv": 0.48,
+    "sensitivity": 1.0,
+    "specificity": 0.8687,
+    "tn": 86,
+    "tp": 12
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 6,
+    "no_call": 0,
+    "ppv": 0.5,
+    "sensitivity": 1.0,
+    "specificity": 0.9444,
+    "tn": 102,
+    "tp": 6
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 2,
+    "no_call": 0,
+    "ppv": 0.95,
+    "sensitivity": 1.0,
+    "specificity": 0.9832,
+    "tn": 117,
+    "tp": 38
+   },
+   "SAS": {
+    "fn": 1,
+    "fp": 2,
+    "no_call": 0,
+    "ppv": 0.9048,
+    "sensitivity": 0.95,
+    "specificity": 0.9871,
+    "tn": 153,
+    "tp": 19
+   }
+  },
+  "HLA-DQ8 (DQA1*03:01 / DQB1*03:02)": {
+   "AFR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "tn": 210,
+    "tp": 18
+   },
+   "ALL": {
+    "fn": 0,
+    "fp": 1,
+    "no_call": 0,
+    "ppv": 0.9915,
+    "sensitivity": 1.0,
+    "specificity": 0.9985,
+    "tn": 667,
+    "tp": 117
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 1,
+    "no_call": 0,
+    "ppv": 0.9714,
+    "sensitivity": 1.0,
+    "specificity": 0.987,
+    "tn": 76,
+    "tp": 34
+   },
+   "EAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "tn": 101,
+    "tp": 13
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "tn": 132,
+    "tp": 25
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "tn": 148,
+    "tp": 27
+   }
+  },
+  "HLA-DQB1*06:02": {
+   "AFR": {
+    "fn": 7,
+    "fp": 163,
+    "no_call": 0,
+    "ppv": 0.2624,
+    "sensitivity": 0.8923,
+    "specificity": 0.0,
+    "tn": 0,
+    "tp": 58
+   },
+   "ALL": {
+    "fn": 13,
+    "fp": 669,
+    "no_call": 0,
+    "ppv": 0.1323,
+    "sensitivity": 0.887,
+    "specificity": 0.0015,
+    "tn": 1,
+    "tp": 102
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 103,
+    "no_call": 0,
+    "ppv": 0.0721,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "tn": 0,
+    "tp": 8
+   },
+   "EAS": {
+    "fn": 1,
+    "fp": 101,
+    "no_call": 0,
+    "ppv": 0.0982,
+    "sensitivity": 0.9167,
+    "specificity": 0.0098,
+    "tn": 1,
+    "tp": 11
+   },
+   "EUR": {
+    "fn": 5,
+    "fp": 131,
+    "no_call": 0,
+    "ppv": 0.1382,
+    "sensitivity": 0.8077,
+    "specificity": 0.0,
+    "tn": 0,
+    "tp": 21
+   },
+   "SAS": {
+    "fn": 0,
+    "fp": 171,
+    "no_call": 0,
+    "ppv": 0.0229,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "tn": 0,
+    "tp": 4
+   }
+  },
+  "HLA-DRB1*15:01": {
+   "AFR": {
+    "fn": 0,
+    "fp": 11,
+    "no_call": 0,
+    "ppv": 0.2667,
+    "sensitivity": 1.0,
+    "specificity": 0.9513,
+    "tn": 215,
+    "tp": 4
+   },
+   "ALL": {
+    "fn": 63,
+    "fp": 12,
+    "no_call": 0,
+    "ppv": 0.831,
+    "sensitivity": 0.4836,
+    "specificity": 0.9845,
+    "tn": 760,
+    "tp": 59
+   },
+   "AMR": {
+    "fn": 0,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "tn": 110,
+    "tp": 9
+   },
+   "EAS": {
+    "fn": 29,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 0.0938,
+    "specificity": 1.0,
+    "tn": 136,
+    "tp": 3
+   },
+   "EUR": {
+    "fn": 0,
+    "fp": 1,
+    "no_call": 0,
+    "ppv": 0.9756,
+    "sensitivity": 1.0,
+    "specificity": 0.9938,
+    "tn": 161,
+    "tp": 40
+   },
+   "SAS": {
+    "fn": 34,
+    "fp": 0,
+    "no_call": 0,
+    "ppv": 1.0,
+    "sensitivity": 0.0811,
+    "specificity": 1.0,
+    "tn": 138,
+    "tp": 3
+   }
+  }
+ },
+ "errors": 36,
+ "measured_on": {
+  "cpic_diplotype_tables_retrieved": "2026-11-30",
+  "program_commit": "1e3cc276"
+ },
+ "samples_scored": 894,
+ "truth_note": "computed (PolyPheMe v1.2 on exomes, IMGT/HLA 3.28), not lab-typed"
+}

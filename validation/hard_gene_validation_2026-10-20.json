@@ -1,0 +1,572 @@
+{
+ "date": "2026-10-20",
+ "engine": "v1.11-hema3 working tree (Cyrius v1.1.1, T1K v1.0.10, IPD-IMGT/HLA fetched 2026-10-20)",
+ "data": "public 1000 Genomes NYGC 30x CRAMs (AWS mirror); CYP2D6 truth as stated in the Cyrius paper (bioRxiv 10.1101/2020.05.05.077966); HLA truth: 1000 Genomes 20181129 HLA types",
+ "cyp2d6_diplotype_matches": 11,
+ "n": 12,
+ "hla_alleles_matched": 71,
+ "hla_alleles": 72,
+ "samples": [
+  {
+   "sample": "NA12878",
+   "cyp2d6_truth": "*3/*4+*68",
+   "truth_kind": "exact",
+   "cyp2d6_called": "*3/*68+*4",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    0.0
+   ],
+   "activity_truth": 0.0,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*01:01",
+      "A*11:01"
+     ],
+     "called": [
+      "A*01:01",
+      "A*11:01"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*08:01",
+      "B*56:01"
+     ],
+     "called": [
+      "B*08:01",
+      "B*56:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*01:02",
+      "C*07:01"
+     ],
+     "called": [
+      "C*01:02",
+      "C*07:01"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "HG03225",
+   "cyp2d6_truth": "*5/*56",
+   "truth_kind": "exact",
+   "cyp2d6_called": "*56/*5",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    0.0
+   ],
+   "activity_truth": 0.0,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*33:03",
+      "A*34:02"
+     ],
+     "called": [
+      "A*33:03",
+      "A*34:02"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*41:03",
+      "B*78:01"
+     ],
+     "called": [
+      "B*41:03",
+      "B*78:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*16:01",
+      "C*17:03"
+     ],
+     "called": [
+      "C*16:01",
+      "C*17:03"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "NA18519",
+   "cyp2d6_truth": "*106/*29",
+   "truth_kind": "exact",
+   "cyp2d6_called": "*106/*29",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    null
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*36:01",
+      "A*66:02"
+     ],
+     "called": [
+      "A*36:01",
+      "A*66:02"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*53:01",
+      "B*58:01"
+     ],
+     "called": [
+      "B*53:01",
+      "B*58:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*04:01",
+      "C*07:18"
+     ],
+     "called": [
+      "C*04:01",
+      "C*07:18"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "NA19908",
+   "cyp2d6_truth": [
+    "*1/*46",
+    "*43/*45"
+   ],
+   "truth_kind": "any",
+   "cyp2d6_called": "*1/*46;*43/*45",
+   "cyp2d6_filter": "More_than_one_possible_genotype",
+   "score": "match",
+   "activity_called": [
+    2.0,
+    null
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*02:01",
+      "A*36:01"
+     ],
+     "called": [
+      "A*02:01",
+      "A*36:01"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*50:01",
+      "B*58:01"
+     ],
+     "called": [
+      "B*50:01",
+      "B*58:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*06:02",
+      "C*07:18"
+     ],
+     "called": [
+      "C*06:02",
+      "C*07:18"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "HG02465",
+   "cyp2d6_truth": [
+    "*5"
+   ],
+   "truth_kind": "has",
+   "cyp2d6_called": "*1/*5",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    1.0
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*01:02",
+      "A*33:03"
+     ],
+     "called": [
+      "A*01:02",
+      "A*33:03"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*35:01",
+      "B*49:01"
+     ],
+     "called": [
+      "B*35:01",
+      "B*49:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*07:01",
+      "C*07:18"
+     ],
+     "called": [
+      "C*07:01",
+      "C*07:18"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "HG01624",
+   "cyp2d6_truth": [
+    "x"
+   ],
+   "truth_kind": "has",
+   "cyp2d6_called": "*2x2/*28",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    null
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*02:01",
+      "A*24:02"
+     ],
+     "called": [
+      "A*02:01",
+      "A*24:02"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*45:01",
+      "B*52:01"
+     ],
+     "called": [
+      "B*45:07",
+      "B*52:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*12:02",
+      "C*16:01"
+     ],
+     "called": [
+      "C*12:02",
+      "C*16:01"
+     ]
+    }
+   },
+   "hla_alleles_matched": 5
+  },
+  {
+   "sample": "HG01161",
+   "cyp2d6_truth": [
+    "*13"
+   ],
+   "truth_kind": "has",
+   "cyp2d6_called": "*1/*13",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    1.0
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*03:01",
+      "A*29:02"
+     ],
+     "called": [
+      "A*03:01",
+      "A*29:02"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*38:01",
+      "B*44:03"
+     ],
+     "called": [
+      "B*38:01",
+      "B*44:03"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*12:03",
+      "C*16:01"
+     ],
+     "called": [
+      "C*12:03",
+      "C*16:01"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "HG00290",
+   "cyp2d6_truth": [
+    "*13"
+   ],
+   "truth_kind": "has",
+   "cyp2d6_called": "*13+*2/*1",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    2.0
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*02:01",
+      "A*03:01"
+     ],
+     "called": [
+      "A*02:01",
+      "A*03:01"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*07:02",
+      "B*35:01"
+     ],
+     "called": [
+      "B*07:02",
+      "B*35:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*03:04",
+      "C*04:01"
+     ],
+     "called": [
+      "C*03:04",
+      "C*04:01"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "NA19982",
+   "cyp2d6_truth": [
+    "*13",
+    "*68"
+   ],
+   "truth_kind": "has",
+   "cyp2d6_called": "*13/*68+*4",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    0.0
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*02:01",
+      "A*68:01"
+     ],
+     "called": [
+      "A*02:01",
+      "A*68:01"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*07:02",
+      "B*27:05"
+     ],
+     "called": [
+      "B*07:02",
+      "B*27:05"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*01:02",
+      "C*07:02"
+     ],
+     "called": [
+      "C*01:02",
+      "C*07:02"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "NA19239",
+   "cyp2d6_truth": [
+    "*5",
+    "x",
+    "*13",
+    "*36",
+    "*68"
+   ],
+   "truth_kind": "none_of",
+   "cyp2d6_called": "*15/*17",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    0.5
+   ],
+   "activity_truth": null,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*02:01",
+      "A*68:02"
+     ],
+     "called": [
+      "A*02:01",
+      "A*68:02"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*35:01",
+      "B*52:01"
+     ],
+     "called": [
+      "B*35:01",
+      "B*52:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*04:01",
+      "C*16:01"
+     ],
+     "called": [
+      "C*04:01",
+      "C*16:01"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "HG00421",
+   "cyp2d6_truth": "*2/*10x2",
+   "truth_kind": "known_miscall",
+   "cyp2d6_called": "*10x2/*2",
+   "cyp2d6_filter": "PASS",
+   "score": "match",
+   "activity_called": [
+    1.5
+   ],
+   "activity_truth": 1.5,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*02:07",
+      "A*30:01"
+     ],
+     "called": [
+      "A*02:07",
+      "A*30:01"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*13:02",
+      "B*46:01"
+     ],
+     "called": [
+      "B*13:02",
+      "B*46:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*01:02",
+      "C*06:02"
+     ],
+     "called": [
+      "C*01:02",
+      "C*06:02"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  },
+  {
+   "sample": "NA18565",
+   "cyp2d6_truth": "*10/*36x2",
+   "truth_kind": "known_miscall",
+   "cyp2d6_called": "*36/*36+*10",
+   "cyp2d6_filter": "PASS",
+   "score": "known_miscall",
+   "activity_called": [
+    0.25
+   ],
+   "activity_truth": 0.25,
+   "hla": {
+    "A": {
+     "truth": [
+      "A*11:01",
+      "A*24:02"
+     ],
+     "called": [
+      "A*11:01",
+      "A*24:02"
+     ]
+    },
+    "B": {
+     "truth": [
+      "B*15:25",
+      "B*51:01"
+     ],
+     "called": [
+      "B*15:25",
+      "B*51:01"
+     ]
+    },
+    "C": {
+     "truth": [
+      "C*07:02",
+      "C*14:02"
+     ],
+     "called": [
+      "C*07:02",
+      "C*14:02"
+     ]
+    }
+   },
+   "hla_alleles_matched": 6
+  }
+ ]
+}

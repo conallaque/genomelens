@@ -1,0 +1,203 @@
+{
+ "source": "CMS Clinical Laboratory Fee Schedule public use file PUF_CLFS_CY2026_Q3V1.csv (26CLABQ3.zip: CY2026 Q3, updated for July 2026, CR 14476), national limit amount",
+ "codes": {
+  "81171": {
+   "label": "AFF2 (FRAXE) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81172": {
+   "label": "AFF2 (FRAXE) repeat, characterize alleles",
+   "kind": "characterize",
+   "rate_usd": 274.83,
+   "effective": "20260101"
+  },
+  "81177": {
+   "label": "ATN1 (DRPLA) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81178": {
+   "label": "ATXN1 (SCA1) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81179": {
+   "label": "ATXN2 (SCA2) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81180": {
+   "label": "ATXN3 (SCA3) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81181": {
+   "label": "ATXN7 (SCA7) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81182": {
+   "label": "ATXN8OS (SCA8) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81183": {
+   "label": "ATXN10 (SCA10) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81184": {
+   "label": "CACNA1A (SCA6) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81187": {
+   "label": "CNBP (myotonic dystrophy type 2) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81188": {
+   "label": "CSTB (EPM1) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81204": {
+   "label": "AR (Kennedy disease) repeat, characterize alleles",
+   "kind": "characterize",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81234": {
+   "label": "DMPK (myotonic dystrophy type 1) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81239": {
+   "label": "DMPK (myotonic dystrophy type 1) repeat, characterize alleles",
+   "kind": "characterize",
+   "rate_usd": 274.83,
+   "effective": "20260101"
+  },
+  "81243": {
+   "label": "FMR1 (fragile X) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 57.04,
+   "effective": "20260101"
+  },
+  "81244": {
+   "label": "FMR1 (fragile X) repeat, characterize alleles (size and methylation)",
+   "kind": "characterize",
+   "rate_usd": 44.89,
+   "effective": "20260101"
+  },
+  "81271": {
+   "label": "HTT (Huntington) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81274": {
+   "label": "HTT (Huntington) repeat, characterize alleles",
+   "kind": "characterize",
+   "rate_usd": 274.83,
+   "effective": "20260101"
+  },
+  "81284": {
+   "label": "FXN (Friedreich ataxia) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81285": {
+   "label": "FXN (Friedreich ataxia) repeat, characterize alleles",
+   "kind": "characterize",
+   "rate_usd": 274.83,
+   "effective": "20260101"
+  },
+  "81312": {
+   "label": "PABPN1 (OPMD) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81343": {
+   "label": "PPP2R2B (SCA12) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81344": {
+   "label": "TBP (SCA17) repeat, detect abnormal alleles",
+   "kind": "detect",
+   "rate_usd": 137.0,
+   "effective": "20260101"
+  },
+  "81450": {
+   "label": "Hematolymphoid neoplasm gene panel, 5-50 genes (confirms a clonal hematopoiesis finding)",
+   "kind": "confirm",
+   "rate_usd": 759.53,
+   "effective": "20260101"
+  },
+  "81251": {
+   "label": "GBA common variants (N370S, 84GG, L444P, IVS2+1; confirms a GBA reading from the reads)",
+   "kind": "confirm",
+   "rate_usd": 47.25,
+   "effective": "20260101"
+  },
+  "81257": {
+   "label": "HBA1/HBA2 common deletions (confirms an alpha-globin copy reading from the reads)",
+   "kind": "confirm",
+   "rate_usd": 102.26,
+   "effective": "20260101"
+  },
+  "81269": {
+   "label": "HBA1/HBA2 duplication/deletion variants (confirms an extra alpha-globin copy)",
+   "kind": "confirm",
+   "rate_usd": 202.4,
+   "effective": "20260101"
+  },
+  "81319": {
+   "label": "PMS2 duplication/deletion variants (confirms a PMS2 copy reading from the reads)",
+   "kind": "confirm",
+   "rate_usd": 203.5,
+   "effective": "20260101"
+  },
+  "88230": {
+   "label": "Lymphocyte tissue culture for a karyotype (with 88262, confirms a sex-chromosome copy number read from the depth)",
+   "kind": "confirm",
+   "rate_usd": 116.49,
+   "effective": "20260101"
+  },
+  "88262": {
+   "label": "Chromosome analysis, count 15-20 cells, with banding (the karyotype that confirms a sex-chromosome copy number)",
+   "kind": "confirm",
+   "rate_usd": 125.49,
+   "effective": "20260101"
+  },
+  "81460": {
+   "label": "Whole mitochondrial genome sequence with heteroplasmy detection",
+   "kind": "sequence",
+   "rate_usd": 1287.0,
+   "effective": "20260101"
+  },
+  "81465": {
+   "label": "Whole mitochondrial genome, large deletions",
+   "kind": "deletions",
+   "rate_usd": 936.0,
+   "effective": "20260101"
+  }
+ }
+}

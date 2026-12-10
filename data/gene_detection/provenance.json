@@ -1,0 +1,4346 @@
+{
+ "genes": {
+  "ACTA2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b5637c7dd26a47c8fa1c8d5fdaf1c42b2372bb8f3e77a8736a26f57e761f384d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 731,
+    "rows": 731,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "68b4b71f9e49573379869f46ba6c8aee353020b987c4da5053573a9135c96ad3",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 15879,
+    "window_flank_bp": 1000
+   }
+  },
+  "ACTC1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "23eea1f5e44fe54795681eacb90eb27b54005cab33c94e06804adc1ed536a255",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 833,
+    "rows": 833,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ce69af0277978ffba04c6544c266fc707831b80f7b3c1b8bc88ea69a9eb5f782",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 7320,
+    "window_flank_bp": 1000
+   }
+  },
+  "ACTG2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "f10019ab938ef25f36f6515dc83f6f68f232dc0cc8d54bff2f3b11b305d5b2fd",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 114,
+    "rows": 114,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "34a919735f3baeb1fb466ce878b535824cc2ea178877141479adc2825defc759",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 15439,
+    "window_flank_bp": 1000
+   }
+  },
+  "ACVRL1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d6dd083b8b0c3ba3fd09e6f058a6c406623d893d2ad04e4a0bfedecac772da5d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1272,
+    "rows": 1272,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "45fa6c0e24f370512cebbcb38e554a10c62fb748b7f686d8100ddadce4e59094",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 14333,
+    "window_flank_bp": 1000
+   }
+  },
+  "AGT": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "1f05f93358321bec99a31cfb95d7485879d4cf8d9298dd8be97ca3324e74fc0e",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 262,
+    "rows": 262,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "10a6efcf70d29ac7e4255a86c7acaad37d911bfc932217aee4640f658581bd89",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 10574,
+    "window_flank_bp": 1000
+   }
+  },
+  "AGTR1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c6f5986f32e3e09d6173abcd69cc9d13a5ff1bc380d8949101b6f43bc74d0822",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 177,
+    "rows": 177,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4a1f22e9392863b6033ef3ac6183d489ba045e7728e8ca28ca853ef7511cdce4",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 8324,
+    "window_flank_bp": 1000
+   }
+  },
+  "ALDH7A1": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "01796e153ebd5ca8bcd43b318663794ed8cd8b04ccb73ca85c9ab1259f483d57",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1159,
+    "rows": 1159,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "016576a4038d1c963c413eb68616a57f2a5d05e4a90038b2bd2781d3ff4bf340",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 34068,
+    "window_flank_bp": 1000
+   }
+  },
+  "AMN": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a70bc2eda83fe571360dd6a1c70e4001b822c9ed9b8920f264c117fbda4a2390",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 703,
+    "rows": 703,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ccd8a8cf6830b302c12d60292e37c7f22eab88f3ce013a813735d25da1b82090",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 7734,
+    "window_flank_bp": 1000
+   }
+  },
+  "APOB": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "38408bdf70ce5b760156f048a877ff6cb024cb2453cd24e8719344f713fdca1b",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 5246,
+    "rows": 5246,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "eb2d94971df84df2d763f77344cbced0b3cc02d468664698792d74ea684b435b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 42214,
+    "window_flank_bp": 1000
+   }
+  },
+  "APOL1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 4,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "f8567d2699124f566679ff60fddfe99452fb2efdfb459da359e7ff3bea23776a",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 205,
+    "rows": 205,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "2897866d4a54b539a39265fa58c91fbb5f280517eac1e3368557c491fc304598",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 12694,
+    "window_flank_bp": 1000
+   }
+  },
+  "ARPC1B": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7d07aa635aa7c7cf238d499dfa586f63f84d7f48b01ce36df75bf93081b5ca1b",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 392,
+    "rows": 392,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "67ed606dca43e287e529a7dcbc05c27d7fe5602ca0058e6c95a74793873ad4f5",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 13167,
+    "window_flank_bp": 1000
+   }
+  },
+  "ATP13A3": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "08f9d6eeb8d42251062993c030410efe517d8b7565ee31a8ec25ecbbfee28d06",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 301,
+    "rows": 301,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "805e60a6746ace9fd6f790aa353a3ce549aa5350bcb57f7888f4dee6393029b4",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 48610,
+    "window_flank_bp": 1000
+   }
+  },
+  "BAG3": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b3b3eebc8a749ff9ac71efe3744d4353b48bd99b2f759ea211465a6e80ecfa73",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1394,
+    "rows": 1394,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "cc780aa1f11240d671a491a04d89c06c15b287b8976aab32d0c38b1c3762fd31",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 10561,
+    "window_flank_bp": 1000
+   }
+  },
+  "BCKDHA": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 6,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "8da80ac0722f3f4f3c19a950ac07cbeccfe71d91e2028c1fc7184c3466c91d5a",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 817,
+    "rows": 817,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "47a5b075d1fdae11f61a3dfdebe7f5a94f5f047c16de39b6830cffa61c41b7bb",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 13601,
+    "window_flank_bp": 1000
+   }
+  },
+  "BCKDHB": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 12,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "afb66c144b474ac1dcfb30e2f5a7c4bcd84612a9438dc5030e2240913595faf3",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 845,
+    "rows": 845,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "bde17083a56dc0efbd9a9f94a627e6509ba9c582ed997ca12482b91b5fb2ea46",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 8,
+    "window_bases": 22267,
+    "window_flank_bp": 1000
+   }
+  },
+  "BMPR2": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "331a2cb226963ba86d6d1a1f8995ae3ae6d4ed3245f629007ce609597089a5ba",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2191,
+    "rows": 2191,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "aca3c1c19137f5111bc4e5f27b580473a117d5ed8e4c9e9faa2f90f9c112a36f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 10,
+    "window_bases": 35790,
+    "window_flank_bp": 1000
+   }
+  },
+  "BRCA1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 8,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "9d6779b8b3d1a11992603432a77ff62de14b3804af376f3c32fff7d45f3d2e58",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 13286,
+    "rows": 13286,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "46be8f653a47370b9250b532923e43172ab047cc3bf665ed37e073ca137154ed",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 12,
+    "window_bases": 44647,
+    "window_flank_bp": 1000
+   }
+  },
+  "BRCA2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 4,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "97e69ee3be04f59454376c5a76b2e5f028d7d332da911dde5c79887c73129bdb",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 21573,
+    "rows": 21573,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "0158f30102b785a84c09a391567e6596534f6d764b57161be5629f0e24ccc783",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 13,
+    "window_bases": 49160,
+    "window_flank_bp": 1000
+   }
+  },
+  "BTD": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 12,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4dc15e51f70ab801cb552d1954d6515c8ee58c21af41e09de5667ca51f7f0f14",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 784,
+    "rows": 784,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "048552cb4af67cc73b5567270a9cd3996213b9201cbf4aa9ae589bae71441ab2",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 17964,
+    "window_flank_bp": 1000
+   }
+  },
+  "CARD11": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7fdaaaf8a2c507878fbebcd2e8f788f3523f49f21797d01c33ec89ee5c721ca0",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1359,
+    "rows": 1359,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "a8693701181cd7b0f187b6ba3755f4bf30c6faeda47fad4d0acb76959069ac4a",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 10,
+    "window_bases": 42222,
+    "window_flank_bp": 1000
+   }
+  },
+  "CAV1": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "16ccb3736f7687fdd8d1dfa4dfb75b29c7a3931297f4a959377aa595903ede58",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 191,
+    "rows": 191,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "48807067fdabc449c338ed78a9e3215263fdf73135b154e5a29a8d77d5190584",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 7888,
+    "window_flank_bp": 1000
+   }
+  },
+  "CHD7": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 15,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c41781a38fb449deac64f0cdc43a64a6e0a2f8e1e839c80ee1b46e71c035abb2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 4617,
+    "rows": 4617,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9a5e21f5f01f0ae0ed2f92bc91692948c333dc340fa63ee3c5a58f2d4b6c716d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 15,
+    "window_bases": 56331,
+    "window_flank_bp": 1000
+   }
+  },
+  "CHRNA3": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7d698b75859f3826156b7d67980ba725dbb13da8c9c1d27ceb751c89e25efe72",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 197,
+    "rows": 197,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "22e728655870e6c9a8758e1ae83d1a2cb8c6593f2955d033ae30bdd5cd85ba79",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 12409,
+    "window_flank_bp": 1000
+   }
+  },
+  "COL4A3": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "388bc4066196c2a4a2835773a100cfbb07dea0957d2b0844a11918f4c231736e",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 3536,
+    "rows": 3536,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "1ed23982476a5381bc4c27e4c19ac8e5f79450957ad102ad3b089a358492a947",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 16,
+    "window_bases": 68266,
+    "window_flank_bp": 1000
+   }
+  },
+  "COL4A4": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "e8ce3511d5d37c6a6d1a90fe3f760eedc9ae24f8fcac8898203c43dd828d2539",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 3862,
+    "rows": 3862,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "fd9cea1968bf5703eb3d686e9543109f0deff6057da68013e00db2d55d9ffe04",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 24,
+    "window_bases": 80599,
+    "window_flank_bp": 1000
+   }
+  },
+  "COL4A5": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "cc55861f441620a078976b388210b8efac413955e5aa7f6c604a6572e31e7f38",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 3338,
+    "rows": 3338,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "b668ef17337c1e52a6c8dd325c6ad5978f2ce8dbed17f5a824961b135473d40e",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 22,
+    "window_bases": 78245,
+    "window_flank_bp": 1000
+   }
+  },
+  "CUBN": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 6,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d754f179dd8db2dfe09dc88d5863b91ffd24cf7adcd33c565673ae4e7178ef85",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2642,
+    "rows": 2642,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "5d956a03b584ca1d7a2b2504a8e826b54f03cafcdc6e5952ab3a2e46cdb68a63",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 37,
+    "window_bases": 115740,
+    "window_flank_bp": 1000
+   }
+  },
+  "CYP24A1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "9d7bcace3e5170f2a780b73b1ed11f9f010c3829c137ca5ab6228520f9050158",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 451,
+    "rows": 451,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "d2fec018d3446ffd8d80c30d4bc1e0eeaea2f2424ab9ae1043f53fe4218a6f0c",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 18783,
+    "window_flank_bp": 1000
+   }
+  },
+  "CYP27B1": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 7,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "0963fd17d92585f104bf1b05aacdb164a57c9cd9d3d87e18321a49bc293a5ba2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 586,
+    "rows": 586,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "111ccedc06a24c95bbe31720164484391bea4ca2f30e2708be27e27dcf2981ee",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 6745,
+    "window_flank_bp": 1000
+   }
+  },
+  "CYP2R1": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "43ff8013b9c6962497670037904f01d6938cdab20ab6ee4f9f988f739df76c5d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 270,
+    "rows": 270,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "926f324b0beded62b74d745021f9fc8e02a67bdbfe51668487e10d3800823339",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 9722,
+    "window_flank_bp": 1000
+   }
+  },
+  "CYP7B1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "108c213084e05791736f7ce3ac5f040426499c89b5a8f6610a034eceb6ae019f",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 608,
+    "rows": 608,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "29feefb6955b0f793f9a8d43604f8611d59c36b9ea690bca43d06ebd855c5bd9",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 17920,
+    "window_flank_bp": 1000
+   }
+  },
+  "DBT": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 13,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "f232cfbac8f34e070aa33716087f9c8558c37557690b9e6da94f6d5d444d5583",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 841,
+    "rows": 841,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4b86f298a1c0d70e775067e36f9fde698b77c8854b6890d49f73b3a3b1359a3d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 29941,
+    "window_flank_bp": 1000
+   }
+  },
+  "DES": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "290e1bb38640f740b0c9d8c08de76e1b2709bd6f6f4b2863b19bcc8abdb7f76d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1349,
+    "rows": 1349,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "b6a82e35948ecd3712eaa0b71b6731a1b200da168444e222b08777d958387656",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 10142,
+    "window_flank_bp": 1000
+   }
+  },
+  "DLD": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "e46249a7aef996f9d96fa1b5d2534e0ffd2b3c883320dfeef9ec0bc605a8dda2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 735,
+    "rows": 735,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "7762b2f426685c0b0553b7b8d617a77586dd75fca731c9eaa0f019b626155a89",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 18420,
+    "window_flank_bp": 1000
+   }
+  },
+  "DOCK8": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "5f325e318814b3e84c53dc528d0c270f1d175605f5ff7cf5d887ba5abf5200fd",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 3054,
+    "rows": 3054,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "a346aca2f3e1ee962b59d283b1e563a025392cb0a7748c5c16ec978957c00e06",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 32,
+    "window_bases": 89043,
+    "window_flank_bp": 1000
+   }
+  },
+  "DSC2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "3303a02928d314bcb7c8f3ea71f9e267d9b0a677b66d32424db25ef3a8517f2d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2106,
+    "rows": 2106,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "c42ad921b20b79a156f7a06a5d76a15c9f6ed7faf09994734fda39ccb1c8b70f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 34028,
+    "window_flank_bp": 1000
+   }
+  },
+  "DSG1": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "1f7a12fcc5349b49be49838fa0704468eececc2b09b0fbe2ffba7ab22f488881",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 975,
+    "rows": 975,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "f6bbffc4da5b1bc0100b5f919887a733402aa8962c05a6a2849997b4498c3ec7",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 29182,
+    "window_flank_bp": 1000
+   }
+  },
+  "DSG2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "006e530f1819c89ea898727f2f9a6f5957e8d4d036992b6edb4a1a2e42a5ac25",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2312,
+    "rows": 2312,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "74339392a89cc95b1c74d26ed1c945f0d3ecbffb299d6375af89a302757b4076",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 8,
+    "window_bases": 27174,
+    "window_flank_bp": 1000
+   }
+  },
+  "DSP": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b24b72a970a7918588c69fd361ee3ac59d966ac2bf50d50fbd7ead6889edec05",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 6180,
+    "rows": 6180,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "c76fb58198a40efe8babae5abc22e8feee086d7e61812a6dfca4df7a5c3ff87e",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 33849,
+    "window_flank_bp": 1000
+   }
+  },
+  "EIF2AK4": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "5fc6c33c7af9cc3432a8d2671340a8ae52ec1fb137d39fd48742b274b270afaa",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 569,
+    "rows": 569,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "19b44796228e23ea5815bea67ede342c3bcba0fd7c94f32f78d2587aa39e94d0",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 18,
+    "window_bases": 67010,
+    "window_flank_bp": 1000
+   }
+  },
+  "ENG": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "5af1d2c3c77e32746e71da70e0b2756c4fe193f14190a568a223428466b59003",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2086,
+    "rows": 2086,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "bf2098bc78212d3d8b8aea7c722d2a0e3f250f2c0130b5c7280b90717895e7e4",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 18054,
+    "window_flank_bp": 1000
+   }
+  },
+  "EYA1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c99005824fd6af7f555bd8e0f531156e1b1ef0d01c7d5264348a8359c5dabbf3",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 775,
+    "rows": 775,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "081c7b52313df8f2729cde843e287d28ca2031a32eac31703c39b224a7b9b056",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 31552,
+    "window_flank_bp": 1000
+   }
+  },
+  "F2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "8c4ee44a01bff6a7238c7ac3089423d231864e58ea4b7cbe1ee1b69cfe6641fe",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 474,
+    "rows": 474,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "f6a4cd99ceecdeff626e413fe0e91de742bc1e64dc9418f5bebb93a6c4de1d03",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 14129,
+    "window_flank_bp": 1000
+   }
+  },
+  "F5": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c8f019fe319030b46d5816893f3cc531fb1ceb59941531fe100c521da03c73ca",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1461,
+    "rows": 1461,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "92dfb222e8c223fda6a67c3fdea91a17d63ac8a3bb50d9467da8a2a3405b4711",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 48931,
+    "window_flank_bp": 1000
+   }
+  },
+  "FBN1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "2b5afe7bfe2185ee96dfe71b6a81d17e228c6df55153739b729f317ddf3cf341",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 9501,
+    "rows": 9501,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "d3e43aa58f61a66098fdb32c5e5063e0f90211f1c7fb706052045773b385e9ff",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 30,
+    "window_bases": 105091,
+    "window_flank_bp": 1000
+   }
+  },
+  "FLNC": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "332ce3d041c1f7165aba76f7d4f6b94c9961c234ce90d88cafc205d4476656d2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 6369,
+    "rows": 6369,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "a2553e8459c2b47cf3fc2639c5ef87d2120a851145195ee6f5a69266c8ccd316",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 28531,
+    "window_flank_bp": 1000
+   }
+  },
+  "FOLR1": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "67d6100e840b67099e2bb6e8d6c3b49cf4f7403fe78a6c6343a1464e26788134",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 278,
+    "rows": 278,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "f74cf3b061910ed5b4e4f32e4364e9abb7e13656eafc7818b7ddf0fd0393399d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 5231,
+    "window_flank_bp": 1000
+   }
+  },
+  "FOXP3": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "414886803729d2f9cdcb0afaf076b8cf1925e45631d8345058843118487c8131",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 462,
+    "rows": 462,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ce12bd39d176d17655c3f0c67d6899cb5121ead365ee0a2c477a67ee5f116e9b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 12140,
+    "window_flank_bp": 1000
+   }
+  },
+  "FRAS1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "accfed4327c1be1e59740f2a9aae1144a31d6ad5f8f2e5993761d76e69ab1c21",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 3598,
+    "rows": 3598,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "19f078184cd2504c862681c157b06533c004c9085e0a8e54af27b23ee0dee491",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 46,
+    "window_bases": 141135,
+    "window_flank_bp": 1000
+   }
+  },
+  "FREM2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "0bf0c4aee29c91c04f1213c433be1113cabaaeb1afc42d15849529ee619b4ee7",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2503,
+    "rows": 2503,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "a1d034c68e80bc8c5c8e1be498671a13377e3d23c077378724f177d0b27fbd5a",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 51103,
+    "window_flank_bp": 1000
+   }
+  },
+  "G6PD": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "bc5a84fdcbe925acaf95b1ceb3ee6fea69cccfb065d48d2a26e4e0c0fb6e9e65",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 828,
+    "rows": 828,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "51b7de06e03ae1bb802b9d414b035f014e7275a7d222e9f74cb94bdd36849077",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 9599,
+    "window_flank_bp": 1000
+   }
+  },
+  "GATA3": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "f4092d2573273cb8445e66c96eb7f87a5738905cff8fd0166191695ac9464b0c",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 524,
+    "rows": 524,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "48b477c8a695aed8351a4d500592d5fb8c1005e7ca031c04d81ebdd1d8310bd5",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 13478,
+    "window_flank_bp": 1000
+   }
+  },
+  "GCK": {
+   "built": "2026-10-05",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c7261def0fbde3e37606434aef18a3597e9ef969e878475ea15d784e32199995",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1400,
+    "rows": 1400,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "5be3eda4437330bcdf049f2bd7c4d13c54608dc187fa43bfa544a1c528da055d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 13720,
+    "window_flank_bp": 1000
+   }
+  },
+  "GDF2": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d2a33b2a9e3a1cea3eb0e6956ce8c9847cc5c2cf321278a9baaa77afe1c287d1",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 365,
+    "rows": 365,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4b11b4212c013edaa9eba111516065604043ffebabea1f75b48d6e200f8e217b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 7135,
+    "window_flank_bp": 1000
+   }
+  },
+  "GREB1L": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 6,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "bd72fb97503395211d027cd51e44c0720134b33a52c861a29b2efe19cb3fa437",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 551,
+    "rows": 551,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "c5a7225cfdf619daf965b051d2903b763e38b041683d9e2f0b0402936eab9a39",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 20,
+    "window_bases": 60394,
+    "window_flank_bp": 1000
+   }
+  },
+  "GRIP1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "89d6700c3ed8cad5e34361e2bd5d8ba8c4d921847d99ed00327a7677319889cf",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 837,
+    "rows": 837,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "072895052fac67f96597b42678f5840cd6b2fb296f34b1ad1c64506cc84acca6",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 19,
+    "window_bases": 48032,
+    "window_flank_bp": 1000
+   }
+  },
+  "HBB": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 34,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7d3aea0f65f54a321b75a6076783fe54f5e4cca197d70700a271fab2c0d75e75",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1783,
+    "rows": 1783,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "da66ea9d6bd869b613ac4a83ee5b955178be36aab9ec23111fcc11a039620ac3",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 3608,
+    "window_flank_bp": 1000
+   }
+  },
+  "HFE": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "990949d47ac7020155c6c7bd1ffd9d3485a0dce9e2720bb11f217ada9fb4579e",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 330,
+    "rows": 330,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "1e012eab484c0a073faf65fafc3e5da5e8a21032be694d8254a6a2ada4fa3b78",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 11591,
+    "window_flank_bp": 1000
+   }
+  },
+  "HMBS": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "0e0da983bf9cfcdd2374a6765c7375833ada57c7808d997252f17ffead68fc69",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 733,
+    "rows": 733,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "d2e351768f46fd938c0edcf4ce3b88af42f352edb035aecaf91c7f56398c37fe",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 9481,
+    "window_flank_bp": 1000
+   }
+  },
+  "HNF1A": {
+   "built": "2026-10-05",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b796e71ff892f7fca38e0910dc15a99508304aaf866e3a05fc7529161d90a124",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1255,
+    "rows": 1255,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "75d800ba93d440c17f50218713a8b4f04a061d91b8ffce74de3e201c19dd623a",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 15745,
+    "window_flank_bp": 1000
+   }
+  },
+  "HNF1B": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 4,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "5ca28c03010eeb320b8c168466fa5038d31d7a0a6e37358c154214420fc871cd",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 928,
+    "rows": 928,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "506ec6f589f3af8434679d6987e1319137d7f764fa9e940ad9a4b153c0397458",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 20304,
+    "window_flank_bp": 1000
+   }
+  },
+  "HNF4A": {
+   "built": "2026-10-05",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "284c60aca1c179057b903dc0dc5cc8b3a2e14e0d8fd1027365554f3acbd4d582",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 759,
+    "rows": 759,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9faeeeb6113a26f1238dc18d6cea8a10c7c46c1b6caa9585f4d596682783468f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 20742,
+    "window_flank_bp": 1000
+   }
+  },
+  "HOXB13": {
+   "built": "2026-10-10",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b80fdb8124c3c34d9844124dcb47b3a334defb82c9296fbf70551e366f036016",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1933,
+    "rows": 1933,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "111073184e7249ff30d85388a2df3f53ba63d697c8d57dbd125634af4b8f1cfb",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 5988,
+    "window_flank_bp": 1000
+   }
+  },
+  "HPSE2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "e785191d26db0954b4705aa800fdca9112522d26b3d5d1e00fd86a5d30468eef",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 276,
+    "rows": 276,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "7af9889338e42ee54adc661e9877627dd25457d9eb3ed4f7c325334d3ec6bbab",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 12,
+    "window_bases": 28326,
+    "window_flank_bp": 1000
+   }
+  },
+  "IL6ST": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "221b6f5a5ab4887dc0e5733c9eca0e22137c583a3cd735d287bceb3edab161e2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 655,
+    "rows": 655,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "09d98d40d760b1e3d986ba71af6f7270924dfb51279fba57f0459a9cc80a875d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 10,
+    "window_bases": 34172,
+    "window_flank_bp": 1000
+   }
+  },
+  "ITGA8": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c43c2042da61b14e1db55447575d4bc5534163e40f038b1995ebea01f38603e5",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 465,
+    "rows": 465,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "075af3c99f1ae41e0c9f0b9112aa0c74e21f8b98b6281489864c3617c4c0e1fe",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 22,
+    "window_bases": 58611,
+    "window_flank_bp": 1000
+   }
+  },
+  "JAG1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 17,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "07333fb6b0672c4a1f4c7242f2bf3f1706c7eef9fcd2d88790c8f9d3c2d60222",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2347,
+    "rows": 2347,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ca1ff9f683af0d430f8c848ef73fb48f09c15d396a2d43ccb71694e32102561a",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 26582,
+    "window_flank_bp": 1000
+   }
+  },
+  "KCNK3": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "ebf702ce1028521f181b7b04fa900a1d744c356da7c6ca2425f6f57cb20d030c",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 290,
+    "rows": 290,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9149f36d0a76c0bf347c4e8abc5450d8ec0df010ab825357fa671a9acdd6e71d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 10191,
+    "window_flank_bp": 1000
+   }
+  },
+  "KDM6A": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a33053ca64fbea71d6f8e293686a31d9746dc3c73f5160ecea8fd986b989819a",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1346,
+    "rows": 1346,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4fa26bea6be7c12ad87e0f15bfefff9bb63fabbf5431ec80b5edf37e871a418b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 17,
+    "window_bases": 48794,
+    "window_flank_bp": 1000
+   }
+  },
+  "KDR": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "89fd4accbb1537d878087948828f60178332942f1ab2d054907597d522449488",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 220,
+    "rows": 220,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "d3c0c8e851915888fc0d9399261dcda2c285639ab08f64887f33d256bc589502",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 39724,
+    "window_flank_bp": 1000
+   }
+  },
+  "KMT2D": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 134,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7f74054f7f600ae80168b3695993c5d18a661f6ca5064034aa1cb8bc4918b027",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 7587,
+    "rows": 7587,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "299c787953819243849cbe7900e46c52ef7c543e5452fe4334ab05d769db94b3",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 41377,
+    "window_flank_bp": 1000
+   }
+  },
+  "LDLR": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4834f6cc5498d45cc9004e0c4e880222659af338152221bafbe994a50af7bbca",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 4433,
+    "rows": 4433,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "7ca0cdb4c6541d5d8d89da8ec348382f36796425534adddd128a80994f2d8b07",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 31125,
+    "window_flank_bp": 1000
+   }
+  },
+  "LMNA": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "3d9d5488109779dfa84b4313488b6a3a026a12063c2a90065f086a51b7d9c0b8",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2466,
+    "rows": 2466,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "a89120006419963680f9ce7ea1e0d9d358ddf104d05a433fd1c9662f4821a5ca",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 12400,
+    "window_flank_bp": 1000
+   }
+  },
+  "LRIG2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "83cd2a263138ab4d81c8c1a82aaab186a61baf87934e1ef429d319dbd8d5c1c7",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 213,
+    "rows": 213,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "e902317af9b1358d6a4c6d6f70f1c8b832e39980f27c079f0ac36a95ae1efcca",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 36316,
+    "window_flank_bp": 1000
+   }
+  },
+  "MET": {
+   "built": "2026-10-10",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "ab0079cfefd02e2e017f4cb6faf7e0beb0b52ab9d0f547acdd9697af0a3b9d9e",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 4894,
+    "rows": 4894,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "b1edb6f9d039da767bff66af1b949e9a5f6d04c8083a56caf1c47953a6e907f0",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 37569,
+    "window_flank_bp": 1000
+   }
+  },
+  "MLH1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "8c09e153b3397fe1a2a9bdbbeb01061907d7f4f869f71ec4b4ea738f31a6949e",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 6112,
+    "rows": 6112,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "0fd6877efed4793a3dbaa989ee804999fc71db741cd9ca2ee53d23251a0c573e",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 13,
+    "window_bases": 34960,
+    "window_flank_bp": 1000
+   }
+  },
+  "MMACHC": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 10,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a647487ea82267d37b5c8ad526acad4b45c42bfcf64ceea979d05e9055ee80ff",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 664,
+    "rows": 664,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "e7882360c649d50b07cd35ba4f5a58c42182bf1d829fa8f528462d8b72c6718f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 10141,
+    "window_flank_bp": 1000
+   }
+  },
+  "MSH2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "ea5d579a41dac5a93f25eff5f71fae352052a381853246451344de68d38d35f7",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 7811,
+    "rows": 7811,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "61fa9155b67b446e2b94667fccafe7980053b852e21950b6daa61bc478b956be",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 10,
+    "window_bases": 32941,
+    "window_flank_bp": 1000
+   }
+  },
+  "MSH6": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7ca33eccf67cd3ea3966f994d58509870c118024c83eef89176b2e0e2fe3588d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 10458,
+    "rows": 10458,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ab782ec4724100e0a48250501d224d95a568618810d585bb12f28da3063b1ac2",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 16795,
+    "window_flank_bp": 1000
+   }
+  },
+  "MYBPC3": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7a8bf6d5116810d86e29199ced8e5849f875f3afd5f363d5f733dcc5f50a9051",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 4750,
+    "rows": 4750,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "b6bb7bbe3df0814c19bce42bb6750f9c8fabdbe9d4925a4ea4154c446b4d0207",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 22715,
+    "window_flank_bp": 1000
+   }
+  },
+  "MYH11": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "013e99a0134286c7ffe8cbc0878753c3cb0e519b387cdc572532920ab56d0320",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 4296,
+    "rows": 4296,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "c33095120d0820067a111731eb1cca0ffa0b2711bdda39890eb6c83fa22e8ff1",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 19,
+    "window_bases": 63818,
+    "window_flank_bp": 1000
+   }
+  },
+  "MYH7": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "c8c6cbc2d6fcd7b2ed568628d659f16b6d70bd406adeed67caae82b51061a9c1",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 5914,
+    "rows": 5914,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "dbd7f69a2974cc74321fc1965ba65e6a044ca0ccb20b32cca8d63dc45d1f0309",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 24921,
+    "window_flank_bp": 1000
+   }
+  },
+  "MYL2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "25165e235175918ceabf4da4f60ed4e1707508e3ba60079bf8a27400922e45c5",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 652,
+    "rows": 652,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "365b8e1230be3f2d94c1c4d920fc3fe307a759ff5a61bd31f48c7f3855b736e9",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 10422,
+    "window_flank_bp": 1000
+   }
+  },
+  "MYL3": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "6f6ced261f8d0b38913f5b952c23100d7f169ec15074174ba5d39ca2d450cfeb",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 502,
+    "rows": 502,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "7400a7cc3bbabde5a23b53a8486c461203ca8d44ab832c24ba2c6a48bac1ff7b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 7299,
+    "window_flank_bp": 1000
+   }
+  },
+  "MYOCD": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "449dee7975cde16ff3d27460a154e1a2c9581c74b126631848f9099cceb0eec6",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 211,
+    "rows": 211,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "7eca751fa8d13d67cd81a51f5c229c49619cdc4256e9afc41ee936bb24757949",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 35345,
+    "window_flank_bp": 1000
+   }
+  },
+  "NFIA": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4ede1edf71bd9cb0aa23c5370460d383acba9d6e2f2aaf1f4a5e6fd167db7ae6",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 435,
+    "rows": 435,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "21ab3175c1b0d2d4898f8ac09a24fe29980c36f6c98490b62d1d2bf038668ee3",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 31229,
+    "window_flank_bp": 1000
+   }
+  },
+  "NOTCH2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 6,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a84ac20752979455218c345c05d8718098546782c27b31c6829563688ca96072",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2237,
+    "rows": 2237,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "a63023dd058d9d98682600769f124c4f4d522a792ad70d8ab39befc25a3e617b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 13,
+    "window_bases": 56561,
+    "window_flank_bp": 1000
+   }
+  },
+  "PAX2": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a74d858901402eeacca1d64eefb795b9276333fc8ca5d30a1438054fa865da43",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 682,
+    "rows": 682,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "495100bbd7faf26ebb805a2df480ed285417a98800a8b23b5d0133ed1db1fb76",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 21077,
+    "window_flank_bp": 1000
+   }
+  },
+  "PBX1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "22dda0dfefaa89b215bc63c1f3397bb5bcc8bfe7da7e1087830f85a673b399d2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 220,
+    "rows": 220,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4aff545676d9434154523866387c26fe0f89cd6fba0e8e04efdafaea0070f19f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 8,
+    "window_bases": 24439,
+    "window_flank_bp": 1000
+   }
+  },
+  "PCSK9": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d3f1d36998b168ecb6cc8679dfd60eb1457f430cf91c1842e373c33aed3f532d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1543,
+    "rows": 1543,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "5b0f3ff9264b02cfac5a02abf483178a4bcb9706dc409e38bcd9f3fe66cfce36",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 20187,
+    "window_flank_bp": 1000
+   }
+  },
+  "PGM3": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d3c3a649acb9da105db760f5a0b861661abb14ba9c595bb8eafd8549eb5c6726",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 634,
+    "rows": 634,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "7173c14719009809f059c2ac9d9588dda81ad24838349cceb506dba998ab3e3b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 27264,
+    "window_flank_bp": 1000
+   }
+  },
+  "PKD1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "0e6a40ef5471da9761c33365bb22d521dd7ed0f0d0c894e30b11289b7b4b9b3e",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 7758,
+    "rows": 7758,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "b120767e24bf8d70118c2b1084b9fa2e033c4907593ea427db0a5d32e8448f3f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 34158,
+    "window_flank_bp": 1000
+   }
+  },
+  "PKD2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "1acfff59935eacbf260c5f7f2eef49a5af4425470cadcef41cd65565df026c36",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1606,
+    "rows": 1606,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "1d45279d04856e4f998c9be1d376ebf680ac7e50c14864995e53df0ed434669e",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 11,
+    "window_bases": 31465,
+    "window_flank_bp": 1000
+   }
+  },
+  "PKP2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "8bbb164d1d4d4ed63d234bf9604f89f2cde19f094d226871f0864f17e58ff459",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2339,
+    "rows": 2339,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "8f3145f100c34b43d39605aa891681eb4130641ceccde048dda8a88f88d291dc",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 25106,
+    "window_flank_bp": 1000
+   }
+  },
+  "PLCG2": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "bd3b7384ace8b9232803b911a96d8fae4eb051ec063e888ded27353ca3d2c050",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1882,
+    "rows": 1882,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "fd98b9b6855a24da9b059c50b74c998a00328b5af07d45af5c230a23183c9446",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 21,
+    "window_bases": 66300,
+    "window_flank_bp": 1000
+   }
+  },
+  "PLN": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "2c0bbc8074ac77d11257c4a33e2ac936b336f927e6170b4d70c43c09d0a2a3f3",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 150,
+    "rows": 150,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "c73ded6667921ccb38504e2de8b03fa94566f028ef0fa512c96352f64cf33576",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 6989,
+    "window_flank_bp": 1000
+   }
+  },
+  "PMS2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4e1bc91dccda66bf795598c4c82a82864b72883ad2ade2aa7bf8ecec5b5bb127",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 5972,
+    "rows": 5972,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9bb7b69d235ea5552016ded7428d772fe41f01c84e074565ed079b2a43801308",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 30372,
+    "window_flank_bp": 1000
+   }
+  },
+  "PNPO": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "eda74451b3a669c2a255bae69d3fd549ebf5a7be0f52ce78484c54b642126954",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 398,
+    "rows": 398,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9be526201245209040ba88e9904f0139ffd809ba9a5f0670860425cab0b9f772",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 9738,
+    "window_flank_bp": 1000
+   }
+  },
+  "RAG1": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "2c1a43377ad4d9f3166dbdec32f437b7ef60244cb788688cd24fb1aa2e29a8be",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 961,
+    "rows": 961,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9c596ef47e08a07f60df4cef962df41714c3d7e2fac46fa06831b83584351910",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 10588,
+    "window_flank_bp": 1000
+   }
+  },
+  "RAG2": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "91307ea03fcc9d9911c7376511e66aeba278d0ca6e1cb270de1bf67e0d7d8c53",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 630,
+    "rows": 630,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "2fec2829295748230bf6ff3241eecfbeaea80c75bebb2a064485a25b4acf6a8d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 6388,
+    "window_flank_bp": 1000
+   }
+  },
+  "RBM20": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "9d4058fcbb09e86aa015219b93bb9ffb32ec663322d392446886896b3d75baef",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2421,
+    "rows": 2421,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9e6bad4243113981ef50910940e8ce3c55981cda751f1797350e98caa629a198",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 8,
+    "window_bases": 30503,
+    "window_flank_bp": 1000
+   }
+  },
+  "SALL1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "0be85423555d8c030855d526c6a668562eceb40e14f3dd2d8c751161c3008404",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 814,
+    "rows": 814,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "c8a13bae5430088fb55b79bf8f8bf237cc749231ad3b018aeaf9ed8b2994d6ff",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 10269,
+    "window_flank_bp": 1000
+   }
+  },
+  "SCN5A": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "48c885606880d53c5d3774eb8c68c248a4650ecc0b411c30d8e68653a5e0125c",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 5061,
+    "rows": 5061,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "2117e7619c4ae64ab93d9241ab6ff40f0a740b054fd9333cd58b421c36d75b60",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 14,
+    "window_bases": 52389,
+    "window_flank_bp": 1000
+   }
+  },
+  "SERPING1": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 4,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "0b8b61b5c8de05e254d82899a6b4fa034230fb5c87a25938d5eb02ad6e8e758b",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 885,
+    "rows": 885,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "5f211e8e602ef196625becb04f2067198e5f4102f5f1190b7d584b3c86d8b291",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 13764,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC19A3": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a1aaf9c5ed50b2406664a2bcaa35914a1c5d3d9fcd9962386931e1a415f52f41",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 717,
+    "rows": 717,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "eb28e1e39906f49c42e8f18e6bc887203fa6ba38d67b654117654402aebd92ae",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 15805,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC39A4": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "dbca5db44a41a84a9702a40513701a28ec13c5159ec6e4b1b7b9e4b580cd1410",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1103,
+    "rows": 1103,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "798ed10a18a5c29f8414f4baa7090d15b8abdc60273cd6a18b92ea339cf9f2a0",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 6431,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC3A1": {
+   "built": "2026-10-10",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b5d5f2966bc13e7bf895746da87dc20a472f688c173485ac6272c63e831c079c",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 658,
+    "rows": 658,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "56e10c405b59957ed8ea1898eae08a46cc40e3e94280ab46214433b2dfea3ff7",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 19453,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC46A1": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "5ddbb1186f1a1b62bf0573cc232ce5caf2e73131c6a6d3a7680b83b13c802290",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 418,
+    "rows": 418,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "d80d99b4c603463d8269eef68993121013995d9f25a03a9e952f26168495c002",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 13277,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC52A2": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d23ab542fbe25b3f8a9f61d0c7baff61b2f2ce91c6bf464e53e2a338d78a0e76",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 567,
+    "rows": 567,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "5039b36b78da1d32f02ae5d8db1ce6cb22d2f741103440eb9bf03074456123fa",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 4660,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC52A3": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d344d4ad029c1ab591c85fae6436145d0af3fc3e2b74f0bdbce266e73419df32",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 498,
+    "rows": 498,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "6ec3bde0e2bc757f702f8c594af5336d2cf7031174a698251f6ead769c22f92f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 9950,
+    "window_flank_bp": 1000
+   }
+  },
+  "SLC7A9": {
+   "built": "2026-10-10",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d9aaa9222c3a45e7a99bb6e61bcb573406199baf9c22453b2aa2f7bf9f41c353",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 475,
+    "rows": 475,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "60dcf1f51a2eddac3ec816a33550981d93d41891e64e7f2b1ed3ad1d82765eaf",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 19790,
+    "window_flank_bp": 1000
+   }
+  },
+  "SMAD3": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "50939209bc1d93fed4ce85078ec0fe4f15af9ad15464f2b034735a7f8af5cba3",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1298,
+    "rows": 1298,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ac7c995f7182164e125c845627b981310a45fe87c635cb49ef16a3ee2e61c531",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 22022,
+    "window_flank_bp": 1000
+   }
+  },
+  "SMAD4": {
+   "built": "2026-10-05",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "9e621aac82cc0fddc9a808ead853acddbb48be291bcf324a4961b7cf0d6705b6",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2578,
+    "rows": 2578,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "42f79dabf07e72578ec7daf9ddd2c75d489809eca8ef58f19bda36d8f6c62d8e",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 26991,
+    "window_flank_bp": 1000
+   }
+  },
+  "SMAD9": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4e2e4e5281b32013ad901853d6a77ac4067b4a42b0820573323f7fd038a3a3cd",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 292,
+    "rows": 292,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "8d1f2fe77975b8760cdf2a07b0387313aeb0622ff4189790d8cacc76fd83dfbc",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 19072,
+    "window_flank_bp": 1000
+   }
+  },
+  "SOX17": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "b1931da6687dff1d83f8f1d8e37175316816ccf7d84896ad1ff330be343ab0d0",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 281,
+    "rows": 281,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ef7f5be38419f632a774bbb75baae6333697898276b8493a3615c51cadfef7f5",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 4958,
+    "window_flank_bp": 1000
+   }
+  },
+  "SPAST": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "02f26e167793b815b42a2d50f2b54e0eafe1f6243027efded27625311d98a2e2",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1517,
+    "rows": 1517,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "0527816fadafc521102ad2fc3e94a6bf08e9bbb4d75e36df35d11218172b4102",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 9,
+    "window_bases": 31043,
+    "window_flank_bp": 1000
+   }
+  },
+  "SPG11": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4fff7e7a97cfdf4e98499f25279b96b4be6530baae1dfea31d1cbf1aebd817c7",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 3725,
+    "rows": 3725,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9bd88b51fbfe67c79daeba0a20c54fe101ee1ea423d055a6b8659a06e4c82e4d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 18,
+    "window_bases": 64872,
+    "window_flank_bp": 1000
+   }
+  },
+  "SPINK5": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "d07939689bc6d6a013004fab6f0fe15f3a11faacbdab0d601e2c95bd68c8d663",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1199,
+    "rows": 1199,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "90e1754c96113d6d0afebd62af6f94ae15c7a8c94c947bd44d3532f0e1acb19c",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 12,
+    "window_bases": 52004,
+    "window_flank_bp": 1000
+   }
+  },
+  "STAT3": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "52bc6a8bea9ea0196dbb5f0b1a5223c0f74403743c0ab671d2c70077b6046fd7",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 940,
+    "rows": 940,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "820857128487a465afb5fe3582986937d3c5054725cd42de1e6f12a21887b82f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 29438,
+    "window_flank_bp": 1000
+   }
+  },
+  "STAT5B": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4763d7d54d883e66771efbfb8aa5e6703d6dd54ad2fde2a8c4d15d95af750ba6",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 615,
+    "rows": 615,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "3234e1573e2dd1d1f92891efaeb061525d8cd35920c88153faf63c60cd193057",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 8,
+    "window_bases": 27578,
+    "window_flank_bp": 1000
+   }
+  },
+  "STAT6": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "6be750d836e04204c4147bc0bcaa33c988925c726acaf3452c19c0559817113f",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 123,
+    "rows": 123,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "bcd0d33cc3e6592242d4ad127db778c6b698a6d8f5524ca6f3af57a8b2967c04",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 16927,
+    "window_flank_bp": 1000
+   }
+  },
+  "TBX4": {
+   "built": "2026-11-28",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "4ac9bd2adcbaa3188639dd71da89abee662ca5f4ad9436e9f4cdb58dee542e28",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 386,
+    "rows": 386,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "ec5c087aa802c1369046bb83e5e2853bf77201bde92b86027734b346563e3f67",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 17046,
+    "window_flank_bp": 1000
+   }
+  },
+  "TCN2": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7aeb36bfc8f2c555e78b4c21b3f60320b6d2cf173ef718b40a1a1500a20f12f4",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 798,
+    "rows": 798,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "18cb63a6c61847a1af1f4caa1843f32dfa2d61cd8aa9b29a8ecd13fdb05b1e9f",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 15775,
+    "window_flank_bp": 1000
+   }
+  },
+  "TGFB2": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a35d87e7cf5db165f952a7c74e6cc26328e8781b35bc83372e45089871080ad9",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 871,
+    "rows": 871,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "496563bebd637e829d0c0f399a2ded75355b60c9adba583cd637a0fd9e1a32e6",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 4,
+    "window_bases": 16707,
+    "window_flank_bp": 1000
+   }
+  },
+  "TGFB3": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "66e3390bec20b8c54a9fc018664a8ef22c72ab208b529fbd1f3e62bd66b91a36",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 753,
+    "rows": 753,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "81da8de234aaeb6bb2a3d957a37343f61867d02975c1741932df1ba57f668a44",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 5,
+    "window_bases": 15307,
+    "window_flank_bp": 1000
+   }
+  },
+  "TGFBR1": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "885e50eb17587a6ce7f996bcb692b8d84b4116c84313c55840babd749f96c1d6",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1226,
+    "rows": 1226,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "d1329dc0b4cef8c369023e37f747c0ebec4ef068d0298a00b692124664fe68cf",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 22527,
+    "window_flank_bp": 1000
+   }
+  },
+  "TGFBR2": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "a107f9ea70fe4e48e10f7a4b132cdff1662915dd730bc7b76b318ad944a9ff09",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1387,
+    "rows": 1387,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "b93642228db4d9a346e5cfaab1854eec7d6f66e66b9c228aa96c2dbc79245f33",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 18197,
+    "window_flank_bp": 1000
+   }
+  },
+  "TMPRSS6": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "473eb417feb25d96163ee2933efb54e53e8ba5240d66f6757eaeb293e464a522",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 433,
+    "rows": 433,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "0a55533917a05482d313ff97be27eb424a19adce40a635058433f81b11c3102d",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 8,
+    "window_bases": 26979,
+    "window_flank_bp": 1000
+   }
+  },
+  "TNNI3": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "66fecf53e016b7b9e8a93284e49e9a762125bbcf067a98b3ad357f6487bfd7d7",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 852,
+    "rows": 852,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "8808077ab368091dedf98f1cd30de56dcfc2b3019e8d5ac9b0fcc8e3d51f90b0",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 2,
+    "window_bases": 7854,
+    "window_flank_bp": 1000
+   }
+  },
+  "TNNT2": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "aaca028ac7410b2f5bef4600b6c04a9a03c762e047d087659bee249a55608d0d",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1154,
+    "rows": 1154,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "bc42244db66b7e711bdc5d66d704066ed240d58a5b5ac96887f176cf6b07cc7a",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 18132,
+    "window_flank_bp": 1000
+   }
+  },
+  "TPM1": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "5c1b2fdde362f1a10553e956e7149271773052d9c6c006cd665fe8e915486e95",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 1052,
+    "rows": 1052,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4e70a80926482a63d3a86c859976d271838b9775cb9806eef8dfd3d685e1f244",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 14156,
+    "window_flank_bp": 1000
+   }
+  },
+  "TTN": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 2,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "12eb1bcb701e593153fbefa7a0005227a98ecf31cdf01688c6c400d4c0fc5901",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 40537,
+    "rows": 40537,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "9bafb397674222bc172b5748e04adaafbce9ae37f84bcc87a72060263df2769a",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 17,
+    "window_bases": 261709,
+    "window_flank_bp": 1000
+   }
+  },
+  "TTR": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "59611b6c0d68c705c73d573970ec0a4f66edde33e408ab5d557846ec28916897",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 432,
+    "rows": 432,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "0c1ca5b20ee363d21b20ca315230df7173602bcbd2b46e398606121f54c701c8",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 3,
+    "window_bases": 7540,
+    "window_flank_bp": 1000
+   }
+  },
+  "VDR": {
+   "built": "2026-10-11",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "aca696cf5527edea781e6af57adc6d18c5f6f232ad1d5f08fc0a59438fe42b00",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 564,
+    "rows": 564,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "efcacf3a9e5c698e10c56c091ab4136346d570403fa52d794101de71d76d02b5",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 19731,
+    "window_flank_bp": 1000
+   }
+  },
+  "VWF": {
+   "built": "2026-10-04",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 1,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "747f156be66576c0b433ebc7ded98bb4522d27311f9d004f01ac7a5d2fde4ade",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2122,
+    "rows": 2122,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "05ffa75d1bffc1747d000c7639b08c0e522df6eb33d48c21801a508d6bc2e96b",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 20,
+    "window_bases": 81518,
+    "window_flank_bp": 1000
+   }
+  },
+  "WAS": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 3,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "09dd70f3b3eeb9a0d68dd36b8f88bf147bfc636a489bc06ca0ee349cdca06590",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 763,
+    "rows": 763,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "893045d9e8f6c2c61879397438f9fafa388040b7d5fb58f8b05381920b7dbb80",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 1,
+    "window_bases": 9629,
+    "window_flank_bp": 1000
+   }
+  },
+  "WDR37": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "2241b3c9d347b4a239fd03b5c31ce4b1148f0bef44799e15f95079fe34c47dfc",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 149,
+    "rows": 149,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "03f0599d95c7e13937d3f7e01ed28118208fbee0daa229b65792e84843177383",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 10,
+    "window_bases": 29035,
+    "window_flank_bp": 1000
+   }
+  },
+  "WFS1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 4,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "2d7ed2e81a9ae6e33ef9d62081fa08823d9b6117a554723515120417210e0518",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2250,
+    "rows": 2250,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4fa891ae1e765708f77a5da195240bc4dae1a6e8e9f8d6e959c72cc7fb6a3035",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 6,
+    "window_bases": 18000,
+    "window_flank_bp": 1000
+   }
+  },
+  "WT1": {
+   "built": "2026-10-09",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 5,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "27c4f75eefa5e217cba71a2fe2ce1c242edc8e13af67fc5a898f055a6ca14f21",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 2061,
+    "rows": 2061,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "1b622f9851b9aaeefb7824abc16bdf94eaf9d64e65a663fad344a6d8ceaf0188",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 7,
+    "window_bases": 19106,
+    "window_flank_bp": 1000
+   }
+  },
+  "ZNF341": {
+   "built": "2026-10-14",
+   "clinvar": {
+    "classification_differs_from_esummary_today": 0,
+    "content_length": "198131324",
+    "esummary_missing": 0,
+    "file": "clinvar_20260923.vcf.gz",
+    "file_sha256": "7aea0c6953c662803941cb0b7e4408b9a660bb77ebe3f4b5a393f1d81ab5ce09",
+    "last_modified": "Thu, 24 Sep 2026 09:07:02 GMT",
+    "md5_published": "207bafca2bf725595ad632487f3a9aac",
+    "records": 728,
+    "rows": 728,
+    "tabix_index_sha256": "b9a10343de45a560ab1774fa821ce841925404fe9130f4a3330af67ce6a18b7d",
+    "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/vcf_GRCh38/weekly/clinvar_20260923.vcf.gz",
+    "vcf_header": [
+     "##fileDate=2026-09-23",
+     "##source=ClinVar",
+     "##reference=GRCh38"
+    ]
+   },
+   "transcript": {
+    "ensembl_release": [
+     116
+    ],
+    "ensembl_transcript_lookup_sha256": "4651e7e510756aeae24c61f42b896fac5a243f49c8d2f9228df4c8968751dd16",
+    "fasta": "reference/genome/GRCh38.fa (windows verified identical to Ensembl REST sequence/region)",
+    "n_windows": 12,
+    "window_bases": 30657,
+    "window_flank_bp": 1000
+   }
+  }
+ },
+ "schema": 1,
+ "transcripts_sha256": "1197904f0d968500d164678ac81ac44649a86fdd890b01af66b8b8d6b78e7ca8"
+}

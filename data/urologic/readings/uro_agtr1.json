@@ -1,0 +1,89 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_agtr1",
+ "record": {
+  "gene": "AGTR1",
+  "disease": "renal tubular dysgenesis, autosomal recessive"
+ },
+ "name": "Renal tubular dysgenesis, AGTR1 (poorly formed kidney tubules; recessive)",
+ "short": "AGTR1 renal tubular dysgenesis",
+ "description": {
+  "text": "Renal tubular dysgenesis is a recessive condition, which needs a variant on both copies of the gene, in which the kidneys' small tubes form poorly. In the reported families the fetus made no urine and the baby died around birth. Variants in any of four genes can cause it, including the angiotensin II receptor type 1 gene (AGTR1), which one case report calls the least encountered cause.",
+  "claims": [
+   "G4-AGTR1-03",
+   "G4-AGTR1-08",
+   "G4-AGTR1-07"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "trait_gated",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained",
+   "splice_donor_variant",
+   "splice_acceptor_variant"
+  ],
+  "trait_any": [
+   "renal tubular dysgenesis"
+  ],
+  "trait_unspecified": false,
+  "why": {
+   "text": "The one case described in detail carried a nonsense variant, which switches the gene off, on both copies. The sources read for this screen do not describe other kinds of variant, and one case report includes a literature review that was not read, so only variants that switch the gene off are counted. A public gene panel also lists high blood pressure for this gene as a separate condition, so a variant filed only under that is not counted.",
+   "claims": [
+    "G4-AGTR1-07",
+    "G4-AGTR1-02"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic AGTR1 variant",
+   "state": "risk",
+   "headline": "Two copies of the same pathogenic AGTR1 variant were found, consistent with renal tubular dysgenesis (moderate evidence).",
+   "text": "Two copies of one pathogenic AGTR1 variant fit the recessive pattern of renal tubular dysgenesis. In the reported families the fetus made no urine and the baby died around birth, and the infant described with two copies of one AGTR1 variant died at five days of age. A clinician needs to confirm this result and what it means for this person.",
+   "claims": [
+    "G4-AGTR1-03",
+    "G4-AGTR1-08",
+    "G4-AGTR1-07"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic AGTR1 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic AGTR1 variants were found; they may lie on different copies of the gene (moderate evidence).",
+   "text": "Renal tubular dysgenesis caused by AGTR1 needs a pathogenic variant on both copies of the gene. Reported families with this condition had the same variant on both copies or two different variants, one on each copy. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on.",
+   "claims": [
+    "G4-AGTR1-03"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic AGTR1 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic AGTR1 variant was found (carrier state).",
+   "text": "One copy of a pathogenic AGTR1 variant is not enough to establish renal tubular dysgenesis, which needs variants on both copies. Variants that switch this gene off are found in the general population about as often as expected (16 seen against 19.4 expected), which is what is expected for a recessive gene.",
+   "claims": [
+    "G4-AGTR1-03",
+    "G4-AGTR1-06"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions or duplications of whole exons or of the whole gene. The report summaries available pool four genes and give no counts for AGTR1 alone, so the share of cases such changes explain is not known from them, and a result with no pathogenic variant does not rule the condition out.",
+   "claims": [
+    "G4-AGTR1-03",
+    "G4-AGTR1-04"
+   ]
+  },
+  {
+   "text": "The authors of a recent case report call AGTR1 the least encountered genetic cause of this condition, and only one infant is described in detail, so these sources say little about the range of illness it causes. The Clinical Genome Resource, which rates gene-disease links, has not reviewed this link, and the evidence is rated moderate.",
+   "claims": [
+    "G4-AGTR1-07",
+    "G4-AGTR1-01"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "FILTER. trait_gated on the ClinVar name renal tubular dysgenesis AND consequence_in frameshift, stop_gained, splice donor, splice acceptor. Preview counts 4 of 4 two-star records and leaves none out (c.233del, c.599dup, c.696_700del frameshift; c.415C>T p.Arg139Ter stop-gain), all named for renal tubular dysgenesis; two also carry Essential hypertension names that ClinVar merged. Why: the one case read in detail is a homozygous loss-of-function (nonsense) variant (G4-AGTR1-07) and no row describes missense or other kinds; the record marks missense not reported. CAVEAT: that case report includes a literature review of reported AGTR1 variants which the dossier did not open (-07 caveat), so other kinds (ClinVar holds c.845C>T p.Thr282Met named for this condition at zero stars) may be causal; widen only after reading it. The name gate mirrors AGT: the panel row (-02) lists essential hypertension for the gene; no AGTR1 row says it is outside this pair (that is in the record's negative_evidence only), so the text says only that the panel lists it separately. Of 13 pathogenic or likely pathogenic AGTR1 records, 8 have one star and 1 none; they are listed, never headlined. STATE. risk for two copies and two variants: the only case in the rows died at five days (-07) and the pooled families had perinatal death (-08). The milder-survivor sentence is NOT carried over from AGT (no AGTR1 row shows a survivor). Two copies in a living adult would be unusual; the text ends with a clinician confirming. CARRIER: state carrier; the record says no heterozygous phenotype is reported, but no AGTR1 row says that, so the text gives only the gnomAD figure (16 seen against 19.4 expected; row caveat: expected for a recessive gene) and the both-copies requirement (-03). NUMBER TRAP. The digit in the gene symbol is read as a number: AGTR1 needs a cited row that contains a bare 1; -04 and -08 have none, so every AGTR1 text also cites -03, -05 or -07 (checked). CNV. cnv_dominant is unknown. No row among this record's claims is a NOT_FOUND search for the CNV share (stated only in mechanism_notes); the first blind spot says the pooled reports give no AGTR1-only counts (-03 and -04 caveats) and does not say has not been studied. The builder prints the clean sentence No pathogenic AGTR1 variant detected, so the blind spots are the only caution a reader sees. RUNTIME. The name gate reads, at run time, the screening table's condition text when the table holds the record (detect._verdict), else the snapshot's. Checked: for every two-star record this reading counts, the table record exists and carries the same names, so each fires at run time exactly as the preview shows. OPEN FOR THE OWNER. As for AGT: urologic table versus reproductive carrier reporting; the carrier reading says nothing about children. The headline carries the label moderate evidence (PREREGISTRATION 3). The expert-panel sentence rests on the NOT_FOUND ClinGen row (-01). The phrase least encountered cause is the authors' own description (-07)."
+}

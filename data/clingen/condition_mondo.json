@@ -1,0 +1,149 @@
+{
+ "schema": "genomelens-clingen-condition-mondo/1",
+ "what_this_is": "The MONDO disease each gene-detection condition means, written by hand for the conditions not built from the urologic records (whose MONDO IDs come from docs/research/urologic/dossiers/*/records.json). tools/builders/build_clingen_validity.py matches ClinGen's gene-disease validity rows to these: the same MONDO ID, an ancestor or a descendant of it in MONDO, an obsolete ID MONDO replaces with it, or an ID listed under also_accept with its reason. A sibling disease is never a match.",
+ "mondo_release": "MONDO releases/2026-11-03 (53,442,278 bytes, SHA-256 b5a3d848...)",
+ "written": "2026-12-01 (P1.5)",
+ "conditions": {
+  "brca1": {
+   "mondo": "MONDO:0700268",
+   "also_accept": [],
+   "basis": "BRCA1-related cancer predisposition, the disease ClinGen's hereditary breast/ovarian cancer panel curates for BRCA1"
+  },
+  "ttr_v142i": {
+   "mondo": "MONDO:0007100",
+   "also_accept": [],
+   "basis": "hereditary ATTR amyloidosis (MONDO:0007100); ClinGen's row uses MONDO:0017132, obsolete and replaced by it"
+  },
+  "apol1_nephropathy": {
+   "mondo": "MONDO:0012931",
+   "also_accept": [],
+   "basis": "focal segmental glomerulosclerosis 4, susceptibility to: the APOL1 risk-genotype kidney disease"
+  },
+  "alport_col4": {
+   "mondo": "MONDO:0018965",
+   "also_accept": [],
+   "basis": "Alport syndrome, the disease of all three COL4 genes"
+  },
+  "fvl": {
+   "mondo": "MONDO:0008560",
+   "also_accept": [],
+   "basis": "thrombophilia due to activated protein C resistance (factor V Leiden); the engine does not read congenital factor V deficiency"
+  },
+  "prothrombin_g20210a": {
+   "mondo": "MONDO:0008559",
+   "also_accept": [],
+   "basis": "thrombophilia due to thrombin defect (prothrombin G20210A); not congenital prothrombin deficiency"
+  },
+  "g6pd_def": {
+   "mondo": "MONDO:0005775",
+   "also_accept": [],
+   "basis": "G6PD deficiency"
+  },
+  "hfe_hh": {
+   "mondo": "MONDO:0021001",
+   "also_accept": [],
+   "basis": "hemochromatosis type 1 (HFE)"
+  },
+  "vwd": {
+   "mondo": "MONDO:0019565",
+   "also_accept": [],
+   "basis": "hereditary von Willebrand disease; its type 2B and other subtypes are descendants"
+  },
+  "hcm": {
+   "mondo": "MONDO:0005045",
+   "also_accept": [],
+   "basis": "hypertrophic cardiomyopathy; a curation of another cardiomyopathy (dilated, arrhythmogenic) is not this disease"
+  },
+  "dcm_ttn": {
+   "mondo": "MONDO:0005021",
+   "also_accept": [],
+   "basis": "dilated cardiomyopathy; ClinGen curates several genes under numbered subtypes (dilated cardiomyopathy 1D, 1G ...), which are descendants"
+  },
+  "hboc_brca2": {
+   "mondo": "MONDO:0700269",
+   "also_accept": [],
+   "basis": "BRCA2-related cancer predisposition; not Fanconi anemia (the recessive BRCA2 disease, which the engine does not read)"
+  },
+  "lynch": {
+   "mondo": "MONDO:0005835",
+   "also_accept": [],
+   "basis": "Lynch syndrome; not mismatch repair cancer syndrome (the biallelic disease) or hereditary breast carcinoma"
+  },
+  "hbb_sickle": {
+   "mondo": "MONDO:0011382",
+   "also_accept": [
+    "MONDO:0017146"
+   ],
+   "basis": "sickle cell disease (MONDO:0011382); ClinGen curates HBB's sickle cell disease under MONDO:0017146, an obsolete grouping term with no replacement in MONDO, so that ID is accepted by name"
+  },
+  "fh": {
+   "mondo": "MONDO:0005439",
+   "also_accept": [],
+   "basis": "familial hypercholesterolemia; ClinGen curates each gene under a numbered subtype (LDLR type 1, APOB autosomal dominant 2, PCSK9 type 3), which are descendants"
+  },
+  "adpkd": {
+   "mondo": "MONDO:0004691",
+   "also_accept": [],
+   "basis": "autosomal dominant polycystic kidney disease; not the recessive polycystic kidney disease ClinGen also curates for PKD1 and PKD2"
+  },
+  "arvc_pkp2": {
+   "mondo": "MONDO:0016587",
+   "also_accept": [
+    "MONDO:0011581"
+   ],
+   "basis": "arrhythmogenic right ventricular cardiomyopathy and its descendants (familial isolated ARVC, arrhythmogenic cardiomyopathy with ...); ClinGen's ARVC expert panel curates DSP (autosomal dominant) under MONDO:0011581, 'arrhythmogenic cardiomyopathy with wooly hair and keratoderma', which MONDO does not place under ARVC, so that ID is accepted by name"
+  },
+  "aip_hmbs": {
+   "mondo": "MONDO:0008294",
+   "also_accept": [],
+   "basis": "acute intermittent porphyria (autosomal dominant)"
+  },
+  "mody": {
+   "mondo": "MONDO:0018911",
+   "also_accept": [],
+   "basis": "maturity-onset diabetes of the young; ClinGen's monogenic diabetes panel curates its genes under monogenic diabetes (MONDO:0015967), an ancestor"
+  },
+  "marfan": {
+   "mondo": "MONDO:0007947",
+   "also_accept": [],
+   "basis": "Marfan syndrome; the engine's FBN1 condition is Marfan and related conditions, not Shprintzen-Goldberg syndrome"
+  },
+  "hht": {
+   "mondo": "MONDO:0019180",
+   "also_accept": [
+    "MONDO:0008278"
+   ],
+   "basis": "hereditary hemorrhagic telangiectasia and its numbered types (ENG type 1, ACVRL1 type 2 are descendants); SMAD4 is in the condition for the juvenile polyposis/hereditary hemorrhagic telangiectasia syndrome (MONDO:0008278), which MONDO does not place under HHT, so that ID is accepted by name"
+  },
+  "msud_bckdha": {
+   "mondo": "MONDO:0023691",
+   "also_accept": [],
+   "basis": "maple syrup urine disease type 1A"
+  },
+  "msud_bckdhb": {
+   "mondo": "MONDO:0023692",
+   "also_accept": [],
+   "basis": "maple syrup urine disease type 1B"
+  },
+  "msud_dbt": {
+   "mondo": "MONDO:0009563",
+   "also_accept": [],
+   "basis": "maple syrup urine disease (DBT is type 2)"
+  },
+  "dld_e3": {
+   "mondo": "MONDO:0009529",
+   "also_accept": [],
+   "basis": "pyruvate dehydrogenase E3 deficiency (dihydrolipoamide dehydrogenase deficiency)"
+  },
+  "pah": {
+   "mondo": "MONDO:0015924",
+   "also_accept": [],
+   "basis": "pulmonary arterial hypertension"
+  },
+  "pah_eif2ak4": {
+   "mondo": "MONDO:0018554",
+   "also_accept": [],
+   "basis": "pulmonary veno-occlusive disease and/or pulmonary capillary hemangiomatosis"
+  }
+ }
+}

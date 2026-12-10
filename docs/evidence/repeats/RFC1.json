@@ -1,0 +1,67 @@
+{
+  "gene": "RFC1",
+  "disease_names": [
+    "CANVAS and other RFC1-related disorders (cerebellar ataxia, neuropathy, vestibular areflexia syndrome; RFC1 spectrum disorder)"
+  ],
+  "inheritance": "AR (biallelic pathogenic repeat expansions); carrier frequency of pathogenic AAGGG expansion about 8% in Europeans",
+  "catalog_motif": "(AARRG)*",
+  "source_motif_and_strand": "GeneReviews names the repeat by SPECIFIC pentanucleotide motif: normal (AAAAG)9-11; pathogenic mainly (AAGGG)exp, also ACAGG, AGGGC and a complex AAAGG/AAGGG allele; non-pathogenic (AAAAG)exp, (AAGAG)exp, and (AAAGG)exp of about 30-110. The catalog's degenerate AARRG (R = A or G) matches AAAAG, AAAGG, AAGAG AND AAGGG alike, so a catalog count cannot tell a pathogenic from a benign motif, and it does not match ACAGG or AGGGC at all. Plus-strand motif as written; catalog reference tract is 11 units (55 bp) = the chapter's (AAAAG)11 reference-type normal.",
+  "bands": [
+    [
+      0,
+      8,
+      "indeterminate"
+    ],
+    [
+      9,
+      11,
+      "normal"
+    ],
+    [
+      12,
+      null,
+      "indeterminate"
+    ]
+  ],
+  "conditional_bands": {
+    "applies_when": "motif and zygosity known from long reads or a motif-resolving assay (a short-read AARRG count does not give these)",
+    "AAAAG_pure": "normal at 9-11 repeats (chapter), non-pathogenic when expanded",
+    "AAGGG_biallelic": "pathogenic; chapter gives observed sizes 250 to over 2,000 (maximum about 4,000) and does not state a lower cutoff",
+    "AAAGG_30_to_110": "non-pathogenic; expansions over 600 of uninterrupted AAGGG or of a two-motif AAAGG+AAGGG allele can be pathogenic",
+    "other_pathogenic_motifs": "ACAGG (about 1,000), AGGGC (over 1,000), (AAAGG)10-25(AAGGG)exp(AAAGG)4-6 in New Zealand Maori and Cook Island ancestry"
+  },
+  "threshold_quotes": [
+    {
+      "source": "GeneReviews, RFC1-Related Disorders (Last Update: Last Update: September 22, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK564656/",
+      "quote": "Normal (non-pathogenic) (AAAAG)9-11 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, RFC1-Related Disorders (Last Update: Last Update: September 22, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK564656/",
+      "quote": "(AAAGG)exp usually in the range of 30-110 repeats are non-pathogenic",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim."
+    },
+    {
+      "source": "GeneReviews, RFC1-Related Disorders (Last Update: Last Update: September 22, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK564656/",
+      "quote": "Pathogenic AAGGG repeat expansions ranging from 250 to greater than 2,000 repeats",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter adds a maximum of about 4,000 in one series and that this is the most common pathogenic variant in the biallelic state. No sentence states a minimum pathogenic size, so none is invented."
+    },
+    {
+      "source": "GeneReviews, RFC1-Related Disorders (Last Update: Last Update: September 22, 2026)",
+      "pmid_or_url": "https://www.ncbi.nlm.nih.gov/books/NBK564656/",
+      "quote": "Repeat sizing of pathogenic repeat expansions currently relies on Southern blotting or long-read sequencing",
+      "how_read": "Read directly from the live chapter: Bookshelf blocks scripted clients, so the page was loaded in the Browser pane and the sentence extracted verbatim. Chapter also says the sizing cannot be obtained by PCR-based methods and that expansions can be detected with customized tools and long-read sequencing."
+    }
+  ],
+  "caveats": "A repeat count alone CANNOT classify this locus. (1) The pathogenic and benign expansions share length ranges and differ by MOTIF (AAGGG, ACAGG, AGGGC pathogenic; AAAAG, AAGAG and about 30-110 AAAGG not), and the catalog's AARRG count cannot distinguish AAAAG/AAAGG/AAGAG/AAGGG and misses ACAGG and AGGGC. (2) RECESSIVE: disease needs BOTH alleles pathogenic (or one plus a pathogenic sequence variant); about 8% of healthy Europeans carry one AAGGG expansion. (3) Complex or interrupted alleles exist ((AAAGG)10-25(AAGGG)exp(AAAGG)4-6; an (AAAGG)470(AGAGG)470 allele of unknown significance). Therefore bands past the normal range are indeterminate by design; use the conditional rules only with a motif-resolving result.",
+  "read_length_note": "General mechanism READ from the ExpansionHunter validation paper (PMID 28887402, Genome Res 2017; title checked: 'Detection of long repeat expansions from PCR-free whole-genome sequence data'; full text via Europe PMC): repeats shorter than the read length are sized from spanning and flanking reads; longer ones are estimated from anchored in-repeat reads (IRRs) up to about the fragment length (their libraries: mean fragment ~350-450 bp), and beyond the fragment length the IRR count is only a lower bound. At a 5-bp motif, a 150 bp read holds at most about 30 units (fewer after the flanking anchors), so 150 bp paired reads size alleles directly below that and only estimate, with a wide interval, above it. Normal alleles (9-11 units = 45-55 bp) fit in a read. Every pathogenic allele (250 to over 2,000 repeats = 1.25 kb to 10 kb and up) is beyond the fragment length, so short reads can show only 'expanded, lower bound' and cannot determine the motif; the chapter states sizing needs Southern blot or long reads. Whether EH's AARRG catalog flags motif at all was not verified. NOT examined: this program's actual fragment length, and the interval EH reports at this locus.",
+  "verification_status": "read_directly",
+  "open_questions": [
+    "Does the owner want RFC1 reported only as 'expansion detected, motif and zygosity unresolved, needs long-read confirmation'? That is what the bands support.",
+    "Is there a motif-specific EH catalog entry (AAGGG alone) the program should use instead of AARRG? Not examined.",
+    "The 'greater than 600 repeats' sentence for uninterrupted AAGGG and the '250' observed minimum are in tension; the chapter was quoted, not reconciled."
+  ]
+}

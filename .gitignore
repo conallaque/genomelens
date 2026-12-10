@@ -1,4 +1,455 @@
+# ── Personal genetic data — NEVER commit ────────────────────────────────────
+# Raw DNA files (any consumer chip format)
+*.csv
+*.txt
+!data/LOINC_short_license.txt
+
+# The blanket *.csv rule above exists to keep genotype files out of the repo
+# and must stay. Public reference data that the model needs at run time is
+# allowed back in ONE FILE AT A TIME, by exact path, never by pattern — a
+# directory-wide or extension-wide exception here is how a genome file
+# eventually slips through. Provenance for each is in data/PROVENANCE.md.
+!data/LifeTable_USA_Mx_2015.csv
+!data/econ/mortality/ssa_period_life_table_2023_TR2026.csv
+!cpic_data/CREATED_2026-09-05.txt
+*.vcf
+*.vcf.gz
+*.bcf
+*.fam
+*.bim
+*.bed
+*.ped
+*.map
+*.gen
+*.gen.gz
+*.bgen
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Specific raw-file naming patterns
+genome*.txt
+genome*.csv
+*23andMe*
+*AncestryDNA*
+*ftdna*
+*MyHeritage*
+*TellmeGen*
+WUTED*
+
+# ── Generated reports & analysis output ────────────────────────────────────
+report.html
+report.pdf
+narrative_report.html
+narrative_report.pdf
+carrier_report.html
+carrier_report.pdf
+emergency_card.html
+emergency_card.pdf
+supplements.html
+exercise.html
+nutrition.html
+bloodwork.html
+longevity.html
+economic_analysis.html
+# Consolidated economics page. Added 2026-08-24 after this file was committed by
+# accident: the pipeline writes it beside the report, a run had been pointed at
+# the repo directory, and the filename was new so no existing rule covered it.
+# The blanket DNA rules match *.csv/*.txt/*.vcf; generated HTML needs naming.
+economics.html
+personalized_plan.html
+genome_comparison.html
+fhir_bundle.json
+tier1_results.json
+gene_detection.json
+failed_categories.json
+changelog.json
+labs*.json
+bloodwork*.json
+
+# ── Cache / intermediate data ──────────────────────────────────────────────
+imputation_cache/
+beagle_cache/
+# The cache `core/imputation.py` writes (CACHE_DIR = home() / "cache"): a person's imputed genotypes, one file for each input file's hash
+/cache/
+imputed_*.parquet
+*.imputed.vcf
+*.imputed.vcf.gz
+reference/1000g/
+reference/pgs_scores/
+reference/beagle/
+reference/clinvar/
+reference/*.vcf*
+reference/*.bgen*
+reference/*.bed
+reference/*.bim
+reference/*.fam
+reference/*.tar*
+reference/*.zip
+
+# Predictor reference tables (AlphaMissense / REVEL / CADD / gnomAD / SpliceAI) can be huge
+# (CADD ~81 GB). Belt-and-suspenders: ignore everything under reference/ except tracked metadata.
+reference/*
+
+# Allow setup metadata in reference/
+!reference/setup_manifest.json
+!reference/README*
+!reference/PREDICTOR_LICENSES.md
+
+# ── Python ─────────────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
+*.so
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+dist/
+build/
+.tox/
+.nox/
+
+# ── Editor / OS ────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
 .DS_Store
+Thumbs.db
+
+# ── Logs ───────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Allow the small included test genome and SNP DB only ───────────────────
+# Path-anchored, and the path changed when the data files were consolidated
+# into data/ — an exception left at the old location silently stops matching
+# and the file quietly becomes untracked.
+!data/test_genome.txt
+!data/drug_database.json
+!data/snp_database.json
+!data/top_prescribed_drugs.json
+!data/cpic_drugs_batch1.csv
+!snp_database.json
+
+# Same one-file-at-a-time rule as the LifeTable exception above. The blanket
+# *.txt rule is what keeps raw genome files out; these two are dependency
+# manifests that happen to share the extension. Without them nobody who clones
+# the repo can install anything, and CI cannot run at all — both were silently
+# untracked until the CI workflow tried to read them.
+!requirements.txt
+!requirements-dev.txt
+.preview/
+
+# Economics run artifacts. Genotype-derived: written beside whatever genome was
+# analyzed, so they must never be committed from a real run. The committed
+# samples under docs/samples/ come from the synthetic fixture and are added
+# explicitly by scripts/make_econ_sample.py.
+economics-payload.json
+economics-findings-first.html
+economics-reconciliation.txt
+economics-validation.txt
+
+# CADD tabix indexes fetched by the predictor registry at runtime; reference
+# data belongs under reference/, never in the repo root.
+whole_genome_SNVs.tsv.gz*
+
+# Internal planning notes and local read-layer fixtures (not shipped)
+scratchpad/
+*.bam
+*.bai
+*.cram
+*.crai
+
+# Run artifacts. These are generated FROM AN INPUT GENOME and carry its
+# filename in their metadata, so a personal-DNA run leaves personal-derived
+# data here. Never tracked.
+economics-payload.json
+report.html
+bloodwork.html
+tier1_results.json
+gene_detection.json
+failed_categories.json
+*-payload.json
+allergy.json
+keratoconus.json
+variant_watch.json
+# A saved snapshot re-checked against a newer ClinVar release (risk/reanalysis.py): the person's findings, never tracked
+reanalysis.json
+reanalysis.html
+# The weekly service's memory of what each check reported, and its page (risk/reanalysis_service.py): the person's findings, never tracked
+reanalysis_history.json
+what_changed.html
+# What a re-check reads in place of the genome (pipeline/common.py::_write_carried): AS SENSITIVE AS THE GENOME, never tracked
+carried_variants.tsv.gz
+readable_intervals.bed.gz
+# The partner records of a batch (genomelens batch, serve/batch.py): many genomes' records, kept under the runs folder
+partner_batch.json
+# Partner records a run writes beside its reports (Phase 9, econ/adapters/partner.py): personal and commercial, never tracked
+partner_export.json
+partner_export_v2.json
+partner_summary.html
+# The run index and output manifest a run writes beside its reports (stage 29, report/run_index.py): they name the run's files
+run_index.html
+run_manifest.json
+
+# ── Local WGS benchmark runs: artifacts, logs, model outputs, provenance ──
+# Never publishable without an explicit provenance + disclosure review.
+benchmarks/
+
+# Benchmark INPUT fixtures (30x WGS VCF, GIAB read slices) live at
+# benchmarks/fixtures/ and are covered by the rule above. Nothing is
+# un-ignored inside this tree: it holds genome-derived output, and an
+# exception here is how something eventually slips through. The tracked
+# half is metadata only, in data_manifests/ — see core/benchmarks.py.
+
+# ── Private run outputs — NEVER committed ───────────────────────────────────
+# `interpret/runstore.py` persists per-batch `interpretations` — LLM readings
+# of a person's genomic findings — and `analysis_runs/` was NOT ignored, so a
+# personal run could have left private content trackable by git. Measured
+# before this rule: `git check-ignore analysis_runs/run-1/x.json` -> not
+# ignored. That is a release blocker for personal data, not a tidiness issue.
+private_runs/
+analysis_runs/
+**/analysis_runs/
+.genomelens_runs/
+
+# ── PERSONAL DATA CARRIERS — closing measured gaps ──────────────────────────
+# Audited by asking `git check-ignore` about each format rather than assuming.
+# Every line below was TRACKABLE before this block, i.e. one `git add -A` from
+# being committed. Zero files of these types are tracked, so nothing breaks.
+
+# Sequence reads — the most sensitive format there is.
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.sam
+
+# VCF indexes. No genotypes, but they carry variant POSITIONS and the shape of
+# a personal callset, and they travel beside the file they index.
+*.tbi
+*.csi
+
+# gVCF: per-base genotype likelihoods for the whole genome.
+*.gvcf
+*.gvcf.gz
+*.gvcf.bgz
+
+# PLINK binary sets.
+*.plink
+
+# Generated reports. A rendered report contains the findings themselves.
+# Blanket rule, with ONE deliberately narrow exception below.
+*.html
+
+# The public GIAB benchmark reports, and only those. The blanket rule above
+# exists because a rendered report carries the findings of whoever was
+# sequenced; for HG002/HG003/HG004 that is the entire point -- they are public
+# reference genomes released under PGP-Harvard open consent, and publishing
+# the generated reports is what lets a reader verify the pipeline runs.
+#
+# The pattern is deliberately tight: it admits a file named exactly
+# `report-public.html` one directory below artifacts/public-benchmarks/.
+# A production run writes `report.html` into an output directory outside the
+# repository, so no personal report can match this, and the guard continues to
+# catch every other rendered report in the tree.
+!artifacts/public-benchmarks/*/report-public.html
+
+# Documents and spreadsheets — how a lab panel actually arrives (a PDF, an
+# exported XLSX). 8 such files ARE tracked, all repo documentation, so they
+# are allow-listed individually below rather than by a broad pattern.
+*.pdf
+*.xlsx
+*.docx
+*.csv.pdf
+!artifacts/public-benchmarks/*/report-public.pdf
+# THE LICENSE MUST TRAVEL WITH THE DATA. `*.txt` (line 4, the DNA-safety
+# rule) silently ate cpic_data/LICENSE.txt while the four README.pdfs below
+# were force-added -- so the tree was tracked with the publisher's READMEs
+# kept and its license dropped, which is the exact inverse of the attribution
+# condition CC BY-SA attaches. Un-ignored before the PDFs so the ordering
+# reads as "license first".
+!cpic_data/LICENSE.txt
+!cpic_data/clinicalVariants/LICENSE.txt
+!cpic_data/drugs/LICENSE.txt
+!cpic_data/guidelineAnnotations.json/LICENSE.txt
+!cpic_data/CREATED_2026-04-05.txt
+!cpic_data/CREATED_2026-05-05.txt
+!cpic_data/clinicalVariants/CREATED_2026-05-05.txt
+!cpic_data/drugs/CREATED_2026-05-05.txt
+!cpic_data/guidelineAnnotations.json/CREATED_2026-04-05.txt
+!cpic_data/VERSIONS.txt
+!cpic_data/drugs/VERSIONS.txt
+!cpic_data/README.pdf
+!cpic_data/clinicalVariants/README.pdf
+!cpic_data/drugs/README.pdf
+!cpic_data/guidelineAnnotations.json/README.pdf
+!docs/genomelens-econ-synthetic.pdf
+!docs/samples/econ-output-sample.pdf
+!docs/research/pediatric/GenomeLens_Pediatric_100_Evidence_Map_Stage2.xlsx
+!docs/research/pediatric/GenomeLens_Pediatric_100_Evidence_Map_Stage3.xlsx
+
+# Urologic dossier exclusions: research text and PMIDs only. They are compiled into
+# data/urologic/gene_disease_evidence.json by tools/compile_urologic_evidence.py, and
+# tests/unit/test_urologic_evidence_table.py compares the committed table with a rebuild,
+# so a fresh checkout fails without them. Exact paths only, per the policy above; the
+# other CSVs in these directories (evidence, variants, cnv_loci) stay ignored.
+!docs/research/urologic/dossiers/g1_urofacial_cholinergic/excluded.csv
+!docs/research/urologic/dossiers/g2_smooth_muscle_megacystis/excluded.csv
+!docs/research/urologic/dossiers/g3_hnf1b_pax2/excluded.csv
+!docs/research/urologic/dossiers/g4_robo2_vur_cakut/excluded.csv
+!docs/research/urologic/dossiers/g5_syndromic_cakut/excluded.csv
+# The blank record sheet for the usability test (D19): a header and the task names, no data.
+!docs/usability/session-record-template.csv
+# public ClinVar + gnomAD variant table for the Stickler (ped022) yield; no personal data
+!docs/research/pediatric/wave1/ped022/col2a1_lof_variants.csv
+!docs/research/urologic/dossiers/g6_hsp/excluded.csv
+!docs/research/urologic/dossiers/g7_autonomic_neuropathy/excluded.csv
+
+# Urologic dossier evidence rows (2026-10-09): the sourced rows (PMID, first author, year, DOI, location in source) that every authored sentence of the
+# urologic section cites by claim id. tools/uro_readings.py and tests/unit/test_urologic_readings.py check each claim and each number against them, so a
+# fresh checkout needs them. Public literature only; exact paths, one per group, per the policy above (variants.csv and cnv_loci.csv stay ignored).
+!docs/research/urologic/dossiers/g1_urofacial_cholinergic/evidence.csv
+!docs/research/urologic/dossiers/g2_smooth_muscle_megacystis/evidence.csv
+!docs/research/urologic/dossiers/g3_hnf1b_pax2/evidence.csv
+!docs/research/urologic/dossiers/g4_robo2_vur_cakut/evidence.csv
+!docs/research/urologic/dossiers/g5_syndromic_cakut/evidence.csv
+!docs/research/urologic/dossiers/g6_hsp/evidence.csv
+!docs/research/urologic/dossiers/g7_autonomic_neuropathy/evidence.csv
+!docs/research/urologic/dossiers/g9_common_variants/evidence.csv
+# Second-wave groups kept in this release (2026-10-10): complete gene-disease records only; unfinished groups stay out of the repository.
+!docs/research/urologic/dossiers/g10a_stones_metabolic/evidence.csv
+!docs/research/urologic/dossiers/g11a_prostate_urothelial_testis/evidence.csv
+!docs/research/urologic/dossiers/g11b_renal_cancer_wilms/evidence.csv
+
+# Research records committed with `git add -f` on 2026-10-12 and 13 (the keratoconus and pediatric parameter research):
+# scripts saved as .py.txt, a run log, a run's printed output and the cited CMS CY2026 rows. Named by exact path, per the
+# policy above, so the tracked tree matches this file.
+!docs/research/keratoconus/gen_gene_analysis.py.txt
+!docs/research/keratoconus/kc_build.py.txt
+!docs/research/pediatric/param_research/batch3_gnomad/agentF_gnomad_biallelic.py.txt
+!docs/research/pediatric/param_research/batch3_gnomad/agentG_gnomad_plp_q2.py.txt
+!docs/research/pediatric/param_research/batch3_gnomad/agentG_price_confirmation_bundles.py.txt
+!docs/research/pediatric/param_research/batch3_gnomad/agentG_run_v2.log
+!docs/research/pediatric/param_research/batch3_gnomad/yields_gnomad_yields.py.txt
+!docs/research/pediatric/param_research/batch3_gnomad/yields_run_stdout.txt
+!docs/research/pediatric/param_research/cms_cy2026_cited_rows.csv
+!docs/research/pediatric/param_research/generators/gen_align.py.txt
+!docs/research/pediatric/param_research/generators/gen_harms.py.txt
+
+# NOTE ON .json AND .png: deliberately NOT blanket-ignored. 449 .json files are
+# tracked (CPIC data, drug tables, benchmark manifests) and a broad rule would
+# need 449 exceptions — a list that rots and eventually lets the wrong file
+# through. Specific personal-data names are already covered (`labs*.json`,
+# `*-payload.json`, `tier1_results.json`). If you export labs to JSON, put it
+# OUTSIDE the repo; `core/personal_run.py` warns when an input is inside it.
+
+# ── Editor and hand-made backup copies ─────────────────────────────────────
+# A committed `*.backup` is a stale duplicate of a production module that
+# drifts from the live file and then answers grep with the old code.
+# `report/renderers.py.backup` was tracked for a while and still carried the
+# pre-fix `risk_copies` coercions after the live file was repaired, so a
+# search for that defect found a false positive and repo-wide audits over
+# `report/*.py` had to exclude it by name. Zero such files are tracked.
+*.backup
+
+# Validation first-run artifacts are EVIDENCE, not scratch output. The
+# global *.txt rule silently excluded every run_log.txt -- the files that
+# record what the frozen parser returned before each fix, which is the
+# whole point of preserving them.
+#
+# EXACT PATHS ONLY. A wildcard negation on .txt was tried first and is
+# forbidden by this file's own policy, for a good reason: `!validation/**/*.txt`
+# would also readmit a raw genotype export dropped into that tree, which is
+# exactly the leak the guarded-extension rule exists to stop. Each artifact
+# is named individually so adding one is a deliberate act.
+!validation/
+!validation/FIRST_END_TO_END_RUN/genotypes_and_reconciliation.txt
+!validation/FIRST_END_TO_END_RUN/reconciliation_with_sex_gate.txt
+!validation/FIRST_END_TO_END_RUN/run_log.txt
+!validation/FIRST_HOLDOUT_RUN/genetic_findings.txt
+!validation/FIRST_HOLDOUT_RUN/input_hashes.txt
+!validation/FIRST_HOLDOUT_RUN/phenoage_run.txt
+!validation/FIRST_HOLDOUT_RUN/reconciliation.txt
+!validation/FIRST_HOLDOUT_RUN/run_log.txt
+!validation/FIRST_WGS_HORMONE_RUN/reconciliation.txt
+!validation/FIRST_WGS_HORMONE_RUN/run_log.txt
+!validation/PHENOAGE_COMPLETE_RUN.txt
+# The installed-package list of the audited v1.11 environment (2026-10-21); requirements.txt points to it.
+!validation/v1_11_final_audit/environment_pip_freeze.txt
+validation/__pycache__/
+!validation/PARITY_ARTIFACTS/
+
+# ── Personal runtime locations (privacy hardening, 2026-09-23) ─────────────
+# Personal medical or genomic data belongs in no repository, public or private:
+# a remote is backed up, cloneable and cached by the host. These
+# rules are about where a personal RUN writes, which is the path by which
+# such data arrives in a working tree at all.
+#
+# Deliberately narrow. Nothing here shadows a repository fixture: synthetic
+# test data lives under tests/fixtures/synthetic/ and benchmarks/fixtures/,
+# which these patterns do not match.
+genomelens-runs/
+genomelens-inputs/
+**/genomelens-runs/
+**/genomelens-inputs/
+
+# Consumer-genotype exports, by provider naming. Extension rules elsewhere
+# already cover .vcf/.bam/.cram; these catch the raw-download shapes.
+*23andme*.txt
+*23andme*.zip
+*AncestryDNA*.txt
+*AncestryDNA*.zip
+*MyHeritage*.csv
+genome_*.txt
+genome_*.zip
+
+# Lab PDFs. A bare *.pdf rule would hide legitimate repository documents, so
+# this targets the shapes a lab export actually takes.
+*[Bb]loodwork*.pdf
+*[Ll]ab[_ -]*[Rr]esult*.pdf
+*[Hh]ealth[_ -]*[Ss]ummary*.pdf
+*[Pp]atient*.pdf
+
+# Generic personal output roots, if a run is ever pointed inside the repo.
+/output/
+/reports/
+/runs/*
+# The whole-genome run harness committed 2026-09-18, before this rule: a trio run script and a synthetic clinical profile.
+!/runs/run_trio.sh
+!/runs/synthetic-clinical-profile.json
+
+# ── Approved synthetic / public fixture locations ─────────────────────────
+# PATH POLICY, NOT EXTENSION POLICY. The blanket *.vcf / *.bam / *.cram rules
+# above exist because a personal genome must never be committed by accident.
+# But they also blocked legitimately-committable PUBLIC and SYNTHETIC
+# fixtures, which is how a project ends up with no runnable test data and
+# reaches for a real file instead. These two directories are the only places
+# genomic-shaped fixtures may live, and everything in them must be synthetic
+# or from a public benchmark (GIAB, Open Humans) with recorded provenance.
+!tests/fixtures/synthetic/
+!tests/fixtures/synthetic/**
+# One public DRAGEN gVCF slice (1000 Genomes HG00096, ABO region only, ~9 KB),
+# by exact path; provenance in tests/fixtures/public_dragen/PROVENANCE.md.
+!tests/fixtures/public_dragen/HG00096_ABO.snp-indel.genome.vcf.gz
+# One public GIAB HG006 v4.2.1 slice (ABO region only, ~63 KB) and its benchmark regions, by exact path;
+# provenance in tests/fixtures/abo_mask/PROVENANCE.md.
+!tests/fixtures/abo_mask/HG006_ABO_region.vcf
+!tests/fixtures/abo_mask/HG006_ABO_region.bed
+# One SYNTHETIC GRCh38 chr22 gVCF (RC7 G2; tests/fixtures/gvcf_blocks/PROVENANCE.md), exact path.
+!tests/fixtures/gvcf_blocks/synthetic_chr22.g.vcf.gz
+
+# NOT benchmarks/fixtures/. `benchmarks/` is ignored wholesale at line ~177
+# because it holds local WGS run output, and git cannot un-ignore a path
+# inside an ignored directory. Naming it as an approved fixture location
+# would be a rule that silently does nothing -- worse than no rule, because
+# a contributor would trust it. One approved location is enough.

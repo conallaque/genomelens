@@ -1,0 +1,590 @@
+{
+ "schema": "genomelens-validation/1",
+ "date": "2026-12-03",
+ "what": "core.gene_depth on public 1000 Genomes NYGC 30x genomes: specificity (normal) and an in-silico heterozygous deletion (half the reads over the gene dropped by name hash); not a measurement of a real deletion",
+ "tool": "tools/benchmark/validate_gene_depth.py",
+ "samples": {
+  "HG00096": {
+   "normal": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "two_copies_consistent",
+     "ratio": 1.016,
+     "gene_reads": 14351,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.24095
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "two_copies_consistent",
+     "ratio": 1.113,
+     "gene_reads": 11837,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.2226
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "two_copies_consistent",
+     "ratio": 1.068,
+     "gene_reads": 15156,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2256
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "two_copies_consistent",
+     "ratio": 1.037,
+     "gene_reads": 14075,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2299
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "two_copies_consistent",
+     "ratio": 0.984,
+     "gene_reads": 64971,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.2325
+    }
+   },
+   "in_silico_one_copy": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "one_copy_consistent",
+     "ratio": 0.518,
+     "gene_reads": 7324,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.24095
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "one_copy_consistent",
+     "ratio": 0.556,
+     "gene_reads": 5912,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.2226
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "one_copy_consistent",
+     "ratio": 0.537,
+     "gene_reads": 7617,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2256
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "one_copy_consistent",
+     "ratio": 0.522,
+     "gene_reads": 7086,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2299
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "one_copy_consistent",
+     "ratio": 0.496,
+     "gene_reads": 32707,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.2325
+    }
+   }
+  },
+  "HG00097": {
+   "normal": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "two_copies_consistent",
+     "ratio": 1.003,
+     "gene_reads": 13968,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.23745
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "two_copies_consistent",
+     "ratio": 1.107,
+     "gene_reads": 11135,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.2105
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "two_copies_consistent",
+     "ratio": 1.087,
+     "gene_reads": 14572,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2131
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "two_copies_consistent",
+     "ratio": 1.023,
+     "gene_reads": 13225,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2188
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "two_copies_consistent",
+     "ratio": 0.999,
+     "gene_reads": 62209,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.2194
+    }
+   },
+   "in_silico_one_copy": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "one_copy_consistent",
+     "ratio": 0.506,
+     "gene_reads": 7039,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.23745
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "one_copy_consistent",
+     "ratio": 0.556,
+     "gene_reads": 5590,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.2105
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "one_copy_consistent",
+     "ratio": 0.545,
+     "gene_reads": 7302,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2131
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "one_copy_consistent",
+     "ratio": 0.513,
+     "gene_reads": 6630,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2188
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "one_copy_consistent",
+     "ratio": 0.501,
+     "gene_reads": 31185,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.2194
+    }
+   }
+  },
+  "HG00100": {
+   "normal": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "two_copies_consistent",
+     "ratio": 1.015,
+     "gene_reads": 13291,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.2233
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "two_copies_consistent",
+     "ratio": 1.08,
+     "gene_reads": 10751,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.20845
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "two_copies_consistent",
+     "ratio": 1.056,
+     "gene_reads": 14006,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2109
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "two_copies_consistent",
+     "ratio": 0.966,
+     "gene_reads": 12309,
+     "gene_span": 59063,
+     "control_windows": 46,
+     "control_density": 0.21575
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "two_copies_consistent",
+     "ratio": 0.998,
+     "gene_reads": 60500,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.21345
+    }
+   },
+   "in_silico_one_copy": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "one_copy_consistent",
+     "ratio": 0.503,
+     "gene_reads": 6579,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.2233
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "one_copy_consistent",
+     "ratio": 0.536,
+     "gene_reads": 5339,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.20845
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "one_copy_consistent",
+     "ratio": 0.521,
+     "gene_reads": 6912,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2109
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "one_copy_consistent",
+     "ratio": 0.486,
+     "gene_reads": 6193,
+     "gene_span": 59063,
+     "control_windows": 46,
+     "control_density": 0.21575
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "one_copy_consistent",
+     "ratio": 0.5,
+     "gene_reads": 30294,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.21345
+    }
+   }
+  },
+  "HG00257": {
+   "normal": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "two_copies_consistent",
+     "ratio": 1.02,
+     "gene_reads": 14692,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.24575
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "two_copies_consistent",
+     "ratio": 1.055,
+     "gene_reads": 11813,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.23445
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "two_copies_consistent",
+     "ratio": 1.071,
+     "gene_reads": 15609,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2316
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "two_copies_consistent",
+     "ratio": 1.009,
+     "gene_reads": 14129,
+     "gene_span": 59063,
+     "control_windows": 46,
+     "control_density": 0.2372
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "two_copies_consistent",
+     "ratio": 1.01,
+     "gene_reads": 67227,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.2344
+    }
+   },
+   "in_silico_one_copy": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "one_copy_consistent",
+     "ratio": 0.511,
+     "gene_reads": 7359,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.24575
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "one_copy_consistent",
+     "ratio": 0.524,
+     "gene_reads": 5866,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.23445
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "one_copy_consistent",
+     "ratio": 0.538,
+     "gene_reads": 7845,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2316
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "one_copy_consistent",
+     "ratio": 0.521,
+     "gene_reads": 7300,
+     "gene_span": 59063,
+     "control_windows": 46,
+     "control_density": 0.2372
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "one_copy_consistent",
+     "ratio": 0.508,
+     "gene_reads": 33791,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.2344
+    }
+   }
+  },
+  "NA19430": {
+   "normal": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "two_copies_consistent",
+     "ratio": 1.012,
+     "gene_reads": 14026,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.23635
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "two_copies_consistent",
+     "ratio": 1.068,
+     "gene_reads": 11027,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.21615
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "two_copies_consistent",
+     "ratio": 1.032,
+     "gene_reads": 14172,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2183
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "two_copies_consistent",
+     "ratio": 1.034,
+     "gene_reads": 13537,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2216
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "two_copies_consistent",
+     "ratio": 1.003,
+     "gene_reads": 62385,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.21915
+    }
+   },
+   "in_silico_one_copy": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "one_copy_consistent",
+     "ratio": 0.504,
+     "gene_reads": 6983,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.23635
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "one_copy_consistent",
+     "ratio": 0.54,
+     "gene_reads": 5580,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.21615
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "one_copy_consistent",
+     "ratio": 0.499,
+     "gene_reads": 6855,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.2183
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "one_copy_consistent",
+     "ratio": 0.522,
+     "gene_reads": 6831,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2216
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "one_copy_consistent",
+     "ratio": 0.497,
+     "gene_reads": 30922,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.21915
+    }
+   }
+  },
+  "HG00125": {
+   "normal": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "two_copies_consistent",
+     "ratio": 1.011,
+     "gene_reads": 12587,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.21225
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "two_copies_consistent",
+     "ratio": 1.082,
+     "gene_reads": 10095,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.1954
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "two_copies_consistent",
+     "ratio": 1.049,
+     "gene_reads": 13066,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.1979
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "two_copies_consistent",
+     "ratio": 1.014,
+     "gene_reads": 12081,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2018
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "two_copies_consistent",
+     "ratio": 1.022,
+     "gene_reads": 57364,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.19765
+    }
+   },
+   "in_silico_one_copy": {
+    "HNF1B": {
+     "gene": "HNF1B",
+     "state": "one_copy_consistent",
+     "ratio": 0.497,
+     "gene_reads": 6186,
+     "gene_span": 58629,
+     "control_windows": 48,
+     "control_density": 0.21225
+    },
+    "WT1": {
+     "gene": "WT1",
+     "state": "one_copy_consistent",
+     "ratio": 0.545,
+     "gene_reads": 5091,
+     "gene_span": 47765,
+     "control_windows": 48,
+     "control_density": 0.1954
+    },
+    "DBT": {
+     "gene": "DBT",
+     "state": "one_copy_consistent",
+     "ratio": 0.529,
+     "gene_reads": 6581,
+     "gene_span": 62916,
+     "control_windows": 47,
+     "control_density": 0.1979
+    },
+    "LRIG2": {
+     "gene": "LRIG2",
+     "state": "one_copy_consistent",
+     "ratio": 0.499,
+     "gene_reads": 5946,
+     "gene_span": 59063,
+     "control_windows": 45,
+     "control_density": 0.2018
+    },
+    "GREB1L": {
+     "gene": "GREB1L",
+     "state": "one_copy_consistent",
+     "ratio": 0.512,
+     "gene_reads": 28740,
+     "gene_span": 283881,
+     "control_windows": 32,
+     "control_density": 0.19765
+    }
+   }
+  }
+ },
+ "summary": {
+  "genomes": 6,
+  "genes": 5,
+  "normal_two_copies": "30 of 30",
+  "in_silico_one_copy": "30 of 30"
+ }
+}

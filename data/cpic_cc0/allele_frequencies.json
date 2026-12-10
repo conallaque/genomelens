@@ -1,0 +1,4126 @@
+{
+ "provenance": {
+  "source": "https://api.cpicpgx.org/v1/allele (CPIC database; the summary row of each gene's CPIC allele frequency table)",
+  "license": "CC0 1.0 (CPIC data)",
+  "attribution": "Clinical Pharmacogenetics Implementation Consortium (CPIC), cpicpgx.org",
+  "retrieved": "2026-11-29",
+  "groups": [
+   "African American/Afro-Caribbean",
+   "American",
+   "Central/South Asian",
+   "East Asian",
+   "European",
+   "Latino",
+   "Near Eastern",
+   "Oceanian",
+   "Sub-Saharan African"
+  ],
+  "builder": "tools/builders/build_cpic_allele_frequencies.py",
+  "merged_genes": {
+   "CYP2B6": "2026-12-05"
+  }
+ },
+ "genes": {
+  "CYP2D6": {
+   "*1": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.21115738,
+     "American": 0.5164585,
+     "Central/South Asian": 0.29324096,
+     "East Asian": 0.25353962,
+     "European": 0.28500712,
+     "Latino": 0.36455274,
+     "Near Eastern": 0.24876314,
+     "Oceanian": 0.6170194,
+     "Sub-Saharan African": 0.15676576
+    }
+   },
+   "*10": {
+    "function": "Decreased function",
+    "activity": "0.25",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03816045,
+     "American": 0.01450025,
+     "Central/South Asian": 0.07559443,
+     "East Asian": 0.4284454,
+     "European": 0.01571283,
+     "Latino": 0.02629161,
+     "Near Eastern": 0.06769364,
+     "Oceanian": 0.05713253,
+     "Sub-Saharan African": 0.04862609
+    }
+   },
+   "*100": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.003
+    }
+   },
+   "*101": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.003
+    }
+   },
+   "*102": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0033
+    }
+   },
+   "*103": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0033
+    }
+   },
+   "*104": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0033
+    }
+   },
+   "*105": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.006
+    }
+   },
+   "*106": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.001,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.015
+    }
+   },
+   "*108": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.003,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*10x2": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00117077,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00585105,
+     "European": 0.00010682,
+     "Latino": 0.00166593,
+     "Near Eastern": 0.00225955,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*11": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00028528,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00014842,
+     "Latino": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*111": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.008,
+     "East Asian": 0.0,
+     "European": 0.004,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*112": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.002,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*113": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.008,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*114": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.00078629
+    }
+   },
+   "*117": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.004,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*119": {
+    "function": "Decreased function",
+    "activity": "0.25",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.001,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*12": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0006649,
+     "American": 0.0063913,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00013779,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.00210121
+    }
+   },
+   "*121": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.003,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*122": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.003,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*125": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.003,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.003
+    }
+   },
+   "*13": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00056272,
+     "American": 0.001,
+     "Central/South Asian": 0.00074228,
+     "East Asian": 0.00126152,
+     "European": 0.00091628,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*139": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.001,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*14": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00471394,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*144": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.001,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*146x2": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*149": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.001,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0026
+    }
+   },
+   "*15": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.00091304,
+     "Central/South Asian": 0.0,
+     "East Asian": 9.106e-05,
+     "European": 0.00048588,
+     "Latino": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.00230716
+    }
+   },
+   "*152": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*153": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*154": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*155": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00104
+    }
+   },
+   "*156": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Sub-Saharan African": 0.00104
+    }
+   },
+   "*157": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*158": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00208
+    }
+   },
+   "*159": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*160": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*161": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Sub-Saharan African": 0.00208
+    }
+   },
+   "*162": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*163": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Sub-Saharan African": 0.00052
+    }
+   },
+   "*17": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.16882424,
+     "American": 0.00526988,
+     "Central/South Asian": 0.0004806,
+     "East Asian": 9.344e-05,
+     "European": 0.00392167,
+     "Latino": 0.02326113,
+     "Near Eastern": 0.03097018,
+     "Oceanian": 0.00104139,
+     "Sub-Saharan African": 0.19355686
+    }
+   },
+   "*17x2": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00199773,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.00882658,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.002
+    }
+   },
+   "*18": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.00134861,
+     "European": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*19": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00031393,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.002224,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*1x2": {
+    "function": "Increased function",
+    "activity": "2.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0079748,
+     "American": 0.0259947,
+     "Central/South Asian": 0.00579371,
+     "East Asian": 0.00335436,
+     "European": 0.00824279,
+     "Latino": 0.01509196,
+     "Near Eastern": 0.03148231,
+     "Oceanian": 0.11888625,
+     "Sub-Saharan African": 0.00577889
+    }
+   },
+   "*1x\u22653": {
+    "function": "Increased function",
+    "activity": "\u22653.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.001,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00068731,
+     "Latino": 0.0005,
+     "Sub-Saharan African": 0.002
+    }
+   },
+   "*2": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.15468602,
+     "American": 0.217449,
+     "Central/South Asian": 0.27445427,
+     "East Asian": 0.1191732,
+     "European": 0.18536054,
+     "Latino": 0.22684056,
+     "Near Eastern": 0.19004925,
+     "Oceanian": 0.0611197,
+     "Sub-Saharan African": 0.1738963
+    }
+   },
+   "*20": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00011438,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*21": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0035357,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*22": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.003,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*23": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*24": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*25": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0
+    }
+   },
+   "*26": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0
+    }
+   },
+   "*27": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.003,
+     "American": 0.003,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00056962,
+     "European": 0.0,
+     "Near Eastern": 0.007,
+     "Sub-Saharan African": 0.00335424
+    }
+   },
+   "*28": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.00093191,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00021425,
+     "European": 0.0042132,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*29": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.08743822,
+     "American": 0.00201744,
+     "Central/South Asian": 0.00160652,
+     "East Asian": 9.79e-05,
+     "European": 0.00104642,
+     "Latino": 0.01524781,
+     "Near Eastern": 0.00775602,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.10825595
+    }
+   },
+   "*29x2": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00109994,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.00018922,
+     "Sub-Saharan African": 0.003
+    }
+   },
+   "*2x2": {
+    "function": "Increased function",
+    "activity": "2.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01866399,
+     "American": 0.00605596,
+     "Central/South Asian": 0.00691257,
+     "East Asian": 0.00458953,
+     "European": 0.00850955,
+     "Latino": 0.0118362,
+     "Near Eastern": 0.03314872,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.01858217
+    }
+   },
+   "*2x\u22653": {
+    "function": "Increased function",
+    "activity": "\u22653.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.001,
+     "European": 0.001,
+     "Latino": 0.0005,
+     "Sub-Saharan African": 0.003
+    }
+   },
+   "*3": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0032822,
+     "American": 0.00065498,
+     "Central/South Asian": 0.00129862,
+     "East Asian": 5.562e-05,
+     "European": 0.01592272,
+     "Latino": 0.00717936,
+     "Near Eastern": 0.00434911,
+     "Oceanian": 0.00104046,
+     "Sub-Saharan African": 0.00096987
+    }
+   },
+   "*30": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*31": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.006,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00147651,
+     "Latino": 0.007475,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*32": {
+    "function": "Decreased function",
+    "activity": "0.25",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.002,
+     "East Asian": 0.0,
+     "European": 0.003,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.00043858
+    }
+   },
+   "*33": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0022216,
+     "Central/South Asian": 0.002,
+     "East Asian": 0.00021425,
+     "European": 0.00950733,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*34": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00889085,
+     "European": 0.01074472,
+     "Latino": 0.0005,
+     "Oceanian": 0.0018,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*35": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00886713,
+     "American": 0.01133529,
+     "Central/South Asian": 0.00826797,
+     "East Asian": 0.00050363,
+     "European": 0.05468046,
+     "Latino": 0.02658329,
+     "Near Eastern": 0.02218526,
+     "Oceanian": 0.00369191,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*35x2": {
+    "function": "Increased function",
+    "activity": "2.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 9.041e-05,
+     "American": 0.00020282,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00057485,
+     "Latino": 0.00093648,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*36": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0052317,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.01139585,
+     "European": 0.00017518,
+     "Latino": 0.002,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.004
+    }
+   },
+   "*36x2": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 9.23e-05,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00405243,
+     "European": 0.0,
+     "Latino": 0.0005,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*37": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*38": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*39": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.02006691,
+     "American": 0.001,
+     "Central/South Asian": 0.00339219,
+     "East Asian": 0.00564425,
+     "European": 0.01401003,
+     "Latino": 0.008,
+     "Near Eastern": 0.02684444,
+     "Oceanian": 0.0063142,
+     "Sub-Saharan African": 0.00080621
+    }
+   },
+   "*3x2": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "European": 0.0001,
+     "Latino": 0.0005
+    }
+   },
+   "*4": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.04811143,
+     "American": 0.10194215,
+     "Central/South Asian": 0.08956774,
+     "East Asian": 0.00526933,
+     "European": 0.1848476,
+     "Latino": 0.12051356,
+     "Near Eastern": 0.11405941,
+     "Oceanian": 0.0177978,
+     "Sub-Saharan African": 0.02867609
+    }
+   },
+   "*40": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00464241,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00069944,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.01384549
+    }
+   },
+   "*41": {
+    "function": "Decreased function",
+    "activity": "0.25",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03708698,
+     "American": 0.02709557,
+     "Central/South Asian": 0.11927969,
+     "East Asian": 0.02317245,
+     "European": 0.09237511,
+     "Latino": 0.05101563,
+     "Near Eastern": 0.15358411,
+     "Oceanian": 0.03243568,
+     "Sub-Saharan African": 0.04493265
+    }
+   },
+   "*41x2": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00059508,
+     "American": 0.0,
+     "Central/South Asian": 0.00049214,
+     "East Asian": 0.00022747,
+     "European": 0.00033715,
+     "Latino": 8.218e-05,
+     "Near Eastern": 0.00438126,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.00042204
+    }
+   },
+   "*42": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00366469,
+     "American": 0.0,
+     "Central/South Asian": 0.00077315,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*43": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00639725,
+     "American": 0.0,
+     "Central/South Asian": 0.01,
+     "East Asian": 0.000383,
+     "European": 0.00058935,
+     "Near Eastern": 0.003,
+     "Oceanian": 0.002,
+     "Sub-Saharan African": 0.01006659
+    }
+   },
+   "*43x2": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.001,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*44": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.00041258,
+     "European": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*45": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.05011446,
+     "American": 0.003,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.03813595
+    }
+   },
+   "*45x2": {
+    "function": "Increased function",
+    "activity": "2.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00109548,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*46": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01073824,
+     "American": 0.001,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.003,
+     "Sub-Saharan African": 0.00421587
+    }
+   },
+   "*47": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.00039379,
+     "Near Eastern": 0.0
+    }
+   },
+   "*48": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "East Asian": 0.00024301,
+     "Near Eastern": 0.0
+    }
+   },
+   "*49": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00991149,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*4x2": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.02670088,
+     "American": 0.00106764,
+     "Central/South Asian": 0.00047151,
+     "East Asian": 0.0,
+     "European": 0.00655075,
+     "Latino": 0.0040316,
+     "Near Eastern": 0.00324111,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.01960993
+    }
+   },
+   "*4x\u22653": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.001,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*5": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0541946,
+     "American": 0.01643337,
+     "Central/South Asian": 0.04175978,
+     "East Asian": 0.0482394,
+     "European": 0.02948247,
+     "Latino": 0.02915789,
+     "Near Eastern": 0.0182356,
+     "Oceanian": 0.03483003,
+     "Sub-Saharan African": 0.06219285
+    }
+   },
+   "*50": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00039792,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*51": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.00048686,
+     "Near Eastern": 0.0
+    }
+   },
+   "*52": {
+    "function": "Decreased function",
+    "activity": "0.25",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00168934,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.00129888
+    }
+   },
+   "*53": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "East Asian": 0.00019959,
+     "Latino": 0.005,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*54": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00044023,
+     "European": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*55": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00019959,
+     "Near Eastern": 0.0
+    }
+   },
+   "*56": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00157484,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00080939,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.002
+    }
+   },
+   "*58": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00122973,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*59": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.001,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0037196,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*6": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00288875,
+     "American": 0.00250189,
+     "Central/South Asian": 0.00040184,
+     "East Asian": 0.00015815,
+     "European": 0.01119706,
+     "Latino": 0.00511026,
+     "Near Eastern": 0.00543274,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*60": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.00144834,
+     "Near Eastern": 0.0
+    }
+   },
+   "*61": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0
+    }
+   },
+   "*63": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.00028595
+    }
+   },
+   "*64": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*65": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.02952905,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*68": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.001,
+     "Central/South Asian": 0.001,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*69": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.002,
+     "East Asian": 0.01000791,
+     "European": 0.001,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*6x2": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 6.78e-05,
+     "American": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.00011036,
+     "Near Eastern": 0.0
+    }
+   },
+   "*7": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00024892,
+     "American": 0.00307182,
+     "Central/South Asian": 0.00730794,
+     "East Asian": 7.391e-05,
+     "European": 0.00051164,
+     "Latino": 0.0,
+     "Near Eastern": 0.00286119,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*70": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*71": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00206976,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.04266667,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*73": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.00227343
+    }
+   },
+   "*74": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.00137108
+    }
+   },
+   "*75": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.00029222
+    }
+   },
+   "*8": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.00101205,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00022451,
+     "Latino": 0.0,
+     "Near Eastern": 0.0,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*82": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.00941936,
+     "Central/South Asian": 0.0008959,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.021,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*84": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.003,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.001
+    }
+   },
+   "*85": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.0
+    }
+   },
+   "*86": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.02138737,
+     "East Asian": 0.00019414,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*9": {
+    "function": "Decreased function",
+    "activity": "0.25",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00433138,
+     "American": 0.0070595,
+     "Central/South Asian": 0.00187891,
+     "East Asian": 0.00173757,
+     "European": 0.02754178,
+     "Latino": 0.01550051,
+     "Near Eastern": 0.00380289,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*99": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.002,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*9x2": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00011177,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   }
+  },
+  "CYP2C19": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.54676163,
+     "American": 0.7921841,
+     "Central/South Asian": 0.543626,
+     "East Asian": 0.59554905,
+     "European": 0.62514144,
+     "Latino": 0.7165527,
+     "Near Eastern": 0.67225105,
+     "Oceanian": 0.18709892,
+     "Sub-Saharan African": 0.55150676
+    }
+   },
+   "*10": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00326724,
+     "East Asian": 0.00010471,
+     "European": 0.0,
+     "Latino": 0.00123985,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*11": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*12": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0011203,
+     "East Asian": 0.00010881,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*13": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.012,
+     "East Asian": 0.00011505,
+     "European": 0.00223644,
+     "Latino": 0.004,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*14": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "East Asian": 0.00011452,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*15": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.014,
+     "East Asian": 0.00135898,
+     "European": 0.002,
+     "Latino": 0.004,
+     "Sub-Saharan African": 0.05288235
+    }
+   },
+   "*16": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "*17": {
+    "function": "Increased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.2072274,
+     "American": 0.08608019,
+     "Central/South Asian": 0.17077276,
+     "East Asian": 0.02054133,
+     "European": 0.2154386,
+     "Latino": 0.16655846,
+     "Near Eastern": 0.1914227,
+     "Oceanian": 0.057,
+     "Sub-Saharan African": 0.17333587
+    }
+   },
+   "*18": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.01986781
+    }
+   },
+   "*19": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00019673
+    }
+   },
+   "*2": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.18149492,
+     "American": 0.12136532,
+     "Central/South Asian": 0.269916,
+     "East Asian": 0.28352264,
+     "European": 0.14685704,
+     "Latino": 0.1041875,
+     "Near Eastern": 0.11984708,
+     "Oceanian": 0.6095202,
+     "Sub-Saharan African": 0.15684253
+    }
+   },
+   "*22": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "*23": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00056673
+    }
+   },
+   "*24": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00018713
+    }
+   },
+   "*25": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00018713
+    }
+   },
+   "*26": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0
+    }
+   },
+   "*28": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0,
+     "Sub-Saharan African": 0.0037037
+    }
+   },
+   "*29": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00017527
+    }
+   },
+   "*3": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00275676,
+     "American": 0.0003517,
+     "Central/South Asian": 0.01568524,
+     "East Asian": 0.07247335,
+     "European": 0.00161807,
+     "Latino": 0.00082842,
+     "Near Eastern": 0.01647916,
+     "Oceanian": 0.14638089,
+     "Sub-Saharan African": 0.00266773
+    }
+   },
+   "*30": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0001944
+    }
+   },
+   "*31": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0001944
+    }
+   },
+   "*32": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00017527
+    }
+   },
+   "*33": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.00017527
+    }
+   },
+   "*34": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0
+    }
+   },
+   "*35": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01590446,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.03209951
+    }
+   },
+   "*4": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 1.871e-05,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00017735,
+     "European": 0.00235975,
+     "Latino": 0.00052029,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*5": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00322524,
+     "European": 2.877e-05,
+     "Latino": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00056004,
+     "European": 0.00030024,
+     "Latino": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00011377,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*8": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0011203,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00335938,
+     "Latino": 0.00127389,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*9": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01434705,
+     "East Asian": 0.00011505,
+     "European": 0.00066026,
+     "Latino": 0.00083893,
+     "Sub-Saharan African": 0.02696154
+    }
+   }
+  },
+  "CYP2C9": {
+   "*1": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.8710129,
+     "American": 0.9118648,
+     "Central/South Asian": 0.7721189,
+     "East Asian": 0.91534376,
+     "European": 0.79275,
+     "Latino": 0.86221933,
+     "Near Eastern": 0.7818267,
+     "Oceanian": 0.95511305,
+     "Sub-Saharan African": 0.7255106
+    }
+   },
+   "*10": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*11": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01386096,
+     "American": 0.00280407,
+     "Central/South Asian": 0.00104294,
+     "East Asian": 0.00029317,
+     "European": 0.00164439,
+     "Latino": 0.00290185,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.02568564
+    }
+   },
+   "*12": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00041809,
+     "Near Eastern": 0.001,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*13": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0033167,
+     "Near Eastern": 0.0
+    }
+   },
+   "*14": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00033588,
+     "Near Eastern": 0.001
+    }
+   },
+   "*15": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0
+    }
+   },
+   "*16": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00187762
+    }
+   },
+   "*19": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.00047687
+    }
+   },
+   "*2": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.02243724,
+     "American": 0.03340241,
+     "Central/South Asian": 0.11379695,
+     "East Asian": 0.00212568,
+     "European": 0.1273007,
+     "Latino": 0.07625658,
+     "Near Eastern": 0.12977302,
+     "Oceanian": 0.02931095,
+     "Sub-Saharan African": 0.01311459
+    }
+   },
+   "*20": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*21": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0001,
+     "Latino": 0.0003,
+     "Near Eastern": 0.0
+    }
+   },
+   "*23": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00021194
+    }
+   },
+   "*24": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*25": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.002
+    }
+   },
+   "*26": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.002
+    }
+   },
+   "*27": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.00161769
+    }
+   },
+   "*28": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.002
+    }
+   },
+   "*29": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00220817
+    }
+   },
+   "*3": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01350592,
+     "American": 0.03005451,
+     "Central/South Asian": 0.10985958,
+     "East Asian": 0.03761669,
+     "European": 0.07554484,
+     "Latino": 0.0401567,
+     "Near Eastern": 0.08251466,
+     "Oceanian": 0.01557597,
+     "Sub-Saharan African": 0.01115545
+    }
+   },
+   "*30": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00155988
+    }
+   },
+   "*31": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "East Asian": 0.00160301
+    }
+   },
+   "*33": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "East Asian": 0.00065227,
+     "Near Eastern": 0.001
+    }
+   },
+   "*34": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "East Asian": 0.00021194
+    }
+   },
+   "*36": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Near Eastern": 0.0
+    }
+   },
+   "*37": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*39": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*4": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.00117547,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*41": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*42": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.01,
+     "European": 0.0,
+     "Latino": 0.0001,
+     "Near Eastern": 0.00054535
+    }
+   },
+   "*43": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0001,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*44": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0003,
+     "Near Eastern": 0.0
+    }
+   },
+   "*45": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0002,
+     "European": 0.0002,
+     "Latino": 0.0005,
+     "Near Eastern": 0.0
+    }
+   },
+   "*46": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*47": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*48": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*5": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01162691,
+     "American": 0.00149131,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00017448,
+     "Latino": 0.00871987,
+     "Near Eastern": 0.00052267,
+     "Sub-Saharan African": 0.01032584
+    }
+   },
+   "*52": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*55": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0104,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*56": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*58": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*6": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00852138,
+     "American": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00028026,
+     "Latino": 0.00097505,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.00880176
+    }
+   },
+   "*60": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*62": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0001,
+     "Latino": 0.0001,
+     "Near Eastern": 0.0
+    }
+   },
+   "*63": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0005,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*66": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0008,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*67": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0002,
+     "European": 0.0,
+     "Latino": 0.0001,
+     "Near Eastern": 0.0
+    }
+   },
+   "*7": {
+    "function": "Uncertain function",
+    "activity": "n/a",
+    "frequency": {
+     "Near Eastern": 0.0
+    }
+   },
+   "*72": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*73": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0004,
+     "European": 0.0001,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*75": {
+    "function": "Unknown function",
+    "activity": "n/a",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.0
+    }
+   },
+   "*8": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.05903466,
+     "American": 0.02038286,
+     "Central/South Asian": 0.0009816,
+     "East Asian": 0.00373066,
+     "European": 0.00180533,
+     "Latino": 0.00737064,
+     "Near Eastern": 0.00064213,
+     "Sub-Saharan African": 0.07584687
+    }
+   },
+   "*9": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.1295592
+    }
+   }
+  },
+  "CYP3A5": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.4528548,
+     "Central/South Asian": 0.32672024,
+     "East Asian": 0.25355196,
+     "European": 0.07410407,
+     "Latino": 0.17279238,
+     "Near Eastern": 0.12194192,
+     "Sub-Saharan African": 0.47940862
+    }
+   },
+   "*3": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.31597915,
+     "Central/South Asian": 0.67327976,
+     "East Asian": 0.7457923,
+     "European": 0.9243815,
+     "Latino": 0.7651353,
+     "Near Eastern": 0.83611745,
+     "Sub-Saharan African": 0.24094562
+    }
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.11116607,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00065574,
+     "European": 0.00151446,
+     "Latino": 0.03705401,
+     "Near Eastern": 0.03808558,
+     "Sub-Saharan African": 0.19323565
+    }
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.12,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.02501835,
+     "Near Eastern": 0.00385505,
+     "Sub-Saharan African": 0.08641013
+    }
+   }
+  },
+  "TPMT": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.92341334,
+     "Central/South Asian": 0.9813701,
+     "East Asian": 0.979625,
+     "European": 0.9534313,
+     "Latino": 0.94345534,
+     "Near Eastern": 0.96561086,
+     "Sub-Saharan African": 0.9214915
+    }
+   },
+   "*11": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "European": 0.00024326
+    }
+   },
+   "*12": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 5.31e-05,
+     "Latino": 8.733e-05
+    }
+   },
+   "*14": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*15": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 4.567e-05,
+     "Latino": 0.0
+    }
+   },
+   "*16": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0005212,
+     "East Asian": 0.00020803,
+     "European": 0.00101429,
+     "Latino": 5.819e-05
+    }
+   },
+   "*17": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "European": 0.0004
+    }
+   },
+   "*18": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.151e-05,
+     "Latino": 0.0
+    }
+   },
+   "*2": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00530667,
+     "Central/South Asian": 0.00022538,
+     "East Asian": 8.49e-05,
+     "European": 0.00205849,
+     "Latino": 0.00345794,
+     "Near Eastern": 0.00719425,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*20": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 5.134e-05,
+     "Latino": 0.0
+    }
+   },
+   "*21": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 5.823e-05,
+     "Latino": 0.0
+    }
+   },
+   "*22": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "European": 0.0
+    }
+   },
+   "*23": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 2.624e-05,
+     "Latino": 0.0
+    }
+   },
+   "*24": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0328,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 2.635e-05,
+     "Latino": 0.001137
+    }
+   },
+   "*25": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "European": 0.0001
+    }
+   },
+   "*26": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0003479,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "*29": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0002899,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "*30": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.493e-05,
+     "Latino": 0.0001489
+    }
+   },
+   "*31": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 7.46e-06,
+     "Latino": 0.0
+    }
+   },
+   "*32": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 2.989e-05,
+     "Latino": 0.0
+    }
+   },
+   "*33": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 3.256e-05,
+     "East Asian": 0.0,
+     "European": 3.938e-05,
+     "Latino": 8.729e-05
+    }
+   },
+   "*34": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0005848,
+     "East Asian": 0.0,
+     "European": 7.47e-06,
+     "Latino": 0.0
+    }
+   },
+   "*37": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 3.732e-05,
+     "Latino": 8.934e-05
+    }
+   },
+   "*38": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0004059,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "*39": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.000106,
+     "European": 6.56e-06,
+     "Latino": 0.0
+    }
+   },
+   "*3A": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.008,
+     "Central/South Asian": 0.00422457,
+     "East Asian": 0.000306,
+     "European": 0.03384043,
+     "Latino": 0.04172711,
+     "Near Eastern": 0.01306931,
+     "Sub-Saharan African": 0.00162359
+    }
+   },
+   "*3B": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.00173087,
+     "East Asian": 0.0,
+     "European": 0.00283418,
+     "Latino": 0.0023829,
+     "Near Eastern": 0.00472109,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*3C": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.024,
+     "Central/South Asian": 0.01121676,
+     "East Asian": 0.01636903,
+     "European": 0.00492183,
+     "Latino": 0.00582881,
+     "Near Eastern": 0.00940448,
+     "Sub-Saharan African": 0.05288489
+    }
+   },
+   "*4": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 5.889e-05,
+     "Latino": 0.0
+    }
+   },
+   "*40": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 5.903e-05,
+     "Latino": 0.0002034
+    }
+   },
+   "*5": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0,
+     "European": 0.0
+    }
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00220423,
+     "European": 0.0,
+     "Latino": 2.916e-05
+    }
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.597e-05,
+     "Latino": 0.0
+    }
+   },
+   "*8": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00648,
+     "Central/South Asian": 9.376e-05,
+     "East Asian": 0.0,
+     "European": 0.00010455,
+     "Latino": 0.001191,
+     "Sub-Saharan African": 0.024
+    }
+   },
+   "*9": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00055538,
+     "Latino": 0.0001163,
+     "Sub-Saharan African": 0.0
+    }
+   }
+  },
+  "NUDT15": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.93002415,
+     "East Asian": 0.87874174,
+     "European": 0.9931303,
+     "Latino": 0.93638057
+    }
+   },
+   "*2": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.035,
+     "European": 0.0,
+     "Latino": 0.0365
+    }
+   },
+   "*3": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.067,
+     "East Asian": 0.0605,
+     "European": 0.002,
+     "Latino": 0.0075
+    }
+   },
+   "*4": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 3.269e-05,
+     "East Asian": 0.00111287,
+     "European": 3.285e-05,
+     "Latino": 0.01786
+    }
+   },
+   "*5": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0004482,
+     "East Asian": 0.01108,
+     "European": 7.79e-06,
+     "Latino": 0.0
+    }
+   },
+   "*6": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.002,
+     "East Asian": 0.013,
+     "European": 0.003,
+     "Latino": 0.0015
+    }
+   },
+   "*7": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0005654,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "*9": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.00049494,
+     "East Asian": 0.0,
+     "European": 0.00182904,
+     "Latino": 0.00025941
+    }
+   }
+  },
+  "SLCO1B1": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.23000002,
+     "American": 0.37,
+     "Central/South Asian": 0.46972018,
+     "East Asian": 0.25522262,
+     "European": 0.4027496,
+     "Near Eastern": 0.49,
+     "Oceanian": 0.33999997,
+     "Sub-Saharan African": 0.17130345
+    }
+   },
+   "*14": {
+    "function": "Increased function",
+    "activity": null,
+    "frequency": {
+     "European": 0.135571,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*15": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01,
+     "American": 0.24,
+     "Central/South Asian": 0.06517068,
+     "East Asian": 0.12453574,
+     "European": 0.15017298,
+     "Near Eastern": 0.15,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.02793448
+    }
+   },
+   "*16": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00450321,
+     "European": 0.00057183
+    }
+   },
+   "*20": {
+    "function": "Increased function",
+    "activity": null,
+    "frequency": {
+     "European": 0.03739276
+    }
+   },
+   "*23": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0001,
+     "East Asian": 0.0,
+     "European": 0.0001
+    }
+   },
+   "*26": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0003,
+     "European": 0.0002
+    }
+   },
+   "*27": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "East Asian": 0.0
+    }
+   },
+   "*34": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0
+    }
+   },
+   "*36": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0
+    }
+   },
+   "*37": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.76,
+     "American": 0.39,
+     "Central/South Asian": 0.46023798,
+     "East Asian": 0.6147381,
+     "European": 0.25273752,
+     "Near Eastern": 0.31,
+     "Oceanian": 0.66,
+     "Sub-Saharan African": 0.80076206
+    }
+   },
+   "*41": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0001
+    }
+   },
+   "*5": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "American": 0.0,
+     "Central/South Asian": 0.00447115,
+     "East Asian": 0.00100032,
+     "European": 0.02040433,
+     "Near Eastern": 0.05,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*6": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0
+    }
+   },
+   "*8": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0
+    }
+   }
+  },
+  "UGT1A1": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03087449,
+     "Central/South Asian": 0.5409231,
+     "East Asian": 0.7056254,
+     "European": 0.36072147,
+     "Latino": 0.20571208,
+     "Near Eastern": 0.6801109,
+     "Oceanian": 0.95679015,
+     "Sub-Saharan African": 0.4930486
+    }
+   },
+   "*28": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.37335765,
+     "Central/South Asian": 0.41421428,
+     "East Asian": 0.14802907,
+     "European": 0.31647462,
+     "Latino": 0.4,
+     "Near Eastern": 0.30762586,
+     "Oceanian": 0.04320988,
+     "Sub-Saharan African": 0.40004247
+    }
+   },
+   "*36": {
+    "function": "Increased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.08445255,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Near Eastern": 0.00793302,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.06983955
+    }
+   },
+   "*37": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0570073,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00068587,
+     "Latino": 0.0,
+     "Near Eastern": 0.00433025,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.03706937
+    }
+   },
+   "*6": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00398693,
+     "Central/South Asian": 0.04486263,
+     "East Asian": 0.1463455,
+     "European": 0.00787276,
+     "Latino": 0.0115562,
+     "Near Eastern": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*80": {
+    "function": "Unknown function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.4503211,
+     "European": 0.31424528,
+     "Latino": 0.3827317
+    }
+   }
+  },
+  "DPYD": {
+   "c.1003G>T (*11)": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0001,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "c.1024G>A": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00310828,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1108A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0002828,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1129-5923C>G, c.1236G>A (HapB3)": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00310828,
+     "Central/South Asian": 0.01965849,
+     "East Asian": 0.0,
+     "European": 0.02373559,
+     "Latino": 0.00592507,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1180C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0001
+    }
+   },
+   "c.1181G>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.328e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.00089683
+    }
+   },
+   "c.1218G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.06372611,
+     "Central/South Asian": 0.00017881,
+     "East Asian": 0.0,
+     "European": 0.00028321,
+     "Latino": 0.0022634,
+     "Sub-Saharan African": 0.08245437
+    }
+   },
+   "c.1260T>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00055446,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1278G>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.1294G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0001
+    }
+   },
+   "c.1314T>G": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00068351,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1349C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 8.889e-05,
+     "Sub-Saharan African": 0.00389286
+    }
+   },
+   "c.1358C>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00305732,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.00201786
+    }
+   },
+   "c.1371C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01582802,
+     "Central/South Asian": 8.936e-05,
+     "East Asian": 0.0,
+     "European": 0.000177,
+     "Latino": 0.00071321,
+     "Sub-Saharan African": 0.02069444
+    }
+   },
+   "c.1403C>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 3.962e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1475C>T": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0002,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "c.1519G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.1543G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 9.1e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.1577C>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.00033905,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1601G>A (*4)": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00971338,
+     "Central/South Asian": 0.00859523,
+     "East Asian": 0.0,
+     "European": 0.01976039,
+     "Latino": 0.00943876,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1615G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00310828,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.337e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.00410119
+    }
+   },
+   "c.1627A>G (*5)": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.14005096,
+     "Central/South Asian": 0.09372777,
+     "East Asian": 0.25466427,
+     "European": 0.19492984,
+     "Latino": 0.3070716,
+     "Sub-Saharan African": 0.157875
+    }
+   },
+   "c.1679T>G (*13)": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00055783,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1682G>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0001,
+     "East Asian": 0.0,
+     "European": 1.374e-05,
+     "Latino": 0.0001
+    }
+   },
+   "c.1774C>T": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0015736,
+     "European": 1.328e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1775G>A": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "c.1777G>A": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.1796T>C": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 9.099e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.1896T>C": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03187898,
+     "Central/South Asian": 0.03587631,
+     "East Asian": 0.12373856,
+     "European": 0.03787994,
+     "Latino": 0.08113257,
+     "Sub-Saharan African": 0.00797024
+    }
+   },
+   "c.1905+1G>A (*2A)": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00310828,
+     "Central/South Asian": 0.00507619,
+     "East Asian": 0.0,
+     "European": 0.00791732,
+     "Latino": 0.00078299,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1905C>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 5.498e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.1906A>C": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0002
+    }
+   },
+   "c.1990G>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "c.2021G>A": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "c.2161G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 8.941e-05,
+     "East Asian": 0.0,
+     "European": 0.00019466,
+     "Latino": 0.00023592,
+     "Sub-Saharan African": 0.00098214
+    }
+   },
+   "c.2186C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.2194G>A (*6)": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.016,
+     "Central/South Asian": 0.09505568,
+     "East Asian": 0.01824906,
+     "European": 0.04496393,
+     "Latino": 0.027319,
+     "Sub-Saharan African": 0.02695635
+    }
+   },
+   "c.2195T>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.00192857
+    }
+   },
+   "c.2279C>T": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.00602968,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2303C>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00181623,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2336C>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00102118,
+     "European": 1.328e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2482G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 8.912e-05,
+     "East Asian": 0.0,
+     "European": 0.00011319,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2582A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.00029062,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2623A>C": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.00028226,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2639G>T": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0007,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0
+    }
+   },
+   "c.2656C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.001,
+     "East Asian": 0.0001,
+     "European": 0.00036403,
+     "Latino": 0.0001
+    }
+   },
+   "c.2657G>A (*9B)": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.00016494,
+     "East Asian": 0.0003238,
+     "European": 1.337e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2846A>T": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00310828,
+     "Central/South Asian": 0.00064043,
+     "East Asian": 0.0,
+     "European": 0.00374003,
+     "Latino": 0.00208886,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2872A>G": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.2915A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00922293,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 8.925e-05,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.295_298delTCAT (*7)": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.00018195,
+     "Latino": 0.0001
+    }
+   },
+   "c.2977C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.00051545,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.2978T>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.00192857
+    }
+   },
+   "c.3049G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.3061G>C": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0001,
+     "East Asian": 0.0,
+     "European": 9.099e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.3067C>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.04461784,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.328e-05,
+     "Latino": 0.00089275,
+     "Sub-Saharan African": 0.0348254
+    }
+   },
+   "c.313G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.343A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.374e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.451A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0003573,
+     "European": 1.328e-05,
+     "Latino": 0.01117442,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.46C>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.374e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.496A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03187898,
+     "Central/South Asian": 0.08516744,
+     "East Asian": 0.01556205,
+     "European": 0.11037259,
+     "Latino": 0.03626065,
+     "Sub-Saharan African": 0.03082738
+    }
+   },
+   "c.525G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 8.11e-05,
+     "European": 0.0,
+     "Latino": 0.00014511,
+     "Sub-Saharan African": 0.00196429
+    }
+   },
+   "c.557A>G": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01233121,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 8.855e-05,
+     "Latino": 0.00121392,
+     "Sub-Saharan African": 0.02591468
+    }
+   },
+   "c.601A>C": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 4.094e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.62G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 3.731e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.632A>G": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.703C>T (*8)": {
+    "function": "No function",
+    "activity": "0.0",
+    "frequency": {
+     "Central/South Asian": 0.0002,
+     "East Asian": 0.0,
+     "European": 9.098e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.775A>G": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00305732,
+     "Central/South Asian": 0.00688049,
+     "East Asian": 0.0,
+     "European": 0.01530365,
+     "Latino": 0.00731451,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "c.85T>C (*9A)": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.42713377,
+     "Central/South Asian": 0.25525716,
+     "East Asian": 0.07632831,
+     "European": 0.22749932,
+     "Latino": 0.20892397,
+     "Sub-Saharan African": 0.4464008
+    }
+   },
+   "c.868A>G": {
+    "function": "Decreased function",
+    "activity": "0.5",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.00033667,
+     "Sub-Saharan African": 0.00201786
+    }
+   },
+   "c.929T>C": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.934C>T": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 1.365e-05,
+     "Latino": 0.0
+    }
+   },
+   "c.967G>A": {
+    "function": "Normal function",
+    "activity": "1.0",
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.00017882,
+     "East Asian": 0.0,
+     "European": 4.17e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   }
+  },
+  "CYP2B6": {
+   "*1": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.41346413,
+     "Central/South Asian": 0.6084849,
+     "East Asian": 0.64004594,
+     "European": 0.49070138,
+     "Latino": 0.49736506,
+     "Near Eastern": 0.476,
+     "Oceanian": 0.34000003,
+     "Sub-Saharan African": 0.31465185
+    }
+   },
+   "*11": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00246647,
+     "Central/South Asian": 0.00219353,
+     "East Asian": 0.0,
+     "European": 0.00301384,
+     "Latino": 0.00168109,
+     "Sub-Saharan African": 0.07092764
+    }
+   },
+   "*12": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 6.631e-05,
+     "Latino": 0.00054104,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*14": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.00274416,
+     "East Asian": 0.0,
+     "European": 0.00508763,
+     "Latino": 0.00168181,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*15": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 9.348e-05,
+     "East Asian": 0.0,
+     "European": 0.00692315,
+     "Latino": 0.0016142,
+     "Sub-Saharan African": 0.0145351
+    }
+   },
+   "*17": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.071,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0126
+    }
+   },
+   "*18": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03296694,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.01461039,
+     "Sub-Saharan African": 0.05768421
+    }
+   },
+   "*19": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "Sub-Saharan African": 0.016
+    }
+   },
+   "*2": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.03103093,
+     "Central/South Asian": 0.041,
+     "East Asian": 0.04582327,
+     "European": 0.04917699,
+     "Latino": 0.044,
+     "Near Eastern": 0.039,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.031
+    }
+   },
+   "*20": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "Sub-Saharan African": 0.016
+    }
+   },
+   "*21": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 0.0,
+     "East Asian": 0.0,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.01272973
+    }
+   },
+   "*22": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.011,
+     "European": 0.014,
+     "Sub-Saharan African": 0.031
+    }
+   },
+   "*23": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "Central/South Asian": 4.301e-05,
+     "East Asian": 0.00206349,
+     "European": 5.516e-05,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*27": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "East Asian": 0.008,
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.006
+    }
+   },
+   "*28": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "European": 0.0,
+     "Latino": 0.0,
+     "Sub-Saharan African": 0.006
+    }
+   },
+   "*3": {
+    "function": "Uncertain function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.00225926,
+     "Central/South Asian": 0.00244089,
+     "East Asian": 0.0,
+     "European": 0.00213266,
+     "Latino": 0.00184424,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*31": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 7.47e-06,
+     "Latino": 0.0
+    }
+   },
+   "*32": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "Central/South Asian": 0.0,
+     "European": 0.0,
+     "Latino": 2.978e-05
+    }
+   },
+   "*4": {
+    "function": "Increased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.01029897,
+     "Central/South Asian": 0.099,
+     "East Asian": 0.0841915,
+     "European": 0.04087103,
+     "Latino": 0.10623067,
+     "Near Eastern": 0.104,
+     "Oceanian": 0.0,
+     "Sub-Saharan African": 0.0
+    }
+   },
+   "*5": {
+    "function": "Normal function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.06206186,
+     "East Asian": 0.011,
+     "European": 0.11547839,
+     "Latino": 0.03810543,
+     "Near Eastern": 0.024,
+     "Oceanian": 0.02,
+     "Sub-Saharan African": 0.02
+    }
+   },
+   "*6": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.31696695,
+     "Central/South Asian": 0.185,
+     "East Asian": 0.17446446,
+     "European": 0.23297834,
+     "Latino": 0.21163164,
+     "Near Eastern": 0.231,
+     "Oceanian": 0.62,
+     "Sub-Saharan African": 0.37487158
+    }
+   },
+   "*7": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0,
+     "East Asian": 0.0,
+     "European": 0.02480769,
+     "Latino": 0.008,
+     "Near Eastern": 0.024,
+     "Oceanian": 0.01,
+     "Sub-Saharan African": 0.016
+    }
+   },
+   "*8": {
+    "function": "No function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.0
+    }
+   },
+   "*9": {
+    "function": "Decreased function",
+    "activity": null,
+    "frequency": {
+     "African American/Afro-Caribbean": 0.04648454,
+     "Central/South Asian": 0.059,
+     "East Asian": 0.03441133,
+     "European": 0.0147,
+     "Latino": 0.07266471,
+     "Near Eastern": 0.102,
+     "Oceanian": 0.01
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,620 @@
+{
+ "_about": "Curation decisions applied by tools/build_allergy_registry.py on top of the research entries in docs/research/allergy/entries/. Every decision that is not a field copied from a research entry lives here, so it can be reviewed in one place. Gene-screen trait patterns are matched against ClinVar condition names. trait_unspecified admits a ClinVar record with no named condition, only for genes with a single relevant disease. catalog_verified (owner-approved 2026-10-14): a GWAS-catalog-sourced effect allele is read once its GWAS Catalog v2 record matches allele and odds ratio. named_rules (owner-approved 2026-10-14): published named variants that may fire without a two-star ClinVar record.",
+ "registry_version": "allergy-1.0.0",
+ "gene_screen": {
+  "serping1_c1inh_hereditary_angioedema": {
+   "condition_id": "alg_serping1",
+   "genes": [
+    "SERPING1"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "angioedema",
+    "c1 ?inhibitor",
+    "c1-?inh"
+   ],
+   "deletions_not_assessed": true,
+   "tier1_basis": "clingen_definitive",
+   "short": "SERPING1 hereditary angioedema",
+   "trait_unspecified": true
+  },
+  "stat3_dominant_negative_hyper_ige_syndrome": {
+   "condition_id": "alg_stat3",
+   "genes": [
+    "STAT3"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "hyper-?ige",
+    "job syndrome",
+    "recurrent infection syndrome"
+   ],
+   "tier1_basis": "clingen_definitive",
+   "short": "STAT3 hyper-IgE syndrome"
+  },
+  "dock8_autosomal_recessive_hyper_ige_cid": {
+   "condition_id": "alg_dock8",
+   "genes": [
+    "DOCK8"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "dock8",
+    "hyper-?ige",
+    "combined immunodeficiency"
+   ],
+   "deletions_not_assessed": true,
+   "tier1_basis": "clingen_definitive",
+   "short": "DOCK8 deficiency",
+   "trait_unspecified": true
+  },
+  "foxp3_ipex_syndrome": {
+   "condition_id": "alg_foxp3",
+   "genes": [
+    "FOXP3"
+   ],
+   "inheritance": "XL",
+   "traits": [
+    "ipex",
+    "immune dysregulation",
+    "polyendocrinopathy",
+    "insulin-dependent diabetes mellitus secretory diarrhea"
+   ],
+   "deletions_not_assessed": true,
+   "short": "FOXP3 IPEX syndrome",
+   "trait_unspecified": true
+  },
+  "was_wiskott_aldrich_syndrome_eczema": {
+   "condition_id": "alg_was",
+   "genes": [
+    "WAS"
+   ],
+   "inheritance": "XL",
+   "traits": [
+    "wiskott",
+    "x-linked thrombocytopenia",
+    "thrombocytopenia 1"
+   ],
+   "deletions_not_assessed": true,
+   "short": "WAS Wiskott-Aldrich syndrome"
+  },
+  "arpc1b_deficiency_eosinophilia_atopic_features": {
+   "condition_id": "alg_arpc1b",
+   "genes": [
+    "ARPC1B"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "arpc1b",
+    "immunodeficiency 71",
+    "platelet abnormalities"
+   ],
+   "short": "ARPC1B deficiency",
+   "trait_unspecified": true
+  },
+  "card11_atopy_cadins_benta_scid": {
+   "condition_id": "alg_card11",
+   "genes": [
+    "CARD11"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "atopic",
+    "cadins",
+    "immunodeficiency 11b"
+   ],
+   "short": "CARD11 dominant-negative atopy (CADINS)"
+  },
+  "dsg1_sam_syndrome": {
+   "condition_id": "alg_dsg1",
+   "genes": [
+    "DSG1"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "severe dermatitis",
+    "multiple allergies",
+    "metabolic wasting",
+    "sam syndrome"
+   ],
+   "short": "DSG1 SAM syndrome"
+  },
+  "il6st_hyper_ige_syndrome": {
+   "condition_id": "alg_il6st",
+   "genes": [
+    "IL6ST"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "hyper-?ige",
+    "immunodeficiency 94"
+   ],
+   "short": "IL6ST hyper-IgE syndrome"
+  },
+  "pgm3_autosomal_recessive_atopy_immunodeficiency": {
+   "condition_id": "alg_pgm3",
+   "genes": [
+    "PGM3"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "immunodeficiency 23",
+    "pgm3",
+    "glycosylation"
+   ],
+   "short": "PGM3 deficiency",
+   "trait_unspecified": true
+  },
+  "plcg2_plaid_cold_urticaria": {
+   "condition_id": "alg_plcg2",
+   "genes": [
+    "PLCG2"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "plaid",
+    "aplaid",
+    "cold urticaria",
+    "antibody deficiency and immune dysregulation",
+    "autoinflammation",
+    "familial cold autoinflammatory syndrome 3"
+   ],
+   "deletions_not_assessed": true,
+   "short": "PLCG2 PLAID / cold urticaria"
+  },
+  "rag1_rag2_hypomorphic_omenn_syndrome": {
+   "condition_id": "alg_rag",
+   "genes": [
+    "RAG1",
+    "RAG2"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "omenn",
+    "combined immunodeficiency",
+    "severe combined"
+   ],
+   "short": "RAG1/RAG2 Omenn syndrome"
+  },
+  "spink5_netherton_syndrome": {
+   "condition_id": "alg_spink5",
+   "genes": [
+    "SPINK5"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "netherton",
+    "ichthyosis linearis circumflexa"
+   ],
+   "short": "SPINK5 Netherton syndrome",
+   "trait_unspecified": true
+  },
+  "stat5b_gh_insensitivity_immune_dysregulation": {
+   "condition_id": "alg_stat5b",
+   "genes": [
+    "STAT5B"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "growth hormone insensitivity",
+    "stat5b"
+   ],
+   "short": "STAT5B deficiency"
+  },
+  "stat6_gain_of_function_severe_allergy": {
+   "condition_id": "alg_stat6",
+   "genes": [
+    "STAT6"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "stat6",
+    "hyper-?ige",
+    "allerg"
+   ],
+   "short": "STAT6 gain-of-function allergic disease"
+  },
+  "tgfb_pathway_loeys_dietz_atopic_features": {
+   "condition_id": "alg_tgfb",
+   "genes": [
+    "TGFBR1",
+    "TGFBR2",
+    "SMAD3",
+    "TGFB2",
+    "TGFB3"
+   ],
+   "inheritance": "AD",
+   "traits": [
+    "loeys",
+    "aneurysm",
+    "aortic",
+    "rienhoff"
+   ],
+   "short": "Loeys-Dietz syndrome (TGF-beta pathway)"
+  },
+  "znf341_autosomal_recessive_hyper_ige": {
+   "condition_id": "alg_znf341",
+   "genes": [
+    "ZNF341"
+   ],
+   "inheritance": "AR",
+   "traits": [
+    "hyper-?ige",
+    "znf341"
+   ],
+   "short": "ZNF341 deficiency",
+   "trait_unspecified": true
+  }
+ },
+ "copy_number": {
+  "tpsab1_hereditary_alpha_tryptasemia": {
+   "gene": "TPSAB1",
+   "metric": "alpha-tryptase-encoding copies across TPSAB1/TPSB2 (ddPCR alpha:beta replication)",
+   "detected_min": 3,
+   "accepted_methods": [
+    "ddPCR",
+    "targeted amplicon NGS",
+    "long-read"
+   ],
+   "note": "Hereditary alpha-tryptasemia is an extra copy (replication) of alpha-tryptase-encoding TPSAB1; a usual genotype carries two alpha-tryptase copies or fewer. A SNP/indel VCF cannot answer this, and no validated short-read WGS read-depth method was found."
+  },
+  "venom_allergy_severity_hereditary_alpha_tryptasemia": {
+   "gene": "TPSAB1",
+   "metric": "alpha-tryptase-encoding copies across TPSAB1/TPSB2 (ddPCR alpha:beta replication)",
+   "detected_min": 3,
+   "accepted_methods": [
+    "ddPCR",
+    "targeted amplicon NGS",
+    "long-read"
+   ],
+   "note": "Hereditary alpha-tryptasemia is an extra copy (replication) of alpha-tryptase-encoding TPSAB1; a usual genotype carries two alpha-tryptase copies or fewer. A SNP/indel VCF cannot answer this, and no validated short-read WGS read-depth method was found."
+  }
+ },
+ "not_common": [
+  "cyp2c9_phenytoin_scar_susceptibility"
+ ],
+ "split_hla": {
+  "peanut_allergy_hla_class_ii_6p21": {
+   "entry_id": "peanut_allergy_hla_dqa1_0102",
+   "condition_suffix": " (HLA-DQA1*01:02 allele)"
+  }
+ },
+ "hla_lead_allele": {
+  "HLA-A*33:01-B*14:02-C*08:02 haplotype": "HLA-A*33:01",
+  "HLA-DRB1*15:01-DQB1*06:02 haplotype": "HLA-DRB1*15:01"
+ },
+ "heor": {
+  "hla_b_5701_abacavir": {
+   "status": "priced_elsewhere",
+   "pathway": "econ/attribution_model.py abacavir HLA-B*57:01 (the repository's own priced pathway)",
+   "external_cea": [
+    "abacavir_schackman"
+   ],
+   "note": "The allergy section computes nothing. The repository's abacavir pathway (econ/pgx_pathways.py) was corrected against Schackman 2008's full text on 2026-10-14: p 0.479, event cost $1,740 (severity-weighted), QALY loss 0.116 (derived), citation AIDS 2008 (docs/research/allergy/HEOR_ASSESSMENT.md)."
+  },
+  "hla_b_5801_allopurinol": {
+   "status": "external_cea_only",
+   "external_cea": [
+    "allopurinol_jutkowitz",
+    "allopurinol_park"
+   ],
+   "missing": "No allopurinol model in this repository; the published analyses are reported verbatim."
+  },
+  "hla_a_3101_carbamazepine": {
+   "status": "external_cea_only",
+   "external_cea": [
+    "carbamazepine_plumpton"
+   ],
+   "missing": "No carbamazepine model in this repository; the published analysis is reported verbatim."
+  },
+  "hla_b_1502_carbamazepine": {
+   "status": "external_cea_only",
+   "external_cea": [
+    "carbamazepine_b1502_choi"
+   ],
+   "missing": "The published analysis is for patients of Asian ancestry, where B*15:02 is common; it does not transfer to a European population, where the allele is rare."
+  }
+ },
+ "heor_default": {
+  "status": "not_modelled",
+  "missing": "No verified cost-effectiveness inputs were found for this test-and-act pathway, so no number is shown."
+ },
+ "search_sources": {
+  "venom_allergy_fire_ant": [
+   {
+    "id": "search1",
+    "citation": "PubMed search 'fire ant allergy genetic' (no genetic association study found)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=fire+ant+allergy+genetic",
+    "retrieved": "2026-10-14",
+    "verified": true,
+    "how_verified": "search record: the absence of studies is the finding"
+   }
+  ],
+  "venom_allergy_other_insects": [
+   {
+    "id": "search1",
+    "citation": "PubMed searches for bumblebee venom, mosquito-bite, kissing-bug and insect-sting allergy genetics (no human genetic association study found)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/?term=insect+sting+allergy+genetic+association",
+    "retrieved": "2026-10-14",
+    "verified": true,
+    "how_verified": "search record: the absence of studies is the finding"
+   }
+  ]
+ },
+ "catalog_verified": {
+  "eosinophilic_esophagitis_capn14_2p23|rs77569859": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs77569859",
+   "records": [
+    {
+     "accession": "GCST002527",
+     "catalog_effect_allele": "G",
+     "or": "1.98",
+     "pmid": "25017104",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": null
+  },
+  "eosinophilic_esophagitis_capn14_2p23|rs149864795": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs149864795",
+   "records": [
+    {
+     "accession": "GCST002697",
+     "catalog_effect_allele": "A",
+     "or": "2.216",
+     "pmid": "25407941",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": null
+  },
+  "eosinophilic_esophagitis_capn14_2p23|rs143457388": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs143457388",
+   "records": [
+    {
+     "accession": "GCST90027899",
+     "catalog_effect_allele": "A",
+     "or": "1.77",
+     "pmid": "34506852",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": null
+  },
+  "eosinophilic_esophagitis_emsy_11q13|rs61894547": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs61894547",
+   "records": [
+    {
+     "accession": "GCST90027899",
+     "catalog_effect_allele": "T",
+     "or": "1.79",
+     "pmid": "34506852",
+     "trait": "Eosinophilic esophagitis"
+    },
+    {
+     "accession": "GCST002697",
+     "catalog_effect_allele": "T",
+     "or": "2.439",
+     "pmid": "25407941",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": null
+  },
+  "eosinophilic_esophagitis_stat6_12q13|rs167769": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs167769",
+   "records": [
+    {
+     "accession": "GCST002697",
+     "catalog_effect_allele": "T",
+     "or": "1.351",
+     "pmid": "25407941",
+     "trait": "Eosinophilic esophagitis"
+    },
+    {
+     "accession": "GCST000620",
+     "catalog_effect_allele": "T",
+     "or": "1.36",
+     "pmid": "20208534",
+     "trait": "Eosinophilic esophagitis (pediatric)"
+    }
+   ],
+   "strand_note": null
+  },
+  "eosinophilic_esophagitis_tslp_wdr36_5q22|rs252716": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs252716",
+   "records": [
+    {
+     "accession": "GCST002697",
+     "catalog_effect_allele": "C",
+     "or": "1.516",
+     "pmid": "25407941",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": null
+  },
+  "eosinophilic_esophagitis_tslp_wdr36_5q22|rs3806933": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs3806933",
+   "records": [
+    {
+     "accession": "GCST002527",
+     "catalog_effect_allele": "G",
+     "or": "1.37",
+     "pmid": "25017104",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": "catalog allele is on the minus strand as the study reported it; its complement is the plus-strand effect allele, and the plus-strand allele frequency matches the catalog risk-allele frequency"
+  },
+  "eosinophilic_esophagitis_tslp_wdr36_5q22|rs1438673": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs1438673",
+   "records": [
+    {
+     "accession": "GCST012381",
+     "catalog_effect_allele": "C",
+     "or": "1.43",
+     "pmid": "34506852",
+     "trait": "Eosinophilic esophagitis"
+    }
+   ],
+   "strand_note": null
+  },
+  "rora_15q22_asthma|rs11071559": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs11071559",
+   "records": [
+    {
+     "accession": "GCST010042",
+     "catalog_effect_allele": "C",
+     "or": "1.0986217",
+     "pmid": "32296059",
+     "trait": "Asthma"
+    },
+    {
+     "accession": "GCST009798",
+     "catalog_effect_allele": "C",
+     "or": "1.0895382",
+     "pmid": "31959851",
+     "trait": "Asthma"
+    },
+    {
+     "accession": "GCST007798",
+     "catalog_effect_allele": "C",
+     "or": "1.107",
+     "pmid": "30929738",
+     "trait": "Asthma"
+    }
+   ],
+   "strand_note": null
+  },
+  "slc25a46_tmem232_5q22_allergic_sensitization_asthma|rs17513503": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs17513503",
+   "records": [
+    {
+     "accession": "GCST008916",
+     "catalog_effect_allele": "G",
+     "or": "1.1044594",
+     "pmid": "31619474",
+     "trait": "Asthma"
+    },
+    {
+     "accession": "GCST001303",
+     "catalog_effect_allele": "G",
+     "or": "1.39",
+     "pmid": "22036096",
+     "trait": "IgE grass sensitization"
+    }
+   ],
+   "strand_note": null
+  },
+  "stat6_12q13_ige_allergic_sensitization|rs1059513": {
+   "checked": "2026-10-14",
+   "api": "https://www.ebi.ac.uk/gwas/rest/api/v2/associations?rs_id=rs1059513",
+   "records": [
+    {
+     "accession": "GCST009798",
+     "catalog_effect_allele": "T",
+     "or": "1.1245052",
+     "pmid": "31959851",
+     "trait": "Asthma"
+    },
+    {
+     "accession": "GCST007798",
+     "catalog_effect_allele": "T",
+     "or": "1.127",
+     "pmid": "30929738",
+     "trait": "Asthma"
+    },
+    {
+     "accession": "GCST005038",
+     "catalog_effect_allele": "T",
+     "or": "1.084",
+     "pmid": "29083406",
+     "trait": "Allergic disease (asthma, hay fever or eczema)"
+    },
+    {
+     "accession": "GCST006408",
+     "catalog_effect_allele": "T",
+     "or": "1.2658228",
+     "pmid": "30013184",
+     "trait": "Allergic sensitization"
+    },
+    {
+     "accession": "GCST002084",
+     "catalog_effect_allele": "T",
+     "or": "1.3",
+     "pmid": "23817571",
+     "trait": "Allergic sensitization"
+    }
+   ],
+   "strand_note": null
+  }
+ },
+ "named_rules": {
+  "alg_stat6": {
+   "named_variants": [
+    {
+     "gene": "STAT6",
+     "hgvs_c": "c.1129G>A"
+    }
+   ],
+   "rules": [
+    {
+     "id": "alg_stat6_e377k",
+     "title": "STAT6 p.Glu377Lys (published gain-of-function variant)",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "The published STAT6 gain-of-function variant p.Glu377Lys (c.1129G>A) was found.",
+     "text": "STAT6 p.Glu377Lys was reported de novo in a family with severe early-onset allergic disease and shown to be gain of function. It is named in the literature but has no ClinVar classification of two stars or more, so a clinician and functional testing must confirm it.",
+     "requires": [
+      {
+       "gene": "STAT6",
+       "hgvs_c": "c.1129G>A",
+       "zygosity": [
+        "heterozygous",
+        "homozygous"
+       ]
+      }
+     ],
+     "excludes": [],
+     "source": "STAT6 entry source a2 (verbatim: 'We identified a heterozygous missense variant (c.1129G>A;p.Glu377Lys) in the DNA binding domain of STAT6')"
+    }
+   ]
+  },
+  "alg_il6st": {
+   "named_variants": [],
+   "rules": [
+    {
+     "id": "alg_il6st_dn",
+     "title": "A published dominant-negative IL6ST truncating variant",
+     "state": "risk",
+     "counts_as_detected": true,
+     "headline": "A published dominant-negative IL6ST variant (p.Lys702SerfsTer7 or p.Tyr759TrpfsTer26) was found.",
+     "text": "These two heterozygous IL6ST truncating variants were reported in families with autosomal dominant hyper-IgE syndrome and shown to be dominant negative (Ashihara 2025, JCI Insight, PMID 40526438). Other IL6ST truncating variants are not read as this condition: only variants in a particular intracellular region act this way.",
+     "requires": [
+      {
+       "gene": "IL6ST",
+       "hgvs_p": [
+        "p.Lys702SerfsTer7",
+        "p.Tyr759TrpfsTer26"
+       ],
+       "zygosity": "heterozygous"
+      }
+     ],
+     "excludes": [],
+     "source": "PMID 40526438 abstract (verified on PubMed 2026-10-14): '2 previously unreported IL6ST variants, p.K702Sfs7* and p.Y759Wfs26*, were identified in 2 families with autosomal dominant (AD) HIES'"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,479 @@
+{
+  "lock": "requirements.lock",
+  "packages": [
+    {
+      "name": "annotated-types",
+      "version": "0.8.0",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "annotated_types-0.8.0-py3-none-any.whl",
+      "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0",
+      "home_page": "https://github.com/annotated-types/annotated-types",
+      "license_files": [
+        "annotated_types-0.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "atomicwrites",
+      "version": "1.4.0",
+      "declared": "MIT License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "atomicwrites-1.4.0-py2.py3-none-any.whl",
+      "sha256": "6d1784dea7c0c8d4a5172b6c620f40b6e4cbfdf96d783691f2e1302a7b88e197",
+      "home_page": "https://github.com/untitaker/python-atomicwrites",
+      "license_files": [
+        "atomicwrites-1.4.0.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "certifi",
+      "version": "2026.11.20",
+      "declared": "Mozilla Public License 2.0 (MPL 2.0)",
+      "class": "review",
+      "mentions": [
+        "MPL"
+      ],
+      "wheel": "certifi-2026.11.20-py3-none-any.whl",
+      "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f",
+      "home_page": "https://github.com/certifi/python-certifi",
+      "license_files": [
+        "certifi-2026.11.20.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "charset-normalizer",
+      "version": "3.5.3",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "charset_normalizer-3.5.3-cp313-cp313-macosx_10_13_universal2.whl",
+      "sha256": "499e4bbeb1e79b14756311a1d12cb88112f244423e152d80981d9bcaff3279fa",
+      "home_page": "",
+      "license_files": [
+        "charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "cloudpickle",
+      "version": "3.1.3",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "cloudpickle-3.1.3-py3-none-any.whl",
+      "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb",
+      "home_page": "https://github.com/cloudpipe/cloudpickle",
+      "license_files": [
+        "cloudpickle-3.1.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "contourpy",
+      "version": "1.4.0",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "contourpy-1.4.0-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "196759a3e4db60e1546167e361090ebb6d199aa3aafc9e34ea17a5ac3b23e814",
+      "home_page": "https://github.com/contourpy/contourpy",
+      "license_files": [
+        "contourpy-1.4.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "cycler",
+      "version": "0.12.1",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "cycler-0.12.1-py3-none-any.whl",
+      "sha256": "85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30",
+      "home_page": "https://matplotlib.org/cycler/",
+      "license_files": [
+        "cycler-0.12.1.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "fonttools",
+      "version": "4.68.0",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "fonttools-4.68.0-cp313-cp313-macosx_10_13_universal2.whl",
+      "sha256": "f15de48b82a816c72f358e772792801bd3788a156caa76e1806cb0aa8148cd61",
+      "home_page": "http://github.com/fonttools/fonttools",
+      "license_files": [
+        "fonttools-4.68.0.dist-info/licenses/LICENSE",
+        "fonttools-4.68.0.dist-info/licenses/LICENSE.external"
+      ]
+    },
+    {
+      "name": "idna",
+      "version": "3.20",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "idna-3.20-py3-none-any.whl",
+      "sha256": "ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c",
+      "home_page": "",
+      "license_files": [
+        "idna-3.20.dist-info/licenses/LICENSE.md"
+      ]
+    },
+    {
+      "name": "joblib",
+      "version": "1.6.0",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "joblib-1.6.0-py3-none-any.whl",
+      "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba",
+      "home_page": "https://joblib.readthedocs.io",
+      "license_files": [
+        "joblib-1.6.0.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "kiwisolver",
+      "version": "1.5.1",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "kiwisolver-1.5.1-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "77a4c8187a5948d7f8795adb765a3c7b553d07d86d88e43038fc32fc1fb9a3f3",
+      "home_page": "https://github.com/nucleic/kiwi",
+      "license_files": [
+        "kiwisolver-1.5.1.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "matplotlib",
+      "version": "3.10.6",
+      "declared": "Python Software Foundation License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "matplotlib-3.10.6-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "59c8ac8382fefb9cb71308dde16a7c487432f5255d8f1fd32473523abecfecdf",
+      "home_page": "https://matplotlib.org",
+      "license_files": [
+        "matplotlib-3.10.6.dist-info/LICENSE",
+        "matplotlib/mpl-data/fonts/ttf/LICENSE_DEJAVU",
+        "matplotlib/mpl-data/fonts/ttf/LICENSE_STIX"
+      ]
+    },
+    {
+      "name": "numpy",
+      "version": "2.3.5",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [
+        "AGPL",
+        "GPL",
+        "LGPL"
+      ],
+      "wheel": "numpy-2.3.5-cp313-cp313-macosx_14_0_arm64.whl",
+      "sha256": "ccc933afd4d20aad3c00bcef049cb40049f7f196e0397f1109dba6fed63267b0",
+      "home_page": "https://numpy.org",
+      "license_files": [
+        "numpy-2.3.5.dist-info/LICENSE.txt",
+        "numpy/_core/include/numpy/random/LICENSE.txt",
+        "numpy/ma/LICENSE",
+        "numpy/random/LICENSE.md"
+      ]
+    },
+    {
+      "name": "packaging",
+      "version": "26.3",
+      "declared": "Apache-2.0 OR BSD-2-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "packaging-26.3-py3-none-any.whl",
+      "sha256": "d7193f7c8e4e93f444fde0262bf90af30e16fa0ad0ad44cb553c87339b23cd1c",
+      "home_page": "",
+      "license_files": [
+        "packaging-26.3.dist-info/licenses/LICENSE",
+        "packaging-26.3.dist-info/licenses/LICENSE.APACHE",
+        "packaging-26.3.dist-info/licenses/LICENSE.BSD"
+      ]
+    },
+    {
+      "name": "pandas",
+      "version": "2.3.3",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [
+        "GPL"
+      ],
+      "wheel": "pandas-2.3.3-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "bdcd9d1167f4885211e401b3036c0c8d9e274eee67ea8d0758a256d60704cfe8",
+      "home_page": "https://pandas.pydata.org",
+      "license_files": [
+        "pandas-2.3.3.dist-info/LICENSE"
+      ]
+    },
+    {
+      "name": "patsy",
+      "version": "1.0.3",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "patsy-1.0.3-py2.py3-none-any.whl",
+      "sha256": "d3dbebe8fd5f46e29912d030b63c6268647b59bf788a99e2af28a30234cf357c",
+      "home_page": "https://github.com/pydata/patsy",
+      "license_files": [
+        "patsy-1.0.3.dist-info/licenses/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "pillow",
+      "version": "13.0.0",
+      "declared": "MIT-CMU",
+      "class": "permissive",
+      "mentions": [
+        "GPL",
+        "LGPL"
+      ],
+      "wheel": "pillow-13.0.0-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "f11a3c1358bb3c68012a7b1f41b223c3db9f7bfde90b481df028cfe1c3363313",
+      "home_page": "https://python-pillow.org",
+      "license_files": [
+        "pillow-13.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic",
+      "version": "2.12.4",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "pydantic-2.12.4-py3-none-any.whl",
+      "sha256": "92d3d202a745d46f9be6df459ac5a064fdaa3c1c4cd8adcfa332ccf3c05f871e",
+      "home_page": "https://github.com/pydantic/pydantic",
+      "license_files": [
+        "pydantic-2.12.4.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pydantic-core",
+      "version": "2.41.5",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "pydantic_core-2.41.5-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "112e305c3314f40c93998e567879e887a3160bb8689ef3d2c04b6cc62c33ac34",
+      "home_page": "https://github.com/pydantic/pydantic-core",
+      "license_files": [
+        "pydantic_core-2.41.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pyparsing",
+      "version": "3.3.3",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "pyparsing-3.3.3-py3-none-any.whl",
+      "sha256": "ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4",
+      "home_page": "https://github.com/pyparsing/pyparsing/",
+      "license_files": [
+        "pyparsing-3.3.3.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pysam",
+      "version": "0.24.0",
+      "declared": "MIT License",
+      "class": "permissive",
+      "mentions": [
+        "AGPL",
+        "GPL",
+        "LGPL"
+      ],
+      "wheel": "pysam-0.24.0-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "b9445a4c3be5ed4b60202690af3890a444452276372e3abb58564308cc6d5a45",
+      "home_page": "https://github.com/pysam-developers/pysam",
+      "license_files": [
+        "pysam-0.24.0.dist-info/licenses/COPYING",
+        "pysam/include/bcftools/LICENSE",
+        "pysam/include/htslib/LICENSE",
+        "pysam/include/samtools/LICENSE",
+        "pysam/include/samtools/lz4/LICENSE"
+      ]
+    },
+    {
+      "name": "python-dateutil",
+      "version": "4.0.0",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "python_dateutil-4.0.0-py3-none-any.whl",
+      "sha256": "a5e246f79eb80475e691bf93862cead98decd8a498cf53ba0516fcdc0f50dc1c",
+      "home_page": "https://github.com/dateutil/dateutil",
+      "license_files": [
+        "python_dateutil-4.0.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "pytz",
+      "version": "2026.6",
+      "declared": "MIT License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "pytz-2026.6-py2.py3-none-any.whl",
+      "sha256": "7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3",
+      "home_page": "http://pythonhosted.org/pytz",
+      "license_files": [
+        "pytz-2026.6.dist-info/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "requests",
+      "version": "2.32.5",
+      "declared": "Apache Software License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "requests-2.32.5-py3-none-any.whl",
+      "sha256": "2462f94637a34fd532264295e186976db0f5d453d1cdd31473c85a6a161affb6",
+      "home_page": "https://requests.readthedocs.io",
+      "license_files": [
+        "requests-2.32.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "scikit-learn",
+      "version": "1.7.2",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [
+        "GPL"
+      ],
+      "wheel": "scikit_learn-1.7.2-cp313-cp313-macosx_12_0_arm64.whl",
+      "sha256": "abebbd61ad9e1deed54cca45caea8ad5f79e1b93173dece40bb8e0c658dbe6fe",
+      "home_page": "https://scikit-learn.org",
+      "license_files": [
+        "scikit_learn-1.7.2.dist-info/licenses/COPYING",
+        "sklearn/externals/array_api_compat/LICENSE",
+        "sklearn/externals/array_api_extra/LICENSE"
+      ]
+    },
+    {
+      "name": "scipy",
+      "version": "1.16.3",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [
+        "AGPL",
+        "GPL",
+        "LGPL"
+      ],
+      "wheel": "scipy-1.16.3-cp313-cp313-macosx_14_0_arm64.whl",
+      "sha256": "5803c5fadd29de0cf27fa08ccbfe7a9e5d741bf63e4ab1085437266f12460ff9",
+      "home_page": "https://scipy.org/",
+      "license_files": [
+        "scipy-1.16.3.dist-info/LICENSE.txt",
+        "scipy/_lib/_uarray/LICENSE",
+        "scipy/fft/_pocketfft/LICENSE.md",
+        "scipy/sparse/linalg/_eigen/arpack/COPYING",
+        "scipy/spatial/qhull_src/COPYING_QHULL.txt"
+      ]
+    },
+    {
+      "name": "snps",
+      "version": "2.12.1",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "snps-2.12.1-py3-none-any.whl",
+      "sha256": "8acc0d58d2e07a675a9b4a96758d450f3558aa8642fe68b37cc9aa5ff543a80d",
+      "home_page": "https://github.com/apriha/snps",
+      "license_files": [
+        "snps-2.12.1.dist-info/licenses/LICENSE.txt",
+        "snps-2.12.1.dist-info/licenses/LICENSES-3RD-PARTY.txt"
+      ]
+    },
+    {
+      "name": "statsmodels",
+      "version": "0.14.5",
+      "declared": "BSD License",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "statsmodels-0.14.5-cp313-cp313-macosx_11_0_arm64.whl",
+      "sha256": "9118f76344f77cffbb3a9cbcff8682b325be5eed54a4b3253e09da77a74263d3",
+      "home_page": "https://www.statsmodels.org/",
+      "license_files": [
+        "statsmodels-0.14.5.dist-info/licenses/LICENSE.txt",
+        "statsmodels/LICENSE.txt",
+        "statsmodels/stats/libqsturng/LICENSE.txt"
+      ]
+    },
+    {
+      "name": "threadpoolctl",
+      "version": "3.8.0",
+      "declared": "BSD-3-Clause",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "threadpoolctl-3.8.0-py3-none-any.whl",
+      "sha256": "f1b49c82704d50f13ffae019c727b0fa4f6791a58f48f06a09c45face1be66da",
+      "home_page": "https://github.com/joblib/threadpoolctl",
+      "license_files": [
+        "threadpoolctl-3.8.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typing-extensions",
+      "version": "4.16.0",
+      "declared": "PSF-2.0",
+      "class": "permissive",
+      "mentions": [
+        "GPL"
+      ],
+      "wheel": "typing_extensions-4.16.0-py3-none-any.whl",
+      "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8",
+      "home_page": "https://github.com/python/typing_extensions",
+      "license_files": [
+        "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "typing-inspection",
+      "version": "0.4.5",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "typing_inspection-0.4.5-py3-none-any.whl",
+      "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39",
+      "home_page": "https://github.com/pydantic/typing-inspection",
+      "license_files": [
+        "typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+      ]
+    },
+    {
+      "name": "tzdata",
+      "version": "2026.6",
+      "declared": "Apache-2.0",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "tzdata-2026.6-py2.py3-none-any.whl",
+      "sha256": "0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec",
+      "home_page": "https://github.com/python/tzdata",
+      "license_files": [
+        "tzdata-2026.6.dist-info/licenses/LICENSE",
+        "tzdata-2026.6.dist-info/licenses/licenses/LICENSE_APACHE"
+      ]
+    },
+    {
+      "name": "urllib3",
+      "version": "2.8.0",
+      "declared": "MIT",
+      "class": "permissive",
+      "mentions": [],
+      "wheel": "urllib3-2.8.0-py3-none-any.whl",
+      "sha256": "0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3",
+      "home_page": "",
+      "license_files": [
+        "urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+      ]
+    }
+  ]
+}

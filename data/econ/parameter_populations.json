@@ -1,0 +1,391 @@
+{
+ "about": "The population or setting each registered parameter's source states, quoted from its citation (HEMA 3.2: identify which groups the evidence comes from, without assuming the direction of any difference). Only what the citation itself says is recorded; a population the citation does not name is 'not stated', not inferred.",
+ "version": "2026-10-14",
+ "parameters": {
+  "wtp_per_qaly": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Vanness DJ, Lomas J, Ahn H. A Health Opportunity Cost Threshold for Cost-Effectiveness Analysis in the United States. Ann Intern Med"
+  },
+  "discount_rate": {
+   "kind": "method or scope reference",
+   "stated": null,
+   "source": "Sanders GD, et al. Recommendations for Conduct, Methodological Practices, and Reporting of Cost-effectiveness Analyses: Second Panel on Cost-Effectiveness in Health and Medicine. JAMA"
+  },
+  "marginal_cost_fraction": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "cycle_correction": {
+   "kind": "method or scope reference",
+   "stated": null,
+   "source": "Alarid-Escudero F, Krijkamp EM, Enns EA, et al. A Tutorial on Time-Dependent Cohort State-Transition Models in R Using a Cost-Effectiveness Analysis Example. Med Decis Making"
+  },
+  "cost_chip": {
+   "kind": "stated in the citation",
+   "stated": "US direct-to-consumer",
+   "source": "US direct-to-consumer genotyping list prices (23andMe, AncestryDNA), retail observation"
+  },
+  "cost_wgs": {
+   "kind": "stated in the citation",
+   "stated": "US direct-to-consumer",
+   "source": "US direct-to-consumer 30x WGS list prices (Nebula Genomics, Dante Labs), retail observation"
+  },
+  "cost_analysis_bundle": {
+   "kind": "stated in the citation",
+   "stated": "US self-pay",
+   "source": "Retail genotyping price plus US self-pay comprehensive laboratory panel price, retail observation"
+  },
+  "cost_genetic_counseling": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "National Society of Genetic Counselors, patient FAQ on cost of genetic counseling"
+  },
+  "cost_partner_carrier_panel": {
+   "kind": "stated in the citation",
+   "stated": "US expanded carrier screening self-pay",
+   "source": "US expanded carrier screening self-pay list prices (Invitae, Myriad Foresight), retail observation"
+  },
+  "cost_statin_10yr": {
+   "kind": "stated in the citation",
+   "stated": "US generic statin cash prices",
+   "source": "US generic statin cash prices (GoodRx atorvastatin), retail observation"
+  },
+  "pcsk9i_annual_price": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Kellogg et al., JAMA Netw Open 2026;9(5):e2610707, Methods, Costs and Resources (owner-attested copy)"
+  },
+  "pcsk9i_annual_discontinuation": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Kellogg et al., JAMA Netw Open 2026;9(5):e2610707, Methods (owner-attested copy)"
+  },
+  "pcsk9i_trial_hazard_ratio": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Sabatine MS et al., N Engl J Med 2017;376:1713-1722 (FOURIER), abstract, read through PubMed on 2026-11-28"
+  },
+  "cost_dpp_program": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Diabetes Prevention Program Research Group. Within-trial cost-effectiveness of lifestyle intervention or metformin for the primary prevention of type 2 diabetes. Diabetes Care"
+  },
+  "statin_rrr_primary": {
+   "kind": "stated in the citation",
+   "stated": "in Adults ... for the US Preventive Services Task Force",
+   "source": "Chou R, Cantor A, Dana T, Wagner J, Ahmed AY, Fu R, Ferencik M. Statin Use for the Primary Prevention of Cardiovascular Disease in Adults: Updated Evidence Report and Systematic Review for the US Preventive Services Task Force. JAMA 2022;328(8):754-771 (22 trials, N=90,624)"
+  },
+  "dpp_rrr": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Knowler WC, Barrett-Connor E, Fowler SE, et al. Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin. N Engl J Med"
+  },
+  "prediabetes_progression_10yr": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Tabák AG, Herder C, Rathmann W, Brunner EJ, Kivimäki M. Prediabetes: a high-risk state for diabetes development. Lancet"
+  },
+  "coi_mace": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Tsao CW, Aday AW, Almarzooq ZI, et al. Heart Disease and Stroke Statistics — 2023 Update. Circulation"
+  },
+  "coi_t2d": {
+   "kind": "stated in the citation",
+   "stated": "in the U.S.",
+   "source": "Parker ED, Lin J, Mahoney T, et al. Economic Costs of Diabetes in the U.S. in 2022. Diabetes Care"
+  },
+  "coi_alzheimer": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Alzheimer's Association. 2023 Alzheimer's Disease Facts and Figures. Alzheimers Dement"
+  },
+  "coi_depression": {
+   "kind": "stated in the citation",
+   "stated": "Adults ... in the United States",
+   "source": "Greenberg PE, Fournier AA, Sisitsky T, et al. The Economic Burden of Adults with Major Depressive Disorder in the United States (2010 and 2018). Pharmacoeconomics"
+  },
+  "coi_substance_use": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Sacks JJ, Gonzales KR, Bouchery EE, Tomedi LE, Brewer RD. 2010 National and State Costs of Excessive Alcohol Consumption. Am J Prev Med"
+  },
+  "coi_autoimmune": {
+   "kind": "stated in the citation",
+   "stated": "in the US",
+   "source": "Birnbaum H, Pike C, Kaufman R, Marynchenko M, Kidolezi Y, Cifaldi M. Societal cost of rheumatoid arthritis patients in the US. Curr Med Res Opin"
+  },
+  "coi_urologic": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "coi_iron_overload": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "coi_colorectal": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Mariotto AB, Enewold L, Zhao J, Zeruto CA, Yabroff KR. Medical Care Costs Associated with Cancer Survivorship in the United States. Cancer Epidemiol Biomarkers Prev"
+  },
+  "coi_breast_ovarian": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Mariotto AB, Enewold L, Zhao J, Zeruto CA, Yabroff KR. Medical Care Costs Associated with Cancer Survivorship in the United States. Cancer Epidemiol Biomarkers Prev"
+  },
+  "coi_pathogenic_generic": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "qaly_loss_mace": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_t2d": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "utility_healthy": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "utility_post_event": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_dementia": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_depression": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_autoimmune": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_substance_use": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_urologic": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_iron_overload": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_cancer": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making"
+  },
+  "qaly_loss_pathogenic_generic": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "wgs_yield_acmg_secondary": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Grzymski JJ, Elhanan G, Morales Rosado JA, et al. Population genetic screening efficiently identifies carriers of autosomal dominant diseases. Nat Med"
+  },
+  "chip_detection_share_monogenic": {
+   "kind": "method or scope reference",
+   "stated": null,
+   "source": "US Food and Drug Administration. FDA authorizes, with special controls, direct-to-consumer test for three BRCA1/BRCA2 breast cancer mutations (limitations of array-based reporting)"
+  },
+  "bia_annual_offset_per_actionable": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "pgx_value_per_person": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "chip_pgx_coverage": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "wgs_yield_carrier_expanded": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Haque IS, Lazarin GA, Kang HP, Evans EA, Goldberg JD, Wapner RJ. Modeled Fetal Risk of Genetic Diseases Identified by Expanded Carrier Screening. JAMA"
+  },
+  "inequality_aversion": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "subgroup_annual_incidence": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "baseline_event_probability": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "baseline_event_probability_dementia": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "actionable_rrr": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "baseline_event_probability_parkinsons": {
+   "kind": "stated in the citation",
+   "stated": "Ashkenazi Jewish LRRK2 Consortium",
+   "source": "Marder K, Wang Y, Alcalay RN, et al. Age-specific penetrance of LRRK2 G2019S in the Michael J. Fox Ashkenazi Jewish LRRK2 Consortium. Neurology 2015;85:89-95"
+  },
+  "coi_parkinsons": {
+   "kind": "stated in the citation",
+   "stated": "in the U.S.",
+   "source": "Yang W, Hamilton JL, Kopil C, et al. Current and projected future economic burden of Parkinson's disease in the U.S. npj Parkinsons Dis 2020;6:15"
+  },
+  "qaly_loss_parkinsons": {
+   "kind": "stated in the citation",
+   "stated": "in the United States",
+   "source": "Sullivan PW, Ghushchyan V. Preference-Based EQ-5D Index Scores for Chronic Conditions in the United States. Med Decis Making 2006;26:410-20"
+  },
+  "actionable_rrr_t2d": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Diabetes Prevention Program Research Group. Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin. N Engl J Med 2002;346:393-403"
+  },
+  "actionable_rrr_alzheimer": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "SPRINT MIND Investigators. Effect of intensive vs standard blood pressure control on probable dementia: a randomized clinical trial. JAMA 2019;321:553-561"
+  },
+  "actionable_rrr_iron_overload": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Niederau C, Fischer R, Purschel A, et al. Long-term survival in patients with hereditary hemochromatosis. Gastroenterology 1996;110:1107-19"
+  },
+  "intervention_cost_standard": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "intervention_cost_monogenic": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "intervention_cost_pgx": {
+   "kind": "stated in the citation",
+   "stated": "US generic drug cash prices",
+   "source": "US generic drug cash prices (GoodRx), retail observation"
+  },
+  "intervention_cost_predicted_variant": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "predictor_ppv_no_clinvar": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "ascertainment_shrinkage": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Wright CF, West B, Tuke M, et al. Assessing the Pathogenicity, Penetrance, and Expressivity of Putative Disease-Causing Variants in a Population Setting. Am J Hum Genet"
+  },
+  "brca2_penetrance_population": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Kuchenbaecker KB, Hopper JL, Barnes DR, et al. Risks of Breast, Ovarian, and Contralateral Breast Cancer for BRCA1 and BRCA2 Mutation Carriers. JAMA"
+  },
+  "max_combined_rrr": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "correlated_signal_penalty": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "horizon_years_personal": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "productivity_annual": {
+   "kind": "stated in the citation",
+   "stated": "US Bureau of Labor Statistics",
+   "source": "US Bureau of Labor Statistics, Occupational Employment and Wage Statistics, national median annual wage, all occupations"
+  },
+  "caregiving_hours_annual_dementia": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Alzheimer's Association. 2023 Alzheimer's Disease Facts and Figures. Alzheimers Dement"
+  },
+  "caregiver_replacement_wage": {
+   "kind": "stated in the citation",
+   "stated": "US Bureau of Labor Statistics",
+   "source": "US Bureau of Labor Statistics, Occupational Employment and Wage Statistics, home health and personal care aides (31-1120)"
+  },
+  "adherence_pharmacological": {
+   "kind": "stated in the citation",
+   "stated": "World Health Organization",
+   "source": "World Health Organization. Adherence to Long-Term Therapies: Evidence for Action. Geneva: WHO"
+  },
+  "adherence_screening": {
+   "kind": "stated in the citation",
+   "stated": "in the United States, 2021",
+   "source": "Sabatino SA, Thompson TD, White MC, et al. Up-to-Date Breast, Cervical, and Colorectal Cancer Screening Test Use in the United States, 2021. Prev Chronic Dis 2023;20:E94"
+  },
+  "adherence_lifestyle": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Diabetes Prevention Program Research Group. Reduction in the incidence of type 2 diabetes with lifestyle intervention or metformin. N Engl J Med 2002;346:393-403"
+  },
+  "adherence_default": {
+   "kind": "not stated in the citation",
+   "stated": null,
+   "source": "Osterberg L, Blaschke T. Adherence to medication. N Engl J Med 2005;353:487-97"
+  },
+  "coi_celiac": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "qaly_loss_celiac": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  },
+  "penetrance_celiac_given_dq": {
+   "kind": "assumption",
+   "stated": null,
+   "source": ""
+  }
+ }
+}

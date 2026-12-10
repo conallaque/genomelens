@@ -1,0 +1,84 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_spast",
+ "record": {
+  "gene": "SPAST",
+  "disease": "Hereditary spastic paraplegia 4 (SPG4), autosomal dominant"
+ },
+ "name": "Hereditary spastic paraplegia 4 (SPG4), SPAST",
+ "short": "SPAST spastic paraplegia",
+ "description": {
+  "text": "Hereditary spastic paraplegia 4 makes the legs gradually stiff and walking difficult. It is dominant, meaning a change in one copy of the SPAST gene is enough to cause it. Bladder symptoms, mostly urgency, are common but usually appear after the walking problems. In a large Italian study, 50.0% of patients with protein-shortening variants and 31.3% with missense variants (changes of one building block) had them.",
+  "claims": [
+   "g6-spast-04",
+   "g6-spast-21",
+   "g6-spast-24",
+   "g6-spast-25",
+   "g6-spast-26",
+   "g6-spast-33",
+   "g6-spast-36"
+  ]
+ },
+ "frequency": {
+  "text": "In a French diagnostic series of 1550 index patients (the first person tested in each family) with hereditary spastic paraplegia, SPAST was the most commonly altered gene, with a causative variant in 142 (9.2%).",
+  "population": "French routine diagnostic cohort of index cases with hereditary spastic paraplegia",
+  "claims": [
+   "g6-spast-03"
+  ]
+ },
+ "variant_filter": {
+  "basis": "any_plp"
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic SPAST variant",
+   "state": "risk",
+   "headline": "A pathogenic SPAST variant was found, consistent with hereditary spastic paraplegia 4, a nervous system condition that can affect the bladder.",
+   "text": "One altered copy of SPAST is enough to cause this condition. Not every carrier develops symptoms: studies of 842 and 723 patients from affected families estimated the share who do at 90% and 97.8%, and the authors of one note that some carriers may stay symptom-free for life. Onset can be in childhood or in adult life, and severity varies widely. Bladder symptoms are one part of this condition: 43.7% of patients in a large Italian study had them. A clinician needs to confirm this result.",
+   "claims": [
+    "g6-spast-05",
+    "g6-spast-06",
+    "g6-spast-10",
+    "g6-spast-24"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen reads single-letter changes and short insertions or deletions. It cannot see deletions or duplications of whole exons or of the whole gene, which account for a large share of SPAST disease in several studies. In a Russian study, 29% of the SPAST variants found were large deletions or duplications, and in another study 24 of 121 people (20%) in whom sequencing found no SPAST variant had an exon deletion.",
+   "claims": [
+    "g6-spast-12",
+    "g6-spast-13",
+    "g6-spast-14"
+   ]
+  },
+  {
+   "text": "The share varies between studies: a Brazilian study found no deletions or duplications in SPAST among the 41 people it tested, while a French panel study found structural variants in about 6% of all patients with hereditary spastic paraplegia, notably in SPAST and one other gene.",
+   "claims": [
+    "g6-spast-15",
+    "g6-spast-16"
+   ]
+  },
+  {
+   "text": "A result with no SPAST variant does not rule out hereditary spastic paraplegia from another gene: SPAST variants were found in only 142 of 1550 patients (9.2%) in a French series.",
+   "claims": [
+    "g6-spast-03"
+   ]
+  },
+  {
+   "text": "A person with no affected relatives can still carry a variant: a mother without symptoms passed one on in one family, and variants were found in 12% of 146 patients with spastic paraplegia and no family history.",
+   "claims": [
+    "g6-spast-08"
+   ]
+  }
+ ],
+ "not_an_explanation_for": {
+  "text": "Bladder symptoms with no walking difficulty are not the usual way this condition appears: bladder problems generally follow the walking problems, and in an Italian study only 1.3% of patients had a bladder or bowel control problem as their first symptom.",
+  "claims": [
+   "g6-spast-26",
+   "g6-spast-31",
+   "g6-spast-33"
+  ]
+ },
+ "reviewer_notes": "FILTER any_plp. Probe: 189 pathogenic two-star records (missense 61, frameshift 38, stop gain 31, splice donor 26, splice acceptor 20, intronic 7, in-frame deletion 3, synonymous 2, stop-lost 1); 184 carry the hereditary spastic paraplegia 4 name in ClinVar; preview counts 189 of 189, nothing left out. WHY NOT NARROWER: loss of one working copy (haploinsufficiency) is established, but rows g6-spast-11, -19, -20 and -25 put missense variants among the causes (41.40% of 186 distinct variants in the Italian cohort, 87.01% of the missense variants in the AAA domain, lower age at onset, the first-decade onset peak), and the caveat of row -25 says both missense (31.3%) and truncating (50.0%) carriers exceed the 30% urinary bin, so the neuro-urologic gate holds for both classes. lof_only would drop 74 of 189 records (61 missense, 3 in-frame, 7 intronic, 2 synonymous, 1 stop-lost) that the rows treat as the main cause class. The probe agrees with the cohort: 59 of the 61 two-star missense records lie in aa 342-599. variant_mechanism codes missense only 'reported' (dominant-negative and gain of function not established), so a clinician may still want that class confirmed. CLINICIAN, PLEASE CHECK: (1) the two missense records outside the AAA domain, p.Lys290Asn (c.870G>C, at the exon edge next to c.870+1) and p.Thr614Ile (c.1841C>T); (2) the 10 intronic, synonymous or stop-lost records that no row discusses: c.870G>A, c.870+3A>G, c.1107A>G, c.1245+4A>G, c.1413+3_1413+6del, c.1413+5G>A, c.1413+5G>C, c.1413+6T>C, c.1537-11A>G, c.1849T>G (all carry ClinVar's SPG4 label or 'not provided' or 'SPAST-related disorder'; no basis can say everything except these); (3) the debated p.Ser44Leu 'modifier' (c.131C>T) is NOT in the two-star set, so it is never headlined. STATE risk, not affected: a judgment call. The record gives age-dependent, incomplete penetrance, 0.9 (French, 842 patients, 'complete after 70') and 97.8% (Italian, 723 patients, 'complete at 80'), both family-ascertained (the Italian authors say penetrance needs accurate family studies), against the French authors' note that carriers may stay symptom-free for life and an asymptomatic mother in one family (row -08). A reviewer who reads 90 to 97.8% as near-complete may change the state to affected. I left the 'complete after 70/80' wording out of the text because next to 'symptom-free for life' it reads as a contradiction to a lay reader; the two abstract-only statements are not reconciled. URINARY: bin common on 43.7% (Italy, retrospective); the item denominator is not printed (row -24 caveat), so the text never says 'of 723'; figures kept out of the text: 55% (Korea, n=33), 78% (Germany, self-report, read only through a quote), 16.6% (MDSGene, a lower bound). The 50.0% versus 31.3% split is from 314 and 233 patients (row -25). FREQUENCY field is a diagnostic yield in a French referral series (142 of 1550 index cases), not a prevalence, and is worded that way. NOT_AN_EXPLANATION_FOR rests on onset data (1.3% with sphincter disturbance as onset symptom, row -26, denominator not printed; urinary onset after motor onset in a bladder-complaint cohort, rows -31 and -33) while the record codes can_present_as_urinary_only 'unknown'; delete it for the strict reading. CNV: cnv_dominant true; figures are side by side and never averaged (18%, 20%, 29% of distinct variants not alleles, none among 41 tested in Brazil, about 6% of all panel patients); row -19's 14.52% 'deletions' are of distinct variants and mix small and large, so it is not used. Biallelic SPAST genotypes (9 patients, 6 families, row -22) are not read; the AD reading fires on any pathogenic variant. ClinGen has not curated SPAST (derived STRONG). No economics."
+}

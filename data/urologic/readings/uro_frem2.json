@@ -1,0 +1,82 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_frem2",
+ "record": {
+  "gene": "FREM2",
+  "disease": "Fraser syndrome 2 (FREM2)"
+ },
+ "name": "Fraser syndrome 2 (eye and kidney anomalies), FREM2",
+ "short": "FREM2 Fraser syndrome 2",
+ "description": {
+  "text": "Fraser syndrome 2 is a rare recessive condition caused by changes in FREM2. Skin grows over the eyes (cryptophthalmos), and a kidney can be missing (renal agenesis) as one part of the wider syndrome; an affected fetus had both kidneys missing. In one reported patient, a milder form caused only the eye finding. The evidence linking FREM2 to this condition is graded moderate.",
+  "claims": [
+   "g5-frem2-01",
+   "g5-frem2-02",
+   "g5-frem2-05",
+   "g5-frem2-06"
+  ]
+ },
+ "frequency": null,
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": [
+   "frameshift_variant",
+   "stop_gained"
+  ],
+  "why": {
+   "text": "In one family a stop variant on both copies was found in a fetus with both kidneys missing, and in a second family both parents carried a protein-shifting variant, so both kinds are read. Missense variants (one swapped building block) are not read: they have been reported in two people with Fraser syndrome and in a patient with only the eye finding. No reviewed report documents a splice-site variant as a cause, so those are not read either.",
+   "claims": [
+    "g5-frem2-03",
+    "g5-frem2-05",
+    "g5-frem2-06"
+   ]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "Two copies of the same pathogenic FREM2 variant",
+   "state": "risk",
+   "headline": "Two copies of a pathogenic FREM2 variant were found, consistent with Fraser syndrome 2 (moderate evidence).",
+   "text": "Two copies of one pathogenic FREM2 variant fit the recessive pattern of Fraser syndrome 2. The evidence linking FREM2 to this syndrome is moderate: it rests on a few families. A fetus with a stop variant on both copies had both kidneys missing, while a milder eye-only form was reported with a weaker missense variant. A clinician needs to weigh this result against symptoms and tests.",
+   "claims": [
+    "g5-frem2-03",
+    "g5-frem2-04",
+    "g5-frem2-05",
+    "g5-frem2-06"
+   ]
+  },
+  "biallelic_possible": {
+   "title": "Two different pathogenic FREM2 variants",
+   "state": "risk",
+   "headline": "Two different pathogenic FREM2 variants were found; they may lie on different copies of the gene (moderate evidence).",
+   "text": "Fraser syndrome 2 needs a pathogenic variant on both copies of FREM2. Two different variants fit that pattern only if they lie on opposite copies, and one sequencing file cannot show which copy each is on. The evidence linking FREM2 to this syndrome is moderate.",
+   "claims": [
+    "g5-frem2-02",
+    "g5-frem2-04",
+    "g5-frem2-06"
+   ]
+  },
+  "carrier": {
+   "title": "One copy of a pathogenic FREM2 variant",
+   "state": "carrier",
+   "headline": "One copy of a pathogenic FREM2 variant was found (carrier state).",
+   "text": "One copy of a pathogenic FREM2 variant is not enough to establish Fraser syndrome 2, which is recessive and needs both copies. In a reported family with an affected fetus, both parents each carried one copy; the report does not describe their own health. A clinician needs to confirm what this means.",
+   "claims": [
+    "g5-frem2-02",
+    "g5-frem2-05"
+   ]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions or duplications of whole exons. The reported FREM2 cases carried small variants, so the evidence reviewed gives no share for larger deletions.",
+   "claims": [
+    "g5-frem2-03",
+    "g5-frem2-05",
+    "g5-frem2-06"
+   ]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS lof_only with frameshift and stop-gain only: the rows document a homozygous nonsense variant in an affected fetus and a frameshift family (g5-frem2-05) and a hypomorphic missense variant giving a milder, eye-only form (g5-frem2-06, the 'different disease for a different variant class' the record notes); the record marks splice as not_established and no row names a FREM2 splice variant. The probe lists 18 two-star records (frameshift 9, stop 7, splice donor 2); 16 are counted and 2 are left out: c.5263+1G>A (Likely_pathogenic, ClinVar 'not provided') and c.6925+1G>T (Likely_pathogenic, 'FREM2-related disorders'), both canonical +1 donors. They are left out only because no row documents a splice variant; they are probably loss-of-function and a reviewer may add splice_donor_variant and splice_acceptor_variant to consequence_in. No missense P/LP record of FREM2 is in the snapshot, so the missense exclusion costs nothing today. 'Isolated cryptophthalmia' is a ClinVar condition on 9 of the 18 records, so the truncating variants may also present as eye-only disease; the text says one reported patient with a weaker missense variant had only the eye finding (the other of the two in g5-frem2-06 also had a missing kidney). MODERATE EVIDENCE: PREREGISTRATION section 3 requires the label in the finding text, and the renderer shows it only in the summary-table column, so the label is in the headlines and text of the affected and biallelic readings and in the description. CARRIER: the record's carrier_phenotype cites the contested Saisawat report (heterozygous FRAS1/FREM2 missense in kidney malformation, PolyPhen only, no segregation) and its negative_evidence cites the same paper, but its row g5-fras1-09 belongs to the FRAS1 record's claims only, so FREM2's text cannot cite it (the checker enforces that); the report concerns missense variants, which this filter never counts, so state 'carrier' stands; the only carrier statement the FREM2 rows support is that the parents of an affected fetus each carried one copy and that the source does not state their health (g5-frem2-05 caveat). If the reviewer wants the contested report named for FREM2, add g5-fras1-09 to FREM2's claims in the table (not done: table is out of scope). UROLOGIC FIGURE: none for FREM2 (the record borrows the gene-agnostic 45.3% from g5-fras1-03, a FRAS1 claim that cannot be cited here); the text describes the reported cases instead (a fetus with both kidneys missing in g5-frem2-05; one of two patients with a missing kidney in g5-frem2-06). g5-frem2-01 is a not-found row (no ClinGen curation); the description says the grade is moderate without naming the cause. DELETIONS: cnv_dominant is 'unknown' and no deletion mechanism is established, so the builder will print the clean negative sentence; the blind spot says whole-exon deletions are not seen and gives no figure because none exists. Fingers are not named in the name or description because no FREM2 row mentions them. FREQUENCY null. STATE (2026-10-10, after the independent fidelity review): `risk`, not `affected`. The red state needs near-complete penetrance documented in a cited cohort; this record's penetrance field gives none (see the record), so the reading says what the rows give and the color stays amber. If the owner prefers red for two copies of a recessive gene with a Definitive gene-disease grade, it is this one field."
+}

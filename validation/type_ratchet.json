@@ -1,0 +1,18 @@
+{
+ "_what_this_is": "mypy errors over the scope below; may only go down (`python -m tools.dev.type_ratchet`).",
+ "scope": [
+  "pipeline",
+  "core/contracts.py",
+  "risk/contracts.py",
+  "pgx/contracts.py",
+  "ancestry/contracts.py",
+  "wellness/contracts.py",
+  "econ/contracts.py"
+ ],
+ "errors": 7,
+ "by_code": {
+  "arg-type": 4,
+  "misc": 2,
+  "union-attr": 1
+ }
+}

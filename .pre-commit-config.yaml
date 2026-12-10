@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Conall R. Aque
+# SPDX-License-Identifier: LicenseRef-GenomeLens-NCREL-1.0
+# Research use only; not medical advice; provided as is, use at your own risk (LICENSE §§18–19).
+# Pre-commit hooks — install with `pre-commit install`
+# Runs locally on every `git commit`; same checks run in CI.
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v5.0.0
+    hooks:
+      - id: trailing-whitespace
+      - id: end-of-file-fixer
+      - id: check-yaml
+      - id: check-toml
+      - id: check-added-large-files
+        args: ["--maxkb=512"]   # block accidental DNA-file commits
+      - id: check-merge-conflict
+
+  - repo: https://github.com/astral-sh/ruff-pre-commit
+    rev: v0.7.4
+    hooks:
+      - id: ruff
+        args: [--fix]
+      - id: ruff-format
+
+  - repo: local
+    hooks:
+      - id: pytest-fast
+        name: pytest (fast subset)
+        entry: pytest -m "not slow" --no-cov -q
+        language: system
+        pass_filenames: false
+        types: [python]

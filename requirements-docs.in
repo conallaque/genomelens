@@ -1,0 +1,4 @@
+# The documentation site's tools (milestone C14). Only `tools/docs/build_site.py` uses them; nothing here is part of the program.
+# Locked with:  uv pip compile requirements-docs.in --universal --generate-hashes --python-version 3.12 --no-build -o requirements-docs.lock
+mkdocs==1.6.1
+mkdocs-material==9.8.2

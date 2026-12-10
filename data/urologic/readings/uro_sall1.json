@@ -1,0 +1,41 @@
+{
+ "schema": "genomelens-urologic-reading/1",
+ "id": "uro_sall1",
+ "record": {"gene": "SALL1", "disease": "Townes-Brocks syndrome 1 (SALL1)"},
+ "name": "Townes-Brocks syndrome (anus, ear, thumb, hearing and kidney features), SALL1",
+ "short": "SALL1 Townes-Brocks syndrome",
+ "description": {
+  "text": "Townes-Brocks syndrome is a dominant condition that can affect the anus, ears, thumbs, hearing and kidneys. Kidney problems are one part of a wider syndrome and are not present in everyone. In a pooled series of the authors' patients and published ones, kidney malformation was reported in 44.3% and chronic kidney failure in 31.4%.",
+  "claims": ["g5-sall1-02", "g5-sall1-03", "g5-sall1-04", "g5-sall1-06"]
+ },
+ "frequency": {
+  "text": "In a US kidney-gene-panel testing cohort of 35,044 samples, a pathogenic or likely pathogenic SALL1 variant was found in 22 people, about 1 in 1592 of those tested.",
+  "population": "US kidney-gene-panel testing cohort (35,044 samples)",
+  "claims": ["g5-sall1-10"]
+ },
+ "variant_filter": {
+  "basis": "lof_only",
+  "consequence_in": ["frameshift_variant", "stop_gained"],
+  "why": {
+   "text": "Variants that stop the protein early or shift its reading frame are the established cause of Townes-Brocks syndrome, and most lie in one stretch of the second exon (46 of 56 in one count). Missense variants (one swapped building block) were rare in reported families (one of 14 in a kidney cohort), and no reviewed report documents a splice-site variant (one that disturbs how the gene's message is cut and joined), so those classes are not read.",
+   "claims": ["g5-sall1-06", "g5-sall1-07", "g5-sall1-08", "g5-sall1-09"]
+  }
+ },
+ "readings": {
+  "affected": {
+   "title": "A pathogenic SALL1 variant",
+   "state": "risk",
+   "headline": "A pathogenic SALL1 variant was found, consistent with Townes-Brocks syndrome, in which kidney problems are one variable part.",
+   "text": "SALL1 variants that cut the protein short are the usual cause of Townes-Brocks syndrome, in which kidney malformation was reported in 44.3% of pooled patients and chronic kidney failure in 31.4%. Expression is very variable: 7 of 20 carriers in one kidney-focused cohort had only a kidney or urinary-tract malformation, a share that is probably overstated, and only 3 of 22 carriers in a kidney-gene panel study had been diagnosed with the syndrome beforehand. A clinician needs to confirm what this means.",
+   "claims": ["g5-sall1-03", "g5-sall1-04", "g5-sall1-07", "g5-sall1-09", "g5-sall1-10"]
+  }
+ },
+ "blind_spots": [
+  {
+   "text": "This screen cannot see deletions of SALL1, whole or partial. In a pooled series, 11.0% of patients had one: 18.4% in the authors' own patients and 9.3% in published ones. Whether deletions cause a milder syndrome is disputed. A result with no variant found does not rule the syndrome out.",
+   "claims": ["g5-sall1-05", "g5-sall1-06", "g5-sall1-07"]
+  }
+ ],
+ "not_an_explanation_for": null,
+ "reviewer_notes": "BASIS lof_only with consequence_in frameshift and stop-gain only: the rows document nonsense and frameshift variants (g5-sall1-06, -07, -08, -09), the record marks splice as not_established and missense as reported (one of 14 families, g5-sall1-09), and the builder now words the filter sentence from the classes named. The probe lists 16 two-star records (stop 10, frameshift 6), all in exon 2 of 3, and all 16 are counted; none is left out; the snapshot holds no splice or missense P/LP record of SALL1, so the narrow set costs nothing today. An allowlist of the exon 2 hotspot (p.Arg276Ter c.826C>T, p.Ser372Ter c.1115C>G, c.1404dupG not in snapshot) is NOT warranted: the rows say only 46 of 56 variants lie in the 802-bp stretch, so truncating variants outside it are documented too. mechanism_notes line 'variants upstream of the glutamine-rich region 14/40 own vs 12/186 literature' has no evidence row, so it is not used; a clinician may know whether 5' truncating variants (for example c.420del, c.601C>T) behave differently. STATE risk: penetrance unknown as a number; kidney-panel carriers often lack the full syndrome (g5-sall1-10). FIGURES: 44.3% and 31.4% are patient-level pooled figures (own series plus literature, denominators 230 and 239; published-series ascertainment skews to syndromic cases); 7 of 20 is from a kidney-ascertained Japanese cohort, so the text says it is probably overstated (g5-sall1-09 caveat); 3 of 22 is from a kidney-panel cohort and the row words it 'a priori TBS diagnosis and the triad', so the text says only 'diagnosed beforehand' (reviewer: confirm the reading of that row). FREQUENCY: the one SALL1-specific cohort figure (22 of 35,044 on a kidney panel, 1 in 1592 tested), labeled as a panel cohort; g5-gata3-07 (six genes pooled, prediction-based) is not used. Deletions: cnv_dominant is true (pooled 11.0% of patients, patient-level not allele-level; own series 18.4% vs literature 9.3%); the builder prints the deletions-not-assessed sentence. The dominant-negative mechanism (shortened protein escaping decay) is not stated in the user text. 'Townes syndrome' and 'Townes-Brocks-branchiootorenal-like syndrome' ClinVar labels are the same spectrum. Anus, ear and thumb features come from the PanelApp phenotype list in g5-sall1-02, hearing from g5-sall1-06; heart defects and 'deafness 65%' are in the record only, in no row, so they are not named."
+}

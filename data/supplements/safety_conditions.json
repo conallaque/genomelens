@@ -1,0 +1,836 @@
+{
+ "schema": 1,
+ "about": "Whole-gene readings behind the supplement safety layer (wellness/supplement_safety.py). The conditions below are read by the gene-detection engine (risk/gene_detection) with the transcripts and ClinVar snapshots vendored in data/gene_detection; they are NOT report conditions and do not appear in the gene-detection section. A condition with a `supplement` block is one a vitamin, mineral or cofactor treats: that block holds its ClinVar traits, the product families an affected reading withholds, the card wording and its source ids; delete the block to remove the condition from the layer. HFE and G6PD are read from that section's own conditions (hfe_hh, g6pd_def) so one verdict serves both. Every source below was checked on 2026-10-09; `read` says how much of it was read.",
+ "conditions": {
+  "cyp24a1_24hd": {
+   "name": "24-hydroxylase deficiency (CYP24A1)",
+   "short": "CYP24A1",
+   "genes": ["CYP24A1"],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "CYP24A1 encodes 25-hydroxyvitamin D 24-hydroxylase, the key enzyme of 1,25-dihydroxyvitamin D degradation. Recessive loss-of-function variants cause idiopathic infantile hypercalcemia; symptomatic hypercalcemia may be triggered by vitamin D prophylaxis.",
+   "headline_none": "No pathogenic CYP24A1 variant detected.",
+   "blind_spots": [
+    {"text": "This screen reads single bases and short insertions or deletions; a deletion of whole exons of CYP24A1 would not be seen.", "claims": [], "pmids": []},
+    {"text": "Monoallelic CYP24A1 variants have been associated with hypercalcemia in some instances; one copy is not read as a deficiency here.", "claims": [], "pmids": ["27588937"]}
+   ],
+   "genotype_rules": []
+  },
+  "btd_deficiency": {
+   "name": "Biotinidase deficiency (BTD)",
+   "short": "BTD",
+   "genes": ["BTD"],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "Biotinidase deficiency is an autosomal recessive disorder. Profound deficiency is below 10% of mean normal serum enzyme activity and partial deficiency 10%-30%; GeneReviews advises that both be treated with oral free biotin, lifelong.",
+   "headline_none": "No pathogenic BTD variant detected.",
+   "blind_spots": [
+    {"text": "Diagnosis rests on serum biotinidase enzyme activity; molecular testing is used when the enzyme result is ambiguous. A genotype here is a reason to measure the enzyme, not a diagnosis.", "claims": [], "pmids": ["20301497"]},
+    {"text": "Partial deficiency is usually p.Asp444His (legacy numbering; c.1270G>C p.Asp424His on NM_001370658.1) on one copy with a profound-deficiency variant on the other. Homozygotes for p.Asp444His have about 45%-50% of mean normal activity and do not require biotin.", "claims": [], "pmids": ["20301497", "9654207"]},
+    {"text": "p.Asp444His on the same copy as p.Ala171Thr forms a profound-deficiency allele, so the meaning of p.Asp444His depends on what it travels with.", "claims": [], "pmids": ["10206677"]}
+   ],
+   "genotype_rules": []
+  },
+  "tmprss6_irida": {
+   "name": "Iron-refractory iron-deficiency anemia (TMPRSS6)",
+   "short": "TMPRSS6",
+   "genes": [
+    "TMPRSS6"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "TMPRSS6 encodes matriptase-2, which holds hepcidin down. Biallelic loss-of-function variants cause iron-refractory iron-deficiency anemia (IRIDA): serum hepcidin stays inappropriately high, and the anemia responds poorly to oral iron.",
+   "headline_none": "No pathogenic TMPRSS6 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of TMPRSS6 would not be seen.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Patients with a single pathogenic TMPRSS6 variant and a milder IRIDA phenotype have been reported, so one copy is not read as a deficiency and is not excluded either.",
+     "claims": [],
+     "pmids": [
+      "27643674"
+     ]
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "TMPRSS6",
+    "trait_any": [
+     "iron[- ]refractory",
+     "iron deficiency",
+     "irida",
+     "microcytic",
+     "\\btmprss6\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "TMPRSS6 iron-refractory iron-deficiency anemia genotype: iron treatment is clinician-directed",
+    "treatment": "Parenteral (intravenous) iron under hematology care; oral iron is usually ineffective.",
+    "affected_text": "In iron-refractory iron-deficiency anemia (IRIDA) serum hepcidin stays inappropriately high, and the published reviews describe the disease as refractory to oral iron, with a slow and partial response to intravenous iron; the treatment they describe is parenteral iron (De Falco 2013). In a 21-patient case series most patients required parenteral iron, only a minority responded to oral iron, and genotype alone did not predict who responded (Donker 2016); no source read gives an intravenous dose or a duration. The genotype-selected oral iron product is therefore withheld: it is not expected to help most people with this condition, and whether an oral trial is worthwhile is the hematologist's decision.",
+    "carrier_text": "In the 21-patient case series, relatives with one TMPRSS6 variant did not have the anemia, but patients with a single variant and a milder anemia also exist (7 of the 21), so one copy is neither a diagnosis nor a reason by itself to change iron intake. If you have unexplained iron-deficiency anemia that does not respond to oral iron, tell a hematologist about this result.",
+    "blocks": [
+     "iron"
+    ],
+    "withheld_reason": "TMPRSS6 result above: this genotype is iron-refractory iron-deficiency anemia, in which oral iron is usually ineffective; a hematologist decides on intravenous iron or an oral trial.",
+    "evidence_tier": "guideline",
+    "sources": [
+     "donker2014_blood",
+     "defalco2013",
+     "donker2016"
+    ]
+   }
+  },
+  "slc52a2_rtd": {
+   "name": "Riboflavin transporter deficiency 2 (SLC52A2)",
+   "short": "SLC52A2",
+   "genes": [
+    "SLC52A2"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "SLC52A2 encodes a riboflavin transporter. Biallelic pathogenic variants cause riboflavin transporter deficiency (RTD2; ClinVar also files it as Brown-Vialetto-van Laere syndrome), a neuronopathy that high-dose riboflavin treats.",
+   "headline_none": "No pathogenic SLC52A2 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of SLC52A2 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "SLC52A2",
+    "trait_any": [
+     "brown-vialetto",
+     "vialetto",
+     "riboflavin",
+     "fazio",
+     "bulbar palsy",
+     "neuronopathy",
+     "\\bslc52a2\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "SLC52A2 riboflavin transporter deficiency genotype: high-dose riboflavin is clinician-directed",
+    "treatment": "High-dose oral riboflavin (vitamin B2), started as soon as the condition is suspected and continued lifelong.",
+    "affected_text": "GeneReviews advises high-dose oral riboflavin (vitamin B2), begun as soon as riboflavin transporter deficiency is suspected and continued lifelong; the response is better when it is given earlier in the disease course. The chapter states the dose as a range per kilogram of body weight that is unclear as printed, so this report gives none: the dose belongs to the treating specialist. Dietary restriction of riboflavin and strenuous physical activity are to be avoided. Ask a neurologist or metabolic specialist to confirm the diagnosis.",
+    "carrier_text": "GeneReviews (pregnancy management) recommends a diet rich in riboflavin for women who are heterozygous for a pathogenic variant in SLC52A2 or SLC52A3.",
+    "blocks": [],
+    "withheld_reason": "",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_rtd"
+    ]
+   }
+  },
+  "slc52a3_rtd": {
+   "name": "Riboflavin transporter deficiency 3 (SLC52A3)",
+   "short": "SLC52A3",
+   "genes": [
+    "SLC52A3"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "SLC52A3 encodes a riboflavin transporter. Biallelic pathogenic variants cause riboflavin transporter deficiency (RTD3; ClinVar also files it as Brown-Vialetto-van Laere syndrome), a neuronopathy that high-dose riboflavin treats.",
+   "headline_none": "No pathogenic SLC52A3 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of SLC52A3 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "SLC52A3",
+    "trait_any": [
+     "brown-vialetto",
+     "vialetto",
+     "riboflavin",
+     "fazio",
+     "bulbar palsy",
+     "neuronopathy",
+     "\\bslc52a3\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "SLC52A3 riboflavin transporter deficiency genotype: high-dose riboflavin is clinician-directed",
+    "treatment": "High-dose oral riboflavin (vitamin B2), started as soon as the condition is suspected and continued lifelong.",
+    "affected_text": "GeneReviews advises high-dose oral riboflavin (vitamin B2), begun as soon as riboflavin transporter deficiency is suspected and continued lifelong; the response is better when it is given earlier in the disease course. The chapter states the dose as a range per kilogram of body weight that is unclear as printed, so this report gives none: the dose belongs to the treating specialist. Dietary restriction of riboflavin and strenuous physical activity are to be avoided. Ask a neurologist or metabolic specialist to confirm the diagnosis.",
+    "carrier_text": "GeneReviews (pregnancy management) recommends a diet rich in riboflavin for women who are heterozygous for a pathogenic variant in SLC52A2 or SLC52A3.",
+    "blocks": [],
+    "withheld_reason": "",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_rtd"
+    ]
+   }
+  },
+  "slc19a3_btbgd": {
+   "name": "Biotin-thiamine-responsive basal ganglia disease (SLC19A3)",
+   "short": "SLC19A3",
+   "genes": [
+    "SLC19A3"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "SLC19A3 encodes thiamine transporter 2. Biallelic pathogenic variants cause biotin-thiamine-responsive basal ganglia disease, an encephalopathy that oral biotin and thiamine treat.",
+   "headline_none": "No pathogenic SLC19A3 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of SLC19A3 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "SLC19A3",
+    "trait_any": [
+     "biotin",
+     "thiamine",
+     "basal ganglia",
+     "wernicke",
+     "\\bslc19a3\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "SLC19A3 biotin-thiamine-responsive basal ganglia disease genotype: biotin and thiamine treatment is clinician-directed",
+    "treatment": "Oral biotin and thiamine, as early as possible and continued lifelong; thiamine raised and given intravenously in acute decompensation.",
+    "affected_text": "GeneReviews describes treatment as oral biotin and thiamine, given as early in the disease course as possible and continued lifelong; prompt treatment gives partial or complete improvement within days in the classic and adult forms, whereas most infants with the early-infantile form have a poor outcome. During acute decompensations the thiamine dose may be doubled and given intravenously, and sodium valproate is to be avoided. The doses are weight-based and are the treating clinician's: this report gives none. High-dose biotin can interfere with some laboratory tests (FDA); tell the laboratory and the clinician before blood tests.",
+    "carrier_text": "GeneReviews describes the carrier siblings of an affected person as asymptomatic.",
+    "blocks": [],
+    "withheld_reason": "",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_btbgd",
+     "fda_biotin"
+    ]
+   }
+  },
+  "cubn_igs": {
+   "name": "Imerslund-Gräsbeck syndrome 1 (CUBN)",
+   "short": "CUBN",
+   "genes": [
+    "CUBN"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "CUBN encodes cubilin, the intestinal receptor for the intrinsic factor-vitamin B12 complex. Biallelic variants in the vitamin B12-binding region cause Imerslund-Gräsbeck syndrome type 1; biallelic variants after that region cause chronic benign proteinuria instead.",
+   "headline_none": "No pathogenic CUBN variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of CUBN would not be seen.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Biallelic CUBN variants after the vitamin B12-binding region (past residue 1389) cause chronic benign proteinuria, not Imerslund-Gräsbeck syndrome; this screen counts only variants up to residue 1389, a cut-point inferred from the literature.",
+     "claims": [],
+     "pmids": [
+      "31613795",
+      "40163114",
+      "20237569"
+     ]
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "CUBN",
+    "trait_any": [
+     "imerslund",
+     "megaloblastic",
+     "cobalamin",
+     "vitamin b12",
+     "\\bcubn\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "CUBN Imerslund-Gräsbeck syndrome genotype: vitamin B12 treatment is clinician-directed",
+    "treatment": "Lifelong vitamin B12, most often by intramuscular injection; higher-dose oral B12 also reported to work in some.",
+    "affected_text": "Imerslund-Gräsbeck syndrome (IGS) is a selective failure to absorb vitamin B12. The reviews describe lifelong vitamin B12, given by intramuscular injection in 88% of 456 reported patients (the standard route), with higher-dose oral B12 also reported to work in some; patients are reported to recover when treated with sufficient doses (Kingma 2023; Gräsbeck 2006). The route and dose are the clinician's, so the genotype-selected B12 product is replaced by this card. No GeneReviews chapter or guideline exists for IGS: this is review-level evidence. Ask a clinician to measure vitamin B12 status. This reading counts only CUBN variants up to residue 1389, the end of the vitamin B12-binding region; biallelic variants after it cause chronic benign proteinuria without B12 malabsorption (Bedin 2020; Sakakibara 2025).",
+    "carrier_text": "The reviews read do not describe symptoms in people with one copy.",
+    "max_protein_position": 1389,
+    "beyond_text": "A pathogenic CUBN variant after residue 1389, beyond the vitamin B12-binding region, was also found; variants there are described in chronic benign proteinuria rather than Imerslund-Gräsbeck syndrome (Bedin 2020; Sakakibara 2025), so it is not counted here.",
+    "blocks": [
+     "b12"
+    ],
+    "withheld_reason": "CUBN result above: this genotype is Imerslund-Gräsbeck syndrome (vitamin B12 malabsorption), whose treatment route and dose a clinician sets; a self-selected B12 product is not offered.",
+    "evidence_tier": "expert_review",
+    "sources": [
+     "kingma2023",
+     "grasbeck2006",
+     "bedin2020",
+     "sakakibara2025",
+     "andersen2010",
+     "uniprot_cubn"
+    ]
+   }
+  },
+  "amn_igs": {
+   "name": "Imerslund-Gräsbeck syndrome 2 (AMN)",
+   "short": "AMN",
+   "genes": [
+    "AMN"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "AMN encodes amnionless, which partners with cubilin in the intestinal vitamin B12 receptor. Biallelic pathogenic variants cause Imerslund-Gräsbeck syndrome type 2.",
+   "headline_none": "No pathogenic AMN variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of AMN would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "AMN",
+    "trait_any": [
+     "imerslund",
+     "megaloblastic",
+     "cobalamin",
+     "vitamin b12",
+     "\\bamn\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "AMN Imerslund-Gräsbeck syndrome genotype: vitamin B12 treatment is clinician-directed",
+    "treatment": "Lifelong vitamin B12, most often by intramuscular injection; higher-dose oral B12 also reported to work in some.",
+    "affected_text": "Imerslund-Gräsbeck syndrome (IGS) is a selective failure to absorb vitamin B12. The reviews describe lifelong vitamin B12, given by intramuscular injection in 88% of 456 reported patients (the standard route), with higher-dose oral B12 also reported to work in some; patients are reported to recover when treated with sufficient doses (Kingma 2023; Gräsbeck 2006). The route and dose are the clinician's, so the genotype-selected B12 product is replaced by this card. No GeneReviews chapter or guideline exists for IGS: this is review-level evidence. Ask a clinician to measure vitamin B12 status.",
+    "carrier_text": "The reviews read do not describe symptoms in people with one copy.",
+    "blocks": [
+     "b12"
+    ],
+    "withheld_reason": "AMN result above: this genotype is Imerslund-Gräsbeck syndrome (vitamin B12 malabsorption), whose treatment route and dose a clinician sets; a self-selected B12 product is not offered.",
+    "evidence_tier": "expert_review",
+    "sources": [
+     "kingma2023",
+     "grasbeck2006"
+    ]
+   }
+  },
+  "tcn2_def": {
+   "name": "Transcobalamin deficiency (TCN2)",
+   "short": "TCN2",
+   "genes": [
+    "TCN2"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "TCN2 encodes transcobalamin, which carries vitamin B12 into cells. Biallelic pathogenic variants cause transcobalamin deficiency, a recessive disorder of cellular vitamin B12 delivery.",
+   "headline_none": "No pathogenic TCN2 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of TCN2 would not be seen.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "The common TCN2 polymorphism rs1801198 modestly lowers transcobalamin in healthy people and is not read as transcobalamin deficiency.",
+     "claims": [],
+     "pmids": [
+      "17220211"
+     ]
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "TCN2",
+    "trait_any": [
+     "transcobalamin",
+     "cobalamin",
+     "\\btcn2\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "TCN2 transcobalamin deficiency genotype: vitamin B12 injections are clinician-directed",
+    "treatment": "Intramuscular hydroxocobalamin or cyanocobalamin, in most reported cases at least weekly, continued into adulthood, under specialist monitoring.",
+    "affected_text": "Transcobalamin deficiency is a recessive disorder of vitamin B12 delivery into cells. In a 30-patient case series, current practice favored intramuscular hydroxo- or cyanocobalamin, in most cases at least weekly, continued into adulthood and adjusted by blood count, plasma homocysteine and methylmalonic acid; the same authors state that the optimal type, route and frequency of cobalamin and the long-term outcomes are unknown (Trakadis 2014). No GeneReviews chapter or guideline exists: this is case-series evidence. The route and dose are the specialist's, so the genotype-selected B12 product is replaced by this card. The common polymorphism rs1801198 modestly lowers transcobalamin in healthy people and is not the cause of this disease (ClinVar classes it benign or likely benign); it is not read here.",
+    "carrier_text": "The abstracts read do not describe symptoms in people with one copy.",
+    "blocks": [
+     "b12"
+    ],
+    "withheld_reason": "TCN2 result above: this genotype is transcobalamin deficiency, treated with specialist-directed cobalamin injections; a self-selected B12 product is not offered.",
+    "evidence_tier": "case_series",
+    "sources": [
+     "trakadis2014",
+     "schiff2010",
+     "gueant2007"
+    ]
+   }
+  },
+  "mmachc_cblc": {
+   "name": "cblC deficiency: combined methylmalonic acidemia and homocystinuria (MMACHC)",
+   "short": "MMACHC",
+   "genes": [
+    "MMACHC"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "MMACHC encodes the cblC protein of intracellular vitamin B12 processing. Biallelic pathogenic variants cause cblC deficiency, the most common disorder of intracellular cobalamin metabolism, from the newborn period into adulthood.",
+   "headline_none": "No pathogenic MMACHC variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of MMACHC would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "MMACHC",
+    "trait_any": [
+     "cobalamin",
+     "cblc",
+     "methylmalonic",
+     "homocystinuria",
+     "\\bmmachc\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "MMACHC cblC deficiency genotype: hydroxocobalamin and betaine treatment is clinician-directed",
+    "treatment": "Parenteral hydroxocobalamin with oral betaine, under metabolic-specialist care.",
+    "affected_text": "cblC deficiency is a recessive disorder of intracellular vitamin B12 processing that can present from the newborn period into adulthood. GeneReviews and the international guideline (Huemer 2017) describe treatment as parenteral hydroxocobalamin with oral betaine, under metabolic-specialist care. The guideline reports that oral hydroxocobalamin alone seems to be ineffective and that hydroxocobalamin appears more effective than cyanocobalamin and gives a starting dose that is a clinician's dose and is not offered here. GeneReviews lists prolonged fasting and the anesthetic nitrous oxide among the circumstances to avoid. Ask a metabolic specialist to confirm with plasma homocysteine and methylmalonic acid.",
+    "carrier_text": "GeneReviews describes the carrier siblings of an affected person as asymptomatic.",
+    "blocks": [
+     "b12"
+    ],
+    "withheld_reason": "MMACHC result above: this genotype is cblC deficiency, treated with parenteral hydroxocobalamin and betaine; a self-selected B12 product is not offered.",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_cobalamin",
+     "huemer2017"
+    ]
+   }
+  },
+  "slc39a4_ae": {
+   "name": "Acrodermatitis enteropathica (SLC39A4)",
+   "short": "SLC39A4",
+   "genes": [
+    "SLC39A4"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "SLC39A4 encodes the zinc transporter ZIP4. Biallelic pathogenic variants cause acrodermatitis enteropathica, a recessive failure to absorb zinc.",
+   "headline_none": "No pathogenic SLC39A4 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of SLC39A4 would not be seen.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "Some patients with acrodermatitis enteropathica carry zero or one SLC39A4 variant, and transient neonatal zinc deficiency (ZnT2) looks alike, so a genotype is read as a reason to confirm, not a diagnosis.",
+     "claims": [],
+     "pmids": [
+      "19370757",
+      "26598882"
+     ]
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "SLC39A4",
+    "trait_any": [
+     "acrodermatitis",
+     "zinc",
+     "\\bslc39a4\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "SLC39A4 acrodermatitis enteropathica genotype: zinc treatment is clinician-directed",
+    "treatment": "Daily oral zinc, with the dose set by the treating clinician.",
+    "affected_text": "Acrodermatitis enteropathica is a recessive disorder of zinc absorption caused by SLC39A4 variants. The reviews describe daily oral zinc supplementation as ameliorating the symptoms (Kambe 2015), and case reports describe relapse when zinc was stopped and doses that differ between reports(Ciampo 2018, Zhong 2020), so this report gives no dose: the zinc dose is the clinician's. Some patients with the clinical picture carry zero or one SLC39A4 variant (Schmitt 2009), and transient neonatal zinc deficiency and acquired zinc deficiency can look alike, so a clinician must confirm the diagnosis; plasma zinc did not track clinical features in a 29-patient series (Kharfi 2010). No GeneReviews chapter or guideline exists: this is review and case-report evidence. The genotype-selected zinc product is replaced by this card.",
+    "carrier_text": "The sources read do not describe symptoms in people with one copy; zinc deficiency also has other causes.",
+    "blocks": [
+     "zinc"
+    ],
+    "withheld_reason": "SLC39A4 result above: this genotype is acrodermatitis enteropathica, treated with a zinc dose that a clinician sets; the genotype-selected zinc product is not offered.",
+    "evidence_tier": "expert_review",
+    "sources": [
+     "maverakis2007",
+     "kambe2015",
+     "schmitt2009",
+     "ciampo2018",
+     "zhong2020",
+     "kharfi2010"
+    ]
+   }
+  },
+  "slc46a1_hfm": {
+   "name": "Hereditary folate malabsorption (SLC46A1)",
+   "short": "SLC46A1",
+   "genes": [
+    "SLC46A1"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "SLC46A1 encodes the proton-coupled folate transporter. Biallelic pathogenic variants cause hereditary folate malabsorption: folate is not absorbed from the gut or carried into the brain.",
+   "headline_none": "No pathogenic SLC46A1 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of SLC46A1 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "SLC46A1",
+    "trait_any": [
+     "folate",
+     "folic",
+     "\\bslc46a1\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "SLC46A1 hereditary folate malabsorption genotype: folinic acid treatment is clinician-directed",
+    "treatment": "High-dose folinic acid (5-formyltetrahydrofolate), intramuscular or, if that is not possible, oral, with the dose guided by cerebrospinal-fluid folate.",
+    "affected_text": "Hereditary folate malabsorption is a recessive disorder in which folate is not absorbed from the gut or carried into the brain. GeneReviews describes early treatment with high-dose intramuscular or, if that is not possible, oral 5-formyltetrahydrofolate (folinic acid or leucovorin; the active isomer levoleucovorin is preferred), with the dose aimed at normal cerebrospinal-fluid folate. It says folic acid should, if possible, not be used because it binds tightly to the folate receptor and may impair transport of folates across the choroid plexus; a measured low folate is therefore not met with a folic acid card on this page. No numeric dose is given here: the dose and route are the clinician's. Phenytoin and valproic acid should be avoided (GeneReviews).",
+    "carrier_text": "GeneReviews describes the carrier siblings of an affected person as asymptomatic.",
+    "blocks": [
+     "folate"
+    ],
+    "withheld_reason": "SLC46A1 result above: this genotype is hereditary folate malabsorption, treated with clinician-directed folinic acid; folic acid is to be avoided if possible.",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_hfm",
+     "zhao2017"
+    ]
+   }
+  },
+  "folr1_cftd": {
+   "name": "Cerebral folate transport deficiency (FOLR1)",
+   "short": "FOLR1",
+   "genes": [
+    "FOLR1"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "FOLR1 encodes folate receptor alpha. Biallelic pathogenic variants cause cerebral folate transport deficiency: the brain is short of folate while blood folate is not.",
+   "headline_none": "No pathogenic FOLR1 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of FOLR1 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "FOLR1",
+    "trait_any": [
+     "folate",
+     "\\bfolr1\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "FOLR1 cerebral folate transport deficiency genotype: folinic acid treatment is clinician-directed",
+    "treatment": "High-dose folinic acid (5-formyltetrahydrofolate), usually by mouth, with cerebrospinal-fluid folate monitored.",
+    "affected_text": "FOLR1-related cerebral folate transport deficiency is a recessive disorder in which the brain is short of folate while blood folate is not, so a blood folate test cannot confirm or exclude it. GeneReviews describes treatment with 5-formyltetrahydrofolate (folinic acid): high doses by mouth are usually sufficient, intramuscular injection at lower doses if oral is not feasible, with cerebrospinal-fluid folate monitored to be sure the dose is enough; treatment can substantially improve neurologic findings, particularly when started young. Folic acid is not used because it binds tightly to FOLR1, possibly interfering with its function. No numeric dose is given here: the dose and route are the clinician's.",
+    "carrier_text": "GeneReviews describes the carrier siblings of an affected person as asymptomatic.",
+    "blocks": [
+     "folate"
+    ],
+    "withheld_reason": "FOLR1 result above: this genotype is cerebral folate transport deficiency, treated with clinician-directed folinic acid; folic acid is not used.",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_folr1",
+     "zhao2017"
+    ]
+   }
+  },
+  "aldh7a1_pde": {
+   "name": "Pyridoxine-dependent epilepsy (ALDH7A1)",
+   "short": "ALDH7A1",
+   "genes": [
+    "ALDH7A1"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "ALDH7A1 encodes alpha-aminoadipic semialdehyde dehydrogenase (antiquitin). Biallelic pathogenic variants cause pyridoxine-dependent epilepsy, which needs lifelong pyridoxine (vitamin B6).",
+   "headline_none": "No pathogenic ALDH7A1 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of ALDH7A1 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "ALDH7A1",
+    "trait_any": [
+     "pyridoxine",
+     "epilep",
+     "seizure",
+     "encephalopathy",
+     "\\baldh7a1\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "ALDH7A1 pyridoxine-dependent epilepsy genotype: vitamin B6 treatment is clinician-directed",
+    "treatment": "Lifelong pharmacologic pyridoxine (vitamin B6) under specialist supervision, with a lysine-reduced diet and arginine as adjunct therapy.",
+    "affected_text": "Pyridoxine-dependent epilepsy is a recessive condition in which seizures need lifelong pharmacologic pyridoxine (vitamin B6), with dietary lysine reduction (GeneReviews); the international consortium guideline recommends a lysine-restricted diet and pharmacologic arginine as adjunct therapy (Coughlin 2021). Overuse of pyridoxine can cause a reversible sensory neuropathy (GeneReviews), so the dose is set and monitored by the treating specialist and no dose is given here.",
+    "carrier_text": "GeneReviews describes the carrier siblings of an affected person as asymptomatic.",
+    "blocks": [],
+    "withheld_reason": "",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_pde",
+     "coughlin2021"
+    ]
+   }
+  },
+  "pnpo_def": {
+   "name": "PNPO deficiency: pyridoxal 5'-phosphate-responsive epilepsy (PNPO)",
+   "short": "PNPO",
+   "genes": [
+    "PNPO"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "PNPO encodes pyridoxamine 5'-phosphate oxidase, which makes the active vitamin B6 form pyridoxal 5'-phosphate (PLP). Biallelic pathogenic variants cause a neonatal-onset epileptic encephalopathy that responds to a vitamin B6 form.",
+   "headline_none": "No pathogenic PNPO variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of PNPO would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "PNPO",
+    "trait_any": [
+     "pyridox",
+     "seizure",
+     "epilep",
+     "\\bpnpo\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "PNPO deficiency genotype: vitamin B6 treatment is clinician-directed",
+    "treatment": "Lifelong treatment with a vitamin B6 form, pyridoxal 5'-phosphate or pyridoxine, chosen by a metabolic specialist.",
+    "affected_text": "PNPO deficiency is a recessive condition whose seizures respond to lifelong treatment with a vitamin B6 form: pyridoxal 5'-phosphate (PLP) in about 60% of affected people and pyridoxine in about 40% (GeneReviews). Which form is used is a specialist's decision: a 2025 systematic review found PLP the only effective therapy for most patients, with a narrow therapeutic window and liver toxicity as the commonest adverse event, and GeneReviews warns that pyridoxine can cause a sensory neuropathy and advises the lowest effective PLP dose. No dose is given here. Carbamazepine, valproate, phenytoin and phenobarbital can lower PLP and are to be avoided (GeneReviews).",
+    "carrier_text": "GeneReviews describes the carrier siblings of an affected person as asymptomatic.",
+    "blocks": [],
+    "withheld_reason": "",
+    "evidence_tier": "guideline",
+    "sources": [
+     "genereviews_pnpo",
+     "stolwijk2025"
+    ]
+   }
+  },
+  "cyp2r1_vddr1b": {
+   "name": "Vitamin D-dependent rickets type 1B (CYP2R1)",
+   "short": "CYP2R1",
+   "genes": [
+    "CYP2R1"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "CYP2R1 encodes the liver 25-hydroxylase that makes 25-hydroxyvitamin D. Pathogenic variants cause vitamin D-dependent rickets type 1B (25-hydroxylase deficiency), listed as recessive, which responds poorly to conventional vitamin D doses.",
+   "headline_none": "No pathogenic CYP2R1 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of CYP2R1 would not be seen.",
+     "claims": [],
+     "pmids": []
+    },
+    {
+     "text": "The sources disagree on whether one pathogenic CYP2R1 copy has an effect (one review: milder in heterozygotes; one report: semidominant; one report: heterozygous parents normal), so a carrier reading is not a reassurance.",
+     "claims": [],
+     "pmids": [
+      "32596195",
+      "32430692",
+      "28548312"
+     ]
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "CYP2R1",
+    "trait_any": [
+     "rickets",
+     "vitamin d",
+     "\\bcyp2r1\\b",
+     "hypophosph"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "CYP2R1 vitamin D-dependent rickets type 1B genotype: vitamin D treatment is clinician-directed",
+    "treatment": "Pharmacologic-dose vitamin D, calcifediol or calcitriol with calcium, under specialist care.",
+    "affected_text": "In vitamin D-dependent rickets type 1B (25-hydroxylase deficiency) conventional doses of vitamin D respond poorly. A review describes pharmacologic doses of ergocalciferol or cholecalciferol, or physiologic doses of calcitriol, plus calcium, and calls calcifediol (25-hydroxyvitamin D) the superior approach; it states that treatment will be required for life, whereas two case reports of adults question whether supplementation is needed (Levine 2020; Molin 2017; Wiedemann 2020). No GeneReviews chapter or guideline exists for hereditary vitamin D-dependent rickets: this is review-level evidence. The sources disagree on the preferred agent. The agent and dose are the specialist's, so the genotype-selected vitamin D product is replaced by this card.",
+    "carrier_text": "The sources disagree about people with one copy: a review reports a milder, partial effect on vitamin D levels in heterozygous relatives, while another report found the heterozygous parents of affected patients normal. One copy is therefore not a reassurance about vitamin D handling; a clinician can review vitamin D status if there is a bone or vitamin D concern.",
+    "blocks": [
+     "vitamin_d"
+    ],
+    "withheld_reason": "CYP2R1 result above: this genotype is vitamin D-dependent rickets type 1B, which responds poorly to conventional vitamin D doses; the genotype-selected vitamin D product is replaced by a clinician-directed card.",
+    "evidence_tier": "expert_review",
+    "sources": [
+     "levine2020",
+     "molin2017",
+     "wiedemann2020"
+    ]
+   }
+  },
+  "cyp27b1_vddr1a": {
+   "name": "Vitamin D-dependent rickets type 1A (CYP27B1)",
+   "short": "CYP27B1",
+   "genes": [
+    "CYP27B1"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "CYP27B1 encodes the kidney 1-alpha-hydroxylase that makes active vitamin D (calcitriol). Biallelic pathogenic variants cause vitamin D-dependent rickets type 1A (pseudovitamin D-deficiency rickets).",
+   "headline_none": "No pathogenic CYP27B1 variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of CYP27B1 would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "CYP27B1",
+    "trait_any": [
+     "rickets",
+     "vitamin d",
+     "\\bcyp27b1\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "CYP27B1 vitamin D-dependent rickets type 1A genotype: calcitriol treatment is clinician-directed",
+    "treatment": "The active form of vitamin D (calcitriol, or alfacalcidol) with calcium, continued indefinitely, under specialist care.",
+    "affected_text": "In vitamin D-dependent rickets type 1A (1-alpha-hydroxylase deficiency) the body cannot make active vitamin D. A review states that activated forms of vitamin D, such as calcitriol, offer significant advantages and that physiologic doses of calcitriol are effective (alfacalcidol also overcomes the block), with calcium during initial treatment and treatment continued indefinitely; ordinary vitamin D or calcifediol can be used but only at pharmacologic doses, with a greater risk of hypercalcemia (Levine 2020). No GeneReviews chapter or guideline exists for hereditary vitamin D-dependent rickets: this is review-level evidence. The agent and dose are the specialist's, so the genotype-selected vitamin D product, an ordinary dose of cholecalciferol, is replaced by this card.",
+    "carrier_text": "The review read does not describe symptoms in people with one copy.",
+    "blocks": [
+     "vitamin_d"
+    ],
+    "withheld_reason": "CYP27B1 result above: this genotype is vitamin D-dependent rickets type 1A, in which the active form (calcitriol) rather than ordinary vitamin D is the treatment; the genotype-selected vitamin D product is replaced by a clinician-directed card.",
+    "evidence_tier": "expert_review",
+    "sources": [
+     "levine2020"
+    ]
+   }
+  },
+  "vdr_vddr2a": {
+   "name": "Vitamin D-dependent rickets type 2A (VDR)",
+   "short": "VDR",
+   "genes": [
+    "VDR"
+   ],
+   "inheritance": "AR",
+   "kind": "mendelian",
+   "description": "VDR encodes the vitamin D receptor. Biallelic loss-of-function variants cause vitamin D-dependent rickets type 2A (hereditary vitamin D-resistant rickets): the body is resistant to active vitamin D.",
+   "headline_none": "No pathogenic VDR variant detected.",
+   "blind_spots": [
+    {
+     "text": "This screen reads single bases and short insertions or deletions; a deletion or duplication of whole exons of VDR would not be seen.",
+     "claims": [],
+     "pmids": []
+    }
+   ],
+   "genotype_rules": [],
+   "min_exon_fraction": 0.9,
+   "supplement": {
+    "gene": "VDR",
+    "trait_any": [
+     "rickets",
+     "vitamin d",
+     "\\bvdr\\b"
+    ],
+    "trait_unspecified": true,
+    "affected_name": "VDR vitamin D-dependent rickets type 2A genotype: vitamin D and calcium treatment is clinician-directed",
+    "treatment": "High-dose vitamin D, calcifediol or calcitriol with calcium, and intravenous calcium when oral therapy fails, under specialist care.",
+    "affected_text": "In vitamin D-dependent rickets type 2A (hereditary vitamin D-resistant rickets) the body is resistant to active vitamin D. The review describes high-dose vitamin D, calcifediol or calcitriol with calcium, and intravenous calcium infusions when oral therapy fails, and says a minority will not respond to calciferols at any dose; the case series report a poor response to oral therapy in many patients (Levine 2020; Alsagheir 2024; Dodamani 2023). No GeneReviews chapter or guideline exists for hereditary vitamin D-dependent rickets: this is review-level evidence. Care is specialist-led, so the genotype-selected vitamin D product is replaced by this card.",
+    "carrier_text": "The review read does not describe symptoms in people with one copy.",
+    "blocks": [
+     "vitamin_d"
+    ],
+    "withheld_reason": "VDR result above: this genotype is vitamin D-dependent rickets type 2A, in which the body is resistant to vitamin D and treatment is specialist-led (high-dose vitamin D or calcitriol with calcium); the genotype-selected vitamin D product is replaced by a clinician-directed card.",
+    "evidence_tier": "expert_review",
+    "sources": [
+     "levine2020",
+     "alsagheir2024",
+     "dodamani2023"
+    ]
+   }
+  }
+ },
+ "treatable": {
+  "category": "Treatable condition (whole gene)",
+  "affected_lead": "Two copies of a {gene} variant classed pathogenic or likely pathogenic (ClinVar review of 2 stars or more) were found: a genotype consistent with {condition}, an autosomal recessive condition.",
+  "affected_tail": "A genotype is a reason to confirm the diagnosis, not the diagnosis. This report sets no dose and no cost for the treatment: the agent, dose, route and monitoring belong to the treating clinician, and a self-selected supplement is not a substitute. Ask a clinician, ideally one who treats this condition, to confirm it.",
+  "carrier_name": "{gene} carrier (one copy): reproductive note",
+  "carrier_lead": "One copy of a {gene} variant classed pathogenic or likely pathogenic (ClinVar review of 2 stars or more) was found. {condition} is autosomal recessive, so one copy is the carrier state.",
+  "carrier_tail": "This result selects no supplement and withholds none. It matters for family planning: if a partner also carries a {gene} variant, each pregnancy has a one in four chance of an affected child, and carrier testing of the partner and genetic counseling are the usual next steps. A second variant that this screen cannot read (a whole-exon deletion, or a variant ClinVar has not classified) is not excluded.",
+  "caution_name": "CAUTION: {gene} genotype needs confirming",
+  "caution_lead": "A {gene} finding that this screen cannot settle: {condition} is autosomal recessive, and a clinician or a further test must decide whether the variants are on different copies, are well supported and cause disease. Nothing is withheld and no treatment is started on this result.",
+  "why_affected": "Two pathogenic {gene} copies (ClinVar review of 2 stars or more), consistent with {condition}. Treatment is clinician-directed.",
+  "why_unphased": "Two different pathogenic {gene} variants, each on one copy, but this file cannot show whether they sit on the SAME copy (one working copy left) or on DIFFERENT copies ({condition}). Parental testing or a phased callset settles it. Nothing is withheld.",
+  "why_limited_review": "{gene} variants that could make up two non-working copies were found, but at least one has a pathogenic classification with limited ClinVar review or conflicting submitters, so it is not read as a finding. Nothing is withheld.",
+  "why_quality": "Two pathogenic {gene} copies were called, but the call carries quality flags ({flags}), so it is not read as a finding until it is confirmed. Nothing is withheld.",
+  "why_zygosity_unknown": "A pathogenic {gene} call has no readable genotype, so the number of copies cannot be established.",
+  "why_carrier": "One pathogenic {gene} copy (carrier for {condition}); see the reproductive note.",
+  "why_no_records": "The file holds no records in {gene} and no callable region or reference block covers it, so the gene was not assessed.",
+  "why_not_assessed": "{gene} was not assessed."
+ },
+ "sources": {
+  "schlingmann2011": {"citation": "Schlingmann KP et al. Mutations in CYP24A1 and idiopathic infantile hypercalcemia. N Engl J Med 2011;365:410-21.", "pmid": "21675912", "read": "abstract", "supports": "Recessive, complete loss-of-function CYP24A1 mutations in idiopathic infantile hypercalcemia; symptomatic hypercalcemia after vitamin D bolus prophylaxis."},
+  "schlingmann2018": {"citation": "Schlingmann KP et al. Juvenile onset IIH and CYP24A1 mutations. Bone Rep 2018.", "pmid": "30591926", "read": "full text (PMC6303532)", "supports": "Affected patients 'are advised to avoid vitamin D supplements during later life'; a low-calcium diet 'is not recommended on a routine basis'."},
+  "molin2021": {"citation": "Molin A et al. Overlapping phenotypes associated with CYP24A1, SLC34A1, and SLC34A3 mutations. Front Endocrinol 2021.", "pmid": "34721296", "read": "full text (PMC8548709)", "supports": "Lifelong susceptibility to acute hypercalcemia and hypercalciuria, especially with vitamin D supplementation and sunshine exposure."},
+  "tebben2016": {"citation": "Tebben PJ, Singh RJ, Kumar R. Vitamin D-mediated hypercalcemia: mechanisms, diagnosis, and treatment. Endocr Rev 2016;37:521-47.", "pmid": "27588937", "read": "abstract", "supports": "Biallelic and, in some instances, monoallelic CYP24A1 mutations with hypercalcemia, hypercalciuria, nephrocalcinosis."},
+  "aasld2011": {"citation": "Bacon BR et al. Diagnosis and management of hemochromatosis: 2011 practice guideline by the AASLD. Hepatology 2011;54:328-43.", "pmid": "21452290", "read": "full text (PMC3149125)", "supports": "Recommendation 12: during treatment for HH 'Vitamin C supplements and iron supplements should be avoided' (grade 1C)."},
+  "cpic_g6pd2023": {"citation": "Gammal RS et al. Expanded CPIC guideline for medication use in the context of G6PD genotype. Clin Pharmacol Ther 2023.", "pmid": "36049896", "read": "full text (PMC10281211), main tables; supplement not read", "supports": "Vitamin C is classed 'low-to-no' risk (strength: moderate); the main table gives no separate high-dose category."},
+  "juneja2022": {"citation": "Juneja D, Jain R, Nasa P. Vitamin C-induced hemolysis: meta-summary and review of literature. Indian J Crit Care Med 2022;26:224-7.", "pmid": "35712748", "read": "abstract", "supports": "14 case reports of vitamin C-induced hemolysis, 71.4% in G6PD deficiency, doses 1-200 g/day, 57.1% intravenous."},
+  "lee2017": {"citation": "Lee SW et al. Adverse effects of herbal or dietary supplements in G6PD deficiency: a systematic review. Br J Clin Pharmacol 2017;83:172-9.", "pmid": "27081765", "read": "abstract", "supports": "Evidence linking hemolysis to a herbal/dietary supplement was found only for henna; no evidence of harm for vitamin C, vitamin E, vitamin K, Ginkgo biloba or alpha-lipoic acid at therapeutic doses."},
+  "genereviews_btd": {"citation": "Wolf B. Biotinidase deficiency. GeneReviews (NBK1322), last revision 2026-02-19.", "pmid": "20301497", "read": "full text", "supports": "Profound (<10%) and partial (10%-30%) deficiency should be treated with oral free biotin, lifelong; D444H homozygotes do not require biotin; high-dose biotin can interfere with biotin-streptavidin laboratory tests."},
+  "swango1998": {"citation": "Swango KL et al. Partial biotinidase deficiency is usually due to the D444H mutation in the biotinidase gene. Hum Genet 1998.", "pmid": "9654207", "read": "title (cited by GeneReviews)", "supports": "D444H as the usual partial-deficiency allele."},
+  "norrgard1998": {"citation": "Norrgard KJ et al. Double mutation (A171T and D444H) is a common cause of profound biotinidase deficiency. Hum Mutat 1998.", "pmid": "10206677", "read": "title", "supports": "A171T with D444H in cis acts as a profound allele."},
+  "wolf2019": {"citation": "Wolf B. High doses of biotin can interfere with immunoassays that use biotin-strept(avidin) technologies. Mol Genet Metab 2019.", "pmid": "31320189", "read": "title (cited by GeneReviews)", "supports": "Biotin interference in biotin-responsive disorders."},
+  "fda_biotin": {"citation": "US FDA. Biotin interference with troponin lab tests - assays subject to biotin interference (content current as of 2022-06-21), referring to 'UPDATE: The FDA Warns that Biotin May Interfere with Lab Tests'.", "url": "https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference", "read": "full page, 2026-10-09", "supports": "Biotin, often found in dietary supplements, can significantly interfere with certain lab tests and cause incorrect results that may go undetected; falsely low troponin reported."},
+  "donker2014_blood": {"type": "guideline", "citation": "Donker AE et al. Practice guidelines for the diagnosis and management of microcytic anemias due to genetic disorders of iron metabolism or heme synthesis. Blood 2014;123:3873-86.", "pmid": "24665134", "read": "abstract only; the publisher returned HTTP 403 and the IRIDA recommendation text was not opened: owner-attested", "owner_attested": true, "supports": "A practice guideline that covers IRIDA. What it recommends for IRIDA is owner-attested here, not read."},
+  "defalco2013": {"type": "expert_review", "citation": "De Falco L et al. Iron refractory iron deficiency anemia. Hematologica 2013;98:845-53.", "pmid": "23729726", "read": "abstract", "supports": "\"The disease is refractory to oral iron treatment but shows a slow response to intravenous iron injections and partial correction of the anemia.\" Treatment is based on parenteral iron; serum hepcidin is inappropriately high."},
+  "donker2016": {"type": "case_series", "citation": "Donker AE et al. Iron refractory iron deficiency anemia: a heterogeneous disease that is not always iron refractory. Am J Hematol 2016;91:E482-E490.", "pmid": "27643674", "read": "full text (PMC6586001)", "supports": "21 patients: \"Most patients required parenteral iron.\" Only a minority responded to oral iron, and genotype alone did not predict the oral response. Mono-allelic patients had a milder phenotype."},
+  "kingma2023": {"type": "expert_review", "citation": "Kingma SDK et al. Imerslund-Gräsbeck syndrome: a comprehensive review of reported cases. Orphanet J Rare Dis 2023;18:291.", "pmid": "37710296", "read": "full text (PMC10500774)", "supports": "Review of 456 reported patients: vitamin B12 was given intramuscularly in 88%; \"VitB12 needs to be administered throughout life in IGS\"; oral B12 at higher doses has also been described; autosomal recessive."},
+  "grasbeck2006": {"type": "expert_review", "citation": "Gräsbeck R. Imerslund-Gräsbeck syndrome (selective vitamin B(12) malabsorption with proteinuria). Orphanet J Rare Dis 2006;1:17.", "pmid": "16722557", "read": "full text (PMC1513194)", "supports": "\"life-long treatment with vitamin B12 is necessary for IGS\"; responsive to parenteral B12; transmitted as an autosomal recessive trait."},
+  "bedin2020": {"type": "case_series", "citation": "Bedin M et al. Human C-terminal CUBN variants associate with chronic proteinuria and normal renal function. J Clin Invest 2020;130:335-344.", "pmid": "31613795", "read": "abstract", "supports": "Biallelic C-terminal CUBN variants cause chronic isolated proteinuria; most proteinuria-associated variants lie after the vitamin B12-binding domain."},
+  "sakakibara2025": {"type": "expert_review", "citation": "Sakakibara N et al. Tubular proteinuria due to hereditary endocytic receptor disorder of the proximal tubule: Dent disease and chronic benign proteinuria. Pediatr Nephrol 2025;40:3367-3377.", "pmid": "40163114", "read": "full text (PMC12484296)", "supports": "\"All IGS-related variants are located only on the N-terminal side or within the vitamin B12 binding domain\"; proteinuria without anemia (PROCHOB) is caused by variants on the C-terminal side."},
+  "andersen2010": {"type": "primary_research", "citation": "Andersen CB et al. Structural basis for receptor recognition of vitamin-B(12)-intrinsic factor complexes. Nature 2010;464:445-8.", "pmid": "20237569", "read": "abstract", "supports": "The cubilin intrinsic factor-cobalamin-binding region is CUB domains 5-8."},
+  "uniprot_cubn": {"type": "database", "citation": "UniProt O60494 (CUBN_HUMAN), domain annotation: CUB domain 8 spans residues 1278-1389.", "url": "https://rest.uniprot.org/uniprotkb/O60494.json", "read": "domain table, 2026-10-11", "supports": "The residue 1389, the end of CUB 8, is this report's cut-point for the end of the B12-binding region (an inference from the two sources above: neither gives a residue number)."},
+  "trakadis2014": {"type": "case_series", "citation": "Trakadis YJ et al. Update on transcobalamin deficiency: clinical presentation, treatment and outcome. J Inherit Metab Dis 2014;37:461-73.", "pmid": "24305960", "read": "abstract", "supports": "30 patients: practice favors intramuscular hydroxo- or cyanocobalamin, in most cases at least weekly, continued into adulthood; the optimal type, route and frequency are unknown."},
+  "schiff2010": {"type": "case_series", "citation": "Schiff M et al. Should transcobalamin deficiency be treated aggressively? J Inherit Metab Dis 2010;33:223-9.", "pmid": "20352340", "read": "abstract", "supports": "A rare autosomal recessive disorder requiring early detection and probably long-term aggressive therapy."},
+  "gueant2007": {"type": "primary_research", "citation": "Gueant JL et al. Environmental influence on the worldwide prevalence of a 776C->G variant in the transcobalamin gene (TCN2). J Med Genet 2007;44:363-7.", "pmid": "17220211", "read": "abstract", "supports": "The common 776C>G variant (rs1801198) decreases cellular and plasma transcobalamin; it is a population polymorphism, not the cause of transcobalamin deficiency."},
+  "genereviews_cobalamin": {"type": "genereviews", "citation": "Sloan JL, Carrillo N, Adams D, Venditti CP. Disorders of Intracellular Cobalamin Metabolism. GeneReviews (NBK1328).", "pmid": "20301503", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "cblC is the most common of these disorders; treatment is parenteral hydroxocobalamin and betaine; \"each sib of an affected individual has a 25% chance of being affected\"; avoid prolonged fasting and nitrous oxide."},
+  "huemer2017": {"type": "guideline", "citation": "Huemer M et al. Guidelines for diagnosis and management of the cobalamin-related remethylation disorders cblC, cblD, cblE, cblF, cblG, cblJ and MTHFR deficiency. J Inherit Metab Dis 2017;40:21-48.", "pmid": "27905001", "read": "full text (PMC5203859)", "supports": "Recommendation 21: parenteral hydroxocobalamin in cblC (high quality); recommendation 24: oral betaine; \"oral OHCbl alone seems to be ineffective\"; hydroxocobalamin appears more effective than cyanocobalamin."},
+  "genereviews_rtd": {"type": "genereviews", "citation": "Cali E, Dominik N, Manole A, Houlden H. Riboflavin Transporter Deficiency. GeneReviews (NBK299312), revised 2021-04-08.", "pmid": "26072523", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "\"High-dose oral supplementation of riboflavin (vitamin B2)\" improves symptoms and signs; begin as soon as the condition is suspected and continue lifelong; the response is better the earlier it is given; autosomal recessive; a riboflavin-rich diet is advised for heterozygous women in pregnancy."},
+  "genereviews_btbgd": {"type": "genereviews", "citation": "Tabarki B et al. Biotin-Thiamine-Responsive Basal Ganglia Disease. GeneReviews (NBK169615), revised 2025-01-09.", "pmid": "24260777", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "Oral biotin and thiamine, as early as possible and continued lifelong; thiamine raised and given intravenously in acute decompensation; avoid sodium valproate; early-infantile forms have a poor outcome; carrier siblings are asymptomatic."},
+  "genereviews_pde": {"type": "genereviews", "citation": "Gospe SM. Pyridoxine-Dependent Epilepsy - ALDH7A1. GeneReviews (NBK1486), revised 2022-09-22.", "pmid": "20301659", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "\"Targeted therapy requires lifelong pharmacologic supplements of pyridoxine\"; \"Overuse of pyridoxine can cause a reversible sensory neuropathy\"; lysine-reducing dietary modification; carrier siblings are asymptomatic."},
+  "coughlin2021": {"type": "guideline", "citation": "Coughlin CR et al. Consensus guidelines for the diagnosis and management of pyridoxine-dependent epilepsy due to alpha-aminoadipic semialdehyde dehydrogenase deficiency. J Inherit Metab Dis 2021;44:178-192 (International PDE Consortium).", "pmid": "33200442", "read": "abstract only; every claim used from it is in the abstract", "supports": "A lysine-restricted diet and pharmacologic arginine are recommended as adjunct therapy to pyridoxine."},
+  "genereviews_pnpo": {"type": "genereviews", "citation": "Plecko B, Mills P. PNPO Deficiency. GeneReviews (NBK581452), posted 2022-06-23.", "pmid": "35737815", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "Seizures respond to lifelong treatment with a B6 vitamer, pyridoxal 5'-phosphate in about 60% and pyridoxine in about 40%; lowest effective PLP dose to avoid liver toxicity; pyridoxine can cause sensory neuropathy; carrier siblings are asymptomatic."},
+  "stolwijk2025": {"type": "expert_review", "citation": "Stolwijk NN et al. Effectiveness of Pyridoxal-5'-Phosphate in PNPO Deficiency: A Systematic Review. J Inherit Metab Dis 2025;48:e70074.", "pmid": "40751583", "read": "full text (PMC12317649)", "supports": "PLP remained the only effective therapy for most PNPO-deficient patients, with a narrow therapeutic window; liver toxicity was the most frequent adverse event."},
+  "levine2020": {"type": "expert_review", "citation": "Levine MA. Diagnosis and Management of Vitamin D Dependent Rickets. Front Pediatr 2020;8:315.", "pmid": "32596195", "read": "full text (PMC7303887)", "supports": "A narrative review (no guideline or GeneReviews chapter exists for hereditary vitamin D-dependent rickets). 1A: \"activated forms of vitamin D, such as calcitriol, offer significant advantages\"; plain vitamin D works only at pharmacologic doses. 1B: calcifediol is the superior approach. 2A: high-dose calciferol or calcitriol with calcium; some patients do not respond."},
+  "molin2017": {"type": "case_series", "citation": "Molin A et al. Vitamin D-dependent rickets type 1B (25-hydroxylase deficiency): a rare condition or a misdiagnosed condition? J Bone Miner Res 2017;32:1893-1899.", "pmid": "28548312", "read": "abstract", "supports": "7 patients: dramatic improvement with 25-OH-D (calcifediol); heterozygous parents were reported as normal."},
+  "wiedemann2020": {"type": "case_series", "citation": "Wiedemann A et al. Prolonged 25-OH vitamin D deficiency does not impair bone mineral density in adult patients with vitamin D 25-hydroxylase deficiency (CYP2R1). Calcif Tissue Int 2020;107:191-194.", "pmid": "32430692", "read": "abstract", "supports": "Describes VDDR1B as autosomal semidominant and responsive to 25-OH vitamin D supplementation."},
+  "alsagheir2024": {"type": "case_series", "citation": "Alsagheir A et al. Clinical characteristics and long-term management for patients with vitamin D-dependent rickets type II: a retrospective study at a single center in Saudi Arabia. Front Endocrinol (Lausanne) 2024;15:1365714.", "pmid": "38872968", "read": "full text (PMC11169865)", "supports": "42 patients; oral calcium in 7 and intravenous calcium infusion in 35."},
+  "dodamani2023": {"type": "case_series", "citation": "Dodamani MH et al. Genotypic spectrum and its correlation with alopecia and clinical response in hereditary vitamin D resistant rickets: our experience and systematic review. Calcif Tissue Int 2023;112:483-492.", "pmid": "36705686", "read": "abstract", "supports": "Poor response to oral high-dose calcium and calcitriol in the authors' cohort; most required intravenous calcium."},
+  "maverakis2007": {"type": "expert_review", "citation": "Maverakis E et al. Acrodermatitis enteropathica and an overview of zinc metabolism. J Am Acad Dermatol 2007;56:116-24.", "pmid": "17190629", "read": "abstract", "supports": "\"Acrodermatitis enteropathica is a rare autosomal recessive disorder of zinc deficiency\" caused by SLC39A4 (ZIP4)."},
+  "kambe2015": {"type": "expert_review", "citation": "Kambe T et al. Overview of inherited zinc deficiency in infants and children. J Nutr Sci Vitaminol 2015;61 Suppl:S44-6.", "pmid": "26598882", "read": "abstract", "supports": "Zinc deficiency symptoms are ameliorated by a daily oral zinc supplementation; transient neonatal zinc deficiency (ZnT2) is a different disorder."},
+  "schmitt2009": {"type": "expert_review", "citation": "Schmitt S et al. An update on mutations of the SLC39A4 gene in acrodermatitis enteropathica. Hum Mutat 2009;30:926-33.", "pmid": "19370757", "read": "abstract", "supports": "Some patients with acrodermatitis enteropathica have no SLC39A4 variant or only a monoallelic one."},
+  "ciampo2018": {"type": "case_series", "citation": "Ciampo IRLD et al. Acrodermatitis enteropathica: clinical manifestations and pediatric diagnosis. Rev Paul Pediatr 2018;36:238-241.", "pmid": "29412435", "read": "full text (PMC6038791)", "supports": "Case report: 1 to 3 mg/kg/day of elemental zinc; signs returned when the family stopped zinc and improved when it was restarted."},
+  "zhong2020": {"type": "case_series", "citation": "Zhong W et al. Analysis of the relationship between the mutation site of the SLC39A4 gene and acrodermatitis enteropathica by reporting a rare Chinese twin: a case report and review of the literature. BMC Pediatr 2020;20:34.", "pmid": "31987033", "read": "full text (PMC6983971)", "supports": "Case report and literature review: zinc supplementation applied at 1-5 mg/kg/day; different SLC39A4 variants may give different manifestations."},
+  "kharfi2010": {"type": "case_series", "citation": "Kharfi M et al. Acrodermatitis enteropathica: a review of 29 Tunisian cases. Int J Dermatol 2010;49:1038-44.", "pmid": "20883266", "read": "abstract", "supports": "There was no significant relation between plasma zinc and clinical features."},
+  "genereviews_hfm": {"type": "genereviews", "citation": "Goldman ID. Hereditary Folate Malabsorption. GeneReviews (NBK1673), revised 2026-03-25.", "pmid": "20301716", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "\"Early treatment with high-dose intramuscular or, if that is not possible, oral 5-formyltetrahydrofolate\"; folic acid should not be used if possible because it binds tightly to the folate receptor; carriers are asymptomatic."},
+  "zhao2017": {"type": "expert_review", "citation": "Zhao R, Aluri S, Goldman ID. The proton-coupled folate transporter (PCFT-SLC46A1) and the syndrome of systemic and cerebral folate deficiency of infancy: hereditary folate malabsorption. Mol Aspects Med 2017;53:57-72.", "pmid": "27664775", "read": "full text (PMC5253092)", "supports": "\"Folic acid should not be used to treat HFM\"; there are no formal studies giving an evidence-based regimen; patients with cerebral folate deficiency respond to 5-formyltetrahydrofolate."},
+  "genereviews_folr1": {"type": "genereviews", "citation": "Goldman ID. FOLR1-Related Cerebral Folate Transport Deficiency. GeneReviews (NBK599286), revised 2025-12-18.", "pmid": "38224559", "read": "Summary read via PubMed; the chapter body is behind a CAPTCHA (not bypassed) and was not used", "supports": "\"Oral administration of high doses of 5-formylTHF is usually sufficient\"; intramuscular at lower doses if oral is not feasible; folic acid is not used because it binds tightly to FOLR1; cerebral folate deficiency occurs without systemic folate deficiency."}
+ }
+}

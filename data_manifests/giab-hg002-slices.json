@@ -1,0 +1,25 @@
+{
+  "benchmark_id": "giab-hg002-slices",
+  "title": "GIAB HG002 read slices (GRCh38)",
+  "expected_filename": "HG002.GRCh38.slices.bam",
+  "companion_files": [
+    "HG002.GRCh38.slices.bam.bai"
+  ],
+  "classification": "optional_external_benchmark",
+  "public_status": "public_reference_material",
+  "public_status_detail": "GIAB/NIST HG002 is an openly published reference sample (Ashkenazi son, HG002/NA24385) intended for benchmarking. Unlike the WGS benchmark above, its public status does not rest on operator attestation.",
+  "reference_build": "GRCh38",
+  "caller": "NIST novoalign 300x alignment; sliced locally",
+  "sample_label": "HG002",
+  "expected_size_bytes": 13689559,
+  "expected_sha256": "b7366b2bbc97b41e3e333b9a96a6d812d64bcb93fb9db58c99a1a92dc725fb5c",
+  "checksum_provenance": "Measured locally from the file present on this machine, 2026-09-11. Not a publisher-published checksum.",
+  "source_note": "Derived locally from the GIAB HG002 300x BAM by the slice scripts kept alongside the payload (slice.py, slice2.py, slice3.py, finish2.py). No automatic download is configured.",
+  "auto_download": false,
+  "substitutable": false,
+  "needed_by": [
+    "tests/unit/test_reads_layer.py (build detection, contig checks, sample-identity concordance)"
+  ],
+  "coverage_status": "SKIPPED_NO_FIXTURE",
+  "coverage_status_note": "The test under `needed_by` does not run on a fresh checkout: this read slice was cut locally from the GIAB HG002 300x alignment on 2026-09-11 and is not shipped (a 13.7 MB derived BAM with a locally measured checksum). It is coverage only on a machine where the slice has been rebuilt with the slice scripts and matches expected_sha256; core.benchmarks.coverage_report() reports ACTIVE there."
+}

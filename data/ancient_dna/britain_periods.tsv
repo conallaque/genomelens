@@ -1,0 +1,916 @@
+genetic_id	period	country	group_id	date_mean_bp	publication
+I3006.AG	Mesolithic	United Kingdom	England_Mesolithic	10546	BraceBarnesNatEcolEvol2019
+I3016.AG	Mesolithic	United Kingdom	England_Mesolithic	10280	BraceBarnesNatEcolEvol2019
+I3016.AG.SG	Mesolithic	United Kingdom	England_Mesolithic	10280	BraceBarnesNatEcolEvol2019
+I3025.AG.SG	Mesolithic	United Kingdom	England_Mesolithic	9257	BraceBarnesNatEcolEvol2019
+I3065.AG.SG	Mesolithic	United Kingdom	Scotland_Mesolithic	6290	BraceBarnesNatEcolEvol2019
+611.SG	Neolithic	United Kingdom	England_N	5418	ScheibKivisildHumBiol2019
+613.SG	Neolithic	United Kingdom	England_N	5639	ScheibKivisildHumBiol2019
+ANN1.SG	Neolithic	Ireland	Ireland_MN	5405	CassidyBradleyNature2020
+ANN2.SG	Neolithic	Ireland	Ireland_MN	5521	CassidyBradleyNature2020
+ARD2.SG	Neolithic	Ireland	Ireland_MN	5401	CassidyBradleyNature2020
+ASH3.SG	Neolithic	Ireland	Ireland_EN_MN	5609	CassidyBradleyNature2020
+BG72.SG	Neolithic	Ireland	Ireland_MN	5467	CassidyBradleyNature2020
+CAK530.SG	Neolithic	Ireland	Ireland_LN	4711	CassidyBradleyNature2020
+CAK531.SG	Neolithic	Ireland	Ireland_LN	4701	CassidyBradleyNature2020
+CAK532.SG	Neolithic	Ireland	Ireland_LN	4892	CassidyBradleyNature2020
+CAK533.SG	Neolithic	Ireland	Ireland_LN	4926	CassidyBradleyNature2020
+CAK534.SG	Neolithic	Ireland	Ireland_N	4800	CassidyBradleyNature2020
+CAK68.SG	Neolithic	Ireland	Ireland_LN	4503	CassidyBradleyNature2020
+CH448.SG	Neolithic	Ireland	Ireland_MN	5517	CassidyBradleyNature2020
+GNM1007.SG	Neolithic	Ireland	Ireland_MN	5288	CassidyBradleyNature2020
+GNM1076.SG	Neolithic	Ireland	Ireland_MN	5135	CassidyBradleyNature2020
+I0518.AG	Neolithic	United Kingdom	England_N	5200	OlaldeReichNature2018
+I0519.AG	Neolithic	United Kingdom	England_N	5200	OlaldeReichNature2018
+I0520.AG	Neolithic	United Kingdom	England_N	5200	OlaldeReichNature2018
+I12312.AG	Neolithic	United Kingdom	Scotland_N-olowEEF	5624	PattersonReichNature2021
+I12313.AG	Neolithic	United Kingdom	Scotland_N	5550	PattersonReichNature2021
+I12314.AG	Neolithic	United Kingdom	Scotland_N-olowEEF	5551	PattersonReichNature2021
+I12317.AG	Neolithic	United Kingdom	Scotland_N_mediumlowEEF-omediumlowEEF	5448	PattersonReichNature2021
+I12437.AG	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I12437.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	AkbariReichNature2026
+I12437.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I12438.AG	Neolithic	United Kingdom	England_EN_Megalithic	5931	AkbariReichNature2026
+I12438.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5931	AkbariReichNature2026
+I12438.TW	Neolithic	United Kingdom	England_EN_Megalithic	5931	AkbariReichNature2026
+I12439.AG	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I12440.AG	Neolithic	United Kingdom	England_EN_Megalithic	5550	FowlerReichNature2021
+I13889.AG	Neolithic	United Kingdom	England_EN_Megalithic	5624	FowlerReichNature2021
+I13890.AG	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I13890.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I13891.AG	Neolithic	United Kingdom	England_EN_Megalithic	5526	FowlerReichNature2021
+I13891.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5526	FowlerReichNature2021
+I13891.TW	Neolithic	United Kingdom	England_EN_Megalithic	5526	FowlerReichNature2021
+I13892.AG	Neolithic	United Kingdom	England_EN_Megalithic	5677	FowlerReichNature2021
+I13893.AG	Neolithic	United Kingdom	England_EN_Megalithic	5517	FowlerReichNature2021
+I13895.AG	Neolithic	United Kingdom	England_EN_Megalithic	5650	FowlerReichNature2021
+I13895.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5650	FowlerReichNature2021
+I13895.TW	Neolithic	United Kingdom	England_EN_Megalithic	5650	FowlerReichNature2021
+I13896.AG	Neolithic	United Kingdom	England_EN	5444	FowlerReichNature2021
+I13897.AG	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I13897.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I13897.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I13898.AG	Neolithic	United Kingdom	England_EN_Megalithic	5569	FowlerReichNature2021
+I13898.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5569	FowlerReichNature2021
+I13898.TW	Neolithic	United Kingdom	England_EN_Megalithic	5569	FowlerReichNature2021
+I13899.AG	Neolithic	United Kingdom	England_EN	5600	FowlerReichNature2021
+I13899.AG.TW	Neolithic	United Kingdom	England_EN	5600	FowlerReichNature2021
+I14326.AG	Neolithic	United Kingdom	England_N	4908	PattersonReichNature2021
+I16463.AG	Neolithic	United Kingdom	England_N	5700	PattersonReichNature2021
+I19286.AG	Neolithic	United Kingdom	Scotland_N	5130	PattersonReichNature2021
+I20818.TW	Neolithic	United Kingdom	England_EN_Megalithic	5545	FowlerReichNature2021
+I20821.AG	Neolithic	United Kingdom	England_EN	5486	FowlerReichNature2021
+I20821.AG.TW	Neolithic	United Kingdom	England_EN	5486	FowlerReichNature2021
+I20821.TW	Neolithic	United Kingdom	England_EN	5486	FowlerReichNature2021
+I21385.AG	Neolithic	United Kingdom	England_EN_Megalithic	5680	FowlerReichNature2021
+I21385.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5680	FowlerReichNature2021
+I21385.TW	Neolithic	United Kingdom	England_EN_Megalithic	5680	FowlerReichNature2021
+I21387.AG	Neolithic	United Kingdom	England_EN_Megalithic	5450	FowlerReichNature2021
+I21387.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5450	AkbariReichNature2026
+I21387.TW	Neolithic	United Kingdom	England_EN_Megalithic	5450	AkbariReichNature2026
+I21388.AG	Neolithic	United Kingdom	England_EN_Megalithic	5657	FowlerReichNature2021
+I21388.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5657	FowlerReichNature2021
+I21388.TW	Neolithic	United Kingdom	England_EN_Megalithic	5657	FowlerReichNature2021
+I21389.AG	Neolithic	United Kingdom	England_EN_Megalithic	5585	FowlerReichNature2021
+I21389.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5585	FowlerReichNature2021
+I21389.TW	Neolithic	United Kingdom	England_EN_Megalithic	5585	FowlerReichNature2021
+I21390.AG	Neolithic	United Kingdom	England_EN_Megalithic	5630	FowlerReichNature2021
+I21391.AG	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I21391.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I21391.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I21392.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5680	FowlerReichNature2021
+I21392.TW	Neolithic	United Kingdom	England_EN_Megalithic	5680	FowlerReichNature2021
+I21393.AG	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I21393.AG.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I21393.TW	Neolithic	United Kingdom	England_EN_Megalithic	5600	FowlerReichNature2021
+I21395.AG	Neolithic	United Kingdom	England_EN	5416	FowlerReichNature2021
+I21395.AG.TW	Neolithic	United Kingdom	England_EN	5416	FowlerReichNature2021
+I21395.TW	Neolithic	United Kingdom	England_EN	5416	FowlerReichNature2021
+I2605.AG	Neolithic	United Kingdom	England_N	5397	OlaldeReichNature2018
+I2606.AG	Neolithic	United Kingdom	England_N	5075	OlaldeReichNature2018
+I2629.AG	Neolithic	United Kingdom	Scotland_N	4800	PattersonReichNature2021
+I2630.AG	Neolithic	United Kingdom	Scotland_N	4471	OlaldeReichNature2018
+I2631.AG	Neolithic	United Kingdom	Scotland_N	4957	OlaldeReichNature2018
+I2633.TW	Neolithic	United Kingdom	Scotland_N	5639	AkbariReichNature2026
+I2635.AG	Neolithic	United Kingdom	Scotland_N	5523	OlaldeReichNature2018
+I2635.AG.TW	Neolithic	United Kingdom	Scotland_N	5523	AkbariReichNature2026
+I2636.AG	Neolithic	United Kingdom	Scotland_N	5397	OlaldeReichNature2018
+I2636.SG	Neolithic	United Kingdom	Scotland_N	5397	AkbariReichNature2026
+I2637.AG	Neolithic	United Kingdom	Scotland_N	5375	OlaldeReichNature2018
+I2637.SG	Neolithic	United Kingdom	Scotland_N	5375	AkbariReichNature2026
+I2650.AG	Neolithic	United Kingdom	Scotland_N	5375	OlaldeReichNature2018
+I2650.SG	Neolithic	United Kingdom	Scotland_N	5375	AkbariReichNature2026
+I2651.AG	Neolithic	United Kingdom	Scotland_N	5160	OlaldeReichNature2018
+I2651.AG.TW	Neolithic	United Kingdom	Scotland_N	5160	AkbariReichNature2026
+I2658.AG	Neolithic	United Kingdom	Scotland_N	5825	PattersonReichNature2021
+I2659.AG	Neolithic	United Kingdom	Scotland_N	5637	OlaldeReichNature2018
+I2659.SG	Neolithic	United Kingdom	Scotland_N	5637	AkbariReichNature2026
+I2660.AG	Neolithic	United Kingdom	Scotland_N_mediumlowEEF-omediumlowEEF	5394	OlaldeReichNature2018
+I2660.SG	Neolithic	United Kingdom	Scotland_N_mediumlowEEF-omediumlowEEF	5394	AkbariReichNature2026
+I2691.AG	Neolithic	United Kingdom	Scotland_N_mediumlowEEF-omediumlowEEF	5613	OlaldeReichNature2018
+I2691.SG	Neolithic	United Kingdom	Scotland_N_mediumlowEEF-omediumlowEEF	5613	AkbariReichNature2026
+I2796.AG	Neolithic	United Kingdom	Scotland_N	5571	PattersonReichNature2021
+I2933.AG	Neolithic	United Kingdom	Scotland_N	4877	OlaldeReichNature2018
+I2934.AG	Neolithic	United Kingdom	Scotland_N	5138	OlaldeReichNature2018
+I2934.SG	Neolithic	United Kingdom	Scotland_N	5138	AkbariReichNature2026
+I2935.AG	Neolithic	United Kingdom	Scotland_N	5115	OlaldeReichNature2018
+I2935.DG	Neolithic	United Kingdom	Scotland_N	5115	AkbariReichNature2026
+I2935.SG	Neolithic	United Kingdom	Scotland_N	5115	AkbariReichNature2026
+I2977.AG	Neolithic	United Kingdom	Scotland_N	4843	OlaldeReichNature2018
+I2978.AG	Neolithic	United Kingdom	Scotland_N	5140	OlaldeReichNature2018
+I2978.DG	Neolithic	United Kingdom	Scotland_N	5140	AkbariReichNature2026
+I2978.SG	Neolithic	United Kingdom	Scotland_N	5140	AkbariReichNature2026
+I2979.AG	Neolithic	United Kingdom	Scotland_N	5104	OlaldeReichNature2018
+I2980.AG	Neolithic	United Kingdom	Scotland_N	5173	OlaldeReichNature2018
+I2980.DG	Neolithic	United Kingdom	Scotland_N	5173	AkbariReichNature2026
+I2980.SG	Neolithic	United Kingdom	Scotland_N	5173	AkbariReichNature2026
+I2988.AG	Neolithic	United Kingdom	Scotland_N	5398	OlaldeReichNature2018
+I2988.SG	Neolithic	United Kingdom	Scotland_N	5398	AkbariReichNature2026
+I3005.AG	Neolithic	United Kingdom	England_N	5657	BraceBarnesNatEcolEvol2019
+I3010.AG	Neolithic	United Kingdom	England_N	5526	BraceBarnesNatEcolEvol2019
+I3010.AG.SG	Neolithic	United Kingdom	England_N	5526	BraceBarnesNatEcolEvol2019
+I3013.AG	Neolithic	United Kingdom	England_N	5528	BraceBarnesNatEcolEvol2019
+I3013.AG.SG	Neolithic	United Kingdom	England_N	5528	BraceBarnesNatEcolEvol2019
+I3024.AG	Neolithic	United Kingdom	England_N	5650	OlaldeReichNature2018
+I3024.AG.SG	Neolithic	United Kingdom	England_N	5650	OlaldeReichNature2018
+I30293.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I30299.TW	Neolithic	United Kingdom	England_EN_Megalithic	5535	FowlerReichNature2021
+I30300.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I30301.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I30302.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I3033.AG	Neolithic	United Kingdom	Wales_N	5533	BraceBarnesNatEcolEvol2019
+I3033.AG.SG	Neolithic	United Kingdom	Wales_N	5533	BraceBarnesNatEcolEvol2019
+I30334.TW	Neolithic	United Kingdom	England_EN_Megalithic	5575	FowlerReichNature2021
+I3036.AG	Neolithic	United Kingdom	England_N	5493	AkbariReichNature2026
+I3036.AG.SG	Neolithic	United Kingdom	England_N	5493	BraceBarnesNatEcolEvol2019
+I3038.AG	Neolithic	United Kingdom	England_N	5525	OlaldeReichNature2018
+I3038.AG.SG	Neolithic	United Kingdom	England_N	5525	OlaldeReichNature2018
+I3039.AG	Neolithic	United Kingdom	England_N	5525	BraceBarnesNatEcolEvol2019
+I3039.AG.SG	Neolithic	United Kingdom	England_N	5525	BraceBarnesNatEcolEvol2019
+I3041.AG	Neolithic	United Kingdom	Scotland_N-olowEEF	5425	OlaldeReichNature2018
+I3041.AG.SG	Neolithic	United Kingdom	Scotland_N-olowEEF	5425	BraceBarnesNatEcolEvol2019
+I3049.AG	Neolithic	United Kingdom	England_N	4480	OlaldeReichNature2018
+I3057.AG	Neolithic	United Kingdom	England_N	5300	BraceBarnesNatEcolEvol2019
+I3057.AG.SG	Neolithic	United Kingdom	England_N	5300	BraceBarnesNatEcolEvol2019
+I3059.AG	Neolithic	United Kingdom	England_N	5528	BraceBarnesNatEcolEvol2019
+I3059.AG.SG	Neolithic	United Kingdom	England_N	5528	BraceBarnesNatEcolEvol2019
+I3060.AG	Neolithic	United Kingdom	England_N	5527	OlaldeReichNature2018
+I3060.AG.SG	Neolithic	United Kingdom	England_N	5527	OlaldeReichNature2018
+I3064.AG.SG	Neolithic	United Kingdom	England_N	5700	BraceBarnesNatEcolEvol2019
+I3068.AG	Neolithic	United Kingdom	England_N	5533	OlaldeReichNature2018
+I3068.AG.SG	Neolithic	United Kingdom	England_N	5533	BraceBarnesNatEcolEvol2019
+I3074.AG.SG	Neolithic	United Kingdom	England_N	5650	OlaldeReichNature2018
+I3085.AG	Neolithic	United Kingdom	Scotland_N	5149	OlaldeReichNature2018
+I3133.AG	Neolithic	United Kingdom	Scotland_N	5446	OlaldeReichNature2018
+I3133.DG	Neolithic	United Kingdom	Scotland_N	5446	AkbariReichNature2026
+I3133.SG	Neolithic	United Kingdom	Scotland_N	5446	AkbariReichNature2026
+I3134.AG	Neolithic	United Kingdom	Scotland_N	5461	OlaldeReichNature2018
+I3134.SG	Neolithic	United Kingdom	Scotland_N	5461	AkbariReichNature2026
+I3135.AG	Neolithic	United Kingdom	Scotland_N-olowEEF	5397	OlaldeReichNature2018
+I3135.SG	Neolithic	United Kingdom	Scotland_N-olowEEF	5397	AkbariReichNature2026
+I3136.AG	Neolithic	United Kingdom	Scotland_N	5350	OlaldeReichNature2018
+I3136.SG	Neolithic	United Kingdom	Scotland_N	5350	AkbariReichNature2026
+I3137.AG	Neolithic	United Kingdom	Scotland_N	4998	PattersonReichNature2021
+I3139.SG	Neolithic	United Kingdom	Scotland_RaschoilleCave_N	5350	AkbariReichNature2026
+I4949.AG	Neolithic	United Kingdom	England_N	5417	PattersonReichNature2021
+I5357.AG.SG	Neolithic	United Kingdom	Wales_N	4776	BraceBarnesNatEcolEvol2019
+I5358.AG	Neolithic	United Kingdom	Wales_N	4918	OlaldeReichNature2018
+I5358.AG.SG	Neolithic	United Kingdom	Wales_N	4918	BraceBarnesNatEcolEvol2019
+I5359.AG	Neolithic	United Kingdom	Wales_N	5600	OlaldeReichNature2018
+I5359.AG.SG	Neolithic	United Kingdom	Wales_N	5600	BraceBarnesNatEcolEvol2019
+I5366.AG	Neolithic	United Kingdom	England_N	5516	OlaldeReichNature2018
+I5366.AG.SG	Neolithic	United Kingdom	England_N	5516	BraceBarnesNatEcolEvol2019
+I5370.AG	Neolithic	United Kingdom	Scotland_N	5600	OlaldeReichNature2018
+I5371.AG	Neolithic	United Kingdom	Scotland_N	5600	OlaldeReichNature2018
+I6748.AG	Neolithic	United Kingdom	England_EN-o	5813	PattersonReichNature2021
+I6760.AG	Neolithic	United Kingdom	England_N	5781	BraceBarnesNatEcolEvol2019
+I6760.AG.SG	Neolithic	United Kingdom	England_N	5781	BraceBarnesNatEcolEvol2019
+I6764.AG	Neolithic	United Kingdom	Scotland_N	5100	BraceBarnesNatEcolEvol2019
+I6764.AG.SG	Neolithic	United Kingdom	Scotland_N	5100	BraceBarnesNatEcolEvol2019
+I6766.AG	Neolithic	United Kingdom	Scotland_N	5100	BraceBarnesNatEcolEvol2019
+I6766.AG.SG	Neolithic	United Kingdom	Scotland_N	5100	BraceBarnesNatEcolEvol2019
+I6770.AG.SG	Neolithic	United Kingdom	Wales_N	5200	BraceBarnesNatEcolEvol2019
+I7554.AG	Neolithic	United Kingdom	Scotland_N	5182	OlaldeReichNature2018
+I7554.SG	Neolithic	United Kingdom	Scotland_N	5182	AkbariReichNature2026
+KD026.SG	Neolithic	United Kingdom	Scotland_N	5200	DuliasRichardsPNAS2022
+MB6.SG	Neolithic	Ireland	Ireland_MN	5192	CassidyBradleyNature2020
+NEO624.SG	Neolithic	United Kingdom	Scotland_N	4903	AllentoftWillerslevNature2024
+NEO625.SG	Neolithic	United Kingdom	Scotland_N	5138	AllentoftWillerslevNature2024
+NEO626.SG	Neolithic	United Kingdom	Scotland_N	5204	AllentoftWillerslevNature2024
+NEO627.SG	Neolithic	United Kingdom	Scotland_N	5138	AllentoftWillerslevNature2024
+NEO630.SG	Neolithic	United Kingdom	Scotland_N	4901	AllentoftWillerslevNature2024
+NEO717.SG	Neolithic	United Kingdom	Scotland_N	4906	AllentoftWillerslevNature2024
+NEO847.SG	Neolithic	United Kingdom	England_N	5416	AllentoftWillerslevNature2024
+NG10.SG	Neolithic	Ireland	Ireland_MN	5151	CassidyBradleyNature2020
+NGZ1.SG	Neolithic	Ireland	Ireland_MN	5024	CassidyBradleyNature2020
+PB1327.SG	Neolithic	Ireland	Ireland_MN	5407	CassidyBradleyNature2020
+PB1794.SG	Neolithic	Ireland	Ireland_MN	5486	CassidyBradleyNature2020
+PB186.SG	Neolithic	Ireland	Ireland_MN	5393	CassidyBradleyNature2020
+PB2031.SG	Neolithic	Ireland	Ireland_MN	5431	CassidyBradleyNature2020
+PB357.SG	Neolithic	Ireland	Ireland_EN_MN	5545	CassidyBradleyNature2020
+PB443.SG	Neolithic	Ireland	Ireland_MN	5474	CassidyBradleyNature2020
+PB581.SG	Neolithic	Ireland	Ireland_MN	5413	CassidyBradleyNature2020
+PB672.SG	Neolithic	Ireland	Ireland_MN	5442	CassidyBradleyNature2020
+PB675.SG	Neolithic	Ireland	Ireland_MN	5171	CassidyBradleyNature2020
+PB754.SG	Neolithic	Ireland	Ireland_MN	5375	CassidyBradleyNature2020
+PB768.SG	Neolithic	Ireland	Ireland_MN	5475	CassidyBradleyNature2020
+PN02.SG	Neolithic	Ireland	Ireland_EN_MN	5546	CassidyBradleyNature2020
+PN03.SG	Neolithic	Ireland	Ireland_MN	5460	CassidyBradleyNature2020
+PN04.SG	Neolithic	Ireland	Ireland_EN	5742	CassidyBradleyNature2020
+PN05.SG	Neolithic	Ireland	Ireland_EN	5729	CassidyBradleyNature2020
+PN06.SG	Neolithic	Ireland	Ireland_MN	5459	CassidyBradleyNature2020
+PN07.SG	Neolithic	Ireland	Ireland_MN	5410	CassidyBradleyNature2020
+PN107.SG	Neolithic	Ireland	Ireland_EN	5705	CassidyBradleyNature2020
+PN10_PN113.SG	Neolithic	Ireland	Ireland_EN	5746	CassidyBradleyNature2020
+PN12.SG	Neolithic	Ireland	Ireland_MN	5383	CassidyBradleyNature2020
+PN13.SG	Neolithic	Ireland	Ireland_EN_MN	5572	CassidyBradleyNature2020
+PN16.SG	Neolithic	Ireland	Ireland_MN	5442	CassidyBradleyNature2020
+bal004.SG	Neolithic	United Kingdom	Scotland_N	5186	Sánchez-QuintoJakobssonPNAS2019
+bally.SG	Neolithic	Ireland	Ireland_N	5131	CassidyBradleyPNAS2016
+car004.WGC.SG	Neolithic	Ireland	Ireland_Megalithic	5517	Sánchez-QuintoJakobssonPNAS2019
+prs002.SG	Neolithic	Ireland	Ireland_Megalithic	5665	Sánchez-QuintoJakobssonPNAS2019
+prs003/015.WGC.SG	Neolithic	Ireland	Ireland_Megalithic	5643	Sánchez-QuintoJakobssonPNAS2019
+prs006/011.WGC.SG	Neolithic	Ireland	Ireland_Megalithic	5480	Sánchez-QuintoJakobssonPNAS2019
+prs008/009_d.SG	Neolithic	Ireland	Ireland_Megalithic	5398	Sánchez-QuintoJakobssonPNAS2019
+prs010.WGC.SG	Neolithic	Ireland	Ireland_Megalithic	5522	Sánchez-QuintoJakobssonPNAS2019
+prs013/014_d.SG	Neolithic	Ireland	Ireland_Megalithic	5403	Sánchez-QuintoJakobssonPNAS2019
+prs016.SG	Neolithic	Ireland	Ireland_Megalithic	5539	Sánchez-QuintoJakobssonPNAS2019
+prs017.WGC.SG	Neolithic	Ireland	Ireland_Megalithic	5657	Sánchez-QuintoJakobssonPNAS2019
+prs018.WGC.SG	Neolithic	Ireland	Ireland_Megalithic	5643	Sánchez-QuintoJakobssonPNAS2019
+I12776.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C-ohighEEF	3778	PattersonReichNature2021
+I12786.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4137	PattersonReichNature2021
+I12935.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA-ohighEEF	4000	PattersonReichNature2021
+I14543.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3975	PattersonReichNature2021
+I14553.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3807	PattersonReichNature2021
+I16394.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3950	PattersonReichNature2021
+I16394.AG.TW	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3950	AkbariReichNature2026
+I16394.TW	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3950	PattersonReichNature2021
+I16395.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3950	PattersonReichNature2021
+I16396.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3950	PattersonReichNature2021
+I16400.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3900	PattersonReichNature2021
+I16424.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4106	PattersonReichNature2021
+I1767.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-ohighEEF	4045	OlaldeReichNature2018
+I1770.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	3950	OlaldeReichNature2018
+I1774.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3698	PattersonReichNature2021
+I1775.AG	Beaker and Early Bronze Age	United Kingdom	Wales_EBA_C	3563	OlaldeReichNature2018
+I18606.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3770	PattersonReichNature2021
+I20997.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4075	PattersonReichNature2021
+I2416.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-ohighEEF	4239	OlaldeReichNature2018
+I2417.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4225	OlaldeReichNature2018
+I2418.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4237	OlaldeReichNature2018
+I2419.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker_mediumEEF-omediumEEF	4199	PattersonReichNature2021
+I2421.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3790	OlaldeReichNature2018
+I2443.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4091	OlaldeReichNature2018
+I2443.AG.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4091	OlaldeReichNature2018
+I2443.SG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4091	AkbariReichNature2026
+I2443.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4091	OlaldeReichNature2018
+I2445.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4048	OlaldeReichNature2018
+I2445.DG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4048	AkbariReichNature2026
+I2446.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-ohighWHG	4215	AkbariReichNature2026
+I2446.AG.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-ohighWHG	4215	AkbariReichNature2026
+I2446.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-ohighWHG	4215	AkbariReichNature2026
+I2447.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	3938	OlaldeReichNature2018
+I2450.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4248	OlaldeReichNature2018
+I2450.AG.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4248	AkbariReichNature2026
+I2450.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4248	AkbariReichNature2026
+I2452.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4052	OlaldeReichNature2018
+I2453.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4122	OlaldeReichNature2018
+I2454.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4042	OlaldeReichNature2018
+I2454.AG.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4042	AkbariReichNature2026
+I2454.TW	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4042	AkbariReichNature2026
+I2455.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	3948	OlaldeReichNature2018
+I2457.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4056	OlaldeReichNature2018
+I2459.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4231	OlaldeReichNature2018
+I2460.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3875	OlaldeReichNature2018
+I2461.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3975	OlaldeReichNature2018
+I2462.AG	Beaker and Early Bronze Age	United Kingdom	England_Thanet_EBA_C-ohighEEF	3942	OlaldeReichNature2018
+I2463.AG	Beaker and Early Bronze Age	United Kingdom	England_Thanet_EBA_C	3774	OlaldeReichNature2018
+I2464.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3615	OlaldeReichNature2018
+I2565.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4237	PattersonReichNature2021
+I2566.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4078	OlaldeReichNature2018
+I2567.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	4018	OlaldeReichNature2018
+I2568.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C_mediumhighEEF-omediumhighEEF	4113	OlaldeReichNature2018
+I2569.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	3978	PattersonReichNature2021
+I2596.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C-olowEEF	4086	OlaldeReichNature2018
+I2597.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4080	OlaldeReichNature2018
+I2598.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3998	PattersonReichNature2021
+I2600.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3970	OlaldeReichNature2018
+I2601.AG	Beaker and Early Bronze Age	United Kingdom	England_Thanet_EBA_C	3808	OlaldeReichNature2018
+I2602.AG	Beaker and Early Bronze Age	United Kingdom	England_Thanet_EBA_C	3762	OlaldeReichNature2018
+I2604.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4073	OlaldeReichNature2018
+I2609.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3848	OlaldeReichNature2018
+I2610.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3783	OlaldeReichNature2018
+I2612.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4293	OlaldeReichNature2018
+I2618.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3993	OlaldeReichNature2018
+I27380.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_BellBeaker	4228	PattersonReichNature2021
+I2932.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_N	4433	OlaldeReichNature2018
+I2932.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_N	4433	AkbariReichNature2026
+I2981.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	3711	OlaldeReichNature2018
+I2981.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	3711	AkbariReichNature2026
+I3050.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4216	OlaldeReichNature2018
+I3069.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3758	OlaldeReichNature2018
+I3071.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-ohighEEF	4333	OlaldeReichNature2018
+I3132.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_N	3927	OlaldeReichNature2018
+I3132.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_N	3927	AkbariReichNature2026
+I3255.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	3994	OlaldeReichNature2018
+I3255.DG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	3994	AkbariReichNature2026
+I3255.SG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	3994	AkbariReichNature2026
+I3256.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4063	OlaldeReichNature2018
+I4950.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4250	OlaldeReichNature2018
+I4951.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4250	OlaldeReichNature2018
+I5367.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_BellBeaker	4312	OlaldeReichNature2018
+I5382.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4070	OlaldeReichNature2018
+I5385.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_BellBeaker	4230	OlaldeReichNature2018
+I5469.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	3517	OlaldeReichNature2018
+I5470.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	3477	OlaldeReichNature2018
+I5472.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C-ohighEEF	4175	PattersonReichNature2021
+I5473.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	4200	OlaldeReichNature2018
+I5512.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4250	OlaldeReichNature2018
+I5513.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4250	OlaldeReichNature2018
+I5515.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C-oEEF	3882	OlaldeReichNature2018
+I5516.AG	Beaker and Early Bronze Age	United Kingdom	Scotland_EBA_C	3641	OlaldeReichNature2018
+I6679.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-o	3936	OlaldeReichNature2018
+I6680.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker_mediumEEF-omediumEEF	3671	OlaldeReichNature2018
+I6774.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-olowEEF	4121	OlaldeReichNature2018
+I6775.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker	4150	OlaldeReichNature2018
+I6777.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4025	OlaldeReichNature2018
+I6778.AG	Beaker and Early Bronze Age	United Kingdom	England_BellBeaker-o	4150	OlaldeReichNature2018
+I7569.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3484	OlaldeReichNature2018
+I7570.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3569	OlaldeReichNature2018
+I7573.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3520	OlaldeReichNature2018
+I7630.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C_highEEF	3734	OlaldeReichNature2018
+I7635.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	4030	OlaldeReichNature2018
+I7638.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3995	OlaldeReichNature2018
+I7639.AG	Beaker and Early Bronze Age	United Kingdom	England_EBA_C	3797	OlaldeReichNature2018
+KD003.SG	Beaker and Early Bronze Age	United Kingdom	England_NorthYorkshire_EBA	3800	DuliasRichardsPNAS2022
+KD006.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_MBA	3504	DuliasRichardsPNAS2022
+KD040.SG	Beaker and Early Bronze Age	United Kingdom	England_NorthYorkshire_EBA	3800	DuliasRichardsPNAS2022
+KD041.SG	Beaker and Early Bronze Age	United Kingdom	England_NorthYorkshire_EBA	3800	DuliasRichardsPNAS2022
+KD049.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_MBA	3475	DuliasRichardsPNAS2022
+KD050_65.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_MBA	3454	DuliasRichardsPNAS2022
+KD058.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_MBA	3489	DuliasRichardsPNAS2022
+KD059.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_MBA	3500	DuliasRichardsPNAS2022
+KD061.SG	Beaker and Early Bronze Age	United Kingdom	Scotland_MBA	3500	DuliasRichardsPNAS2022
+KD070.SG	Beaker and Early Bronze Age	United Kingdom	England_Northumberland_EBA	4306	DuliasRichardsPNAS2022
+rath1.SG	Beaker and Early Bronze Age	Ireland	Ireland_EBA	3897	CassidyBradleyPNAS2016
+rath2.SG	Beaker and Early Bronze Age	Ireland	Ireland_EBA	3819	CassidyBradleyPNAS2016
+rath3.SG	Beaker and Early Bronze Age	Ireland	Ireland_EBA	3580	CassidyBradleyPNAS2016
+I12608.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2929	PattersonReichNature2021
+I12611.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2900	PattersonReichNature2021
+I12612.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2900	PattersonReichNature2021
+I12613.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2900	PattersonReichNature2021
+I12614.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2900	PattersonReichNature2021
+I12624.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2800	PattersonReichNature2021
+I13617.AG	Middle and Late Bronze Age	United Kingdom	England_LBA-ohighEEF	3086	PattersonReichNature2021
+I13618.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3116	PattersonReichNature2021
+I13710.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3252	PattersonReichNature2021
+I13711.AG	Middle and Late Bronze Age	United Kingdom	England_LBA-olowEEF	2928	PattersonReichNature2021
+I13712.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2914	PattersonReichNature2021
+I13713.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2912	PattersonReichNature2021
+I13714.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3423	PattersonReichNature2021
+I13716.AG	Middle and Late Bronze Age	United Kingdom	England_MBA-ohighEEF	3223	PattersonReichNature2021
+I14358.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2808	PattersonReichNature2021
+I14377.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2889	PattersonReichNature2021
+I14379.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2801	PattersonReichNature2021
+I14742.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2898	PattersonReichNature2021
+I14745.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2789	PattersonReichNature2021
+I14861.AG	Middle and Late Bronze Age	United Kingdom	England_LBA-ohighEEF	2810	PattersonReichNature2021
+I14862.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2834	PattersonReichNature2021
+I14864.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	2839	PattersonReichNature2021
+I14865.AG	Middle and Late Bronze Age	United Kingdom	England_LBA-ohighEEF	2823	PattersonReichNature2021
+I16403.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3425	PattersonReichNature2021
+I16454.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3162	PattersonReichNature2021
+I16488.AG	Middle and Late Bronze Age	United Kingdom	Wales_LBA	3050	PattersonReichNature2021
+I16615.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	3030	PattersonReichNature2021
+I19857.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3423	PattersonReichNature2021
+I19858.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3429	PattersonReichNature2021
+I19859.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3401	PattersonReichNature2021
+I19860.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3398	PattersonReichNature2021
+I19913.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3271	PattersonReichNature2021
+I19915.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3422	PattersonReichNature2021
+I2448.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3200	PattersonReichNature2021
+I2448.AG.TW	Middle and Late Bronze Age	United Kingdom	England_MBA	3200	AkbariReichNature2026
+I2448.TW	Middle and Late Bronze Age	United Kingdom	England_MBA	3200	AkbariReichNature2026
+I2458.AG	Middle and Late Bronze Age	United Kingdom	England_MBA-ohighEEF	3331	OlaldeReichNature2018
+I2573.AG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3361	OlaldeReichNature2018
+I2574.AG	Middle and Late Bronze Age	United Kingdom	Wales_MBA	3277	PattersonReichNature2021
+I2639.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3430	OlaldeReichNature2018
+I2653.AG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3224	OlaldeReichNature2018
+I2654.AG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3287	OlaldeReichNature2018
+I2655.AG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3311	OlaldeReichNature2018
+I2859.AG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2810	OlaldeReichNature2018
+I2859.SG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2810	AkbariReichNature2026
+I2860.AG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2824	OlaldeReichNature2018
+I2860.SG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2824	AkbariReichNature2026
+I2861.AG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2843	OlaldeReichNature2018
+I2861.DG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2843	RohlandReichGenomeRes2022
+I2861.SG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2843	RohlandReichGenomeRes2022
+I3079.AG	Middle and Late Bronze Age	United Kingdom	England_LBA-olowEEF	2950	OlaldeReichNature2018
+I3082.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3386	OlaldeReichNature2018
+I3130.AG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2844	OlaldeReichNature2018
+I3130.SG	Middle and Late Bronze Age	United Kingdom	Scotland_LBA	2844	AkbariReichNature2026
+I7568.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3400	OlaldeReichNature2018
+I7568.SG	Middle and Late Bronze Age	United Kingdom	England_MBA	3400	AkbariReichNature2026
+I7571.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3306	OlaldeReichNature2018
+I7572.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3380	OlaldeReichNature2018
+I7574.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3271	OlaldeReichNature2018
+I7574.SG	Middle and Late Bronze Age	United Kingdom	England_MBA	3271	AkbariReichNature2026
+I7575.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3107	OlaldeReichNature2018
+I7576.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	3039	OlaldeReichNature2018
+I7577.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3198	OlaldeReichNature2018
+I7578.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3080	OlaldeReichNature2018
+I7579.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3349	OlaldeReichNature2018
+I7580.AG	Middle and Late Bronze Age	United Kingdom	England_MBA-olowEEF	3087	OlaldeReichNature2018
+I7580.SG	Middle and Late Bronze Age	United Kingdom	England_MBA-olowEEF	3087	AkbariReichNature2026
+I7626.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3231	OlaldeReichNature2018
+I7627.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3268	OlaldeReichNature2018
+I7627.SG	Middle and Late Bronze Age	United Kingdom	England_MBA	3268	AkbariReichNature2026
+I7628.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	3033	OlaldeReichNature2018
+I7629.AG	Middle and Late Bronze Age	United Kingdom	England_LBA	3015	PattersonReichNature2021
+I7640.AG	Middle and Late Bronze Age	United Kingdom	England_MBA	3307	OlaldeReichNature2018
+KD044.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD045.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD047.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3381	DuliasRichardsPNAS2022
+KD055.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD057.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD060.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD062.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3432	DuliasRichardsPNAS2022
+KD063.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD064.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD066.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+KD067.SG	Middle and Late Bronze Age	United Kingdom	Scotland_MBA	3425	DuliasRichardsPNAS2022
+I12412.AG	Iron Age	United Kingdom	England_EastYorkshire_LIA_MIA_Arras	2238	PattersonReichNature2021
+I12790.AG	Iron Age	United Kingdom	England_LIA_MIA	2200	PattersonReichNature2021
+I13758.AG	Iron Age	United Kingdom	England_LIA_MIA_Arras	2225	PattersonReichNature2021
+I13759.AG	Iron Age	United Kingdom	England_LIA_MIA_Arras	2175	PattersonReichNature2021
+I14105.AG	Iron Age	United Kingdom	England_LIA_MIA_Arras	2175	PattersonReichNature2021
+I14108.AG	Iron Age	United Kingdom	England_LIA_MIA_Arras	2025	PattersonReichNature2021
+I14359.AG	Iron Age	United Kingdom	England_LIA	1975	PattersonReichNature2021
+I17267.AG	Iron Age	United Kingdom	England_MIA	2225	PattersonReichNature2021
+I17267.TW	Iron Age	United Kingdom	England_MIA	2225	AkbariReichNature2026
+I20584.AG	Iron Age	United Kingdom	England_LIA_MIA	2161	PattersonReichNature2021
+I20627.AG	Iron Age	United Kingdom	England_MIA	2227	PattersonReichNature2021
+I20632.AG	Iron Age	United Kingdom	England_LIA_MIA-o	2175	PattersonReichNature2021
+I21276.AG	Iron Age	United Kingdom	England_MIA	2229	PattersonReichNature2021
+I21313.AG	Iron Age	United Kingdom	England_LIA_MIA	2165	PattersonReichNature2021
+I2982.AG	Iron Age	United Kingdom	Scotland_MIA	2250	PattersonReichNature2021
+I3566.AG	Iron Age	United Kingdom	Scotland_LIA	1930	PattersonReichNature2021
+I3567.AG	Iron Age	United Kingdom	Scotland_LIA	1995	PattersonReichNature2021
+WBK101.SG	Iron Age	United Kingdom	England_IA	2109	CassidyBradleyNature2025
+WBK16.SG	Iron Age	United Kingdom	England_IA	1946	CassidyBradleyNature2025
+WBK17.SG	Iron Age	United Kingdom	England_IA	1950	CassidyBradleyNature2025
+WBK19.SG	Iron Age	United Kingdom	England_IA	1916	CassidyBradleyNature2025
+WBK195.SG	Iron Age	United Kingdom	England_IA	2060	CassidyBradleyNature2025
+WBK22.SG	Iron Age	United Kingdom	England_IA	2019	CassidyBradleyNature2025
+WBK30.SG	Iron Age	United Kingdom	England_IA	1953	CassidyBradleyNature2025
+WBK31.SG	Iron Age	United Kingdom	England_IA	2019	CassidyBradleyNature2025
+WBK34.SG	Iron Age	United Kingdom	England_IA	2047	CassidyBradleyNature2025
+WBK40.SG	Iron Age	United Kingdom	England_IA	2025	CassidyBradleyNature2025
+3DT16.SG	Roman	United Kingdom	England_Britannia_ImperialRoman	1750	MartinianoBradleyNatComm2016
+3DT26.SG	Roman	United Kingdom	England_Britannia_ImperialRoman-oLevant	1750	MartinianoBradleyNatComm2016
+6DT18.SG	Roman	United Kingdom	England_Britannia_ImperialRoman	1750	MartinianoBradleyNatComm2016
+6DT21.SG	Roman	United Kingdom	England_Britannia_ImperialRoman	1750	MartinianoBradleyNatComm2016
+6DT22.SG	Roman	United Kingdom	England_Britannia_ImperialRoman	1750	MartinianoBradleyNatComm2016
+6DT23.SG	Roman	United Kingdom	England_Britannia_ImperialRoman	1750	MartinianoBradleyNatComm2016
+6DT3.SG	Roman	United Kingdom	England_Britannia_ImperialRoman	1750	MartinianoBradleyNatComm2016
+I20615.AG	Roman	United Kingdom	England_ImperialRoman	1786	PattersonReichNature2021
+I20616.AG	Roman	United Kingdom	England_LateAntiquity_ImperialRoman	1724	FoodyEdwardsAntiquity2025
+VK203.SG	Roman	United Kingdom	Scotland_Viking	1589	MargaryanWillerslevNature2020
+WBK28.SG	Roman	United Kingdom	England_Roman	1577	CassidyBradleyNature2025
+WBK32.SG	Roman	United Kingdom	England_Roman	1646	CassidyBradleyNature2025
+WBK36.SG	Roman	United Kingdom	England_Roman	1766	CassidyBradleyNature2025
+EAS001.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+EAS002.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+EAS003.SG	Early medieval	United Kingdom	England_Saxon-oAfrica	1200	GretzingerSchiffelsNature2022
+EAS004.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+EAS005.AG	Early medieval	United Kingdom	England_Kent_EarlyMedieval_AngloSaxon	1300	GretzingerSchiffelsNature2022
+EAS006.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+ELY001.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+ELY002.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+ELY003.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+ELY004.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+ELY005.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+ELY006.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD001.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD002.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD003.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD004.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD005.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD006.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD007.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD008.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD009.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD010.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD011.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD012.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD013.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD014.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD015.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD016.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+HAD017.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+I0157.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1227	GretzingerSchiffelsNature2022
+I0157.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1227	SchiffelsDurbinNatComm2016
+I0159.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1234	GretzingerSchiffelsNature2022
+I0159.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1234	SchiffelsDurbinNatComm2016
+I0161.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1157	GretzingerSchiffelsNature2022
+I0161.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1157	SchiffelsDurbinNatComm2016
+I0531.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1250	GretzingerSchiffelsNature2022
+I0769.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1449	GretzingerSchiffelsNature2022
+I0769.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1449	SchiffelsDurbinNatComm2016
+I0773.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1479	GretzingerSchiffelsNature2022
+I0773.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1479	SchiffelsDurbinNatComm2016
+I0774.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1469	GretzingerSchiffelsNature2022
+I0774.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1469	SchiffelsDurbinNatComm2016
+I0777.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1465	GretzingerSchiffelsNature2022
+I0777.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1465	SchiffelsDurbinNatComm2016
+I0791.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1175	GretzingerSchiffelsNature2022
+I11567.AG	Early medieval	United Kingdom	England_EarlyMedieval	1294	GretzingerSchiffelsNature2022
+I11568.AG	Early medieval	United Kingdom	England_EarlyMedieval	1312	GretzingerSchiffelsNature2022
+I11569.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11570.AG	Early medieval	United Kingdom	England_EarlyMedieval-o	1325	GretzingerSchiffelsNature2022
+I11571.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11573.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11574.AG	Early medieval	United Kingdom	England_EarlyMedieval	1321	GretzingerSchiffelsNature2022
+I11575.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11576.AG	Early medieval	United Kingdom	England_EarlyMedieval	1326	GretzingerSchiffelsNature2022
+I11577.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11578.AG	Early medieval	United Kingdom	England_EarlyMedieval	1325	GretzingerSchiffelsNature2022
+I11579.AG	Early medieval	United Kingdom	England_EarlyMedieval	1436	GretzingerSchiffelsNature2022
+I11580.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11581.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11582.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I11583.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11584.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11585.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11586.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11587.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11588.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11589.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I11590.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I14088.AG	Early medieval	United Kingdom	England_Anglian	1427	GretzingerSchiffelsNature2022
+I14089.AG	Early medieval	United Kingdom	England_Anglian	1378	GretzingerSchiffelsNature2022
+I14090.AG	Early medieval	United Kingdom	England_Anglian	1382	GretzingerSchiffelsNature2022
+I14091.AG	Early medieval	United Kingdom	England_Anglian	1392	GretzingerSchiffelsNature2022
+I14095.AG	Early medieval	United Kingdom	England_Anglian	1466	GretzingerSchiffelsNature2022
+I14534.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I14535.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I14536.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I14538.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I14539.AG	Early medieval	United Kingdom	England_EarlyMedieval-o	1350	GretzingerSchiffelsNature2022
+I14540.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I14541.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I14542.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I16385.AG	Early medieval	United Kingdom	England_EarlyMedieval	1250	GretzingerSchiffelsNature2022
+I16389.AG	Early medieval	United Kingdom	England_EarlyMedieval	1250	GretzingerSchiffelsNature2022
+I16392.AG	Early medieval	United Kingdom	England_EarlyMedieval	1225	GretzingerSchiffelsNature2022
+I16508.AG	Early medieval	United Kingdom	England_EarlyMedieval	1276	GretzingerSchiffelsNature2022
+I16509.AG	Early medieval	United Kingdom	England_EarlyMedieval	1311	GretzingerSchiffelsNature2022
+I16510.AG	Early medieval	United Kingdom	England_EarlyMedieval	1324	GretzingerSchiffelsNature2022
+I17270.AG	Early medieval	United Kingdom	England_EarlyMedieval	1200	GretzingerSchiffelsNature2022
+I17271.AG	Early medieval	United Kingdom	England_EarlyMedieval	1200	GretzingerSchiffelsNature2022
+I17272.AG	Early medieval	United Kingdom	England_EarlyMedieval	1400	GretzingerSchiffelsNature2022
+I17273.AG	Early medieval	United Kingdom	England_EarlyMedieval	1400	GretzingerSchiffelsNature2022
+I17274.AG	Early medieval	United Kingdom	England_EarlyMedieval	1400	GretzingerSchiffelsNature2022
+I17275.AG	Early medieval	United Kingdom	England_EarlyMedieval	1400	GretzingerSchiffelsNature2022
+I17276.AG	Early medieval	United Kingdom	England_EarlyMedieval	1400	GretzingerSchiffelsNature2022
+I17277.AG	Early medieval	United Kingdom	England_EarlyMedieval	1200	GretzingerSchiffelsNature2022
+I20597.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1375	GretzingerSchiffelsNature2022
+I20598.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1400	GretzingerSchiffelsNature2022
+I20600.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1400	GretzingerSchiffelsNature2022
+I20601.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1425	GretzingerSchiffelsNature2022
+I20603.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1300	GretzingerSchiffelsNature2022
+I20605.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20607.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1400	GretzingerSchiffelsNature2022
+I20608.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1383	GretzingerSchiffelsNature2022
+I20637.AG	Early medieval	United Kingdom	England_EarlyMedieval	1350	GretzingerSchiffelsNature2022
+I20638.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20639.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20640.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20641.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20642.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20643.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20644.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20645.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20646.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20648_d.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20649.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20650.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20652.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20653.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20654.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20655.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20656.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon-oSteppe	1450	GretzingerSchiffelsNature2022
+I20657_d.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20658.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20659.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20660.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20661.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20665_d.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20666.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20667.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20668.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20669.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20670.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20671.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20672.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20673.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20674.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20675.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20676.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20677.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20678.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20679.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I20680.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1450	GretzingerSchiffelsNature2022
+I5504.AG	Early medieval	United Kingdom	England_Anglian	1350	PattersonReichNature2021
+KD001.SG	Early medieval	United Kingdom	Scotland_EarlyMedieval	1381	DuliasRichardsPNAS2022
+LAK001.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK002.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK004.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK005.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK007.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK008.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK009.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK010.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK011.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK012.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK014.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+LAK015.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+NO3423.AG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1200	GretzingerSchiffelsNature2022
+NO3423.SG	Early medieval	United Kingdom	England_EarlyMedieval_Saxon	1200	MartinianoBradleyNatComm2016
+OAI001.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI002.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI003.SG	Early medieval	United Kingdom	England_Saxon	1450	GretzingerSchiffelsNature2022
+OAI004.SG	Early medieval	United Kingdom	England_Saxon	1450	GretzingerSchiffelsNature2022
+OAI005.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI006.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI007.SG	Early medieval	United Kingdom	England_Saxon	1450	GretzingerSchiffelsNature2022
+OAI008.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI009.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI010.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI011.AG	Early medieval	United Kingdom	England_Saxon	1200	AkbariReichNature2026
+OAI012.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI013.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI015.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+OAI016.AG	Early medieval	United Kingdom	England_Saxon	1400	GretzingerSchiffelsNature2022
+OAI017.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH001.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH002.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH003.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH004.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH005.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH006.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH007.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH008.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+POH009.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED001.AG	Early medieval	United Kingdom	England_EarlyMedieval	1200	GretzingerSchiffelsNature2022
+SED003.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED004.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED005.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED006.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED007.AG	Early medieval	United Kingdom	England_EarlyMedieval	1200	GretzingerSchiffelsNature2022
+SED008.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED009.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED010.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED011.AG	Early medieval	United Kingdom	England_EarlyMedieval	1200	GretzingerSchiffelsNature2022
+SED012.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED013.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED014.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED015.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED016.SG	Early medieval	United Kingdom	England_Saxon-oIran	1200	GretzingerSchiffelsNature2022
+SED017.SG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED018.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED019.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED020.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+SED021.AG	Early medieval	United Kingdom	England_Saxon	1200	GretzingerSchiffelsNature2022
+VK143.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK144.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK145.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK146.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK147.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK148.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK150.SG	Early medieval	United Kingdom	England_Viking-o	1025	MargaryanWillerslevNature2020
+VK151.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK163.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK165.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK166.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK167.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK168.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK170.SG	Early medieval	United Kingdom	IsleofMan_Viking	1050	MargaryanWillerslevNature2020
+VK172.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK173.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK174.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK175.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK177.SG	Early medieval	United Kingdom	England_Viking	1025	MargaryanWillerslevNature2020
+VK178.SG	Early medieval	United Kingdom	England_Viking-o	1025	MargaryanWillerslevNature2020
+VK201.AG	Early medieval	United Kingdom	Scotland_Viking-o	1460	AkbariReichNature2026
+VK201.SG	Early medieval	United Kingdom	Scotland_Viking-o	1460	MargaryanWillerslevNature2020
+VK202.AG	Early medieval	United Kingdom	Scotland_Viking	1000	AkbariReichNature2026
+VK202.SG	Early medieval	United Kingdom	Scotland_Viking	1000	MargaryanWillerslevNature2020
+VK204.SG	Early medieval	United Kingdom	Scotland_Viking	1000	MargaryanWillerslevNature2020
+VK205.SG	Early medieval	United Kingdom	Scotland_Viking-o	1025	MargaryanWillerslevNature2020
+VK206.SG	Early medieval	United Kingdom	Scotland_Viking	1000	MargaryanWillerslevNature2020
+VK208.SG	Early medieval	United Kingdom	Scotland_Viking	1112	MargaryanWillerslevNature2020
+VK543.SG	Early medieval	Ireland	Ireland_Viking	1100	MargaryanWillerslevNature2020
+VK544.SG	Early medieval	Ireland	Ireland_Viking	1100	MargaryanWillerslevNature2020
+VK545.SG	Early medieval	Ireland	Ireland_Viking	1185	MargaryanWillerslevNature2020
+VK546.SG	Early medieval	Ireland	Ireland_Viking	1100	MargaryanWillerslevNature2020
+WBK24.SG	Early medieval	United Kingdom	England_Roman	1538	CassidyBradleyNature2025
+WBK25.SG	Early medieval	United Kingdom	England_Roman	1508	CassidyBradleyNature2025
+WBK26.SG	Early medieval	United Kingdom	England_Roman	1536	CassidyBradleyNature2025
+WBK27.SG	Early medieval	United Kingdom	England_Roman	1492	CassidyBradleyNature2025
+I3044.AG	Medieval	United Kingdom	England_EarlyMedieval_Saxon	856	GretzingerSchiffelsNature2022
+KIL001.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL003.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL004.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL006.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL008.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL009.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL012.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL013.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL016.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL017.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL018.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL019.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL020.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL021.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL022.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL023.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL024.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL025.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL026.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL027.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL028.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL031.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL032.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL033.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL034.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL035.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL037.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL038.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL041.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL042.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL043.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL044.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL045.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+KIL047.AG	Medieval	Ireland	Ireland_EarlyMedieval	950	GretzingerSchiffelsNature2022
+SB604.SG	Medieval	United Kingdom	England_Medieval	750	BraceBarnesCurrBiol2022
+SB605.SG	Medieval	United Kingdom	England_Medieval	750	BraceBarnesCurrBiol2022
+SB606.SG	Medieval	United Kingdom	England_Medieval	750	BraceBarnesCurrBiol2022
+SB671.SG	Medieval	United Kingdom	England_Medieval	784	BraceBarnesCurrBiol2022
+SB676.SG	Medieval	United Kingdom	England_Medieval	750	BraceBarnesCurrBiol2022
+VK171.SG	Medieval	United Kingdom	Wales_Viking	945	MargaryanWillerslevNature2020
+VK207.SG	Medieval	United Kingdom	Scotland_Viking	930	MargaryanWillerslevNature2020
+VK256.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK257.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK258.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK259.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK260.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK261.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK262.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK264_d.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+VK449.SG	Medieval	United Kingdom	England_Viking	950	MargaryanWillerslevNature2020
+cambridgeshire106.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1155.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1156.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1157.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire120.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1203.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1217.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1222.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1238.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1251.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1262.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1263.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1267.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1268.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1271.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1272.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1273.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire1274.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire130.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire131.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire154.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire190.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire223.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire259.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire28.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire339.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire386.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire407.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire409.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire410.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire411.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire412.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire414.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire416.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire417.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire418.SG	Medieval	United Kingdom	England_Cambridgeshire_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire47.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire495.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire496.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire498.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire500.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire501.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire502.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire503.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire504.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire505.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire507.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire508.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire510.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire511.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire512.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire513.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire514.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire517.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire518.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire519.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire520.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire522.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire524.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire525.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire527.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire53.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire62.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire68.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire700.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire701.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire702.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire703.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire710.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire711.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire713.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire714.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire716.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire718.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire719.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire721.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire723.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire725.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire727.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire730.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire731.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire732.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire734.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire739.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire740.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire741.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire742.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire745.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire746.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire747.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire748.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire75.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire750.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire751.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire752.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire762.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire766.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire771.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire775.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire781.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire783.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire793.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire794.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire88.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire90.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire905.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire906.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire907.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire909.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire909B.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval_EarlyModern	700	HuiKivisildSciAdv2024
+cambridgeshire910.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire911.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire912.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire913.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire914.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire915.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire916.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire917.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire918.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire919.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire920.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire923.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire930.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire931.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire933.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire934.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire935.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire936.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire937.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire938.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire939.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire942.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire943.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire944.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire945.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire946.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire947.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire948.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire950.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire951.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire952.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire953.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire954.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire957.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
+cambridgeshire969.SG	Medieval	United Kingdom	England_Cambridgeshire_Medieval	700	HuiKivisildSciAdv2024
