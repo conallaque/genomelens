@@ -52,7 +52,9 @@ def resolve_ai(args: argparse.Namespace) -> argparse.Namespace:
 class _Parser(argparse.ArgumentParser):
     """The pipeline's parser: every parse resolves the AI opt-in (`resolve_ai`), so `args.no_ai` is right wherever the parser is used."""
 
-    def parse_known_args(self, args=None, namespace=None):
+    def parse_known_args(  # type: ignore[override]
+        self, args: Sequence[str] | None = None, namespace: argparse.Namespace | None = None
+    ) -> tuple[argparse.Namespace, list[str]]:
         ns, rest = super().parse_known_args(args, namespace)
         return resolve_ai(ns), rest
 

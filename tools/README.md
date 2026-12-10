@@ -258,7 +258,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `docs/fetch_vendor.py` | 96 | script (run directly) | Download the two npm packages the documentation site ships inside itself, and check them (milestone C14, 2026-11-23). |
 | `docs/generated.py` | 127 | script (run directly) | The two reference pages the site generates from the code instead of copying from a document (milestone C14, 2026-11-23). |
 | `docs/markdown_prep.py` | 176 | script (run directly) | Make one repository document ready for the documentation site: its links, its lists and its images. |
-| `docs/pages.py` | 100 | script (run directly) | Which documents the documentation site carries, where each goes, and who may read each (milestone C14, 2026-11-23). |
+| `docs/pages.py` | 95 | script (run directly) | Which documents the documentation site carries, where each goes, and who may read each (milestone C14, 2026-11-23). |
 | `release/build_case_result.py` | 159 | script (run directly) | Build case results (HTML, JSON and optionally PDF) from structured records. |
 | `release/build_newborn_iem_model.py` | 51 | script (run directly) | Write the newborn-screening model's page and its CSV (D1, 2026-11-28). |
 | `release/build_program_view.py` | 58 | script (run directly) | Write the program view's page and its CSV for a plan's own inputs (A43, 2026-11-28). |

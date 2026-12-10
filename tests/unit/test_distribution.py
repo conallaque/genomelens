@@ -375,8 +375,8 @@ pytestmark_clang = pytest.mark.skipif(shutil.which("clang") is None, reason="cla
 
 @pytest.fixture(scope="module")
 def launcher(tmp_path_factory):
-    if shutil.which("clang") is None:
-        pytest.skip("clang is not installed")
+    if sys.platform != "darwin" or shutil.which("clang") is None:
+        pytest.skip("the launcher is a macOS program; it needs clang on macOS")
     out = tmp_path_factory.mktemp("launcher")
     app = out / "Fake.app"
     (app / "Contents" / "MacOS").mkdir(parents=True)

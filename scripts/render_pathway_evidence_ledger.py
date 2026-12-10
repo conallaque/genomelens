@@ -20,5 +20,7 @@ for s in data["sources"]:
         if v not in ("", None):
             out.append(f"- **{k}**: {v}")
     out.append("")
-import sys as _sys; _sys.path.insert(0, str(ROOT)); from core import release_notice as _rn  # noqa: E402
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(ROOT))
+from core import release_notice as _rn  # noqa: E402
 (ROOT / "docs/pathways/EVIDENCE_LEDGER.md").write_text(_rn.apply("docs/pathways/EVIDENCE_LEDGER.md", "\n".join(out)))

@@ -54,7 +54,6 @@ SECTIONS: tuple[tuple[str, tuple[Page, ...]], ...] = (
         Page("user/wgs-coverage.md", "Whole-genome coverage", "docs/WGS_COVERAGE.md"),
         Page("user/gene-detection.md", "Gene detection", "docs/GENE_DETECTION.md"),
         Page("user/hard-genes.md", "Genes that need special callers", "docs/HARD_GENE_CALLERS.md"),
-        Page("user/distribution.md", "The desktop app and the local CI gate", "docs/DISTRIBUTION.md"),
         Page("user/privacy.md", "Privacy rules", "PRIVACY.md"),
         Page("user/glossary.md", "Glossary", "GLOSSARY.md"),
         Page("user/troubleshooting.md", "Troubleshooting log", "docs/TROUBLESHOOTING.md"),
@@ -64,10 +63,6 @@ SECTIONS: tuple[tuple[str, tuple[Page, ...]], ...] = (
         Page("partner/api.md", "Local API reference", generator="api", audience="internal"),
         Page("partner/contract.md", "The partner contract", generator="contract", audience="partner"),
         Page("partner/case-result.md", "Case result", "docs/CASE_RESULT.md"),
-        Page("partner/pilot.md", "Pilot architecture", "docs/PARTNER-PILOT-ARCHITECTURE.md"),
-        Page("partner/pilot-protocol.md", "Pilot protocol (a template)", "docs/PILOT_PROTOCOL.md"),
-        Page("partner/commercial-release.md", "Commercial release", "docs/COMMERCIAL_RELEASE.md"),
-        Page("partner/disclosure.md", "Public disclosure matrix", "docs/PUBLIC-DISCLOSURE-MATRIX.md"),
         Page("partner/supply-chain.md", "Supply chain", "docs/SUPPLY_CHAIN.md"),
     )),
     ("Validation guide", (

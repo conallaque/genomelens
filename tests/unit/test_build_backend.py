@@ -32,6 +32,7 @@ import importlib.util
 import json
 import shutil
 import subprocess
+import sys
 import tarfile
 import zipfile
 from pathlib import Path
@@ -51,7 +52,11 @@ def _git(cwd: Path, *args: str) -> str:
 def _load(path: Path, name: str):
     spec = importlib.util.spec_from_file_location(name, path)
     module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
+    old, sys.dont_write_bytecode = sys.dont_write_bytecode, True   # no __pycache__ in the tree the tests inspect
+    try:
+        spec.loader.exec_module(module)
+    finally:
+        sys.dont_write_bytecode = old
     return module
 
 

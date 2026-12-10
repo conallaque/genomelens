@@ -205,7 +205,7 @@ and is pinned by `tests/unit/test_local_web_start.py`, which also checks that ev
 ## First run: the reference data
 
 The analysis reads public reference data (the human genome, ClinVar, AlphaMissense, gnomAD and the PGS Catalog scores) that is not part of the
-program. A checkout fetches it with `genomelens setup`; the desktop app (`docs/DISTRIBUTION.md`), and any fresh install, has none of it, so the
+program. A checkout fetches it with `genomelens setup`; the desktop app, and any fresh install, has none of it, so the
 page opens with a **Reference data** card above the form whenever something is missing. It lists each piece with what it costs (the figures
 `setup.py` states: the genome is about 0.9 GB to download and 3.1 GB on disk, ClinVar about 380 MB, AlphaMissense about 0.6 GB, the PGS scores about
 200 MB), says where the files will go, and offers **Download what is missing...**. That button downloads nothing: it opens a question that names
