@@ -272,6 +272,12 @@ analysis_runs/
 *.docx
 *.csv.pdf
 !artifacts/public-benchmarks/*/report-public.pdf
+# The four PDFs of the synthetic demonstration (results/README.md): a made-up person, declared synthetic. Exact names, as in
+# tools/dev/privacy_guard.py; any other PDF in results/ stays ignored.
+!results/Synthetic chip report.pdf
+!results/Synthetic sequencing report.pdf
+!results/Chip vs sequencing and pediatric demo.pdf
+!results/Synthetic biological age page.pdf
 # THE LICENSE MUST TRAVEL WITH THE DATA. `*.txt` (line 4, the DNA-safety
 # rule) silently ate cpic_data/LICENSE.txt while the four README.pdfs below
 # were force-added -- so the tree was tracked with the publisher's READMEs
@@ -293,8 +299,8 @@ analysis_runs/
 !cpic_data/clinicalVariants/README.pdf
 !cpic_data/drugs/README.pdf
 !cpic_data/guidelineAnnotations.json/README.pdf
-!docs/genomelens-econ-synthetic.pdf
-!docs/samples/econ-output-sample.pdf
+!docs/Synthetic report opening pages.pdf
+!docs/samples/Economics report sample.pdf
 !docs/research/pediatric/GenomeLens_Pediatric_100_Evidence_Map_Stage2.xlsx
 !docs/research/pediatric/GenomeLens_Pediatric_100_Evidence_Map_Stage3.xlsx
 

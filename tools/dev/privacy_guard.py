@@ -65,6 +65,11 @@ PUBLIC_ARTIFACT_ALLOW = (
     re.compile(r"^tests/fixtures/abo_mask/HG006_ABO_region\.vcf$"),
     # One SYNTHETIC chr22 gVCF (RC7 G2; tests/fixtures/gvcf_blocks/PROVENANCE.md, written by make_fixture.py beside it). Exact path.
     re.compile(r"^tests/fixtures/gvcf_blocks/synthetic_chr22\.g\.vcf\.gz$"),
+    # The four PDFs of the synthetic demonstration (results/README.md): a made-up person's reports, rendered from inputs declared
+    # synthetic (GENOMELENS_INPUT_PROVENANCE=synthetic), so a reader can see what a run produces. Exact paths: any other report-like
+    # file in results/, or one of these names anywhere else, is still refused.
+    re.compile(r"^results/(Synthetic chip report|Synthetic sequencing report|Chip vs sequencing and pediatric demo|"
+               r"Synthetic biological age page)\.pdf$"),
 )
 
 #: (regex, why) — matched against the repo-relative path.

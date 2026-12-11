@@ -31,6 +31,8 @@ GenomeLens supports 100% offline operation, including optional AI-assisted inter
 
 ## What a run reports
 
+**See it on a made-up person:** the [results](results/) folder has a full run's reports as PDFs, with screenshots.
+
 | Area | What you get |
 |---|---|
 | **Pharmacogenomics** | CPIC/DPWG star-allele calling across 217 drugs — which medications published guidelines flag for avoidance, dose adjustment or a poor response. **Never medical advice:** these results are not clinically validated; take them to a practicing physician or a certified genetic counselor or clinical geneticist before any medication decision. HLA typing for drug-hypersensitivity risk. Drug–drug and gene–drug interactions. |
@@ -158,9 +160,9 @@ The stage-by-stage table, generated from the code, is in [ARCHITECTURE.md](ARCHI
 ## Health economics
 
 Full derivations, equations and citations: [`docs/METHODS.md`](docs/METHODS.md).
-The report: [`docs/samples/econ-output-sample.pdf`](docs/samples/econ-output-sample.pdf) ·
+The report: [Economics report sample.pdf](docs/samples/Economics%20report%20sample.pdf) ·
 the payload it renders from: [`econ-payload-sample.json`](docs/samples/econ-payload-sample.json) ·
-the main report's opening pages: [`docs/genomelens-econ-synthetic.pdf`](docs/genomelens-econ-synthetic.pdf).
+the main report's opening pages: [Synthetic report opening pages.pdf](docs/Synthetic%20report%20opening%20pages.pdf).
 All three come from the synthetic test genome on the v2.0 code (December 10, 2026).
 Every economic model's equations: [`docs/reference/ECONOMIC_MODELS.md`](docs/reference/ECONOMIC_MODELS.md).
 

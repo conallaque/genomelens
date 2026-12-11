@@ -375,7 +375,7 @@ def main() -> int:
     if ff.exists():
         print(f"findings-first report:       {ff}")
         print("  print it to PDF to refresh "
-              "docs/samples/econ-output-sample.pdf")
+              "docs/samples/Economics report sample.pdf")
 
     payload = out / "economics-payload.json"
     dest = ROOT / "docs/samples/econ-payload-sample.json"

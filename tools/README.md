@@ -238,7 +238,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `dev/phenoage_mutation_gate.py` | 66 | script (run directly) | Break each PhenoAge guard; a test must fail. Restores after each. |
 | `dev/pipeline_source.py` | 26 | script (run directly) | The pipeline's source, in run order, for tests that check the pipeline's text or syntax tree. |
 | `dev/print_overflow.py` | 129 | script (run directly) | Which tables, and which other boxes, are wider than the printable width of the report's PDF. |
-| `dev/privacy_guard.py` | 188 | script (run directly) | Refuse to commit personal medical, genomic or runtime material. |
+| `dev/privacy_guard.py` | 193 | script (run directly) | Refuse to commit personal medical, genomic or runtime material. |
 | `dev/production_reachability.py` | 276 | script (run directly) | Compute production reachability and check the declared map against it. |
 | `dev/program_index.py` | 1,453 | script (run directly) | The program index: where every part of the program lives and what connects to it, generated from the code. |
 | `dev/reproductive_doc_examples.py` | 84 | script (run directly) | Writes the worked example of the ROH panel value (C.2.7 of `docs/reference/models/reproductive-voi-wellness.md`) from the code, so it cannot |
