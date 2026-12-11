@@ -77,7 +77,7 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `pages/haplogroups.py` | 562 | production | Report sections for Y-DNA and mtDNA haplogroups. |
 | `pages/intelligence_markers.py` | 587 | production | The "Biological intelligence markers" report section (`risk/intelligence_markers.py`). |
 | `pages/model_audit.py` | 111 | production | The main report's model-audit appendix (project, Phase 9): audits that describe GenomeLens's models, not the person. |
-| `pages/pgx.py` | 1,116 | production | Report sections for pharmacogenomics: drug-gene calls, interactions, medications, PharmGKB, top drugs. |
+| `pages/pgx.py` | 1,117 | production | Report sections for pharmacogenomics: drug-gene calls, interactions, medications, PharmGKB, top drugs. |
 | `pages/pgx_compact.py` | 176 | production | The pharmacogenomics section's lead as one compact table, for the professional report (Lane E, E7; the coordinator's ruling of 2026-11-25). |
 | `pages/pharmcat.py` | 79 | production | The PharmCAT second opinion inside the pharmacogenomics section: GenomeLens's call, PharmCAT's call and whether they agree, gene by gene. 20 |
 | `pages/polygenic.py` | 1,168 | production | Report sections for polygenic scores, traits, biological and genetic age, PheWAS and Mendelian randomization. |

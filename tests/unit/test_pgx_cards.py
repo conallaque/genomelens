@@ -243,3 +243,24 @@ def test_drug_hide_01_each_result_prints_the_pointer_and_keeps_its_drug_result_a
     decisions, _ = P.drug_rows(pgx, TABLE)
     assert [d.tier for d in decisions] == ["CPIC level A", "CPIC level A", P.TIER_NOT_RECORDED]
     assert [d.result for d in decisions] == ["CYP2C19: Intermediate Metabolizer (IM)"] * 3
+
+
+def test_drug_hide_01_every_phenotype_line_of_every_drug_on_the_gene_cards_prints_the_pointer():
+    # DRUG-HIDE-01 (public release): not only the line for the person's own phenotype. The card lists what each phenotype
+    # (PM, IM, NM, UM) would mean for each drug; the program's wording of any of them, including the two lines reviewed against
+    # CPIC (metoprolol IM, codeine and tramadol IM), is not printed. The drug, the phenotype code and the marked line stay.
+    from core.tier1 import parse_dna_file
+    from pgx.core import analyze_pgx
+    from report.pages.pgx import build_pgx_html
+    pgx = analyze_pgx(parse_dna_file(str(ROOT / "data" / "test_genome.txt")))
+    page = build_pgx_html(pgx)
+    lines = re.findall(r'<div class="pgx-rec-line ([^"]*)"><span class="pgx-rec-pheno">([^<]*)</span> <span class="pgx-rec-text">(.*?)</span>',
+                       page, flags=re.S)
+    assert len(lines) > 60                                           # every phenotype line of every drug on every gene card
+    assert {text for _cls, _code, text in lines} == {P._e(P.DRUG_TEXT_POINTER)}
+    assert {code for _cls, code, _text in lines} >= {"PM", "IM", "NM", "UM"}
+    for gene in pgx["per_gene"].values():
+        for rec in gene["drug_recs"]:
+            assert P._e(rec["drug"]) in page                         # each drug is still named
+    assert "Start at slightly reduced dose" not in page and "Consider alternatives" not in page
+    assert any("pgx-rec-active" in cls or "pgx-rec-estimated" in cls for cls, _code, _text in lines)   # the person's own line stays marked
