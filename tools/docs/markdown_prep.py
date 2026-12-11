@@ -75,32 +75,40 @@ def prepare(text: str, *, source: str, page: str, pages: dict[str, str], exists:
     def rewrite(m: re.Match[str]) -> str:
         if any(a <= m.start() < b for a, b in code_spans):
             return m.group(0)
-        target = m["target"]
+        return place(m)
+
+    def place(m: re.Match[str]) -> str:
+        target, text = m["target"], m["text"]
+        picture = None if m["bang"] else _LINK.fullmatch(text)
+        if picture is not None and picture["bang"]:     # a linked picture, such as a badge: the picture is placed as any other is
+            text = place(picture)
         if not target or target.startswith("#") or target.lower().startswith(_WEB):
             if m["bang"] and target.lower().startswith(("http://", "https://")):
                 report.images_dropped += 1
-                return f"*{m['text']}*" if m["text"] else ""
-            return m.group(0)
+                return f"*{text}*" if text else ""
+            if text == m["text"]:
+                return m.group(0)
+            return f"[{text}]({target}{m['title'] or ''})" if text else ""
         path, _, frag = target.partition("#")
         resolved = posixpath.normpath(posixpath.join(here, unquote(path)))
         if m["bang"]:
             placed = image(resolved) if resolved.lower().endswith(IMAGE_SUFFIXES) else None
             if placed is None:
                 report.images_dropped += 1
-                return f"*{m['text']}*" if m["text"] else ""
+                return f"*{text}*" if text else ""
             report.images_copied += 1
-            return f"![{m['text']}]({posixpath.relpath(placed, page_dir or '.')})"
+            return f"![{text}]({posixpath.relpath(placed, page_dir or '.')})"
         if resolved in pages:
             report.to_pages += 1
             link = posixpath.relpath(pages[resolved], page_dir or ".") + (f"#{frag}" if frag else "")
-            return f"[{m['text']}]({link}{m['title'] or ''})"
+            return f"[{text}]({link}{m['title'] or ''})"
         report.to_repository += 1
         if not exists(resolved):
             report.missing.append(resolved)
         shown = resolved + ("/" if path.endswith("/") else "")
         if resolved in m["text"] or posixpath.basename(resolved) in m["text"]:
-            return m["text"]
-        return f"{m['text']} (`{shown}`)"
+            return text
+        return f"{text} (`{shown}`)"
 
     out: list[str] = []
     in_fence = False

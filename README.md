@@ -9,6 +9,7 @@ decisions it may inform, their uncertainty, and their health-economic consequenc
 analysis, value of information and budget impact — computed on real genomic data,
 entirely on your own machine.
 
+[![tests](https://github.com/conallaque/genomelens/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/conallaque/genomelens/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![offline](https://img.shields.io/badge/offline-100%25%20capable-purple)
 ![genomic processing](https://img.shields.io/badge/genomic%20processing-local-purple)
