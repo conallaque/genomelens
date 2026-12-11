@@ -1026,7 +1026,7 @@ CYP2D6 star alleles with copy number, from the reads, by Cyrius v1.1.1 (Apache-2
 Constants: <a id="core-cyp2d6_cyrius--TOOL_KEY"></a>`TOOL_KEY`, <a id="core-cyp2d6_cyrius--LOCUS_MARGIN"></a>`LOCUS_MARGIN`, <a id="core-cyp2d6_cyrius--WINDOW_MARGIN"></a>`WINDOW_MARGIN`.
 
 - **Used by** (3): [`pipeline/stages/reads.py`](pipeline.md#pipeline-stages-reads) (`call_cyp2d6`); [`tools/benchmark/public_truth_cyp2d6.py`](tools-benchmark.md#tools-benchmark-public_truth_cyp2d6) (`call_cyp2d6`); [`tools/benchmark/validate_hard_genes.py`](tools-benchmark.md#tools-benchmark-validate_hard_genes) (`call_cyp2d6`)
-- **Tests that import it** (9): `tests/unit/test_adapters_partner.py`, `tests/unit/test_bam_only_input.py`, `tests/unit/test_caller_axes_grant_no_capability.py`, `tests/unit/test_cyp2d6_read_call_reaches_every_drug_row.py`, `tests/unit/test_cyp2d6_reads.py`, `tests/unit/test_cyp2d6_uncertain_allele_estimate_beside_indeterminate.py`, `tests/unit/test_external_callers_stderr_e793.py`, `tests/unit/test_hard_gene_callers.py`, `tests/unit/test_read_build_guard_rc9.py`
+- **Tests that import it** (10): `tests/unit/test_adapters_partner.py`, `tests/unit/test_bam_only_input.py`, `tests/unit/test_caller_axes_grant_no_capability.py`, `tests/unit/test_cyp2d6_read_call_reaches_every_drug_row.py`, `tests/unit/test_cyp2d6_reads.py`, `tests/unit/test_cyp2d6_uncertain_allele_estimate_beside_indeterminate.py`, `tests/unit/test_external_callers_stderr_e793.py`, `tests/unit/test_hard_gene_callers.py`, `tests/unit/test_pgx_cards.py`, `tests/unit/test_read_build_guard_rc9.py`
 - **In a run:** makes `cyp2d6_from_reads` (stage 3)
 - **Sources:** datasets: CPIC guidelines
 

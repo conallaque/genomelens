@@ -279,7 +279,9 @@ def _step_category_sections(ctx: ReportContext):
             # cross-system implications. All author-curated text — nothing
             # is synthesized here.
             detail_bits = []
-            rec = s.get("recommendation")
+            from report.pgx_cards import cross_reference_advice as _xref_advice
+            from report.pgx_cards import variant_advice as _variant_advice
+            rec = _variant_advice(s)       # DRUG-HIDE-01: a medicine category's "what to do" is the guideline pointer
             if rec:
                 detail_bits.append(
                     f'<div class="rec-line" data-rec="variant"><span class="rec-label">'
@@ -295,7 +297,7 @@ def _step_category_sections(ctx: ReportContext):
             if xrefs and not s.get("is_cross_ref"):
                 xref_items = "".join(
                     f'<li><strong>{_esc(x.get("category", ""))}:</strong> '
-                    f'{_esc(x.get("implication", ""))}</li>'
+                    f'{_esc(_xref_advice(x))}</li>'
                     for x in xrefs
                     if isinstance(x, dict) and x.get("implication")
                 )
@@ -854,19 +856,21 @@ def _step_recommendations(ctx: ReportContext):
     # row; the words and their order are unchanged, and print shows the line as before (`report_layout_css.py`)
     # EVERY LINE CARRIES ITS EVIDENCE GRADE (external review, 2026-11-24, P0-3): see `_recommendation_grader`
     _graded = _recommendation_grader(ctx)
+    # DRUG-HIDE-01: a medicine category's advice is the guideline pointer
+    from report.pgx_cards import variant_advice as _variant_advice
     rec_items = ""
     # every carried finding's line, not the first 12 high and 10 moderate (HV-35; the project's rule of 2026-11-29: every value is visible)
     for r in high_risk_list:
         rec_items += (
             f'<li data-rec="variant"><span class="rec-head"><strong>{_esc(r.get("gene", ""))}'
             f' ({_esc(r.get("variant_name", ""))})</strong>{_graded(r)}<span class="rec-colon">:</span></span>'
-            f"<span class=\"rec-body\"> {_esc(r.get('recommendation', ''))}{_identity_line(r)}</span></li>\n"
+            f"<span class=\"rec-body\"> {_esc(_variant_advice(r))}{_identity_line(r)}</span></li>\n"
         )
     for r in moderate_risk_list:
         rec_items += (
             f'<li data-rec="variant"><span class="rec-head">{_esc(r.get("gene", ""))}'
             f' ({_esc(r.get("variant_name", ""))}){_graded(r)}<span class="rec-colon">:</span></span>'
-            f"<span class=\"rec-body\"> {_esc(r.get('recommendation', ''))}{_identity_line(r)}</span></li>\n"
+            f"<span class=\"rec-body\"> {_esc(_variant_advice(r))}{_identity_line(r)}</span></li>\n"
         )
 
     # --- Confidence and NNS aggregate block ---

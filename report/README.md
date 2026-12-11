@@ -26,7 +26,7 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 |---|---:|---|---|
 | `accessibility.py` | 88 | production | Keyboard access to the boxes of a page that scroll sideways (E25, ledger E-325), and a main landmark on every page (E-326). |
 | `allergy_section.py` | 164 | production | The "Allergies & Hypersensitivity Genetics" report section (risk/allergy_genetics.analyze_allergy_genetics -> HTML). |
-| `assemble.py` | 2,499 | production | `build_html_report`: assembles the main HTML report from the section builders. |
+| `assemble.py` | 2,503 | production | `build_html_report`: assembles the main HTML report from the section builders. |
 | `batched_interpretation.py` | 385 | production | Render batched interpretation into report HTML. Presentation only. |
 | `calculated_total.py` | 643 | production | The calculated total beside the evidence-qualified one, at the top of the report and of Part 2. |
 | `case_result_html.py` | 318 | tools only | HTML for a case result (`econ.case_result.run_case`). |
@@ -89,7 +89,7 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `partner_report.py` | 600 | production | Layer A — the partner executive overview. A formatter, and nothing else. |
 | `payload.py` | 1,861 | production | The canonical report payload — one normalized view of every economic result. |
 | `personalized_plan.py` | 461 | production | Personalized Plan — Master Dashboard |
-| `pgx_cards.py` | 369 | production | Pharmacist-facing pharmacogenomic cards: a wallet card and a one-page list, from the decisions the engine already made |
+| `pgx_cards.py` | 387 | production | Pharmacist-facing pharmacogenomic cards: a wallet card and a one-page list, from the decisions the engine already made |
 | `pilot_onepager.py` | 143 | no importer | The pilot concept one-pager. A commercial/research description, not a result. |
 | `production_parity.py` | 250 | tests only | Per-entity parity between the structured result and the PRODUCTION HTML. |
 | `program_budget.py` | 126 | tools only | The Tier 1 panel's budget-impact page. A formatter, and nothing else. |

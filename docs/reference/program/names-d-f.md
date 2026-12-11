@@ -459,6 +459,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DRAWN_ON`](tools-demo.md#tools-demo-multimodal_benchmark--DRAWN_ON) (constant), `tools/demo/multimodal_benchmark.py`
 - [`driver_rule`](core.md#core-chip_reads--driver_rule) (function), `core/chip_reads.py`
 - [`DROP`](tools-dev.md#tools-dev-production_reachability--DROP) (constant), `tools/dev/production_reachability.py`
+- [`DRUG_ADVICE_CATEGORIES`](report.md#report-pgx_cards--DRUG_ADVICE_CATEGORIES) (constant), `report/pgx_cards.py`
 - [`drug_counts`](tools-benchmark.md#tools-benchmark-validate_drug_phenotypes_wgs--drug_counts) (function), `tools/benchmark/validate_drug_phenotypes_wgs.py`
 - [`drug_database_freshness`](pgx.md#pgx-core--drug_database_freshness) (function), `pgx/core.py`
 - [`drug_database_license_block`](pgx.md#pgx-core--drug_database_license_block) (function), `pgx/core.py`

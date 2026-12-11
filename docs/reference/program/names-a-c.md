@@ -2212,6 +2212,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`critical`](core.md#core-allele_audit--critical) (function), `core/allele_audit.py`
 - [`cross_category_synthesis`](interpret.md#interpret-legacy-categories--cross_category_synthesis) (function), `interpret/legacy/categories.py`
 - [`cross_check_ancestry`](ancestry.md#ancestry-pca--cross_check_ancestry) (function), `ancestry/pca.py`
+- [`cross_reference_advice`](report.md#report-pgx_cards--cross_reference_advice) (function), `report/pgx_cards.py`
 - [`cross_validate`](tools-benchmark.md#tools-benchmark-ancestry_pca_validation--cross_validate) (function), `tools/benchmark/ancestry_pca_validation.py`
 - [`CROSS_VALIDITY`](econ-audit.md#econ-audit-outcome_targets--CROSS_VALIDITY) (constant), `econ/audit/outcome_targets.py`
 - [`CrossSectionKind`](interpret.md#interpret-synthesis--CrossSectionKind) (class), `interpret/synthesis.py`

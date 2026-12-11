@@ -264,3 +264,35 @@ def test_drug_hide_01_every_phenotype_line_of_every_drug_on_the_gene_cards_print
             assert P._e(rec["drug"]) in page                         # each drug is still named
     assert "Start at slightly reduced dose" not in page and "Consider alternatives" not in page
     assert any("pgx-rec-active" in cls or "pgx-rec-estimated" in cls for cls, _code, _text in lines)   # the person's own line stays marked
+
+
+def test_drug_hide_01_a_medicine_category_variant_and_cross_reference_print_the_pointer():
+    # the curated variant table: the "what to do" of a medicine category (and a cross-reference into one) is the guideline pointer
+    pgx_row = {"category": "Drug Metabolism/Pharmacogenomics", "recommendation": "If prescribed clopidogrel, an alternative may be needed."}
+    med_row = {"category": "Stimulant & Medication Response", "recommendation": "Critical for atomoxetine dosing."}
+    xref_row = {"category": "Cardiovascular", "primary_category": "Drug Metabolism/Pharmacogenomics", "recommendation": "Statin note."}
+    other = {"category": "Diet & Nutrition", "recommendation": "Eat more leafy greens."}
+    assert P.variant_advice(pgx_row) == P.variant_advice(med_row) == P.variant_advice(xref_row) == P.DRUG_TEXT_POINTER
+    assert P.variant_advice(other) == "Eat more leafy greens."
+    assert P.variant_advice({"category": "Drug Metabolism/Pharmacogenomics"}) == "" and P.variant_advice(None) == ""
+    assert P.cross_reference_advice({"category": "Drug Metabolism/Pharmacogenomics", "implication": "Affects clopidogrel."}) == P.DRUG_TEXT_POINTER
+    assert P.cross_reference_advice({"category": "Cardiovascular", "implication": "Raises LDL."}) == "Raises LDL."
+    rows = json.loads((ROOT / "data" / "snp_database.json").read_text(encoding="utf-8"))
+    rows = rows if isinstance(rows, list) else (rows.get("variants") or rows.get("snps") or list(rows.values()))
+    cats = {r.get("category") for r in rows if isinstance(r, dict) and r.get("recommendation")}
+    assert cats >= P.DRUG_ADVICE_CATEGORIES            # both names are the curated table's own, so the rule bites
+
+
+def test_drug_hide_01_every_cell_of_the_drug_gene_grid_points_to_the_guideline():
+    # not only a "dosing may change" cell: a "no change listed" cell printed the program's own line for the phenotype
+    from core.cyp2d6_cyrius import Cyp2d6Call
+    from core.tier1 import parse_dna_file
+    from pgx.core import analyze_pgx
+    from report.pages.pgx import build_drug_gene_grid_html, drug_gene_cells
+    pgx = analyze_pgx(parse_dna_file(str(ROOT / "data" / "test_genome.txt")), cyp2d6_read_call=Cyp2d6Call("called", "*1/*2", "PASS"))
+    states = {state for _drug, cells in drug_gene_cells(pgx) for state, _code, rec in cells.values() if rec}
+    assert "none" in states                             # the case that printed the program's line
+    grid = build_drug_gene_grid_html(pgx)
+    notes = re.findall(r"<li><strong>.*?</strong> \(([^)]*)\): (.*?)</li>", grid)
+    assert notes and {text for _label, text in notes} == {P._e(P.DRUG_TEXT_POINTER)}
+    assert "Standard dosing" not in grid

@@ -1504,6 +1504,9 @@ Pharmacist-facing pharmacogenomic cards: a wallet card and a one-page list, from
 | <a id="report-pgx_cards--gene_rows"></a>`gene_rows` | function | `pgx` |  |
 | <a id="report-pgx_cards--drug_rows"></a>`drug_rows` | function | `pgx, table, pairs` | (the engine's dosing decisions, the other database matches), each in the engine's order. |
 | <a id="report-pgx_cards--DRUG_TEXT_POINTER"></a>`DRUG_TEXT_POINTER` | constant |  | DRUG-HIDE-01 (public release): the recommendation and citation text of each drug-gene result is not printed; the reader is pointed to the guideline. |
+| <a id="report-pgx_cards--DRUG_ADVICE_CATEGORIES"></a>`DRUG_ADVICE_CATEGORIES` | constant |  | DRUG-HIDE-01, the curated variant table (public release): the categories whose "what to do" text is advice about a medicine. |
+| <a id="report-pgx_cards--variant_advice"></a>`variant_advice` | function | `row` | A curated variant's "what to do" text as the public release prints it: the guideline pointer in a medicine category. |
+| <a id="report-pgx_cards--cross_reference_advice"></a>`cross_reference_advice` | function | `xref` | A cross-reference's implication as the public release prints it: the guideline pointer when it points into a medicine category. |
 | <a id="report-pgx_cards--hidden_drug_text"></a>`hidden_drug_text` | function | `pgx` | The (gene, drug) pairs of the drug-gene results, their recommendation texts and their citations: what the public release prints as `DRUG_TEXT_POINTER`. |
 | <a id="report-pgx_cards--WALLET_GENES"></a>`WALLET_GENES` | constant |  | how many gene rows and drug labels a card face holds before it says "and N more: see the pharmacist list". |
 | <a id="report-pgx_cards--render_wallet"></a>`render_wallet` | function | `pgx, date, table` |  |
@@ -1514,8 +1517,8 @@ Pharmacist-facing pharmacogenomic cards: a wallet card and a one-page list, from
 
 Constants: <a id="report-pgx_cards--CPIC_TABLE"></a>`CPIC_TABLE`, <a id="report-pgx_cards--CPIC_PAIRS"></a>`CPIC_PAIRS`, <a id="report-pgx_cards--WALLET_NAME"></a>`WALLET_NAME`, <a id="report-pgx_cards--LIST_NAME"></a>`LIST_NAME`, <a id="report-pgx_cards--TIER_NOT_RECORDED"></a>`TIER_NOT_RECORDED`, <a id="report-pgx_cards--CSS"></a>`CSS`, <a id="report-pgx_cards--DISCLOSURE"></a>`DISCLOSURE`, <a id="report-pgx_cards--WALLET_DRUGS"></a>`WALLET_DRUGS`. Private: `_TIER`, `_DRUG_NAME`, `_activity`, `_short_allele`, `_e`, `_wallet`.
 
-- **Used by** (4): [`pipeline/stages/documents.py`](pipeline.md#pipeline-stages-documents) (`write_cards`); [`report/clinician_packet.py`](report.md#report-clinician_packet) (`CSS`, `_wallet`, `drug_rows`, `gene_rows`, `list_body`); [`report/pages/pgx.py`](report.md#report-pages-pgx) (`DRUG_TEXT_POINTER`, `hidden_drug_text`); [`report/pages/pgx_compact.py`](report.md#report-pages-pgx_compact) (`DRUG_TEXT_POINTER`, `hidden_drug_text`)
-- **Tests that import it** (7): `tests/unit/test_clinician_packet_e40.py`, `tests/unit/test_cpic_pair_levels.py`, `tests/unit/test_hidden_values_lane_b.py`, `tests/unit/test_page_landmarks_e326.py`, `tests/unit/test_pgx_cards.py`, `tests/unit/test_pgx_compact_e7.py`, `tests/unit/test_pgx_frequency_values.py`
+- **Used by** (5): [`pipeline/stages/documents.py`](pipeline.md#pipeline-stages-documents) (`write_cards`); [`report/assemble.py`](report.md#report-assemble) (`cross_reference_advice`, `variant_advice`); [`report/clinician_packet.py`](report.md#report-clinician_packet) (`CSS`, `_wallet`, `drug_rows`, `gene_rows`, `list_body`); [`report/pages/pgx.py`](report.md#report-pages-pgx) (`DRUG_TEXT_POINTER`, `hidden_drug_text`); [`report/pages/pgx_compact.py`](report.md#report-pages-pgx_compact) (`DRUG_TEXT_POINTER`, `hidden_drug_text`)
+- **Tests that import it** (8): `tests/unit/test_clinician_packet_e40.py`, `tests/unit/test_cpic_pair_levels.py`, `tests/unit/test_evidence_lines_e3.py`, `tests/unit/test_hidden_values_lane_b.py`, `tests/unit/test_page_landmarks_e326.py`, `tests/unit/test_pgx_cards.py`, `tests/unit/test_pgx_compact_e7.py`, `tests/unit/test_pgx_frequency_values.py`
 - **In a run:** receives `output_path`, `pgx_result`
 - **Sources:** datasets: CPIC guidelines, ClinPGx / PharmGKB
 

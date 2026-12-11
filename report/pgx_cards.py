@@ -224,6 +224,24 @@ h2.s{font-size:13px;margin:8px 0 2px}.cut{font-size:11px;color:#444;margin:2px 0
 #: DRUG-HIDE-01 (public release): the recommendation and citation text of each drug-gene result is not printed; the reader is pointed to the guideline.
 DRUG_TEXT_POINTER = "See the CPIC guideline for this drug and phenotype (cpicpgx.org)."
 
+#: DRUG-HIDE-01, the curated variant table (public release): the categories whose "what to do" text is advice about a medicine.
+DRUG_ADVICE_CATEGORIES = frozenset({"Drug Metabolism/Pharmacogenomics", "Stimulant & Medication Response"})
+
+
+def variant_advice(row: Mapping | None) -> str:
+    """A curated variant's "what to do" text as the public release prints it: the guideline pointer in a medicine category."""
+    row = row or {}
+    rec = str(row.get("recommendation") or "")
+    cats = {str(row.get("category") or ""), str(row.get("primary_category") or "")}
+    return DRUG_TEXT_POINTER if rec and cats & DRUG_ADVICE_CATEGORIES else rec
+
+
+def cross_reference_advice(xref: Mapping | None) -> str:
+    """A cross-reference's implication as the public release prints it: the guideline pointer when it points into a medicine category."""
+    xref = xref or {}
+    text = str(xref.get("implication") or "")
+    return DRUG_TEXT_POINTER if text and str(xref.get("category") or "") in DRUG_ADVICE_CATEGORIES else text
+
 
 def hidden_drug_text(pgx: Mapping | None) -> tuple[set[tuple[str, str]], set[str], set[str]]:
     """The (gene, drug) pairs of the drug-gene results, their recommendation texts and their citations: what the public release prints as `DRUG_TEXT_POINTER`."""

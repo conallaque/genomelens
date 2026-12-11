@@ -138,7 +138,7 @@ def build_drug_gene_grid_html(pgx: PgxResult | None) -> str:
                 tds.append("<td></td>")
                 continue
             state, code, rec = cells[g]
-            if state == "change" and rec:
+            if rec:     # DRUG-HIDE-01 (public release): every cell, "no change listed" included, points to the guideline
                 rec = DRUG_TEXT_POINTER
             tip = f"{g} {code}: {label[state]}" + (f". {rec}" if rec else "")
             if rec:
