@@ -18,11 +18,11 @@ tests and how long they took.
 every test in a listed file. A plain `pytest` still runs every test.
 
 <!-- tiers table: written by `python -m tools.dev.test_tiers`; do not edit by hand -->
-| Command | Runs | Measured on 2026-12-09 |
+| Command | Runs | Measured on 2026-12-10 |
 |---|---|---|
-| `pytest -m smoke` | files that took at most 0.5 s in the measured run, plus every structure check in `tests/structure/` | 966 files, 14,584 tests, 89 s of test time |
-| `pytest -m core` | files that took at most 10 s (smoke included) | 1187 files, 19,444 tests, 10.5 minutes of test time |
-| `pytest` | everything | 1228 files, 20,878 tests, 38.6 minutes of test time |
+| `pytest -m smoke` | files that took at most 0.5 s in the measured run, plus every structure check in `tests/structure/` | 968 files, 14,616 tests, 90 s of test time |
+| `pytest -m core` | files that took at most 10 s (smoke included) | 1190 files, 19,483 tests, 10.5 minutes of test time |
+| `pytest` | everything | 1231 files, 20,917 tests, 38.6 minutes of test time |
 
 41 files are slower than 10 s, so only a plain `pytest` runs them. Not measured: `tests/unit/test_cpic_level_a_doc_tool.py`, `tests/unit/test_real_data_html_json_parity.py`.
 <!-- end of tiers table -->

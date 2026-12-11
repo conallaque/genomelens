@@ -360,10 +360,6 @@
    "needs": "docs/DISTRIBUTION.md"
   },
   {
-   "nodeid": "tests/unit/test_docs_site.py::test_every_page_of_the_manifest_exists_and_none_is_listed_twice",
-   "needs": "docs/DISTRIBUTION.md"
-  },
-  {
    "nodeid": "tests/unit/test_docs_site.py::test_a_partner_or_public_build_stages_only_pages_that_pass_the_disclosure_scan",
    "needs": "docs/"
   },
@@ -374,10 +370,6 @@
   {
    "nodeid": "tests/unit/test_docs_site.py::test_every_existing_document_the_scan_flags_is_tagged_internal",
    "needs": "tools/"
-  },
-  {
-   "nodeid": "tests/unit/test_docs_site.py::test_staging_writes_each_page_with_the_hash_of_its_document_and_records_what_it_did_to_the_links",
-   "needs": "docs/DISTRIBUTION.md"
   },
   {
    "nodeid": "tests/unit/test_partner_v2.py::test_the_disclosure_scan_finds_nothing_in_either_record_or_in_the_schema",
@@ -1150,6 +1142,14 @@
   {
    "nodeid": "tests/unit/test_no_participant_names_in_tracked_files.py::test_the_manifest_still_identifies_the_file_it_stopped_naming",
    "needs": "R2: validation/public_pairs_manifest.json, withheld from this release (Open Humans member ids and file checksums)"
+  },
+  {
+   "nodeid": "tests/unit/test_dpyd_production_wiring.py::test_the_coverage_limit_travels_with_the_actionable_row_itself",
+   "needs": "the dose text in the actionable row, which this release replaces with a CPIC guideline pointer (DRUG-HIDE-01)"
+  },
+  {
+   "nodeid": "tests/unit/test_pgs_null_frequencies_and_gates.py::test_a_callset_whose_header_names_the_other_build_is_not_scored",
+   "needs": "the PGS Catalog scoring files, which `genomelens setup` fetches into reference/"
   }
  ]
 }

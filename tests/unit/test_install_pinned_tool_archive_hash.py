@@ -33,7 +33,13 @@ def test_pharmcat_and_the_java_runtime_are_planned_only_because_the_owner_named_
     from core.external_callers import ToolRefused as R
     assert {("pharmcat", "v3.4.0"), ("temurin_jre17", "jdk-17.0.21.1+2")} == set(I.OWNER_APPROVED_COPYLEFT)
     assert I.plan("pharmcat")["url"].endswith("/v3.4.0/pharmcat-pipeline-3.4.0.tar.gz")
-    assert "%2B" in I.plan("temurin_jre17")["url"] or I.PLATFORM_ONLY["temurin_jre17"] != ("darwin", "arm64")
+    import platform as _pf
+    import sys as _sys
+    if (_sys.platform, _pf.machine()) == I.PLATFORM_ONLY["temurin_jre17"]:
+        assert "%2B" in I.plan("temurin_jre17")["url"]
+    else:
+        with pytest.raises(R):
+            I.plan("temurin_jre17")
     I.SOURCES["bwa"] = ("lh3/bwa", None)                      # a copyleft key the author did not name
     try:
         with pytest.raises(R):

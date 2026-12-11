@@ -373,6 +373,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`distribution_at`](econ-pathways.md#econ-pathways-iron-hfe_degraaff2017--distribution_at) (function), `econ/pathways/iron/hfe_degraaff2017.py`
 - [`distributional_cea`](econ-methods.md#econ-methods-decision--distributional_cea) (function), `econ/methods/decision.py`
 - [`distributional_cea`](econ-methods.md#econ-methods-frontier--distributional_cea) (function), `econ/methods/frontier.py`
+- [`DISTS`](tools-demo.md#tools-demo-peds_family_demo--DISTS) (constant), `tools/demo/peds_family_demo.py`
 - [`divergences`](econ-pathways.md#econ-pathways-pgx-pgx_cea_resolution--divergences) (function), `econ/pathways/pgx/pgx_cea_resolution.py`
 - [`DM_KEY`](econ-adapters.md#econ-adapters-research_lifetime_timing--DM_KEY) (constant), `econ/adapters/research_lifetime_timing.py`
 - [`DM_MODULES`](econ-adapters.md#econ-adapters-research_lifetime_timing--DM_MODULES) (constant), `econ/adapters/research_lifetime_timing.py`
@@ -458,6 +459,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DRAWN_ON`](tools-demo.md#tools-demo-multimodal_benchmark--DRAWN_ON) (constant), `tools/demo/multimodal_benchmark.py`
 - [`driver_rule`](core.md#core-chip_reads--driver_rule) (function), `core/chip_reads.py`
 - [`DROP`](tools-dev.md#tools-dev-production_reachability--DROP) (constant), `tools/dev/production_reachability.py`
+- [`DRUG_ADVICE_CATEGORIES`](report.md#report-pgx_cards--DRUG_ADVICE_CATEGORIES) (constant), `report/pgx_cards.py`
 - [`drug_counts`](tools-benchmark.md#tools-benchmark-validate_drug_phenotypes_wgs--drug_counts) (function), `tools/benchmark/validate_drug_phenotypes_wgs.py`
 - [`drug_database_freshness`](pgx.md#pgx-core--drug_database_freshness) (function), `pgx/core.py`
 - [`drug_database_license_block`](pgx.md#pgx-core--drug_database_license_block) (function), `pgx/core.py`
@@ -598,6 +600,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`engine_index`](tools-benchmark.md#tools-benchmark-y_vs_published--engine_index) (function), `tools/benchmark/y_vs_published.py`
 - [`engine_rows`](tools-builders.md#tools-builders-sync_pediatric_wiring--engine_rows) (function), `tools/builders/sync_pediatric_wiring.py`
 - [`engine_sites`](tools-benchmark.md#tools-benchmark-public_truth_build--engine_sites) (function), `tools/benchmark/public_truth_build.py`
+- [`engine_sites`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--engine_sites) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`engine_state`](econ-pathways.md#econ-pathways-pgx-cpic_level_a--engine_state) (function), `econ/pathways/pgx/cpic_level_a.py`
 - [`EngineLayer`](econ-lifetime.md#econ-lifetime-dataset_registry--EngineLayer) (class), `econ/lifetime/dataset_registry.py`
 - [`enrich_and_profile_vcf`](core.md#core-genome_input--enrich_and_profile_vcf) (function), `core/genome_input.py`
@@ -878,6 +881,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`factor`](wellness.md#wellness-lab_units--factor) (function), `wellness/lab_units.py`
 - [`facts`](report.md#report-validation_page--facts) (function), `report/validation_page.py`
 - [`facts`](tools-benchmark.md#tools-benchmark-y_vs_published--facts) (function), `tools/benchmark/y_vs_published.py`
+- [`facts`](tools-dev.md#tools-dev-ci_summary--facts) (function), `tools/dev/ci_summary.py`
 - [`facts`](tools-dev.md#tools-dev-econ_invariants--facts) (function), `tools/dev/econ_invariants.py`
 - [`facts_from_run`](econ-adapters.md#econ-adapters-facts--facts_from_run) (function), `econ/adapters/facts.py`
 - [`facts_from_run`](report.md#report-start_here--facts_from_run) (function), `report/start_here.py`

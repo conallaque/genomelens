@@ -131,7 +131,7 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 | `sv_calls.py` | 201 | production | Read a provider's copy-number (CNV) or structural-variant (SV) VCF into plain events. |
 | `sv_identity.py` | 558 | tests only | Structural variants and CNVs: identity, normalization, clinical semantics. |
 | `text_format.py` | 28 | production | Small presentation helpers shared by the report and economics text (final audit, 2026-10-22: a 3rd percentile printed "3th"). |
-| `tier1.py` | 1,053 | production | Tier 1: the deterministic lookup of curated SNPs in a parsed genome (no model involved). |
+| `tier1.py` | 1,062 | production | Tier 1: the deterministic lookup of curated SNPs in a parsed genome (no model involved). |
 | `tier1_reads.py` | 217 | production | What the reads show at a curated locus the callset left without a genotype (G3 L16, 2026-12-03). |
 | `trigger_model.py` | 221 | production | When, and how likely, a genomic finding becomes clinically live. |
 | `tryptase_reads.py` | 62 | production | The pooled copy number of the tryptase genes TPSAB1 and TPSB2 from read depth (G3 H-31, second half, 2026-12-03). ESTIMATED and UNVALIDATED. |

@@ -46,6 +46,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`save_manifest`](tools-run.md#tools-run-fastq_to_bam--save_manifest) (function), `tools/run/fastq_to_bam.py`
 - [`saved_build`](risk.md#risk-reanalysis--saved_build) (function), `risk/reanalysis.py`
 - [`saved_keys`](risk.md#risk-reanalysis--saved_keys) (function), `risk/reanalysis.py`
+- [`SAVED_ONLY`](tools-dev.md#tools-dev-ci_summary--SAVED_ONLY) (constant), `tools/dev/ci_summary.py`
 - [`SBOM`](tools-dev.md#tools-dev-supply_chain--SBOM) (constant), `tools/dev/supply_chain.py`
 - [`sbom_problems`](tools-dev.md#tools-dev-supply_chain--sbom_problems) (function), `tools/dev/supply_chain.py`
 - [`SBP_RANGE`](econ-methods.md#econ-methods-pce--SBP_RANGE) (constant), `econ/methods/pce.py`
@@ -634,6 +635,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`ST_KEY`](econ-adapters.md#econ-adapters-research_lifetime_timing--ST_KEY) (constant), `econ/adapters/research_lifetime_timing.py`
 - [`ST_MODULES`](econ-adapters.md#econ-adapters-research_lifetime_timing--ST_MODULES) (constant), `econ/adapters/research_lifetime_timing.py`
 - [`stability`](econ-methods.md#econ-methods-hema--stability) (function), `econ/methods/hema.py`
+- [`STAGE`](tools-dev.md#tools-dev-ci_summary--STAGE) (constant), `tools/dev/ci_summary.py`
 - [`stage`](tools-docs.md#tools-docs-build_site--stage) (function), `tools/docs/build_site.py`
 - [`STAGE_ACTING`](econ-qualification.md#econ-qualification-modeled_identity--STAGE_ACTING) (constant), `econ/qualification/modeled_identity.py`
 - [`stage_candidates`](tools-builders.md#tools-builders-build_kgp_pca_panel--stage_candidates) (function), `tools/builders/build_kgp_pca_panel.py`
@@ -662,6 +664,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`STALE_AFTER_DAYS`](core.md#core-clinical_measurement--STALE_AFTER_DAYS) (constant), `core/clinical_measurement.py`
 - [`STALE_AFTER_DAYS`](core.md#core-snp_registry--STALE_AFTER_DAYS) (constant), `core/snp_registry.py`
 - [`StaleArtifactError`](econ-methods.md#econ-methods-engine--StaleArtifactError) (class), `econ/methods/engine.py`
+- [`STAMP`](tools-dev.md#tools-dev-ci_summary--STAMP) (constant), `tools/dev/ci_summary.py`
 - [`stamp`](core.md#core-assay--stamp) (function), `core/assay.py`
 - [`stamp_from_path`](core.md#core-assay--stamp_from_path) (function), `core/assay.py`
 - [`stamped`](risk.md#risk-clinvar_refresh--stamped) (function), `risk/clinvar_refresh.py`
@@ -864,6 +867,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`summarize`](tools-benchmark.md#tools-benchmark-y_vs_published--summarize) (function), `tools/benchmark/y_vs_published.py`
 - [`summarize`](tools-builders.md#tools-builders-build_pgs_performance--summarize) (function), `tools/builders/build_pgs_performance.py`
 - [`summarize`](tools-dev.md#tools-dev-a11y_axe--summarize) (function), `tools/dev/a11y_axe.py`
+- [`summarize`](tools-dev.md#tools-dev-ci_summary--summarize) (function), `tools/dev/ci_summary.py`
 - [`summarize`](tools-dev.md#tools-dev-econ_coverage--summarize) (function), `tools/dev/econ_coverage.py`
 - [`summarize_genome`](econ-audit.md#econ-audit-cohort_pilot--summarize_genome) (function), `econ/audit/cohort_pilot.py`
 - [`summarize_rows`](tools-benchmark.md#tools-benchmark-validate_ancestry_panel--summarize_rows) (function), `tools/benchmark/validate_ancestry_panel.py`
@@ -940,6 +944,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`SYNTHESIS_SCHEMA_VERSION`](interpret.md#interpret-synthesis--SYNTHESIS_SCHEMA_VERSION) (constant), `interpret/synthesis.py`
 - [`SYNTHETIC`](core.md#core-input_provenance--SYNTHETIC) (constant), `core/input_provenance.py`
 - [`SYNTHETIC`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--SYNTHETIC) (constant), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`SYNTHETIC`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--SYNTHETIC) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`SYNTHETIC_DECLARATIONS`](wellness.md#wellness-hormone_markers--SYNTHETIC_DECLARATIONS) (constant), `wellness/hormone_markers.py`
 - [`SYNTHETIC_KEY`](tools-run.md#tools-run-bloodwork_from_pdf--SYNTHETIC_KEY) (constant), `tools/run/bloodwork_from_pdf.py`
 - [`SYNTHETIC_KEY`](wellness.md#wellness-bloodwork_ingest--SYNTHETIC_KEY) (constant), `wellness/bloodwork_ingest.py`

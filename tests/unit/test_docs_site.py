@@ -128,6 +128,17 @@ def test_a_picture_in_the_repository_is_carried_and_a_picture_on_the_web_becomes
     assert report.images_copied == 1 and report.images_dropped == 2 and carried == ["docs/img/chart.png", "docs/img/big.png"]
 
 
+def test_a_linked_picture_on_the_web_such_as_a_badge_becomes_its_description_and_keeps_its_link():
+    badge = "[![tests](https://github.com/o/r/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/o/r/actions/workflows/ci.yml)"
+    text, report = prep(f"{badge} ![python](https://img.shields.io/x)")
+    assert text == "[*tests*](https://github.com/o/r/actions/workflows/ci.yml) *python*"
+    assert report.images_dropped == 2 and "badge.svg" not in text
+    text, report = prep("[![chart](../docs/img/chart.png)](USAGE.md) and `[![x](https://e.org/b.svg)](https://e.org)`",
+                        image=lambda p: "assets/img/c.png")
+    assert text == "[![chart](../assets/img/c.png)](running.md) and `[![x](https://e.org/b.svg)](https://e.org)`"
+    assert report.images_copied == 1 and report.to_pages == 1 and report.images_dropped == 0
+
+
 def test_an_anchor_line_gives_its_id_to_the_heading_below_it_and_is_otherwise_a_block_of_its_own():
     text, report = prep('<a id="a074"></a>\n### PGx value\n\ntext\n\n<a id="x1"></a>\nplain paragraph\n\n```\n<a id="in-code"></a>\n```\n')
     assert "### PGx value {#a074}" in text and '<div id="x1"></div>' in text and '<a id="in-code"></a>' in text

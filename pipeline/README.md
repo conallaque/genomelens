@@ -40,7 +40,7 @@ module that looks it up (for example `pipeline.stages.intake.parse_dna_file`), n
 | `stages/clinical.py` | 186 | production | Stage 12 of 29: ClinVar clinical variants; gene detection. |
 | `stages/compare_impute.py` | 103 | production | Stage 5 of 29: second-genome comparison; optional imputation. |
 | `stages/consistency.py` | 219 | production | Stage 23 of 29: report consistency checks; reads the written report back and fills in the canonical economics headline; PDF. |
-| `stages/core_analyses.py` | 274 | production | Stage 7 of 29: QC, drug-gene (PGx) calls, drug interactions, carrier screen, polygenic scores, traits, counseling triggers, references; PGS  |
+| `stages/core_analyses.py` | 277 | production | Stage 7 of 29: QC, drug-gene (PGx) calls, drug interactions, carrier screen, polygenic scores, traits, counseling triggers, references; PGS  |
 | `stages/dashboard.py` | 147 | production | Stage 27 of 29: master dashboard, longevity plan, FHIR export, compare. |
 | `stages/documents.py` | 256 | production | Stage 24 of 29: carrier report (the hypothetical-value section is added to its text), emergency card, narrative report. |
 | `stages/economic_outputs.py` | 302 | production | Stage 26 of 29: findings-first economics and the economic-impact analysis. |

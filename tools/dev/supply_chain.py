@@ -221,11 +221,11 @@ def notices_preamble() -> list[str]:
         text = NOTICES.read_text(encoding="utf-8")
     except OSError:
         return ["# Third-party notices", ""]
-    return text[:text.index(NOTICES_MARK)].rstrip("\n").split("\n") + [""] if NOTICES_MARK in text else ["# Third-party notices", ""]
+    return [*text[:text.index(NOTICES_MARK)].rstrip("\n").split("\n"), ""] if NOTICES_MARK in text else ["# Third-party notices", ""]
 
 
 def render_notices(licenses: list[dict], review: dict, excluded: list[dict], optional: list[dict] | None = None) -> str:
-    out = notices_preamble() + [NOTICES_MARK, "",
+    out = [*notices_preamble(), NOTICES_MARK, "",
            "GenomeLens runs on the open-source packages below, locked in `requirements.lock` to the exact files whose SHA-256 each",
            "wheel was checked against. This section is generated from those wheels by `python -m tools.dev.supply_chain build`,",
            "which keeps everything above it as written; each package's own license files follow. A wheel can bundle other people's",

@@ -53,9 +53,9 @@ Module counts below are files that hold code (packages' `__init__.py` and the al
 
 | Path | What it holds |
 |---|---|
-| `tools/` | 246 modules in groups (`builders/`, `audit/`, `dev/`, `release/`, `demo/`, `benchmark/`, `research/`, `run/`); `python genomelens.py tools` lists them. Old `tools/<name>.py` paths are aliases |
+| `tools/` | 249 modules in groups (`builders/`, `audit/`, `dev/`, `release/`, `demo/`, `benchmark/`, `research/`, `run/`); `python genomelens.py tools` lists them. Old `tools/<name>.py` paths are aliases |
 | `scripts/` | Sample builders, CPIC refresh, a personal-run shell helper |
-| `tests/` | 1230 test files (`tests/README.md` gives the test count and measured time): `unit/` (1158 files, flat), `fixtures/`, `registry/`, `lifetime/`, `snapshots/`, `survival/`, `golden/` |
+| `tests/` | 1233 test files (`tests/README.md` gives the test count and measured time): `unit/` (1161 files, flat), `fixtures/`, `registry/`, `lifetime/`, `snapshots/`, `survival/`, `golden/` |
 | `validation/` | Freeze and parity records; `production_reachability.json` (which modules run in production) |
 | `docs/` | Methods and reference docs, `evidence/` audits and ledgers, `research/` dossiers, `routes/` product route records, `samples/`, `public_demo/`, `hor-pgx-deep-dive/` |
 | `data/` | Shipped reference data and JSON registries; [`data/SNP_DATABASE.md`](data/SNP_DATABASE.md) describes the curated variant catalog and `data/PROVENANCE.md` where each file came from |

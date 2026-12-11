@@ -88,7 +88,10 @@ def run(ctx: RunContext):
             qc_result = run_qc(
                 snps_df, filepath=args.dna_file,
                 tier1_match_count=len(tier1_results),
-                file_format=file_format, db_size=len(database),
+                # a chip export is named by its kind, not by the company whose layout the parser recognized (the console line's rule)
+                file_format=(file_format if _qc_is_vcf or str(args.dna_file).lower().endswith(
+                    (".bam", ".cram", ".fastq", ".fq", ".fastq.gz", ".fq.gz")) else "consumer DNA chip file"),
+                db_size=len(database),
                 vcf_path=(args.dna_file if _qc_is_vcf else ""),
                 build=(detected_build if _qc_is_vcf else ""),
                 tier1_unplaced=_unplaced,

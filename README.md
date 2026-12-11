@@ -9,12 +9,13 @@ decisions it may inform, their uncertainty, and their health-economic consequenc
 analysis, value of information and budget impact — computed on real genomic data,
 entirely on your own machine.
 
+[![tests](https://github.com/conallaque/genomelens/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/conallaque/genomelens/actions/workflows/ci.yml)
 ![python](https://img.shields.io/badge/python-3.12%2B-blue)
 ![offline](https://img.shields.io/badge/offline-100%25%20capable-purple)
 ![genomic processing](https://img.shields.io/badge/genomic%20processing-local-purple)
 ![AI](https://img.shields.io/badge/AI-optional%2C%20local-purple)
 ![input](https://img.shields.io/badge/input-chip%20%2B%20whole--genome%20VCF-blue)
-![license](https://img.shields.io/badge/license-GL--NCREL%201.0%20(source--available)-lightgrey)
+![license](https://img.shields.io/badge/license-GL--NCREL%201.0%20%28source--available%29-lightgrey)
 
 GenomeLens supports 100% offline operation, including optional AI-assisted interpretation through locally installed Ollama models, once the required software, reference data and models have been downloaded. No internet connection is required during offline analysis.
 
@@ -30,6 +31,8 @@ GenomeLens supports 100% offline operation, including optional AI-assisted inter
 ---
 
 ## What a run reports
+
+**See it on a made-up person:** the [results](results/) folder has a full run's reports as PDFs, with screenshots.
 
 | Area | What you get |
 |---|---|
@@ -158,9 +161,9 @@ The stage-by-stage table, generated from the code, is in [ARCHITECTURE.md](ARCHI
 ## Health economics
 
 Full derivations, equations and citations: [`docs/METHODS.md`](docs/METHODS.md).
-The report: [`docs/samples/econ-output-sample.pdf`](docs/samples/econ-output-sample.pdf) ·
+The report: [Economics report sample.pdf](docs/samples/Economics%20report%20sample.pdf) ·
 the payload it renders from: [`econ-payload-sample.json`](docs/samples/econ-payload-sample.json) ·
-the main report's opening pages: [`docs/genomelens-econ-synthetic.pdf`](docs/genomelens-econ-synthetic.pdf).
+the main report's opening pages: [Synthetic report opening pages.pdf](docs/Synthetic%20report%20opening%20pages.pdf).
 All three come from the synthetic test genome on the v2.0 code (December 10, 2026).
 Every economic model's equations: [`docs/reference/ECONOMIC_MODELS.md`](docs/reference/ECONOMIC_MODELS.md).
 

@@ -84,7 +84,9 @@ def fetch_python(destination: Path) -> Path:
     pin = pins()["python"]
     target = destination / pin["file"]
     destination.mkdir(parents=True, exist_ok=True)
-    with urllib.request.urlopen(pin["url"], timeout=300) as response, target.open("wb") as out:     # a fixed https address from pins.json
+    # The host refuses Python's default user agent (HTTP 403), so the request names its client.
+    request = urllib.request.Request(pin["url"], headers={"User-Agent": "genomelens-build"})
+    with urllib.request.urlopen(request, timeout=300) as response, target.open("wb") as out:     # a fixed https address from pins.json
         shutil.copyfileobj(response, out)
     return target
 

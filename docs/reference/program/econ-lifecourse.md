@@ -114,7 +114,7 @@ When usual care would have found the condition, as a distribution. Runs in: tool
 | `DiagnosisTiming.mean_age_if_diagnosed` | method |  |  |
 | `DiagnosisTiming.quantile` | method | `q` | Age by which a fraction q of the DIAGNOSED mass is diagnosed. |
 
-- **Used by** (2): [`econ/research/alport_lifecourse.py`](econ-research.md#econ-research-alport_lifecourse) (`DiagnosisTiming`); [`tools/demo/lifecourse_archetypes.py`](tools-demo.md#tools-demo-lifecourse_archetypes) (`DiagnosisTiming`)
+- **Used by** (3): [`econ/research/alport_lifecourse.py`](econ-research.md#econ-research-alport_lifecourse) (`DiagnosisTiming`); [`tools/demo/lifecourse_archetypes.py`](tools-demo.md#tools-demo-lifecourse_archetypes) (`DiagnosisTiming`); [`tools/demo/peds_family_demo.py`](tools-demo.md#tools-demo-peds_family_demo) (`DiagnosisTiming`)
 - **Tests that import it** (3): `tests/unit/test_alport_lifecourse.py`, `tests/unit/test_lifecourse.py`, `tests/unit/test_lifecourse_properties.py`
 - **Equations:** [b043: Alport life-course model (research, tools only)](../models/pediatric-and-conditions.md#b043), [b057: Diagnosis timing (`diagnosis_timing.py`)](../models/pediatric-and-conditions.md#b057)
 
@@ -259,5 +259,6 @@ Distributions for probabilistic sensitivity analysis, seeded and checked. Runs i
 
 Constants: <a id="econ-lifecourse-uncertainty--Z95"></a>`Z95`. Private: `_check`.
 
+- **Used by** (1): [`tools/demo/peds_family_demo.py`](tools-demo.md#tools-demo-peds_family_demo) (`Dist`, `beta_from_mean_se`, `draw_all`, `gamma_from_mean_se`, `summarize`)
 - **Tests that import it** (1): `tests/unit/test_lifecourse.py`
 - **Equations:** [b063: Distributions for probabilistic analysis (`uncertainty.py`)](../models/pediatric-and-conditions.md#b063)

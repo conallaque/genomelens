@@ -126,7 +126,9 @@ The reading of the effect (window vs progression) and the three assumptions: the
 ## Validation
 `tests/unit/test_alport_pathway.py`: independent recomputation of both readings (tolerance 1e-9); the delay formula; the progression reading never below the lower bound; the window reading structurally capped; zero at and after the usual-care start age; sign reversal across the trial's interval; break-even as a root (not a search floor); the scenario guard (no scenario implies more delay than the paper's own lower bound under the same structure and comparator); no scenario jump at fractional ages; person applicability (adult, woman, unknown age/sex, ACE inhibitor/ARB at intake); negative controls (BTK, autosomal COL4A3, discordant male heterozygote); research value kept out of the evidence-supported total.
 """
-    import sys as _sys; _sys.path.insert(0, str(ROOT)); from core import release_notice as _rn  # noqa: E402
+    import sys as _sys
+    _sys.path.insert(0, str(ROOT))
+    from core import release_notice as _rn
     (ROOT / "docs/pathways/ALPORT_METHODS.md").write_text(_rn.apply("docs/pathways/ALPORT_METHODS.md", doc))
 
 

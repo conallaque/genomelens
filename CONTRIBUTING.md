@@ -15,7 +15,7 @@ Never mix the two in one commit. A reviewer must be able to see every value chan
 
 ## 2. The checks
 
-`python -m tools.dev.gate` runs every check below that the CI workflow makes, on this machine, and keeps a report (`build/ci/`; `--tier smoke|core|full`, `--list`, `--only`, `--skip`). GitHub Actions is not available to the project for now, so this is the gate (`docs/DISTRIBUTION.md`).
+`python -m tools.dev.gate` runs every check below that the CI workflow makes, on this machine, and keeps a report (`build/ci/`; `--tier smoke|core|full`, `--list`, `--only`, `--skip`). GitHub Actions runs the same workflow on every push; the gate lets you run it before you push.
 
 1. **Test suite** (`tests/README.md` gives its size and measured time):
    ```bash

@@ -5,7 +5,8 @@
 
 The Actionable Recommendations Summary lists the curated recommendation of each variant the person carries. The grade of each is assigned
 from the records the run holds (a pharmacogenomic guideline for the person's phenotype, a ClinVar finding, the program's own record that no
-guideline supports an action on the genotype) and shown beside the curated text, which is unchanged. The nutrition page, whose genotype-led
+guideline supports an action on the genotype) and shown beside the curated text, which is unchanged (in the public release a
+medicine category's line prints the guideline pointer in its place, DRUG-HIDE-01). The nutrition page, whose genotype-led
 lines carry no grade of their own, opens with the grade the program's record gives them.
 
 Each test fails on the code at batch 1 (0f5603ad), where no line carried a grade. Synthetic inputs only (the committed chip)."""
@@ -92,12 +93,22 @@ def test_a_pharmacogenomic_line_with_a_guideline_for_the_persons_phenotype_says_
 
 
 def test_the_curated_recommendation_text_is_unchanged(report):
+    # DRUG-HIDE-01 (public release): a medicine category's line prints the guideline pointer in place of its curated advice;
+    # every other line is the curated text, unchanged
     import json
+
+    from report.pgx_cards import DRUG_ADVICE_CATEGORIES, DRUG_TEXT_POINTER
     db = json.loads((ROOT / "data" / "snp_database.json").read_text())
-    texts = {v["recommendation"] for v in db.values()}
-    for it in _items(report):
+    texts = {v["recommendation"] for v in db.values() if v.get("category") not in DRUG_ADVICE_CATEGORIES} | {DRUG_TEXT_POINTER}
+    items = _items(report)
+    for it in items:
         body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", it.split("</span>")[-1] if "</span>" in it else it))
         assert any(re.sub(r"\s+", " ", t)[:60].replace("&", "&amp;") in body or re.sub(r"\s+", " ", t)[:60] in body for t in texts), body[:120]
+    medicine = {re.sub(r"\s+", " ", v["recommendation"])[:60] for v in db.values()
+                if v.get("category") in DRUG_ADVICE_CATEGORIES and v.get("recommendation")}
+    printed = " ".join(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", it)) for it in items)
+    assert not [t for t in medicine if t in printed or t.replace("&", "&amp;") in printed]
+    assert DRUG_TEXT_POINTER in printed          # the synthetic chip carries a medicine-category finding (CYP2C19)
 
 
 # ── the nutrition page: genotype-led diet lines with no grade of their own ───────────────────────────────────────────────

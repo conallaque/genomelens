@@ -375,8 +375,8 @@ pytestmark_clang = pytest.mark.skipif(shutil.which("clang") is None, reason="cla
 
 @pytest.fixture(scope="module")
 def launcher(tmp_path_factory):
-    if shutil.which("clang") is None:
-        pytest.skip("clang is not installed")
+    if sys.platform != "darwin" or shutil.which("clang") is None:
+        pytest.skip("the launcher is a macOS program; it needs clang on macOS")
     out = tmp_path_factory.mktemp("launcher")
     app = out / "Fake.app"
     (app / "Contents" / "MacOS").mkdir(parents=True)
@@ -480,7 +480,7 @@ def test_the_workflow_parses_holds_the_new_jobs_and_every_script_it_runs_exists(
     workflow = yaml.safe_load((ROOT / ".github" / "workflows" / "ci.yml").read_text())
     jobs = workflow["jobs"]
     assert {"tests", "lint", "dna-guard", "supply-chain", "docs", "macos-bundle"} <= set(jobs)
-    assert jobs["macos-bundle"]["runs-on"] == "macos-14" and all("steps" in j for j in jobs.values())
+    assert jobs["macos-bundle"]["runs-on"] == "macos-26" and all("steps" in j for j in jobs.values())
     commands = "\n".join(str(step.get("run", "")) for job in jobs.values() for step in job["steps"])
     for path in re.findall(r"(?:python3?\s+)((?:tools|packaging)/[\w/.-]+\.py)", commands):
         assert (ROOT / path).is_file(), path

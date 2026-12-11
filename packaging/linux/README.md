@@ -2,7 +2,7 @@
 
 > **Disclaimer.** For Research Use Only — Not for Clinical Decision-Making. Research-grade software, not clinically validated. Nothing here is medical advice: take any result to a practicing physician or a certified genetic counselor or clinical geneticist before acting on it. Provided as is and used at your own risk; the author accepts no liability for decisions made from these results (see LICENSE Sections 18–19). See [DISCLAIMER.md](../../DISCLAIMER.md) and [LICENSE](../../LICENSE) Sections 18–20.
 
-This is the macOS build (`packaging/macos/`, `docs/DISTRIBUTION.md`) translated, written from how that build works. It cannot run on
+This is the macOS build (`packaging/macos/`) translated, written from how that build works. It cannot run on
 the Mac this project is built on, so it is proved in a Linux container (`prove_in_container.sh`); the record below says how far that has gone, and
 the first person to run it on a real Linux machine should expect to fix details and record them here.
 

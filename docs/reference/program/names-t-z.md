@@ -194,6 +194,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`TIMELINE_COLUMNS`](tools-builders.md#tools-builders-build_ancient_dna_reference--TIMELINE_COLUMNS) (constant), `tools/builders/build_ancient_dna_reference.py`
 - [`TIMEOUT_S`](core.md#core-pharmcat_calls--TIMEOUT_S) (constant), `core/pharmcat_calls.py`
 - [`TIMEOUT_SECONDS`](tools-docs.md#tools-docs-fetch_vendor--TIMEOUT_SECONDS) (constant), `tools/docs/fetch_vendor.py`
+- [`TIMING`](tools-dev.md#tools-dev-ci_summary--TIMING) (constant), `tools/dev/ci_summary.py`
 - [`timing_for`](econ-research.md#econ-research-pgx_medication_context--timing_for) (function), `econ/research/pgx_medication_context.py`
 - [`TIMING_PATH`](wellness.md#wellness-supplement_intelligence--TIMING_PATH) (constant), `wellness/supplement_intelligence.py`
 - [`TITLE`](report.md#report-pages-model_audit--TITLE) (constant), `report/pages/model_audit.py`
@@ -680,6 +681,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`ValueStatus`](econ-research.md#econ-research-pgx_medication_context--ValueStatus) (class), `econ/research/pgx_medication_context.py`
 - [`ValueTransition`](econ-audit.md#econ-audit-value_transition--ValueTransition) (class), `econ/audit/value_transition.py`
 - [`VARIANCE_RIDGE`](risk.md#risk-prs_calibration--VARIANCE_RIDGE) (constant), `risk/prs_calibration.py`
+- [`variant_advice`](report.md#report-pgx_cards--variant_advice) (function), `report/pgx_cards.py`
 - [`variant_class_of`](core.md#core-findings--variant_class_of) (function), `core/findings.py`
 - [`variant_key`](tools-demo.md#tools-demo-couple_screen--variant_key) (function), `tools/demo/couple_screen.py`
 - [`VARIANT_ONLY_HOM_FRACTION`](risk.md#risk-roh--VARIANT_ONLY_HOM_FRACTION) (constant), `risk/roh.py`

@@ -138,7 +138,7 @@ def build_drug_gene_grid_html(pgx: PgxResult | None) -> str:
                 tds.append("<td></td>")
                 continue
             state, code, rec = cells[g]
-            if state == "change" and rec:
+            if rec:     # DRUG-HIDE-01 (public release): every cell, "no change listed" included, points to the guideline
                 rec = DRUG_TEXT_POINTER
             tip = f"{g} {code}: {label[state]}" + (f". {rec}" if rec else "")
             if rec:
@@ -264,8 +264,9 @@ def build_pgx_html(pgx: PgxResult | None, *, compact: bool = False, second_opini
                 # E-455: where CPIC gives no phenotype, the line the estimate points to is marked as the estimate's, not left bare.
                 elif k == result.get("estimated_phenotype_code"):
                     cls = "pgx-rec-estimated"
-                if cls and (gene_name, str(drug["drug"])) in _hide_pairs:
-                    v = DRUG_TEXT_POINTER
+                # DRUG-HIDE-01 (public release): every phenotype line of every drug, not only the line for this person's own phenotype,
+                # says where the guideline is instead of printing the program's wording of it; the phenotype and the marked line stay.
+                v = DRUG_TEXT_POINTER
                 recs_inline += (
                     f'<div class="pgx-rec-line {cls}">'
                     f'<span class="pgx-rec-pheno">{_esc(k)}</span> '

@@ -112,6 +112,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`PAPERS`](econ-program.md#econ-program-second_tier--PAPERS) (constant), `econ/program/second_tier.py`
 - [`PAPERS`](tools-builders.md#tools-builders-build_pgx_published_definitions--PAPERS) (constant), `tools/builders/build_pgx_published_definitions.py`
 - [`PAR_X`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--PAR_X) (constant), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`PAR_Y`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--PAR_Y) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`PARALOG_ESTIMATED`](core.md#core-reads--PARALOG_ESTIMATED) (constant), `core/reads.py`
 - [`PARALOG_FLAG`](risk.md#risk-gene_detection-detect--PARALOG_FLAG) (constant), `risk/gene_detection/detect.py`
 - [`PARALOG_READ_GENES`](risk.md#risk-carrier--PARALOG_READ_GENES) (constant), `risk/carrier.py`
@@ -136,6 +137,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`ParityReport`](report.md#report-production_parity--ParityReport) (class), `report/production_parity.py`
 - [`parse`](interpret.md#interpret-proposals--parse) (function), `interpret/proposals.py`
 - [`parse`](tools-builders.md#tools-builders-build_urologic_hpo--parse) (function), `tools/builders/build_urologic_hpo.py`
+- [`parse`](tools-dev.md#tools-dev-ci_summary--parse) (function), `tools/dev/ci_summary.py`
 - [`parse_causes`](tools-dev.md#tools-dev-change_audit--parse_causes) (function), `tools/dev/change_audit.py`
 - [`parse_csv`](tools-builders.md#tools-builders-build_clingen_validity--parse_csv) (function), `tools/builders/build_clingen_validity.py`
 - [`parse_cyrius_tsv`](core.md#core-cyp2d6_cyrius--parse_cyrius_tsv) (function), `core/cyp2d6_cyrius.py`
@@ -378,6 +380,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`PGS_PLAUSIBLE_Z`](risk.md#risk-pgs_quality--PGS_PLAUSIBLE_Z) (constant), `risk/pgs_quality.py`
 - [`PgsDecision`](core.md#core-pgs_policy--PgsDecision) (class), `core/pgs_policy.py`
 - [`PGX`](tools-demo.md#tools-demo-econ_reference_scenario--PGX) (constant), `tools/demo/econ_reference_scenario.py`
+- [`PGX`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--PGX) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`pgx`](tools-benchmark.md#tools-benchmark-public_truth_report--pgx) (function), `tools/benchmark/public_truth_report.py`
 - [`pgx_booking`](econ-parameters.md#econ-parameters-shared_test_cost--pgx_booking) (function), `econ/parameters/shared_test_cost.py`
 - [`PGX_CAPABILITY`](pgx.md#pgx-state--PGX_CAPABILITY) (constant), `pgx/state.py`
@@ -492,6 +495,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`pl`](econ-adapters.md#econ-adapters-audit_models--pl) (function), `econ/adapters/audit_models.py`
 - [`place`](tools-benchmark.md#tools-benchmark-y_backbone_wide_check--place) (function), `tools/benchmark/y_backbone_wide_check.py`
 - [`place`](tools-builders.md#tools-builders-build_grch37_pharmcat_lift--place) (function), `tools/builders/build_grch37_pharmcat_lift.py`
+- [`place`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--place) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`PLACEHOLDERS`](risk.md#risk-clinvar_condition_names--PLACEHOLDERS) (constant), `risk/clinvar_condition_names.py`
 - [`PlaceOfService`](econ-parameters.md#econ-parameters-cost_utility_registry--PlaceOfService) (class), `econ/parameters/cost_utility_registry.py`
 - [`PLAIN`](econ-qualification.md#econ-qualification-monetization_state--PLAIN) (constant), `econ/qualification/monetization_state.py`
@@ -1224,6 +1228,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`refused`](econ-qualification.md#econ-qualification-result_qualification--refused) (function), `econ/qualification/result_qualification.py`
 - [`refused`](econ-research.md#econ-research-value_of_knowing_earlier--refused) (function), `econ/research/value_of_knowing_earlier.py`
 - [`REFUSED_CANDIDATES`](core.md#core-caller_licensing--REFUSED_CANDIDATES) (constant), `core/caller_licensing.py`
+- [`refused_genes`](tools-demo.md#tools-demo-peds_family_demo--refused_genes) (function), `tools/demo/peds_family_demo.py`
 - [`REFUSED_OFF_LINEAGE`](core.md#core-mt_markers--REFUSED_OFF_LINEAGE) (constant), `core/mt_markers.py`
 - [`REFUSED_REF_MISMATCH`](core.md#core-mt_markers--REFUSED_REF_MISMATCH) (constant), `core/mt_markers.py`
 - [`REFUSED_UNVERIFIED`](core.md#core-mt_markers--REFUSED_UNVERIFIED) (constant), `core/mt_markers.py`
@@ -1604,6 +1609,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`REST`](tools-builders.md#tools-builders-build_chip_regions--REST) (constant), `tools/builders/build_chip_regions.py`
 - [`REST`](tools-builders.md#tools-builders-build_chip_regions_grch37--REST) (constant), `tools/builders/build_chip_regions_grch37.py`
 - [`REST`](tools-builders.md#tools-builders-build_grch37_positions--REST) (constant), `tools/builders/build_grch37_positions.py`
+- [`RESTATE`](tools-demo.md#tools-demo-peds_family_demo--RESTATE) (constant), `tools/demo/peds_family_demo.py`
 - [`restate`](econ-parameters.md#econ-parameters-params--restate) (function), `econ/parameters/params.py`
 - [`restate`](econ-research.md#econ-research-pediatric_models--restate) (function), `econ/research/pediatric_models.py`
 - [`RESTATE_TO_2022`](econ-pathways.md#econ-pathways-kidney-alport_pathway--RESTATE_TO_2022) (constant), `econ/pathways/kidney/alport_pathway.py`
@@ -1843,7 +1849,9 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`ROOT`](tools-demo.md#tools-demo-couple_screen--ROOT) (constant), `tools/demo/couple_screen.py`
 - [`ROOT`](tools-demo.md#tools-demo-econ_reference_scenario--ROOT) (constant), `tools/demo/econ_reference_scenario.py`
 - [`ROOT`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--ROOT) (constant), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`ROOT`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--ROOT) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`ROOT`](tools-demo.md#tools-demo-monetization_panel--ROOT) (constant), `tools/demo/monetization_panel.py`
+- [`ROOT`](tools-demo.md#tools-demo-peds_family_demo--ROOT) (constant), `tools/demo/peds_family_demo.py`
 - [`ROOT`](tools-dev.md#tools-dev-areas--ROOT) (constant), `tools/dev/areas.py`
 - [`ROOT`](tools-dev.md#tools-dev-ci_local--ROOT) (constant), `tools/dev/ci_local.py`
 - [`ROOT`](tools-dev.md#tools-dev-code_metrics--ROOT) (constant), `tools/dev/code_metrics.py`
@@ -2019,6 +2027,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`run`](tools-builders.md#tools-builders-build_kgp_pca_panel--run) (function), `tools/builders/build_kgp_pca_panel.py`
 - [`run`](tools-demo.md#tools-demo-lifecourse_archetypes--run) (function), `tools/demo/lifecourse_archetypes.py`
 - [`run`](tools-demo.md#tools-demo-monetization_panel--run) (function), `tools/demo/monetization_panel.py`
+- [`run`](tools-demo.md#tools-demo-peds_family_demo--run) (function), `tools/demo/peds_family_demo.py`
 - [`run`](tools-dev.md#tools-dev-ci_local--run) (function), `tools/dev/ci_local.py`
 - [`run`](tools-dev.md#tools-dev-fast_suite--run) (function), `tools/dev/fast_suite.py`
 - [`run`](tools-dev.md#tools-dev-golden--run) (function), `tools/dev/golden.py`
