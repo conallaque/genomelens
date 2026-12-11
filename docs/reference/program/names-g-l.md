@@ -75,7 +75,9 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`GENE_NOTES`](risk.md#risk-intelligence_markers--GENE_NOTES) (constant), `risk/intelligence_markers.py`
 - [`gene_of`](econ-totals.md#econ-totals-unanchored_variants--gene_of) (function), `econ/totals/unanchored_variants.py`
 - [`GENE_PAD`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--GENE_PAD) (constant), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`GENE_PAD`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--GENE_PAD) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`gene_pattern`](tools-dev.md#tools-dev-areas--gene_pattern) (function), `tools/dev/areas.py`
+- [`gene_regions`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--gene_regions) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`gene_registry`](risk.md#risk-allergy_genetics--gene_registry) (function), `risk/allergy_genetics.py`
 - [`gene_row`](tools-builders.md#tools-builders-build_dual_mode_carrier_frequency--gene_row) (function), `tools/builders/build_dual_mode_carrier_frequency.py`
 - [`gene_rows`](report.md#report-pages-pgx_compact--gene_rows) (function), `report/pages/pgx_compact.py`
@@ -318,6 +320,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`HAPLOGROUP_INFO`](ancestry.md#ancestry-mt_haplogroup--HAPLOGROUP_INFO) (constant), `ancestry/mt_haplogroup.py`
 - [`HAPLOGROUP_TREE`](ancestry.md#ancestry-y_haplogroup--HAPLOGROUP_TREE) (constant), `ancestry/y_haplogroup.py`
 - [`HAPLOGROUP_TREE`](core.md#core-mito_reads--HAPLOGROUP_TREE) (constant), `core/mito_reads.py`
+- [`haploid`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--haploid) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`HAPLOID_AGREEMENT`](ancestry.md#ancestry-ancient_dna_reads--HAPLOID_AGREEMENT) (constant), `ancestry/ancient_dna_reads.py`
 - [`haplotype_activity`](pgx.md#pgx-cyp2d6_reads--haplotype_activity) (function), `pgx/cyp2d6_reads.py`
 - [`haplotypecaller_args`](core.md#core-germline_calls--haplotypecaller_args) (function), `core/germline_calls.py`
@@ -354,6 +357,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`HEADER`](tools-builders.md#tools-builders-build_allele_reconciliation--HEADER) (constant), `tools/builders/build_allele_reconciliation.py`
 - [`HEADER`](tools-builders.md#tools-builders-build_ancient_dna_reference--HEADER) (constant), `tools/builders/build_ancient_dna_reference.py`
 - [`HEADER`](tools-builders.md#tools-builders-build_curated_row_orientation--HEADER) (constant), `tools/builders/build_curated_row_orientation.py`
+- [`header`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--header) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`HEADER_COLUMNS`](tools-builders.md#tools-builders-build_y_reference_bases--HEADER_COLUMNS) (constant), `tools/builders/build_y_reference_bases.py`
 - [`HEADER_COLUMNS`](tools-builders.md#tools-builders-lift_y_positions--HEADER_COLUMNS) (constant), `tools/builders/lift_y_positions.py`
 - [`HEADER_COLUMNS_GRCH37`](tools-builders.md#tools-builders-build_y_reference_bases--HEADER_COLUMNS_GRCH37) (constant), `tools/builders/build_y_reference_bases.py`
@@ -802,6 +806,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`is_refusal_sentinel`](econ-qualification.md#econ-qualification-double_counting--is_refusal_sentinel) (function), `econ/qualification/double_counting.py`
 - [`is_refuted`](econ-attribution.md#econ-attribution-attribution_status--is_refuted) (function), `econ/attribution/attribution_status.py`
 - [`is_signal_only`](econ-totals.md#econ-totals-health_economics--is_signal_only) (function), `econ/totals/health_economics.py`
+- [`is_snv`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--is_snv) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`is_sourced`](econ-audit.md#econ-audit-research_grade--is_sourced) (function), `econ/audit/research_grade.py`
 - [`is_superseded`](econ-research.md#econ-research-acmg_secondary_findings--is_superseded) (function), `econ/research/acmg_secondary_findings.py`
 - [`is_symbolic`](core.md#core-variant_norm--is_symbolic) (function), `core/variant_norm.py`
@@ -884,6 +889,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`KEY`](serve.md#serve-jobs--KEY) (constant), `serve/jobs.py`
 - [`key_position`](core.md#core-y_reference--key_position) (function), `core/y_reference.py`
 - [`KEY_PREFIX`](core.md#core-y_reference--KEY_PREFIX) (constant), `core/y_reference.py`
+- [`KEY_RESULTS`](tools-dev.md#tools-dev-ci_summary--KEY_RESULTS) (constant), `tools/dev/ci_summary.py`
 - [`key_variant_positions`](core.md#core-qc--key_variant_positions) (function), `core/qc.py`
 - [`KEY_VARIANTS_BY_DOMAIN`](core.md#core-qc--KEY_VARIANTS_BY_DOMAIN) (constant), `core/qc.py`
 - [`KeyRecord`](econ-pathways.md#econ-pathways-pgx-pgx_cea_resolution--KeyRecord) (class), `econ/pathways/pgx/pgx_cea_resolution.py`
@@ -943,6 +949,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`LABEL`](report.md#report-calculated_total--LABEL) (constant), `report/calculated_total.py`
 - [`LABEL`](tools-builders.md#tools-builders-build_pgx_published_definitions--LABEL) (constant), `tools/builders/build_pgx_published_definitions.py`
 - [`LABEL`](tools-demo.md#tools-demo-econ_reference_scenario--LABEL) (constant), `tools/demo/econ_reference_scenario.py`
+- [`LABEL`](tools-demo.md#tools-demo-peds_family_demo--LABEL) (constant), `tools/demo/peds_family_demo.py`
 - [`LABEL`](tools-dev.md#tools-dev-package_tables--LABEL) (constant), `tools/dev/package_tables.py`
 - [`LABEL`](wellness.md#wellness-neurochemistry_research--LABEL) (constant), `wellness/neurochemistry_research.py`
 - [`label`](econ-pathways.md#econ-pathways-pgx-cpic_level_a--label) (function), `econ/pathways/pgx/cpic_level_a.py`
@@ -972,6 +979,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`LAYERS`](tools-demo.md#tools-demo-multimodal_benchmark--LAYERS) (constant), `tools/demo/multimodal_benchmark.py`
 - [`LAYERS`](tools-dev.md#tools-dev-code_metrics--LAYERS) (constant), `tools/dev/code_metrics.py`
 - [`LAYOUT_CSS`](report.md#report-components-report_layout_css--LAYOUT_CSS) (constant), `report/components/report_layout_css.py`
+- [`ldlr_finding`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--ldlr_finding) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`lead`](report.md#report-economic_charts--lead) (function), `report/economic_charts.py`
 - [`leakage_check`](tools-benchmark.md#tools-benchmark-public_truth_scoreboard--leakage_check) (function), `tools/benchmark/public_truth_scoreboard.py`
 - [`LEDGER`](econ-audit.md#econ-audit-outcome_targets--LEDGER) (constant), `econ/audit/outcome_targets.py`
@@ -1199,6 +1207,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [M-O](names-m-o.md)
 - [`LOCUS_MARGIN`](core.md#core-cyp2d6_cyrius--LOCUS_MARGIN) (constant), `core/cyp2d6_cyrius.py`
 - [`LOCUS_MARGIN`](core.md#core-repeat_eh--LOCUS_MARGIN) (constant), `core/repeat_eh.py`
 - [`LOCUS_PAD`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--LOCUS_PAD) (constant), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`LOCUS_PAD`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--LOCUS_PAD) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`LocusEvidence`](core.md#core-findings--LocusEvidence) (class), `core/findings.py`
 - [`LocusObservation`](core.md#core-locus_resolution--LocusObservation) (class), `core/locus_resolution.py`
 - [`LocusOutcome`](core.md#core-panel_coverage--LocusOutcome) (class), `core/panel_coverage.py`

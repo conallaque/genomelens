@@ -155,7 +155,16 @@ def parse_dna_file(filepath: str):
         log("ERROR: No SNPs found in file. Check the file format.")
         sys.exit(1)
 
-    log(f"  Loaded {len(s.snps):,} SNPs | Format detected: {s.source}")
+    from core import assay as _assay
+    # A text export is a chip file (the same rule core.assay.stamp_from_path applies): the console line names it by its kind,
+    # whichever company's layout the parser recognized, and keeps the parser's own name for a VCF.
+    try:
+        from core import genome_input as _gi
+        chip_export = not _gi.looks_like_vcf(str(path))
+    except ImportError:
+        chip_export = False
+    shown = "consumer DNA chip file" if chip_export else s.source
+    log(f"  Loaded {len(s.snps):,} SNPs | Format detected: {shown}")
 
     # V8: tag every parsed variant with provenance + auto-detect chip build.
     # `source` column = "chip" for everything at this stage; imputation

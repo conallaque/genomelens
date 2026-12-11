@@ -194,6 +194,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`TIMELINE_COLUMNS`](tools-builders.md#tools-builders-build_ancient_dna_reference--TIMELINE_COLUMNS) (constant), `tools/builders/build_ancient_dna_reference.py`
 - [`TIMEOUT_S`](core.md#core-pharmcat_calls--TIMEOUT_S) (constant), `core/pharmcat_calls.py`
 - [`TIMEOUT_SECONDS`](tools-docs.md#tools-docs-fetch_vendor--TIMEOUT_SECONDS) (constant), `tools/docs/fetch_vendor.py`
+- [`TIMING`](tools-dev.md#tools-dev-ci_summary--TIMING) (constant), `tools/dev/ci_summary.py`
 - [`timing_for`](econ-research.md#econ-research-pgx_medication_context--timing_for) (function), `econ/research/pgx_medication_context.py`
 - [`TIMING_PATH`](wellness.md#wellness-supplement_intelligence--TIMING_PATH) (constant), `wellness/supplement_intelligence.py`
 - [`TITLE`](report.md#report-pages-model_audit--TITLE) (constant), `report/pages/model_audit.py`

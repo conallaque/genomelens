@@ -1,10 +1,10 @@
 {
  "_what_this_is": "Test files per tier, chosen by measured time (python -m tools.dev.test_tiers REPORT.xml). A plain `pytest` runs every test; `pytest -m smoke` or `-m core` runs less.",
  "_measured": {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "smoke_seconds_per_file": 0.5,
   "core_seconds_per_file": 10.0,
-  "files_measured": 1228
+  "files_measured": 1231
  },
  "smoke": [
   "tests/golden/test_v6_golden.py",
@@ -199,6 +199,7 @@
   "tests/unit/test_chek2_atm_wording_and_surgery.py",
   "tests/unit/test_chip_consequence.py",
   "tests/unit/test_chip_vcf_source_line_e952.py",
+  "tests/unit/test_ci_summary.py",
   "tests/unit/test_cis_phase_note.py",
   "tests/unit/test_claims_boundary_e11.py",
   "tests/unit/test_cli.py",
@@ -503,6 +504,7 @@
   "tests/unit/test_markov_engine_cross_validity_a7.py",
   "tests/unit/test_markov_model.py",
   "tests/unit/test_mask_build_gate.py",
+  "tests/unit/test_matched_wgs_fixture.py",
   "tests/unit/test_mcf_from_registry_a2.py",
   "tests/unit/test_mefv_identity.py",
   "tests/unit/test_metal_oxidative_econ_carriage.py",
@@ -1196,6 +1198,7 @@
   "tests/unit/test_chip_consequence.py",
   "tests/unit/test_chip_reads.py",
   "tests/unit/test_chip_vcf_source_line_e952.py",
+  "tests/unit/test_ci_summary.py",
   "tests/unit/test_cis_phase_note.py",
   "tests/unit/test_cited_pmids_match_their_text_e334.py",
   "tests/unit/test_claims_boundary_e11.py",
@@ -1572,6 +1575,7 @@
   "tests/unit/test_markov_engine_cross_validity_a7.py",
   "tests/unit/test_markov_model.py",
   "tests/unit/test_mask_build_gate.py",
+  "tests/unit/test_matched_wgs_fixture.py",
   "tests/unit/test_mcf_from_registry_a2.py",
   "tests/unit/test_measured_null_shows_the_printed_result_hv28.py",
   "tests/unit/test_mefv_identity.py",
@@ -1696,6 +1700,7 @@
   "tests/unit/test_pediatric_unwired_rows_shown_m02_m06.py",
   "tests/unit/test_pediatric_wave1_2026_10_12.py",
   "tests/unit/test_pediatric_wiring_flag.py",
+  "tests/unit/test_peds_family_demo.py",
   "tests/unit/test_penetrance_horizon_and_voi.py",
   "tests/unit/test_penetrance_horizon_wired.py",
   "tests/unit/test_penetrance_table_a18.py",
@@ -3134,6 +3139,10 @@
   "tests/unit/test_chip_vcf_source_line_e952.py": {
    "tests": 3,
    "seconds": 0.068
+  },
+  "tests/unit/test_ci_summary.py": {
+   "tests": 8,
+   "seconds": 0.017
   },
   "tests/unit/test_cis_phase_note.py": {
    "tests": 5,
@@ -4675,6 +4684,10 @@
    "tests": 37,
    "seconds": 0.001
   },
+  "tests/unit/test_matched_wgs_fixture.py": {
+   "tests": 24,
+   "seconds": 0.24
+  },
   "tests/unit/test_mcf_from_registry_a2.py": {
    "tests": 7,
    "seconds": 0.002
@@ -5202,6 +5215,10 @@
   "tests/unit/test_pediatric_wiring_flag.py": {
    "tests": 2,
    "seconds": 0.022
+  },
+  "tests/unit/test_peds_family_demo.py": {
+   "tests": 7,
+   "seconds": 1.207
   },
   "tests/unit/test_penetrance_horizon_and_voi.py": {
    "tests": 18,

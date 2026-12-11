@@ -174,7 +174,7 @@ X-linked Alport syndrome in a male: earlier RAAS blockade from genomic identific
 
 Constants: <a id="econ-research-alport_lifecourse--ROOT"></a>`ROOT`, <a id="econ-research-alport_lifecourse--HORIZON_AGE"></a>`HORIZON_AGE`. Private: `_MX`, `_arr`, `_cum_hazard`.
 
-- **Used by** (1): [`tools/demo/lifecourse_archetypes.py`](tools-demo.md#tools-demo-lifecourse_archetypes) (`Inputs`, `incremental_value`, `to_stream`)
+- **Used by** (2): [`tools/demo/lifecourse_archetypes.py`](tools-demo.md#tools-demo-lifecourse_archetypes) (`Inputs`, `incremental_value`, `to_stream`); [`tools/demo/peds_family_demo.py`](tools-demo.md#tools-demo-peds_family_demo) (`Inputs`, `incremental_value`)
 - **Tests that import it** (2): `tests/unit/test_alport_lifecourse.py`, `tests/unit/test_lifecourse_properties.py`
 - **Sources:** datasets: US life tables (CDC NCHS / SSA)
 - **Equations:** [b043: Alport life-course model (research, tools only)](../models/pediatric-and-conditions.md#b043)

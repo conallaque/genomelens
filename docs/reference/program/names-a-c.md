@@ -33,6 +33,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`about`](serve.md#serve-partner--about) (function), `serve/partner.py`
 - [`ABOUT_THE_MODEL`](econ-audit.md#econ-audit-model_coverage--ABOUT_THE_MODEL) (constant), `econ/audit/model_coverage.py`
 - [`ABOUT_THE_PERSON`](econ-audit.md#econ-audit-model_coverage--ABOUT_THE_PERSON) (constant), `econ/audit/model_coverage.py`
+- [`ABS_PATH`](tools-dev.md#tools-dev-ci_summary--ABS_PATH) (constant), `tools/dev/ci_summary.py`
 - [`absence_frame`](ancestry.md#ancestry-aim_evidence--absence_frame) (function), `ancestry/aim_evidence.py`
 - [`absence_wording`](interpret.md#interpret-sections--absence_wording) (function), `interpret/sections.py`
 - [`ABSENT`](core.md#core-artifact_consistency--ABSENT) (constant), `core/artifact_consistency.py`
@@ -1025,6 +1026,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`build`](tools-builders.md#tools-builders-resolve_multiallelic_intent--build) (function), `tools/builders/resolve_multiallelic_intent.py`
 - [`build`](tools-demo.md#tools-demo-econ_reference_scenario--build) (function), `tools/demo/econ_reference_scenario.py`
 - [`build`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--build) (function), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`build`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--build) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`build`](tools-demo.md#tools-demo-monetization_panel--build) (function), `tools/demo/monetization_panel.py`
 - [`build`](tools-dev.md#tools-dev-connections--build) (function), `tools/dev/connections.py`
 - [`build`](tools-dev.md#tools-dev-program_index--build) (function), `tools/dev/program_index.py`
@@ -1360,6 +1362,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`carried_records`](risk.md#risk-reanalysis--carried_records) (function), `risk/reanalysis.py`
 - [`CarriedRecord`](risk.md#risk-variant_watch--CarriedRecord) (class), `risk/variant_watch.py`
 - [`CarriedRecorder`](risk.md#risk-variant_watch--CarriedRecorder) (class), `risk/variant_watch.py`
+- [`CARRIER`](tools-demo.md#tools-demo-peds_family_demo--CARRIER) (constant), `tools/demo/peds_family_demo.py`
 - [`CARRIER_COI_CANDIDATES`](risk.md#risk-carrier--CARRIER_COI_CANDIDATES) (constant), `risk/carrier.py`
 - [`CARRIER_COI_KEY`](risk.md#risk-carrier--CARRIER_COI_KEY) (constant), `risk/carrier.py`
 - [`CARRIER_COORDS`](tools-builders.md#tools-builders-resolve_multiallelic_intent--CARRIER_COORDS) (constant), `tools/builders/resolve_multiallelic_intent.py`
@@ -1515,6 +1518,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`ceiling_value`](econ-pathways.md#econ-pathways-eye-keratoconus_wgs--ceiling_value) (function), `econ/pathways/eye/keratoconus_wgs.py`
 - [`Cell`](econ-pathways.md#econ-pathways-iron-hfe_joint_decision--Cell) (class), `econ/pathways/iron/hfe_joint_decision.py`
 - [`cell`](serve.md#serve-cohort_dashboard--cell) (function), `serve/cohort_dashboard.py`
+- [`cell`](tools-dev.md#tools-dev-ci_summary--cell) (function), `tools/dev/ci_summary.py`
 - [`cell`](tools-dev.md#tools-dev-decision_log--cell) (function), `tools/dev/decision_log.py`
 - [`CELTIC_FINDINGS`](report.md#report-pages-ancient_dna--CELTIC_FINDINGS) (constant), `report/pages/ancient_dna.py`
 - [`CELTIC_GROUPS`](tools-builders.md#tools-builders-build_ancient_dna_reference--CELTIC_GROUPS) (constant), `tools/builders/build_ancient_dna_reference.py`
@@ -1598,10 +1602,13 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`chi`](econ-research.md#econ-research-pediatric_models--chi) (function), `econ/research/pediatric_models.py`
 - [`CHI_BASE`](econ-research.md#econ-research-pediatric_models--CHI_BASE) (constant), `econ/research/pediatric_models.py`
 - [`CHILD`](econ-adapters.md#econ-adapters-rows--CHILD) (constant), `econ/adapters/rows.py`
+- [`child`](tools-demo.md#tools-demo-peds_family_demo--child) (function), `tools/demo/peds_family_demo.py`
 - [`child_genotype`](tools-demo.md#tools-demo-couple_screen--child_genotype) (function), `tools/demo/couple_screen.py`
 - [`CHILD_MAX_AGE`](econ-parameters.md#econ-parameters-pediatric_registry_values--CHILD_MAX_AGE) (constant), `econ/parameters/pediatric_registry_values.py`
 - [`CHILDHOOD_END_AGE`](econ-research.md#econ-research-case_result--CHILDHOOD_END_AGE) (constant), `econ/research/case_result.py`
 - [`CHIP`](core.md#core-provenance--CHIP) (constant), `core/provenance.py`
+- [`CHIP`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--CHIP) (constant), `tools/demo/make_synthetic_matched_wgs.py`
+- [`chip_calls`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--chip_calls) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`CHIP_GENES`](risk.md#risk-clinical_variants--CHIP_GENES) (constant), `risk/clinical_variants.py`
 - [`chip_genotypes`](risk.md#risk-intelligence_markers--chip_genotypes) (function), `risk/intelligence_markers.py`
 - [`CHIP_MIN_DEPTH`](risk.md#risk-clinical_variants--CHIP_MIN_DEPTH) (constant), `risk/clinical_variants.py`
@@ -1736,6 +1743,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`CLINVAR38`](tools-audit.md#tools-audit-audit_coordinate_quality--CLINVAR38) (constant), `tools/audit/audit_coordinate_quality.py`
 - [`CLINVAR_DIR`](core.md#core-curated_name_identity--CLINVAR_DIR) (constant), `core/curated_name_identity.py`
 - [`CLINVAR_DIR`](risk.md#risk-clinical_variants--CLINVAR_DIR) (constant), `risk/clinical_variants.py`
+- [`CLINVAR_LDLR`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--CLINVAR_LDLR) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`clinvar_listed_genes`](econ-totals.md#econ-totals-gene_detection_values--clinvar_listed_genes) (function), `econ/totals/gene_detection_values.py`
 - [`CLINVAR_META`](tools-builders.md#tools-builders-build_intelligence_markers--CLINVAR_META) (constant), `tools/builders/build_intelligence_markers.py`
 - [`CLINVAR_PLP`](risk.md#risk-intelligence_markers--CLINVAR_PLP) (constant), `risk/intelligence_markers.py`
@@ -1891,6 +1899,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`compare`](tools-benchmark.md#tools-benchmark-validate_mt_read_depth--compare) (function), `tools/benchmark/validate_mt_read_depth.py`
 - [`compare`](tools-benchmark.md#tools-benchmark-validate_y_grch37--compare) (function), `tools/benchmark/validate_y_grch37.py`
 - [`compare`](tools-dev.md#tools-dev-change_audit--compare) (function), `tools/dev/change_audit.py`
+- [`compare`](tools-dev.md#tools-dev-ci_summary--compare) (function), `tools/dev/ci_summary.py`
 - [`compare`](tools-dev.md#tools-dev-econ_coverage--compare) (function), `tools/dev/econ_coverage.py`
 - [`compare`](tools-dev.md#tools-dev-fast_suite--compare) (function), `tools/dev/fast_suite.py`
 - [`compare`](tools-dev.md#tools-dev-junit_compare--compare) (function), `tools/dev/junit_compare.py`
@@ -2017,7 +2026,11 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`contexts_for_row`](risk.md#risk-carrier_clinical--contexts_for_row) (function), `risk/carrier_clinical.py`
 - [`ContextualPathway`](core.md#core-contextual_recompute--ContextualPathway) (class), `core/contextual_recompute.py`
 - [`CONTIG`](tools-builders.md#tools-builders-build_cpic_allele_definitions--CONTIG) (constant), `tools/builders/build_cpic_allele_definitions.py`
+- [`contig`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--contig) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`contig_length`](core.md#core-read_build--contig_length) (function), `core/read_build.py`
+- [`contig_lengths`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--contig_lengths) (function), `tools/demo/make_synthetic_matched_wgs.py`
+- [`contig_lines`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--contig_lines) (function), `tools/demo/make_synthetic_matched_wgs.py`
+- [`CONTIG_SOURCE`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--CONTIG_SOURCE) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`contig_style`](core.md#core-read_build--contig_style) (function), `core/read_build.py`
 - [`ContigGvcf`](core.md#core-germline_calls--ContigGvcf) (class), `core/germline_calls.py`
 - [`contigs`](tools-run.md#tools-run-fastq_to_bam--contigs) (function), `tools/run/fastq_to_bam.py`
@@ -2051,6 +2064,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`Coordinate`](core.md#core-rsid_coordinates--Coordinate) (class), `core/rsid_coordinates.py`
 - [`coordinate_checks`](tools-builders.md#tools-builders-build_allele_reconciliation--coordinate_checks) (function), `tools/builders/build_allele_reconciliation.py`
 - [`coordinate_for`](wellness.md#wellness-hormone_genetics--coordinate_for) (function), `wellness/hormone_genetics.py`
+- [`COORDS`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--COORDS) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`COPE`](econ-program.md#econ-program-newborn_cf--COPE) (constant), `econ/program/newborn_cf.py`
 - [`COPE`](econ-program.md#econ-program-newborn_krabbe--COPE) (constant), `econ/program/newborn_krabbe.py`
 - [`COPE`](econ-program.md#econ-program-newborn_mcad--COPE) (constant), `econ/program/newborn_mcad.py`
@@ -2136,6 +2150,7 @@ Other letters: [D-F](names-d-f.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`counts`](tools-builders.md#tools-builders-build_allele_reconciliation--counts) (function), `tools/builders/build_allele_reconciliation.py`
 - [`counts_sentence`](report.md#report-economic_cheers--counts_sentence) (function), `report/economic_cheers.py`
 - [`couple_carrier_risk`](report.md#report-multi_person--couple_carrier_risk) (function), `report/multi_person.py`
+- [`couples`](tools-demo.md#tools-demo-peds_family_demo--couples) (function), `tools/demo/peds_family_demo.py`
 - [`COURSE_MODULES`](econ-adapters.md#econ-adapters-research_iron_cvd--COURSE_MODULES) (constant), `econ/adapters/research_iron_cvd.py`
 - [`COVER`](report.md#report-economic_editions--COVER) (constant), `report/economic_editions.py`
 - [`COVER_NOTICE`](report.md#report-economic_editions--COVER_NOTICE) (constant), `report/economic_editions.py`

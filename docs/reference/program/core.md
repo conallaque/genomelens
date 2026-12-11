@@ -1422,7 +1422,7 @@ One strand reading of a genotype, for the rsIDs whose modules count letters by h
 
 Constants: <a id="core-genotype_strand--ROOT"></a>`ROOT`, <a id="core-genotype_strand--REGISTER_PATH"></a>`REGISTER_PATH`, <a id="core-genotype_strand--COMPLEMENT"></a>`COMPLEMENT`, <a id="core-genotype_strand--PLUS"></a>`PLUS`, <a id="core-genotype_strand--FLIPPED"></a>`FLIPPED`, <a id="core-genotype_strand--MIXED"></a>`MIXED`, <a id="core-genotype_strand--UNTYPED"></a>`UNTYPED`, <a id="core-genotype_strand--NOT_REGISTERED"></a>`NOT_REGISTERED`. Private: `_clean`.
 
-- **Used by** (1): [`core/tier1.py`](core.md#core-tier1) (`harmonize_frame`)
+- **Used by** (2): [`core/tier1.py`](core.md#core-tier1) (`harmonize_frame`); [`tools/demo/make_synthetic_matched_wgs.py`](tools-demo.md#tools-demo-make_synthetic_matched_wgs) (`read`)
 - **Tests that import it** (1): `tests/unit/test_genotype_strand.py`
 
 <a id="core-germline_calls"></a>

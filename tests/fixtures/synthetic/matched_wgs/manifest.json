@@ -1,0 +1,50 @@
+{
+  "source": "SYNTHETIC - NOT A REAL PERSON",
+  "chip_file": "data/test_genome.txt",
+  "chip_sha256": "14bd47ce83a70bedc3914a5fa1c6a9a472c7437df933e1af9ef19843252579d3",
+  "person": "XY (the made-up labs say male; the chip types Y): chrX and chrY outside the PARs and chrM are haploid",
+  "engine_sites": 1192,
+  "engine_indel_sites": 30,
+  "sites_typed_by_the_chip": 32,
+  "chip_reference_calls": 10,
+  "non_reference_calls_from_the_chip": 19,
+  "chip_no_calls_read_as_reference": 0,
+  "sites_the_chip_leaves_untyped": 1160,
+  "sequencing_only_finding": {
+    "chrom": "19",
+    "pos": 11089549,
+    "ref": "A",
+    "alt": "C",
+    "vcv": "VCV000250966",
+    "title": "NM_000527.5(LDLR):c.1A>C (p.Met1Leu)",
+    "stars": 3,
+    "sig": "Pathogenic",
+    "gt": "0/1",
+    "rule": "first Pathogenic LDLR SNV with >= 2 review stars, by position, then accession"
+  },
+  "chip_calls_left_uncovered": [
+    {
+      "rsid": "rs10086908",
+      "chrom": "chr8",
+      "pos": 126999692,
+      "chip_call": "AA",
+      "why": "AA: read as AA (not_registered), and AA is not a plus-strand allele of this site (T>C)"
+    },
+    {
+      "rsid": "rs10156191",
+      "chrom": "chr7",
+      "pos": 150856517,
+      "chip_call": "AA",
+      "why": "AA: read as AA (not_registered), and AA is not a plus-strand allele of this site (C>T)"
+    },
+    {
+      "rsid": "rs2032597",
+      "chrom": "chrY",
+      "pos": 12735858,
+      "chip_call": "T",
+      "why": "T: read as T (not_registered), and T is not a plus-strand allele of this site (A>C)"
+    }
+  ],
+  "n_reference_blocks": 4258,
+  "n_variant_records": 20
+}

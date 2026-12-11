@@ -28,7 +28,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 
 <!-- BEGIN GENERATED: module table -->
 
-245 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 82 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+248 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 82 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
@@ -199,14 +199,17 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `demo/hfe_state_demo.py` | 365 | script (run directly) | Core-thesis demo: one genome, four bloodwork states, four different values. |
 | `demo/lifecourse_archetypes.py` | 121 | script (run directly) | Four synthetic archetypes of pediatric genomic findings, run through the |
 | `demo/make_synthetic_allergy_wgs.py` | 328 | script (run directly) | SYNTHETIC - NOT A REAL PERSON. Builds the allergy-section gVCF fixtures in tests/fixtures/synthetic/allergy_wgs/. |
+| `demo/make_synthetic_matched_wgs.py` | 324 | script (run directly) | SYNTHETIC - NOT A REAL PERSON. Builds a sequencing-style gVCF of the same made-up person as data/test_genome.txt. |
 | `demo/monetization_panel.py` | 189 | script (run directly) | Coverage panel for the monetization inventory. SYNTHETIC GENOMES ONLY. |
 | `demo/multimodal_benchmark.py` | 511 | script (run directly) | One synthetic person. One modality added at a time. Watch the value move. |
+| `demo/peds_family_demo.py` | 184 | script (run directly) | SYNTHETIC - NOT A REAL PERSON OR STUDY. A randomized pediatric and family-planning demonstration for CI's run page. |
 | `demo/run_pilot.py` | 137 | script (run directly) | Run the synthetic pilot cohort and emit the manifest and artifacts. |
 | `demo/synthetic_cohort.py` | 301 | script (run directly) | A deterministic synthetic pilot cohort. No personal data, ever. |
 | `dev/a11y_axe.py` | 123 | script (run directly) | Run axe-core over rendered report pages in Chromium, light and dark, and say what it found (E28, the ranking's B7). |
 | `dev/areas.py` | 377 | script (run directly) | Where each clinical topic's economics lives: a generated index of the economics package by clinical area. |
 | `dev/change_audit.py` | 582 | script (run directly) | A change audit: what differs between two saved cohort runs of the same genomes, and why (Lane C, phase 3, 2026-11-24). |
 | `dev/ci_local.py` | 81 | script (run directly) | Run one CI job's shell steps on this machine, exactly as `.github/workflows/ci.yml` writes them. |
+| `dev/ci_summary.py` | 204 | script (run directly) | Write synthetic runs' results as Markdown for the GitHub Actions run page. |
 | `dev/connections.py` | 683 | script (run directly) | The connection map: for each value one pipeline stage hands to a later one, where it is made and where it goes. |
 | `dev/connections_seams.py` | 84 | script (run directly) | Connections the code's calls do not show, declared by hand for the connection map (`tools/dev/connections.py`). |
 | `dev/connections_trace.py` | 251 | script (run directly) | The run-time half of the connection map: which stage changes, in place, a value an earlier stage made. |

@@ -186,13 +186,16 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`main`](tools-demo.md#tools-demo-couple_screen--main) (function), `tools/demo/couple_screen.py`
 - [`main`](tools-demo.md#tools-demo-econ_reference_scenario--main) (function), `tools/demo/econ_reference_scenario.py`
 - [`main`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--main) (function), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`main`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--main) (function), `tools/demo/make_synthetic_matched_wgs.py`
 - [`main`](tools-demo.md#tools-demo-monetization_panel--main) (function), `tools/demo/monetization_panel.py`
 - [`main`](tools-demo.md#tools-demo-multimodal_benchmark--main) (function), `tools/demo/multimodal_benchmark.py`
+- [`main`](tools-demo.md#tools-demo-peds_family_demo--main) (function), `tools/demo/peds_family_demo.py`
 - [`main`](tools-demo.md#tools-demo-run_pilot--main) (function), `tools/demo/run_pilot.py`
 - [`main`](tools-dev.md#tools-dev-a11y_axe--main) (function), `tools/dev/a11y_axe.py`
 - [`main`](tools-dev.md#tools-dev-areas--main) (function), `tools/dev/areas.py`
 - [`main`](tools-dev.md#tools-dev-change_audit--main) (function), `tools/dev/change_audit.py`
 - [`main`](tools-dev.md#tools-dev-ci_local--main) (function), `tools/dev/ci_local.py`
+- [`main`](tools-dev.md#tools-dev-ci_summary--main) (function), `tools/dev/ci_summary.py`
 - [`main`](tools-dev.md#tools-dev-code_metrics--main) (function), `tools/dev/code_metrics.py`
 - [`main`](tools-dev.md#tools-dev-connections--main) (function), `tools/dev/connections.py`
 - [`main`](tools-dev.md#tools-dev-connections_trace--main) (function), `tools/dev/connections_trace.py`
@@ -317,6 +320,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`mark_indels_not_read`](core.md#core-grch37_curated_indels--mark_indels_not_read) (function), `core/grch37_curated_indels.py`
 - [`markdown`](econ-pathways.md#econ-pathways-pgx-cpic_level_a--markdown) (function), `econ/pathways/pgx/cpic_level_a.py`
 - [`markdown`](tools-benchmark.md#tools-benchmark-public_truth_scoreboard--markdown) (function), `tools/benchmark/public_truth_scoreboard.py`
+- [`markdown`](tools-demo.md#tools-demo-peds_family_demo--markdown) (function), `tools/demo/peds_family_demo.py`
 - [`markdown_report`](tools-builders.md#tools-builders-build_allele_reconciliation--markdown_report) (function), `tools/builders/build_allele_reconciliation.py`
 - [`marked_html`](report.md#report-components-provenance_label--marked_html) (function), `report/components/provenance_label.py`
 - [`MARKER`](core.md#core-external_callers--MARKER) (constant), `core/external_callers.py`
@@ -813,6 +817,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`NADAC_2026_11_18`](econ-pathways.md#econ-pathways-pgx-hla_b5801_strata--NADAC_2026_11_18) (constant), `econ/pathways/pgx/hla_b5801_strata.py`
 - [`NADAC_PRICE_YEAR`](econ-pathways.md#econ-pathways-pgx-hla_b5801_strata--NADAC_PRICE_YEAR) (constant), `econ/pathways/pgx/hla_b5801_strata.py`
 - [`naive_total`](econ-qualification.md#econ-qualification-double_counting--naive_total) (function), `econ/qualification/double_counting.py`
+- [`NAME`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--NAME) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`name_demands`](tools-builders.md#tools-builders-resolve_multiallelic_intent--name_demands) (function), `tools/builders/resolve_multiallelic_intent.py`
 - [`NAME_MIN_SHARE`](pgx.md#pgx-pair_estimate--NAME_MIN_SHARE) (constant), `pgx/pair_estimate.py`
 - [`NAME_NOTES`](core.md#core-curated_name_identity--NAME_NOTES) (constant), `core/curated_name_identity.py`
@@ -916,6 +921,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`NO_BENEFICIARY`](econ-partner.md#econ-partner-partner_summary--NO_BENEFICIARY) (constant), `econ/partner/partner_summary.py`
 - [`NO_CALL`](core.md#core-locus_resolution--NO_CALL) (constant), `core/locus_resolution.py`
 - [`NO_CALL`](tools-benchmark.md#tools-benchmark-hg002_array--NO_CALL) (constant), `tools/benchmark/hg002_array.py`
+- [`NO_CALL`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--NO_CALL) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`no_call_count`](report.md#report-dosage--no_call_count) (function), `report/dosage.py`
 - [`NO_CALL_REASON`](core.md#core-pharmcat_calls--NO_CALL_REASON) (constant), `core/pharmcat_calls.py`
 - [`NO_CALL_REASON`](core.md#core-tier1--NO_CALL_REASON) (constant), `core/tier1.py`
@@ -1087,6 +1093,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`NUDT15_DEFICIENT`](tools-demo.md#tools-demo-synthetic_cohort--NUDT15_DEFICIENT) (constant), `tools/demo/synthetic_cohort.py`
 - [`nudt15_estimate`](econ-totals.md#econ-totals-row_estimates--nudt15_estimate) (function), `econ/totals/row_estimates.py`
 - [`NUDT15_WT`](tools-demo.md#tools-demo-synthetic_cohort--NUDT15_WT) (constant), `tools/demo/synthetic_cohort.py`
+- [`NUM`](tools-dev.md#tools-dev-ci_summary--NUM) (constant), `tools/dev/ci_summary.py`
 - [`num_cls`](report.md#report-economic_views--num_cls) (function), `report/economic_views.py`
 - [`number_needed_to_screen`](econ-output.md#econ-output-plain--number_needed_to_screen) (function), `econ/output/plain.py`
 - [`numbers_in`](tools-audit.md#tools-audit-verify_pediatric_research--numbers_in) (function), `tools/audit/verify_pediatric_research.py`
@@ -1217,6 +1224,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`OUT`](tools-builders.md#tools-builders-resolve_multiallelic_intent--OUT) (constant), `tools/builders/resolve_multiallelic_intent.py`
 - [`OUT`](tools-builders.md#tools-builders-scan_inverted_segments--OUT) (constant), `tools/builders/scan_inverted_segments.py`
 - [`OUT`](tools-demo.md#tools-demo-make_synthetic_allergy_wgs--OUT) (constant), `tools/demo/make_synthetic_allergy_wgs.py`
+- [`OUT`](tools-demo.md#tools-demo-make_synthetic_matched_wgs--OUT) (constant), `tools/demo/make_synthetic_matched_wgs.py`
 - [`OUT`](tools-dev.md#tools-dev-areas--OUT) (constant), `tools/dev/areas.py`
 - [`OUT`](tools-release.md#tools-release-build_public_benchmark_package--OUT) (constant), `tools/release/build_public_benchmark_package.py`
 - [`OUT_DIR`](tools-builders.md#tools-builders-build_pgs_af_sidecar--OUT_DIR) (constant), `tools/builders/build_pgs_af_sidecar.py`

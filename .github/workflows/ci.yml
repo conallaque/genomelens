@@ -30,9 +30,9 @@ jobs:
       matrix:
         python-version: ["3.12", "3.13"]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: ${{ matrix.python-version }}
           cache: pip
@@ -60,18 +60,61 @@ jobs:
       # model, and without the flag the pipeline stops at its local-model check.
       - name: Generate a report end-to-end
         run: |
-          python analyze.py data/test_genome.txt --no-ai --output "${RUNNER_TEMP}/report.html"
+          set -o pipefail
+          python analyze.py data/test_genome.txt --no-ai --output "${RUNNER_TEMP}/report.html" | tee "${RUNNER_TEMP}/run.log"
           test -s "${RUNNER_TEMP}/report.html"
           test -s "${RUNNER_TEMP}/economic_analysis.html"
           test -s "${RUNNER_TEMP}/emergency_card.html"
+
+      # The same made-up person twice, each time with the made-up labs in data/test_labs.json (a 30-year-old
+      # with poor labs) and a height and weight that put the BMI at 35: once as the consumer-chip file and once as
+      # a sequencing-style gVCF of the same calls (tests/fixtures/synthetic/matched_wgs, built by
+      # tools/demo/make_synthetic_matched_wgs.py). Every input is synthetic; nothing is uploaded.
+      - name: Consumer chip with made-up bloodwork
+        run: |
+          set -o pipefail
+          mkdir -p "${RUNNER_TEMP}/chip-labs"
+          python analyze.py data/test_genome.txt --bloodwork data/test_labs.json --height-cm 178 --weight-kg 111 --no-ai \
+            --output "${RUNNER_TEMP}/chip-labs/report.html" | tee "${RUNNER_TEMP}/chip-labs/run.log"
+          test -s "${RUNNER_TEMP}/chip-labs/report.html"
+          test -s "${RUNNER_TEMP}/chip-labs/bloodwork.html"
+
+      - name: Sequencing file (gVCF) with made-up bloodwork
+        run: |
+          set -o pipefail
+          mkdir -p "${RUNNER_TEMP}/wgs-labs"
+          python analyze.py tests/fixtures/synthetic/matched_wgs/SYN-TESTGENOME-WGS.snp-indel.genome.vcf.gz \
+            --bloodwork data/test_labs.json --height-cm 178 --weight-kg 111 --no-ai \
+            --output "${RUNNER_TEMP}/wgs-labs/report.html" | tee "${RUNNER_TEMP}/wgs-labs/run.log"
+          test -s "${RUNNER_TEMP}/wgs-labs/report.html"
+          test -s "${RUNNER_TEMP}/wgs-labs/bloodwork.html"
+
+      # On the run's page: the two runs side by side, each run's results, and the randomized pediatric and
+      # family-planning demonstration (invented inputs; the seed is the run number, printed so it can be repeated).
+      - name: Show the synthetic results on the run page
+        run: |
+          {
+            python -m tools.dev.ci_summary compare \
+              --title "Consumer chip vs sequencing: the same made-up person, both with made-up bloodwork" \
+              --about "Not a real person. The sequencing file carries the chip's genotype, read the way the program reads it, at the sites the program reads that the chip types (three whose letters cannot be written on the plus strand are left uncovered and listed in the fixture's manifest), plus one public ClinVar LDLR variant a chip does not type. Sites the chip leaves untyped are covered as reference, as sequencing reads them, and the file covers the program's sites and screened genes, not a whole genome, so risk alleles found counts reference bases that are themselves the risk allele and the haplogroups are the reference genome's." \
+              --run "Consumer chip" "${RUNNER_TEMP}/chip-labs" "${RUNNER_TEMP}/chip-labs/run.log" \
+              --run "Sequencing (gVCF)" "${RUNNER_TEMP}/wgs-labs" "${RUNNER_TEMP}/wgs-labs/run.log"
+            python -m tools.dev.ci_summary run "${RUNNER_TEMP}/chip-labs" --log "${RUNNER_TEMP}/chip-labs/run.log" \
+              --title "Consumer chip with made-up bloodwork: every result" \
+              --about "data/test_genome.txt with data/test_labs.json (age 30, poor labs) and a BMI of 35. Not a real person."
+            python -m tools.dev.ci_summary run "${RUNNER_TEMP}/wgs-labs" --log "${RUNNER_TEMP}/wgs-labs/run.log" \
+              --title "Sequencing (gVCF) with made-up bloodwork: every result" \
+              --about "The same made-up person as a sequencing-style gVCF, with the same labs and BMI. Not a real person."
+            python -m tools.demo.peds_family_demo --seed "${GITHUB_RUN_NUMBER:-1}" --markdown
+          } >> "${GITHUB_STEP_SUMMARY:-/dev/stdout}"
 
   lint:
     name: lint and types
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -95,7 +138,7 @@ jobs:
     name: no genotype data in the tree
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # A standing condition of this repository is that no real genome ever
       # enters it. The .gitignore blanket-ignores *.csv with one path-anchored
@@ -146,9 +189,9 @@ jobs:
     name: lock, licenses, SBOM and vulnerability record agree
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -164,9 +207,9 @@ jobs:
     name: documentation site (MkDocs strict mode)
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
@@ -181,7 +224,7 @@ jobs:
       - name: Build the site
         run: python -m tools.docs.build_site
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: documentation-site
           path: build/docs-site/site
@@ -190,9 +233,9 @@ jobs:
     name: unsigned macOS app (Apple silicon)
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
 

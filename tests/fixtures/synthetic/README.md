@@ -28,3 +28,15 @@ arrives in. Blocking them globally with no exception is how a project ends
 up with no runnable test data and someone reaches for a real file. This
 directory is the exception, and `tools/dev/privacy_guard.py` treats it as the
 one approved location.
+
+## `matched_wgs/`: the chip test genome's person, as sequencing
+
+`SYN-TESTGENOME-WGS.snp-indel.genome.vcf.gz` is a sequencing-style gVCF of the same made-up person as
+`data/test_genome.txt`, built by `python -m tools.demo.make_synthetic_matched_wgs` (which also writes
+`manifest.json`). It carries the chip's genotype, read the way the program reads it (`core.genotype_strand`),
+at every site the engine reads that the chip types, reference blocks over the gene-screen genes, the
+drug-gene windows and every site the engine reads (indels included), and one public ClinVar LDLR record
+chosen by rule. The person is XY: chrX and chrY outside the pseudoautosomal regions and chrM are haploid.
+A chip call that is not a plus-strand allele of its site is left uncovered rather than guessed, and the
+manifest lists each one. No reference genome is read: blocks carry `N` as their reference base. CI runs it
+and the chip file with the made-up labs in `data/test_labs.json` to show what the two kinds of input change.
