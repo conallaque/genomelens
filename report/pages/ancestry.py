@@ -223,6 +223,57 @@ def build_blood_type_html(bt: dict | None) -> str:
 """
 
 
+def _archaic_sprime_html(ar: dict | None) -> str:
+    """The optional archaic-segment pack's block (`ancestry/archaic_pack.py`): empty when the pack is not installed, so the section is then exactly what it was."""
+    if not ar:
+        return ""
+    head = '<h3 style="margin:18px 0 6px">🧩 Archaic-Segment Markers</h3>'
+    credit = f'<div style="font-size:.78em;color:#9aa4b0;margin:6px 0 4px">📖 {_esc(ar.get("attribution") or ar.get("citation", ""))}</div>'     # the CC BY credit, with the method's citation inside it
+    if not ar.get("available"):
+        return f"""
+{head}
+<div style="color:#4a5560;line-height:1.55;border:1px solid #dbe3ec;border-radius:10px;padding:12px 16px;background:#fbfcfd">{_esc(ar.get("reason", ""))}</div>
+{credit}"""
+    rows = ""
+    for r in ar.get("regions") or []:
+        rows += (f'<tr><td class="gt-cell">chr{r["chrom"]}:{r["start"]:,}-{r["end"]:,}</td><td>{r["n_sites_read"]:,} of {r["n_sites_in_table"]:,}</td>'
+                 f'<td>{r["n_sites_carrying"]:,}</td><td>{r["n_archaic_alleles"]:,}</td><td>{r["n_populations_called"]} of {ar.get("n_populations_in_table", 0)}</td></tr>')
+    region_html = ""
+    rule = ar.get("region_rule") or {}
+    if rows:
+        region_html = f"""
+<details><summary>{len(ar["regions"])} regions where most of the sites read carry an archaic-matching allele</summary>
+<div class="tbl-wrap"><table class="snp-tbl"><thead><tr>
+  <th>Region (GRCh37)</th><th>Sites read</th><th>Sites carrying</th><th>Alleles</th><th>Called in</th></tr></thead>
+<tbody>{rows}</tbody></table></div>
+<div style="color:#8a94a3;font-size:.78em;margin-top:4px">A region is the union of the segments called in any of the reference groups, so it can be longer than any one segment. It is listed
+  when at least {rule.get("min_sites_read", 0)} of its sites were read and {round(float(rule.get("min_share_carrying", 0)) * 100)}% or more of those carry an archaic-matching allele. Up to {rule.get("shown", 0)} are shown.</div></details>"""
+    asked, in_table = ar.get("n_sites_asked", ar["n_sites_in_table"]), ar["n_sites_in_table"]
+    sites_line = (f'at {ar["n_sites_read"]:,} of {in_table:,} table sites read' if asked >= in_table
+                  else f'read at {ar["n_sites_read"]:,} of the {asked:,} sites asked (an evenly spaced subset of the {in_table:,} in the table)')
+    return f"""
+{head}
+<div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:8px;
+     background:linear-gradient(135deg,#f4f8fc,#eef2f7);border:1px solid #dbe3ec;
+     border-radius:10px;padding:14px 18px">
+  <div style="text-align:center;min-width:110px">
+    <div style="font-size:.75em;color:#8a94a3;text-transform:uppercase">Archaic-matching alleles</div>
+    <div style="font-size:2.3em;font-weight:800;color:#12467a">{ar["n_archaic_alleles"]:,}</div>
+    <div style="font-size:.8em;color:#8a94a3">{sites_line}</div>
+  </div>
+  <div style="flex:1;min-width:220px">
+    <div style="color:#4a5560;line-height:1.55">{ar["n_sites_carrying"]:,} of the sites read carry at least one allele that the Sprime method called as putatively archaic-derived
+      ({ar["n_sites_homozygous"]:,} carry two).</div>
+    <div style="color:#8a94a3;font-size:.78em;margin-top:4px">
+      A descriptive tally of a larger set of markers than the curated panel above, called without a reference archaic genome, so a call does not say
+      whether Neanderthals, Denisovans or another archaic population contributed it. It is population-history information only: it is not an ancestry percentage, ranks no group,
+      and says nothing about health or traits. It counts only the sites your file reads ({ar.get("read_from", "genotype file")}), so it is not comparable between files with different coverage.
+      GRCh37 coordinates; the table is built from {ar.get("n_populations_in_table", 0)} reference group{"" if ar.get("n_populations_in_table", 0) == 1 else "s"} outside Africa.</div>
+  </div>
+</div>{region_html}
+{credit}"""
+
+
 def build_deep_ancestry_html(da: dict | None) -> str:
     """State-of-the-art deep ancestry — Neanderthal, ancient populations,
     N-S European axis, and haplogroup migration timelines."""
@@ -269,6 +320,8 @@ def build_deep_ancestry_html(da: dict | None) -> str:
   <th>rsID</th><th>Locus / trait</th><th>Genotype</th><th>N-allele</th><th>Dose</th></tr></thead>
 <tbody>{rows}</tbody></table></div></details>
 <div style="font-size:.78em;color:#9aa4b0;margin:6px 0 4px">📖 {_esc(n['citation'])}</div>"""
+
+    neanderthal_html += _archaic_sprime_html(da.get("archaic_sprime"))     # "" without the optional pack, so the section is unchanged
 
     # ── Ancient populations ─────────────────────────────────────────────
     ap = da.get("ancient_populations") or {}

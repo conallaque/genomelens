@@ -422,7 +422,11 @@ def run(ctx: RunContext):
     tier1_path = output_path.parent / "tier1_results.json"
     from core.use_statement import add_to_json as _ruo
     _ruo(tier1_summary)                  # E-983: the research-use statement as a top-level field; no existing key changes
-    emit_json(tier1_path, tier1_summary, indent=2,
+    # DRUG-HIDE-01: the file carries the curated rows as the report prints them (core/pgx_display_policy.py): a medicine category's
+    # "what to do" and a cross-reference into one go through the one display policy. Only the written copy changes: tier1_summary
+    # itself, which the economics read below, keeps the curated text.
+    from core.pgx_display_policy import displayable_variants as _displayable_variants
+    emit_json(tier1_path, {**tier1_summary, "variants": _displayable_variants(tier1_results)}, indent=2,
               writer_id="pipeline.tier1_results",
               artifact_kind=ArtifactKind.JSON_PAYLOAD)
     ctx.save(locals(), ("bloodwork_result", "exercise_result", "genetic_age_result", "hla_result", "local_ancestry_result", "mr_result", "nutrition_result", "pgx_sim_result", "phewas_result", "reproductive_result", "roh_result", "supplement_result", "tier1_path", "tier1_summary", "wellness_result",))

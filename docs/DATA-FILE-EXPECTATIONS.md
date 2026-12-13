@@ -60,8 +60,8 @@ knowledge, not in your data.
 ## How much the extra data changes the drug-gene calls
 
 The program's pharmacogene calls have been scored against public truth sets (the GeT-RM reference samples), with the
-open-source PharmCAT caller as a comparison, for a gVCF and for a variants-only file. The measured results are part of a
-research submission and are withheld from this release until after presentation (ISPOR 2027, May 23-26). The benchmark
+open-source PharmCAT caller as a comparison, for a gVCF and for a variants-only file. The measured results are in
+`validation/public_truth/pharmcat_concordance.md`. The benchmark
 tools ship in `tools/benchmark/` and can be rerun on the public samples (`validation/public_truth/README.md`). In
 general, a gVCF gives more exact calls than a variants-only file, because it shows which positions were read.
 

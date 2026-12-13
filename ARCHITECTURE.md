@@ -207,7 +207,7 @@ directly or not, from an entry point (`analyze.py`, `cli.py`, `setup.py`, `genom
 not proven to execute. The counts below are generated from it (`python -m tools.dev.doc_counts`):
 
 <!-- BEGIN GENERATED: reachability counts -->
-Counting real modules (not packages, not alias files), 597 are imported by production code, 29 only by tools, 18 only by
+Counting real modules (not packages, not alias files), 600 are imported by production code, 29 only by tools, 18 only by
 tests, 5 only by validation scripts, and 5 by nothing. In `econ/`, **20 of 228 modules never run in a report**; they are
 in `econ/program/` (14), `econ/lifecourse/` (4), `econ/pathways/` (1), `econ/research/` (1).
 <!-- END GENERATED: reachability counts -->

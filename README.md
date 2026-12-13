@@ -241,7 +241,7 @@ Then run
 `python3 -m tools.benchmark.public_truth_build --getrm GETRM.xlsx --smn-pdf SMN.pdf --ped g1k_3202_ped.txt --fetch`.
 The command rewrites the table and the CPIC phenotype table, and rebuilds the two GeT-RM truth tables from your inputs. The
 scorer (`tools/benchmark/public_truth_score.py`) reads the table from that path. The benchmark's measured results are
-withheld from this release until after presentation (ISPOR 2027, May 23-26).
+in [validation/public_truth/pharmcat_concordance.md](validation/public_truth/pharmcat_concordance.md).
 
 ## Status snapshot (November 22, 2026)
 
@@ -257,6 +257,62 @@ The module and cohort figures are from November 22, 2026; the test count was rec
 - **Public cohort.** All 50 public genomes (30 PGP-HMS individuals; 20 GIAB, Platinum and 1000 Genomes parents) ran end
   to end on November 17, each input checked against its hash.
 - **Checks.** More than 21,000 tests pass locally on the v2.0 release code (December 9, 2026), and the golden synthetic run and the economic invariants hold.
+
+## Optional Scientific Integrations
+
+GenomeLens leans on the work of the scientific community. These optional add-ons bring in public resources that other groups built and maintain. Each one is installed by a setup flag, runs only on your own machine, and changes nothing in a report until you install it. Credit for the data and methods belongs to the people and organizations named below. GenomeLens's own contribution is the code that reads them and where it places them beside a finding; its report logic and health economics are its own work. Nothing here implies a partnership with, or an endorsement, affiliation or certification by, any of them.
+
+### Optional Scientific Integrations: evidence packs
+
+Five optional packs add gene-level context beside findings the program already reports. They are off until you install them, all processing stays on your machine, and nothing is looked up on the web while a report is written. A pack never creates a finding, never changes a call, a status or a headline, and carries no economic value. A machine without the packs gets exactly the same report as before.
+
+```bash
+python setup.py --evidence-packs            # about 28 MB to download (26 MB of it GenCC's export), about 1.9 MB kept; skipped for a pack already installed
+python setup.py --evidence-packs-refresh    # download them again
+python setup.py --check                     # lists each pack (installed, not installed, damaged, or refused by its license row)
+```
+
+`--all` includes `--evidence-packs`. Each download is pinned by SHA-256 in `core/evidence_packs.py`; the files go to `reference/evidence_packs/` (never tracked by git), and a record beside each names its source URL, version, retrieval date, size and SHA-256 (and the source file's own Last-Modified date where the server gives one). GenCC's export (about 26 MB) is read in once and the raw file is not kept; the site limits downloads to 20 per IP per day.
+
+| Pack | What it adds | Where it shows | Source and terms |
+|---|---|---|---|
+| **ClinGen dosage sensitivity** | ClinGen's haploinsufficiency and triplosensitivity scores for a gene (a loss is read against the first, a gain against the second) | Beside the genes of copy-number and structural-variant calls on the condition pages and the ACMG clinical-variants page | ClinGen, CC0 1.0. "Clinical Genome Resource. https://clinicalgenome.org [date accessed]". Cite Rehm HL et al., N Engl J Med 2015;372:2235 and the ClinGen Consortium, Genet Med 2025;27:101228. The ClinGen logo is not used |
+| **ClinGen gene-disease validity** | ClinGen's classification (Definitive, Strong, Moderate, Limited, Disputed, Refuted) and disease for a gene, with its mode of inheritance | Under each finding on the ClinVar clinical-variants page, and on a condition page that reports a finding | The ClinGen extract already in `data/clingen/` (no new download); `--evidence-packs` switches the display on. CC0 1.0, attribution as above |
+| **Gene2Phenotype (G2P)** | The gene-disease pair with its allelic requirement, mutation consequence and molecular mechanism | Under a finding in a gene that is already reported (the same two pages) | Gene2Phenotype, EMBL-EBI, https://www.ebi.ac.uk/gene2phenotype; EMBL-EBI terms of use. Cite Thormann A et al., Nat Commun 2019;10:2373. The OMIM and MIM columns, which belong to a third party, are dropped when the file is read in and no OMIM data is kept |
+| **MANE** | Whether the transcript a page names is the MANE Select or a MANE Plus Clinical transcript of its gene (release v1.5), and which one MANE Select is when it is not | The transcript note under each condition on the condition pages | NCBI and EMBL-EBI, no restrictions; the National Library of Medicine requests acknowledgment. Cite Morales J et al., Nature 2022;604:310 |
+| **GenCC** | GenCC's harmonized classification (Definitive, Strong, Moderate, Supportive, Limited, Disputed, Refuted, No Known Disease Relationship) for each gene-disease pair, with the disease, its mode of inheritance and the submitters behind each classification | Under a finding in a gene that is already reported (the same two pages) | GenCC, the Gene Curation Coalition, https://thegencc.org, and its contributing submitters; CC0 1.0. Cite DiStefano MT et al., Genet Med 2022;24:1732. Disease names are MONDO's (CC BY 4.0). The export's OMIM identifier and title columns and the submitters' free-text notes are dropped when the file is read in; no OMIM data is kept |
+
+License and use rows for each pack are E1 to E5 in [docs/USE-RIGHTS.md](docs/USE-RIGHTS.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+### Optional Scientific Integrations: archaic-segment markers (Sprime)
+
+**An optional table for the Deep Ancestry section, under CC BY 4.0, GRCh37 only.** The Deep Ancestry section already checks a small curated panel of
+Neanderthal-tagged variants. With the archaic-segment table installed it also counts how many alleles your file carries at the variants that
+the Sprime method (Browning et al., Cell 2018;173:53-61, [doi:10.1016/j.cell.2018.02.031](https://doi.org/10.1016/j.cell.2018.02.031)) called as
+putatively archaic-derived in 1000 Genomes populations outside Africa and in Papuans, and lists the regions where most of the variants it reads carry one.
+It is population-history information only: it is not an ancestry percentage, ranks no group, and says nothing about health or traits. Nothing in the
+economics reads it.
+
+The call files are the dataset "Sprime results for 1000 Genomes non-African populations and SGDP Papuans"
+([Mendeley Data, doi:10.17632/y7hyt83vxr.1](https://data.mendeley.com/datasets/y7hyt83vxr/1), CC BY 4.0, 20 archives, 49.5 MB). Its file links are behind the host's bot
+challenge, so `setup.py` cannot fetch them and you download them yourself:
+
+1. Open the dataset page in a browser and choose "Download All".
+2. Build the table from what you downloaded (a folder of the twenty `*_sprime_results.tar.gz` files, or the zip):
+
+```bash
+python setup.py --archaic --archaic-from ~/Downloads/<the folder or the zip>
+```
+
+The installer checks each archive against the size and SHA-256 the dataset lists, merges the twenty populations into one table of autosomal single-nucleotide sites
+(`reference/archaic/sprime_grch37.npz`, never tracked), and writes the attribution and a note that the data were changed into the table and the report.
+`python setup.py --all` builds it too when the files are already in `reference/archaic/source/`, and skips it quietly otherwise. `python setup.py --check` says whether it is installed.
+
+The table is GRCh37 only. A GRCh38 file, or one whose build cannot be told, is not read, and the report says so: no coordinates are moved between builds.
+A chip or genotype export is read at the sites it holds; a whole-genome gVCF is read through its reference blocks; a variants-only VCF, which cannot tell
+homozygous reference from not covered, is not read. The count is over the sites read, which the report prints beside it, so it is not comparable between
+files with different coverage. Without the table the report is exactly what it was. Everything runs on your machine; nothing is sent anywhere.
+See [docs/USE-RIGHTS.md](docs/USE-RIGHTS.md) (P1) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for the terms and the credit.
 
 ## Documentation
 

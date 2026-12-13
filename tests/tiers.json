@@ -1,10 +1,10 @@
 {
  "_what_this_is": "Test files per tier, chosen by measured time (python -m tools.dev.test_tiers REPORT.xml). A plain `pytest` runs every test; `pytest -m smoke` or `-m core` runs less.",
  "_measured": {
-  "date": "2026-12-10",
+  "date": "2026-12-13",
   "smoke_seconds_per_file": 0.5,
   "core_seconds_per_file": 10.0,
-  "files_measured": 1231
+  "files_measured": 1237
  },
  "smoke": [
   "tests/golden/test_v6_golden.py",
@@ -325,6 +325,7 @@
   "tests/unit/test_evidence_hierarchy_e3.py",
   "tests/unit/test_evidence_layer.py",
   "tests/unit/test_evidence_lines_e3.py",
+  "tests/unit/test_evidence_packs_not_installed.py",
   "tests/unit/test_excluded_rows_show_their_values_hv64_hv41.py",
   "tests/unit/test_execution_provenance.py",
   "tests/unit/test_exercise.py",
@@ -757,6 +758,7 @@
   "tests/unit/test_public_truth_scoreboard.py",
   "tests/unit/test_public_truth_scoring.py",
   "tests/unit/test_public_truth_split.py",
+  "tests/unit/test_public_truth_tiers_doc.py",
   "tests/unit/test_published_models_a16.py",
   "tests/unit/test_qc_never_writes_beside_input.py",
   "tests/unit/test_qc_panel_callability_integration.py",
@@ -1354,6 +1356,8 @@
   "tests/unit/test_evidence_hierarchy_e3.py",
   "tests/unit/test_evidence_layer.py",
   "tests/unit/test_evidence_lines_e3.py",
+  "tests/unit/test_evidence_packs.py",
+  "tests/unit/test_evidence_packs_not_installed.py",
   "tests/unit/test_evppi_regression_2026_11_19.py",
   "tests/unit/test_excluded_rows_show_their_values_hv64_hv41.py",
   "tests/unit/test_execution_provenance.py",
@@ -1752,6 +1756,7 @@
   "tests/unit/test_pgx_definition_calls_slco1b1_e832.py",
   "tests/unit/test_pgx_definition_calls_tpmt_e824.py",
   "tests/unit/test_pgx_definition_calls_ugt1a1_e830.py",
+  "tests/unit/test_pgx_display_policy.py",
   "tests/unit/test_pgx_drug_entries_reach_their_phenotype.py",
   "tests/unit/test_pgx_drug_phenotypes_d_a_308.py",
   "tests/unit/test_pgx_economics_conditionality.py",
@@ -1889,6 +1894,7 @@
   "tests/unit/test_public_truth_scoreboard.py",
   "tests/unit/test_public_truth_scoring.py",
   "tests/unit/test_public_truth_split.py",
+  "tests/unit/test_public_truth_tiers_doc.py",
   "tests/unit/test_published_models_a16.py",
   "tests/unit/test_qc_never_writes_beside_input.py",
   "tests/unit/test_qc_panel_callability_integration.py",
@@ -2175,6 +2181,7 @@
   "tests/unit/test_adapters_iron_cvd.py",
   "tests/unit/test_adapters_lifetime.py",
   "tests/unit/test_adapters_pgx.py",
+  "tests/unit/test_archaic_pack.py",
   "tests/unit/test_artifact_emission_boundary.py",
   "tests/unit/test_audit_regressions_2026_09_26.py",
   "tests/unit/test_audit_regressions_round7.py",
@@ -2196,6 +2203,7 @@
   "tests/unit/test_pediatric_models.py",
   "tests/unit/test_pediatric_registry_fresh.py",
   "tests/unit/test_pediatric_round3_2026_10_09.py",
+  "tests/unit/test_pgx_display_policy_outputs.py",
   "tests/unit/test_pooled_life_years_not_genome_attributable.py",
   "tests/unit/test_refused_rows_never_enter_the_pool.py",
   "tests/unit/test_run_index.py",
@@ -2791,6 +2799,10 @@
   "tests/unit/test_ar_carriers_priced_in_reproductive_row.py": {
    "tests": 12,
    "seconds": 0.1
+  },
+  "tests/unit/test_archaic_pack.py": {
+   "tests": 43,
+   "seconds": 14.464
   },
   "tests/unit/test_array_indel_calls.py": {
    "tests": 29,
@@ -3783,6 +3795,14 @@
   "tests/unit/test_evidence_lines_e3.py": {
    "tests": 7,
    "seconds": 0.299
+  },
+  "tests/unit/test_evidence_packs.py": {
+   "tests": 41,
+   "seconds": 0.831
+  },
+  "tests/unit/test_evidence_packs_not_installed.py": {
+   "tests": 6,
+   "seconds": 0.142
   },
   "tests/unit/test_evppi_regression_2026_11_19.py": {
    "tests": 12,
@@ -5424,6 +5444,14 @@
    "tests": 13,
    "seconds": 0.015
   },
+  "tests/unit/test_pgx_display_policy.py": {
+   "tests": 28,
+   "seconds": 0.751
+  },
+  "tests/unit/test_pgx_display_policy_outputs.py": {
+   "tests": 6,
+   "seconds": 11.65
+  },
   "tests/unit/test_pgx_drug_entries_reach_their_phenotype.py": {
    "tests": 19,
    "seconds": 0.089
@@ -5975,6 +6003,10 @@
   "tests/unit/test_public_truth_split.py": {
    "tests": 4,
    "seconds": 0.002
+  },
+  "tests/unit/test_public_truth_tiers_doc.py": {
+   "tests": 5,
+   "seconds": 0.0
   },
   "tests/unit/test_published_models_a16.py": {
    "tests": 17,

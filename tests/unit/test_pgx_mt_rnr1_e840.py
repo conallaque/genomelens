@@ -115,7 +115,8 @@ def test_the_aminoglycoside_row_marks_cpics_own_sentence_as_this_genomes_and_add
     before = _build_drug_database_html([finding], {}, None)
     after = _build_drug_database_html([finding], {"MT-RNR1": call}, None)
     assert "MT-RNR1 Increased risk of aminoglycoside-induced hearing loss</div>" in after and "For your phenotype" in after
-    assert "Avoid aminoglycoside" in after
+    # DRUG-HIDE-01: CPIC's sentence prints as the pointer to the guideline (core/pgx_display_policy.py); the slot is still marked as this genome's
+    assert "Avoid aminoglycoside" not in after and "See the CPIC guideline for this drug and phenotype (cpicpgx.org)." in after
 
     def advice(html):
         return sorted(re.findall(r"<li><strong>[^<]*:</strong> (.*?)</li>", html))

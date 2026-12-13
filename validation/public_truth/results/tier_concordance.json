@@ -1,0 +1,163 @@
+{
+  "what": "Exact-diplotype concordance of GenomeLens and PharmCAT against GeT-RM consensus truth on public 1000 Genomes 30x samples, in three input forms. Counts only; the per-sample rows are not part of this repository. Read by tools/benchmark/public_truth_tiers_doc.py.",
+  "measured_on": {
+    "program_revision": "b76a6bb14121f4db77e64a9528b897476bf32f70",
+    "setup_manifest_sha256": "29c8ec0dcea815effc5d39e305187b7f6cd8a24e9c70f31bd9fc78520873babe",
+    "pharmcat": "v3.4.0"
+  },
+  "samples_processed": 148,
+  "development_samples": 93,
+  "heldout_samples": 55,
+  "sets": {
+    "development": {
+      "pairs_scored": 536,
+      "not_comparable": 33,
+      "structural_excluded": 1,
+      "compared": 502,
+      "gvcf": {
+        "pharmcat": {
+          "exact": 423,
+          "phenotype_wrong": 5,
+          "phenotype_indeterminate": 46
+        },
+        "genomelens": {
+          "exact": 422,
+          "phenotype_wrong": 5,
+          "phenotype_indeterminate": 8
+        }
+      },
+      "gvcf_plus_reads": {
+        "genomelens": {
+          "exact": 423,
+          "phenotype_wrong": 5,
+          "phenotype_indeterminate": 8
+        },
+        "pharmcat_cannot_use_reads": {
+          "exact": 423,
+          "phenotype_wrong": 5,
+          "phenotype_indeterminate": 46
+        }
+      },
+      "variants_only": {
+        "genomelens": {
+          "exact": 403,
+          "phenotype_wrong": 5,
+          "phenotype_indeterminate": 77
+        },
+        "pharmcat_assuming_absent_is_reference": {
+          "exact": 423,
+          "phenotype_wrong": 5,
+          "phenotype_indeterminate": 46
+        },
+        "pharmcat_without_that_assumption": {
+          "exact": 275,
+          "phenotype_wrong": 29,
+          "phenotype_indeterminate": 175
+        }
+      },
+      "reads_changed_exact_pairs": 1,
+      "genomelens_exact_pairs_lost_on_variants_only": 19,
+      "dpyd": {
+        "genomelens_gvcf": {
+          "missed_carrier": 0,
+          "false_carrier": 1,
+          "no_phenotype_stated": 0,
+          "no_phenotype_stated_truth_IM_or_PM": 0
+        },
+        "genomelens_variants_only": {
+          "missed_carrier": 0,
+          "false_carrier": 1,
+          "no_phenotype_stated": 66,
+          "no_phenotype_stated_truth_IM_or_PM": 6
+        },
+        "pharmcat_gvcf": {
+          "missed_carrier": 0,
+          "false_carrier": 1,
+          "no_phenotype_stated": 37,
+          "no_phenotype_stated_truth_IM_or_PM": 9
+        },
+        "pharmcat_variants_only_without_assumption": {
+          "missed_carrier": 0,
+          "false_carrier": 1,
+          "no_phenotype_stated": 53,
+          "no_phenotype_stated_truth_IM_or_PM": 9
+        }
+      }
+    },
+    "heldout": {
+      "pairs_scored": 302,
+      "not_comparable": 17,
+      "structural_excluded": 1,
+      "compared": 284,
+      "gvcf": {
+        "pharmcat": {
+          "exact": 244,
+          "phenotype_wrong": 0,
+          "phenotype_indeterminate": 18
+        },
+        "genomelens": {
+          "exact": 250,
+          "phenotype_wrong": 2,
+          "phenotype_indeterminate": 1
+        }
+      },
+      "gvcf_plus_reads": {
+        "genomelens": {
+          "exact": 250,
+          "phenotype_wrong": 2,
+          "phenotype_indeterminate": 1
+        },
+        "pharmcat_cannot_use_reads": {
+          "exact": 244,
+          "phenotype_wrong": 0,
+          "phenotype_indeterminate": 18
+        }
+      },
+      "variants_only": {
+        "genomelens": {
+          "exact": 240,
+          "phenotype_wrong": 2,
+          "phenotype_indeterminate": 38
+        },
+        "pharmcat_assuming_absent_is_reference": {
+          "exact": 244,
+          "phenotype_wrong": 0,
+          "phenotype_indeterminate": 18
+        },
+        "pharmcat_without_that_assumption": {
+          "exact": 146,
+          "phenotype_wrong": 11,
+          "phenotype_indeterminate": 107
+        }
+      },
+      "reads_changed_exact_pairs": 0,
+      "genomelens_exact_pairs_lost_on_variants_only": 10,
+      "dpyd": {
+        "genomelens_gvcf": {
+          "missed_carrier": 0,
+          "false_carrier": 2,
+          "no_phenotype_stated": 0,
+          "no_phenotype_stated_truth_IM_or_PM": 0
+        },
+        "genomelens_variants_only": {
+          "missed_carrier": 0,
+          "false_carrier": 2,
+          "no_phenotype_stated": 37,
+          "no_phenotype_stated_truth_IM_or_PM": 3
+        },
+        "pharmcat_gvcf": {
+          "missed_carrier": 0,
+          "false_carrier": 0,
+          "no_phenotype_stated": 17,
+          "no_phenotype_stated_truth_IM_or_PM": 6
+        },
+        "pharmcat_variants_only_without_assumption": {
+          "missed_carrier": 0,
+          "false_carrier": 0,
+          "no_phenotype_stated": 27,
+          "no_phenotype_stated_truth_IM_or_PM": 6
+        }
+      }
+    }
+  }
+}

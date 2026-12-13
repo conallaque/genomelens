@@ -23,10 +23,11 @@ if TYPE_CHECKING:
 def run(ctx: RunContext):
     """Stage 11 of 29: metals, detox, urologic, gut, deep ancestry, ancient DNA, blood type, neurochemistry, addiction, traits, environment.
 
-    Reads: mt_result, read_source, sample_identity, snps_df, tier1_path, y_result.
+    Reads: detected_build, mt_result, read_source, sample_identity, snps_df, tier1_path, y_result.
     Writes: addiction_genetics_result, ancient_dna_result, blood_type_result, clinical_variants_result, deep_ancestry_result, detox_result, economics_result, environmental_optimization_result, gut_health_result, metal_oxidative_result, neurochemistry_result, polygenic_traits_result, tnrc18_result, urologic_result.
     """
     args = ctx.args
+    detected_build = ctx.detected_build if "detected_build" in ctx else None
     if "mt_result" in ctx:
         mt_result = ctx.mt_result
     read_source = ctx.read_source if "read_source" in ctx else None
@@ -97,12 +98,16 @@ def run(ctx: RunContext):
     if analyze_deep_ancestry is not None:
         try:
             deep_ancestry_result = analyze_deep_ancestry(
-                snps_df, y_result=y_result, mt_result=mt_result)
+                snps_df, y_result=y_result, mt_result=mt_result, build=detected_build)
             if deep_ancestry_result.get("available"):
                 nea = (deep_ancestry_result.get("neanderthal") or {})
                 log(f"  Deep ancestry: Neanderthal ~{nea.get('approx_pct','?')}% "
                     f"({nea.get('tier','?')}), ancient-pop top = "
                     f"{(deep_ancestry_result.get('ancient_populations') or {}).get('top','?')}")
+            _archaic = deep_ancestry_result.get("archaic_sprime")        # only when the optional archaic-segment pack is installed
+            if _archaic is not None:
+                log("  Archaic-segment pack: " + (f"{_archaic['n_archaic_alleles']:,} archaic-matching alleles at {_archaic['n_sites_read']:,} sites read"
+                                                  if _archaic.get("available") else str(_archaic.get("reason", "not read"))))
         except Exception as e:
             log(f"  WARNING: Deep-ancestry module failed: {e}")
 

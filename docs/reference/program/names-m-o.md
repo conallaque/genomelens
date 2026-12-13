@@ -95,6 +95,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`main`](tools-benchmark.md#tools-benchmark-public_truth_scoreboard--main) (function), `tools/benchmark/public_truth_scoreboard.py`
 - [`main`](tools-benchmark.md#tools-benchmark-public_truth_smn--main) (function), `tools/benchmark/public_truth_smn.py`
 - [`main`](tools-benchmark.md#tools-benchmark-public_truth_split--main) (function), `tools/benchmark/public_truth_split.py`
+- [`main`](tools-benchmark.md#tools-benchmark-public_truth_tiers_doc--main) (function), `tools/benchmark/public_truth_tiers_doc.py`
 - [`main`](tools-benchmark.md#tools-benchmark-public_truth_y--main) (function), `tools/benchmark/public_truth_y.py`
 - [`main`](tools-benchmark.md#tools-benchmark-validate_ace_alu--main) (function), `tools/benchmark/validate_ace_alu.py`
 - [`main`](tools-benchmark.md#tools-benchmark-validate_ancestry_panel--main) (function), `tools/benchmark/validate_ancestry_panel.py`
@@ -167,6 +168,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`main`](tools-builders.md#tools-builders-build_roh_backbone--main) (function), `tools/builders/build_roh_backbone.py`
 - [`main`](tools-builders.md#tools-builders-build_roh_backbone_grch37--main) (function), `tools/builders/build_roh_backbone_grch37.py`
 - [`main`](tools-builders.md#tools-builders-build_rsid_coordinates--main) (function), `tools/builders/build_rsid_coordinates.py`
+- [`main`](tools-builders.md#tools-builders-build_sprime_archaic--main) (function), `tools/builders/build_sprime_archaic.py`
 - [`main`](tools-builders.md#tools-builders-build_urologic_conditions--main) (function), `tools/builders/build_urologic_conditions.py`
 - [`main`](tools-builders.md#tools-builders-build_y_reference_bases--main) (function), `tools/builders/build_y_reference_bases.py`
 - [`main`](tools-builders.md#tools-builders-fetch_giab_hard_regions--main) (function), `tools/builders/fetch_giab_hard_regions.py`
@@ -287,6 +289,10 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`ManagementNeed`](econ-research.md#econ-research-discovery_modifiers--ManagementNeed) (class), `econ/research/discovery_modifiers.py`
 - [`MANDATORY_WARNINGS`](risk.md#risk-allergy_genetics--MANDATORY_WARNINGS) (constant), `risk/allergy_genetics.py`
 - [`mane_cds`](tools-builders.md#tools-builders-build_chip_regions--mane_cds) (function), `tools/builders/build_chip_regions.py`
+- [`mane_check`](core.md#core-evidence_packs--mane_check) (function), `core/evidence_packs.py`
+- [`mane_for`](core.md#core-evidence_packs--mane_for) (function), `core/evidence_packs.py`
+- [`MANE_REQUIRED`](core.md#core-evidence_packs--MANE_REQUIRED) (constant), `core/evidence_packs.py`
+- [`mane_table`](core.md#core-evidence_packs--mane_table) (function), `core/evidence_packs.py`
 - [`MANIFEST`](other-code.md#scripts-verify_pathways--MANIFEST) (constant), `scripts/verify_pathways.py`
 - [`MANIFEST`](serve.md#serve-compare--MANIFEST) (constant), `serve/compare.py`
 - [`MANIFEST`](tools-benchmark.md#tools-benchmark-public_truth_split--MANIFEST) (constant), `tools/benchmark/public_truth_split.py`
@@ -387,7 +393,9 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`MAX_DEPTH`](risk.md#risk-clinvar_refresh--MAX_DEPTH) (constant), `risk/clinvar_refresh.py`
 - [`MAX_DISCORDANCE`](core.md#core-read_phasing--MAX_DISCORDANCE) (constant), `core/read_phasing.py`
 - [`MAX_DISTANCE_BP`](core.md#core-read_phasing--MAX_DISTANCE_BP) (constant), `core/read_phasing.py`
+- [`MAX_DOWNLOAD_BYTES`](core.md#core-evidence_packs--MAX_DOWNLOAD_BYTES) (constant), `core/evidence_packs.py`
 - [`MAX_EXAMPLES`](serve.md#serve-compare--MAX_EXAMPLES) (constant), `serve/compare.py`
+- [`MAX_EXPANDED_BYTES`](core.md#core-evidence_packs--MAX_EXPANDED_BYTES) (constant), `core/evidence_packs.py`
 - [`MAX_FINDINGS`](serve.md#serve-compare--MAX_FINDINGS) (constant), `serve/compare.py`
 - [`MAX_GAP_MB`](risk.md#risk-roh--MAX_GAP_MB) (constant), `risk/roh.py`
 - [`MAX_GROUPS`](serve.md#serve-compare--MAX_GROUPS) (constant), `serve/compare.py`
@@ -571,9 +579,11 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`MIN_QUARTILES`](serve.md#serve-cohort_dashboard--MIN_QUARTILES) (constant), `serve/cohort_dashboard.py`
 - [`MIN_QUERIED_TO_EXPECT_TABLE_ROWS`](risk.md#risk-novel_variants--MIN_QUERIED_TO_EXPECT_TABLE_ROWS) (constant), `risk/novel_variants.py`
 - [`MIN_READ_FRACTION`](ancestry.md#ancestry-pc_callset--MIN_READ_FRACTION) (constant), `ancestry/pc_callset.py`
+- [`MIN_ROWS`](core.md#core-evidence_packs--MIN_ROWS) (constant), `core/evidence_packs.py`
 - [`MIN_RUN_BP`](risk.md#risk-roh_hmm--MIN_RUN_BP) (constant), `risk/roh_hmm.py`
 - [`MIN_SHIFT`](core.md#core-paralog_pooled--MIN_SHIFT) (constant), `core/paralog_pooled.py`
 - [`MIN_SITE_READS`](core.md#core-paralog_pooled--MIN_SITE_READS) (constant), `core/paralog_pooled.py`
+- [`MIN_SITES_READ`](ancestry.md#ancestry-archaic_pack--MIN_SITES_READ) (constant), `ancestry/archaic_pack.py`
 - [`MIN_SPANNING_READS`](core.md#core-repeat_eh--MIN_SPANNING_READS) (constant), `core/repeat_eh.py`
 - [`MIN_TRACT_GAP`](core.md#core-paralog_pooled--MIN_TRACT_GAP) (constant), `core/paralog_pooled.py`
 - [`MIN_TRACT_SITES`](core.md#core-paralog_pooled--MIN_TRACT_SITES) (constant), `core/paralog_pooled.py`
@@ -668,6 +678,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`models_text`](tools-builders.md#tools-builders-build_pediatric_models--models_text) (function), `tools/builders/build_pediatric_models.py`
 - [`MODERATE`](econ-audit.md#econ-audit-model_coverage--MODERATE) (constant), `econ/audit/model_coverage.py`
 - [`MODERATE_SHARE`](pgx.md#pgx-pair_estimate--MODERATE_SHARE) (constant), `pgx/pair_estimate.py`
+- [`MODES`](core.md#core-pgx_display_policy--MODES) (constant), `core/pgx_display_policy.py`
 - [`MODES`](core.md#core-report_modes--MODES) (constant), `core/report_modes.py`
 - [`MODES`](tools-builders.md#tools-builders-build_clingen_inheritance--MODES) (constant), `tools/builders/build_clingen_inheritance.py`
 - [`MODES`](tools-dev.md#tools-dev-golden--MODES) (constant), `tools/dev/golden.py`
@@ -706,6 +717,7 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`MODULES`](econ-adapters.md#econ-adapters-research_pgx--MODULES) (constant), `econ/adapters/research_pgx.py`
 - [`MODULES`](tools-scheduling.md#tools-scheduling-render--MODULES) (constant), `tools/scheduling/render.py`
 - [`modules`](tools-dev.md#tools-dev-econ_coverage--modules) (function), `tools/dev/econ_coverage.py`
+- [`MOI_WORDS`](core.md#core-evidence_packs--MOI_WORDS) (constant), `core/evidence_packs.py`
 - [`MOI_WORDS`](tools-builders.md#tools-builders-build_gene_inheritance--MOI_WORDS) (constant), `tools/builders/build_gene_inheritance.py`
 - [`MonetaryKind`](econ-attribution.md#econ-attribution-economic_attribution--MonetaryKind) (class), `econ/attribution/economic_attribution.py`
 - [`MonetaryKind`](econ-parameters.md#econ-parameters-cost_utility_registry--MonetaryKind) (class), `econ/parameters/cost_utility_registry.py`
@@ -1115,6 +1127,9 @@ Other letters: [A-C](names-a-c.md) · [D-F](names-d-f.md) · [G-L](names-g-l.md)
 - [`observed`](tools-benchmark.md#tools-benchmark-public_truth_score--observed) (function), `tools/benchmark/public_truth_score.py`
 - [`observed_outcome_rows`](econ-audit.md#econ-audit-outcome_targets--observed_outcome_rows) (function), `econ/audit/outcome_targets.py`
 - [`OBSERVER_PRECEDENCE`](interpret.md#interpret-ownership--OBSERVER_PRECEDENCE) (constant), `interpret/ownership.py`
+- [`OFFICIAL_GUIDELINE`](core.md#core-pgx_display_policy--OFFICIAL_GUIDELINE) (constant), `core/pgx_display_policy.py`
+- [`official_guideline`](core.md#core-pgx_display_policy--official_guideline) (function), `core/pgx_display_policy.py`
+- [`OfficialGuideline`](core.md#core-pgx_display_policy--OfficialGuideline) (class), `core/pgx_display_policy.py`
 - [`OFFSETS`](econ-program.md#econ-program-payer_budget--OFFSETS) (constant), `econ/program/payer_budget.py`
 - [`offspring`](tools-demo.md#tools-demo-couple_genotypes--offspring) (function), `tools/demo/couple_genotypes.py`
 - [`OFFTARGET_MARGIN`](core.md#core-repeat_eh--OFFTARGET_MARGIN) (constant), `core/repeat_eh.py`

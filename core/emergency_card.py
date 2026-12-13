@@ -32,6 +32,12 @@ from __future__ import annotations
 import datetime as _dt
 from typing import TYPE_CHECKING
 
+from core.pgx_display_policy import display_text, hla_clinical_text, program_dose_figure
+
+#: The card's own list of what a G6PD-deficient person avoids. It prints as the one display policy gives it (DRUG-HIDE-01: the
+#: pointer to the guideline); the finding's title and category still print.
+G6PD_AVOID_TEXT = "AVOID: sulfa drugs (sulfamethoxazole), primaquine, dapsone, nitrofurantoin, fava beans, naphthalene mothballs."
+
 if TYPE_CHECKING:
     from collections.abc import Mapping
     from typing import Any
@@ -65,7 +71,8 @@ def _filter_emergency_findings(
                         "priority": 1,
                         "category": "Drug Contraindication",
                         "title": f"{a['allele']} — {label}",
-                        "detail": text,
+                        # DRUG-HIDE-01: the allele's drug text goes through the one display policy (core/pgx_display_policy.py)
+                        "detail": hla_clinical_text(a["allele"], label, a["status"], text),
                     })
 
     # ── PGx extremes ──
@@ -85,14 +92,18 @@ def _filter_emergency_findings(
     if pgx_sim_result and pgx_sim_result.get("drugs"):
         for ds in pgx_sim_result["drugs"]:
             if ds["combined_ae_rr"] >= 2.5 or ds["combined_dose_factor"] == 0:
+                # DRUG-HIDE-01: the simulation's dosing notes go through the one display policy; one line where they print alike.
+                # Its dose factor is the program's own dosing and prints no figure (program_dose_figure); the adverse-event risk stays.
+                notes = dict.fromkeys(display_text(g["gene"], ds["drug"], g.get("phenotype_code") or "", g.get("note"))
+                                      for g in ds["gene_findings"])
+                dose = program_dose_figure(ds["combined_dose_factor"])
                 items.append({
                     "priority": 2,
                     "category": "Drug Response Alert",
                     "title": ds["drug"],
                     "detail": (
-                        f"AE risk {ds['combined_ae_rr']}×, recommended dose factor "
-                        f"{ds['combined_dose_factor']}×. " +
-                        "; ".join(g["note"] for g in ds["gene_findings"])
+                        f"AE risk {ds['combined_ae_rr']}×" + (f", dose factor {dose}" if dose else "") + ". " +
+                        "; ".join(n for n in notes if n)
                     ),
                 })
 
@@ -112,7 +123,7 @@ def _filter_emergency_findings(
                     "priority": 1,
                     "category": "Hemolytic Risk (G6PD)",
                     "title": f"G6PD deficiency — {c['variant']}",
-                    "detail": "AVOID: sulfa drugs (sulfamethoxazole), primaquine, dapsone, nitrofurantoin, fava beans, naphthalene mothballs.",
+                    "detail": display_text("G6PD", "sulfamethoxazole, primaquine, dapsone, nitrofurantoin", str(c.get("variant") or ""), G6PD_AVOID_TEXT),
                 })
             elif "hemochromatosis" in disease and c.get("dosage") == 2:
                 items.append({

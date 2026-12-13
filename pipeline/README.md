@@ -50,7 +50,7 @@ module that looks it up (for example `pipeline.stages.intake.parse_dna_file`), n
 | `stages/interpretation.py` | 161 | production | Stage 19 of 29: local-model interpretation: the batched engine, or tier 2, cross-category synthesis and per-module AI. |
 | `stages/medications.py` | 40 | production | Stage 9 of 29: medication review. |
 | `stages/pages.py` | 77 | production | Stage 25 of 29: supplements, exercise, nutrition and bloodwork pages. |
-| `stages/panels.py` | 198 | production | Stage 11 of 29: metals, detox, urologic, gut, deep ancestry, ancient DNA, blood type, neurochemistry, addiction, traits, environment. |
+| `stages/panels.py` | 203 | production | Stage 11 of 29: metals, detox, urologic, gut, deep ancestry, ancient DNA, blood type, neurochemistry, addiction, traits, environment. |
 | `stages/personal_results.py` | 179 | production | Stage 20 of 29: life-stage playbook, per-finding verdicts, personal economics, keratoconus, allergy. |
 | `stages/reads.py` | 200 | production | Stage 3 of 29: attach BAM/CRAM; CYP2D6, HLA, repeat expansions, mitochondrial DNA, clonal hematopoiesis and SMN1/SMN2 from the reads. |
 | `stages/render.py` | 315 | production | Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its t |
@@ -62,6 +62,6 @@ module that looks it up (for example `pipeline.stages.intake.parse_dna_file`), n
 | `stages/synthesis.py` | 313 | production | Stage 18 of 29: stated drug intake; value of information; holistic cross-panel synthesis; module context. |
 | `stages/tier1.py` | 100 | production | Stage 6 of 29: tier-1 lookup, APOE, Y-DNA and mtDNA haplogroups. |
 | `stages/vcf.py` | 121 | production | Stage 4 of 29: VCF enrichment and profiling; sequence evidence. |
-| `stages/wellness.py` | 428 | production | Stage 10 of 29: wellness predictions, HLA imputation, runs of homozygosity, local ancestry, PheWAS, Mendelian randomization, longevity, quan |
+| `stages/wellness.py` | 432 | production | Stage 10 of 29: wellness predictions, HLA imputation, runs of homozygosity, local ancestry, PheWAS, Mendelian randomization, longevity, quan |
 
 <!-- END GENERATED: module table -->

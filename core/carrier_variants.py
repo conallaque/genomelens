@@ -10,6 +10,8 @@ genome input) read the panel, and `core` may not import from `risk`. `risk.carri
 """
 from __future__ import annotations
 
+from core.pgx_display_policy import display_text
+
 from core import cftr_panel as _cftr_panel
 
 #: Entries kept in the table for audit that are NOT screened. `redundant_representation`: a second spelling of another row. `retired_identity`: a row whose label does not describe
@@ -445,7 +447,7 @@ CARRIER_VARIANTS: list[dict] = [
      "pathogenic_allele": "T", "carrier_implication":
      "Common African variant. Males hemizygous, females heterozygous (variable expression).",
      "affected_implication":
-     "Avoid fava beans, sulfa drugs (sulfamethoxazole), primaquine, nitrofurantoin, naphthalene. Hemolysis risk with oxidative triggers.",
+     f"Hemolysis risk with oxidative triggers. {display_text('G6PD', 'sulfamethoxazole, primaquine, dapsone, nitrofurantoin', '', 'Avoid fava beans, sulfa drugs (sulfamethoxazole), primaquine, nitrofurantoin, naphthalene.')}",
      "carrier_frequency": "African ~10% males, Mediterranean ~5%, Asian ~5%"},
 
     # ── BRCA1/2 expanded ──

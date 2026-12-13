@@ -27,7 +27,7 @@ saving it again, in the traced run.
 |---|---|---|---|---|---|---|
 | [`output_path`](#output_path) | - | 1 | computed in the stage | 10, 12, 19, 22, 23, 24, 25, 26, 27, 28, 29 | - | - |
 | [`database`](#database) | - | 2 | `load_snp_database` (core/tier1.py) | 6, 7 | - | - |
-| [`detected_build`](#detected_build) | - | 2 | computed in the stage | 3, 4, 7, 10, 12, 13, 20, 21, 22 | - | - |
+| [`detected_build`](#detected_build) | - | 2 | computed in the stage | 3, 4, 7, 10, 11, 12, 13, 20, 21, 22 | - | - |
 | [`file_format`](#file_format) | - | 2 | computed in the stage | 7 | - | - |
 | [`snps_df`](#snps_df) | `SNPS_DF_COLUMNS` (core/contracts.py) | 2, 4, 5 | `parse_dna_file` (core/tier1.py); `enrich_and_profile_vcf` (core/genome_input.py), `apply` (core/abo_reads.py); `impute_genotypes` (core/imputation.py) | 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 20, 21 | - | - |
 | [`chip_scan`](#chip_scan) | - | 3 | computed in the stage | - | - | - |
@@ -147,7 +147,7 @@ Data files a tool writes and the program reads (writers declared in `tools/dev/c
 | `data/ancient_dna/` | `tools/builders/build_ancient_dna_reference.py` | `ancestry/ancient_dna_data.py` | - |
 | `data/gene_detection/` | `tools/builders/build_gene_detection_data.py`, `tools/builders/build_urologic_conditions.py` | `core/gene_depth.py`, `econ/totals/gene_detection_values.py`, `risk/gene_detection/clinvar_snapshot.py`, `risk/gene_detection/condition_costs.py` | - |
 | `data/urologic/` | `tools/builders/build_urologic_hpo.py`, `tools/builders/compile_urologic_evidence.py` | `report/urologic_detection_html.py` | - |
-| `data/cpic_cc0/` | `scripts/build_cpic_cc0_tables.py` | `core/data_licence.py`, `econ/parameters/reference_versions.py`, `econ/pathways/pgx/cpic_level_a.py` (used by tools only), `pgx/core.py`, `pgx/cpic_tables.py`, `pgx/cyp2d6_reads.py`, `pgx/definition_calls.py`, `pgx/drug_phenotypes.py`, `pgx/frequencies.py`, `pgx/mt_rnr1.py`, `pgx/pair_estimate.py`, `report/pgx_cards.py` | - |
+| `data/cpic_cc0/` | `scripts/build_cpic_cc0_tables.py` | `core/data_licence.py`, `core/pgx_display_policy.py`, `econ/parameters/reference_versions.py`, `econ/pathways/pgx/cpic_level_a.py` (used by tools only), `pgx/core.py`, `pgx/cpic_tables.py`, `pgx/cyp2d6_reads.py`, `pgx/definition_calls.py`, `pgx/drug_phenotypes.py`, `pgx/frequencies.py`, `pgx/mt_rnr1.py`, `pgx/pair_estimate.py`, `report/pgx_cards.py` | - |
 | `data/drug_database.json` | `scripts/refresh_cpic.py` | `core/data_licence.py`, `econ/parameters/reference_versions.py`, `pgx/core.py`, `pgx/top_drugs.py` | - |
 | `data/dbsnp_alleles.tsv` | `tools/builders/refresh_dbsnp_alleles.py` | `ancestry/ancient_dna_data.py`, `core/allele_audit.py` | - |
 | `data/rsid_gene_map.tsv` | `tools/builders/refresh_rsid_map.py` | `core/curated_identity.py`, `core/curated_name_identity.py` | - |
@@ -241,11 +241,12 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 ### detected_build
 
 - Made in stage 2 by computed in the stage.
-- Read by stages 3, 4, 7, 10, 12, 13, 20, 21, 22.
+- Read by stages 3, 4, 7, 10, 11, 12, 13, 20, 21, 22.
 - Stage 2 (`intake`) passes it to `mask_is_safe_for_build` (core/callable_regions.py).
 - Stage 3 (`reads`) passes it to `ReadSource` (core/reads.py).
 - Stage 4 (`vcf`) passes it to `o_allele_from_reads` (core/abo_reads.py), `EvidenceReader` (core/evidence.py), `enrich_and_profile_vcf` (core/genome_input.py).
 - Stage 7 (`core_analyses`) passes it to `cache_path` (core/pgs_cache.py), `run_pharmcat` (core/pharmcat_calls.py), `run_qc` (core/qc.py), `analyze_expanded_pgs` (risk/pgs_catalog.py).
+- Stage 11 (`panels`) passes it to `analyze_deep_ancestry` (ancestry/deep.py).
 - Stage 12 (`clinical`) passes it to `_write_variant_watch` (pipeline/common.py), `analyze_clinical_variants` (risk/clinical_variants.py), `analyze_gene_detection` (risk/gene_detection.py).
 - Stage 13 (`supplements_novel`) passes it to `analyze_novel_variants` (risk/novel_variants.py), `screen_safety_genes` (wellness/supplement_safety.py).
 - Stage 20 (`personal_results`) passes it to `analyze_allergy_genetics` (risk/allergy_genetics.py), `screen_allergy_genes` (risk/allergy_genetics.py).
@@ -430,6 +431,7 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 - Read by stages 7, 10, 12, 13, 14, 18, 19, 21, 22, 24, 29.
 - Stage 6 (`tier1`) passes it to `attach_estimates_to_no_calls` (core/indel_no_call_estimates.py), `attach_reads_to_no_calls` (core/tier1_reads.py), `read_genotypes` (core/tier1_reads.py).
 - Stage 7 (`core_analyses`) passes it to `run_qc` (core/qc.py), `collect_references_used` (core/references.py), `evaluate_counseling_triggers` (report/counseling.py).
+- Stage 10 (`wellness`) passes it to `emit_json` (core/artifact_emission.py), `displayable_variants` (core/pgx_display_policy.py).
 - Stage 13 (`supplements_novel`) passes it to `build_supplement_stack` (wellness/supplements.py).
 - Stage 14 (`family`) passes it to `analyze_family_planning` (risk/family_planning.py).
 - Stage 18 (`synthesis`) passes it to `analyze_holistic_synthesis` (wellness/holistic_synthesis.py).

@@ -155,6 +155,10 @@
      "status": "PROD_IMPORTED"
     },
     {
+     "module": "core/pgx_display_policy.py",
+     "status": "PROD_IMPORTED"
+    },
+    {
      "module": "econ/parameters/reference_versions.py",
      "status": "PROD_IMPORTED"
     },
@@ -2941,6 +2945,10 @@
      "stage": 7
     },
     {
+     "function": "ancestry.deep.analyze_deep_ancestry",
+     "stage": 11
+    },
+    {
      "function": "pipeline.common._write_variant_watch",
      "stage": 12
     },
@@ -2976,6 +2984,7 @@
     4,
     7,
     10,
+    11,
     12,
     13,
     20,
@@ -6834,6 +6843,14 @@
     {
      "function": "report.counseling.evaluate_counseling_triggers",
      "stage": 7
+    },
+    {
+     "function": "core.artifact_emission.emit_json",
+     "stage": 10
+    },
+    {
+     "function": "core.pgx_display_policy.displayable_variants",
+     "stage": 10
     },
     {
      "function": "wellness.supplements.build_supplement_stack",

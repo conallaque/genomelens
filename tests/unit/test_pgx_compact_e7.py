@@ -128,7 +128,7 @@ def test_the_leading_grid_and_list_are_replaced_by_the_table_and_nothing_else_is
     assert "pgx-ataglance" not in compact and 'class="pgx-actionable"' not in compact
     assert compact.count('class="pgx-card"') == full.count('class="pgx-card"')            # every gene's card is still in the page
     for a in pgx["actionable_findings"]:                                                  # and every actionable finding is stated in the table
-        assert html.unescape(DRUG_TEXT_POINTER) in html.unescape(compact)   # DRUG-HIDE-01: the pointer, not the text (the CPIC database section keeps CPIC's own text)
+        assert html.unescape(DRUG_TEXT_POINTER) in html.unescape(compact)   # DRUG-HIDE-01: the pointer, not the text (the drug-database list prints the pointer too)
 
 
 def test_the_evidence_grades_come_from_the_hierarchy_and_a_gene_not_read_is_cannot_assess(pgx):

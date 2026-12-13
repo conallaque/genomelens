@@ -289,6 +289,30 @@ ASSETS: dict[str, DataAsset] = {
                "`--commercial-safe`. Not legal advice: UNREVIEWED fails closed because the terms of the PGS Catalog's distribution and the chain's derived-data question are unread."),
         bundle_paths=(),
     ),
+    "sprime_archaic": DataAsset(
+        name="reference/archaic/sprime_grch37.npz (the Sprime archaic-segment calls of Browning et al. 2018, merged into one table of autosomal single-nucleotide sites with GRCh37 coordinates)",
+        path="reference/archaic/sprime_grch37.npz",
+        owner="Sharon Browning (University of Washington), the dataset's depositor, with Brian L. Browning, Ying Zhou, Serena Tucci and Joshua M. Akey (the article); the merged table is GenomeLens's",
+        licence="Creative Commons Attribution 4.0 International (CC BY 4.0), the dataset's own license field on Mendeley Data (read 2026-12-13): share, copy and modify with credit, a link to the "
+                "license and a note of changes; the Sprime program is Apache-2.0 (its README)",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Permitted under CC BY 4.0 with the credit, the license link and a note that the data were changed. Not redistributed here anyway: the table is built on a person's own machine from "
+                       "files they download, and `reference/` is never tracked.",
+        attribution="Browning, Sharon (2018), \"Sprime results for 1000 Genomes non-African populations and SGDP Papuans\", Mendeley Data, V1, doi:10.17632/y7hyt83vxr.1, CC BY 4.0; method: Browning SR, "
+                    "Browning BL, Zhou Y, Tucci S, Akey JM, Cell 2018;173(1):53-61, doi:10.1016/j.cell.2018.02.031. The table's own `meta` carries this text and a notice that the data were transformed, and the "
+                    "report prints it beside the count.",
+        share_alike=False,
+        version="Mendeley Data V1 (published 2018-02-23), twenty archives, 49,478,919 bytes; the size and SHA-256 of each were read from the dataset's public listing on 2026-12-13 "
+                "(tools/builders/build_sprime_archaic.py SOURCE_FILES), not from a download",
+        retrieval_date="2026-12-13 (the license and the listing); no file retrieved by the build session",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Optional pack (`python setup.py --archaic`): without the table the Deep Ancestry section is unchanged. The dataset's file URLs are behind the host's bot challenge (HTTP 403 with "
+               "cf-mitigated: challenge), which is not gotten past, so the installer fetches nothing: a person downloads the files in a browser and names them. GRCh37 only; the table is never lifted to "
+               "another build, so the UCSC chain question of `grch37_gene_lift` and `kgp_pca_panel` does not attach to it. The ALLELE column, the table's rows and any Neanderthal/Denisovan match "
+               "column were read from the Sprime documentation, not from the files; the first real build is the first check."),
+        bundle_paths=(),
+    ),
     "lab_loinc_map": DataAsset(
         name="data/lab_loinc_map.tsv (LOINC codes for the catalog's lab markers, with LOINC's own names)",
         path="data/lab_loinc_map.tsv",
@@ -434,6 +458,103 @@ ASSETS: dict[str, DataAsset] = {
                "directed to contact the Broad. Those fail closed in a "
                "commercial build with COMMERCIAL_PERMISSION_REQUIRED, and "
                "the user having supplied the weights does not change it."),
+    ),
+    "evidence_pack_clingen_dosage": DataAsset(
+        name="ClinGen dosage sensitivity gene list (optional evidence pack)",
+        path="reference/evidence_packs/clingen_dosage/ (gitignored, never tracked)",
+        owner="Clinical Genome Resource (ClinGen)",
+        licence="CC0 1.0 Universal (ClinGen curated content)",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Unrestricted (CC0). Not redistributed here: the file is downloaded onto the user's machine by `setup.py --evidence-packs`.",
+        attribution="Requested: 'Clinical Genome Resource. https://clinicalgenome.org [date accessed]'; cite Rehm 2015 (N Engl J Med 372:2235, PMID 26014595) and ClinGen "
+                    "Consortium 2025 (Genet Med 27:101228, PMID 39404758). The ClinGen logo is not used.",
+        share_alike=False,
+        version="ClinGen_gene_curation_list_GRCh38.tsv, header dated 13 Dec 2026 (the source rewrites it daily); reviewed copy SHA-256 1460af50551b..., 250,818 bytes",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Terms: https://clinicalgenome.org/docs/terms-of-use (CC0 1.0), checked 2026-12-13. Source: https://ftp.clinicalgenome.org/ClinGen_gene_curation_list_GRCh38.tsv. "
+               "Optional: with the pack not installed no report page changes. The scores are context beside the genes of a structural call: they are never an input to a "
+               "classification, a status, a headline or a value. Because the file changes daily, the installer accepts a copy that differs from the reviewed one when "
+               "its columns check out, and records that it is not the reviewed copy."),
+    ),
+    "evidence_pack_clingen_validity": DataAsset(
+        name="ClinGen gene-disease validity extract, shown beside findings (optional evidence pack)",
+        path="data/clingen/ (the extract that ships in the repository); reference/evidence_packs/clingen_validity/ holds only the record that switches the display on",
+        owner="Clinical Genome Resource (ClinGen)",
+        licence="CC0 1.0 Universal (ClinGen curated content)",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Unrestricted (CC0).",
+        attribution="Requested: 'Clinical Genome Resource. https://clinicalgenome.org [date accessed]'; cite Rehm 2015 (PMID 26014595) and ClinGen Consortium 2025 (PMID 39404758).",
+        share_alike=False,
+        version="gene_validity.json from the ClinGen download of 2026-12-01 (every classification, for the genes the gene-detection screen names); inheritance_modes.json from "
+                "ClinGen's file of 2026-10-05 (Definitive, Strong and Moderate curations, plus Limited recessive ones, for every gene)",
+        retrieval_date="2026-12-01 and 2026-10-05",
+        disposition="BUNDLE",
+        runtime_loaded=True,
+        notes=("No new download: the data was already in the repository (row A10 of docs/USE-RIGHTS.md). The pack only switches on its display beside findings, so that a "
+               "machine without the pack sees the pages as before. OMIM is not in this extract and is not added."),
+        bundle_paths=("data/clingen/",),
+    ),
+    "evidence_pack_g2p": DataAsset(
+        name="Gene2Phenotype gene-disease table, OMIM columns dropped (optional evidence pack)",
+        path="reference/evidence_packs/g2p/ (gitignored, never tracked)",
+        owner="Gene2Phenotype (G2P), EMBL-EBI",
+        licence="EMBL-EBI terms of use (revision of 2026-10-14): no restriction beyond the data owner's own; attribution expected",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Not redistributed here: the file is downloaded onto the user's machine by `setup.py --evidence-packs`.",
+        attribution="Gene2Phenotype (G2P), EMBL-EBI, https://www.ebi.ac.uk/gene2phenotype; cite Thormann 2019 (Nat Commun 10:2373, PMID 31147538).",
+        share_alike=False,
+        version="G2P data download 2026_11_28 (allG2P_2026-11-28.csv.gz), SHA-256 0873a10c3297..., 874,095 bytes",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Terms: https://www.ebi.ac.uk/about/terms-of-use, checked 2026-12-13. Source: "
+               "https://ftp.ebi.ac.uk/pub/databases/gene2phenotype/G2P_data_downloads/2026_11_28/allG2P_2026-11-28.csv.gz. THIRD-PARTY RIGHTS: the file carries OMIM "
+               "identifiers (gene and disease MIM numbers); OMIM is not part of this pack. The installer keeps only the columns named in core/evidence_packs.G2P_KEEP "
+               "(no MIM column, no free-text comments) and the raw file is not kept. Gene-level context beside a finding that is already reported; never an input to a "
+               "classification or a value."),
+    ),
+    "evidence_pack_mane": DataAsset(
+        name="MANE transcript set summary (optional evidence pack)",
+        path="reference/evidence_packs/mane/ (gitignored, never tracked)",
+        owner="National Center for Biotechnology Information (NCBI, National Library of Medicine) and EMBL-EBI (the MANE collaboration)",
+        licence="NCBI: no restrictions on use or distribution of the data; the National Library of Medicine requests acknowledgment",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Not redistributed here: the file is downloaded onto the user's machine by `setup.py --evidence-packs`.",
+        attribution="Acknowledgment requested by the National Library of Medicine; cite Morales 2022 (Nature 604:310, PMID 35388217).",
+        share_alike=False,
+        version="MANE v1.5, MANE.GRCh38.v1.5.summary.txt.gz, SHA-256 d10ace272068..., 1,115,288 bytes",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Source: https://ftp.ncbi.nlm.nih.gov/refseq/MANE/MANE_human/current/MANE.GRCh38.v1.5.summary.txt.gz, checked 2026-12-13. Used to say whether the transcript a "
+               "page names is the MANE Select or a MANE Plus Clinical transcript of its gene. The `current/` folder moves to a new release, so the v1.5 file name can stop "
+               "resolving; the installer then fails with the pin shown and keeps any installed copy."),
+    ),
+    "evidence_pack_gencc": DataAsset(
+        name="GenCC gene-disease validity submissions, OMIM columns dropped (optional evidence pack)",
+        path="reference/evidence_packs/gencc/ (gitignored, never tracked)",
+        owner="The Gene Curation Coalition (GenCC) and its contributing submitters",
+        licence="CC0 1.0 Universal (GenCC data); the disease names in it are MONDO's (CC BY 4.0)",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Unrestricted (CC0). Not redistributed here: the export is downloaded onto the user's machine by `setup.py --evidence-packs`, read in once, and not kept.",
+        attribution="GenCC, the Gene Curation Coalition, https://thegencc.org, and its contributing submitters; disease names are MONDO's (CC BY 4.0); cite DiStefano 2022 "
+                    "(Genet Med 24:1732, PMID 35507016).",
+        share_alike=False,
+        version="GenCC submissions export (format=new), last modified Sun, 13 Dec 2026 06:01:32 GMT (the file's own header); reviewed copy SHA-256 b2ae17f35cab..., 26,029,403 bytes",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Terms: https://thegencc.org/download (CC0 1.0), checked 2026-12-13. Source: https://thegencc.org/download/action/submissions-export-tsv?format=new, one GET, "
+               "approved by the owner for its size (about 26 MB, the one download here over 5 MB); the site limits downloads to 20 per IP per day. THIRD-PARTY RIGHTS: although "
+               "the export is described as leaving OMIM out, the file carries OMIM identifiers and OMIM's original disease titles in four columns "
+               "(disease_original_curie, disease_original_title, submitted_as_disease_id, submitted_as_disease_name; 16,736 of its 31,853 rows on 2026-12-13) and the "
+               "submitters' free-text notes. The installer keeps only the columns named in core/evidence_packs.GENCC_KEEP (gene, MONDO disease and its name, classification, "
+               "mode of inheritance, submitter), refuses a file whose kept columns hold an OMIM identifier, and does not keep the raw export. Submitter names are shown "
+               "as the export gives them, beside the classification each gave. Gene-level context beside a finding that is already reported; never an input to a "
+               "classification or a value. The export is rewritten at the source, so the installer accepts a copy that differs from the reviewed one when its columns "
+               "check out, and records that it is not the reviewed copy."),
     ),
     "expansionhunter": DataAsset(
         name="ExpansionHunter repeat catalog and binary",

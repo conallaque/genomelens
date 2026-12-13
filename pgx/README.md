@@ -33,7 +33,7 @@ Pharmacogenomics: CPIC/DPWG star-allele calling and phenotypes, medication revie
 | `hla_drug_rows.py` | 95 | production | The HLA drug-gene calls the reads give, row by row (RC9, 2026-12-05; exceed-plan item 2; the project's "Wire them in" ruling and the coordin |
 | `interactions.py` | 610 | production | Compound Heterozygosity & Gene-Gene Risk Amplification |
 | `medications.py` | 327 | production | Medication Lookup |
-| `mt_rnr1.py` | 115 | production | MT-RNR1 and aminoglycosides: CPIC's phenotype called from the callset's mitochondrial contig (E-840, 2026-12-04). |
+| `mt_rnr1.py` | 116 | production | MT-RNR1 and aminoglycosides: CPIC's phenotype called from the callset's mitochondrial contig (E-840, 2026-12-04). |
 | `novelty_panels.py` | 74 | production | The report's non-clinical "for fun" gene panels, apart from the clinical phenotyping that reads them. |
 | `pair_estimate.py` | 249 | production | The most likely allele pair, named when the genome's own evidence leaves several (project, 2026-12-05: "okay add guessing rule"; ledger E-90 |
 | `pharmgkb.py` | 203 | production | PharmGKB / ClinPGx clinical-variant annotations. |

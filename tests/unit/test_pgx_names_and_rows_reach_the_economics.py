@@ -112,4 +112,6 @@ def test_the_drug_block_singles_out_an_entry_for_a_cyp3a5_non_expressor():
     text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", html))
     assert "For your phenotype" in text, "the entry for this call must be singled out"
     assert "No entry uses the phenotype name" not in text
-    assert "standard starting dose" in text
+    # DRUG-HIDE-01: the singled-out entry prints the pointer to the guideline (core/pgx_display_policy.py); its label says it is this call's
+    assert "For your phenotype CYP3A5 Poor Metabolizer: See the CPIC guideline for this drug and phenotype (cpicpgx.org)." in text
+    assert "standard starting dose" not in text

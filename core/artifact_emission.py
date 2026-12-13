@@ -810,6 +810,28 @@ EXCLUDED_SITES: tuple[ExcludedSite, ...] = (
     ExcludedSite("risk/clinical_variants.py", "distill_clinvar_vcf", "write",
                  "setup-time only (setup.py:376); see the `open` exclusion "
                  "above"),
+    ExcludedSite("core/evidence_packs.py", "distill_g2p", "writerow",
+                 "builds the slim public table in memory before it is written; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "distill_g2p", "writerows",
+                 "builds the slim public table in memory before it is written; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "distill_g2p", "open",
+                 "setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "distill_g2p", "write",
+                 "see the `open` exclusion above"),
+    ExcludedSite("core/evidence_packs.py", "distill_gencc", "writerow",
+                 "builds the slim public table in memory before it is written; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "distill_gencc", "writerows",
+                 "builds the slim public table in memory before it is written; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "distill_gencc", "open",
+                 "setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "distill_gencc", "write",
+                 "see the `open` exclusion above"),
+    ExcludedSite("core/evidence_packs.py", "_write_record", "write_text",
+                 "writes the pack's provenance record (source URL, version, retrieval date, size, SHA-256) beside the pack; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "install_bundled", "write_text",
+                 "writes the provenance record of the display switch for the bundled ClinGen extract; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
+    ExcludedSite("core/evidence_packs.py", "install_downloaded", "write_bytes",
+                 "moves the verified public file into its pack folder; setup-time only (setup.py --evidence-packs); the table is a distillation of a PUBLIC reference file (ClinGen, Gene2Phenotype, GenCC or MANE) with no personal content, written into reference/evidence_packs and never a genome-derived artifact"),
     # A DIRECTORY SKIP WAS TRIED FIRST AND WAS WRONG. Adding "validation" to
     # _PRODUCTION_SKIP_DIRS silenced this one write and every write any
     # future file in that directory might make -- including, specifically, a

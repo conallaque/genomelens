@@ -54,7 +54,8 @@ def test_an_undetermined_phenotype_singles_out_no_entry():
 def test_prose_that_does_not_split_is_shown_whole():
     prose = "The CPIC dosing guideline for ondansetron recommends selecting an alternate drug for ultrarapid metabolizers."
     h = pgx._build_drug_database_html([_finding(prose, ("CYP2D6",))], {})
-    assert prose in h and "<details" not in h
+    # DRUG-HIDE-01: the prose prints as the pointer to the guideline (core/pgx_display_policy.py), still whole, with no fold
+    assert prose not in h and "See the CPIC guideline for this drug and phenotype (cpicpgx.org)." in h and "<details" not in h
 
 
 def test_development_tags_are_removed_and_worded_badges_stay():

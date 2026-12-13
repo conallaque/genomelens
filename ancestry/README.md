@@ -14,7 +14,7 @@ Ancestry and lineage: AIM-based population inference, Y-DNA and mtDNA haplogroup
 
 <!-- BEGIN GENERATED: module table -->
 
-18 modules. Status comes from `validation/production_reachability.json`; regenerate after any move.
+19 modules. Status comes from `validation/production_reachability.json`; regenerate after any move.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
@@ -22,8 +22,9 @@ Ancestry and lineage: AIM-based population inference, Y-DNA and mtDNA haplogroup
 | `ancient_dna.py` | 373 | production | Ancient-DNA comparison: a genome's Y-DNA and mtDNA lineages and a gene-level marker panel beside Viking-age |
 | `ancient_dna_data.py` | 190 | production | The curated ancient-DNA reference data: loading, counts, allele trajectories and the marker identity gate. |
 | `ancient_dna_reads.py` | 396 | production | Genotypes for the ancient-DNA page from the reads or the VCF, each labeled with where it came from. |
+| `archaic_pack.py` | 257 | not classified | The optional archaic-segment table (Sprime calls, Browning et al. 2018) and a person's alleles at it. Population-history information only. |
 | `contracts.py` | 112 | production | The shapes of the `ancestry` results that later pipeline stages read: mtDNA and Y-DNA haplogroups, and ancestry. |
-| `deep.py` | 515 | production | Deep Ancestry — archaic + ancient-population + sub-continental + migration |
+| `deep.py` | 538 | production | Deep Ancestry — archaic + ancient-population + sub-continental + migration |
 | `local.py` | 327 | production | Local Ancestry Deconvolution (Chromosome Painting) |
 | `mt_haplogroup.py` | 1,502 | production | mtDNA Haplogroup Analysis Module |
 | `mt_node_rules.py` | 28 | production | Which mtDNA nodes need a marker of their own, and which one a marker rules out (D17 and D18, 2026-11-24). |

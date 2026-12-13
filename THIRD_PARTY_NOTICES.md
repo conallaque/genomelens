@@ -90,7 +90,13 @@ A research-only label is a notice, not proof that redistribution is permitted (S
 | B3 | AlphaMissense (downloaded by you) | Attribution (CC BY 4.0) |
 | B9 | 1000 Genomes reference data (downloaded by you) | Cite the project |
 | B13 | IPD-IMGT/HLA (fetched by T1K) | Attribution; no distribution of modified versions (CC BY-ND); never ship an adapted index |
+| P1 | Sprime archaic-segment calls (Browning et al. 2018), merged into `reference/archaic/sprime_grch37.npz` (downloaded and built by you; optional) | Attribution (CC BY 4.0): credit Browning, Sharon (2018), "Sprime results for 1000 Genomes non-African populations and SGDP Papuans", Mendeley Data, V1, doi:10.17632/y7hyt83vxr.1, with a link to https://creativecommons.org/licenses/by/4.0/ and a note that the data were changed (the table's `meta` and the report carry both). Cite Browning SR et al., Cell 2018;173:53-61, doi:10.1016/j.cell.2018.02.031. No endorsement by the authors is implied. The Sprime program (Apache-2.0) is cited, not bundled |
 | D1 | `llama3.2:3b` (downloaded by you) | The Llama 3.2 Community License and Acceptable Use Policy apply; redistribution has its own notice duty |
+| E1 | ClinGen dosage sensitivity list (downloaded by you, `--evidence-packs`; CC0 1.0) | Attribution "Clinical Genome Resource. https://clinicalgenome.org [date accessed]"; cite Rehm 2015 and the ClinGen Consortium 2025; do not use the ClinGen logo |
+| E2 | ClinGen gene-disease validity display (CC0 1.0; the extract is `data/clingen/`, row A10) | As E1 |
+| E3 | Gene2Phenotype table (downloaded by you, `--evidence-packs`; EMBL-EBI terms) | Attribution to Gene2Phenotype (G2P), EMBL-EBI; cite Thormann 2019. The OMIM and MIM columns are dropped when the file is read in; no OMIM data is kept |
+| E4 | MANE transcript set (downloaded by you, `--evidence-packs`; NCBI, no restrictions) | Acknowledge the National Library of Medicine; cite Morales 2022 |
+| E5 | GenCC submissions (downloaded by you, `--evidence-packs`; CC0 1.0; read in once, not kept) | Attribution to GenCC, the Gene Curation Coalition, https://thegencc.org, and its contributing submitters; cite DiStefano 2022; disease names are MONDO's (CC BY 4.0). The OMIM identifier and title columns and the submitters' notes are dropped; no OMIM data is kept |
 
 ## 4. External programs and copyleft
 

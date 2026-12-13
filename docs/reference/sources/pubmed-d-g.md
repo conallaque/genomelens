@@ -404,6 +404,10 @@ Cited in 6 places: `data/pediatric_registry/citations.json` (pubmed.34089648.url
 **Disler PB, Lynch SR, Charlton RW et al. (1975).** The effect of tea on iron absorption. *Gut.* PMID [1168162](https://pubmed.ncbi.nlm.nih.gov/1168162/) · DOI [10.1136/gut.16.3.193](https://doi.org/10.1136/gut.16.3.193) · PMC1410962  
 Cited in 1 places: `data/supplements/timing_rules.json` (sources.disler1975.pmid)
 
+<a id="pmid-35507016"></a>
+**DiStefano MT, Goehringer S, Babb L et al. (2022).** The Gene Curation Coalition: A global effort to harmonize gene-disease evidence resources. *Genet Med.* PMID [35507016](https://pubmed.ncbi.nlm.nih.gov/35507016/) · DOI [10.1016/j.gim.2022.04.017](https://doi.org/10.1016/j.gim.2022.04.017) · PMC7613247  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/evidence_packs.py` (CITATIONS)
+
 <a id="pmid-23789925"></a>
 **Divino V, Dekoven M, Warner JH et al. (2013).** The direct medical costs of Huntington's disease by stage. A retrospective commercial and Medicaid claims data analysis. *J Med Econ.* PMID [23789925](https://pubmed.ncbi.nlm.nih.gov/23789925/) · DOI [10.3111/13696998.2013.818545](https://doi.org/10.3111/13696998.2013.818545)  
 Cited in 1 places: `docs/evidence/read-values/reproductive_dominant.md` (D1. Huntington disease)

@@ -8,6 +8,7 @@ Layer: L3 presentation. Moved verbatim from `report/renderers.py` (restructure P
 
 from __future__ import annotations
 
+from core.pgx_display_policy import hla_clinical_text
 from report.components.html import (
     _esc,
 )
@@ -943,7 +944,8 @@ def build_hla_html(h: dict | None, ancestry: dict | None = None) -> str:
                 clinical_html += (
                     f'<div class="hla-clinical">'
                     f'<div class="hla-clinical-label">{_esc(label)}</div>'
-                    f'<div class="hla-clinical-text">{_esc(text)}</div>'
+                    # DRUG-HIDE-01: a "Drug —" line goes through the one display policy (core/pgx_display_policy.py); a disease line is unchanged
+                    f'<div class="hla-clinical-text">{_esc(hla_clinical_text(a["allele"], label, status, text))}</div>'
                     f'</div>'
                 )
 

@@ -66,6 +66,7 @@ from pathlib import Path
 from typing import TYPE_CHECKING
 
 from core.artifact_emission import ArtifactKind, emit_json
+from core.pgx_display_policy import display_text, guideline_citation, hidden_drug_text
 
 if TYPE_CHECKING:
     from collections.abc import Mapping
@@ -204,8 +205,9 @@ def _patient(patient_id: str, sex: str | None) -> dict:
 
 # ── PGx Observation builders ────────────────────────────────────────────────
 
-def _pgx_observation(patient_ref: str, gene_name: str, gene_data: dict) -> dict:
-    """Build a genotype/phenotype Observation for one PGx gene."""
+def _pgx_observation(patient_ref: str, gene_name: str, gene_data: dict, hidden_citations: frozenset[str] = frozenset()) -> dict:
+    """Build a genotype/phenotype Observation for one PGx gene. `hidden_citations`: the citations of the drug-gene results, which
+    print as the one display policy gives them (DRUG-HIDE-01, `core/pgx_display_policy.py`), as on the report's gene card."""
     phenotype = gene_data.get("phenotype", "")
     activity = gene_data.get("activity_score")
     is_binary = gene_data.get("is_binary", False)
@@ -250,16 +252,17 @@ def _pgx_observation(patient_ref: str, gene_name: str, gene_data: dict) -> dict:
     if components:
         res["component"] = components  # FHIR does not allow an empty array
 
-    # Add cpic guideline as note
+    # Add cpic guideline as note (DRUG-HIDE-01: a drug-gene result's citation goes through the one display policy)
     if gene_data.get("cpic_guideline"):
-        res["note"] = [{"text": f"CPIC: {gene_data['cpic_guideline']}"}]
+        res["note"] = [{"text": f"CPIC: {guideline_citation(gene_name, gene_data['cpic_guideline'], hidden_citations)}"}]
 
     return res
 
 
 def _pgx_drug_recommendation_observations(patient_ref: str,
                                           actionable: list[dict]) -> list[dict]:
-    """One Observation per actionable drug recommendation."""
+    """One Observation per actionable drug recommendation. The recommendation and its guideline are what the one display policy
+    gives (DRUG-HIDE-01, `core/pgx_display_policy.py`): by default the pointer to the guideline, never the program's wording."""
     out: list[dict] = []
     for f in actionable:
         out.append({
@@ -271,8 +274,8 @@ def _pgx_drug_recommendation_observations(patient_ref: str,
                               text=f"{f['gene']} → {f['drug']} ({f['phenotype']})"),
             "subject": {"reference": patient_ref},
             "effectiveDateTime": _now_iso(),
-            "valueString": f["recommendation"],
-            "note": [{"text": f"Guideline: {f.get('guideline','CPIC')}"}],
+            "valueString": display_text(f["gene"], f["drug"], f["phenotype"], f["recommendation"], actionable=True),
+            "note": [{"text": f"Guideline: {display_text(f['gene'], f['drug'], f['phenotype'], f.get('guideline', 'CPIC'))}"}],
         })
     return out
 
@@ -496,10 +499,11 @@ def build_fhir_bundle(
     n_pgx = 0
     n_pgx_actionable = 0
     if pgx_result and pgx_result.get("per_gene"):
+        _hidden_citations = frozenset(hidden_drug_text(pgx_result)[2])
         for gene_name, gene_data in pgx_result["per_gene"].items():
             if gene_data.get("callable_variants", 0) == 0:
                 continue
-            _add(_pgx_observation(patient_ref, gene_name, gene_data))
+            _add(_pgx_observation(patient_ref, gene_name, gene_data, _hidden_citations))
             n_pgx += 1
 
         # Actionable drug recommendations

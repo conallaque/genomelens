@@ -83,12 +83,14 @@ def test_the_medication_lookup_carries_the_call_and_adds_no_recommendation_text(
     assert "hla_direct_call" not in plain and plain["pathway_note"] == f["pathway_note"]
 
 
-def test_the_report_block_labels_each_row_and_prints_the_existing_text_only_for_a_carrier():
+def test_the_report_block_labels_each_row_and_prints_the_pointer_only_for_a_carrier():
     from report.pages.pgx import build_hla_drug_calls_html
     t = _typing({"HLA-B": ("B*15:02", 5.0, "B*40:01", 5.0), "HLA-A": ("A*02:01", 5.0, "A*24:02", 0.0)})
     html = build_hla_drug_calls_html({"hla_drug_calls": H.build(t)})
     assert html.count("direct typing from reads (T1K)") == 4 and "Not determined from reads" in html and "Carried" in html
-    assert "DIRECT HLA TYPING is required" in html and build_hla_drug_calls_html({}) == ""
+    # DRUG-HIDE-01: the carrier's existing clinical text prints as the pointer to the guideline (core/pgx_display_policy.py), once
+    assert "DIRECT HLA TYPING is required" not in html and build_hla_drug_calls_html({}) == ""
+    assert html.count("See the CPIC guideline for this drug and phenotype (cpicpgx.org).") == 1
 
 
 def test_every_recommendation_and_clinical_string_is_unchanged():

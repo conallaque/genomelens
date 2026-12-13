@@ -92,7 +92,7 @@ Lines that name an owner decision or approval and carry a date, oldest first. Th
 | 22 | 2026-12-03 | `econ/parameters/penetrance_table.py` | `_fh_estimate` | read=f"full text, owner-attested (paywalled), read 2026-12-03; extract {_fh.EXTRACT_FILE}; supplementary tables not in the PDF", |
 | 23 | 2026-12-06 | `pgx/definition_calls.py` | `_assumption_blocker` | return "DPYD is never read as reference from an absent record (owner, 2026-12-06: \"Keep not determined\")" |
 
-## Other candidates (274)
+## Other candidates (276)
 
 Lines that mention a decision, ruling or approval without both an owner and a date. Each needs a human to confirm it is a decision rather than a description.
 
@@ -126,6 +126,8 @@ Lines that mention a decision, ruling or approval without both an owner and a da
 | `core/mito_reads.py` | module level |  | HaploGrep's phylogenetic tree is fetched once at install and checksummed into the marker, so a run never needs the network. mutserve and Haplocheck run with this call's … |
 | `core/mito_reads.py` | module level |  | #: the assemblies this caller's catalog, regions, FASTA and options are written for; an alignment of another build comes back `not_assessed` (RC9, ledger E-712) |
 | `core/mito_reads.py` | `call_mito` |  | # THE OUTPUT IS A BARE FILE NAME, in this call's own folder (cwd). mutserve names its temp file and its text table from the output path cut at the FIRST dot of the whole… |
+| `core/pgx_display_policy.py` | module level |  | THE SECOND MODE, OFF (pending the owner's decision). `display_text(..., mode=OFFICIAL_GUIDELINE)` prints CPIC's own published |
+| `core/pgx_display_policy.py` | module level |  | # ── OFFICIAL_GUIDELINE: CPIC's own rows (off by default, pending the owner's decision) ── |
 | `core/qc.py` | `positions_covered` |  | """Which of `wanted` rsIDs sit at a position this callset actually covers. |
 | `core/read_build.py` | `build_refusal` |  | return f"the BAM's genome build could not be read from its header; this caller is configured for {configured}" |
 | `core/read_build.py` | `build_refusal` |  | return f"BAM is {_WORDS[have]}; this caller is configured for {configured}" |

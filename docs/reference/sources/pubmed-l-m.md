@@ -1556,6 +1556,10 @@ Cited in 1 places: `docs/evidence/repeats/TCF4.json` (threshold_quotes[].pmid_or
 **Moradi M, Mojtahedzadeh M, Mandegari A et al. (2009).** The role of glutathione-S-transferase polymorphisms on clinical outcome of ALI/ARDS patient treated with N-acetylcysteine. *Respir Med.* PMID [18993042](https://pubmed.ncbi.nlm.nih.gov/18993042/) · DOI [10.1016/j.rmed.2008.09.013](https://doi.org/10.1016/j.rmed.2008.09.013)  
 Cited in 1 places: `data/supplements/product_evidence.json` (products.nac.genotype_guided_trial.note)
 
+<a id="pmid-35388217"></a>
+**Morales J, Pujar S, Loveland JE et al. (2022).** A joint NCBI and EMBL-EBI transcript set for clinical genomics and research. *Nature.* PMID [35388217](https://pubmed.ncbi.nlm.nih.gov/35388217/) · DOI [10.1038/s41586-022-04558-8](https://doi.org/10.1038/s41586-022-04558-8) · PMC9007741  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/evidence_packs.py` (CITATIONS)
+
 <a id="pmid-42565336"></a>
 **Morard I, Castinetti F, Oliver Petit I et al. (2026).** Surgical Morbidity and Short-Term Oncologic Status after Prophylactic-Intent Thyroidectomy in a Cohort of Children with MEN2 from the Multicenter GTE ENDOCAN-RENATEN Study. *Thyroid.* PMID [42565336](https://pubmed.ncbi.nlm.nih.gov/42565336/) · DOI [10.1177/10507256261477167](https://doi.org/10.1177/10507256261477167)  
 Cited in 2 places: `data/pediatric_registry/citations.json` (pubmed.42565336.url); `econ/research/pediatric_models.py` (_research_batch1)

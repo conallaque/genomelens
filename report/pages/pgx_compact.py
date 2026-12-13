@@ -17,9 +17,9 @@ from collections.abc import Mapping
 from typing import Any
 
 from core import evidence_hierarchy as _eh
+from core.pgx_display_policy import display_text, guideline_citation, hidden_drug_text
 from report.components.html import _confidence_badge, _esc
 from report.components.provenance_label import label_html
-from report.pgx_cards import DRUG_TEXT_POINTER, hidden_drug_text
 
 
 def _genotype_cell(res: Mapping[str, Any]) -> str:
@@ -117,7 +117,8 @@ def gene_rows(pgx: Mapping[str, Any]) -> list[dict[str, Any]]:
         changed = {str(a.get("drug")) for a in pairs}
         others = [str(r.get("drug")) for r in res.get("drug_recs") or [] if r.get("drug") and str(r.get("drug")) not in changed]
         for a in pairs:
-            rec = DRUG_TEXT_POINTER
+            # DRUG-HIDE-01: the verdict is what the one display policy gives for the pair; its coverage caveat still prints
+            rec = display_text(gene, str(a.get("drug")), str(a.get("phenotype") or ""), a.get("recommendation"), actionable=True)
             if a.get("coverage_caveat"):
                 rec += f" {a['coverage_caveat']}"
             rows.append({"gene": gene, "result": res, "state": "change", "drugs": [str(a.get("drug"))], "verdict": rec,
@@ -152,7 +153,8 @@ def build_pgx_compact_table_html(pgx: Mapping[str, Any] | None) -> str:
         if r["state"] == "change":
             finding = f"the guideline has a recommendation for <strong>{drugs}</strong>" if drugs else "the guideline has a recommendation for this gene"
             verdict = _esc(r["verdict"])
-            grade = _guideline_grade("") + f'<br><small>{_esc(DRUG_TEXT_POINTER)}</small>' + _confidence_badge(res.get("confidence"))
+            grade = (_guideline_grade("") + f'<br><small>{_esc(display_text(gene, ", ".join(r["drugs"]), str(res.get("phenotype") or ""), r["guideline"]))}</small>'
+                     + _confidence_badge(res.get("confidence")))
             cls = "pgx-ct-change"
         elif r["state"] == "unread":
             finding = (f"the gene was not read, so the guideline cannot be applied to {drugs}" if drugs
@@ -163,7 +165,7 @@ def build_pgx_compact_table_html(pgx: Mapping[str, Any] | None) -> str:
         else:
             finding = f"the guideline lists no change for {drugs}" if drugs else "the guideline names no drug for this gene"
             verdict = "no action is listed for this phenotype"
-            grade = f'<small>{_esc(DRUG_TEXT_POINTER if r["guideline"] in _hide_cites else r["guideline"])}</small>' + _confidence_badge(res.get("confidence"))
+            grade = f'<small>{_esc(guideline_citation(gene, r["guideline"], _hide_cites))}</small>' + _confidence_badge(res.get("confidence"))
             cls = "pgx-ct-none"
         body.append(f'<tr class="{cls}">{lead}<td>{finding}</td><td>{verdict}</td><td>{grade}</td></tr>')
     n_change = sum(1 for r in rows if r["state"] == "change")

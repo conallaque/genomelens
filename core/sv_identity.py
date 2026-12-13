@@ -37,9 +37,14 @@ from __future__ import annotations
 from dataclasses import dataclass
 from enum import Enum
 
-from core.genomic_finding import (EvidenceStatus, Modality, Provenance,
-                                  ResolvedGenomicFinding,
-                                  StructuralVariantPayload)
+from core.evidence_packs import triplosensitivity_established
+from core.genomic_finding import (
+    EvidenceStatus,
+    Modality,
+    Provenance,
+    ResolvedGenomicFinding,
+    StructuralVariantPayload,
+)
 
 
 class SvType(Enum):
@@ -339,9 +344,16 @@ def classify_consequence(sv: SvIdentity, *, gene: str,
         return (SvConsequence.WHOLE_GENE_DELETION,
                 f"the deletion spans all of {gene}")
     if sv.svtype in (SvType.DUP, SvType.CNV) and engulfs:
+        # `dosage_sensitive` was a parameter nothing filled. When the caller leaves it undeclared and the optional ClinGen dosage-sensitivity pack is installed
+        # (core/evidence_packs.py, `setup.py --evidence-packs`), the gene's own ClinGen triplosensitivity score answers it: True only for score 3 (sufficient
+        # evidence), never for a gene ClinGen has not scored, and never without the pack. A caller that passes True or False keeps its answer.
+        from_pack = False
+        if dosage_sensitive is None and triplosensitivity_established(gene):
+            dosage_sensitive, from_pack = True, True
         if dosage_sensitive:
             return (SvConsequence.DOSAGE_SENSITIVE_CNV,
-                    f"{gene} is triplosensitive and the event spans it")
+                    f"{gene} is triplosensitive and the event spans it"
+                    + (" (ClinGen dosage sensitivity: triplosensitivity score 3)" if from_pack else ""))
         return (SvConsequence.WHOLE_GENE_DUPLICATION,
                 f"the duplication spans all of {gene}; consequence depends on "
                 f"whether {gene} is dosage-sensitive, which is not declared")

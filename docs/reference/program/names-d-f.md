@@ -32,6 +32,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`data_asset_ltv`](econ-methods.md#econ-methods-cohort_simulator--data_asset_ltv) (function), `econ/methods/cohort_simulator.py`
 - [`data_dictionary_rows`](econ-lifecourse.md#econ-lifecourse-case_input--data_dictionary_rows) (function), `econ/lifecourse/case_input.py`
 - [`DATA_DIR`](ancestry.md#ancestry-ancient_dna_data--DATA_DIR) (constant), `ancestry/ancient_dna_data.py`
+- [`DATA_DIR`](core.md#core-evidence_packs--DATA_DIR) (constant), `core/evidence_packs.py`
 - [`DATA_DIR`](core.md#core-paralog_pooled--DATA_DIR) (constant), `core/paralog_pooled.py`
 - [`DATA_DIR`](risk.md#risk-array_ppv--DATA_DIR) (constant), `risk/array_ppv.py`
 - [`DATA_DIR`](risk.md#risk-gene_detection-clinvar_snapshot--DATA_DIR) (constant), `risk/gene_detection/clinvar_snapshot.py`
@@ -157,11 +158,13 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DEFAULT_MODULE`](tools-scheduling.md#tools-scheduling-render--DEFAULT_MODULE) (constant), `tools/scheduling/render.py`
 - [`DEFAULT_NUM_PREDICT`](interpret.md#interpret-transport--DEFAULT_NUM_PREDICT) (constant), `interpret/transport.py`
 - [`DEFAULT_OLLAMA_MODEL`](entry-points.md#cli--DEFAULT_OLLAMA_MODEL) (constant), `cli.py`
+- [`DEFAULT_OUT`](tools-benchmark.md#tools-benchmark-public_truth_tiers_doc--DEFAULT_OUT) (constant), `tools/benchmark/public_truth_tiers_doc.py`
 - [`DEFAULT_OUT`](tools-builders.md#tools-builders-build_kgp_pca_panel--DEFAULT_OUT) (constant), `tools/builders/build_kgp_pca_panel.py`
 - [`DEFAULT_OUT`](tools-builders.md#tools-builders-build_mt_reference--DEFAULT_OUT) (constant), `tools/builders/build_mt_reference.py`
 - [`DEFAULT_OUT`](tools-dev.md#tools-dev-gate--DEFAULT_OUT) (constant), `tools/dev/gate.py`
 - [`DEFAULT_OUT`](tools-docs.md#tools-docs-build_site--DEFAULT_OUT) (constant), `tools/docs/build_site.py`
 - [`DEFAULT_PARTNER_FREQUENCY`](econ-pathways.md#econ-pathways-reproductive-reproductive_information--DEFAULT_PARTNER_FREQUENCY) (constant), `econ/pathways/reproductive/reproductive_information.py`
+- [`default_path`](ancestry.md#ancestry-archaic_pack--default_path) (function), `ancestry/archaic_pack.py`
 - [`default_path`](ancestry.md#ancestry-pc_panel--default_path) (function), `ancestry/pc_panel.py`
 - [`default_path`](tools-dev.md#tools-dev-newborn_conditions_formulas--default_path) (function), `tools/dev/newborn_conditions_formulas.py`
 - [`default_path`](tools-dev.md#tools-dev-newborn_model_formulas--default_path) (function), `tools/dev/newborn_model_formulas.py`
@@ -214,6 +217,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DENOMINATOR_SOURCE`](econ-research.md#econ-research-pgx_triggers--DENOMINATOR_SOURCE) (constant), `econ/research/pgx_triggers.py`
 - [`DEPENDENCIES`](core.md#core-caller_licensing--DEPENDENCIES) (constant), `core/caller_licensing.py`
 - [`Dependency`](core.md#core-caller_licensing--Dependency) (class), `core/caller_licensing.py`
+- [`depth_dosage_html`](report.md#report-evidence_context--depth_dosage_html) (function), `report/evidence_context.py`
 - [`depth_floor`](risk.md#risk-gene_detection-detect--depth_floor) (function), `risk/gene_detection/detect.py`
 - [`DEPTH_LIMIT`](risk.md#risk-gene_detection-sv--DEPTH_LIMIT) (constant), `risk/gene_detection/sv.py`
 - [`DEPTH_LOW`](pgx.md#pgx-definition_calls--DEPTH_LOW) (constant), `pgx/definition_calls.py`
@@ -363,12 +367,16 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DISPLAY_NOTE`](econ-pathways.md#econ-pathways-reproductive-ivf_pgt_cost--DISPLAY_NOTE) (constant), `econ/pathways/reproductive/ivf_pgt_cost.py`
 - [`display_priority`](core.md#core-evidence_hierarchy--display_priority) (function), `core/evidence_hierarchy.py`
 - [`display_step`](econ-lifecourse.md#econ-lifecourse-status--display_step) (function), `econ/lifecourse/status.py`
+- [`display_text`](core.md#core-pgx_display_policy--display_text) (function), `core/pgx_display_policy.py`
+- [`displayable_variants`](core.md#core-pgx_display_policy--displayable_variants) (function), `core/pgx_display_policy.py`
 - [`DISPOSITION`](tools-audit.md#tools-audit-classify_ref_alt_swaps--DISPOSITION) (constant), `tools/audit/classify_ref_alt_swaps.py`
 - [`disposition_for`](econ-audit.md#econ-audit-finding_disposition--disposition_for) (function), `econ/audit/finding_disposition.py`
 - [`dispositions`](econ-totals.md#econ-totals-gene_detection_values--dispositions) (function), `econ/totals/gene_detection_values.py`
 - [`Dist`](econ-lifecourse.md#econ-lifecourse-uncertainty--Dist) (class), `econ/lifecourse/uncertainty.py`
 - [`Dist`](econ-program.md#econ-program-newborn_psa_inputs--Dist) (class), `econ/program/newborn_psa_inputs.py`
 - [`distill_clinvar_vcf`](risk.md#risk-clinical_variants--distill_clinvar_vcf) (function), `risk/clinical_variants.py`
+- [`distill_g2p`](core.md#core-evidence_packs--distill_g2p) (function), `core/evidence_packs.py`
+- [`distill_gencc`](core.md#core-evidence_packs--distill_gencc) (function), `core/evidence_packs.py`
 - [`distribution`](serve.md#serve-cohort_dashboard--distribution) (function), `serve/cohort_dashboard.py`
 - [`distribution_at`](econ-pathways.md#econ-pathways-iron-hfe_degraaff2017--distribution_at) (function), `econ/pathways/iron/hfe_degraaff2017.py`
 - [`distributional_cea`](econ-methods.md#econ-methods-decision--distributional_cea) (function), `econ/methods/decision.py`
@@ -390,8 +398,13 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`dominant_disorders`](risk.md#risk-inheritance_modes--dominant_disorders) (function), `risk/inheritance_modes.py`
 - [`donor_value_state`](econ-qualification.md#econ-qualification-qualified_surface--donor_value_state) (function), `econ/qualification/qualified_surface.py`
 - [`DOSAGE_COUNTED`](tools-builders.md#tools-builders-build_allele_reconciliation--DOSAGE_COUNTED) (constant), `tools/builders/build_allele_reconciliation.py`
+- [`dosage_for`](core.md#core-evidence_packs--dosage_for) (function), `core/evidence_packs.py`
 - [`dosage_from_frame`](ancestry.md#ancestry-pc_panel--dosage_from_frame) (function), `ancestry/pc_panel.py`
+- [`dosage_html`](report.md#report-evidence_context--dosage_html) (function), `report/evidence_context.py`
+- [`DOSAGE_REQUIRED`](core.md#core-evidence_packs--DOSAGE_REQUIRED) (constant), `core/evidence_packs.py`
+- [`DOSAGE_SCORE_TEXT`](core.md#core-evidence_packs--DOSAGE_SCORE_TEXT) (constant), `core/evidence_packs.py`
 - [`dosage_sort_key`](report.md#report-dosage--dosage_sort_key) (function), `report/dosage.py`
+- [`dosage_table`](core.md#core-evidence_packs--dosage_table) (function), `core/evidence_packs.py`
 - [`DOSAGE_TYPES`](core.md#core-sv_calls--DOSAGE_TYPES) (constant), `core/sv_calls.py`
 - [`dose`](core.md#core-allele_calls--dose) (function), `core/allele_calls.py`
 - [`DOSE_CHANGE`](econ-research.md#econ-research-linked_evidence--DOSE_CHANGE) (constant), `econ/research/linked_evidence.py`
@@ -459,7 +472,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DRAWN_ON`](tools-demo.md#tools-demo-multimodal_benchmark--DRAWN_ON) (constant), `tools/demo/multimodal_benchmark.py`
 - [`driver_rule`](core.md#core-chip_reads--driver_rule) (function), `core/chip_reads.py`
 - [`DROP`](tools-dev.md#tools-dev-production_reachability--DROP) (constant), `tools/dev/production_reachability.py`
-- [`DRUG_ADVICE_CATEGORIES`](report.md#report-pgx_cards--DRUG_ADVICE_CATEGORIES) (constant), `report/pgx_cards.py`
+- [`DRUG_ADVICE_CATEGORIES`](core.md#core-pgx_display_policy--DRUG_ADVICE_CATEGORIES) (constant), `core/pgx_display_policy.py`
 - [`drug_counts`](tools-benchmark.md#tools-benchmark-validate_drug_phenotypes_wgs--drug_counts) (function), `tools/benchmark/validate_drug_phenotypes_wgs.py`
 - [`drug_database_freshness`](pgx.md#pgx-core--drug_database_freshness) (function), `pgx/core.py`
 - [`drug_database_license_block`](pgx.md#pgx-core--drug_database_license_block) (function), `pgx/core.py`
@@ -474,7 +487,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`drug_price_basis`](econ-pathways.md#econ-pathways-pgx-hla_b5801_strata--drug_price_basis) (function), `econ/pathways/pgx/hla_b5801_strata.py`
 - [`drug_response_rows`](econ-totals.md#econ-totals-modeled_total--drug_response_rows) (function), `econ/totals/modeled_total.py`
 - [`drug_rows`](report.md#report-pgx_cards--drug_rows) (function), `report/pgx_cards.py`
-- [`DRUG_TEXT_POINTER`](report.md#report-pgx_cards--DRUG_TEXT_POINTER) (constant), `report/pgx_cards.py`
+- [`DRUG_TEXT_POINTER`](core.md#core-pgx_display_policy--DRUG_TEXT_POINTER) (constant), `core/pgx_display_policy.py`
 - [`DrugGenePathway`](econ-pathways.md#econ-pathways-pgx-pgx_pathways--DrugGenePathway) (class), `econ/pathways/pgx/pgx_pathways.py`
 - [`DrugOption`](econ-lifecourse.md#econ-lifecourse-exposure_tree--DrugOption) (class), `econ/lifecourse/exposure_tree.py`
 - [`DrugRow`](report.md#report-pgx_cards--DrugRow) (class), `report/pgx_cards.py`
@@ -958,6 +971,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`fill_af_from_reference`](risk.md#risk-pgs_packed--fill_af_from_reference) (function), `risk/pgs_packed.py`
 - [`fill_af_from_sidecar`](risk.md#risk-pgs_packed--fill_af_from_sidecar) (function), `risk/pgs_packed.py`
 - [`final`](tools-benchmark.md#tools-benchmark-public_truth_scoreboard--final) (function), `tools/benchmark/public_truth_scoreboard.py`
+- [`find_archives`](tools-builders.md#tools-builders-build_sprime_archaic--find_archives) (function), `tools/builders/build_sprime_archaic.py`
 - [`find_by_key`](serve.md#serve-jobs--find_by_key) (function), `serve/jobs.py`
 - [`find_hormone_variants`](wellness.md#wellness-hormone_genetics--find_hormone_variants) (function), `wellness/hormone_genetics.py`
 - [`find_run_folders`](risk.md#risk-clinvar_refresh--find_run_folders) (function), `risk/clinvar_refresh.py`
@@ -967,9 +981,12 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`Finding`](econ-methods.md#econ-methods-engine--Finding) (class), `econ/methods/engine.py`
 - [`Finding`](report.md#report-validate--Finding) (class), `report/validate.py`
 - [`FINDING_CATEGORIES`](econ-pathways.md#econ-pathways-read_scan_value--FINDING_CATEGORIES) (constant), `econ/pathways/read_scan_value.py`
+- [`finding_context_html`](report.md#report-evidence_context--finding_context_html) (function), `report/evidence_context.py`
 - [`FINDING_COVERAGE`](econ-audit.md#econ-audit-model_coverage--FINDING_COVERAGE) (constant), `econ/audit/model_coverage.py`
 - [`finding_id`](econ-qualification.md#econ-qualification-identity--finding_id) (function), `econ/qualification/identity.py`
+- [`finding_sources_html`](report.md#report-evidence_context--finding_sources_html) (function), `report/evidence_context.py`
 - [`FINDING_STATES`](econ-audit.md#econ-audit-model_coverage--FINDING_STATES) (constant), `econ/audit/model_coverage.py`
+- [`FINDING_STATUSES`](report.md#report-evidence_context--FINDING_STATUSES) (constant), `report/evidence_context.py`
 - [`FINDING_TIERS`](econ-qualification.md#econ-qualification-finding_provenance--FINDING_TIERS) (constant), `econ/qualification/finding_provenance.py`
 - [`FINDING_TYPES`](econ-lifecourse.md#econ-lifecourse-case_input--FINDING_TYPES) (constant), `econ/lifecourse/case_input.py`
 - [`finding_units`](interpret.md#interpret-proposals--finding_units) (function), `interpret/proposals.py`
@@ -1012,6 +1029,8 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`FLAG`](econ-program.md#econ-program-newborn_fp--FLAG) (constant), `econ/program/newborn_fp.py`
 - [`FLAG`](econ-program.md#econ-program-payer_budget--FLAG) (constant), `econ/program/payer_budget.py`
 - [`FLAG_ENV`](interpret.md#interpret-run--FLAG_ENV) (constant), `interpret/run.py`
+- [`FLAG_LABEL`](core.md#core-pgx_display_policy--FLAG_LABEL) (constant), `core/pgx_display_policy.py`
+- [`FLAG_LEVELS`](core.md#core-pgx_display_policy--FLAG_LEVELS) (constant), `core/pgx_display_policy.py`
 - [`FLAG_TEXT`](report.md#report-pages-pharmcat--FLAG_TEXT) (constant), `report/pages/pharmcat.py`
 - [`flag_texts`](econ.md#econ-market_prices--flag_texts) (function), `econ/market_prices.py`
 - [`flagged`](tools-benchmark.md#tools-benchmark-y_vs_published--flagged) (function), `tools/benchmark/y_vs_published.py`
@@ -1057,6 +1076,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`format_prs_pgs_reconciliation`](risk.md#risk-pgs_catalog--format_prs_pgs_reconciliation) (function), `risk/pgs_catalog.py`
 - [`format_reconciliation`](report.md#report-reconcile--format_reconciliation) (function), `report/reconcile.py`
 - [`format_report`](report.md#report-validate--format_report) (function), `report/validate.py`
+- [`FORMAT_VERSION`](tools-builders.md#tools-builders-build_sprime_archaic--FORMAT_VERSION) (constant), `tools/builders/build_sprime_archaic.py`
 - [`FORMER_NAMES`](pgx.md#pgx-definition_calls--FORMER_NAMES) (constant), `pgx/definition_calls.py`
 - [`found`](report.md#report-validation_page--found) (function), `report/validation_page.py`
 - [`founders`](tools-benchmark.md#tools-benchmark-validate_hoxd13_population--founders) (function), `tools/benchmark/validate_hoxd13_population.py`
@@ -1070,6 +1090,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`FRACTION_ROWS`](tools-builders.md#tools-builders-build_grch37_estimate_loci--FRACTION_ROWS) (constant), `tools/builders/build_grch37_estimate_loci.py`
 - [`FRAME`](econ-program.md#econ-program-newborn_psa_inputs--FRAME) (constant), `econ/program/newborn_psa_inputs.py`
 - [`FRAME`](econ-program.md#econ-program-tier1_panel--FRAME) (constant), `econ/program/tier1_panel.py`
+- [`FRAME_ENOUGH`](ancestry.md#ancestry-archaic_pack--FRAME_ENOUGH) (constant), `ancestry/archaic_pack.py`
 - [`frame_rows`](report.md#report-pages-economics-frame--frame_rows) (function), `report/pages/economics/frame.py`
 - [`FRAMEWORK_MODULES`](econ-adapters.md#econ-adapters-registry--FRAMEWORK_MODULES) (constant), `econ/adapters/registry.py`
 - [`FRAMING`](risk.md#risk-chip_interpret--FRAMING) (constant), `risk/chip_interpret.py`

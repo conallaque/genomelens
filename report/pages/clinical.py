@@ -7,6 +7,7 @@ Layer: L3 presentation. Moved verbatim from `report/renderers.py` (restructure P
 """
 
 from __future__ import annotations
+from report import evidence_context as _ev
 from risk.clinvar_condition_names import condition_display
 
 import logging
@@ -268,13 +269,15 @@ def build_clinical_variants_html(cv: ClinicalVariantsResult | None) -> str:
       <span style="font-weight:400;color:#8a94a3;font-size:.85em"> · {_esc(condition_display(f['condition'], f['gene']))}</span></span>
     <span style="font-size:.8em;color:{color};font-weight:700" title="ClinVar review confidence">{_stars(f['stars'])}</span>
   </div>
-  <div style="color:#4a5560;line-height:1.5;font-size:.9em;margin-top:3px">{_esc(f['interpretation'])}</div>{_acmg_sf_note(f)}{_gene_attribution_note(f)}
+  <div style="color:#4a5560;line-height:1.5;font-size:.9em;margin-top:3px">{_esc(f['interpretation'])}</div>{_acmg_sf_note(f)}{_gene_attribution_note(f)}{_ev.finding_context_html(f['gene'])}
   <div style="font-size:.74em;color:#9aa4b0;margin-top:3px">
     {_esc(f['chrom'])}:{f['pos']} {_esc(_allele(f['ref']))}&gt;{_esc(_allele(f['alt']))} · {_esc(f['significance'])} ·
     {_esc(f['zygosity'])} · inheritance {_esc(f.get('inheritance','unknown'))}</div>
 </div>"""
         groups_html += f'<h3 style="margin:14px 0 4px;color:{color}">{label} ({len(items)})</h3>{rows}'
     groups_html = _acmg_sf_intro(cv, buckets) + groups_html if groups_html else groups_html
+    if groups_html:
+        groups_html += _ev.finding_sources_html(f['gene'] for items in buckets.values() for f in items or [])      # the optional packs' source line; "" unless one supplied a line above
 
     vus_html = ""
     if cv.get("vus_in_acmg"):
@@ -315,7 +318,7 @@ findings are shown. {cv['n_scanned']:,} VCF variants scanned.
 {headline}
 <div class="anc-caveat" style="margin-top:6px"><strong>Assay scope: {_esc(cv.get('assay_scope','UNKNOWN'))}.</strong>
 {_esc(cv.get('assay_scope_note',''))}
-<br>{_structural_sentence(cv)}</div>
+<br>{_structural_sentence(cv)}{_ev.dosage_html((cv.get('structural') or {}).get('hits'))}</div>
 <div style="background:#fff6e5;border-left:4px solid #d29922;border-radius:0 8px 8px 0;
      padding:12px 16px;margin:10px 0;line-height:1.55;font-size:.92em">
   ⚠️ <strong>{_esc(cv.get('negative_disclaimer',''))}</strong></div>

@@ -4,12 +4,13 @@
 """MT-RNR1 and aminoglycosides: CPIC's phenotype called from the callset's mitochondrial contig (E-840, 2026-12-04).
 
 Layer: L1 analysis (pgx). Consumer: `pgx.drug_phenotypes.call_all`, which hands every gene's call to the drug-database rows
-(`report/pages/pgx.py`), so each aminoglycoside row prints CPIC's own recommendation for this genome's phenotype.
+(`report/pages/pgx.py`), so each aminoglycoside row marks CPIC's entry for this genome's phenotype; what the entry prints is the one display policy's
+(`core/pgx_display_policy.py`: the pointer to the guideline by default).
 
 WHAT THIS ADDS. The program already reads m.1555A>G, m.1494C>T and m.1095T>C from the BAM in `risk/mito_interpret.py` (a heteroplasmy-aware scan,
 with its own aminoglycoside sentence, unchanged). A VCF or gVCF carries chrM too, and until now a run from a callset alone made no MT-RNR1 call.
 This reads CPIC's variants from the callset and names CPIC's phenotype; it writes NO recommendation text: CPIC's own words for each phenotype are in
-`data/cpic_cc0/drug_table.json` (CC0) and the report prints them as CPIC's.
+`data/cpic_cc0/drug_table.json` (CC0), and the display policy decides what of them the report prints.
 
 THE RULE (CPIC MT-RNR1 diplotype table, `data/cpic_cc0/diplotype_tables.json`, McDermott 2022, PMID 34032273): a variant CPIC lists as increased risk
 (m.1095T>C, m.1494C>T, m.1555A>G) gives "Increased risk of aminoglycoside-induced hearing loss"; a listed uncertain-risk variant gives "Uncertain risk";

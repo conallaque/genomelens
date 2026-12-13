@@ -76,6 +76,10 @@ Cited in 4 places: `docs/samples/econ-payload-sample.json` (separately_reported_
 **(no authors listed) (2024).** KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. *Kidney Int.* PMID [38490803](https://pubmed.ncbi.nlm.nih.gov/38490803/) · DOI [10.1016/j.kint.2023.10.018](https://doi.org/10.1016/j.kint.2023.10.018)  
 Cited in 1 places: `data/supplements/timing_rules.json` (sources.kdigo2024.pmid)
 
+<a id="pmid-39404758"></a>
+**(no authors listed) (2025).** The Clinical Genome Resource (ClinGen): Advancing genomic knowledge through global curation. *Genet Med.* PMID [39404758](https://pubmed.ncbi.nlm.nih.gov/39404758/) · DOI [10.1016/j.gim.2024.101228](https://doi.org/10.1016/j.gim.2024.101228) · PMC11984750  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/evidence_packs.py` (CITATIONS)
+
 <a id="pmid-39552041"></a>
 **(no authors listed) (2025).** UniProt: the Universal Protein Knowledgebase in 2025. *Nucleic Acids Res.* PMID [39552041](https://pubmed.ncbi.nlm.nih.gov/39552041/) · DOI [10.1093/nar/gkae1010](https://doi.org/10.1093/nar/gkae1010) · PMC11701636  
 Cited in 1 places: `data/PROVENANCE.md` (`uniprot_gene_map.tsv.gz`)
@@ -331,6 +335,10 @@ Cited in 1 places: `docs/evidence/read-values/mtrnr1_aminoglycoside.md` (a4. DER
 <a id="pmid-41481309"></a>
 **Thompson DA, De Smit E, Tan W et al. (2026).** Vision Outcomes in Children Treated With Voretigene Neparvovec for RPE65-Associated Retinopathy. *JAMA Ophthalmol.* PMID [41481309](https://pubmed.ncbi.nlm.nih.gov/41481309/) · DOI [10.1001/jamaophthalmol.2025.5505](https://doi.org/10.1001/jamaophthalmol.2025.5505) · PMC12921521  
 Cited in 13 places: `data/pediatric_registry/citations.json` (pubmed.41481309.url); `data/pediatric_registry/economist_models.json` (rpe65.parameters.a_s.basis); `data/pediatric_registry/economist_models.json` (rpe65.parameters.a_u.basis); `data/pediatric_registry/economist_models.json` (rpe65.parameters.p_accept.basis); `data/pediatric_registry/registry.json` (conditions[].calculation.assumptions[].reason); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.change_in_action.entries[].caveat); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.change_in_action.entries[].population); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.change_in_action.entries[].source); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.usual_care_detection_age.entries[].source); `data/pediatric_registry/registry.json` (conditions[].calculation.inputs.change_in_action.note); `data/pediatric_registry/registry.json` (conditions[].calculation.inputs.usual_care_detection_age.source); `data/pediatric_registry/registry.json` (conditions[].calculation.parameters[].basis); and 1 more
+
+<a id="pmid-31147538"></a>
+**Thormann A, Halachev M, McLaren W et al. (2019).** Flexible and scalable diagnostic filtering of genomic variants using G2P with Ensembl VEP. *Nat Commun.* PMID [31147538](https://pubmed.ncbi.nlm.nih.gov/31147538/) · DOI [10.1038/s41467-019-10016-3](https://doi.org/10.1038/s41467-019-10016-3) · PMC6542828  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/evidence_packs.py` (CITATIONS)
 
 <a id="pmid-25877689"></a>
 **Thurber BW, Carmody D, Tadie EC et al. (2015).** Age at the time of sulfonylurea initiation influences treatment outcomes in KCNJ11-related neonatal diabetes. *Diabetologia.* PMID [25877689](https://pubmed.ncbi.nlm.nih.gov/25877689/) · DOI [10.1007/s00125-015-3593-9](https://doi.org/10.1007/s00125-015-3593-9) · PMC4641523  

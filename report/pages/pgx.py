@@ -11,6 +11,12 @@ from __future__ import annotations
 import re
 from typing import TYPE_CHECKING
 
+from core.pgx_display_policy import (
+    display_text,
+    guideline_citation,
+    hidden_drug_text,
+    program_dose_figure,
+)
 from pgx import drug_phenotypes
 from pgx.cpic_tables import READ_NOT_PHENOTYPED as _CPIC_READ_NOT_PHENOTYPED
 from pgx.cpic_tables import RESULT_CODES as _CPIC_RESULT_CODES
@@ -110,7 +116,9 @@ def build_hla_drug_calls_html(pgx: PgxResult | None) -> str:
     for r in rows:
         tag = ("no tag SNP exists for this allele" if not r.get("tag_exists") else f"tag SNP: {str(r.get('tag_result') or 'not read').replace('_', ' ')}")
         extra = f" <strong>{_esc(r['flag'])}.</strong>" if r.get("flag") else ""
-        rec = f"<div class=\"ag-notes\">{_esc(r['recommendation'])}</div>" if r.get("recommendation") else ""
+        # DRUG-HIDE-01: the allele's drug text goes through the one display policy (core/pgx_display_policy.py)
+        shown = display_text(str(r.get("allele") or ""), ", ".join(r.get("drugs") or ()), str(r.get("state") or ""), r.get("recommendation"))
+        rec = f"<div class=\"ag-notes\">{_esc(shown)}</div>" if shown else ""
         val = f"<br><small>{_esc(r['validation'])}</small>" if r.get("validation") else ""
         body.append(f'<tr><th scope="row">{_esc(r["allele"])}</th><td>{_esc(", ".join(r["drugs"]))}</td><td class="ag-{"change" if r["state"] == "carried" else "unread" if r["state"] == "not_determined" else "none"}">'
                     f'{_esc(words[r["state"]])}</td><td>{_esc(r["label"])}. {_esc(r.get("confidence") or r.get("reason", ""))}{" " + _esc(r["reason"]) if r.get("confidence") else ""}<br><em>{_esc(tag)}.</em>{extra}{val}{rec}</td></tr>')
@@ -130,7 +138,6 @@ def build_drug_gene_grid_html(pgx: PgxResult | None) -> str:
     head = "".join(f"<th>{_esc(g)}</th>" for g in genes)
     body = []
     notes = []   # each cell's guideline text, printed under the grid (HV-58): it was only in the cell's tooltip
-    from report.pgx_cards import DRUG_TEXT_POINTER
     for drug, cells in rows:
         tds = []
         for g in genes:
@@ -138,8 +145,8 @@ def build_drug_gene_grid_html(pgx: PgxResult | None) -> str:
                 tds.append("<td></td>")
                 continue
             state, code, rec = cells[g]
-            if rec:     # DRUG-HIDE-01 (public release): every cell, "no change listed" included, points to the guideline
-                rec = DRUG_TEXT_POINTER
+            # DRUG-HIDE-01 (public release): every cell, "no change listed" included, prints what the one display policy gives
+            rec = display_text(g, drug, code, rec, actionable=state == "change")
             tip = f"{g} {code}: {label[state]}" + (f". {rec}" if rec else "")
             if rec:
                 notes.append(f"<li><strong>{_esc(drug)}, {_esc(g)} {_esc(code or '?')}</strong> ({label[state]}): {_esc(rec)}</li>")
@@ -165,7 +172,6 @@ def build_pgx_html(pgx: PgxResult | None, *, compact: bool = False, second_opini
     if not pgx:
         return ""
 
-    from report.pgx_cards import DRUG_TEXT_POINTER, hidden_drug_text
     _hide_pairs, _hide_recs, _hide_cites = hidden_drug_text(pgx)
     # Per-gene phenotype cards
     gene_cards = ""
@@ -265,8 +271,8 @@ def build_pgx_html(pgx: PgxResult | None, *, compact: bool = False, second_opini
                 elif k == result.get("estimated_phenotype_code"):
                     cls = "pgx-rec-estimated"
                 # DRUG-HIDE-01 (public release): every phenotype line of every drug, not only the line for this person's own phenotype,
-                # says where the guideline is instead of printing the program's wording of it; the phenotype and the marked line stay.
-                v = DRUG_TEXT_POINTER
+                # prints what the one display policy gives in place of the program's wording; the phenotype and the marked line stay.
+                v = display_text(gene_name, drug["drug"], k, v, actionable=(gene_name, drug["drug"]) in _hide_pairs and k == result["phenotype_code"])
                 recs_inline += (
                     f'<div class="pgx-rec-line {cls}">'
                     f'<span class="pgx-rec-pheno">{_esc(k)}</span> '
@@ -366,7 +372,7 @@ def build_pgx_html(pgx: PgxResult | None, *, compact: bool = False, second_opini
     {drug_rows}
   </div>
   {um_caveat}
-  <div class="pgx-guideline"><em>{_esc(DRUG_TEXT_POINTER if result["cpic_guideline"] in _hide_cites else result["cpic_guideline"])}</em></div>
+  <div class="pgx-guideline"><em>{_esc(guideline_citation(gene_name, result["cpic_guideline"], _hide_cites))}</em></div>
 </div>
 """
 
@@ -387,7 +393,7 @@ def build_pgx_html(pgx: PgxResult | None, *, compact: bool = False, second_opini
                 f'<span class="pgx-pheno {a["phenotype_class"]}">{_esc(a["phenotype"])}</span> '
                 f'<span class="actionable-gene">{_esc(a["gene"])}</span> &middot; '
                 f'<span class="actionable-drug">{_esc(a["drug"])}</span></div>'
-                f'<div class="actionable-rec">{_esc(DRUG_TEXT_POINTER)}</div>'
+                f'<div class="actionable-rec">{_esc(display_text(a["gene"], a["drug"], a["phenotype"], a.get("recommendation"), actionable=True))}</div>'
                 f'{_cov}'
                 f'</li>'
             )
@@ -627,12 +633,16 @@ def _estimate_html(gene: str, res: dict) -> str:
 
 
 def _cyp4f2_dosing_html(entry: dict | None) -> str:
-    """CPIC's one CYP4F2 warfarin sentence, verbatim, under the warfarin row of a genome that carries *3 (E-883). Empty otherwise, so every other genome's row is unchanged."""
+    """The CYP4F2 line under the warfarin row of a genome that carries *3 (E-883): the diplotype, the copies of *3 and the source, and in place of CPIC's
+    one CYP4F2 warfarin sentence what the one display policy gives (`core/pgx_display_policy.py`: the pointer to the guideline). Empty otherwise, so
+    every other genome's row is unchanged."""
     d = (entry or {}).get("cpic_dosing")
     if not d:
         return ""
+    # DRUG-HIDE-01: CPIC's sentence goes through the one display policy; the diplotype, the copies of *3 and the source stay
+    shown = display_text("CYP4F2", "warfarin", str(entry.get("diplotype") or ""), d["text"])
     return (f'<div class="db-drug-cyp4f2"><em>Your CYP4F2:</em> {_esc(entry.get("diplotype") or "")} ({d["star3_copies"]} {"copy" if d["star3_copies"] == 1 else "copies"} of *3, read at rs2108622). CPIC, {_esc(d["condition"])}: '
-            f'&ldquo;{_esc(d["text"])}&rdquo; <small>Source: {_esc(d["citation"])}. This is CPIC\'s sentence as printed; it is not applied to any dose here.</small></div>')
+            f'{_esc(shown)} <small>Source: {_esc(d["citation"])}. Nothing here is applied to any dose.</small></div>')
 
 
 def _build_drug_database_html(findings: list[dict], per_gene: dict | None = None,
@@ -683,7 +693,9 @@ def _build_drug_database_html(findings: list[dict], per_gene: dict | None = None
             for pairs, advice in entries:
                 own = _entry_is_yours(pairs, mine_keys, mine_codes, card_genes, held)
                 label = " + ".join(f"{g} {ph}" for g, ph in pairs)
-                item = f'<li><strong>{_esc(label)}:</strong> {_esc(advice)}</li>'
+                # DRUG-HIDE-01: the guideline's text for each phenotype goes through the one display policy; the phenotype label stays
+                shown = display_text([g for g, _ph in pairs], str(f.get("drug", "")), [ph for _g, ph in pairs], advice, actionable=own)
+                item = f'<li><strong>{_esc(label)}:</strong> {_esc(shown)}</li>'
                 (mine if own else other).append(item)
             rec_html = (f'<div class="db-drug-guide">{_esc(head)}</div>' if head else "")
             if mine:
@@ -701,7 +713,7 @@ def _build_drug_database_html(findings: list[dict], per_gene: dict | None = None
         else:
             phenos = ", ".join(_esc(p) for p in f.get("phenotypes", []))
             rec_html = ((f'<div class="db-drug-phenos"><em>Relevant phenotypes:</em> {phenos}</div>' if phenos else "")
-                        + f'<div class="db-drug-rec">{_esc(rec)}</div>')
+                        + f'<div class="db-drug-rec">{_esc(display_text(list(f.get("genes") or ()), str(f.get("drug", "")), "", rec))}</div>')
         rows += (
             f'<li class="db-drug-item">'
             f'<div class="db-drug-head">'
@@ -775,9 +787,12 @@ def build_pgx_sim_html(s: dict | None) -> str:
     items = ""
     for d in s["drugs"]:
         ae = d["combined_ae_rr"]
-        df = d["combined_dose_factor"]
         ae_color = "var(--red)" if ae > 2 else ("var(--ora)" if ae > 1.3 else "var(--grn)")
-        df_color = "var(--red)" if df == 0 else ("var(--ora)" if df < 0.8 else "var(--grn)")
+        # DRUG-HIDE-01: the dose factor is the program's own dosing; the one display policy prints no figure for it, so its tile and
+        # its per-gene share are left out (core/pgx_display_policy.program_dose_figure). Clearance and adverse-event risk stay.
+        dose = program_dose_figure(d["combined_dose_factor"])
+        dose_tile = (f'<div class="sim-metric"><div class="sim-metric-name">Dose factor</div><div class="sim-metric-val">{_esc(dose)}</div></div>'
+                     if dose else "")
         def _gene_metrics(g: dict) -> str:
             # Per-gene contribution to the combined estimate. For multi-gene
             # drugs (e.g. warfarin VKORC1×CYP2C9) the combined metrics are a
@@ -786,8 +801,8 @@ def build_pgx_sim_html(s: dict | None) -> str:
             bits = []
             if g.get("clearance") is not None:
                 bits.append(f'clearance {g["clearance"]}%')
-            if g.get("dose_factor") is not None:
-                bits.append(f'dose ×{g["dose_factor"]}')
+            if g.get("dose_factor") is not None and (gene_dose := program_dose_figure(g["dose_factor"])):
+                bits.append(f'dose {gene_dose}')
             if g.get("ae_rr") is not None:
                 bits.append(f'AE risk ×{g["ae_rr"]}')
             return (
@@ -800,11 +815,12 @@ def build_pgx_sim_html(s: dict | None) -> str:
             f'<div class="sim-gene-line"><strong>{_esc(g["gene"])}</strong> '
             f'<span class="pgx-pheno {("pheno-pm" if g["phenotype_code"]=="PM" else "pheno-um" if g["phenotype_code"]=="UM" else "pheno-im" if g["phenotype_code"]=="IM" else "pheno-rm" if g["phenotype_code"]=="RM" else "pheno-nm")}">{_esc(g["phenotype_code"])}</span>'
             f'{_gene_metrics(g)} '
-            f'{_esc(g.get("note",""))}</div>'
+            # DRUG-HIDE-01: the simulation's dosing note goes through the one display policy
+            f'{_esc(display_text(g["gene"], d["drug"], g["phenotype_code"], g.get("note", "")))}</div>'
             for g in d["gene_findings"]
         )
         ddi_lines = "".join(
-            f'<li>{_esc(label)}: {_esc(note)}</li>'
+            f'<li>{_esc(label)}: {_esc(display_text(d["primary_gene"], d["drug"], "", note))}</li>'
             for label, note in d.get("ddi_notes", [])
         )
         items += f"""
@@ -818,10 +834,7 @@ def build_pgx_sim_html(s: dict | None) -> str:
       <div class="sim-metric-name">Relative clearance</div>
       <div class="sim-metric-val">{d["combined_clearance_pct"]}%</div>
     </div>
-    <div class="sim-metric">
-      <div class="sim-metric-name">Suggested dose factor</div>
-      <div class="sim-metric-val" style="color:{df_color}">×{df}</div>
-    </div>
+    {dose_tile}
     <div class="sim-metric">
       <div class="sim-metric-name">Adverse-event relative risk</div>
       <div class="sim-metric-val" style="color:{ae_color}">×{ae}</div>
@@ -836,7 +849,7 @@ def build_pgx_sim_html(s: dict | None) -> str:
 <h2>Quantitative drug-response simulation <span class="pro-pill">V5</span></h2>
 <p class="sim-intro">
 For each major drug, your specific gene-phenotype profile is translated into
-estimated clearance rate, dose-adjustment factor, and side-effect relative
+estimated clearance rate and side-effect relative
 risk vs population average. <strong>These are illustrative simulations, not
 prescriptions — actual dosing requires clinical assessment.</strong>
 </p>
@@ -846,8 +859,7 @@ prescriptions — actual dosing requires clinical assessment.</strong>
 
 
 def build_medications_html(med: dict | None, pgx: dict | None = None) -> str:
-    from report.pgx_cards import DRUG_TEXT_POINTER, hidden_drug_text
-    _hp, _hide_recs, _hide_cites = hidden_drug_text(pgx)
+    _pairs, _hide_recs, _hide_cites = hidden_drug_text(pgx)
     if not med or not med.get("reviews"):
         return ""
     cards = ""
@@ -865,8 +877,13 @@ def build_medications_html(med: dict | None, pgx: dict | None = None) -> str:
             continue
         findings_html = ""
         for f in r["findings"]:
-            f = dict(f, recommendation=DRUG_TEXT_POINTER if f.get("recommendation") in _hide_recs else f.get("recommendation"),
-                     guideline=DRUG_TEXT_POINTER if f.get("guideline") in _hide_cites else f.get("guideline"))
+            # DRUG-HIDE-01: the recommendation, the catalog's note on the drug and a drug-gene result's citation go through the one
+            # display policy; the gene, phenotype and activity score stay. A note that prints as the recommendation does is not repeated.
+            _drug, _code = str(r.get("generic") or r["input"]), str(f.get("phenotype_code") or f.get("phenotype") or "")
+            _rec = display_text(f["gene"], _drug, _code, f.get("recommendation"), actionable=f.get("recommendation") in _hide_recs)
+            _note = display_text(f["gene"], _drug, _code, f.get("pathway_note"))
+            f = dict(f, recommendation=_rec, guideline=guideline_citation(f["gene"], f.get("guideline"), _hide_cites),
+                     pathway_note="" if _note == _rec else _note)
             phen = _esc(f.get("phenotype") or "—")
             phen_cls = f.get("phenotype_class", "pheno-na")
             # HV-09: an unread gene has no recommendation because its phenotype is unknown, not because none exists.
@@ -880,7 +897,7 @@ def build_medications_html(med: dict | None, pgx: dict | None = None) -> str:
     <span class="med-pheno {phen_cls}">{phen}</span>
     {f'<span class="med-as">activity {_esc(f["activity_score"])}</span>' if f.get("activity_score") is not None else ''}
   </div>
-  <div class="med-pathway"><em>{_esc(f.get("pathway_note",""))}</em></div>
+  {f'<div class="med-pathway"><em>{_esc(f["pathway_note"])}</em></div>' if f.get("pathway_note") else ''}
   <div class="med-rec">{rec}</div>
   {f'<div class="med-guide">{_esc(f.get("guideline",""))}</div>' if f.get("guideline") else ''}
 </div>
@@ -1071,7 +1088,7 @@ def build_top_drugs_html(td: dict | None) -> str:
              f"typed in this {_td_assay}).</p>"
     )
     tn = (
-        f'<details class="td-fold"><summary>Standard dosing likely — relevant gene '
+        f'<details class="td-fold"><summary>Relevant gene '
         f'typed & normal ({td["n_typed_normal"]})</summary>{_table(td["typed_normal"], True)}</details>'
         if td.get("typed_normal") else ""
     )

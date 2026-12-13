@@ -11,10 +11,16 @@ Downloads and caches external dependencies needed for advanced features:
   --check       Run dependency checks only (Java, Python packages, disk space)
   --beagle      Download Beagle 5.4 JAR + 1000 Genomes reference panels (~3 GB)
   --pgs         Download the GRCh37 PGS Catalog scoring file for each condition (~200 MB), plus research-only scores
-  --ancestry    Download 1000 Genomes AIMs reference data for PCA (~200 MB)
+  --ancestry    Write the ancestry marker list and a README into reference/ancestry (downloads nothing; the PCA panel itself is built with tools/builders/build_kgp_pca_panel.py)
   --genome      Download + index the GRCh38 primary assembly (~0.9 GB, 3.1 GB on disk)
   --genome37    Download + index the pinned GRCh37 hs37d5 assembly (~0.9 GB, 3.2 GB on disk), for an alignment of that build
-  --all         Run --beagle, --pgs, --ancestry and --clinvar
+  --evidence-packs  Download the public evidence tables (ClinGen dosage sensitivity, Gene2Phenotype, MANE, GenCC; about 28 MB, 26 MB of it GenCC's export, about
+                1.9 MB kept on disk) and switch on the ClinGen gene-disease validity display; gene-level context beside findings, nothing else changes. Optional;
+                see core/evidence_packs.py
+  --evidence-packs-refresh  Download them again even if they are installed
+  --archaic     Optional: build the archaic-segment table (GRCh37) from the published Sprime calls, which you download yourself
+                from their dataset page (49.5 MB, CC BY 4.0); point --archaic-from at the folder or the zip
+  --all         Run --beagle, --pgs, --pgs-af, --ancestry, --clinvar and --evidence-packs, and --archaic when its files are in reference/archaic/source/
 
 All downloads go to reference/ beside this script and are idempotent (skip if
 already present). Files are cached and re-used across runs. Every run except
@@ -51,6 +57,7 @@ REF_DIR = (Path(os.environ["GENOMELENS_HOME"].strip()).expanduser()
 BEAGLE_DIR = REF_DIR / "beagle"
 PGS_DIR = REF_DIR / "pgs_scores"
 ANCESTRY_DIR = REF_DIR / "ancestry"
+ARCHAIC_DIR = REF_DIR / "archaic"                  # the optional archaic-segment table (--archaic); its downloaded source files go in ARCHAIC_DIR / "source"
 
 # ── Beagle ────────────────────────────────────────────────────────────────────
 # Use the August 2024 release (current at time of writing). Version updates can
@@ -363,7 +370,7 @@ def check_disk_space(path: Path, gb_needed: float) -> bool:
 
 
 def download_to(url: str, dest: Path, label: str = "",
-                attempts: int = 4) -> bool:
+                attempts: int = 4, headers_out: dict | None = None) -> bool:
     """Download a URL to dest, RESUMING a partial file and retrying.
 
     WHY THIS IS NOT A PLAIN urlopen. The scheduled ClinVar refresh died at
@@ -378,6 +385,9 @@ def download_to(url: str, dest: Path, label: str = "",
     rather than being silently appended to -- appending to a full-body
     response after a partial one is how you build a corrupt archive that
     only fails at decompression.
+
+    `headers_out`, when given, is filled with the response headers (names in lower case) of the last request, so a caller can record a file's own Last-Modified without
+    a second request. It stays empty when the file was already there.
     """
     if dest.exists() and dest.stat().st_size > 0:
         log(f"    [skip] {label or dest.name} already present")
@@ -394,6 +404,8 @@ def download_to(url: str, dest: Path, label: str = "",
             req.add_header("Range", f"bytes={have}-")
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
+                if headers_out is not None:
+                    headers_out.update({k.lower(): v for k, v in r.headers.items()})
                 resuming = r.status == 206
                 if have and not resuming:
                     # Server ignored Range. Start over rather than append.
@@ -718,6 +730,48 @@ def setup_clinvar(force: bool = False) -> bool:
     return True
 
 
+def setup_evidence_packs(force: bool = False) -> bool:
+    """Install the optional evidence packs (`core/evidence_packs.py`): small public tables that add gene-level context beside findings the program already reports.
+
+    ClinGen dosage sensitivity (CC0), Gene2Phenotype (EMBL-EBI terms; the OMIM and MIM columns are dropped as it is read in), the MANE transcript set (NCBI) and GenCC (CC0;
+    its OMIM columns are dropped as it is read in, and its raw 26 MB export is not kept) are each downloaded once, from the one official URL pinned in
+    `core/evidence_packs.PACKS`; the first three are under 5 MB each. ClinGen gene-disease validity downloads nothing: its record
+    switches on the display of the extract that ships in `data/clingen/`. A file that does not match its pin (a release-named file) or whose columns are not the expected
+    ones is refused and an installed copy is kept; the download goes to a staging folder first. An installed pack is skipped unless `force`. Returns False when any pack
+    that was asked for could not be installed."""
+    from core import evidence_packs as EP
+    log("Optional evidence packs (gene-level context only; nothing here changes a finding or a value) ...")
+    failed: list[str] = []
+    for pack in EP.PACK_ORDER:
+        spec = EP.PACKS[pack]
+        if not force and EP.installed(pack):
+            log(f"  [skip] {spec.name} is already installed")
+            continue
+        if spec.url is None:
+            ok, msg = EP.install_bundled(pack)
+        else:
+            stage = EP.pack_dir(pack) / ".incoming"
+            shutil.rmtree(stage, ignore_errors=True)          # a staged file or a `.part` of an earlier run is an older copy; fetch afresh
+            stage.mkdir(parents=True, exist_ok=True)
+            staged = stage / spec.filename
+            headers: dict = {}
+            try:
+                if not download_to(spec.url, staged, label=spec.name, headers_out=headers):
+                    ok, msg = False, f"{spec.name}: the download failed; any installed copy is kept"
+                else:
+                    ok, msg = EP.install_downloaded(pack, staged, last_modified=headers.get("last-modified"))
+            finally:
+                shutil.rmtree(stage, ignore_errors=True)
+        log(f"  {msg}" if ok else f"  WARNING: {msg}")
+        if not ok:
+            failed.append(spec.name)
+    if failed:
+        log(f"Evidence packs INCOMPLETE -- not installed: {', '.join(failed)}")
+        return False
+    log("Evidence packs complete.")
+    return True
+
+
 def setup_ancestry() -> None:
     """Set up 1000 Genomes AIMs reference for PCA-based ancestry."""
     log("Ancestry reference setup ...")
@@ -772,6 +826,34 @@ def setup_ancestry() -> None:
     )
     log(f"  README written: {readme}")
     log("Ancestry setup complete (curated AIMs only; see README for full PCA).")
+
+
+# ── Archaic-segment table (optional; Sprime calls, Browning et al. 2018, CC BY 4.0, GRCh37) ──
+# The twenty per-population archives sit on Mendeley Data behind the host's bot challenge (an HTTP 403 with cf-mitigated: challenge), which an installer must not
+# try to get past: so this installer downloads nothing. A person downloads the files in a browser from ARCHAIC_PAGE (its "Download All" gives one zip) and names the
+# folder or the zip with --archaic-from, or puts the archives in reference/archaic/source/. The build (tools/builders/build_sprime_archaic.py) checks each file against
+# the size and SHA-256 the dataset's listing records, merges the populations and writes reference/archaic/sprime_grch37.npz. Nothing is sent anywhere.
+ARCHAIC_PAGE = "https://data.mendeley.com/datasets/y7hyt83vxr/1"
+ARCHAIC_TABLE_NAME = "sprime_grch37.npz"
+
+
+def setup_archaic(source: Path | str | None = None, force: bool = False) -> bool:
+    """Build the optional archaic-segment table from the Sprime archives the person downloaded (49.5 MB, CC BY 4.0, GRCh37). True when the table is in place.
+    False, with what to do, when the archives are not there or are not the pinned files: nothing is written then. A table already present is left alone unless `force`."""
+    log("Archaic-segment table (optional; Sprime calls, Browning et al. 2018, CC BY 4.0) ...")
+    dest = ARCHAIC_DIR / ARCHAIC_TABLE_NAME
+    if dest.exists() and not force:
+        log(f"    [skip] {dest.name} already present")
+        return True
+    src = Path(source).expanduser() if source else ARCHAIC_DIR / "source"
+    from tools.builders import build_sprime_archaic as B
+    if not src.exists() or not B.find_archives(src):
+        log("    The Sprime archives are not downloaded by this installer (the host's bot challenge refuses a program). To install this optional table:")
+        log(f"      1. In a browser, open {ARCHAIC_PAGE} and use \"Download All\" (49.5 MB; the twenty *_sprime_results.tar.gz files).")
+        log(f"      2. Run `python setup.py --archaic --archaic-from <the downloaded folder or zip>`, or put the files in {ARCHAIC_DIR / 'source'} and run `python setup.py --archaic`.")
+        log("    Nothing else in the program needs it; without it the report is unchanged.")
+        return False
+    return B.build(src, ARCHAIC_DIR, log=log) is not None
 
 
 # ── GRCh38 reference genome ──────────────────────────────────────────────────
@@ -936,7 +1018,17 @@ def check_reference_assets() -> dict[str, bool]:
     log("Reference assets:")
     for name, ok in status.items():
         log(f"  [{'ok' if ok else 'MISSING'}] {name}")
+    _log_evidence_packs()
     return status
+
+
+def _log_evidence_packs() -> None:
+    """The optional evidence packs, one line each. They are optional, so a pack that is not installed is not a missing asset and is not in the returned status."""
+    from core import evidence_packs as EP
+    log("Optional evidence packs (setup.py --evidence-packs):")
+    for pack in EP.PACK_ORDER:
+        state, detail = EP.status(pack)
+        log(f"  [{'ok' if state == 'installed' else state}] {EP.PACKS[pack].name}" + (f" ({detail})" if detail else ""))
 
 
 def _clinvar_has_mc(table: Path) -> bool:
@@ -961,7 +1053,10 @@ def _clinvar_has_mc(table: Path) -> bool:
 # so the ClinVar release, the predictor tables, the GRCh38 PGS files, the BWA
 # index, the pinned tools and Java were recorded nowhere. Each section reads
 # the paths the pipeline itself reads; tests/unit/test_setup_inventory.py holds
-# the two together.
+# the two together. 2026-12-13: the ancestry section now names the principal-component
+# panel the pipeline reads (`kgp_pca_panel.npz`, with the older `kgp_aims.npz` beside it),
+# and the optional archaic-segment table, the GRCh37 genome, the PGS allele frequencies
+# and the research-only scores, each installed by a flag above, are recorded too.
 
 MANIFEST_NAME = "setup_manifest.json"
 #: The modules that run a pinned external tool; each names its tool in TOOL_KEY (a module that runs several, such as the mitochondrial scan, names them in TOOL_KEYS).
@@ -1049,18 +1144,85 @@ def _pgs_record(absent: list[str]) -> dict:
         absent.append(f"PGS GRCh37 files {', '.join(missing['grch37'])} (setup.py --pgs)")
     if missing["grch38"]:
         absent.append(f"PGS GRCh38 files {', '.join(missing['grch38'])} (added by hand)")
+    research = [info["pgs_id"] for info in RESEARCH_PGS.values()]            # the research-only scores `--pgs` also fetches, on both builds
+    rec["research_only"] = {b.lower(): {i: (PGS_DIR / f"{i}_hmPOS_{b}.txt.gz").exists() for i in research} for b in ("GRCh37", "GRCh38")}
+    for b in ("GRCh37", "GRCh38"):
+        gone = [i for i in research if not (PGS_DIR / f"{i}_hmPOS_{b}.txt.gz").exists()]
+        if gone:
+            absent.append(f"research-only PGS {b} files {', '.join(gone)} (setup.py --pgs)")
     return rec
 
 
 def _ancestry_record(absent: list[str]) -> dict:
-    npz = ANCESTRY_DIR / "kgp_aims.npz"
+    """The ancestry reference the pipeline reads first, the 1000 Genomes principal-component panel (`ancestry/pc_panel.py`), and the older matrix it falls back to.
+    Until 2026-12-13 this named only `kgp_aims.npz`, which nothing builds, so an installed panel was reported absent."""
+    from ancestry.pc_panel import PANEL_NAME
+    panel = ANCESTRY_DIR / PANEL_NAME
+    older = ANCESTRY_DIR / "kgp_aims.npz"
     rec: dict = {"pca_matrix": {
-        "file": _rel(npz), **_facts(npz),
-        "note": ("1000 Genomes genotypes at ancestry markers, for the full PCA; setup.py has no installer for "
-                 "it. Without it the ancestry module uses a small marker panel and makes no superpopulation call."),
+        "file": _rel(panel), **_facts(panel),
+        "note": ("Individual-level 1000 Genomes genotypes at ancestry markers: the principal-component panel the ancestry call and the polygenic percentile calibration read. "
+                 "setup.py --ancestry does not build it; it is built once with tools/builders/build_kgp_pca_panel.py. Without it the ancestry module falls back to the older matrix, "
+                 "then to a small marker panel that makes no superpopulation call."),
+    }, "older_matrix": {
+        "file": _rel(older), **_facts(older),
+        "note": "The older full-PCA matrix (ancestry/pca.py reads it only when the panel above is not usable); nothing in this repository builds it.",
+    }, "aims_list": {
+        "file": _rel(ANCESTRY_DIR / "aims_panel.tsv"), **_facts(ANCESTRY_DIR / "aims_panel.tsv"),
+        "note": "The 14-marker list that setup.py --ancestry writes (with a README); no code reads it, so its absence is not a gap.",
     }}
     if not rec["pca_matrix"]["present"]:
-        absent.append(f"ancestry PCA matrix {_rel(npz)} (no installer)")
+        absent.append(f"ancestry PCA panel {_rel(panel)} (tools/builders/build_kgp_pca_panel.py; setup.py --ancestry does not build it)")
+    return rec
+
+
+def _archaic_record(absent: list[str]) -> dict:
+    """The optional archaic-segment table (`setup.py --archaic`): present or not, and, when present, what the table says it was built from."""
+    from ancestry.archaic_pack import PACK_NAME
+    table = ARCHAIC_DIR / PACK_NAME
+    rec: dict = {"sprime_table": {
+        "file": _rel(table), **_facts(table),
+        "note": ("Optional, GRCh37 only: the Sprime archaic-segment calls (Browning et al. 2018, CC BY 4.0) merged into one table, for the Deep Ancestry section's count of "
+                 "archaic-matching alleles. Built from files you download yourself; without it the report is unchanged."),
+    }}
+    if rec["sprime_table"]["present"]:
+        try:
+            import numpy as np
+            with np.load(table, allow_pickle=False) as z:
+                meta = json.loads(str(z["meta"]))
+            rec["sprime_table"].update({"built": meta.get("built"), "sites": meta.get("counts", {}).get("sites"), "regions": meta.get("counts", {}).get("regions"),
+                                        "populations": len(meta.get("populations", [])), "source": meta.get("source", {}).get("doi"), "license": meta.get("source", {}).get("license")})
+        except (OSError, ValueError, KeyError):
+            rec["sprime_table"]["readable"] = False
+            absent.append(f"archaic-segment table {_rel(table)} is present but cannot be read (rebuild: setup.py --archaic --archaic-from <the downloaded files>)")
+    else:
+        absent.append(f"archaic-segment table {_rel(table)} (optional; setup.py --archaic)")
+    return rec
+
+
+def _genome37_record(absent: list[str]) -> dict:
+    """The pinned GRCh37 hs37d5 assembly (`--genome37`), read for an alignment of that build."""
+    fai = GENOME37_FASTA.with_suffix(".fa.fai")
+    rec: dict = {"fasta_indexed": GENOME37_FASTA.exists() and fai.exists(), "source": GENOME37_URL, "fasta": _facts(GENOME37_FASTA), "index": _facts(fai),
+                 "download_kept": _facts(GENOME37_FASTA.with_suffix(".fa.gz"))}
+    if fai.exists():
+        lay = _genome_layout(fai)
+        rec["layout"] = {**lay, "matches_expected": lay == GENOME37_EXPECT}
+    if not rec["fasta_indexed"]:
+        absent.append("GRCh37 hs37d5 genome FASTA or its index (optional, for a GRCh37 alignment; setup.py --genome37)")
+    elif not rec.get("layout", {}).get("matches_expected"):
+        absent.append("GRCh37 hs37d5 genome with the pinned layout (setup.py --genome37 --genome-refresh)")
+    return rec
+
+
+def _pgs_af_record(absent: list[str]) -> dict:
+    """The effect-allele frequencies built from the 1000 Genomes phase 3 sites (`--pgs-af`) for the scores whose files publish none."""
+    d = REF_DIR / "pgs_af"
+    files = sorted(d.glob("*.tsv.gz")) if d.is_dir() else []
+    rec: dict = {"files_present": len(files), "bytes": sum(_facts(f).get("bytes", 0) for f in files),
+                 "sites_download_kept": _facts(REF_DIR / "kg_phase3_sites" / "sites.vcf.gz")}
+    if not files:
+        absent.append("PGS allele frequencies reference/pgs_af (setup.py --pgs-af)")
     return rec
 
 
@@ -1163,6 +1325,24 @@ def _tools_record(absent: list[str]) -> dict:
     return rec
 
 
+def _evidence_packs_record(absent: list[str]) -> dict:
+    """The optional evidence packs: whether each is installed, its version and retrieval date, and its files. Optional, so a pack that is not installed is not listed
+    under `absent`."""
+    from core import evidence_packs as EP
+    rec: dict = {}
+    for pack in EP.PACK_ORDER:
+        state, detail = EP.status(pack)
+        entry: dict = {"name": EP.PACKS[pack].name, "state": state}
+        info = EP.record(pack)
+        if info is not None:
+            entry.update(version=info.get("version"), retrieved=info.get("retrieved"), installed=info.get("installed"), matches_pinned_copy=info.get("matches_pinned_copy"),
+                         files=[{"file": _rel(EP.pack_dir(pack) / f["name"]), "bytes": f["bytes"], "sha256": f["sha256"]} for f in info["files"]])
+        elif state == "damaged":
+            entry["why"] = detail
+        rec[pack] = entry
+    return rec
+
+
 def _java_runs() -> bool:
     """Whether `java -version` succeeds from the PATH. macOS ships /usr/bin/java as a stub that only reports that
     no runtime is installed, so finding `java` on the PATH proves nothing."""
@@ -1194,9 +1374,9 @@ def inventory() -> dict:
         inv["locations"] = _locations()
     except Exception as e:
         inv["locations"] = {"error": f"{type(e).__name__}: {e}"}
-    for key, section in (("beagle", _beagle_record), ("pgs_catalog", _pgs_record), ("ancestry", _ancestry_record),
-                         ("genome", _genome_record), ("clinvar", _clinvar_record),
-                         ("predictors", _predictors_record), ("tools", _tools_record), ("java", _java_record)):
+    for key, section in (("beagle", _beagle_record), ("pgs_catalog", _pgs_record), ("pgs_af", _pgs_af_record), ("ancestry", _ancestry_record),
+                         ("archaic", _archaic_record), ("genome", _genome_record), ("genome37", _genome37_record), ("clinvar", _clinvar_record),
+                         ("predictors", _predictors_record), ("evidence_packs", _evidence_packs_record), ("tools", _tools_record), ("java", _java_record)):
         try:
             inv[key] = section(absent)
         except Exception as e:
@@ -1642,7 +1822,7 @@ def main() -> int:
     ap.add_argument("--pgs-af", action="store_true",
                     help="Build PGS reference allele frequencies from 1000 Genomes phase 3 (~2 GB download)")
     ap.add_argument("--ancestry", action="store_true",
-                    help="Set up 1000G ancestry reference (~200 MB if full)")
+                    help="Write the ancestry marker list and a README into reference/ancestry. Downloads nothing; the PCA panel is built with tools/builders/build_kgp_pca_panel.py.")
     ap.add_argument("--clinvar", action="store_true",
                     help="Download + distill ClinVar for the Phase-2 clinical-"
                          "variants screen. Auto-updating: re-downloads only when "
@@ -1687,15 +1867,27 @@ def main() -> int:
     ap.add_argument("--genome37", action="store_true",
                     help="Download + index the pinned GRCh37 hs37d5 assembly (1000 Genomes, ~0.9 GB download, ~3.2 GB on disk), the FASTA a GRCh37 alignment's "
                          "repeat and clonal-hematopoiesis callers read.")
+    ap.add_argument("--evidence-packs", action="store_true",
+                    help="Download the optional evidence packs (ClinGen dosage sensitivity, Gene2Phenotype, MANE and GenCC; about 28 MB in all, 26 MB of it GenCC's "
+                         "export, which is read in and not kept; about 1.9 MB stays on disk) and switch on the ClinGen gene-disease validity display. They add gene-level "
+                         "context beside findings; nothing else changes. Skipped when installed.")
+    ap.add_argument("--evidence-packs-refresh", action="store_true",
+                    help="Download the evidence packs again even if they are installed.")
+    ap.add_argument("--archaic", action="store_true",
+                    help="Optional: build the archaic-segment table (GRCh37) from the published Sprime calls (Browning et al. 2018, CC BY 4.0, 49.5 MB). "
+                         "The files are downloaded by you in a browser from their dataset page (nothing is fetched here); name them with --archaic-from.")
+    ap.add_argument("--archaic-from", metavar="PATH", default=None,
+                    help="With --archaic: the folder holding the twenty *_sprime_results.tar.gz files, or the dataset's \"Download All\" zip "
+                         "(default: reference/archaic/source/). Giving it rebuilds a table that is already there.")
     ap.add_argument("--all", action="store_true",
-                    help="Run --beagle, --pgs, --ancestry and --clinvar")
+                    help="Run --beagle, --pgs, --pgs-af, --ancestry, --clinvar and --evidence-packs, and --archaic when its files are in reference/archaic/source/")
     args = ap.parse_args()
 
     _predictor_flags = [args.alphamissense, args.revel, args.gnomad,
                         args.spliceai, args.cadd, args.predictors,
                         args.predictors_refresh]
     if not any([args.check, args.beagle, args.pgs, args.pgs_af, args.ancestry, args.clinvar, args.clinvar_refresh,
-                args.genome, args.genome37, args.genome_refresh, args.all, *_predictor_flags]):
+                args.genome, args.genome37, args.genome_refresh, args.evidence_packs, args.evidence_packs_refresh, args.archaic, args.all, *_predictor_flags]):
         ap.print_help()
         return
 
@@ -1709,6 +1901,8 @@ def main() -> int:
 
     if args.check:
         check_reference_assets()
+        log("Optional (the report is unchanged without it):")
+        log(f"  [{'ok' if (ARCHAIC_DIR / ARCHAIC_TABLE_NAME).exists() else 'not installed'}] archaic-segment table (setup.py --archaic)")
         log("Check-only mode — exiting without downloads.")
         return
 
@@ -1723,10 +1917,18 @@ def main() -> int:
     if args.clinvar or args.clinvar_refresh or args.all:
         if not setup_clinvar(force=args.clinvar_refresh):
             _exit_code = 1
+    if (args.evidence_packs or args.evidence_packs_refresh or args.all) and not setup_evidence_packs(force=args.evidence_packs_refresh):
+        _exit_code = 1
     if args.genome or args.genome_refresh:
         if not setup_genome(force=args.genome_refresh):
             _exit_code = 1
     if args.genome37 and not setup_genome37(force=args.genome_refresh):
+        _exit_code = 1
+    if args.all and not args.archaic and not (ARCHAIC_DIR / "source").is_dir():
+        log("Archaic-segment table (optional): not installed; `python setup.py --archaic` says how.")
+    # optional: a failure under --all alone (its files not there, or not the pinned ones) never changes the exit status; asked for by name, it does
+    _archaic_ran = args.archaic or (args.all and (ARCHAIC_DIR / "source").is_dir())
+    if _archaic_ran and not setup_archaic(args.archaic_from, force=bool(args.archaic_from)) and args.archaic:
         _exit_code = 1
 
     _pf = args.predictors_refresh

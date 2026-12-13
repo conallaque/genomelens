@@ -14,9 +14,9 @@ and states nothing the engine did not state. The wiring into a run is a patch ou
 WHAT IS ON THEM, AND WHERE EACH THING COMES FROM.
   - Each gene read, with its phenotype, activity score where there is one, and the engine's own confidence. A gene the file could not
     settle ("indeterminate") is listed as NOT READ WELL, never as normal.
-  - Each dosing decision the engine made (`actionable_findings`): the drug as the engine labels it, the gene and phenotype, the
-    guideline's recommendation for that phenotype, the guideline it comes from, and any coverage caveat. These carry the text the
-    engine wrote; nothing is shortened or reworded.
+  - Each dosing decision the engine made (`actionable_findings`): the drug as the engine labels it, the gene and phenotype, and any
+    coverage caveat. The recommendation and the guideline it comes from print as the one display policy gives them
+    (`core/pgx_display_policy.py`, DRUG-HIDE-01): by default the pointer to the CPIC guideline, never the program's wording.
   - Each other drug the CPIC database links to a variant the file carries (`database_findings`): the drug as labeled, the genes, the
     person's own result at those genes, and the guideline's evidence tier. The database's long phenotype-by-phenotype
     recommendation text is NOT printed: it covers phenotypes this person does not have, and a pharmacist reading it could take
@@ -49,6 +49,14 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from core.artifact_emission import ArtifactKind, EmissionDenied, emit_text, establish, establishment
+from core.pgx_display_policy import (  # noqa: F401  (DRUG-HIDE-01 lives in one policy module; these names stay importable from here)
+    DRUG_ADVICE_CATEGORIES,
+    DRUG_TEXT_POINTER,
+    cross_reference_advice,
+    display_text,
+    hidden_drug_text,
+    variant_advice,
+)
 from report.components.provenance_label import label_text
 
 CPIC_TABLE = Path(__file__).resolve().parents[1] / "data" / "cpic_cc0" / "drug_table.json"
@@ -182,7 +190,10 @@ def drug_rows(pgx: Mapping, table: Mapping[str, dict] | None = None, pairs: Mapp
              for g, v in (pgx.get("per_gene") or {}).items()}
     decisions = [DrugRow(label=str(a.get("drug", "")), genes=[str(a.get("gene", ""))],
                          result=f"{a.get('gene', '')}: {a.get('phenotype', '')}",
-                         recommendation=DRUG_TEXT_POINTER, guideline=DRUG_TEXT_POINTER,
+                         recommendation=display_text(str(a.get("gene", "")), str(a.get("drug", "")), str(a.get("phenotype", "")),
+                                                     a.get("recommendation"), actionable=True),
+                         guideline=display_text(str(a.get("gene", "")), str(a.get("drug", "")), str(a.get("phenotype", "")),
+                                                a.get("guideline")),
                          tier=tier_of(str(a.get("guideline", "")) + " " + str(a.get("recommendation", "")),
                                       str(a.get("drug", "")), table, [str(a.get("gene", ""))], pairs),
                          basis="the engine's decision", caveat=str(a.get("coverage_caveat", "")))
@@ -220,35 +231,6 @@ table.list th{background:#eee}.nr{color:#8a1c1c;font-style:italic}.note{border:1
 h2.s{font-size:13px;margin:8px 0 2px}.cut{font-size:11px;color:#444;margin:2px 0 8px}
 @media print{.sheet{padding:0;max-width:none}.cut{display:none}}
 """
-
-#: DRUG-HIDE-01 (public release): the recommendation and citation text of each drug-gene result is not printed; the reader is pointed to the guideline.
-DRUG_TEXT_POINTER = "See the CPIC guideline for this drug and phenotype (cpicpgx.org)."
-
-#: DRUG-HIDE-01, the curated variant table (public release): the categories whose "what to do" text is advice about a medicine.
-DRUG_ADVICE_CATEGORIES = frozenset({"Drug Metabolism/Pharmacogenomics", "Stimulant & Medication Response"})
-
-
-def variant_advice(row: Mapping | None) -> str:
-    """A curated variant's "what to do" text as the public release prints it: the guideline pointer in a medicine category."""
-    row = row or {}
-    rec = str(row.get("recommendation") or "")
-    cats = {str(row.get("category") or ""), str(row.get("primary_category") or "")}
-    return DRUG_TEXT_POINTER if rec and cats & DRUG_ADVICE_CATEGORIES else rec
-
-
-def cross_reference_advice(xref: Mapping | None) -> str:
-    """A cross-reference's implication as the public release prints it: the guideline pointer when it points into a medicine category."""
-    xref = xref or {}
-    text = str(xref.get("implication") or "")
-    return DRUG_TEXT_POINTER if text and str(xref.get("category") or "") in DRUG_ADVICE_CATEGORIES else text
-
-
-def hidden_drug_text(pgx: Mapping | None) -> tuple[set[tuple[str, str]], set[str], set[str]]:
-    """The (gene, drug) pairs of the drug-gene results, their recommendation texts and their citations: what the public release prints as `DRUG_TEXT_POINTER`."""
-    rows = (pgx or {}).get("actionable_findings") or []
-    return ({(str(a.get("gene")), str(a.get("drug"))) for a in rows}, {str(a.get("recommendation") or "") for a in rows} - {""},
-            {str(a.get("guideline") or "") for a in rows} - {""})
-
 
 DISCLOSURE = ("Screening result from a DNA file. Not a prescription. A clinical test should confirm it before a medicine is changed.")
 

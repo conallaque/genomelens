@@ -76,6 +76,15 @@ def _commercial_build(monkeypatch):
     monkeypatch.delenv("GENOMELENS_BUILD", raising=False)
 
 
+@pytest.fixture(autouse=True)
+def _entries_as_cpic_wrote_them(monkeypatch):
+    """These tests check WHICH of CPIC's entries reaches each slot of the card (E-278), so each slot shows the entry's own text here.
+    What a slot prints is the one display policy's business (DRUG-HIDE-01, `core/pgx_display_policy.py`): the pointer to the
+    guideline by default, which `test_by_default_every_entry_prints_the_pointer` checks with the policy in place."""
+    import report.pages.pgx as page
+    monkeypatch.setattr(page, "display_text", lambda gene, drug, phenotype, source_text, **_kw: source_text or "")
+
+
 def _cc0_records() -> list[dict]:
     recs = pc._load_drug_database()
     if not recs or {r.get("source") for r in recs} != {"CPIC (CC0)"}:
@@ -116,6 +125,18 @@ def _nomatch(html: str) -> str:
 
 
 # ── the seam the defect sat in ────────────────────────────────────────────────
+
+def test_by_default_every_entry_prints_the_pointer(monkeypatch):
+    """DRUG-HIDE-01: with the display policy in place, the slot for the person's phenotype and every folded slot print the pointer to
+    the guideline; the entry's phenotype label still says which slot is theirs."""
+    import report.pages.pgx as page
+    from core import pgx_display_policy as policy
+    monkeypatch.setattr(page, "display_text", policy.display_text)
+    html = _render("sertraline", {"CYP2C19": ("Intermediate Metabolizer (IM)", "IM")})
+    advice = re.findall(r"<li><strong>[^<]*:</strong> (.*?)</li>", html, re.S)
+    assert len(advice) > 1 and set(advice) == {policy.DRUG_TEXT_POINTER}
+    assert _yours(html) == ["CYP2C19 Intermediate Metabolizer"]
+
 
 def test_the_finding_carries_cpic_s_whole_recommendation_table():
     """`analyze_drug_database` must pass `recommendations` through, not only the capped summary.

@@ -20,13 +20,13 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 
 <!-- BEGIN GENERATED: module table -->
 
-84 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 1 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+85 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 1 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
 | `accessibility.py` | 88 | production | Keyboard access to the boxes of a page that scroll sideways (E25, ledger E-325), and a main landmark on every page (E-326). |
 | `allergy_section.py` | 164 | production | The "Allergies & Hypersensitivity Genetics" report section (risk/allergy_genetics.analyze_allergy_genetics -> HTML). |
-| `assemble.py` | 2,503 | production | `build_html_report`: assembles the main HTML report from the section builders. |
+| `assemble.py` | 2,508 | production | `build_html_report`: assembles the main HTML report from the section builders. |
 | `batched_interpretation.py` | 385 | production | Render batched interpretation into report HTML. Presentation only. |
 | `calculated_total.py` | 643 | production | The calculated total beside the evidence-qualified one, at the top of the report and of Part 2. |
 | `case_result_html.py` | 318 | tools only | HTML for a case result (`econ.case_result.run_case`). |
@@ -50,19 +50,20 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `economic_report.py` | 997 | production | THE SIX-PAGE ECONOMIC REPORT (project, 2026-10-22: "a six-page presentation-ready report, with the complete model record retained |
 | `economic_views.py` | 1,127 | production | SHARED VIEW COMPONENTS of the six-page economic report and its audience editions (project, 2026-10-22: the report upgraded for HEOR |
 | `evidence_banners.py` | 73 | production | The evidence statement that heads a page whose lines are genotype-led and carry no grade of their own (external review, 2026-11-24, P0-3). |
+| `evidence_context.py` | 253 | production | Gene-level context lines from the optional evidence packs, as the report pages print them (`core/evidence_packs.py`). |
 | `findings_first.py` | 2,706 | production | The findings-first economics report — pages 1 and 2. |
 | `formatting.py` | 523 | production | Shared report formatting: escaping, prose normalization, number rendering. |
-| `gene_detection_html.py` | 384 | production | Report section for the gene-detection screen (risk.gene_detection): one block per condition, a table of what the file carries. |
+| `gene_detection_html.py` | 389 | production | Report section for the gene-detection screen (risk.gene_detection): one block per condition, a table of what the file carries. |
 | `hormone_html.py` | 114 | validation only | HTML for the hormone section, rendered from the payload and nothing else. |
 | `model_grade_line.py` | 108 | production | The model-grade line printed under a research value, on every surface (project, 2026-11-02). |
 | `multi_person.py` | 379 | production | Multi-Person Comparison — two genomes side by side |
 | `narrative.py` | 483 | production | Natural Language Full Report |
 | `newborn_iem_page.py` | 224 | tools only | The newborn-screening model's page: MSUD and the wider inborn errors, five arms, the thresholds a gene panel's price would have to meet. A f |
-| `pages/ancestry.py` | 617 | production | Report sections for ancestry, deep ancestry, the ancestral story, local ancestry and blood type. |
+| `pages/ancestry.py` | 670 | production | Report sections for ancestry, deep ancestry, the ancestral story, local ancestry and blood type. |
 | `pages/ancient_dna.py` | 672 | production | The ancient-DNA page (`ancient_dna.html`): a for-fun comparison of a genome with Viking-age Scandinavians and with |
 | `pages/ancient_dna_charts.py` | 226 | production | Charts for the ancient-DNA page: lineage bars, then-versus-now dots and allele trajectories through time. |
 | `pages/carrier.py` | 509 | production | Report sections for carrier screening and genetic counseling. |
-| `pages/clinical.py` | 650 | production | Report sections for clinical variants, the variant watchlist, novel variants, keratoconus, imputation and references. |
+| `pages/clinical.py` | 653 | production | Report sections for clinical variants, the variant watchlist, novel variants, keratoconus, imputation and references. |
 | `pages/commercial_cost.py` | 115 | production | The commercial-cost section: what this testing costs to BUY, kept apart from what it is worth (external review, 2026-11-24, P2). |
 | `pages/coverage.py` | 134 | production | The coverage block of page one: four separate questions about how far to trust this report (external review, 2026-11-24, P1-3). |
 | `pages/economics/categories.py` | 875 | production | Economic categories and headline parts: how each finding's economic result is labeled and grouped. |
@@ -77,19 +78,19 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `pages/haplogroups.py` | 562 | production | Report sections for Y-DNA and mtDNA haplogroups. |
 | `pages/intelligence_markers.py` | 587 | production | The "Biological intelligence markers" report section (`risk/intelligence_markers.py`). |
 | `pages/model_audit.py` | 111 | production | The main report's model-audit appendix (project, Phase 9): audits that describe GenomeLens's models, not the person. |
-| `pages/pgx.py` | 1,117 | production | Report sections for pharmacogenomics: drug-gene calls, interactions, medications, PharmGKB, top drugs. |
-| `pages/pgx_compact.py` | 176 | production | The pharmacogenomics section's lead as one compact table, for the professional report (Lane E, E7; the coordinator's ruling of 2026-11-25). |
+| `pages/pgx.py` | 1,134 | production | Report sections for pharmacogenomics: drug-gene calls, interactions, medications, PharmGKB, top drugs. |
+| `pages/pgx_compact.py` | 178 | production | The pharmacogenomics section's lead as one compact table, for the professional report (Lane E, E7; the coordinator's ruling of 2026-11-25). |
 | `pages/pharmcat.py` | 79 | production | The PharmCAT second opinion inside the pharmacogenomics section: GenomeLens's call, PharmCAT's call and whether they agree, gene by gene. 20 |
 | `pages/polygenic.py` | 1,168 | production | Report sections for polygenic scores, traits, biological and genetic age, PheWAS and Mendelian randomization. |
 | `pages/provenance.py` | 108 | production | What this report read: the program, the input and every reference snapshot, on one table near the front (B8, Lane E's handover to |
 | `pages/qc.py` | 211 | production | Report section for genome quality control: call rate, sex check, panel callability. |
-| `pages/read_scans.py` | 293 | production | The main report's read-level section: repeat expansions, mitochondrial DNA and clonal hematopoiesis from the attached alignment. 2026-11-07. |
+| `pages/read_scans.py` | 297 | production | The main report's read-level section: repeat expansions, mitochondrial DNA and clonal hematopoiesis from the attached alignment. 2026-11-07. |
 | `pages/roh.py` | 270 | production | Report section for runs of homozygosity. |
-| `pages/wellness.py` | 1,065 | production | Report sections for wellness: holistic synthesis, life-stage playbook, environment, panels, HLA, urologic, detoxification and metals. |
+| `pages/wellness.py` | 1,067 | production | Report sections for wellness: holistic synthesis, life-stage playbook, environment, panels, HLA, urologic, detoxification and metals. |
 | `partner_report.py` | 600 | production | Layer A — the partner executive overview. A formatter, and nothing else. |
 | `payload.py` | 1,861 | production | The canonical report payload — one normalized view of every economic result. |
 | `personalized_plan.py` | 461 | production | Personalized Plan — Master Dashboard |
-| `pgx_cards.py` | 387 | production | Pharmacist-facing pharmacogenomic cards: a wallet card and a one-page list, from the decisions the engine already made |
+| `pgx_cards.py` | 369 | production | Pharmacist-facing pharmacogenomic cards: a wallet card and a one-page list, from the decisions the engine already made |
 | `pilot_onepager.py` | 143 | no importer | The pilot concept one-pager. A commercial/research description, not a result. |
 | `production_parity.py` | 250 | tests only | Per-entity parity between the structured result and the PRODUCTION HTML. |
 | `program_budget.py` | 126 | tools only | The Tier 1 panel's budget-impact page. A formatter, and nothing else. |

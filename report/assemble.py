@@ -279,9 +279,10 @@ def _step_category_sections(ctx: ReportContext):
             # cross-system implications. All author-curated text — nothing
             # is synthesized here.
             detail_bits = []
-            from report.pgx_cards import cross_reference_advice as _xref_advice
-            from report.pgx_cards import variant_advice as _variant_advice
-            rec = _variant_advice(s)       # DRUG-HIDE-01: a medicine category's "what to do" is the guideline pointer
+            from core.pgx_display_policy import cross_reference_advice as _xref_advice
+            from core.pgx_display_policy import cross_reference_summary as _xref_summary
+            from core.pgx_display_policy import variant_advice as _variant_advice
+            rec = _variant_advice(s)       # DRUG-HIDE-01: a medicine category's "what to do" goes through the one display policy
             if rec:
                 detail_bits.append(
                     f'<div class="rec-line" data-rec="variant"><span class="rec-label">'
@@ -297,7 +298,7 @@ def _step_category_sections(ctx: ReportContext):
             if xrefs and not s.get("is_cross_ref"):
                 xref_items = "".join(
                     f'<li><strong>{_esc(x.get("category", ""))}:</strong> '
-                    f'{_esc(_xref_advice(x))}</li>'
+                    f'{_esc(_xref_advice(x, s.get("gene") or ""))}</li>'
                     for x in xrefs
                     if isinstance(x, dict) and x.get("implication")
                 )
@@ -326,6 +327,10 @@ def _step_category_sections(ctx: ReportContext):
                     f' <span class="imp-badge" title="Statistically imputed '
                     f'(1000G), not directly typed on the chip">imputed{r2txt}</span>'
                 )
+            # DRUG-HIDE-01: a row cross-referenced into a medicine category carries the cross-reference's implication as its
+            # summary, so that summary goes through the one display policy as the implication does; every other summary is unchanged
+            _shown_summary = _xref_summary(s, cat)
+            summary_html = s["summary"] if _shown_summary == str(s["summary"] or "") else _esc(_shown_summary)
             rows += (
                 f'<tr class="{row_cls}">'
                 f'<td class="rsid-cell">'
@@ -336,7 +341,7 @@ def _step_category_sections(ctx: ReportContext):
                 f'<td class="gt-cell">{s["my_genotype"]}{imp_badge}{_inferred_tag(s)}</td>'
                 f'<td>{_risk_cell(s)}</td>'
                 f'<td>{significance_badge(s["significance"])}</td>'
-                f'<td class="sum-cell">{s["summary"]}{_identity_line(s)}{_estimate_line(s)}{_unresolved_line(s)}{detail_html}</td>'
+                f'<td class="sum-cell">{summary_html}{_identity_line(s)}{_estimate_line(s)}{_unresolved_line(s)}{detail_html}</td>'
                 f"</tr>\n"
             )
 
@@ -856,8 +861,8 @@ def _step_recommendations(ctx: ReportContext):
     # row; the words and their order are unchanged, and print shows the line as before (`report_layout_css.py`)
     # EVERY LINE CARRIES ITS EVIDENCE GRADE (external review, 2026-11-24, P0-3): see `_recommendation_grader`
     _graded = _recommendation_grader(ctx)
-    # DRUG-HIDE-01: a medicine category's advice is the guideline pointer
-    from report.pgx_cards import variant_advice as _variant_advice
+    # DRUG-HIDE-01: a medicine category's advice goes through the one display policy
+    from core.pgx_display_policy import variant_advice as _variant_advice
     rec_items = ""
     # every carried finding's line, not the first 12 high and 10 moderate (HV-35; the project's rule of 2026-11-29: every value is visible)
     for r in high_risk_list:

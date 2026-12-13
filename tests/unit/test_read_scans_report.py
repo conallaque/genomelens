@@ -37,7 +37,9 @@ def test_empty_when_no_scan_ran():
 def test_the_section_shows_the_flagged_repeat_the_carrier_card_and_the_caveats():
     t = _visible(render_read_scans_section(_result()))
     assert "HTT" in t and "pathogenic range" in t and "Genetic counseling" in t
-    assert "Aminoglycoside antibiotics: avoid" in t and "m.1555A>G at 3.9%" in t and "never used to soften the advice" in t
+    # DRUG-HIDE-01: the recommendation prints as the pointer to the guideline (core/pgx_display_policy.py); the variant, its level and the rule stay
+    assert "Aminoglycoside antibiotics: avoid" not in t and "Aminoglycoside antibiotics." in t and "See the CPIC guideline for this drug and phenotype (cpicpgx.org)." in t
+    assert "m.1555A>G at 3.9%" in t and "never used to soften the advice" in t
     assert "m.3243A>G" in t and "Blood does not bound the level" in t
     assert "Loci in the normal range (1)" in t and "No driver variant" not in t
     assert "Not assessed" in t                                                      # the CHIP scan did not run: one plain line, not an empty table

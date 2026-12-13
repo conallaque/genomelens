@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import html as _html
 
+from report import evidence_context as _ev
 from risk.clinical_variants import CIS_PHASE_NOTE
 from risk.gene_detection.detect import READ_BACKED
 
@@ -201,6 +202,7 @@ def _structural_block(c: dict) -> str:
         body += f"<div>{st['filtered_events']} further call(s) in these genes failed the caller's own filter and are not counted.</div>"
     if c.get("structural_note"):
         body += f"<div style=\"margin-top:4px\">{_e(c['structural_note'])}</div>"
+    body += _ev.dosage_html(st["events"])            # ClinGen dosage sensitivity of the genes the calls touch; "" unless that optional pack is installed
     return ('<div class="gd-structural" style="margin:-4px 0 10px;padding:8px 14px;background:#f4f7fb;border-left:4px solid #9bb5d1;border-radius:0 8px 8px 0;'
             f'color:#41505f;font-size:.9em">{body}</div>')
 
@@ -247,6 +249,8 @@ def _condition_block(c: dict, multi: bool) -> str:
                      f'color:#41505f;font-size:.9em">{_e(c["coverage_note"])}</div>')
     if c.get("structural"):                         # present only when a copy-number or structural-variant file was read
         headline += _structural_block(c)
+    headline += _ev.depth_dosage_html(c)            # ClinGen dosage sensitivity of a gene whose read depth suggests one copy; "" unless that optional pack is installed
+    headline += _ev.condition_context_html(c)       # gene-disease context for a condition that reports a finding; "" unless an optional pack is installed
     rows = c.get("attention") or []
     all_other = c.get("other") or []
     other = [r for r in all_other if not r.get("deep_intronic")]
@@ -268,6 +272,7 @@ def _condition_block(c: dict, multi: bool) -> str:
                   f'{"they are" if n_deep != 1 else "it is"} in the gene_detection.json file saved beside this report.</p>')
     legacy = any(r.get("legacy_exon") for r in rows + other)
     notes = [f"Transcript {_e(', '.join(f'{g} {t}' for g, t in c['transcripts'].items()))} (the standard MANE Select transcript)."]
+    notes.extend(_ev.transcript_notes(c["transcripts"]))      # how each transcript compares with the installed MANE release; nothing unless that pack is installed
     if legacy:
         notes.append("Exon numbers count the transcript's exons; the traditional numbering, which skips exon 4, is shown in brackets.")
     minus = [g for g, st in (c.get("strands") or {}).items() if st < 0]

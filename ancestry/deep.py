@@ -32,6 +32,12 @@ in ``ancestry_pca.py``:
      ancestor) estimates and migration narratives for known Y-DNA and mtDNA
      haplogroups.
 
+  5. **Archaic-segment markers (optional pack)** — when `python setup.py --archaic`
+     has installed the published Sprime calls (Browning et al. 2018, CC BY 4.0,
+     GRCh37), a count of the person's alleles at those putatively archaic-derived
+     sites and, per region, how many carry one (`ancestry/archaic_pack.py`).
+     Not installed: no key is added and nothing else changes.
+
 Every claim is grounded in published references. Effect sizes for a single-
 genome archaic estimate are inherently modest — the report labels this
 "affinity" rather than a precise percentage.
@@ -48,6 +54,8 @@ Citations:
   Mathieson I et al. Nature 2015;528:499. "Genome-wide patterns of selection
     in 230 ancient Eurasians."
   Wilde S et al. PNAS 2014;111:4832. Pigmentation in ancient Europeans.
+  Browning SR et al. Cell 2018;173:53. "Analysis of human sequence data reveals
+    two pulses of archaic Denisovan admixture." (the optional Sprime pack)
 """
 
 from __future__ import annotations
@@ -491,24 +499,39 @@ def build_haplogroup_timeline(y_result: Mapping[str, Any] | None,
 # Master analyzer
 # ══════════════════════════════════════════════════════════════════════════
 
+def analyze_archaic_sprime(snps_df: pd.DataFrame, build: Any = None) -> dict | None:
+    """The optional archaic-segment pack's count for this person (`ancestry/archaic_pack.py`), or None when the pack is not installed (nothing is then added to the result)."""
+    from ancestry import archaic_pack
+    return archaic_pack.analyze(snps_df, build)
+
+
 def analyze_deep_ancestry(snps_df: pd.DataFrame,
                           y_result: Mapping[str, Any] | None = None,
-                          mt_result: Mapping[str, Any] | None = None) -> dict:
+                          mt_result: Mapping[str, Any] | None = None,
+                          build: Any = None) -> dict:
     """Full state-of-the-art deep-ancestry analysis: archaic + ancient
-    populations + Northern-Southern European axis + haplogroup timelines."""
+    populations + Northern-Southern European axis + haplogroup timelines.
+
+    `build` is the input's genome build when the caller knows it (the optional archaic-segment pack is on GRCh37 only); without it the frame's own build is used.
+    With the pack not installed the result is exactly what it was before the pack existed: it has no `archaic_sprime` key."""
     neanderthal = analyze_neanderthal(snps_df)
     ancient = analyze_ancient_populations(snps_df)
     ns_axis = analyze_north_south_europe(snps_df)
     timeline = build_haplogroup_timeline(y_result, mt_result)
+    archaic = analyze_archaic_sprime(snps_df, build)
     any_available = (
         neanderthal.get("available") or ancient.get("available")
         or ns_axis.get("available")
         or timeline.get("y") or timeline.get("mt")
+        or (archaic or {}).get("available")
     )
-    return {
+    out = {
         "available": bool(any_available),
         "neanderthal": neanderthal,
         "ancient_populations": ancient,
         "european_axis": ns_axis,
         "haplogroup_timeline": timeline,
     }
+    if archaic is not None:
+        out["archaic_sprime"] = archaic
+    return out

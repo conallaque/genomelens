@@ -470,6 +470,7 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 29361396 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 29398703 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 29507422 | `data/snp_database.json` (rs646776.provenance_note); `data/validation/table_af_check.json` (rows[].evidence[].pmid) |
+| 29551270 | `tools/builders/build_sprime_archaic.py` (CITATION) |
 | 29562364 | `wellness/hormone_panel_labs.py` (_decisions); `wellness/hormone_panel_labs.py` (module) |
 | 29632382 | `data/validation/effect_size_sources.json` (prs.Type 2 Diabetes.pmids); `data/validation/effect_size_sources.json` (works[].pmid) |
 | 29662059 | `data/snp_database.json` (rs9530139.provenance_note) |

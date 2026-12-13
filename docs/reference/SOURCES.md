@@ -6,27 +6,27 @@ Every source the program cites, harvested from the tracked code, data and docume
 
 | What | Count |
 |---|---:|
-| PubMed articles cited (PMIDs) | 3802 |
-| ... with PubMed metadata | 3073 |
+| PubMed articles cited (PMIDs) | 3808 |
+| ... with PubMed metadata | 3078 |
 | ... that PubMed does not return | 1 |
-| ... not yet looked up | 728 |
+| ... not yet looked up | 729 |
 | Citations whose author or year disagrees with PubMed | 35 |
-| DOIs | 2021 |
+| DOIs | 2025 |
 | PMC full texts | 384 |
 | CPT and HCPCS codes | 87 |
 | MS-DRGs | 19 |
 | Named datasets and guidelines | 27 |
-| Other web sites | 237 |
+| Other web sites | 240 |
 
 ## The parts
 
 - [PubMed sources, first authors A to C](sources/pubmed-a-c.md) (586)
-- [PubMed sources, first authors D to G](sources/pubmed-d-g.md) (498)
+- [PubMed sources, first authors D to G](sources/pubmed-d-g.md) (499)
 - [PubMed sources, first authors H to K](sources/pubmed-h-k.md) (456)
-- [PubMed sources, first authors L to M](sources/pubmed-l-m.md) (424)
-- [PubMed sources, first authors N to R](sources/pubmed-n-r.md) (378)
+- [PubMed sources, first authors L to M](sources/pubmed-l-m.md) (425)
+- [PubMed sources, first authors N to R](sources/pubmed-n-r.md) (379)
 - [PubMed sources, first authors S to S](sources/pubmed-s.md) (305)
-- [PubMed sources, first authors T to Z](sources/pubmed-t-z.md) (426)
+- [PubMed sources, first authors T to Z](sources/pubmed-t-z.md) (428)
 - [Sources outside PubMed](sources/other.md): datasets and guidelines, fee schedules and codes, PMC texts, web sites
 - [DOIs](sources/dois.md): every DOI cited directly
 - [Audit](sources/audit.md): citations to check, PMIDs PubMed does not return, PMIDs cited only in tests
@@ -1515,6 +1515,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-25993319"></a>[25993319](sources/pubmed-l-m.md#pmid-25993319) | Limou 2015 | Kidney Int | 1 |
 | <a id="pmid-25995075"></a>25995075 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-26014290"></a>[26014290](sources/pubmed-a-c.md#pmid-26014290) | Bougeard 2015 | J Clin Oncol | 9 |
+| <a id="pmid-26014595"></a>[26014595](sources/pubmed-n-r.md#pmid-26014595) | Rehm 2015 | N Engl J Med | 2 |
 | <a id="pmid-26026792"></a>[26026792](sources/pubmed-h-k.md#pmid-26026792) | Hwang 2015 | Hum Genet | 1 |
 | <a id="pmid-26035143"></a>[26035143](sources/pubmed-d-g.md#pmid-26035143) | Fitzpatrick 2015 | Ear Hear | 3 |
 | <a id="pmid-26036218"></a>[26036218](sources/pubmed-t-z.md#pmid-26036218) | Zhu 2015 | Eur J Clin Pharmacol | 2 |
@@ -1973,6 +1974,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-29543694"></a>[29543694](sources/pubmed-h-k.md#pmid-29543694) | Kamath 2018 | J Pediatr Gastroenterol Nutr | 11 |
 | <a id="pmid-29548426"></a>[29548426](sources/pubmed-d-g.md#pmid-29548426) | Dewald 2018 | Biochem Biophys Res Commun | 2 |
 | <a id="pmid-29549114"></a>[29549114](sources/pubmed-l-m.md#pmid-29549114) | Lyons 2018 | J Exp Med | 2 |
+| <a id="pmid-29551270"></a>29551270 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-29551517"></a>[29551517](sources/pubmed-h-k.md#pmid-29551517) | Kashtan 2018 | Kidney Int | 1 |
 | <a id="pmid-29560378"></a>[29560378](sources/pubmed-n-r.md#pmid-29560378) | Pickett 2018 | Ann Clin Transl Neurol | 1 |
 | <a id="pmid-29562364"></a>29562364 | (see the [audit](sources/audit.md)) | | 2 |
@@ -2200,6 +2202,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-31112740"></a>[31112740](sources/pubmed-t-z.md#pmid-31112740) | Yang 2019 | Gene | 4 |
 | <a id="pmid-31134279"></a>[31134279](sources/pubmed-d-g.md#pmid-31134279) | Dolzhenko 2019 | Bioinformatics | 2 |
 | <a id="pmid-31145454"></a>[31145454](sources/pubmed-n-r.md#pmid-31145454) | Raue 2019 | J Clin Endocrinol Metab | 3 |
+| <a id="pmid-31147538"></a>[31147538](sources/pubmed-t-z.md#pmid-31147538) | Thormann 2019 | Nat Commun | 2 |
 | <a id="pmid-31152163"></a>31152163 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-31158306"></a>[31158306](sources/pubmed-a-c.md#pmid-31158306) | Choi 2019 | Epilepsia | 8 |
 | <a id="pmid-31158526"></a>[31158526](sources/pubmed-n-r.md#pmid-31158526) | Rwandamuriye 2019 | J Mol Diagn | 2 |
@@ -2788,6 +2791,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-35365779"></a>[35365779](sources/pubmed-h-k.md#pmid-35365779) | Jiang 2022 | Pharmacogenomics J | 1 |
 | <a id="pmid-35372684"></a>[35372684](sources/pubmed-n-r.md#pmid-35372684) | Rossi 2022 | Neurol Genet | 7 |
 | <a id="pmid-35379992"></a>35379992 | (see the [audit](sources/audit.md)) | | 1 |
+| <a id="pmid-35388217"></a>[35388217](sources/pubmed-l-m.md#pmid-35388217) | Morales 2022 | Nature | 2 |
 | <a id="pmid-35391548"></a>[35391548](sources/pubmed-t-z.md#pmid-35391548) | Tewattanarat 2022 | Pediatr Radiol | 5 |
 | <a id="pmid-35398868"></a>[35398868](sources/pubmed-a-c.md#pmid-35398868) | Aldag 2022 | J Pediatr Hematol Oncol | 6 |
 | <a id="pmid-35399580"></a>35399580 | (see the [audit](sources/audit.md)) | | 1 |
@@ -2801,6 +2805,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-35496269"></a>[35496269](sources/pubmed-d-g.md#pmid-35496269) | Fernandes 2022 | Front Pharmacol | 2 |
 | <a id="pmid-35497649"></a>[35497649](sources/pubmed-l-m.md#pmid-35497649) | Maurer 2022 | World Allergy Organ J | 3 |
 | <a id="pmid-35500790"></a>[35500790](sources/pubmed-d-g.md#pmid-35500790) | Groh 2022 | Heart Rhythm | 2 |
+| <a id="pmid-35507016"></a>[35507016](sources/pubmed-d-g.md#pmid-35507016) | DiStefano 2022 | Genet Med | 2 |
 | <a id="pmid-35536239"></a>[35536239](sources/pubmed-h-k.md#pmid-35536239) | Hylind 2022 | Circ Genom Precis Med | 2 |
 | <a id="pmid-35567597"></a>[35567597](sources/pubmed-h-k.md#pmid-35567597) | Kaw 2022 | Am J Med Genet A | 2 |
 | <a id="pmid-35573049"></a>35573049 | (see the [audit](sources/audit.md)) | | 1 |
@@ -3320,6 +3325,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-39387793"></a>[39387793](sources/pubmed-d-g.md#pmid-39387793) | Figueiral 2024 | Mayo Clin Proc | 4 |
 | <a id="pmid-39395085"></a>39395085 | (see the [audit](sources/audit.md)) | | 4 |
 | <a id="pmid-39400486"></a>[39400486](sources/pubmed-n-r.md#pmid-39400486) | Olson 2025 | J Genet Couns | 11 |
+| <a id="pmid-39404758"></a>[39404758](sources/pubmed-t-z.md#pmid-39404758) |  2025 | Genet Med | 2 |
 | <a id="pmid-39420201"></a>[39420201](sources/pubmed-a-c.md#pmid-39420201) | Colas 2024 | Eur J Hum Genet | 1 |
 | <a id="pmid-39431354"></a>[39431354](sources/pubmed-s.md#pmid-39431354) | Scharre 2025 | Genet Med | 4 |
 | <a id="pmid-39441074"></a>39441074 | (see the [audit](sources/audit.md)) | | 1 |

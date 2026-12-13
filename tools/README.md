@@ -28,7 +28,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 
 <!-- BEGIN GENERATED: module table -->
 
-248 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 82 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+250 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 82 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
@@ -87,6 +87,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `benchmark/public_truth_scoreboard.py` | 481 | script (run directly) | The final scoreboard: GenomeLens and PharmCAT on the three public-truth sets, the same rules for both (lane E, T1, 2026-12-05). |
 | `benchmark/public_truth_smn.py` | 88 | script (run directly) | The program's SMN1/SMN2 call on the GeT-RM SMN reference genomes in 1000 Genomes 30x (lane E, T1, 2026-12-04). |
 | `benchmark/public_truth_split.py` | 106 | script (run directly) | The development / held-out split of the GeT-RM samples, frozen by a hash (lane E, T1, 2026-12-04; owner request). |
+| `benchmark/public_truth_tiers_doc.py` | 149 | script (run directly) | Write validation/public_truth/pharmcat_concordance.md from validation/public_truth/results/tier_concordance.json (every number is read, none |
 | `benchmark/public_truth_y.py` | 88 | script (run directly) | The GRCh38 (whole-genome) Y path against the published 1000 Genomes Y haplogroups (lane E, T1, 2026-12-04). |
 | `benchmark/sex_karyotype_gvcf.py` | 56 | script (run directly) | Read the sex-chromosome copy number of a PUBLIC genome from its gVCF depth and record it (RC9, 2026-12-04). PUBLIC DATA ONLY. |
 | `benchmark/summarize_cancer_scores.py` | 42 | script (run directly) | Summarize the RC8 cancer panels scored on one PUBLIC genome into `validation/cancer_scores_<sample>_<date>.json` (RC8 batch 2, 2026-12-03).  |
@@ -173,6 +174,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `builders/build_roh_backbone_grch37.py` | 77 | script (run directly) | Build the GRCh37 ROH marker backbone, `data/roh_backbone_grch37/` (RC9, 2026-12-05, ledger E-796). |
 | `builders/build_rsid_coordinates.py` | 308 | script (run directly) | Build the canonical GRCh38 rsID coordinate registry from dbSNP. |
 | `builders/build_site_haplotypes.py` | 148 | script (run directly) | Build data/pgx_haplotypes/<gene>_site_haplotypes.json: which defining sites of a star-allele gene sit together on one chromosome in a public |
+| `builders/build_sprime_archaic.py` | 384 | script (run directly) | Build the optional archaic-ancestry table from the published Sprime calls (Browning et al. 2018). Optional pack, local only. |
 | `builders/build_urologic_conditions.py` | 310 | script (run directly) | Build the urologic conditions of the gene-detection registry from the authored readings and the urologic evidence table. |
 | `builders/build_urologic_hpo.py` | 154 | script (run directly) | Build data/urologic/hpo.json from a downloaded HPO obo release. |
 | `builders/build_y_reference_bases.py` | 140 | script (run directly) | Build the sidecar of chrY reference bases that differ from the Y table's own ancestral allele, for GRCh38 (D8c, 2026-11-24) or GRCh37 (D8d,  |

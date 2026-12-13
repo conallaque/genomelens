@@ -11,6 +11,7 @@ from __future__ import annotations
 
 from html import escape as _e
 
+from core.pgx_display_policy import display_text
 from report.components.provenance_label import shown_values_html as _shown_values_html
 
 _CSS = """<style>
@@ -146,7 +147,10 @@ def _mito(m: dict, values: dict | None = None) -> str:
     a = m.get("aminoglycoside") or {}
     if a.get("carrier"):
         vs = ", ".join(f"{_e(v['variant'])} at {_pct(v['level'])}" for v in a["variants"])
-        out.append(f'<div class="rs-warn"><b>Aminoglycoside antibiotics: avoid.</b> {vs}. {_e(a["recommendation"])} {_e(a["heteroplasmy_rule"])} {_e(a["maternal_note"])} '
+        # DRUG-HIDE-01: the recommendation goes through the one display policy (core/pgx_display_policy.py); the variants, their levels,
+        # how heteroplasmy is read, the maternal note and the guideline's strength stay. "Avoid" is the recommendation, so it goes too.
+        shown = display_text("MT-RNR1", "aminoglycosides", "carrier", a["recommendation"])
+        out.append(f'<div class="rs-warn"><b>Aminoglycoside antibiotics.</b> {vs}. {_e(shown)} {_e(a["heteroplasmy_rule"])} {_e(a["maternal_note"])} '
                    f'(CPIC guideline, strong recommendation, PMID {_e(a["guideline"]["pmid"])}).</div>')
     elif a:
         out.append(f'<p class="rs-note">No variant that raises aminoglycoside hearing-loss risk (MT-RNR1 m.1555A>G, m.1494C>T, m.1095T>C) was detected. {_e(a["none_detected_note"])}</p>')

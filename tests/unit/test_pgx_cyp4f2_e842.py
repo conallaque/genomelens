@@ -54,8 +54,11 @@ def test_warfarin_output_is_byte_identical_with_and_without_the_cyp4f2_entry(tmp
     withit = {**base, "drug_phenotypes": {**base["drug_phenotypes"], "CYP4F2": entry}}
     html = _folded_drug_database(base)
     assert html and "arfarin" in html
-    assert _folded_drug_database(withit).encode() != html.encode()      # E-883: a *3 carrier's warfarin row now carries CPIC's CYP4F2 sentence
-    assert extra_genes.CPIC_CYP4F2_SENTENCE in _folded_drug_database(withit).replace("&#x27;", "'")
+    assert _folded_drug_database(withit).encode() != html.encode()      # E-883: a *3 carrier's warfarin row now carries the CYP4F2 line
+    # DRUG-HIDE-01: CPIC's sentence prints as the pointer to the guideline (core/pgx_display_policy.py); the diplotype and its source stay
+    shown = _folded_drug_database(withit).replace("&#x27;", "'")
+    assert extra_genes.CPIC_CYP4F2_SENTENCE not in shown and "Your CYP4F2:" in shown
+    assert "*3 (1 copy of *3, read at rs2108622). CPIC, " in shown and "See the CPIC guideline for this drug and phenotype (cpicpgx.org)." in shown
     wild = {**base, "drug_phenotypes": {**base["drug_phenotypes"], "CYP4F2": extra_genes.call("CYP4F2", None, synthetic_reader(tmp_path, "CYP4F2", "*1", "*1"))}}
     assert _folded_drug_database(wild).encode() == html.encode()        # no *3: byte-identical, as before
 

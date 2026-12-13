@@ -14,7 +14,7 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 
 <!-- BEGIN GENERATED: module table -->
 
-130 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 4 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+132 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 4 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
@@ -25,7 +25,7 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 | `allele_calls.py` | 110 | production | One answer to "is this string a genotype?", for every caller that asks. |
 | `apoe_state.py` | 167 | production | The single authoritative APOE state. |
 | `artifact_consistency.py` | 209 | production | Cross-artifact consistency gate. |
-| `artifact_emission.py` | 1,213 | production | The one place a GenomeLens artifact is allowed to reach a disk. |
+| `artifact_emission.py` | 1,235 | production | The one place a GenomeLens artifact is allowed to reach a disk. |
 | `assay.py` | 241 | production | What kind of assay produced a genome frame, and the vocabulary that follows. |
 | `benchmarks.py` | 452 | not classified | Optional external benchmark fixtures: one resolver, three locations, no search. |
 | `biomarkers.py` | 448 | production | The biomarker reference table: every lab marker GenomeLens reads, with its aliases, unit, clinical and optimal ranges, |
@@ -35,7 +35,7 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 | `caller_profile.py` | 132 | production | What a variant caller can and cannot establish. |
 | `capabilities.py` | 198 | production | What GenomeLens can and cannot resolve from a WGS callset, stated explicitly. |
 | `capability_matrix.py` | 403 | production | Per-axis capability for every genomic modality. |
-| `carrier_variants.py` | 664 | production | The carrier panel's curated rows: every pathogenic variant `risk.carrier` screens, as data. |
+| `carrier_variants.py` | 666 | production | The carrier panel's curated rows: every pathogenic variant `risk.carrier` screens, as data. |
 | `categories.py` | 66 | production | The report's variant categories, in display order, and the category map of tier-1 results. |
 | `cftr_panel.py` | 649 | production | Canonical CFTR carrier panel, keyed on validated variant identity. |
 | `chip_consequence.py` | 149 | production | What a somatic variant does to a gene's protein: nonsense, frameshift, canonical splice site, a named missense, or something else. 2026-11-0 |
@@ -51,14 +51,15 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 | `curated_name_identity.py` | 268 | production | Curated rows whose NAME is not the variant their rsID is: a check, and a flag carried on the row. |
 | `curated_sources.py` | 391 | tests only | Discover every curated variant this repository can turn into a finding. |
 | `cyp2d6_cyrius.py` | 108 | production | CYP2D6 star alleles with copy number, from the reads, by Cyrius v1.1.1 (Apache-2.0 at that tag; PolyForm Strict on master). 2026-10-20. |
-| `data_licence.py` | 477 | production | License and provenance for every bundled production data asset. |
-| `emergency_card.py` | 262 | production | Emergency Medical Genetics Card |
+| `data_licence.py` | 598 | production | License and provenance for every bundled production data asset. |
+| `emergency_card.py` | 273 | production | Emergency Medical Genetics Card |
 | `evidence.py` | 484 | production | Read per-locus sequence evidence out of a VCF/gVCF. |
 | `evidence_hierarchy.py` | 211 | production | One evidence hierarchy for every recommendation the report prints (external review, 2026-11-24, P0-3). |
+| `evidence_packs.py` | 693 | production | Optional, local evidence packs: gene-level context that sits beside findings the program already reports. |
 | `execution_provenance.py` | 114 | production | Where this run actually executed, and on whose machine the data landed. |
 | `external_callers.py` | 309 | production | Run a pinned, permissively licensed external caller, and refuse everything else. 2026-10-20. |
 | `fastq_input.py` | 213 | production | Let the analysis start from raw paired reads: `analyze.py SAMPLE.1.fq.gz --bloodwork labs.json` aligns, calls variants, then runs the normal |
-| `fhir_export.py` | 615 | production | HL7 FHIR R4 Clinical Export |
+| `fhir_export.py` | 619 | production | HL7 FHIR R4 Clinical Export |
 | `findings.py` | 251 | production | Canonical evidence for one clinically relevant locus, and its evidence state. |
 | `format.py` | 272 | production | One place where numbers become strings. |
 | `gba_l444p_reads.py` | 107 | tests only | GBA L444P (c.1448T>C, rs421016) from the reads that belong to GBA1, as a labeled estimate (RC9, 2026-12-04, ledger E-718; the project's rule |
@@ -99,6 +100,7 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 | `personal_run.py` | 255 | production | Where a personal run reads from, and where it is allowed to write. |
 | `pgs_cache.py` | 103 | production | A content-addressed cache of the expanded PGS panel scores, for PUBLIC |
 | `pgs_policy.py` | 156 | tests only | Per-score PGS handling policy, consulted at runtime. |
+| `pgx_display_policy.py` | 269 | production | One display policy for pharmacogenomic drug text: what every output prints where a drug recommendation would be (DRUG-HIDE-01). |
 | `pharmcat_calls.py` | 416 | production | PharmCAT as a second opinion on the drug-gene calls: run the pinned tool on a GRCh38 VCF and compare its call with GenomeLens's, gene by gen |
 | `pharmcat_lift37.py` | 183 | production | PharmCAT's positions read from a GRCh37 file and written as GRCh38, so PharmCAT can give its second opinion on a GRCh37 genome (project appr |
 | `phenotype_evidence.py` | 282 | production | Laboratory/phenotype evidence as its own axis. |
@@ -129,7 +131,7 @@ Input, output and provenance: everything that is not analysis. Reads genome file
 | `strand_segments.py` | 50 | production | Registry rows in segments whose strand is flipped between GRCh37 and GRCh38 (RC9, 2026-12-05, ledger E-799). |
 | `structural_alleles.py` | 207 | production | Whole-gene deletions and other copy-number star alleles counted from read depth (ledger E-836, 2026-12-05; PGX-EXCEED-PHARMCAT plan item 1). |
 | `sv_calls.py` | 201 | production | Read a provider's copy-number (CNV) or structural-variant (SV) VCF into plain events. |
-| `sv_identity.py` | 558 | tests only | Structural variants and CNVs: identity, normalization, clinical semantics. |
+| `sv_identity.py` | 570 | tests only | Structural variants and CNVs: identity, normalization, clinical semantics. |
 | `text_format.py` | 28 | production | Small presentation helpers shared by the report and economics text (final audit, 2026-10-22: a 3rd percentile printed "3th"). |
 | `tier1.py` | 1,062 | production | Tier 1: the deterministic lookup of curated SNPs in a parsed genome (no model involved). |
 | `tier1_reads.py` | 217 | production | What the reads show at a curated locus the callset left without a genotype (G3 L16, 2026-12-03). |

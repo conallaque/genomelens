@@ -46,7 +46,7 @@ python3 -m tools.benchmark.public_truth_run SLICE_CACHE OUT                  # S
 python3 -m tools.benchmark.public_truth_scoreboard --final --cache OUT --program-commit SHA --sealed-dir DIR_OUTSIDE_THE_REPO \
     --out-json SCRATCH.json --out-md SCRATCH.md [--dpyd-table data/pgx_haplotypes/dpyd_haplotypes.json --ped g1k_3202_ped.txt --seed-extra SEALED_IDS.txt --setup-manifest MANIFEST.json]
 ```
-Compare the printed totals with `sets.development.total` and `sets.heldout.total` in `results/scoreboard.json`: the measured totals are withheld from this release until after presentation (ISPOR 2027, May 23-26),
-so compare them with your own run of the official scoreboard when it is published. The stricter check is that each `OUT/pgx/<sample>.json` equals the official run's after dropping the `source` and timing keys.
+Compare the printed totals with the counts in [pharmcat_concordance.md](pharmcat_concordance.md). Those counts were measured on an earlier frozen build, so a run on this release can differ a little.
+The stricter check is that each `OUT/pgx/<sample>.json` equals the official run's after dropping the `source` and timing keys.
 Per-sample rows go only to `--sealed-dir`; the sealed unseen-v2 sample list (`--seed-extra`) and the unseen v1 manifest are kept out of the repository, so the leakage check skips what it cannot read and says so.
 `--out-json` and `--out-md` default to the committed files: pass scratch paths unless you mean to replace the committed scoreboard. The unseen sets are carried frozen from `results/scoreboard_preview.json`.

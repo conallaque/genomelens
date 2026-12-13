@@ -19,7 +19,7 @@ CYP4F2 (CPIC warfarin guideline, Johnson 2017, PMID 28198005). CPIC's CYP4F2 tab
 recommendation of its own and changes no dose in the tables: the entry's phenotype code is "IND" so no reader that tiers drugs by phenotype uses it.
 
 CYP4F2 WARFARIN LINE (E-883, project go-ahead 2026-12-05). CPIC does give one CYP4F2 dosing sentence, in the non-African-ancestry recommendation (item 4 of the 2017 update, "OPTIONAL"). When a *3 allele is read, the
-entry carries CPIC's sentence VERBATIM in `cpic_dosing` with its ancestry condition and citation, and the warfarin drug row prints it (`report/pages/pgx.py`). No number is computed: CPIC gives 5-10% and
+entry carries CPIC's sentence VERBATIM in `cpic_dosing` with its ancestry condition and citation, and the warfarin drug row prints what the one display policy gives for it (`report/pages/pgx.py`, `core/pgx_display_policy.py`: the pointer to the guideline by default). No number is computed: CPIC gives 5-10% and
 says nothing separate for two *3 alleles, so none is made up. The sentence is CPIC's, from `cpic_data/PA166104949.json` (CPIC warfarin guideline annotation).
 """
 from __future__ import annotations
