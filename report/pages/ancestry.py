@@ -251,6 +251,10 @@ def _archaic_sprime_html(ar: dict | None) -> str:
     asked, in_table = ar.get("n_sites_asked", ar["n_sites_in_table"]), ar["n_sites_in_table"]
     sites_line = (f'at {ar["n_sites_read"]:,} of {in_table:,} table sites read' if asked >= in_table
                   else f'read at {ar["n_sites_read"]:,} of the {asked:,} sites asked (an evenly spaced subset of the {in_table:,} in the table)')
+    gm = ar.get("genome_match")
+    called = ("called without a reference archaic genome, so a call does not say\n      whether Neanderthals, Denisovans or another archaic population contributed it"
+              if not (gm or {}).get("available") else            # a table with the match codes: the calls were then compared with two sequenced archaic genomes
+              "called without a reference archaic genome; the dataset then compared each called\n      allele with two sequenced archaic genomes, as split below")
     return f"""
 {head}
 <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;margin-bottom:8px;
@@ -265,13 +269,37 @@ def _archaic_sprime_html(ar: dict | None) -> str:
     <div style="color:#4a5560;line-height:1.55">{ar["n_sites_carrying"]:,} of the sites read carry at least one allele that the Sprime method called as putatively archaic-derived
       ({ar["n_sites_homozygous"]:,} carry two).</div>
     <div style="color:#8a94a3;font-size:.78em;margin-top:4px">
-      A descriptive tally of a larger set of markers than the curated panel above, called without a reference archaic genome, so a call does not say
-      whether Neanderthals, Denisovans or another archaic population contributed it. It is population-history information only: it is not an ancestry percentage, ranks no group,
+      A descriptive tally of a larger set of markers than the curated panel above, {called}. It is population-history information only: it is not an ancestry percentage, ranks no group,
       and says nothing about health or traits. It counts only the sites your file reads ({ar.get("read_from", "genotype file")}), so it is not comparable between files with different coverage.
       GRCh37 coordinates; the table is built from {ar.get("n_populations_in_table", 0)} reference group{"" if ar.get("n_populations_in_table", 0) == 1 else "s"} outside Africa.</div>
   </div>
-</div>{region_html}
+</div>{_genome_match_html(gm, ar["n_archaic_alleles"])}{region_html}
 {credit}"""
+
+
+def _genome_match_html(gm: dict | None, total: int) -> str:
+    """The split of the archaic-matching alleles by which sequenced archaic genome carries the same allele (a table of format 2), or the one line that says why there is none.
+    Empty for a result made before the split existed."""
+    if not gm:
+        return ""
+    if not gm.get("available"):
+        return f'\n<div style="color:#8a94a3;font-size:.78em;margin:0 0 8px">{_esc(gm.get("reason", ""))}</div>'
+    g = gm["groups"]
+    rest = {k: g["neither"][k] + g["not_comparable"][k] for k in ("n_archaic_alleles", "n_sites_read")}
+    rows = "".join(f'<tr><td>{label}</td><td>{v["n_archaic_alleles"]:,}</td><td>{v["n_sites_read"]:,}</td></tr>'
+                   for label, v in (("The Altai Neanderthal genome only", g["neanderthal_only"]), ("The Altai Denisovan genome only", g["denisovan_only"]),
+                                    ("Both genomes", g["both"]), ("Neither, or not comparable", rest)))
+    return f"""
+<div style="margin:0 0 10px">
+<div style="font-weight:600;color:#12467a;margin:2px 0 4px">Which sequenced archaic genome carries the same allele</div>
+<div class="tbl-wrap"><table class="snp-tbl"><thead><tr>
+  <th>The allele matches</th><th>Alleles carried</th><th>Sites read</th></tr></thead>
+<tbody>{rows}</tbody></table></div>
+<div style="color:#8a94a3;font-size:.78em;margin-top:4px">A match means the sequenced archaic genome carries the same allele at that site (the dataset's NMATCH and DMATCH
+  columns: "match" or "mismatch"). "Not comparable" means at least one of the two genomes was filtered at the site for quality ("notcomp") or has no single value there; of the
+  {rest["n_archaic_alleles"]:,} alleles in that row, {g["neither"]["n_archaic_alleles"]:,} match neither genome. The counts are over the {gm["n_sites_read"]:,} sites read and add up to
+  the {total:,} above. A shared allele is not by itself proof of which archaic population an allele came from.</div>
+</div>"""
 
 
 def build_deep_ancestry_html(da: dict | None) -> str:

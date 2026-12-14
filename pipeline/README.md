@@ -42,7 +42,7 @@ module that looks it up (for example `pipeline.stages.intake.parse_dna_file`), n
 | `stages/consistency.py` | 219 | production | Stage 23 of 29: report consistency checks; reads the written report back and fills in the canonical economics headline; PDF. |
 | `stages/core_analyses.py` | 277 | production | Stage 7 of 29: QC, drug-gene (PGx) calls, drug interactions, carrier screen, polygenic scores, traits, counseling triggers, references; PGS  |
 | `stages/dashboard.py` | 147 | production | Stage 27 of 29: master dashboard, longevity plan, FHIR export, compare. |
-| `stages/documents.py` | 256 | production | Stage 24 of 29: carrier report (the hypothetical-value section is added to its text), emergency card, narrative report. |
+| `stages/documents.py` | 266 | production | Stage 24 of 29: carrier report (the hypothetical-value section is added to its text), emergency card, narrative report. |
 | `stages/economic_outputs.py` | 302 | production | Stage 26 of 29: findings-first economics and the economic-impact analysis. |
 | `stages/family.py` | 88 | production | Stage 14 of 29: family planning, reproductive risk costs, immunogenetics. |
 | `stages/health_economics.py` | 148 | production | Stage 17 of 29: per-finding health economics. |
@@ -50,11 +50,11 @@ module that looks it up (for example `pipeline.stages.intake.parse_dna_file`), n
 | `stages/interpretation.py` | 161 | production | Stage 19 of 29: local-model interpretation: the batched engine, or tier 2, cross-category synthesis and per-module AI. |
 | `stages/medications.py` | 40 | production | Stage 9 of 29: medication review. |
 | `stages/pages.py` | 77 | production | Stage 25 of 29: supplements, exercise, nutrition and bloodwork pages. |
-| `stages/panels.py` | 203 | production | Stage 11 of 29: metals, detox, urologic, gut, deep ancestry, ancient DNA, blood type, neurochemistry, addiction, traits, environment. |
+| `stages/panels.py` | 211 | production | Stage 11 of 29: metals, detox, urologic, gut, deep ancestry, ancient DNA, blood type, neurochemistry, addiction, traits, environment. |
 | `stages/personal_results.py` | 179 | production | Stage 20 of 29: life-stage playbook, per-finding verdicts, personal economics, keratoconus, allergy. |
 | `stages/reads.py` | 200 | production | Stage 3 of 29: attach BAM/CRAM; CYP2D6, HLA, repeat expansions, mitochondrial DNA, clonal hematopoiesis and SMN1/SMN2 from the reads. |
-| `stages/render.py` | 315 | production | Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its t |
-| `stages/research_economics.py` | 168 | production | Stage 21 of 29: research models and the model audit, shown beside their reasons and never in a total or headline; partner records. |
+| `stages/render.py` | 357 | production | Stage 22 of 29: the main HTML report; then the supplement section, the CIViC evidence section (when that optional pack is installed), the ba |
+| `stages/research_economics.py` | 222 | production | Stage 21 of 29: research models and the model audit, shown beside their reasons and never in a total or headline; partner records. |
 | `stages/separate_arms.py` | 391 | production | Stage 16 of 29: separate-arm valuation (reproductive and other non-personal arms). |
 | `stages/setup.py` | 113 | production | Stage 1 of 29: privacy classification, local-model check, retry mode and argument validation. |
 | `stages/summary.py` | 164 | production | Stage 29 of 29: console summary; optional chat; exit code. |

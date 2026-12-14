@@ -507,12 +507,13 @@ def test_the_documents_carry_each_packs_row():
         assert re.search(rf"^\| {row} \|", notices, re.M), row
     for row in ("E3", "E5"):
         assert "OMIM" in next(ln for ln in rights.splitlines() if ln.startswith(f"| {row} |")), row
-    assert "69 rows" in rights and "| Allowed | 51 |" in rights, "the counts include E1 to E5 and P1"
+    assert "73 rows" in rights and "| Allowed | 55 |" in rights, "the counts include E1 to E8, P1 and M1"
 
 
 # ── setup.py ────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
 def test_setup_installs_the_packs_from_the_pinned_urls_and_records_them(home, src, monkeypatch, tmp_path):
+    monkeypatch.setattr(EP, "PACK_ORDER", ("clingen_dosage", "clingen_validity", "g2p", "mane", "gencc"))      # the five packs this test serves; the second wave's are in test_evidence_packs_wave2.py
     served = {}
     for pack, writer, name in (("clingen_dosage", write_dosage, "dosage.tsv"), ("g2p", write_g2p, "g2p.csv.gz"), ("mane", write_mane, "mane.txt.gz"),
                                ("gencc", write_gencc, "gencc.tsv")):
@@ -521,7 +522,7 @@ def test_setup_installs_the_packs_from_the_pinned_urls_and_records_them(home, sr
         served[EP.PACKS[pack].url] = path
     fetched = []
 
-    def fake_download(url, dest, label="", attempts=4, headers_out=None):
+    def fake_download(url, dest, label="", attempts=4, headers_out=None, **kw):
         fetched.append(url)
         dest.write_bytes(served[url].read_bytes())
         if headers_out is not None:
@@ -547,7 +548,7 @@ def test_a_failed_or_refused_download_keeps_the_installed_copy_and_fails_the_run
     install(monkeypatch, src, "mane")
     kept = (EP.pack_dir("mane") / "pack.json").read_text()
     bad = write_mane(src / "other.txt.gz", brca1_select="NM_007294.8")
-    monkeypatch.setattr(S, "download_to", lambda url, dest, label="", attempts=4, headers_out=None: dest.write_bytes(bad.read_bytes()) or True)
+    monkeypatch.setattr(S, "download_to", lambda url, dest, label="", attempts=4, headers_out=None, **kw: dest.write_bytes(bad.read_bytes()) or True)
     assert S.setup_evidence_packs(force=True) is False
     assert (EP.pack_dir("mane") / "pack.json").read_text() == kept
     monkeypatch.setattr(S, "download_to", lambda *a, **k: False)

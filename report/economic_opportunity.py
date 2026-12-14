@@ -1382,7 +1382,7 @@ def _pl_published() -> str:
 
 def projected_chip(e: dict) -> str:
     """Both sides in one line, for an item on another surface: the base case, then GenomeLens's assumption scenario."""
-    from econ.totals.projected_value import INPUT_QUALITY
+    from econ.totals.projected_value import INPUT_QUALITY, input_quality
     st = str(e.get("state") or "")
     base = (f'zero ({e.get("sound_text", "").split("(")[-1].rstrip(")") or "published evidence"})' if e.get("sound_value") is not None
             else (INPUT_QUALITY.get(st) or ("Not estimable",))[0].lower())
@@ -1395,7 +1395,7 @@ def projected_chip(e: dict) -> str:
     elif st == "held_not_supported" and e.get("projected_value") is not None:
         scn = f'{_mz(e["projected_value"])} (a GenomeLens model held as not clinically supported; never summed)'
     elif e.get("projected_value") is not None:
-        scn = f'{_mz(e["projected_value"])} ({(INPUT_QUALITY.get(st) or ("", ""))[1].lower()})'
+        scn = f'{_mz(e["projected_value"])} ({input_quality(e)[1].lower()})'
     elif st == "valued_by_decision" and e.get("decision_value") is not None:
         scn = f'{_mz(e["decision_value"])} (its decision model\'s row)'
     else:
@@ -1422,9 +1422,9 @@ PVT_CSS = ("#hypothetical-value{break-before:page;page-break-before:always}table
            ".pvt-note{font-size:11px;color:#4a5562;margin:2px 0 6px}")
 
 #: the input-quality grade printed under each figure (econ/projected_value.INPUT_QUALITY)
-def _quality(state: str, side: int) -> str:
-    from econ.totals.projected_value import INPUT_QUALITY
-    return (INPUT_QUALITY.get(state) or ("", ""))[side]
+def _quality(state: str, side: int, e: dict | None = None) -> str:
+    from econ.totals.projected_value import INPUT_QUALITY, input_quality
+    return (input_quality(e) if e is not None and e.get("state") == state else INPUT_QUALITY.get(state) or ("", ""))[side]
 
 
 def _quality_public(state: str) -> str:
@@ -1608,7 +1608,7 @@ def appraisal_parts(hyp: list, reproductive: dict | None, projected: dict | None
         rows.append(f'<tr><td><strong>{_esc(e.get("finding"))}</strong></td>'
                     f'<td class="num">{_esc(base)}<span class="pvt-q">{_esc(_quality(st, 0))}</span></td>'
                     f'<td class="num scn">{_shown_values_html(e.get("shown_values"), tag="span") if _est_in_cell else _esc(scn)}'
-                    f'<span class="pvt-q">{_esc("Labeled estimate (not summed)" if _est_in_cell else "Contradicted by a measured null; never summed" if (st == "computed_zero" and e.get("projected_value") is not None and not _public()) else _quality_public(st) if _public() else _quality(st, 1))}{" (not summed)" if (not_summed and not (st == "computed_zero" and not _public())) else ""}</span></td>'
+                    f'<span class="pvt-q">{_esc("Labeled estimate (not summed)" if _est_in_cell else "Contradicted by a measured null; never summed" if (st == "computed_zero" and e.get("projected_value") is not None and not _public()) else _quality_public(st) if _public() else _quality(st, 1, e))}{" (not summed)" if (not_summed and not (st == "computed_zero" and not _public())) else ""}</span></td>'
                     f'<td>{basis}</td><td class="pvt-id">{_ids(() if st == "computed_zero" else e.get("assumptions"))}</td></tr>')
     for h in hyp:
         if h.get("kind") == "curated" or str(h.get("finding") or "").strip().lower() in named:

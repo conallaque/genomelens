@@ -159,5 +159,17 @@
         }
       }
     }
+  },
+  "reproduced_on": {
+    "program_revision": "cab55b3f413a355d161d79fbd828d2fe6ef89815",
+    "date": "2026-12-13",
+    "forms": [
+      "gvcf",
+      "variants_only"
+    ],
+    "samples": 148,
+    "identical": 148,
+    "method": "each sample's drug-gene result from this release's code equals the measured build's after the source and timing fields are dropped; PharmCAT's outputs are the same files (same version, same inputs)",
+    "not_rerun": "gvcf_plus_reads"
   }
 }

@@ -258,7 +258,7 @@ Cited in 9 places: `data/pediatric_registry/citations.json` (pubmed.37207065.url
 
 <a id="pmid-35034351"></a>
 **Lee CR, Luzum JA, Sangkuhl K et al. (2022).** Clinical Pharmacogenetics Implementation Consortium Guideline for CYP2C19 Genotype and Clopidogrel Therapy: 2022 Update. *Clin Pharmacol Ther.* PMID [35034351](https://pubmed.ncbi.nlm.nih.gov/35034351/) · DOI [10.1002/cpt.2526](https://doi.org/10.1002/cpt.2526) · PMC9287492  
-Cited in 4 places: `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each); `econ/totals/health_economics.py` (PGX_NO_DECISION_DELTA); `econ/totals/modeled_total.py` (_cyp2c19_deescalation)
+Cited in 5 places: `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each); `econ/research/drug_action_econ.py` (DDGI_TABLE); `econ/totals/health_economics.py` (PGX_NO_DECISION_DELTA); `econ/totals/modeled_total.py` (_cyp2c19_deescalation)
 
 <a id="pmid-35085778"></a>
 **Lee WP, Zhu Q, Yang X et al. (2022).** JAX-CNV: A Whole-genome Sequencing-based Algorithm for Copy Number Detection at Clinical Grade Level. *Genomics Proteomics Bioinformatics.* PMID [35085778](https://pubmed.ncbi.nlm.nih.gov/35085778/) · DOI [10.1016/j.gpb.2021.06.003](https://doi.org/10.1016/j.gpb.2021.06.003) · PMC10225484  

@@ -20,15 +20,15 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 
 <!-- BEGIN GENERATED: module table -->
 
-85 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 1 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+87 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 1 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
 | `accessibility.py` | 88 | production | Keyboard access to the boxes of a page that scroll sideways (E25, ledger E-325), and a main landmark on every page (E-326). |
 | `allergy_section.py` | 164 | production | The "Allergies & Hypersensitivity Genetics" report section (risk/allergy_genetics.analyze_allergy_genetics -> HTML). |
-| `assemble.py` | 2,508 | production | `build_html_report`: assembles the main HTML report from the section builders. |
+| `assemble.py` | 2,510 | production | `build_html_report`: assembles the main HTML report from the section builders. |
 | `batched_interpretation.py` | 385 | production | Render batched interpretation into report HTML. Presentation only. |
-| `calculated_total.py` | 643 | production | The calculated total beside the evidence-qualified one, at the top of the report and of Part 2. |
+| `calculated_total.py` | 659 | production | The calculated total beside the evidence-qualified one, at the top of the report and of Part 2. |
 | `case_result_html.py` | 318 | tools only | HTML for a case result (`econ.case_result.run_case`). |
 | `clinician_packet.py` | 231 | production | clinician_packet.html: a printable hand-off for a clinician or a pharmacist, built from the content of the run's other pages (E40). |
 | `cohort_report.py` | 370 | tools only | The synthetic cohort pilot report. A formatter, and nothing else. |
@@ -36,7 +36,7 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `components/html.py` | 353 | production | Small HTML helpers the report sections share: escaping, badges, table headers, Markdown, notes. |
 | `components/provenance_label.py` | 74 | production | A provenance label with its basis, as one piece of HTML: the label, then the source or basis in small text. |
 | `components/report_css.py` | 1,110 | production | The stylesheet of the main HTML report (moved verbatim out of the document template in |
-| `components/report_layout_css.py` | 232 | production | The main report's page layout (C9, 2026-11-23): a one-line sticky header, the contents column, the five parts. |
+| `components/report_layout_css.py` | 234 | production | The main report's page layout (C9, 2026-11-23): a one-line sticky header, the contents column, the five parts. |
 | `components/shared.py` | 56 | production | Imports the report sections share (moved verbatim from the top of `report/renderers.py`). |
 | `counseling.py` | 255 | production | Genetic Counseling Triggers |
 | `dosage.py` | 223 | production | Optional risk-copy dosage: the three questions a consumer may ask. |
@@ -50,27 +50,28 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `economic_report.py` | 997 | production | THE SIX-PAGE ECONOMIC REPORT (project, 2026-10-22: "a six-page presentation-ready report, with the complete model record retained |
 | `economic_views.py` | 1,127 | production | SHARED VIEW COMPONENTS of the six-page economic report and its audience editions (project, 2026-10-22: the report upgraded for HEOR |
 | `evidence_banners.py` | 73 | production | The evidence statement that heads a page whose lines are genotype-led and carry no grade of their own (external review, 2026-11-24, P0-3). |
-| `evidence_context.py` | 253 | production | Gene-level context lines from the optional evidence packs, as the report pages print them (`core/evidence_packs.py`). |
+| `evidence_context.py` | 586 | production | Gene-level and variant-level context lines from the optional evidence packs, as the report pages print them (`core/evidence_packs.py`). |
 | `findings_first.py` | 2,706 | production | The findings-first economics report — pages 1 and 2. |
 | `formatting.py` | 523 | production | Shared report formatting: escaping, prose normalization, number rendering. |
-| `gene_detection_html.py` | 389 | production | Report section for the gene-detection screen (risk.gene_detection): one block per condition, a table of what the file carries. |
+| `gene_detection_html.py` | 394 | production | Report section for the gene-detection screen (risk.gene_detection): one block per condition, a table of what the file carries. |
 | `hormone_html.py` | 114 | validation only | HTML for the hormone section, rendered from the payload and nothing else. |
+| `mave_context.py` | 122 | production | Experimental functional-assay scores from the optional MaveDB pack, as the report pages print them beside variants they already report |
 | `model_grade_line.py` | 108 | production | The model-grade line printed under a research value, on every surface (project, 2026-11-02). |
 | `multi_person.py` | 379 | production | Multi-Person Comparison — two genomes side by side |
 | `narrative.py` | 483 | production | Natural Language Full Report |
 | `newborn_iem_page.py` | 224 | tools only | The newborn-screening model's page: MSUD and the wider inborn errors, five arms, the thresholds a gene panel's price would have to meet. A f |
-| `pages/ancestry.py` | 670 | production | Report sections for ancestry, deep ancestry, the ancestral story, local ancestry and blood type. |
+| `pages/ancestry.py` | 698 | production | Report sections for ancestry, deep ancestry, the ancestral story, local ancestry and blood type. |
 | `pages/ancient_dna.py` | 672 | production | The ancient-DNA page (`ancient_dna.html`): a for-fun comparison of a genome with Viking-age Scandinavians and with |
 | `pages/ancient_dna_charts.py` | 226 | production | Charts for the ancient-DNA page: lineage bars, then-versus-now dots and allele trajectories through time. |
 | `pages/carrier.py` | 509 | production | Report sections for carrier screening and genetic counseling. |
-| `pages/clinical.py` | 653 | production | Report sections for clinical variants, the variant watchlist, novel variants, keratoconus, imputation and references. |
+| `pages/clinical.py` | 668 | production | Report sections for clinical variants, the variant watchlist, novel variants, keratoconus, imputation and references. |
 | `pages/commercial_cost.py` | 115 | production | The commercial-cost section: what this testing costs to BUY, kept apart from what it is worth (external review, 2026-11-24, P2). |
 | `pages/coverage.py` | 134 | production | The coverage block of page one: four separate questions about how far to trust this report (external review, 2026-11-24, P1-3). |
 | `pages/economics/categories.py` | 875 | production | Economic categories and headline parts: how each finding's economic result is labeled and grouped. |
 | `pages/economics/frame.py` | 39 | production | The analysis frame: the choices every dollar figure of the report rests on, in one box (external review, 2026-11-24, P2). |
 | `pages/economics/personal_sheet.py` | 594 | production | The personal economic-analysis page (`economic_analysis.html`) and its blocks. |
 | `pages/economics/pooled.py` | 993 | production | The pooled (payer) value-of-information economics: WGS decision, plain summary, decision layer, CEAC. |
-| `pages/economics/research_models.py` | 359 | production | The research-model rows on the reports (project, Phase 9): the economics report's research section and the main report's block. |
+| `pages/economics/research_models.py` | 370 | production | The research-model rows on the reports (project, Phase 9): the economics report's research section and the main report's block. |
 | `pages/economics/summary.py` | 1,096 | production | The canonical economic summary and the modeled-total section. |
 | `pages/economics/tables.py` | 1,190 | production | The economics tables: finding routing, qualified economics and the per-finding economics section. |
 | `pages/economics/voi.py` | 959 | production | The value-of-information page: personalized and pooled sections. |
@@ -85,7 +86,7 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `pages/provenance.py` | 108 | production | What this report read: the program, the input and every reference snapshot, on one table near the front (B8, Lane E's handover to |
 | `pages/qc.py` | 211 | production | Report section for genome quality control: call rate, sex check, panel callability. |
 | `pages/read_scans.py` | 297 | production | The main report's read-level section: repeat expansions, mitochondrial DNA and clonal hematopoiesis from the attached alignment. 2026-11-07. |
-| `pages/roh.py` | 270 | production | Report section for runs of homozygosity. |
+| `pages/roh.py` | 293 | production | Report section for runs of homozygosity. |
 | `pages/wellness.py` | 1,067 | production | Report sections for wellness: holistic synthesis, life-stage playbook, environment, panels, HLA, urologic, detoxification and metals. |
 | `partner_report.py` | 600 | production | Layer A — the partner executive overview. A formatter, and nothing else. |
 | `payload.py` | 1,861 | production | The canonical report payload — one normalized view of every economic result. |
@@ -101,6 +102,7 @@ Report assembly: turns module and economic results into the HTML and JSON files 
 | `reading_level.py` | 145 | tests only | The reading level of English text, as an estimate: Flesch-Kincaid grade, Flesch reading ease and plain counts (D12, |
 | `reconcile.py` | 156 | production | Cross-path reconciliation: why one finding carries two dollar figures. |
 | `renderers.py` | 125 | production | Re-export shim: the report section builders now live in `report/pages/`, `report/components/` and |
+| `roh_context.py` | 85 | not classified | A context line under a homozygous pathogenic finding that lies inside a long run of homozygosity, when an installed evidence pack says the c |
 | `run_index.py` | 294 | production | The run index: one page linking every file a run wrote, and the same list as a manifest for programs. |
 | `standalone_page.py` | 88 | production | The shell and stylesheet of a standalone page the documents stage writes beside the report (E39). |
 | `start_here.py` | 382 | production | A plain-language "start here" page for the person a DNA report is about (D12, 2026-11-23). |

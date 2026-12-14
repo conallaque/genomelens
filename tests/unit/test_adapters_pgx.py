@@ -28,7 +28,9 @@ from econ.adapters.facts import facts_from_run
 from econ.adapters.rows import POPULATION, RESEARCH_CAVEAT, Budget
 from econ.pathways.testing.test_substitution import substitution_value
 
-KEYS = tuple(a.key for a in P.ADAPTERS)
+#: the three drug-action adapters are the owner's 2026-12-13 addition and have their own file (`test_drug_action_econ.py`)
+_DRUG_ACTION = frozenset({"pgx.drug_action", "pgx.drug_action_gaps", "pgx.drug_drug_gene"})
+KEYS = tuple(a.key for a in P.ADAPTERS if a.key not in _DRUG_ACTION)
 
 
 @cache
@@ -93,7 +95,7 @@ def _run(facts):
 
 def _b1(res) -> dict[str, dict]:
     return {r["model_key"]: r for k in ("rows", "not_applicable", "not_computed", "model_notes") for r in res[k]
-            if str(r["adapter"]).startswith("pgx.")}
+            if str(r["adapter"]).startswith("pgx.") and r["adapter"] not in _DRUG_ACTION}
 
 
 def _text(r: dict) -> str:

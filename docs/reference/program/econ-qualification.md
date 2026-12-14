@@ -62,7 +62,7 @@ Constants: <a id="econ-qualification-additivity--PERSPECTIVE_SOCIETAL"></a>`PERS
 
 - **Used by** (2): [`econ/qualification/qualified_surface.py`](econ-qualification.md#econ-qualification-qualified_surface) (`perspective_of`); [`econ/totals/modeled_total.py`](econ-totals.md#econ-totals-modeled_total) (`BASIS_REFUSES`, `UNVERIFIABLE_BY_TIER`, `assess`, `refusal_text`, `rounded`, `total`)
 - **Tests that import it** (4): `tests/unit/test_additivity_guard_2026_10_08.py`, `tests/unit/test_additivity_pediatric_perspective.py`, `tests/unit/test_final_correction_2026_10_23.py`, `tests/unit/test_perspective_identity_a17.py`
-- **Decisions:** dated owner decisions in its comments ([log](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23)): 2026-09-28 (`_assess`)
+- **Decisions:** dated owner decisions in its comments ([log](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-09-28 (`_assess`)
 - **Equations:** [a001: How a dollar figure is formed](../models/engine-and-decisions.md#a001), [a091: The additivity guard on every modeled-total sum](../models/engine-and-decisions.md#a091), [a092: The (intervention, outcome) credit ledger](../models/engine-and-decisions.md#a092)
 
 <a id="econ-qualification-benefit_identity"></a>

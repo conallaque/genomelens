@@ -473,4 +473,4 @@ Rank each polygenic percentile among the 100 reference people nearest the person
 - **Affects:** [`ancestry/pc_projection.py`](ancestry.md#ancestry-pc_projection), [`report/pages/polygenic.py`](report.md#report-pages-polygenic), [`risk/prs.py`](risk.md#risk-prs), [`risk/prs_calibration.py`](risk.md#risk-prs_calibration)
 - **Enforced by:** `tests/unit/test_prs_calibration.py`, `tests/unit/test_prs_calibration_page.py`, `tests/unit/test_prs_calibration_wiring.py`
 
-The owner decisions the code records with a date are listed in the log under [Dated owner decisions recorded in the code (23)](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23); each module's entry names the ones in its comments.
+The owner decisions the code records with a date are listed in the log under [Dated owner decisions recorded in the code (36)](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36); each module's entry names the ones in its comments.

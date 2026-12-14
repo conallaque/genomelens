@@ -3,7 +3,7 @@
 # Research use only; not medical advice; provided as is, use at your own risk (LICENSE §§18–19).
 """The pharmacogenomic research models, for a genome with an actionable PGx result (Phase 9, batch B1).
 
-Layer: L2 economics. Fourteen adapters over the twelve PGx research modules, the life-course exposure tree and the CYP2C19 part of
+Layer: L2 economics. Seventeen adapters over the thirteen PGx research modules, the life-course exposure tree and the CYP2C19 part of
 the PSA module. A pathway applies when this run's PGx result lists an actionable finding for one of its drugs at a phenotype the
 pathway names (so the clopidogrel pathway needs a CYP2C19 poor or intermediate metabolizer), or when the modeled total carries the
 engine's own decision for it (production's reading of a DPYD result, for example). Each adapter imports its modules when it runs.
@@ -60,11 +60,13 @@ from econ.adapters.rows import (
     restate_usd,
     usd_text,
 )
+from econ.research.drug_action_econ import GENERIC_ACTION, POINTER
 
 #: every econ module this family calls (`tests/structure/test_econ_reach_coverage.py` reads the adapters' own lists)
 MODULES = (
     "econ.research.blocked_pathway_research",
     "econ.research.conditional_pgx_model",
+    "econ.research.drug_action_econ",
     "econ.research.exposure_reconstruction",
     "econ.research.linked_evidence",
     "econ.research.multi_outcome",
@@ -1194,6 +1196,148 @@ def _attribution_pathways() -> Iterable[str]:
     return _ATTRIBUTION
 
 
+# ── DA drug_action_econ: acting against not acting, the guideline's text left out (owner, 2026-12-13) ───────────────────────
+
+_DA = _A("pgx.drug_action", "econ.research.drug_action_econ", ("econ.research.drug_action_econ",))
+_DA_GAP = _A("pgx.drug_action_gaps", "econ.research.drug_action_econ", ("econ.research.drug_action_econ",))
+_DDGI = _A("pgx.drug_drug_gene", "econ.research.drug_action_econ", ("econ.research.drug_action_econ",))
+_DA_CAVEAT = ("Acting on the finding as the cited guideline describes, against not acting, per person who is prescribed the drug. "
+              "See the CPIC guideline for this drug and phenotype (cpicpgx.org). Research model, shown beside its reason, in no evidence total")
+
+
+def _wtp() -> float:
+    from econ.parameters.params import value
+    return float(value("wtp_per_qaly"))
+
+
+def _da_applies(facts: RunFacts) -> Applicability:
+    if _ugt1a1_pm(facts) or any(hit.decision for hit in _hits(facts).values()):
+        return Applicability(True)
+    return Applicability(False, "no priced drug-response finding in this genome: the engine prices no flag from it, and no poor-metabolizer "
+                                "UGT1A1 result is present")
+
+
+def _ugt1a1_pm(facts: RunFacts) -> bool:
+    return "irinotecan_dosing" in _hits(facts) and _code(facts, "UGT1A1") == "PM"
+
+
+def _da_flag_rows(facts: RunFacts) -> list[ResearchRow]:
+    """Each decision the engine already prices from this genotype, restated as the QALYs and dollars of acting against not acting. A restatement
+    of the engine's own figure, so it is an alternative to that decision and counted in its row only."""
+    from econ.research.drug_action_econ import production_flags
+    flags = {f.decision: f for f in production_flags(facts.modeled_total, wtp=_wtp())}
+    out = []
+    for hit in _hits(facts).values():
+        for d in hit.decisions:
+            f = flags.get(d)
+            if f is None or not f.nmb:
+                continue
+            mk, label = f"pgx:drug_action:{_slug(d)}", f"{hit.label.capitalize()}: acting against not acting"
+            finding = f"{hit.phenotype} and {hit.label}" if hit.phenotype else f"{', '.join(hit.genes)} result and {hit.label}"
+            details = (Detail("Finding", finding),
+                       Detail("QALYs gained by acting", f"{f.dqaly:.4f}", (f.dqaly,)),
+                       Detail("Dollars spent by acting", f"{exact_usd_text(f.dcost)[0]} (negative is a saving)"),
+                       Detail("Inputs and uncertainty", "the engine's own inputs and ranges for this decision are in its row in section B"),
+                       Detail("Action", GENERIC_ACTION + ". " + POINTER))
+            out.append(_value(_DA, mk, label, NMB, status=CONDITIONAL, value=float(f.nmb), genes=hit.genes, alternative_to=d, details=details,
+                              caveat=_DA_CAVEAT + f". The engine's own figure ({_SECTION_B}), restated and never counted again",
+                              units="USD per person prescribed the drug (a value if exposed)", sources=tuple(f.sources),
+                              display=(("caption", "value of acting against not acting, if the drug is prescribed"), ("value", exact_usd_text(f.nmb)[0]))))
+    return out
+
+
+TAI_TEXT = "Tai 2017, PMID 28437150: $24,770 per US adult neutropenia stay in 2012 dollars, restated"
+
+
+def _ugt1a1_row(facts: RunFacts) -> list[ResearchRow]:
+    from econ.research import drug_action_econ as D
+    hit = _hits(facts)["irinotecan_dosing"]
+    a, sc, ctx = D.ugt1a1_action_for_run()
+    r, lo, hi = sc["base"], sc["low"], sc["high"]
+    p = float(a.exposure.value) if a.exposure else None
+    wtp = ctx["wtp"]
+    inputs = "; ".join(f"{i.name} {i.value:g} ({i.source})" for i in (a.p_not_acting, a.p_acting, a.event_disutility, a.event_duration_days))
+    details = (Detail("Finding", f"{hit.phenotype or 'UGT1A1 poor metabolizer'} and irinotecan"),
+               Detail("Not acting", f"{r.qaly_not_acting:.5f} QALYs; {exact_usd_text(r.cost_not_acting)[0]} in expected event cost", (r.qaly_not_acting,)),
+               Detail("Acting", f"{r.qaly_acting:.5f} QALYs; {exact_usd_text(r.cost_acting)[0]} in expected event cost and action cost", (r.qaly_acting,)),
+               Detail("Difference", f"{r.dqaly:.5f} QALYs gained; {exact_usd_text(r.dcost)[0]} (negative is a saving); {exact_usd_text(r.nmb)[0]} net monetary "
+                                    f"benefit at {exact_usd_text(wtp)[0]} per QALY and 3% discounting", (r.dqaly,)),
+               Detail("Cited inputs", inputs),
+               Detail("Cost of an episode", f"{exact_usd_text(a.event_cost_usd.value)[0]}: {a.event_cost_usd.source}; the high end {exact_usd_text(ctx['high_cost'])[0]}: {TAI_TEXT}"),
+               Detail("Uncertainty", f"low {exact_usd_text(lo.nmb)[0]}: the chance with action at the exact upper bound {a.p_acting.high:.1%}; high {exact_usd_text(hi.nmb)[0]}: "
+                                     f"the lower bound {a.p_acting.low:.1%} with the higher cost; the interval is calculated from 2 of 31 patients"),
+               Detail("Chance the drug is prescribed", ("not formed" if p is None else
+                      f"{p:.2%} over ten years, the program's labeled derived default (not a measurement); the expectation, ${r.nmb * p:,.2f}, "
+                      "is in the calculated total only")),
+               Detail("Limits", "; ".join(a.flags)),
+               Detail("Action", GENERIC_ACTION + ". " + POINTER))
+    caveat = (_DA_CAVEAT + ". Non-randomized effect against historical controls; the chance of a prescription is a labeled default. "
+              "Beside it, the engine's evidence rules withhold a person-level value for this genotype")
+    return [_value(_DA, "pgx:drug_action:ugt1a1_irinotecan", "UGT1A1 poor metabolizer and irinotecan: acting against not acting", NMB,
+                   status=CONDITIONAL, value=r.nmb, low=lo.nmb, high=hi.nmb, genes=hit.genes, perspective=PAYER, details=details, caveat=caveat,
+                   units="USD per person prescribed irinotecan (a value if prescribed)",
+                   interval_kind="the exact binomial interval for the effect (2 of 31 patients) and the 2024 Medicare payment against the 2012 US hospital cost",
+                   sources=("PMID 34998046", "PMID 18939982", "PMID 28437150"),
+                   display=(("caption", "value of acting against not acting, if irinotecan is prescribed"), ("value", exact_usd_text(r.nmb)[0]),
+                            ("interval", f"{exact_usd_text(lo.nmb)[0]} to {exact_usd_text(hi.nmb)[0]}")))]
+
+
+
+def _da(facts: RunFacts, _b: Budget) -> list[ResearchRow]:
+    return _da_flag_rows(facts) + (_ugt1a1_row(facts) if _ugt1a1_pm(facts) else [])
+
+
+def _gap_applies(facts: RunFacts) -> Applicability:
+    if _gap_hit(facts):
+        return Applicability(True)
+    return Applicability(False, "no CYP2C19 antidepressant finding in this genome")
+
+
+def _gap_hit(facts: RunFacts) -> bool:
+    words = ("citalopram", "escitalopram", "sertraline", "antidepress", "ssri")
+    if any(str(f.get("gene")) == "CYP2C19" and any(w in str(f.get("drug")).lower() for w in words) for f in _actionable(facts)):
+        return True
+    return any("antidepressant_long_horizon" in (x.get("decisions") or ()) for x in (facts.modeled_total or {}).get("excluded") or ()
+               if isinstance(x, dict))
+
+
+def _gap(facts: RunFacts, _b: Budget) -> list[ResearchRow]:
+    from econ.research.drug_action_econ import CYP2C19_ANTIDEPRESSANT_GAP
+    reason = f"{CYP2C19_ANTIDEPRESSANT_GAP}. {POINTER}"
+    r = _no(_DA_GAP, "pgx:drug_action:cyp2c19_antidepressant", "CYP2C19 and an antidepressant: acting against not acting", NOT_COMPUTED, reason,
+            ("CYP2C19",), ("PMID 35819423",))
+    return [dataclasses.replace(r, figures=_figs(reason))]
+
+
+#: an inhibitor can only lower function, so only a normal, intermediate or poor result can be moved into, or deeper into, an actionable class
+_DDGI_CODES = ("NM", "IM", "PM")
+
+
+def _ddgi_applies(facts: RunFacts) -> Applicability:
+    from econ.research.drug_action_econ import DDGI_TABLE
+    if any(_code(facts, e.gene) in _DDGI_CODES for e in DDGI_TABLE):
+        return Applicability(True)
+    return Applicability(False, "no gene that a drug-drug-gene interaction in the table acts through has a normal, intermediate or poor result "
+                                "in this genome, the only results an inhibitor can move toward or into an actionable class")
+
+
+def _ddgi(facts: RunFacts, _b: Budget) -> list[ResearchRow]:
+    from econ.research.drug_action_econ import DDGI_TABLE, ddgi_status
+    priced = [d for lst in ("decisions", "conditional") for d in ((facts.modeled_total or {}).get(lst) or ()) if isinstance(d, dict)]
+    keys = [str(d.get("decision") or "") for d in priced]
+    out = []
+    for e in DDGI_TABLE:
+        code = _code(facts, e.gene)
+        if code not in _DDGI_CODES:
+            continue
+        kind, reason, held = ddgi_status(e, code=code, priced_decisions=keys)
+        mk, label = f"pgx:ddgi:{e.key}", f"{e.gene} and {e.drug} with {e.inhibitors}"
+        reason = f"{reason}. A genotype alone fires this interaction (the run records no co-medication). {POINTER}"
+        r = _no(_DDGI, mk, label, NOT_APPLICABLE if kind == "counted" else NOT_COMPUTED, reason, (e.gene,), e.citations)
+        out.append(dataclasses.replace(r, figures=_figs(reason), alternative_to=held))
+    return out
+
+
 ADAPTERS = (
     Adapter(key=_R4.key, tier="research", title="Pharmacogenomic evidence searches (blocked pathways)", modules=_R4.modules,
             applies=_reaches(_r4_pathways, "this genome has no actionable phenotype on any of the eight pharmacogenomic "
@@ -1231,4 +1375,9 @@ ADAPTERS = (
             applies=_l6_applies, compute=_l6),
     Adapter(key=_R27.key, tier="research", title="CYP2C19 one-way sensitivity", modules=_R27.modules,
             applies=_clopidogrel_applies, compute=_r27),
+    Adapter(key=_DA.key, tier="research", title="Acting against not acting on a drug-response finding", modules=_DA.modules,
+            applies=_da_applies, compute=_da),
+    Adapter(key=_DA_GAP.key, tier="research", title="Drug-response findings with no value: the missing input", modules=_DA_GAP.modules,
+            applies=_gap_applies, compute=_gap),
+    Adapter(key=_DDGI.key, tier="research", title="Drug-drug-gene interactions", modules=_DDGI.modules, applies=_ddgi_applies, compute=_ddgi),
 )

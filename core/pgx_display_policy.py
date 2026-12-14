@@ -16,13 +16,20 @@ guideline. The rule covers:
   - the drug-response simulation's notes, and its dose factors, which print nowhere (`program_dose_figure`);
   - the emergency card's G6PD list of drugs to avoid;
   - an HLA allele's drug lines;
-  - CPIC's rows in the drug-database list.
+  - CPIC's rows in the drug-database list;
+  - CIViC's drug-response evidence for a germline variant (`cancer_treatment_text`, `cancer_treatment_card`): the drug names, evidence level, disease and
+    citation print, labeled as cancer-treatment evidence; the item's significance, its statement and any instruction never print; the pointer ends the line.
 The diplotype, phenotype, activity score, evidence level, coverage caveat and every other fact of a call still print. Only the advice
 is replaced. No data file changes: the source strings stay as they are, and this module decides only what is printed.
 
 ONE FUNCTION. Every exit point calls `display_text(gene, drug, phenotype, source_text)` to get the text to print for one item. The
 exit points are each HTML page, the print cards, the FHIR bundle and `tier1_results.json`. The other functions here apply that same
 call to a shape an exit point holds: a curated variant row, a cross-reference, a gene's citation, an HLA allele's line, the variant list.
+
+CANCER-TREATMENT EVIDENCE (CIViC). An optional local pack (`core/evidence_packs.py`) can name the drugs a CIViC evidence item ties to a germline variant. That is a
+statement about a drug, so it is printed here and nowhere else: `cancer_treatment_text` for a report page and `cancer_treatment_card` for the emergency card. Neither prints what the
+item says the variant does for or against a drug, and neither reads a mode. `pgx_covers` is the one rule for a gene the pharmacogenomics module already speaks to, so that no
+gene carries two drug statements: such a gene's CIViC items are not used.
 
 THE SECOND MODE, OFF (pending the owner's decision). `display_text(..., mode=OFFICIAL_GUIDELINE)` prints CPIC's own published
 recommendation for the gene, drug and phenotype, verbatim from `data/cpic_cc0/drug_table.json` (CC0). Beside it, it prints the issuer,
@@ -267,3 +274,64 @@ def official_guideline(gene: str | Sequence[str], drug: str, phenotype: str | Se
         snapshot_date=str(provenance.get("cpic_snapshot_date") or provenance.get("date_accessed") or ""),
         level=level, url=", ".join(str(u) for u in entry.get("guideline_urls") or ()),
         flagged=bool(actionable) and all(lv in FLAG_LEVELS for lv in levels.values()))
+
+
+# ── cancer-treatment evidence from CIViC (an optional pack; nothing here runs unless a page or the card holds an item) ──
+
+#: printed at the end of every statement of cancer-treatment evidence, as `DRUG_TEXT_POINTER` is for a pharmacogenomic result: the program names the drugs the item names and
+#: sends the reader to the guideline
+CANCER_TREATMENT_POINTER = "See the guideline for this drug and cancer type."
+CANCER_TREATMENT_LABEL = "Cancer-treatment evidence from CIViC"
+#: the emergency card's category for it, and the only CIViC evidence levels the card lists (A: validated, B: clinical)
+CANCER_TREATMENT_CATEGORY = "Cancer Treatment Evidence (CIViC)"
+CANCER_TREATMENT_CARD_LEVELS = frozenset({"A", "B"})
+#: the genes the pharmacogenomics card and the emergency card speak to by hand, kept even when CPIC's table is absent from a checkout
+_PGX_CARD_GENES = frozenset({
+    "DPYD", "TPMT", "NUDT15", "UGT1A1", "SLCO1B1", "CYP2C19", "CYP2C9", "CYP2D6", "CYP3A5", "CYP3A4", "CYP2B6", "CYP4F2", "VKORC1", "G6PD", "NAT2", "ABCG2", "CFTR", "IFNL3",
+    "HLA-A", "HLA-B", "HLA-C", "MT-RNR1", "BCHE", "RYR1", "CACNA1S"})
+
+
+@functools.cache
+def _pair_genes(path: str) -> frozenset[str]:
+    """Every gene of CPIC's gene-drug pair table (upper case), retired pairs included: the gene is still one CPIC defines."""
+    p = Path(path)
+    if not p.exists():
+        return frozenset()
+    rows = json.loads(p.read_text(encoding="utf-8")).get("pairs") or []
+    return frozenset(str(r["gene"]).upper() for r in rows if r.get("gene"))
+
+
+def pgx_covers(gene: str, *, pairs: Path = CPIC_PAIRS) -> bool:
+    """Whether the pharmacogenomics module already speaks to this gene's drugs: it is one of the genes the PGx card and the emergency card name, or CPIC lists a gene-drug pair for it
+    in `data/cpic_cc0/pair_levels.json`. That is wider than the genes the card scores, on purpose: a gene CPIC defines carries the pointer to CPIC's guideline and never a second drug
+    statement from another source. False for an empty name."""
+    g = str(gene or "").strip().upper()
+    return bool(g) and (g in _PGX_CARD_GENES or g in _pair_genes(str(pairs)))
+
+
+def cancer_treatment_pointer() -> str:
+    """The one pointer sentence a CIViC drug-response row ends with. Other modules ask for it here and keep no copy of its words."""
+    return CANCER_TREATMENT_POINTER
+
+
+def cancer_treatment_text(drugs: Iterable[str], level: str, disease: str = "", citation: str = "", *, level_word: str = "") -> str:
+    """The text an output prints for one CIViC item of drug-response evidence for a germline variant: the label, the drug names, CIViC's evidence level (with its own word for it), the
+    disease and the citation, then `CANCER_TREATMENT_POINTER`. Never the evidence statement, the item's significance (what the drug does for or against the variant's carrier) or any
+    instruction: none of them is an argument. "" when no drug is named, because there is then nothing to print."""
+    names = [str(d).strip() for d in (drugs or ()) if str(d).strip()]
+    if not names:
+        return ""
+    lv = str(level or "").strip()
+    head = CANCER_TREATMENT_LABEL + (f" (evidence level {lv}" + (f", {level_word}" if level_word else "") + ")" if lv else "")
+    bits = [", ".join(names)] + [b for b in (str(disease or "").strip(), str(citation or "").strip()) if b]
+    return f"{head}: {'; '.join(bits)}. {CANCER_TREATMENT_POINTER}"
+
+
+def cancer_treatment_card(gene: str, variant: str, drugs: Iterable[str], level: str, *, level_word: str = "") -> tuple[str, str]:
+    """(title, detail) of one emergency-card entry for CIViC drug-response evidence: the title names the gene, the variant and the drugs; the detail is the evidence level and the
+    pointer and nothing else. ("", "") for a level other than A or B, or when no drug is named."""
+    names = [str(d).strip() for d in (drugs or ()) if str(d).strip()]
+    lv = str(level or "").strip()
+    if not names or lv not in CANCER_TREATMENT_CARD_LEVELS:
+        return "", ""
+    return (f"{gene} {variant} — {', '.join(names)}", f"CIViC evidence level {lv}" + (f" ({level_word})" if level_word else "") + f". {CANCER_TREATMENT_POINTER}")

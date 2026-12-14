@@ -131,7 +131,30 @@ def _roh_value_html(r: dict) -> str:
             f'In no total.{roh_value_details_html(val)}</div>')
 
 
-def build_roh_html(r: dict | None) -> str:
+def _roh_relatedness_html(r: dict) -> str:
+    """The carrier-panel decision revalued if a couple's own kinship equals the long-run F_ROH (`econ/pathways/reproductive/roh_relatedness_value.py`): conditional, labeled, a term of the
+    calculated total and of no engine total. Shown only when the run identifies a condition or risk that bears on family planning (the caller's `family_planning`), and "" unless ROH was
+    assessed over the whole autosome and long runs were found, so a report without them is unchanged."""
+    from risk.roh import was_assessed as _roh_was_assessed
+    f = float(r.get("f_roh_long") or 0.0)
+    if not _roh_was_assessed(r) or f <= 0.0 or r.get("denominator_complete") is False:
+        return ""
+    from econ.pathways.reproductive import roh_relatedness_value as RV
+    from report.pages.economics.voi import _usd
+    v = RV.relatedness_value(f)
+    q_lo, q_hi = v["qalys_gained_range"]
+    n_lo, n_hi = v["net_usd_range"]
+    m_lo, m_hi = v["multiplier_range"]
+    cites = "; ".join(_esc(c) for c in v["citations"].values())
+    return (f'<div class="roh-context"><strong>If a couple\'s own kinship equals this F_ROH ({f:.4f}):</strong> a child\'s inbreeding coefficient would be {f:.4f}, which raises the '
+            f'expected yield of an expanded carrier panel over the guideline panel (CF and SMA) about {v["multiplier"]:.1f} times (range {m_lo:.1f} to {m_hi:.1f}). Per couple, '
+            f'offering the expanded panel against the guideline panel is worth {v["qalys_gained"]:.4f} QALYs (range {q_lo:.4f} to {q_hi:.4f}) and a net {_usd(v["net_usd"])} '
+            f'(range {_usd(n_lo)} to {_usd(n_hi)}), {_usd(v["net_added_over_unrelated_usd"])} more than for an unrelated couple. '
+            f'<em>{_esc(v["label"])}</em>; an estimate, added to the calculated total and to no engine total. This F_ROH describes how related your own parents were; it does not show whether a partner is related to you, and the '
+            f'chance of that is not modeled, so these figures are conditional. Range: {_esc(v["range_basis"])}. Limits: {_esc(v["limits"])}. Sources: {cites}.</div>')
+
+
+def build_roh_html(r: dict | None, family_planning: bool = False) -> str:
     if not r:
         return ""
     # Degrade gracefully if the ROH analysis failed or returned a partial result
@@ -184,7 +207,7 @@ parental relatedness. {_roh_method_sentence(r)}
 </p>
 {_roh_stats_html(r)}
 <div class="roh-context">{_esc(r.get("population_context",""))}</div>
-{_roh_value_html(r)}
+{_roh_value_html(r)}{_roh_relatedness_html(r) if family_planning else ''}
 {_roh_params_html(r.get("parameters"))}
 {f'<div class="roh-ideogram">{ideogram_svg}</div>' if ideogram_svg else ''}
 {_roh_disease_runs_html(runs)}

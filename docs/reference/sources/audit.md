@@ -253,7 +253,9 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 18488026 | `data/snp_database.json` (rs910873.provenance_note) |
 | 18505428 | `econ/pathways/reproductive/reproductive_information.py` (_STAPLES_2008) |
 | 18657354 | `data/mito/pathogenic_variants.json` (variants[].pmids[].pmid) |
+| 18760389 | `econ/pathways/reproductive/roh_relatedness_value.py` (CITATIONS); `econ/pathways/reproductive/roh_relatedness_value.py` (module) |
 | 18836445 | `econ/totals/row_estimates.py` (irf6_cleft_estimate); `econ/totals/row_estimates.py` (module) |
+| 18939982 | `econ/adapters/research_pgx.py` (_ugt1a1_row); `econ/research/drug_action_econ.py` (NAFEES) |
 | 18977334 | `data/mito/pathogenic_variants.json` (variants[].pmids[].pmid) |
 | 19046652 | `data/mito/pathogenic_variants.json` (variants[].pmids[].pmid) |
 | 19060911 | `data/snp_database.json` (rs2228671.provenance_note) |
@@ -272,6 +274,7 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 19727679 | `data/snp_database.json` (rs36017.allele_citation) |
 | 19744961 | `data/snp_database.json` (rs4654748.provenance_note); `data/validation/effect_size_sources.json` (phewas.Serum vitamin B12.pmids); `data/validation/effect_size_sources.json` (works[].pmid); `data/validation/table_af_check.json` (rows[].catalog_note); `data/validation/table_af_check.json` (signs.corrected[].evidence[].pmid); `data/validation/table_af_check.json` (signs.not_settled[].note) |
 | 19747722 | `econ/totals/row_estimates.py` (irf6_cleft_estimate); `econ/totals/row_estimates.py` (module) |
+| 19805052 | `econ/pathways/reproductive/roh_relatedness_value.py` (CITATIONS); `econ/pathways/reproductive/roh_relatedness_value.py` (module) |
 | 20019223 | `data/mito/pathogenic_variants.json` (variants[].pmids[].pmid) |
 | 20056103 | `data/mito/pathogenic_variants.json` (variants[].pmids[].pmid) |
 | 20081858 | `data/validation/effect_size_sources.json` (phewas.Fasting glucose.pmids); `data/validation/effect_size_sources.json` (phewas.HOMA-IR (insulin resistance).pmids); `data/validation/effect_size_sources.json` (works[].pmid) |
@@ -293,9 +296,11 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 20818383 | `data/mito/pathogenic_variants.json` (variants[].pmids[].pmid) |
 | 20825314 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 20855654 | `data/snp_database.json` (rs2070951.provenance_note); `data/snp_database.json` (rs2070951.summary); `tools/builders/build_curated_row_orientation.py` (VERDICTS) |
+| 20925534 | `econ/research/drug_action_econ.py` (DDGI_TABLE) |
 | 21042835 | `data/snp_database.json` (rs20417.provenance_note) |
 | 21063444 | `data/snp_database.json` (rs2854464.provenance_note) |
 | 21083904 | `econ/program/newborn_mcad.py` (KENNEDY); `econ/program/newborn_mcad.py` (PAPERS) |
+| 21085596 | `econ/pathways/reproductive/roh_relatedness_value.py` (CITATIONS); `econ/pathways/reproductive/roh_relatedness_value.py` (module); `report/roh_context.py` (module) |
 | 21114363 | `data/snp_database.json` (rs20417.provenance_note) |
 | 21171977 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 21245398 | `data/repeat/repeat_rules.json` (rules.TCF4.source); `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
@@ -324,6 +329,7 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 22617227 | `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each) |
 | 22643181 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 22867769 | `econ/program/newborn_fp.py` (FLAG); `econ/program/newborn_fp.py` (module) |
+| 22975760 | `econ/pathways/reproductive/roh_relatedness_value.py` (CITATIONS); `econ/pathways/reproductive/roh_relatedness_value.py` (module) |
 | 23109366 | `econ/totals/row_estimates.py` (_NO_FIGURE) |
 | 23120453 | `econ/totals/row_estimates.py` (_NO_FIGURE) |
 | 23132553 | `econ/totals/warfarin_genotype.py` (SOURCES); `econ/totals/warfarin_genotype.py` (module) |
@@ -547,6 +553,7 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 32770672 | `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each) |
 | 32851192 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 32851396 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
+| 32951894 | `econ/research/drug_action_econ.py` (_OLAPARIB_CEA) |
 | 32954321 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 32981348 | `data/provenance/pgs_licenses_cardiometabolic.json` (scores.PGS000753.pmid); `risk/pgs_cardiometabolic.py` (CARDIOMETABOLIC_CONDITIONS) |
 | 33063668 | `risk/mendelian_randomization.py` (MR_LIBRARY); `risk/mendelian_randomization.py` (MR_SOURCES) |
@@ -719,6 +726,7 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 | 40684213 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 40700045 | `econ/program/newborn_xald.py` (MARTENS); `econ/program/newborn_xald.py` (PAPERS) |
 | 40790269 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
+| 40853608 | `econ/research/drug_action_econ.py` (_BRCA_TESTING) |
 | 40890629 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 41009375 | `econ/totals/row_estimates.py` (_NO_FIGURE) |
 | 41074692 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
@@ -790,4 +798,4 @@ Run `python -m tools.dev.sources_index --fetch` to look them up.
 
 ## PMIDs cited only in tests
 
-13 PMIDs appear only under `tests/` (fixtures, and identifiers kept to prove a wrong one is refused): 0, 12345, 111111, 378433, 10000001, 10000002, 10000003, 11111111, 12345678, 20686565, 22222222, 29534716, 33333333.
+15 PMIDs appear only under `tests/` (fixtures, and identifiers kept to prove a wrong one is refused): 0, 1, 12345, 111111, 378433, 10000001, 10000002, 10000003, 11111111, 12345678, 20686565, 22222222, 29534716, 30345884, 33333333.

@@ -20,11 +20,11 @@ every test in a listed file. A plain `pytest` still runs every test.
 <!-- tiers table: written by `python -m tools.dev.test_tiers`; do not edit by hand -->
 | Command | Runs | Measured on 2026-12-13 |
 |---|---|---|
-| `pytest -m smoke` | files that took at most 0.5 s in the measured run, plus every structure check in `tests/structure/` | 970 files, 14,627 tests, 90 s of test time |
-| `pytest -m core` | files that took at most 10 s (smoke included) | 1194 files, 19,563 tests, 10.6 minutes of test time |
-| `pytest` | everything | 1237 files, 21,046 tests, 39.0 minutes of test time |
+| `pytest -m smoke` | files that took at most 0.5 s in the measured run, plus every structure check in `tests/structure/` | 977 files, 14,706 tests, 90 s of test time |
+| `pytest -m core` | files that took at most 10 s (smoke included) | 1202 files, 19,786 tests, 10.6 minutes of test time |
+| `pytest` | everything | 1245 files, 21,269 tests, 39.1 minutes of test time |
 
-43 files are slower than 10 s, so only a plain `pytest` runs them. Not measured: `tests/unit/test_cpic_level_a_doc_tool.py`, `tests/unit/test_real_data_html_json_parity.py`.
+43 files are slower than 10 s, so only a plain `pytest` runs them. Not measured: `tests/unit/test_cpic_level_a_doc_tool.py`, `tests/unit/test_drug_action_econ.py`, `tests/unit/test_real_data_html_json_parity.py`.
 <!-- end of tiers table -->
 
 Collecting the suite imports every test module before any test runs, so each tier takes longer than its test time.

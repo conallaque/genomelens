@@ -45,6 +45,7 @@ Modules outside the list above that use the topic's own functions and classes:
 - [`report/renderers.py`](../report.md#report-renderers) (production): `build_keratoconus_html`
 - [`risk/pgs_grch37_reference.py`](../risk.md#risk-pgs_grch37_reference) (production): `CONDITIONS`
 - [`tools/audit/econ_parity.py`](../tools-audit.md#tools-audit-econ_parity) (tools): `CONDITIONS`
+- [`tools/builders/build_mavedb_pack.py`](../tools-builders.md#tools-builders-build_mavedb_pack) (tools): `_CURATED_DOMINANT`, `_RECESSIVE_CARRIER_GENES`
 - [`tools/builders/build_pgs_af_reference.py`](../tools-builders.md#tools-builders-build_pgs_af_reference) (tools): `CONDITIONS`
 - [`tools/builders/build_pgs_grch37_reference_exceptions.py`](../tools-builders.md#tools-builders-build_pgs_grch37_reference_exceptions) (tools): `CONDITIONS`
 - [`tools/builders/build_pgs_performance.py`](../tools-builders.md#tools-builders-build_pgs_performance) (tools): `CONDITIONS`

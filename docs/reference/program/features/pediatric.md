@@ -11,6 +11,8 @@ Home: [`econ/adapters/research_pediatric.py`](../econ-adapters.md#econ-adapters-
 **Foundation: input, QC, loci, identity, provenance, privacy**
 
 - [`core/clinical_state.py`](../core.md#core-clinical_state) (production): `Actionability` [newborn]
+- [`core/data_licence.py`](../core.md#core-data_licence) (production): `ASSETS` [pediatric]
+- [`core/evidence_packs.py`](../core.md#core-evidence_packs) (production): `ACTIONABILITY_CONTEXT` [pediatric]; `PACKS` [pediatric]
 
 **Analysis: ClinVar variants, carrier status, polygenic scores, gene detection**
 
@@ -108,20 +110,23 @@ Modules outside the list above that use the topic's own functions and classes:
 - [`econ/research/reproductive_state.py`](../econ-research.md#econ-research-reproductive_state) (production): `_RECESSIVE_CARRIER_FREQ`
 - [`econ/totals/health_economics.py`](../econ-totals.md#econ-totals-health_economics) (production): `Actionability`, `NOT_VALUED_GENES`
 - [`report/calculated_total.py`](../report.md#report-calculated_total) (production): `projected_values`
+- [`report/evidence_context.py`](../report.md#report-evidence_context) (production): `ACTIONABILITY_CONTEXT`
 - [`report/gene_detection_html.py`](../report.md#report-gene_detection_html) (production): `CIS_PHASE_NOTE`
 - [`report/pages/economics/tables.py`](../report.md#report-pages-economics-tables) (production): `projected_values`
 - [`report/payload.py`](../report.md#report-payload) (production): `projected_values`
+- [`setup.py`](../entry-points.md#setup) (production): `PACKS`
 - [`tools/audit/classify_carrier_pathways.py`](../tools-audit.md#tools-audit-classify_carrier_pathways) (tools): `Actionability`
 - [`tools/audit/economic_coverage_frontier.py`](../tools-audit.md#tools-audit-economic_coverage_frontier) (tools): `Actionability`
+- [`tools/builders/build_mavedb_pack.py`](../tools-builders.md#tools-builders-build_mavedb_pack) (tools): `PACKS`
 - [`tools/builders/build_pediatric_models.py`](../tools-builders.md#tools-builders-build_pediatric_models) (tools): `OUT`, `grades`, `run`, `scenario_slot`, `slots`
 - [`tools/dev/newborn_conditions_formulas.py`](../tools-dev.md#tools-dev-newborn_conditions_formulas) (tools): `CITE`, `LABEL`, `PAPERS`, `WORKLOAD`, `module`
 - [`tools/dev/newborn_model_formulas.py`](../tools-dev.md#tools-dev-newborn_model_formulas) (tools): `PAPERS`, `page_text`
 
-## Tests (66)
+## Tests (67)
 
 About it: `tests/structure/test_econ_invariants.py`, `tests/structure/test_names_american_e38.py`, `tests/structure/test_one_price_basis.py`, `tests/unit/_newborn_iem_adapter.py`, `tests/unit/_newborn_iem_oracle.py`, `tests/unit/_phase9_genomes.py`, `tests/unit/test_adapters_b0_families.py`, `tests/unit/test_additivity_pediatric_perspective.py`, `tests/unit/test_brca1_boundaries.py`, `tests/unit/test_cis_phase_note.py`, `tests/unit/test_cited_pmids_match_their_text_e334.py`, `tests/unit/test_currency.py`, `tests/unit/test_cyp2d6_child_exclusion.py`, `tests/unit/test_external_validation_path_a20.py`, `tests/unit/test_g7_presentation_chunk_2.py`, `tests/unit/test_lifecourse_archetypes.py`, `tests/unit/test_literature_dossier.py`, `tests/unit/test_model_grade_labels.py`, `tests/unit/test_mortality_quarantine.py`, `tests/unit/test_newborn_fp_p26.py`, `tests/unit/test_newborn_iem_formulas_d1.py`, `tests/unit/test_newborn_iem_independent_check.py`, `tests/unit/test_newborn_iem_model_against_oracle.py`, `tests/unit/test_newborn_iem_model_d1.py`, `tests/unit/test_newborn_mcad_sma_p21.py`, `tests/unit/test_newborn_pku_cf_scid_p23.py`, `tests/unit/test_newborn_pompe_krabbe_xald_p22.py`, `tests/unit/test_newborn_psa_p24.py`, `tests/unit/test_payer_cost_every_surface.py`, `tests/unit/test_pediatric_age_rules.py`, `tests/unit/test_pediatric_costs_2026_10_15.py`, `tests/unit/test_pediatric_gaps_2026_10_18.py`, `tests/unit/test_pediatric_hfe_2026_10_13.py`, `tests/unit/test_pediatric_models.py`, `tests/unit/test_pediatric_param_research_2026_10_12.py`, `tests/unit/test_pediatric_registry.py`, `tests/unit/test_pediatric_registry_fresh.py`, `tests/unit/test_pediatric_registry_gene_lists_whole_e340.py`, `tests/unit/test_pediatric_registry_values.py`, `tests/unit/test_pediatric_round3_2026_10_09.py`, `tests/unit/test_pediatric_wave1_2026_10_12.py`, `tests/unit/test_pediatric_wiring_flag.py`, `tests/unit/test_peds_family_demo.py`, `tests/unit/test_read_scan_row_carries_its_estimate_d_a_112.py`, `tests/unit/test_reader_text_american.py`, `tests/unit/test_research_grade.py`, `tests/unit/test_research_grade_wording_a10.py`, `tests/unit/test_research_rows_parity.py`, `tests/unit/test_review_fixes_2026_10_15.py`, `tests/unit/test_second_tier_p25.py`, `tests/unit/test_smn_calls.py`.
 
-Naming it among 3 or more topics: `tests/unit/test_abca3_condition_evidence.py`, `tests/unit/test_adapters_alport.py`, `tests/unit/test_additivity_guard_2026_10_08.py`, `tests/unit/test_commercial_cost_e6.py`, `tests/unit/test_lynch_published_value.py`, `tests/unit/test_msud_lifetime_cost_rebuilt_from_bessey_supplement.py`, `tests/unit/test_partner_v2.py`, `tests/unit/test_pediatric_carrier_values.py`, `tests/unit/test_pediatric_unwired_rows_shown_m02_m06.py`, `tests/unit/test_pgx_simvastatin_voriconazole_cards_match_cpic.py`, `tests/unit/test_projected_value.py`, `tests/unit/test_public_export.py`, `tests/unit/test_public_research_sheets.py`, `tests/unit/test_reproductive_risk_costs.py`, `tests/unit/test_research_payload_and_stage.py`.
+Naming it among 3 or more topics: `tests/unit/test_abca3_condition_evidence.py`, `tests/unit/test_adapters_alport.py`, `tests/unit/test_additivity_guard_2026_10_08.py`, `tests/unit/test_commercial_cost_e6.py`, `tests/unit/test_evidence_packs_wave2.py`, `tests/unit/test_lynch_published_value.py`, `tests/unit/test_msud_lifetime_cost_rebuilt_from_bessey_supplement.py`, `tests/unit/test_partner_v2.py`, `tests/unit/test_pediatric_carrier_values.py`, `tests/unit/test_pediatric_unwired_rows_shown_m02_m06.py`, `tests/unit/test_pgx_simvastatin_voriconazole_cards_match_cpic.py`, `tests/unit/test_projected_value.py`, `tests/unit/test_public_export.py`, `tests/unit/test_public_research_sheets.py`, `tests/unit/test_reproductive_risk_costs.py`, `tests/unit/test_research_payload_and_stage.py`.
 
 ## Decisions
 
@@ -155,7 +160,7 @@ Naming it among 3 or more topics: `tests/unit/test_abca3_condition_evidence.py`,
 - [D-030](../decisions.md#d-030) (2026-11-02): Keep Wilson's price basis: the observed US claims means (zinc $1,575 a year, PMID 41718944; pediatric transplant $150,836, PMID 38535617), not a brand zinc list price, which overstates what payers pay for a mostly generic drug; the brand-zinc figure stays shown as a sensitivity.
 - [D-032](../decisions.md#d-032) (2026-11-02): Keep TSC's QALYs per drug-resistant epilepsy avoided as a proxy, 2.99 (Zollner 2021), as D-018 set it
 - [D-038](../decisions.md#d-038) (2026-11-06): State every dollar in 2026 US dollars.
-- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23)): 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-18 `econ/research/pediatric_models.py` (`_research_2026_10_18`)
+- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-13 `econ/research/pediatric_models.py` (`_research_step4`); 2026-10-18 `econ/research/pediatric_models.py` (`_research_2026_10_18`)
 
 ## Sources
 
@@ -1032,6 +1037,7 @@ Cited only inside the other definitions that name the topic, each with the defin
 - [PMID 21811307](../../SOURCES.md#pmid-21811307) (Sugarman 2012, Eur J Hum Genet): `inputs` in [`econ/program/newborn_sma.py`](../econ-program.md#econ-program-newborn_sma)
 - [PMID 23166334](../../SOURCES.md#pmid-23166334) (Wambach 2012, Pediatrics): `_WAMBACH_2012` in [`econ/pathways/reproductive/reproductive_information.py`](../econ-pathways.md#econ-pathways-reproductive-reproductive_information)
 - [PMID 25213034](../../SOURCES.md#pmid-25213034): `PAPERS` in [`econ/program/newborn_cf.py`](../econ-program.md#econ-program-newborn_cf)
+- [PMID 26014595](../../SOURCES.md#pmid-26014595) (Rehm 2015, N Engl J Med): `ASSETS` in [`core/data_licence.py`](../core.md#core-data_licence)
 - [PMID 29149772](../../SOURCES.md#pmid-29149772): `inputs` in [`econ/program/newborn_sma.py`](../econ-program.md#econ-program-newborn_sma)
 - [PMID 29391017](../../SOURCES.md#pmid-29391017) (Kwon 2018, Orphanet J Rare Dis): `WORKLOAD` in [`econ/program/newborn_fp.py`](../econ-program.md#econ-program-newborn_fp)
 - [PMID 30309370](../../SOURCES.md#pmid-30309370): `PAPERS` in [`econ/program/newborn_xald.py`](../econ-program.md#econ-program-newborn_xald)
@@ -1049,11 +1055,12 @@ Cited only inside the other definitions that name the topic, each with the defin
 - [PMID 36789890](../../SOURCES.md#pmid-36789890) (Schofield 2023, Genet Med): `PAH_RECORD` in [`econ/pathways/reproductive/reproductive_canonical.py`](../econ-pathways.md#econ-pathways-reproductive-reproductive_canonical)
 - [PMID 37222861](../../SOURCES.md#pmid-37222861): `PAPERS` in [`econ/program/newborn_sma.py`](../econ-program.md#econ-program-newborn_sma)
 - [PMID 37656460](../../SOURCES.md#pmid-37656460) (Chen 2023, JAMA Netw Open): `PAPERS` in [`econ/program/newborn_iem.py`](../econ-program.md#econ-program-newborn_iem); `CIS_PHASE_NOTE` in [`risk/clinical_variants.py`](../risk.md#risk-clinical_variants)
+- [PMID 39404758](../../SOURCES.md#pmid-39404758) (2025, Genet Med): `ASSETS` in [`core/data_licence.py`](../core.md#core-data_licence)
 - [PMID 39449358](../../SOURCES.md#pmid-39449358): `PAPERS` in [`econ/program/newborn_iem.py`](../econ-program.md#econ-program-newborn_iem)
 - [PMID 40700045](../../SOURCES.md#pmid-40700045): `PAPERS` in [`econ/program/newborn_xald.py`](../econ-program.md#econ-program-newborn_xald)
 - [PMID 41290032](../../SOURCES.md#pmid-41290032) (Faour 2025, Br J Clin Pharmacol): `AVERTED_OUTCOMES` in [`econ/pathways/reproductive/reproductive_value.py`](../econ-pathways.md#econ-pathways-reproductive-reproductive_value)
 - [PMID 42233939](../../SOURCES.md#pmid-42233939) (Chiang 2026, Value Health Reg Issues): `AVERTED_OUTCOMES` in [`econ/pathways/reproductive/reproductive_value.py`](../econ-pathways.md#econ-pathways-reproductive-reproductive_value)
-- Also: 26 DOIs; 1 PMC article; datasets: CPIC guidelines; 30 web sites
+- Also: 26 DOIs; 1 PMC article; datasets: CPIC guidelines; 35 web sites
 
 ## Equations
 

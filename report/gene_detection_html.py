@@ -16,6 +16,7 @@ from __future__ import annotations
 import html as _html
 
 from report import evidence_context as _ev
+from report import mave_context as _mv
 from risk.clinical_variants import CIS_PHASE_NOTE
 from risk.gene_detection.detect import READ_BACKED
 
@@ -233,7 +234,7 @@ def with_economics(res: dict | None, clinvar_genes=()) -> dict | None:
     return {**res, "conditions": {k: {**c, "economics": disp.get(k)} for k, c in (res.get("conditions") or {}).items()}}
 
 
-def _condition_block(c: dict, multi: bool) -> str:
+def _condition_block(c: dict, multi: bool, build: str | None = None) -> str:
     style_key = c["status"]
     if c["status"] == "genotype_detected" and c.get("headline_state") == "affected":
         style_key = "pathogenic_detected"
@@ -258,7 +259,8 @@ def _condition_block(c: dict, multi: bool) -> str:
     table = ""
     if rows:
         table += (f'<p style="margin:10px 0 4px;color:#41505f"><strong>{len(rows)}</strong> variant{"s" if len(rows) != 1 else ""} '
-                  f'to look at, strongest first.</p>' + _attention_table(rows, multi and len(c["genes"]) > 1))
+                  f'to look at, strongest first.</p>' + _attention_table(rows, multi and len(c["genes"]) > 1)
+                  + _ev.variant_context_html(rows))                  # CIViC and regional-constraint context for each pathogenic row; "" unless an optional pack is installed
     elif c["status"] in ("none_detected", "small_variants_only"):
         table += (f'<p style="color:#5b6673;margin:8px 0">{c["n_variants"]} small variant{"s" if c["n_variants"] != 1 else ""} '
                   f'read in {_e(", ".join(c["genes"]))}; none needs attention.</p>')
@@ -270,6 +272,7 @@ def _condition_block(c: dict, multi: bool) -> str:
         table += (f'<p style="color:#8a94a3;font-size:.85em;margin:6px 0">A further {n_deep} intronic variant{"s" if n_deep != 1 else ""}, '
                   f'more than 50 bases from any exon and benign or unclassified in ClinVar, {"are" if n_deep != 1 else "is"} not listed here; '
                   f'{"they are" if n_deep != 1 else "it is"} in the gene_detection.json file saved beside this report.</p>')
+    table += _mv.condition_html(c, build)          # experimental functional-assay scores for the listed variants; "" unless the optional MaveDB pack is installed and holds one
     legacy = any(r.get("legacy_exon") for r in rows + other)
     notes = [f"Transcript {_e(', '.join(f'{g} {t}' for g, t in c['transcripts'].items()))} (the standard MANE Select transcript)."]
     notes.extend(_ev.transcript_notes(c["transcripts"]))      # how each transcript compares with the installed MANE release; nothing unless that pack is installed
@@ -368,7 +371,9 @@ def build_gene_detection_html(res: dict | None) -> str:
     if res.get("snapshot_stale"):
         stale_note += (" The ClinVar records behind this section are more than three months old; rebuild them with "
                       "tools/build_gene_detection_data.py before relying on a negative.")
-    blocks = "".join(_collapse(_condition_block(c, multi), c) if multi and c["status"] in ("none_detected", "small_variants_only") else _condition_block(c, multi) for c in conds)
+    build = res.get("build")
+    blocks = "".join(_collapse(_condition_block(c, multi, build), c) if multi and c["status"] in ("none_detected", "small_variants_only") else _condition_block(c, multi, build)
+                     for c in conds)
     return f"""
 <section class="clinvar-section" id="condition-detection">
 <style>#condition-detection .gd-table th,#condition-detection .gd-table td{{padding:6px 9px 6px 0;vertical-align:top;

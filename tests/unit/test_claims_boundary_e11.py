@@ -21,7 +21,7 @@ from core import report_modes as modes
 from tools.audit.partner_disclosure_scan import scan_commercial_claims
 
 ROOT = Path(__file__).resolve().parents[2]
-DOCUMENTS = ("README.md", "GLOSSARY.md", "docs/USAGE.md", "docs/REPORT_MODES.md", "docs/PARTNER_API.md", "docs/LOCAL_WEB.md", "docs/INTENDED_USE.md", "docs/LIMITATIONS.md", "docs/DATA_HANDLING.md", "docs/ACCESSIBILITY.md", "docs/CHECKING_AN_INSTALL.md", "docs/PILOT_PROTOCOL.md", "docs/VERIFICATION_STATUS.md")
+DOCUMENTS = ("README.md", "docs/OVERVIEW.md", "GLOSSARY.md", "docs/USAGE.md", "docs/REPORT_MODES.md", "docs/PARTNER_API.md", "docs/LOCAL_WEB.md", "docs/INTENDED_USE.md", "docs/LIMITATIONS.md", "docs/DATA_HANDLING.md", "docs/ACCESSIBILITY.md", "docs/CHECKING_AN_INSTALL.md", "docs/PILOT_PROTOCOL.md", "docs/VERIFICATION_STATUS.md")
 
 #: the words that make a claim of grade, compliance, certification or validation
 CLAIM_WORDS = re.compile(r"\b(?:clinical[- ]grade|HIPAA|SOC ?2|HITRUST|certified|validated|proven|accredited|FDA)\b", re.I)

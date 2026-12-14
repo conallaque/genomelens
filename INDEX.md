@@ -39,13 +39,13 @@ Module counts below are files that hold code (packages' `__init__.py` and the al
 
 | Package | Layer | Modules | What it holds |
 |---|---|---:|---|
-| `core/` | L0 foundation | 132 | Genome input, build detection, QC, loci, identity, provenance, privacy, citations |
+| `core/` | L0 foundation | 133 | Genome input, build detection, QC, loci, identity, provenance, privacy, citations |
 | `risk/` | L1 analysis | 61 | ClinVar variants, carrier status, polygenic scores, PheWAS, gene detection |
 | `pgx/` | L1 analysis | 22 | CPIC/DPWG star alleles and phenotypes, medication review, PharmGKB, top drugs |
 | `wellness/` | L1 analysis | 42 | Nutrition, exercise, supplements, bloodwork, gut, detox, longevity panels |
 | `ancestry/` | L1 analysis | 19 | Y and mt haplogroups, admixture, local and deep ancestry |
-| `econ/` | L2 economics | 228 | Health-economics engine, one subpackage per job (`econ/README.md`): parameters, methods, pathways by clinical area, qualification, value of information, totals. Half the modules are research or audit code that does not run in a report |
-| `report/` | L3 presentation | 85 | HTML assembly: `assemble.py`, section builders in `pages/`, helpers in `components/`, payload, validation |
+| `econ/` | L2 economics | 230 | Health-economics engine, one subpackage per job (`econ/README.md`): parameters, methods, pathways by clinical area, qualification, value of information, totals. Half the modules are research or audit code that does not run in a report |
+| `report/` | L3 presentation | 87 | HTML assembly: `assemble.py`, section builders in `pages/`, helpers in `components/`, payload, validation |
 | `interpret/` | L3 presentation | 21 | Local-model interpretation: the batched engine, and `legacy/` (the per-category and per-module path the main report uses) |
 | `pipeline/` | L4 orchestration | 33 | One run as 28 ordered stages (`ARCHITECTURE.md` section 3) |
 
@@ -53,9 +53,9 @@ Module counts below are files that hold code (packages' `__init__.py` and the al
 
 | Path | What it holds |
 |---|---|
-| `tools/` | 251 modules in groups (`builders/`, `audit/`, `dev/`, `release/`, `demo/`, `benchmark/`, `research/`, `run/`); `python genomelens.py tools` lists them. Old `tools/<name>.py` paths are aliases |
+| `tools/` | 252 modules in groups (`builders/`, `audit/`, `dev/`, `release/`, `demo/`, `benchmark/`, `research/`, `run/`); `python genomelens.py tools` lists them. Old `tools/<name>.py` paths are aliases |
 | `scripts/` | Sample builders, CPIC refresh, a personal-run shell helper |
-| `tests/` | 1239 test files (`tests/README.md` gives the test count and measured time): `unit/` (1167 files, flat), `fixtures/`, `registry/`, `lifetime/`, `snapshots/`, `survival/`, `golden/` |
+| `tests/` | 1248 test files (`tests/README.md` gives the test count and measured time): `unit/` (1176 files, flat), `fixtures/`, `registry/`, `lifetime/`, `snapshots/`, `survival/`, `golden/` |
 | `validation/` | Freeze and parity records; `production_reachability.json` (which modules run in production) |
 | `docs/` | Methods and reference docs, `evidence/` audits and ledgers, `research/` dossiers, `routes/` product route records, `samples/`, `public_demo/`, `hor-pgx-deep-dive/` |
 | `data/` | Shipped reference data and JSON registries; [`data/SNP_DATABASE.md`](data/SNP_DATABASE.md) describes the curated variant catalog and `data/PROVENANCE.md` where each file came from |

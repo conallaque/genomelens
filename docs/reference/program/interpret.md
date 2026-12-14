@@ -334,7 +334,7 @@ Constants: <a id="interpret-run--FLAG_ENV"></a>`FLAG_ENV`, <a id="interpret-run-
 - **Used by** (4): [`pipeline/common.py`](pipeline.md#pipeline-common) (`FLAG_ENV`, `batched_interpretation_enabled`, `run_batched_interpretation`); [`pipeline/stages/documents.py`](pipeline.md#pipeline-stages-documents) (`batched_interpretation_enabled`); [`pipeline/stages/interpretation.py`](pipeline.md#pipeline-stages-interpretation) (`FLAG_ENV`, `batched_interpretation_enabled`, `run_batched_interpretation`); [`tools/benchmark/batched_parity_gate.py`](tools-benchmark.md#tools-benchmark-batched_parity_gate) (`ACCEPTED_STATES`, `LEGACY_PARITY`)
 - **Tests that import it** (6): `tests/unit/test_batched_parity_gate.py`, `tests/unit/test_batched_sink_and_completeness.py`, `tests/unit/test_interpretation_integration.py`, `tests/unit/test_interpretation_parity.py`, `tests/unit/test_module_notes_batched.py`, `tests/unit/test_presence_claim_authority.py`
 - **In a run:** makes `interp_result` (stage 19); receives `blood_type_result`, `carrier_result`, `deep_ancestry_result`, `environmental_optimization_result`, `hla_result`, `interactions_result`, `neurochemistry_result`, `output_path`, `pgx_result`, `polygenic_traits_result`, `prs_result`, `tier1_results`
-- **Decisions:** dated owner decisions in its comments ([log](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23)): 2026-11-27 (`module level`)
+- **Decisions:** dated owner decisions in its comments ([log](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-11-27 (`module level`)
 
 <a id="interpret-runstore"></a>
 

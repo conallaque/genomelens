@@ -28,7 +28,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 
 <!-- BEGIN GENERATED: module table -->
 
-250 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 82 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+251 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 82 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
@@ -87,7 +87,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `benchmark/public_truth_scoreboard.py` | 481 | script (run directly) | The final scoreboard: GenomeLens and PharmCAT on the three public-truth sets, the same rules for both (lane E, T1, 2026-12-05). |
 | `benchmark/public_truth_smn.py` | 88 | script (run directly) | The program's SMN1/SMN2 call on the GeT-RM SMN reference genomes in 1000 Genomes 30x (lane E, T1, 2026-12-04). |
 | `benchmark/public_truth_split.py` | 106 | script (run directly) | The development / held-out split of the GeT-RM samples, frozen by a hash (lane E, T1, 2026-12-04; owner request). |
-| `benchmark/public_truth_tiers_doc.py` | 149 | script (run directly) | Write validation/public_truth/pharmcat_concordance.md from validation/public_truth/results/tier_concordance.json (every number is read, none |
+| `benchmark/public_truth_tiers_doc.py` | 161 | script (run directly) | Write validation/public_truth/pharmcat_concordance.md from validation/public_truth/results/tier_concordance.json (every number is read, none |
 | `benchmark/public_truth_y.py` | 88 | script (run directly) | The GRCh38 (whole-genome) Y path against the published 1000 Genomes Y haplogroups (lane E, T1, 2026-12-04). |
 | `benchmark/sex_karyotype_gvcf.py` | 56 | script (run directly) | Read the sex-chromosome copy number of a PUBLIC genome from its gVCF depth and record it (RC9, 2026-12-04). PUBLIC DATA ONLY. |
 | `benchmark/summarize_cancer_scores.py` | 42 | script (run directly) | Summarize the RC8 cancer panels scored on one PUBLIC genome into `validation/cancer_scores_<sample>_<date>.json` (RC8 batch 2, 2026-12-03).  |
@@ -153,6 +153,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `builders/build_hla_tag_performance.py` | 56 | script (run directly) | Build data/hla_tag_performance.json: how well four HLA tag SNPs find their allele, by ancestry, measured against public truth (RC9, 2026-12- |
 | `builders/build_intelligence_markers.py` | 470 | script (run directly) | Build data/intelligence_markers.json: the genes behind the report's "Biological intelligence markers" section. |
 | `builders/build_kgp_pca_panel.py` | 401 | script (run directly) | Build the ancestry reference panel (`reference/ancestry/kgp_pca_panel.npz`) from the PGS Catalog's 1000 Genomes reference panel (X1, 2026-11 |
+| `builders/build_mavedb_pack.py` | 342 | script (run directly) | Build the optional MaveDB assay-score pack (`reference/mavedb/`) from MaveDB's public API. `python setup.py --mavedb` runs it. |
 | `builders/build_mt_reference.py` | 202 | script (run directly) | Build the canonical rCRS reference-base registry for GenomeLens' mtDNA loci. |
 | `builders/build_nhanes_lipid_prior.py` | 173 | script (run directly) | Rebuild the NHANES lipid predictive-distribution artifact from official files. |
 | `builders/build_paralog_sites.py` | 114 | script (run directly) | Find the sites where a gene and its paralog differ, from the reference alone (B21, 2026-11-27): the reference-derived part of data/paralog_s |
@@ -174,7 +175,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `builders/build_roh_backbone_grch37.py` | 77 | script (run directly) | Build the GRCh37 ROH marker backbone, `data/roh_backbone_grch37/` (RC9, 2026-12-05, ledger E-796). |
 | `builders/build_rsid_coordinates.py` | 308 | script (run directly) | Build the canonical GRCh38 rsID coordinate registry from dbSNP. |
 | `builders/build_site_haplotypes.py` | 148 | script (run directly) | Build data/pgx_haplotypes/<gene>_site_haplotypes.json: which defining sites of a star-allele gene sit together on one chromosome in a public |
-| `builders/build_sprime_archaic.py` | 384 | script (run directly) | Build the optional archaic-ancestry table from the published Sprime calls (Browning et al. 2018). Optional pack, local only. |
+| `builders/build_sprime_archaic.py` | 479 | script (run directly) | Build the optional archaic-ancestry table from the published Sprime calls (Browning et al. 2018). Optional pack, local only. |
 | `builders/build_urologic_conditions.py` | 310 | script (run directly) | Build the urologic conditions of the gene-detection registry from the authored readings and the urologic evidence table. |
 | `builders/build_urologic_hpo.py` | 154 | script (run directly) | Build data/urologic/hpo.json from a downloaded HPO obo release. |
 | `builders/build_y_reference_bases.py` | 140 | script (run directly) | Build the sidecar of chrY reference bases that differ from the Y table's own ancestral allele, for GRCh38 (D8c, 2026-11-24) or GRCh37 (D8d,  |
@@ -240,7 +241,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `dev/phenoage_mutation_gate.py` | 66 | script (run directly) | Break each PhenoAge guard; a test must fail. Restores after each. |
 | `dev/pipeline_source.py` | 26 | script (run directly) | The pipeline's source, in run order, for tests that check the pipeline's text or syntax tree. |
 | `dev/print_overflow.py` | 129 | script (run directly) | Which tables, and which other boxes, are wider than the printable width of the report's PDF. |
-| `dev/privacy_guard.py` | 193 | script (run directly) | Refuse to commit personal medical, genomic or runtime material. |
+| `dev/privacy_guard.py` | 192 | script (run directly) | Refuse to commit personal medical, genomic or runtime material. |
 | `dev/production_reachability.py` | 276 | script (run directly) | Compute production reachability and check the declared map against it. |
 | `dev/program_index.py` | 1,453 | script (run directly) | The program index: where every part of the program lives and what connects to it, generated from the code. |
 | `dev/reproductive_doc_examples.py` | 84 | script (run directly) | Writes the worked example of the ROH panel value (C.2.7 of `docs/reference/models/reproductive-voi-wellness.md`) from the code, so it cannot |
@@ -263,7 +264,7 @@ Standalone tools, grouped by purpose. List them with `python genomelens.py tools
 | `docs/fetch_vendor.py` | 96 | script (run directly) | Download the two npm packages the documentation site ships inside itself, and check them (milestone C14, 2026-11-23). |
 | `docs/generated.py` | 127 | script (run directly) | The two reference pages the site generates from the code instead of copying from a document (milestone C14, 2026-11-23). |
 | `docs/markdown_prep.py` | 184 | script (run directly) | Make one repository document ready for the documentation site: its links, its lists and its images. |
-| `docs/pages.py` | 95 | script (run directly) | Which documents the documentation site carries, where each goes, and who may read each (milestone C14, 2026-11-23). |
+| `docs/pages.py` | 96 | script (run directly) | Which documents the documentation site carries, where each goes, and who may read each (milestone C14, 2026-11-23). |
 | `release/build_case_result.py` | 159 | script (run directly) | Build case results (HTML, JSON and optionally PDF) from structured records. |
 | `release/build_newborn_iem_model.py` | 51 | script (run directly) | Write the newborn-screening model's page and its CSV (D1, 2026-11-28). |
 | `release/build_program_view.py` | 58 | script (run directly) | Write the program view's page and its CSV for a plan's own inputs (A43, 2026-11-28). |

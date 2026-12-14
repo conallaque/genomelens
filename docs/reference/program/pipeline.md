@@ -32,7 +32,7 @@ Orchestration: one run as ordered stages (layer L4). 34 modules.
 | [`pipeline/stages/panels.py`](#pipeline-stages-panels) | Stage 11 of 29: metals, detox, urologic, gut, deep ancestry, ancient DNA, blood type, neurochemistry, addiction, traits, environment. |
 | [`pipeline/stages/personal_results.py`](#pipeline-stages-personal_results) | Stage 20 of 29: life-stage playbook, per-finding verdicts, personal economics, keratoconus, allergy. |
 | [`pipeline/stages/reads.py`](#pipeline-stages-reads) | Stage 3 of 29: attach BAM/CRAM; CYP2D6, HLA, repeat expansions, mitochondrial DNA, clonal hematopoiesis and SMN1/SMN2 from the reads. |
-| [`pipeline/stages/render.py`](#pipeline-stages-render) | Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its text before it is written. |
+| [`pipeline/stages/render.py`](#pipeline-stages-render) | Stage 22 of 29: the main HTML report; then the supplement section, the CIViC evidence section (when that optional pack is installed), the batched interpretation and the reader-text pass are edited into its text before it is written. |
 | [`pipeline/stages/research_economics.py`](#pipeline-stages-research_economics) | Stage 21 of 29: research models and the model audit, shown beside their reasons and never in a total or headline; partner records. |
 | [`pipeline/stages/separate_arms.py`](#pipeline-stages-separate_arms) | Stage 16 of 29: separate-arm valuation (reproductive and other non-personal arms). |
 | [`pipeline/stages/setup.py`](#pipeline-stages-setup) | Stage 1 of 29: privacy classification, local-model check, retry mode and argument validation. |
@@ -420,14 +420,16 @@ Private: `_identity_line`, `_karyotype_of`.
 
 ### `pipeline/stages/render.py`
 
-Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its text before it is written. Runs in: production. Topics: [keratoconus](features/keratoconus.md), [reproductive](features/reproductive.md).
+Stage 22 of 29: the main HTML report; then the supplement section, the CIViC evidence section (when that optional pack is installed), the batched interpretation and the reader-text pass are edited into its text before it is written. Runs in: production. Topics: [keratoconus](features/keratoconus.md), [reproductive](features/reproductive.md).
 
 | Name | Kind | Takes | What it does (first docstring sentence) |
 |---|---|---|---|
-| <a id="pipeline-stages-render--run"></a>`run` | function | `ctx` | Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its text before it is written. |
+| <a id="pipeline-stages-render--run"></a>`run` | function | `ctx` | Stage 22 of 29: the main HTML report; then the supplement section, the CIViC evidence section (when that optional pack is installed), the batched interpretation and the reader-text pass are edited into its text before it is written. |
+
+Private: `_with_civic_section`, `_with_civic_drug_actions`, `_read_scan_values`.
 
 - **Used by** (1): [`pipeline/__init__.py`](pipeline.md#pipeline) (`run`)
-- **Tests that import it** (1): `tests/unit/test_report_modes_e6.py`
+- **Tests that import it** (3): `tests/unit/test_civic_drug_action_econ.py`, `tests/unit/test_evidence_packs_wave2.py`, `tests/unit/test_report_modes_e6.py`
 - **In a run:** pipeline stage 22; makes `econ_gate_errors`, `read_scan_values` (stage 22)
 - **Decisions:** logged for it: [D-041](decisions.md#d-041)
 
@@ -442,12 +444,12 @@ Stage 21 of 29: research models and the model audit, shown beside their reasons 
 | <a id="pipeline-stages-research_economics--LAB_KEYS"></a>`LAB_KEYS` | constant |  | the measured markers the research models may read (None where not drawn): the lab keys stage 18 passes to the value-of-information module, with eGFR and hemoglobin, which it passes apart or not at all |
 | <a id="pipeline-stages-research_economics--run"></a>`run` | function | `ctx` | Stage 21 of 29: research models and the model audit, shown beside their reasons and never in a total or headline; partner records. |
 
-Private: `_age`, `_clinical_state`, `_facts`, `_failed`.
+Private: `_age`, `_clinical_state`, `_facts`, `_with_roh_family_planning`, `_with_civic_drug_actions`, `_failed`.
 
 - **Used by** (1): [`pipeline/__init__.py`](pipeline.md#pipeline) (`run`)
-- **Tests that import it** (2): `tests/unit/test_adapters_partner.py`, `tests/unit/test_research_payload_and_stage.py`
+- **Tests that import it** (4): `tests/unit/test_adapters_partner.py`, `tests/unit/test_civic_drug_action_econ.py`, `tests/unit/test_research_payload_and_stage.py`, `tests/unit/test_roh_family_planning_value_wave3.py`
 - **In a run:** pipeline stage 21; makes `partner_artifacts`, `research_econ_result` (stage 21)
-- **Decisions:** logged for it: [D-044](decisions.md#d-044)
+- **Decisions:** logged for it: [D-044](decisions.md#d-044); dated owner decisions in its comments ([log](../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-12-13 (`_with_roh_family_planning`)
 
 <a id="pipeline-stages-separate_arms"></a>
 

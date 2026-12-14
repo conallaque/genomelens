@@ -24,7 +24,7 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1001/jama.2016.11139 | 1 | `econ/parameters/params.py` (_REGISTRY) |
 | 10.1001/jama.2016.12195 | 3 | `data/pediatric_registry/citations.json` (pubmed.27623463.doi); `docs/samples/econ-payload-sample.json` (modeled_total.structure[].citation); `econ/parameters/params.py` (_REGISTRY) |
 | 10.1001/jama.2017.11469 | 1 | `econ/parameters/curated_field_sources.py` (_GIFT) |
-| 10.1001/jama.2017.7112 | 1 | `econ/parameters/params.py` (_REGISTRY) |
+| 10.1001/jama.2017.7112 | 2 | `econ/parameters/params.py` (_REGISTRY); `econ/research/drug_action_econ.py` (_KUCHENBAECKER) |
 | 10.1001/jama.2018.21442 | 1 | `econ/parameters/params.py` (_REGISTRY) |
 | 10.1001/jama.2019.21782 | 1 | `docs/evidence/OPPORTUNITY-PRS-STRATIFICATION.md` (5.1 The two head-to-head studies, in full) |
 | 10.1001/jama.2019.22241 | 1 | `docs/evidence/OPPORTUNITY-PRS-STRATIFICATION.md` (5.1 The two head-to-head studies, in full) |
@@ -327,6 +327,7 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1007/s10545-017-0098-3 | 1 | `data/pediatric_registry/citations.json` (pubmed.29143201.doi) |
 | 10.1007/s10545-018-0245-5 | 1 | `data/pediatric_registry/citations.json` (pubmed.30194637.doi) |
 | 10.1007/s10549-018-5027-0 | 4 | `cpic_data/PA166181721.json` (citations[].crossReferences[].resourceId); `cpic_data/PA166181721.json` (guideline.literature[].crossReferences[].resourceId); `cpic_data/guidelineAnnotations.json/PA166181721.json` (citations[].crossReferences[].resourceId); `cpic_data/guidelineAnnotations.json/PA166181721.json` (guideline.literature[].crossReferences[].resourceId) |
+| 10.1007/s10549-025-07618-5 | 1 | `econ/research/drug_action_econ.py` (_BRCA_TESTING) |
 | 10.1007/s10557-005-5686-z | 1 | `econ/parameters/curated_field_sources.py` (PGX_FIELD_SOURCES) |
 | 10.1007/s10689-010-9368-z | 2 | `data/pediatric_registry/citations.json` (pubmed.20658357.doi); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.uptake.entries[].source) |
 | 10.1007/s10689-014-9724-5 | 2 | `data/pediatric_registry/citations.json` (pubmed.24838933.doi); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.usual_care_detection_age.entries[].source) |
@@ -437,7 +438,7 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1016/j.cca.2020.08.027 | 1 | `data/pediatric_registry/citations.json` (pubmed.32828733.doi) |
 | 10.1016/j.cca.2022.12.011 | 1 | `data/pediatric_registry/citations.json` (pubmed.36529270.doi) |
 | 10.1016/j.cell.2013.10.022 | 1 | `report/pages/ancient_dna.py` (SOURCES) |
-| 10.1016/j.cell.2018.02.031 | 5 | `README.md` (Optional Scientific Integrations: archaic-segment markers (Sprime)); `THIRD_PARTY_NOTICES.md` (3. Notices you must keep (Sections 1.11, 8.1 and 8.6)); `core/data_licence.py` (ASSETS); `tools/builders/build_sprime_archaic.py` (CITATION); `tools/builders/build_sprime_archaic.py` (module) |
+| 10.1016/j.cell.2018.02.031 | 5 | `THIRD_PARTY_NOTICES.md` (3. Notices you must keep (Sections 1.11, 8.1 and 8.6)); `core/data_licence.py` (ASSETS); `docs/OVERVIEW.md` (Optional Scientific Integrations: archaic-segment markers (Sprime)); `tools/builders/build_sprime_archaic.py` (CITATION); `tools/builders/build_sprime_archaic.py` (module) |
 | 10.1016/j.cell.2019.03.028 | 1 | `data/provenance/pgs_licenses.json` (scores.PGS000027.doi) |
 | 10.1016/j.cell.2022.11.024 | 1 | `report/pages/ancient_dna.py` (SOURCES) |
 | 10.1016/j.celrep.2015.02.005 | 3 | `docs/evidence/chip/CHIP-DEFINITION-AND-LIMITS.md` (2. Age); `docs/evidence/chip/CHIP-DRIVER-GENES.json` (genes[].rules[].sources[]); `docs/evidence/chip/CHIP-DRIVER-GENES.json` (rule_sets.C_McKerrell2015_table1_hotspot_codons.source) |
@@ -714,6 +715,7 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1016/j.yebeh.2019.01.045 | 3 | `data/pediatric_registry/citations.json` (pubmed.30831405.doi); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.downstream_costs.source); `data/pediatric_registry/registry.json` (conditions[].calculation.inputs.downstream_costs.source) |
 | 10.1016/j.yebeh.2020.107494 | 3 | `data/pediatric_registry/citations.json` (pubmed.33181900.doi); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.downstream_costs.source); `data/pediatric_registry/registry.json` (conditions[].calculation.inputs.downstream_costs.source) |
 | 10.1016/j.ygeno.2025.111055 | 1 | `data/allergy/registry.json` (entries[].sources[].doi) |
+| 10.1016/j.ygyno.2020.08.013 | 1 | `econ/research/drug_action_econ.py` (_OLAPARIB_CEA) |
 | 10.1016/j.ymgme.2005.11.010 | 1 | `data/pediatric_registry/citations.json` (pubmed.16406649.doi) |
 | 10.1016/j.ymgme.2008.05.003 | 1 | `data/pediatric_registry/citations.json` (pubmed.18541450.doi) |
 | 10.1016/j.ymgme.2008.12.009 | 1 | `data/pediatric_registry/citations.json` (pubmed.19157943.doi) |
@@ -1293,6 +1295,7 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1101/2023.04.06.535944 | 1 | `report/pages/ancient_dna.py` (SOURCES) |
 | 10.1101/2023.05.12.23289807 | 1 | `data/pediatric_registry/citations.json` (pubmed.37214872.doi) |
 | 10.1101/2023.10.26.23297627 | 1 | `data/pediatric_registry/citations.json` (pubmed.37986861.doi) |
+| 10.1101/2024.04.11.588920 | 2 | `core/data_licence.py` (ASSETS); `core/evidence_packs.py` (CITATIONS) |
 | 10.1101/2024.07.23.24310892 | 1 | `docs/evidence/OPPORTUNITY-WGS-PGX.md` (1. CYP2D6 structural variation) |
 | 10.1101/2025.02.26.25322940 | 1 | `data/pediatric_registry/citations.json` (pubmed.40061354.doi) |
 | 10.1101/703405 | 1 | `report/pages/ancient_dna.py` (SOURCES) |
@@ -1715,6 +1718,8 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1186/s13023-026-04471-7 | 1 | `data/pediatric_registry/citations.json` (pubmed.42399951.doi) |
 | 10.1186/s13023-026-04501-4 | 2 | `data/pediatric_registry/citations.json` (pubmed.42477790.doi); `data/pediatric_registry/registry.json` (conditions[].calculation.input_research.inputs.birth_prevalence_genotype.entries[].source) |
 | 10.1186/s13023-026-04620-y | 1 | `data/pediatric_registry/citations.json` (pubmed.42834411.doi) |
+| 10.1186/s13059-019-1845-6 | 2 | `THIRD_PARTY_NOTICES.md` (3. Notices you must keep (Sections 1.11, 8.1 and 8.6)); `docs/OVERVIEW.md` (Optional Scientific Integrations: experimental assay scores (MaveDB)) |
+| 10.1186/s13059-025-03476-y | 2 | `THIRD_PARTY_NOTICES.md` (3. Notices you must keep (Sections 1.11, 8.1 and 8.6)); `docs/OVERVIEW.md` (Optional Scientific Integrations: experimental assay scores (MaveDB)) |
 | 10.1186/s13073-025-01454-4 | 10 | `data/repeat/repeat_rules.json` (rules.ATXN3.source); `data/repeat/repeat_rules.json` (rules.CBL.source); `data/repeat/repeat_rules.json` (rules.GIPC1.source); `data/repeat/repeat_rules.json` (rules.GLS.source); `data/repeat/repeat_rules.json` (rules.NOP56.source); `data/repeat/repeat_rules.json` (rules.NOTCH2NL.source); `data/repeat/repeat_rules.json` (rules.PPP2R2B.source); `data/repeat/repeat_rules.json` (rules.TCF4.source); and 2 more |
 | 10.1186/s13578-016-0120-8 | 1 | `data/allergy/registry.json` (entries[].sources[].doi) |
 | 10.1186/s13601-019-0247-x | 1 | `data/allergy/registry.json` (entries[].sources[].doi) |
@@ -1860,7 +1865,7 @@ A DOI that belongs to a PMID is also on that PMID's entry.
 | 10.1681/asn.v114649 | 2 | `data/evidence/pathway_evidence.json` (sources[].doi); `docs/pathways/EVIDENCE_LEDGER.md` (JAIS2000 — Jais JP et al. J Am Soc Nephrol 2000;11:649-657) |
 | 10.17161/2tmg0f25 | 1 | `docs/evidence/repeats/STRCHIVE-SUBSET.json` (loci[].references[]) |
 | 10.17632/ndhmx93v4v.2 | 2 | `data/econ/carrier_frequency_gnomad4.json` (provenance.source); `docs/samples/econ-payload-sample.json` (modeled_total.reference_versions.carrier_frequencies.source) |
-| 10.17632/y7hyt83vxr.1 | 6 | `README.md` (Optional Scientific Integrations: archaic-segment markers (Sprime)); `THIRD_PARTY_NOTICES.md` (3. Notices you must keep (Sections 1.11, 8.1 and 8.6)); `core/data_licence.py` (ASSETS); `tools/builders/build_sprime_archaic.py` (ATTRIBUTION); `tools/builders/build_sprime_archaic.py` (SOURCE); `tools/builders/build_sprime_archaic.py` (module) |
+| 10.17632/y7hyt83vxr.1 | 6 | `THIRD_PARTY_NOTICES.md` (3. Notices you must keep (Sections 1.11, 8.1 and 8.6)); `core/data_licence.py` (ASSETS); `docs/OVERVIEW.md` (Optional Scientific Integrations: archaic-segment markers (Sprime)); `tools/builders/build_sprime_archaic.py` (ATTRIBUTION); `tools/builders/build_sprime_archaic.py` (SOURCE); `tools/builders/build_sprime_archaic.py` (module) |
 | 10.18553/jmcp.2018.24.10.1002 | 1 | `data/pediatric_registry/citations.json` (pubmed.30247105.doi) |
 | 10.18553/jmcp.2019.25.12.1377.** | 1 | `docs/evidence/COI-ANCHOR-VERIFICATION.md` (3. `coi_iron_overload` — genre-correct replacement) |
 | 10.18553/jmcp.2020.26.3.311 | 1 | `data/pediatric_registry/citations.json` (pubmed.32105172.doi) |

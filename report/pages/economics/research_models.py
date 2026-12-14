@@ -269,11 +269,20 @@ def render_research_models_section(research_models: Mapping[str, Any] | None, *,
     return html_text
 
 
+_NONE_IN_TOTAL = "none is added to any total or headline"
+_ONE_IN_CALCULATED = ("none is added to the engine total or to any headline; a row marked as in the calculated total is added to that total only")
+
+
+def in_calculated_total(rows: Sequence[Mapping[str, Any]]) -> bool:
+    """True when a row here is a term of the calculated total (the ROH-adjusted family-planning value, owner 2026-12-13); the intro then says which row, as it is no longer true that none is added."""
+    return any(r.get("in_calculated_total") for r in rows or ())
+
+
 def _section_html(rm: Mapping[str, Any], values: str, public: bool) -> str:
     return (f'<style>{CSS}</style><section class="rm-section" id="{SECTION_ID}">'
             f'<h2>{SECTION_TITLE}</h2>'
             '<p class="rm-intro">What the research, life-course and lifetime models add for this genome. Each result is shown '
-            'beside its own reason and its model-grade line, and none is added to any total or headline. The engine\'s own '
+            f'beside its own reason and its model-grade line, and {_ONE_IN_CALCULATED if in_calculated_total(rm.get("rows")) else _NONE_IN_TOTAL}. The engine\'s own '
             'modeled values are in the categories above.</p>'
             '<h3>1. Results for this genome</h3>' + values
             + '<h3>2. Models that do not apply to this genome</h3>'
@@ -327,8 +336,10 @@ def render_other_modeled_values_main(research_econ_result: Mapping[str, Any] | N
     body = ("".join(row_html(x) for x in rows)
             or f'<p class="omv-intro">{_e(MAIN_NONE_HERE if others else MAIN_EMPTY)}</p>')
     return (f'<style>{CSS}</style><section class="omv-section" id="{MAIN_ID}"><h2>{MAIN_TITLE}</h2>'
-            '<p class="omv-intro">Values from research models for this genome, each beside its reason. None is added to any '
-            'total or headline. The engine\'s own modeled values are in <a href="#economic-categories">What the findings are '
+            + '<p class="omv-intro">Values from research models for this genome, each beside its reason. '
+            + ("The ROH-adjusted family-planning row is added to the calculated total only, never to the engine total or a headline; no other row is added to any total or headline."
+               if in_calculated_total(rows) else "None is added to any total or headline.")
+            + ' The engine\'s own modeled values are in <a href="#economic-categories">What the findings are '
             'worth, by category</a> (sections B to D).</p>'
             + body
             + f'<p class="omv-counts">{_e(elsewhere)}{na} research model{"s" if na != 1 else ""} {"do" if na != 1 else "does"} not apply to '

@@ -127,7 +127,8 @@ def test_the_pipeline_log_line_does_not_print_an_unmeasured_zero():
 #: one surface whose output a reader can least audit. Naming surfaces is how
 #: a guard goes stale; enumerating them is what makes this a ratchet.
 _ROH_CONSUMERS = ("pipeline", "report.narrative", "report.renderers",
-                  "risk.reproductive", "econ.voi.value_of_information")
+                  "risk.reproductive", "econ.voi.value_of_information",
+                  "report.roh_context", "econ.pathways.reproductive.roh_relatedness_value")
 
 
 def _consumer_of(rel):

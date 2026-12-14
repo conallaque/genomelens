@@ -108,6 +108,14 @@ def run(ctx: RunContext):
             if _archaic is not None:
                 log("  Archaic-segment pack: " + (f"{_archaic['n_archaic_alleles']:,} archaic-matching alleles at {_archaic['n_sites_read']:,} sites read"
                                                   if _archaic.get("available") else str(_archaic.get("reason", "not read"))))
+                _gm = _archaic.get("genome_match") or {}
+                if _gm.get("available"):                                  # the split by sequenced archaic genome (a table of format 2)
+                    _g = _gm["groups"]
+                    log("    by archaic genome (alleles): Altai Neanderthal only " + f"{_g['neanderthal_only']['n_archaic_alleles']:,}, Altai Denisovan only "
+                        f"{_g['denisovan_only']['n_archaic_alleles']:,}, both {_g['both']['n_archaic_alleles']:,}, neither or not comparable "
+                        f"{_g['neither']['n_archaic_alleles'] + _g['not_comparable']['n_archaic_alleles']:,} (neither {_g['neither']['n_archaic_alleles']:,})")
+                elif _gm:
+                    log(f"    {_gm.get('reason', '')}")
         except Exception as e:
             log(f"  WARNING: Deep-ancestry module failed: {e}")
 

@@ -7,17 +7,21 @@ Layer: L3 presentation. Moved verbatim from `report/renderers.py` (restructure P
 """
 
 from __future__ import annotations
-from report import evidence_context as _ev
-from risk.clinvar_condition_names import condition_display
 
 import logging
 from typing import TYPE_CHECKING
+
+from report import evidence_context as _ev
+from report import mave_context as _mv
+from report.components.html import (
+    _allele,
+    _esc,
+)
 from report.components.shared import (
     level_class,
 )
-from report.components.html import (
-    _allele, _esc,
-)
+from report.roh_context import homozygous_in_roh_html as _roh_context
+from risk.clinvar_condition_names import condition_display
 
 if TYPE_CHECKING:
     from risk.contracts import ClinicalVariantsResult
@@ -222,11 +226,12 @@ def _structural_sentence(cv) -> str:
     return head + body + _esc(st["limit"]) + " A gene with no finding here is not shown to have no pathogenic change."
 
 
-def build_clinical_variants_html(cv: ClinicalVariantsResult | None) -> str:
+def build_clinical_variants_html(cv: ClinicalVariantsResult | None, build: str | None = None, roh_result: dict | None = None) -> str:
     """Phase-2 ClinVar rare/pathogenic screen. Deliberately conservative: strong
     framing, star-graded confidence, and a MANDATORY negative-result statement
     (shown whether findings are present or not) so an empty list is never read
-    as 'clear'."""
+    as 'clear'. `build` is the input's build (the screen's own coordinates are in it); the optional MaveDB assay scores are matched by GRCh38 allele, so
+    a card shows one only when it is "grch38" and the pack is installed."""
     if not cv:
         return ""
     if not cv.get("available"):
@@ -255,12 +260,15 @@ def build_clinical_variants_html(cv: ClinicalVariantsResult | None) -> str:
     ]
     buckets = cv.get("buckets", {})
     groups_html = ""
+    mave_used = False
     for key, label, color in cat_meta:
         items = buckets.get(key) or []
         if not items:
             continue
         rows = ""
         for f in items:
+            mave_line = _mv.allele_html(f, build)      # experimental functional-assay scores for this exact allele; "" unless the optional MaveDB pack is installed and the input is GRCh38
+            mave_used = mave_used or bool(mave_line)
             rows += f"""
 <div style="border:1px solid #e3e7ec;border-left:4px solid {color};border-radius:6px;
      padding:10px 13px;margin:7px 0;background:#fff;break-inside:avoid">
@@ -269,7 +277,7 @@ def build_clinical_variants_html(cv: ClinicalVariantsResult | None) -> str:
       <span style="font-weight:400;color:#8a94a3;font-size:.85em"> · {_esc(condition_display(f['condition'], f['gene']))}</span></span>
     <span style="font-size:.8em;color:{color};font-weight:700" title="ClinVar review confidence">{_stars(f['stars'])}</span>
   </div>
-  <div style="color:#4a5560;line-height:1.5;font-size:.9em;margin-top:3px">{_esc(f['interpretation'])}</div>{_acmg_sf_note(f)}{_gene_attribution_note(f)}{_ev.finding_context_html(f['gene'])}
+  <div style="color:#4a5560;line-height:1.5;font-size:.9em;margin-top:3px">{_esc(f['interpretation'])}</div>{_acmg_sf_note(f)}{_gene_attribution_note(f)}{_ev.finding_context_html(f['gene'], f)}{mave_line}{_roh_context(f, roh_result)}
   <div style="font-size:.74em;color:#9aa4b0;margin-top:3px">
     {_esc(f['chrom'])}:{f['pos']} {_esc(_allele(f['ref']))}&gt;{_esc(_allele(f['alt']))} · {_esc(f['significance'])} ·
     {_esc(f['zygosity'])} · inheritance {_esc(f.get('inheritance','unknown'))}</div>
@@ -277,7 +285,9 @@ def build_clinical_variants_html(cv: ClinicalVariantsResult | None) -> str:
         groups_html += f'<h3 style="margin:14px 0 4px;color:{color}">{label} ({len(items)})</h3>{rows}'
     groups_html = _acmg_sf_intro(cv, buckets) + groups_html if groups_html else groups_html
     if groups_html:
-        groups_html += _ev.finding_sources_html(f['gene'] for items in buckets.values() for f in items or [])      # the optional packs' source line; "" unless one supplied a line above
+        groups_html += _ev.finding_sources_html(f for items in buckets.values() for f in items or [])      # the optional packs' source line; "" unless one supplied a line above
+    if mave_used:
+        groups_html += _mv.sources_html()
 
     vus_html = ""
     if cv.get("vus_in_acmg"):
@@ -568,12 +578,15 @@ def build_novel_variants_html(nv: dict | None) -> str:
     _src = ", ".join(f"{p['name']} ({p['license']})" for p in nv.get("predictors_used", []) if isinstance(p, dict)) or "the predictors named above"
     _pub_scores = label_html(_pl.PUBLISHED, f"scores from the precomputed tables of {_src}")
     groups_html = ""
+    mave_used = False
     for key, color in order:
         items = buckets.get(key) or []
         if not items:
             continue
         rows = ""
         for f in items:
+            mave_line = _mv.allele_html(f, nv.get("input_build"))      # experimental functional-assay scores for this exact allele; "" unless the optional MaveDB pack is installed and the input is GRCh38
+            mave_used = mave_used or bool(mave_line)
             gene = _esc(f.get("gene") or "gene not assigned")
             guess = (' <span style="font-weight:400;color:#5b6673;font-size:.85em">(gene from the position, a guess)</span>'
                      if f.get("gene_basis") == "coordinate_window" else "")
@@ -590,9 +603,11 @@ def build_novel_variants_html(nv: dict | None) -> str:
     <strong>Research tier, not clinically supported.</strong></div>
   <div style="font-size:.78em;color:#5b6673;margin-top:3px">
     {_esc(f['chrom'])}:{f['pos']} {_esc(_allele(f['ref']))}&gt;{_esc(_allele(f['alt']))} · {_esc(f.get('zygosity','?'))}{f' · {freq}' if freq else ''}<br>
-    {_esc(f.get('evidence',''))}<br>{_pub_scores}</div>
+    {_esc(f.get('evidence',''))}<br>{_pub_scores}</div>{mave_line}
 </div>"""
         groups_html += f'<h3 style="margin:14px 0 4px;color:{color}">{_esc(labels.get(key, key))} ({len(items)})</h3>{rows}'
+    if mave_used:
+        groups_html += _mv.sources_html()
 
     n_pred = int(nv.get("n_predicted_damaging") or 0)
     parts = [(nv.get("n_confirmed_rare"), "confirmed rare in gnomAD"), (nv.get("n_absent_from_gnomad"), "not observed in gnomAD"),

@@ -170,7 +170,7 @@ Cited in 9 places: `data/pediatric_registry/citations.json` (pubmed.42310195.url
 
 <a id="pmid-27533158"></a>
 **Haque IS, Lazarin GA, Kang HP et al. (2016).** Modeled Fetal Risk of Genetic Diseases Identified by Expanded Carrier Screening. *JAMA.* PMID [27533158](https://pubmed.ncbi.nlm.nih.gov/27533158/) · DOI [10.1001/jama.2016.11139](https://doi.org/10.1001/jama.2016.11139)  
-Cited in 4 places: `docs/decisions/DECISION_LOG.md` (Logged decisions); `docs/evidence/ECONOMIC-EVIDENCE-REGISTRY.md` (Reproductive arm — priced); `econ/pathways/reproductive/roh_panel_value.py` (_HAQUE); `econ/pathways/reproductive/roh_panel_value.py` (module)
+Cited in 5 places: `docs/decisions/DECISION_LOG.md` (Logged decisions); `docs/evidence/ECONOMIC-EVIDENCE-REGISTRY.md` (Reproductive arm — priced); `econ/pathways/reproductive/roh_panel_value.py` (_HAQUE); `econ/pathways/reproductive/roh_panel_value.py` (module); `econ/pathways/reproductive/roh_relatedness_value.py` (module)
 
 <a id="pmid-22968129"></a>
 **Harakalova M, van der Smagt J, de Kovel CG et al. (2013).** Incomplete segregation of MYH11 variants with thoracic aortic aneurysms and dissections and patent ductus arteriosus. *Eur J Hum Genet.* PMID [22968129](https://pubmed.ncbi.nlm.nih.gov/22968129/) · DOI [10.1038/ejhg.2012.206](https://doi.org/10.1038/ejhg.2012.206) · PMC3641382  
@@ -618,7 +618,7 @@ Cited in 1 places: `data/urologic/gene_disease_evidence.json` (records[].stronge
 
 <a id="pmid-34998046"></a>
 **Hulshof EC, de With M, de Man FM et al. (2022).** UGT1A1 genotype-guided dosing of irinotecan: A prospective safety and cost analysis in poor metaboliser patients. *Eur J Cancer.* PMID [34998046](https://pubmed.ncbi.nlm.nih.gov/34998046/) · DOI [10.1016/j.ejca.2021.12.009](https://doi.org/10.1016/j.ejca.2021.12.009)  
-Cited in 6 places: `econ/audit/rrr_audit.py` (AUDIT); `econ/parameters/curated_field_sources.py` (_HULSHOF); `econ/pathways/pgx/pgx_value_qualification.py` (QUALIFICATION); `econ/research/multi_outcome.py` (PATHWAYS); `econ/totals/health_economics.py` (PGX_ECONOMICS); `validation/pgx_value_audit_2026_09.json` (pathway_audit[].effect_source)
+Cited in 8 places: `econ/adapters/research_pgx.py` (_ugt1a1_row); `econ/audit/rrr_audit.py` (AUDIT); `econ/parameters/curated_field_sources.py` (_HULSHOF); `econ/pathways/pgx/pgx_value_qualification.py` (QUALIFICATION); `econ/research/drug_action_econ.py` (HULSHOF); `econ/research/multi_outcome.py` (PATHWAYS); `econ/totals/health_economics.py` (PGX_ECONOMICS); `validation/pgx_value_audit_2026_09.json` (pathway_audit[].effect_source)
 
 <a id="pmid-24439109"></a>
 **Humbert C, Silbermann F, Morar B et al. (2014).** Integrin alpha 8 recessive mutations are responsible for bilateral renal agenesis in humans. *Am J Hum Genet.* PMID [24439109](https://pubmed.ncbi.nlm.nih.gov/24439109/) · DOI [10.1016/j.ajhg.2013.12.017](https://doi.org/10.1016/j.ajhg.2013.12.017) · PMC3928807  
@@ -954,7 +954,7 @@ Cited in 1 places: `econ/parameters/cost_utility_registry.py` (_JOHNSON2016)
 
 <a id="pmid-28198005"></a>
 **Johnson JA, Caudle KE, Gong L et al. (2017).** Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for Pharmacogenetics-Guided Warfarin Dosing: 2017 Update. *Clin Pharmacol Ther.* PMID [28198005](https://pubmed.ncbi.nlm.nih.gov/28198005/) · DOI [10.1002/cpt.668](https://doi.org/10.1002/cpt.668) · PMC5546947  
-Cited in 9 places: `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `data/supplements/interactions.json` (sources.cpic_warfarin_2017.pmid); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each); `econ/parameters/params.py` (CURATED_SOURCE_IDS); `econ/totals/modeled_total.py` (PERSON_APPLICABILITY); `econ/totals/warfarin_genotype.py` (SOURCES); `pgx/extra_genes.py` (CPIC_CYP4F2_CITATION); `pgx/extra_genes.py` (NO_PHENOTYPE); `pgx/extra_genes.py` (module)
+Cited in 10 places: `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `data/supplements/interactions.json` (sources.cpic_warfarin_2017.pmid); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each); `econ/parameters/params.py` (CURATED_SOURCE_IDS); `econ/research/drug_action_econ.py` (DDGI_TABLE); `econ/totals/modeled_total.py` (PERSON_APPLICABILITY); `econ/totals/warfarin_genotype.py` (SOURCES); `pgx/extra_genes.py` (CPIC_CYP4F2_CITATION); `pgx/extra_genes.py` (NO_PHENOTYPE); `pgx/extra_genes.py` (module)
 
 <a id="pmid-31318398"></a>
 **Johnson S, Buessing M, O'Connell T et al. (2019).** Cost-effectiveness of Voretigene Neparvovec-rzyl vs Standard Care for RPE65-Mediated Inherited Retinal Disease. *JAMA Ophthalmol.* PMID [31318398](https://pubmed.ncbi.nlm.nih.gov/31318398/) · DOI [10.1001/jamaophthalmol.2019.2512](https://doi.org/10.1001/jamaophthalmol.2019.2512) · PMC6646972  
@@ -1766,7 +1766,7 @@ Cited in 3 places: `data/pediatric_registry/citations.json` (pubmed.25439359.url
 
 <a id="pmid-28632866"></a>
 **Kuchenbaecker KB, Hopper JL, Barnes DR et al. (2017).** Risks of Breast, Ovarian, and Contralateral Breast Cancer for BRCA1 and BRCA2 Mutation Carriers. *JAMA.* PMID [28632866](https://pubmed.ncbi.nlm.nih.gov/28632866/) · DOI [10.1001/jama.2017.7112](https://doi.org/10.1001/jama.2017.7112)  
-Cited in 9 places: `data/gene_detection/conditions.json` (conditions.hboc_brca2.genotype_rules[].pmids); `docs/evidence/ARCHETYPE-SELECTION-SCORECARD.json` (candidates[].key_evidence[]); `docs/evidence/ARCHETYPE-SELECTION-SCORECARD.md` (BRCA1 — Cancer); `docs/evidence/EMPLOYER-PERSPECTIVE.md` (4.3 The pincer: employment status and horizon are anti-correlated across the set); `docs/evidence/EXTERNAL-EVIDENCE-QUEUE.md` (P1-1 · Survival evidence — the registry is empty); `docs/evidence/first-dly-pathway-manifest.md` (Why each falls short); `econ/lifetime/archetype_scorecard.py` (CANDIDATES); `econ/parameters/params.py` (_REGISTRY); `econ/parameters/penetrance_table.py` (ESTIMATES)
+Cited in 10 places: `data/gene_detection/conditions.json` (conditions.hboc_brca2.genotype_rules[].pmids); `docs/evidence/ARCHETYPE-SELECTION-SCORECARD.json` (candidates[].key_evidence[]); `docs/evidence/ARCHETYPE-SELECTION-SCORECARD.md` (BRCA1 — Cancer); `docs/evidence/EMPLOYER-PERSPECTIVE.md` (4.3 The pincer: employment status and horizon are anti-correlated across the set); `docs/evidence/EXTERNAL-EVIDENCE-QUEUE.md` (P1-1 · Survival evidence — the registry is empty); `docs/evidence/first-dly-pathway-manifest.md` (Why each falls short); `econ/lifetime/archetype_scorecard.py` (CANDIDATES); `econ/parameters/params.py` (_REGISTRY); `econ/parameters/penetrance_table.py` (ESTIMATES); `econ/research/drug_action_econ.py` (_KUCHENBAECKER)
 
 <a id="pmid-25213377"></a>
 **Kuehn HS, Ouyang W, Lo B et al. (2014).** Immune dysregulation in human subjects with heterozygous germline mutations in CTLA4. *Science.* PMID [25213377](https://pubmed.ncbi.nlm.nih.gov/25213377/) · DOI [10.1126/science.1255904](https://doi.org/10.1126/science.1255904) · PMC4371526  

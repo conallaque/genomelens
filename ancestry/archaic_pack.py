@@ -13,6 +13,14 @@ and, per region (the union of the called segments), how many of the sites read c
 is reported beside it. This is a descriptive tally, not an ancestry percentage, a ranking of populations, a trait or a health result, and it is not comparable between files that read
 different numbers of sites.
 
+WHICH SEQUENCED ARCHAIC GENOME SHARES THEM. The dataset compares each called allele with two sequenced archaic genomes (its NMATCH and DMATCH columns): "match" when the Altai
+Neanderthal (or the Altai Denisovan) genome carries that allele at the site, "mismatch" when it does not, "notcomp" when that genome is filtered there for quality. A table of format 2
+(`tools/builders/build_sprime_archaic.py`) keeps both, and the count above is split by them (`MATCH_GROUPS`): the Neanderthal genome only (match, mismatch), the Denisovan genome only
+(mismatch, match), both (match, match), neither (mismatch, mismatch), and not comparable, where at least one of the two genomes has no "match" or "mismatch" (notcomp, no value, or
+files that disagree). A split is made only where both genomes were compared, so a "match" beside a "notcomp" is not comparable, not "only". The groups add up to the count. A match is
+a shared allele at one site, not proof of which archaic population an allele came from. A table of format 1 has no match codes: it is still read, and the result says that rebuilding
+it adds the split.
+
 THE BUILD. The table is GRCh37 only. A file of another build, or one whose build is not known, is not read and the result says so; no coordinate is moved to another build (that would
 need a liftover chain, whose license terms are an open question in `docs/USE-RIGHTS.md`, B10).
 
@@ -49,6 +57,15 @@ CALLSET_MAX_SITES = 120_000
 REGION_MIN_READ = 10
 REGION_CARRY_SHARE = 0.75
 REGIONS_SHOWN = 10
+#: the match groups of the split, in the order the report lists them, from a site's NMATCH and DMATCH codes (the builder's MATCH_CODES: 1 match, 2 mismatch; 0, 3 and 4 are
+#: no value, notcomp and files that disagree, all not comparable)
+MATCH_GROUPS = ("neanderthal_only", "denisovan_only", "both", "neither", "not_comparable")
+_MATCH, _MISMATCH = 1, 2
+#: the one line a format-1 table (no match codes) adds under its count
+REBUILD_NOTE = ("This table was built before the archaic-genome match columns were read. Rebuilding it (`python setup.py --archaic --archaic-from <the downloaded folder or zip>`) "
+                "adds a split of these alleles by whether the Altai Neanderthal and Altai Denisovan genomes carry them.")
+NO_COLUMNS_NOTE = ("The files this table was built from have no NMATCH or DMATCH column, so these alleles are not split by whether the Altai Neanderthal and Altai Denisovan "
+                   "genomes carry them.")
 
 
 def default_path() -> Path:
@@ -73,6 +90,8 @@ class ArchaicPack:
     region_n: np.ndarray
     region_pops: np.ndarray
     region_score: np.ndarray
+    nmatch: np.ndarray | None = None    # per site, the Altai Neanderthal's NMATCH code (1 match, 2 mismatch, 3 notcomp, 0 no value, 4 files disagree); None in a format-1 table
+    dmatch: np.ndarray | None = None    # the same for the Altai Denisovan (DMATCH)
     _tables: dict = field(default_factory=dict, repr=False)
 
     @property
@@ -115,7 +134,8 @@ def load(path: Path | None = None) -> ArchaicPack | None:
             _CACHE.clear()
             _CACHE[key] = ArchaicPack(meta=json.loads(str(z["meta"])), chrom=z["chrom"], pos=z["pos"], ref=z["ref"], alt=z["alt"], intro=z["intro"], pops=z["pops"], score=z["score"],
                                       region=z["region"], region_chrom=z["region_chrom"], region_start=z["region_start"], region_end=z["region_end"], region_n=z["region_n"],
-                                      region_pops=z["region_pops"], region_score=z["region_score"])
+                                      region_pops=z["region_pops"], region_score=z["region_score"],
+                                      nmatch=z["nmatch"] if "nmatch" in z.files else None, dmatch=z["dmatch"] if "dmatch" in z.files else None)     # absent in format 1
     return _CACHE[key]
 
 
@@ -235,7 +255,37 @@ def analyze(snps_df: pd.DataFrame, build: Any = None, path: Path | None = None) 
         "region_rule": {"min_sites_read": REGION_MIN_READ, "min_share_carrying": REGION_CARRY_SHARE, "shown": REGIONS_SHOWN},
         "n_populations_in_table": len(pack.meta.get("populations", [])),
         "built": pack.meta.get("built", ""),
+        "genome_match": _genome_match(pack, d, read),
     }
+
+
+def match_group(nmatch: np.ndarray, dmatch: np.ndarray) -> np.ndarray:
+    """Each site's group, an index into MATCH_GROUPS, from its NMATCH and DMATCH codes. Only a site where both genomes were compared ("match" or "mismatch" for each) is split;
+    every other site is not comparable."""
+    n, d = np.asarray(nmatch), np.asarray(dmatch)
+    group = np.full(len(n), MATCH_GROUPS.index("not_comparable"), dtype=np.int8)
+    for name, (nc, dc) in (("neanderthal_only", (_MATCH, _MISMATCH)), ("denisovan_only", (_MISMATCH, _MATCH)), ("both", (_MATCH, _MATCH)), ("neither", (_MISMATCH, _MISMATCH))):
+        group[(n == nc) & (d == dc)] = MATCH_GROUPS.index(name)
+    return group
+
+
+def _genome_match(pack: ArchaicPack, d: np.ndarray, read: np.ndarray) -> dict:
+    """The person's archaic-matching alleles split by which sequenced archaic genome carries them, over the same sites read as the count (the groups add up to it); or, for a table
+    that has no match codes, the reason, which the report shows as one line."""
+    if pack.nmatch is None or pack.dmatch is None:
+        return {"available": False, "reason": REBUILD_NOTE}
+    with_column = (pack.meta.get("match") or {}).get("tables_with_column") or {}
+    if not (with_column.get("NMATCH") and with_column.get("DMATCH")):
+        return {"available": False, "reason": NO_COLUMNS_NOTE}
+    g = match_group(pack.nmatch, pack.dmatch)[read]
+    dose = d[read]
+    k = len(MATCH_GROUPS)
+    alleles = np.bincount(g, weights=dose, minlength=k)
+    sites = np.bincount(g, minlength=k)
+    carrying = np.bincount(g, weights=(dose >= 1).astype(float), minlength=k)
+    return {"available": True, "archaic_genomes": {"NMATCH": "Altai Neanderthal", "DMATCH": "Altai Denisovan"}, "n_sites_read": int(read.sum()),
+            "groups": {name: {"n_archaic_alleles": int(np.rint(alleles[i])), "n_sites_carrying": int(np.rint(carrying[i])), "n_sites_read": int(sites[i])}
+                       for i, name in enumerate(MATCH_GROUPS)}}
 
 
 def _regions(pack: ArchaicPack, d: np.ndarray, read: np.ndarray) -> dict:

@@ -462,7 +462,7 @@ Cited in 3 places: `data/econ/pgx_decision_evidence.json` (decisions[].sources[]
 
 <a id="pmid-35819423"></a>
 **Oslin DW, Lynch KG, Shih MC et al. (2022).** Effect of Pharmacogenomic Testing for Drug-Gene Interactions on Medication Selection and Remission of Symptoms in Major Depressive Disorder: The PRIME Care Randomized Clinical Trial. *JAMA.* PMID [35819423](https://pubmed.ncbi.nlm.nih.gov/35819423/) · DOI [10.1001/jama.2022.9805](https://doi.org/10.1001/jama.2022.9805) · PMC9277497  
-Cited in 3 places: `docs/evidence/BLOCKED-PATHWAY-RESEARCH.json` (pathways[].citations[].pmid); `docs/samples/econ-payload-sample.json` (modeled_total.testing_strategy[].printed); `econ/totals/modeled_total.py` (PRIME_CARE_SUMMARY)
+Cited in 6 places: `docs/evidence/BLOCKED-PATHWAY-RESEARCH.json` (pathways[].citations[].pmid); `docs/samples/econ-payload-sample.json` (modeled_total.testing_strategy[].printed); `econ/adapters/research_pgx.py` (_gap); `econ/research/drug_action_econ.py` (CYP2C19_ANTIDEPRESSANT_GAP); `econ/research/drug_action_econ.py` (DDGI_TABLE); `econ/totals/modeled_total.py` (PRIME_CARE_SUMMARY)
 
 <a id="pmid-33558177"></a>
 **Osorio S, Rivillas ND, Martinez JA (2021).** Urofacial (ochoa) syndrome: A literature review. *J Pediatr Urol.* PMID [33558177](https://pubmed.ncbi.nlm.nih.gov/33558177/) · DOI [10.1016/j.jpurol.2021.01.017](https://doi.org/10.1016/j.jpurol.2021.01.017)  
@@ -1463,6 +1463,10 @@ Cited in 4 places: `data/pediatric_registry/citations.json` (pubmed.9203177.url)
 <a id="pmid-31171094"></a>
 **Ruberg FL, Grogan M, Hanna M et al. (2019).** Transthyretin Amyloid Cardiomyopathy: JACC State-of-the-Art Review. *J Am Coll Cardiol.* PMID [31171094](https://pubmed.ncbi.nlm.nih.gov/31171094/) · DOI [10.1016/j.jacc.2019.04.003](https://doi.org/10.1016/j.jacc.2019.04.003) · PMC6724183  
 Cited in 1 places: `data/gene_detection/conditions.json` (conditions.ttr_v142i.blind_spots[].pmids)
+
+<a id="pmid-39838450"></a>
+**Rubin AF, Stone J, Bianchi AH et al. (2025).** MaveDB 2024: a curated community database with over seven million variant effects from multiplexed functional assays. *Genome Biol.* PMID [39838450](https://pubmed.ncbi.nlm.nih.gov/39838450/) · DOI [10.1186/s13059-025-03476-y](https://doi.org/10.1186/s13059-025-03476-y) · PMC11753097  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/mave_scores.py` (CITATION)
 
 <a id="pmid-18298419"></a>
 **Rubio-Cabezas O, Díaz González F, Aragonés A et al. (2008).** Permanent neonatal diabetes caused by a homozygous nonsense mutation in the glucokinase gene. *Pediatr Diabetes.* PMID [18298419](https://pubmed.ncbi.nlm.nih.gov/18298419/) · DOI [10.1111/j.1399-5448.2007.00361.x](https://doi.org/10.1111/j.1399-5448.2007.00361.x)  

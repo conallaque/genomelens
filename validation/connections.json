@@ -1435,7 +1435,8 @@
    "counseling_result"
   ],
   "report.pages.clinical.build_clinical_variants_html": [
-   "clinical_variants_result"
+   "clinical_variants_result",
+   "roh_result"
   ],
   "report.pages.clinical.build_imputation_html": [
    "imputation_info"
@@ -1541,6 +1542,7 @@
    "read_scan_values"
   ],
   "report.pages.roh.build_roh_html": [
+   "read_scan_values",
    "roh_result"
   ],
   "report.pages.wellness.build_addiction_genetics_html": [
@@ -2368,14 +2370,6 @@
     {
      "function": "wellness.life_stage_playbook.resolve_age",
      "stage": 20
-    },
-    {
-     "function": "econ.pathways.read_scan_value.person_for_values",
-     "stage": 22
-    },
-    {
-     "function": "econ.pathways.read_scan_value.with_callset_mtrnr1",
-     "stage": 22
     },
     {
      "function": "report.assemble.build_html_report",
@@ -3807,6 +3801,10 @@
     {
      "function": "report.payload.build_report_payload",
      "stage": 23
+    },
+    {
+     "function": "report.evidence_context.card_evidence",
+     "stage": 24
     }
    ],
    "placeholder_in": [],
@@ -3815,8 +3813,10 @@
    },
    "read_by": [
     13,
+    21,
     22,
-    23
+    23,
+    24
    ],
    "report": {
     "argument": [
@@ -5282,10 +5282,6 @@
      "stage": 19
     },
     {
-     "function": "econ.pathways.read_scan_value.with_callset_mtrnr1",
-     "stage": 22
-    },
-    {
      "function": "report.assemble.build_html_report",
      "stage": 22
     },
@@ -5749,14 +5745,6 @@
      "stage": 20
     },
     {
-     "function": "econ.pathways.read_scan_value.person_for_values",
-     "stage": 22
-    },
-    {
-     "function": "econ.pathways.read_scan_value.with_callset_mtrnr1",
-     "stage": 22
-    },
-    {
      "function": "report.assemble.build_html_report",
      "stage": 22
     },
@@ -5895,8 +5883,7 @@
     },
     {
      "by": [
-      "computed",
-      "econ.pathways.read_scan_value.with_callset_mtrnr1"
+      "computed"
      ],
      "module": "pipeline.stages.render",
      "stage": 22
@@ -5904,10 +5891,6 @@
    ],
    "not_made_in_traced_run": false,
    "passed_to": [
-    {
-     "function": "econ.pathways.read_scan_value.with_callset_mtrnr1",
-     "stage": 22
-    },
     {
      "function": "report.assemble.build_html_report",
      "stage": 22
@@ -5930,7 +5913,8 @@
      "read_scan_values"
     ],
     "shown_by": [
-     "report.pages.read_scans.render_read_scans_section"
+     "report.pages.read_scans.render_read_scans_section",
+     "report.pages.roh.build_roh_html"
     ],
     "steps": [
      "_step_module_sections"
@@ -6324,6 +6308,7 @@
    "read_by": [
     15,
     18,
+    21,
     22,
     24
    ],
@@ -6332,6 +6317,7 @@
      "roh_result"
     ],
     "shown_by": [
+     "report.pages.clinical.build_clinical_variants_html",
      "report.pages.roh.build_roh_html"
     ],
     "steps": [
@@ -6645,7 +6631,8 @@
     15,
     17,
     20,
-    21
+    21,
+    22
    ],
    "report": null,
    "saved_unchanged_in": []

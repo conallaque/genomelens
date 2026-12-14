@@ -22,6 +22,8 @@ Items shown (in priority order):
   6. Hemochromatosis status
   7. APOE ε4/ε4 (Alzheimer's awareness — informational for clinicians)
   8. High-significance carrier findings
+  9. CIViC cancer-treatment evidence for a variant of a germline gene read in this file, at evidence level A or B only (optional local pack; a pointer to the
+     guideline, never what to do: core/pgx_display_policy.py words it)
 
 Items NOT shown: complex disease PRS, traits, ancestry — these aren't
 emergency-relevant.
@@ -32,14 +34,20 @@ from __future__ import annotations
 import datetime as _dt
 from typing import TYPE_CHECKING
 
-from core.pgx_display_policy import display_text, hla_clinical_text, program_dose_figure
+from core.pgx_display_policy import (
+    CANCER_TREATMENT_CATEGORY,
+    cancer_treatment_card,
+    display_text,
+    hla_clinical_text,
+    program_dose_figure,
+)
 
 #: The card's own list of what a G6PD-deficient person avoids. It prints as the one display policy gives it (DRUG-HIDE-01: the
 #: pointer to the guideline); the finding's title and category still print.
 G6PD_AVOID_TEXT = "AVOID: sulfa drugs (sulfamethoxazole), primaquine, dapsone, nitrofurantoin, fava beans, naphthalene mothballs."
 
 if TYPE_CHECKING:
-    from collections.abc import Mapping
+    from collections.abc import Mapping, Sequence
     from typing import Any
 
 
@@ -56,6 +64,7 @@ def _filter_emergency_findings(
     hla_result: dict | None,
     interactions_result: dict | None,
     apoe_genotype: str | None,
+    cancer_treatment_evidence: Sequence[Mapping[str, Any]] | None = None,
 ) -> list[dict]:
     """Pull actionable, emergency-relevant findings."""
     items: list[dict] = []
@@ -152,6 +161,13 @@ def _filter_emergency_findings(
             "detail": "Highest-risk APOE genotype for Alzheimer's. Inform any new neurologist; consider risk-reduction discussion."
         })
 
+    # CIViC cancer-treatment evidence (optional local pack): a variant of a germline gene read in this file, at evidence level A or B. Only the gene, the variant, the drug names
+    # and the level are used; the policy module words the entry (a pointer to the guideline, nothing about what to do).
+    for ev in cancer_treatment_evidence or ():
+        title, detail = cancer_treatment_card(ev.get("gene", ""), ev.get("variant", ""), ev.get("drugs") or (), ev.get("level", ""), level_word=ev.get("level_word", ""))
+        if title:
+            items.append({"priority": 4, "category": CANCER_TREATMENT_CATEGORY, "title": title, "detail": detail})
+
     # Sort by priority
     items.sort(key=lambda x: x["priority"])
     return items
@@ -168,10 +184,12 @@ def build_emergency_card(
     hla_result: Mapping[str, Any] | None = None,
     interactions_result: Mapping[str, Any] | None = None,
     report_link: str = "report.html",
+    cancer_treatment_evidence: Sequence[Mapping[str, Any]] | None = None,
 ) -> str:
     items = _filter_emergency_findings(
         carrier_result, pgx_result, pgx_sim_result,
         hla_result, interactions_result, apoe_genotype,
+        cancer_treatment_evidence,
     )
 
     if not items:

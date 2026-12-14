@@ -6,25 +6,25 @@ Every source the program cites, harvested from the tracked code, data and docume
 
 | What | Count |
 |---|---:|
-| PubMed articles cited (PMIDs) | 3808 |
-| ... with PubMed metadata | 3078 |
+| PubMed articles cited (PMIDs) | 3820 |
+| ... with PubMed metadata | 3082 |
 | ... that PubMed does not return | 1 |
-| ... not yet looked up | 729 |
+| ... not yet looked up | 737 |
 | Citations whose author or year disagrees with PubMed | 35 |
-| DOIs | 2025 |
+| DOIs | 2030 |
 | PMC full texts | 384 |
 | CPT and HCPCS codes | 87 |
 | MS-DRGs | 19 |
 | Named datasets and guidelines | 27 |
-| Other web sites | 240 |
+| Other web sites | 244 |
 
 ## The parts
 
-- [PubMed sources, first authors A to C](sources/pubmed-a-c.md) (586)
-- [PubMed sources, first authors D to G](sources/pubmed-d-g.md) (499)
+- [PubMed sources, first authors A to C](sources/pubmed-a-c.md) (587)
+- [PubMed sources, first authors D to G](sources/pubmed-d-g.md) (501)
 - [PubMed sources, first authors H to K](sources/pubmed-h-k.md) (456)
 - [PubMed sources, first authors L to M](sources/pubmed-l-m.md) (425)
-- [PubMed sources, first authors N to R](sources/pubmed-n-r.md) (379)
+- [PubMed sources, first authors N to R](sources/pubmed-n-r.md) (380)
 - [PubMed sources, first authors S to S](sources/pubmed-s.md) (305)
 - [PubMed sources, first authors T to Z](sources/pubmed-t-z.md) (428)
 - [Sources outside PubMed](sources/other.md): datasets and guidelines, fee schedules and codes, PMC texts, web sites
@@ -684,6 +684,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-18684101"></a>[18684101](sources/pubmed-a-c.md#pmid-18684101) | Colombo 2008 | J Infect Dis | 2 |
 | <a id="pmid-18718969"></a>[18718969](sources/pubmed-a-c.md#pmid-18718969) | Broaddus 2009 | Br J Ophthalmol | 3 |
 | <a id="pmid-18758157"></a>[18758157](sources/pubmed-d-g.md#pmid-18758157) | Gösswein 2008 | Cytogenet Genome Res | 2 |
+| <a id="pmid-18760389"></a>18760389 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-18762606"></a>[18762606](sources/pubmed-n-r.md#pmid-18762606) | Prosser 2008 | Arch Pediatr Adolesc Med | 12 |
 | <a id="pmid-18762976"></a>[18762976](sources/pubmed-a-c.md#pmid-18762976) | Basura 2009 | Eur J Pediatr | 2 |
 | <a id="pmid-18774102"></a>[18774102](sources/pubmed-d-g.md#pmid-18774102) | Eddy 2008 | Heart Rhythm | 2 |
@@ -694,6 +695,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-18836445"></a>18836445 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-18846228"></a>[18846228](sources/pubmed-t-z.md#pmid-18846228) | Weidinger 2008 | PLoS Genet | 3 |
 | <a id="pmid-18930999"></a>[18930999](sources/pubmed-d-g.md#pmid-18930999) | Depienne 2009 | J Med Genet | 2 |
+| <a id="pmid-18939982"></a>18939982 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-18942899"></a>[18942899](sources/pubmed-n-r.md#pmid-18942899) | Olry 2008 | Rev Esp Enferm Dig | 3 |
 | <a id="pmid-18972447"></a>[18972447](sources/pubmed-d-g.md#pmid-18972447) | Gincul 2008 | Hepatology | 1 |
 | <a id="pmid-18977334"></a>18977334 | (see the [audit](sources/audit.md)) | | 1 |
@@ -778,6 +780,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-19748655"></a>[19748655](sources/pubmed-t-z.md#pmid-19748655) | Trivedi 2009 | J Allergy Clin Immunol | 2 |
 | <a id="pmid-19776401"></a>[19776401](sources/pubmed-t-z.md#pmid-19776401) | Zhang 2009 | N Engl J Med | 2 |
 | <a id="pmid-19782624"></a>[19782624](sources/pubmed-a-c.md#pmid-19782624) | Bisceglia 2010 | Mol Genet Metab | 1 |
+| <a id="pmid-19805052"></a>19805052 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-19808439"></a>[19808439](sources/pubmed-a-c.md#pmid-19808439) | Bai 2009 | Circ Arrhythm Electrophysiol | 4 |
 | <a id="pmid-19820698"></a>[19820698](sources/pubmed-a-c.md#pmid-19820698) | Chambers 2009 | Nat Genet | 1 |
 | <a id="pmid-19820699"></a>[19820699](sources/pubmed-a-c.md#pmid-19820699) | Benyamin 2009 | Nat Genet | 1 |
@@ -928,6 +931,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-20882353"></a>[20882353](sources/pubmed-a-c.md#pmid-20882353) | Coffee 2010 | J Inherit Metab Dis | 3 |
 | <a id="pmid-20883266"></a>[20883266](sources/pubmed-h-k.md#pmid-20883266) | Kharfi 2010 | Int J Dermatol | 1 |
 | <a id="pmid-20920651"></a>[20920651](sources/pubmed-t-z.md#pmid-20920651) | Tester 2010 | Am J Cardiol | 2 |
+| <a id="pmid-20925534"></a>20925534 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-20937919"></a>[20937919](sources/pubmed-a-c.md#pmid-20937919) | Clarke 2010 | Arch Intern Med | 1 |
 | <a id="pmid-20958917"></a>[20958917](sources/pubmed-a-c.md#pmid-20958917) | Bruha 2011 | Liver Int | 4 |
 | <a id="pmid-20966642"></a>[20966642](sources/pubmed-d-g.md#pmid-20966642) | Economopoulos 2010 | Int J Gynecol Cancer | 1 |
@@ -940,6 +944,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-21063444"></a>21063444 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-21067804"></a>[21067804](sources/pubmed-a-c.md#pmid-21067804) | Baigent 2010 | Lancet | 4 |
 | <a id="pmid-21083904"></a>21083904 | (see the [audit](sources/audit.md)) | | 2 |
+| <a id="pmid-21085596"></a>21085596 | (see the [audit](sources/audit.md)) | | 3 |
 | <a id="pmid-21114363"></a>21114363 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-21118827"></a>[21118827](sources/pubmed-n-r.md#pmid-21118827) | Ross 2011 | J Clin Endocrinol Metab | 7 |
 | <a id="pmid-21119543"></a>[21119543](sources/pubmed-s.md#pmid-21119543) | Subramaniam 2011 | J Pediatr Gastroenterol Nutr | 7 |
@@ -1132,6 +1137,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-22901741"></a>[22901741](sources/pubmed-a-c.md#pmid-22901741) | Ah 2013 | J Pediatr | 14 |
 | <a id="pmid-22958901"></a>[22958901](sources/pubmed-a-c.md#pmid-22958901) | Bick 2012 | Am J Hum Genet | 2 |
 | <a id="pmid-22968129"></a>[22968129](sources/pubmed-h-k.md#pmid-22968129) | Harakalova 2013 | Eur J Hum Genet | 1 |
+| <a id="pmid-22975760"></a>22975760 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-22984353"></a>[22984353](sources/pubmed-t-z.md#pmid-22984353) | Wyld 2012 | PLoS Med | 8 |
 | <a id="pmid-22987284"></a>[22987284](sources/pubmed-l-m.md#pmid-22987284) | Monshi 2013 | Hepatology | 2 |
 | <a id="pmid-22990087"></a>[22990087](sources/pubmed-a-c.md#pmid-22990087) | Briggs 2012 | Med Decis Making | 1 |
@@ -1688,7 +1694,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-27518662"></a>[27518662](sources/pubmed-n-r.md#pmid-27518662) | Nelson 2016 | N Engl J Med | 1 |
 | <a id="pmid-27524815"></a>[27524815](sources/pubmed-a-c.md#pmid-27524815) | Celis-Morales 2017 | Int J Epidemiol | 1 |
 | <a id="pmid-27532916"></a>[27532916](sources/pubmed-h-k.md#pmid-27532916) | Isayama 2016 | JAMA | 1 |
-| <a id="pmid-27533158"></a>[27533158](sources/pubmed-h-k.md#pmid-27533158) | Haque 2016 | JAMA | 4 |
+| <a id="pmid-27533158"></a>[27533158](sources/pubmed-h-k.md#pmid-27533158) | Haque 2016 | JAMA | 5 |
 | <a id="pmid-27533159"></a>[27533159](sources/pubmed-h-k.md#pmid-27533159) | Kazi 2016 | JAMA | 7 |
 | <a id="pmid-27539272"></a>[27539272](sources/pubmed-a-c.md#pmid-27539272) | Binderup 2017 | J Med Genet | 15 |
 | <a id="pmid-27539938"></a>[27539938](sources/pubmed-a-c.md#pmid-27539938) | Chen 2016 | Hum Mutat | 2 |
@@ -1771,11 +1777,12 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-28122886"></a>28122886 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-28126831"></a>[28126831](sources/pubmed-l-m.md#pmid-28126831) | Lyons 2017 | J Exp Med | 2 |
 | <a id="pmid-28129811"></a>[28129811](sources/pubmed-d-g.md#pmid-28129811) | Farrell 2017 | J Pediatr | 3 |
+| <a id="pmid-28138153"></a>[28138153](sources/pubmed-d-g.md#pmid-28138153) | Griffith 2017 | Nat Genet | 2 |
 | <a id="pmid-28157540"></a>[28157540](sources/pubmed-l-m.md#pmid-28157540) | Lee 2017 | Am J Hum Genet | 1 |
 | <a id="pmid-28158428"></a>[28158428](sources/pubmed-n-r.md#pmid-28158428) | Roston 2018 | Europace | 2 |
 | <a id="pmid-28166604"></a>[28166604](sources/pubmed-l-m.md#pmid-28166604) | Lazarin 2017 | Prenat Diagn | 4 |
 | <a id="pmid-28170391"></a>[28170391](sources/pubmed-a-c.md#pmid-28170391) | Chu 2017 | PLoS Med | 1 |
-| <a id="pmid-28198005"></a>[28198005](sources/pubmed-h-k.md#pmid-28198005) | Johnson 2017 | Clin Pharmacol Ther | 9 |
+| <a id="pmid-28198005"></a>[28198005](sources/pubmed-h-k.md#pmid-28198005) | Johnson 2017 | Clin Pharmacol Ther | 10 |
 | <a id="pmid-28225426"></a>[28225426](sources/pubmed-t-z.md#pmid-28225426) |  2017 | Obstet Gynecol | 1 |
 | <a id="pmid-28236341"></a>[28236341](sources/pubmed-h-k.md#pmid-28236341) | Issa 2017 | Hum Mutat | 4 |
 | <a id="pmid-28241126"></a>[28241126](sources/pubmed-l-m.md#pmid-28241126) | Ma 2017 | Cerebrovasc Dis | 4 |
@@ -1802,7 +1809,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-28417587"></a>[28417587](sources/pubmed-l-m.md#pmid-28417587) | Mueller 2017 | Pediatr Blood Cancer | 5 |
 | <a id="pmid-28430880"></a>[28430880](sources/pubmed-a-c.md#pmid-28430880) | Boother 2017 | Clin Infect Dis | 7 |
 | <a id="pmid-28432734"></a>[28432734](sources/pubmed-a-c.md#pmid-28432734) | Astuti 2017 | Hum Mutat | 3 |
-| <a id="pmid-28437150"></a>[28437150](sources/pubmed-t-z.md#pmid-28437150) | Tai 2017 | J Oncol Pract | 1 |
+| <a id="pmid-28437150"></a>[28437150](sources/pubmed-t-z.md#pmid-28437150) | Tai 2017 | J Oncol Pract | 4 |
 | <a id="pmid-28444290"></a>[28444290](sources/pubmed-d-g.md#pmid-28444290) | Ference 2017 | Eur Heart J | 1 |
 | <a id="pmid-28451643"></a>28451643 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-28452067"></a>[28452067](sources/pubmed-d-g.md#pmid-28452067) | Eda 2018 | J Gastroenterol Hepatol | 6 |
@@ -1828,7 +1835,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-28620005"></a>[28620005](sources/pubmed-d-g.md#pmid-28620005) | Evans 2017 | Clin Cancer Res | 6 |
 | <a id="pmid-28620006"></a>[28620006](sources/pubmed-d-g.md#pmid-28620006) | Foulkes 2017 | Clin Cancer Res | 3 |
 | <a id="pmid-28628108"></a>[28628108](sources/pubmed-l-m.md#pmid-28628108) | Ma 2017 | Nat Genet | 2 |
-| <a id="pmid-28632866"></a>[28632866](sources/pubmed-h-k.md#pmid-28632866) | Kuchenbaecker 2017 | JAMA | 9 |
+| <a id="pmid-28632866"></a>[28632866](sources/pubmed-h-k.md#pmid-28632866) | Kuchenbaecker 2017 | JAMA | 10 |
 | <a id="pmid-28636844"></a>[28636844](sources/pubmed-h-k.md#pmid-28636844) | Jaiswal 2017 | N Engl J Med | 5 |
 | <a id="pmid-28650583"></a>[28650583](sources/pubmed-l-m.md#pmid-28650583) | Launbjerg 2017 | Am J Med Genet A | 8 |
 | <a id="pmid-28674118"></a>[28674118](sources/pubmed-h-k.md#pmid-28674118) | Kamihara 2017 | Clin Cancer Res | 4 |
@@ -1951,7 +1958,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-29361396"></a>29361396 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-29363216"></a>[29363216](sources/pubmed-n-r.md#pmid-29363216) | Paff 2018 | Hum Mutat | 3 |
 | <a id="pmid-29378663"></a>[29378663](sources/pubmed-s.md#pmid-29378663) | Słowińska 2018 | Orphanet J Rare Dis | 3 |
-| <a id="pmid-29385237"></a>[29385237](sources/pubmed-d-g.md#pmid-29385237) | Goetz 2018 | Clin Pharmacol Ther | 3 |
+| <a id="pmid-29385237"></a>[29385237](sources/pubmed-d-g.md#pmid-29385237) | Goetz 2018 | Clin Pharmacol Ther | 4 |
 | <a id="pmid-29391017"></a>[29391017](sources/pubmed-h-k.md#pmid-29391017) | Kwon 2018 | Orphanet J Rare Dis | 1 |
 | <a id="pmid-29392710"></a>[29392710](sources/pubmed-n-r.md#pmid-29392710) | Phillips 2018 | Clin Pharmacol Ther | 6 |
 | <a id="pmid-29398703"></a>29398703 | (see the [audit](sources/audit.md)) | | 1 |
@@ -2286,6 +2293,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-31660292"></a>[31660292](sources/pubmed-n-r.md#pmid-31660292) | Rose 2019 | Mol Genet Metab Rep | 4 |
 | <a id="pmid-31676160"></a>[31676160](sources/pubmed-s.md#pmid-31676160) | Shavelle 2019 | J Stroke Cerebrovasc Dis | 4 |
 | <a id="pmid-31676865"></a>31676865 | (see the [audit](sources/audit.md)) | | 2 |
+| <a id="pmid-31679514"></a>[31679514](sources/pubmed-d-g.md#pmid-31679514) | Esposito 2019 | Genome Biol | 2 |
 | <a id="pmid-31680381"></a>31680381 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-31708116"></a>[31708116](sources/pubmed-l-m.md#pmid-31708116) | Mann 2019 | Am J Hum Genet | 4 |
 | <a id="pmid-31710777"></a>[31710777](sources/pubmed-a-c.md#pmid-31710777) | Bachmann-Gagescu 2020 | Am J Med Genet A | 3 |
@@ -2452,6 +2460,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-32926799"></a>[32926799](sources/pubmed-t-z.md#pmid-32926799) | Wang 2020 | Ann Intern Med | 1 |
 | <a id="pmid-32931654"></a>[32931654](sources/pubmed-h-k.md#pmid-32931654) | Hendrickson 2020 | Cancer Med | 3 |
 | <a id="pmid-32950849"></a>[32950849](sources/pubmed-d-g.md#pmid-32950849) | Gutierrez 2020 | Am Heart J | 1 |
+| <a id="pmid-32951894"></a>32951894 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-32954321"></a>32954321 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-32956536"></a>[32956536](sources/pubmed-d-g.md#pmid-32956536) | Garrison 2020 | Cochrane Database Syst Rev | 1 |
 | <a id="pmid-32959514"></a>[32959514](sources/pubmed-l-m.md#pmid-32959514) | Liu 2020 | Mol Genet Genomic Med | 3 |
@@ -2515,7 +2524,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-33346393"></a>[33346393](sources/pubmed-s.md#pmid-33346393) | Sridharan 2021 | J Clin Pharm Ther | 1 |
 | <a id="pmid-33374016"></a>33374016 | (see the [audit](sources/audit.md)) | | 2 |
 | <a id="pmid-33382404"></a>33382404 | (see the [audit](sources/audit.md)) | | 1 |
-| <a id="pmid-33387367"></a>[33387367](sources/pubmed-a-c.md#pmid-33387367) | Crews 2021 | Clin Pharmacol Ther | 7 |
+| <a id="pmid-33387367"></a>[33387367](sources/pubmed-a-c.md#pmid-33387367) | Crews 2021 | Clin Pharmacol Ther | 8 |
 | <a id="pmid-33398198"></a>[33398198](sources/pubmed-a-c.md#pmid-33398198) | Conti 2021 | Nat Genet | 1 |
 | <a id="pmid-33406487"></a>[33406487](sources/pubmed-d-g.md#pmid-33406487) | Daly 2021 | J Natl Compr Canc Netw | 1 |
 | <a id="pmid-33407668"></a>[33407668](sources/pubmed-t-z.md#pmid-33407668) | Thompson 2021 | Orphanet J Rare Dis | 3 |
@@ -2732,7 +2741,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-34983599"></a>[34983599](sources/pubmed-t-z.md#pmid-34983599) | Złowocka-Perłowska 2022 | Hered Cancer Clin Pract | 2 |
 | <a id="pmid-34986515"></a>[34986515](sources/pubmed-d-g.md#pmid-34986515) | Geevar 2022 | Int J Lab Hematol | 1 |
 | <a id="pmid-34995502"></a>[34995502](sources/pubmed-n-r.md#pmid-34995502) | Privé 2022 | Am J Hum Genet | 4 |
-| <a id="pmid-34998046"></a>[34998046](sources/pubmed-h-k.md#pmid-34998046) | Hulshof 2022 | Eur J Cancer | 6 |
+| <a id="pmid-34998046"></a>[34998046](sources/pubmed-h-k.md#pmid-34998046) | Hulshof 2022 | Eur J Cancer | 8 |
 | <a id="pmid-34999431"></a>[34999431](sources/pubmed-t-z.md#pmid-34999431) | Wang 2022 | Thromb Res | 2 |
 | <a id="pmid-35005812"></a>[35005812](sources/pubmed-h-k.md#pmid-35005812) | Jordan 2022 | Hum Mutat | 5 |
 | <a id="pmid-35006617"></a>[35006617](sources/pubmed-l-m.md#pmid-35006617) | Maurer 2022 | Allergy | 2 |
@@ -2740,7 +2749,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-35031096"></a>[35031096](sources/pubmed-h-k.md#pmid-35031096) | Husereau 2022 | Value Health | 1 |
 | <a id="pmid-35031163"></a>[35031163](sources/pubmed-d-g.md#pmid-35031163) | Darst 2022 | Eur Urol | 1 |
 | <a id="pmid-35032694"></a>[35032694](sources/pubmed-t-z.md#pmid-35032694) | Waters 2022 | J Allergy Clin Immunol Pract | 2 |
-| <a id="pmid-35034351"></a>[35034351](sources/pubmed-l-m.md#pmid-35034351) | Lee 2022 | Clin Pharmacol Ther | 4 |
+| <a id="pmid-35034351"></a>[35034351](sources/pubmed-l-m.md#pmid-35034351) | Lee 2022 | Clin Pharmacol Ther | 5 |
 | <a id="pmid-35042231"></a>[35042231](sources/pubmed-n-r.md#pmid-35042231) | Page 2022 | Blood Adv | 5 |
 | <a id="pmid-35042965"></a>[35042965](sources/pubmed-d-g.md#pmid-35042965) | Dennis 2022 | Commun Biol | 1 |
 | <a id="pmid-35043946"></a>[35043946](sources/pubmed-h-k.md#pmid-35043946) | Kunst 2022 | J Natl Cancer Inst | 28 |
@@ -2847,7 +2856,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-35812751"></a>[35812751](sources/pubmed-a-c.md#pmid-35812751) | Beaman 2022 | Front Genet | 2 |
 | <a id="pmid-35814340"></a>[35814340](sources/pubmed-n-r.md#pmid-35814340) | Russell 2022 | Lancet Reg Health Eur | 3 |
 | <a id="pmid-35817008"></a>[35817008](sources/pubmed-t-z.md#pmid-35817008) | Walton-Betancourth 2022 | Horm Res Paediatr | 2 |
-| <a id="pmid-35819423"></a>[35819423](sources/pubmed-n-r.md#pmid-35819423) | Oslin 2022 | JAMA | 3 |
+| <a id="pmid-35819423"></a>[35819423](sources/pubmed-n-r.md#pmid-35819423) | Oslin 2022 | JAMA | 6 |
 | <a id="pmid-35831902"></a>35831902 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-35839812"></a>[35839812](sources/pubmed-t-z.md#pmid-35839812) |  2022 | Lancet Glob Health | 6 |
 | <a id="pmid-35841619"></a>[35841619](sources/pubmed-t-z.md#pmid-35841619) | Wimo 2023 | Alzheimers Dement | 1 |
@@ -3213,6 +3222,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-38634223"></a>[38634223](sources/pubmed-s.md#pmid-38634223) | Sen 2024 | Mol Genet Genomic Med | 10 |
 | <a id="pmid-38634917"></a>[38634917](sources/pubmed-a-c.md#pmid-38634917) | Anand 2024 | Ann Hematol | 1 |
 | <a id="pmid-38637689"></a>[38637689](sources/pubmed-a-c.md#pmid-38637689) | Arends 2024 | Leukemia | 2 |
+| <a id="pmid-38645134"></a>[38645134](sources/pubmed-a-c.md#pmid-38645134) | Chao 2024 | bioRxiv | 2 |
 | <a id="pmid-38647516"></a>[38647516](sources/pubmed-a-c.md#pmid-38647516) | Bonilla 2024 | J Invest Dermatol | 2 |
 | <a id="pmid-38647646"></a>[38647646](sources/pubmed-h-k.md#pmid-38647646) | Knoblauch 2024 | J Neurooncol | 6 |
 | <a id="pmid-38649831"></a>[38649831](sources/pubmed-a-c.md#pmid-38649831) | Al-Maraghi 2024 | BMC Nephrol | 2 |
@@ -3389,6 +3399,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-39811557"></a>39811557 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-39824182"></a>39824182 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-39833204"></a>39833204 | (see the [audit](sources/audit.md)) | | 1 |
+| <a id="pmid-39838450"></a>[39838450](sources/pubmed-n-r.md#pmid-39838450) | Rubin 2025 | Genome Biol | 2 |
 | <a id="pmid-39846592"></a>[39846592](sources/pubmed-h-k.md#pmid-39846592) | Klippel 2025 | Int J Neonatal Screen | 3 |
 | <a id="pmid-39849575"></a>[39849575](sources/pubmed-l-m.md#pmid-39849575) | Monteleone 2025 | Health Qual Life Outcomes | 12 |
 | <a id="pmid-39854091"></a>39854091 | (see the [audit](sources/audit.md)) | | 1 |
@@ -3529,6 +3540,7 @@ Link to a source as `SOURCES.md#pmid-<PMID>`.
 | <a id="pmid-40840234"></a>[40840234](sources/pubmed-d-g.md#pmid-40840234) | Finn 2025 | ESMO Open | 11 |
 | <a id="pmid-40843901"></a>[40843901](sources/pubmed-d-g.md#pmid-40843901) | Donge 2025 | Int J Neonatal Screen | 4 |
 | <a id="pmid-40847393"></a>[40847393](sources/pubmed-s.md#pmid-40847393) | Su 2025 | BMC Pediatr | 3 |
+| <a id="pmid-40853608"></a>40853608 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-40879297"></a>[40879297](sources/pubmed-a-c.md#pmid-40879297) | Abdul 2025 | Invest Ophthalmol Vis Sci | 12 |
 | <a id="pmid-40890629"></a>40890629 | (see the [audit](sources/audit.md)) | | 1 |
 | <a id="pmid-40891872"></a>[40891872](sources/pubmed-t-z.md#pmid-40891872) | Velvin 2026 | Disabil Rehabil | 6 |

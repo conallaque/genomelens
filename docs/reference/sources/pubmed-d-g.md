@@ -780,6 +780,10 @@ Cited in 4 places: `data/pediatric_registry/citations.json` (pubmed.37920903.url
 **Esparza-Gordillo J, Weidinger S, Fölster-Holst R et al. (2009).** A common variant on chromosome 11q13 is associated with atopic dermatitis. *Nat Genet.* PMID [19349984](https://pubmed.ncbi.nlm.nih.gov/19349984/) · DOI [10.1038/ng.347](https://doi.org/10.1038/ng.347)  
 Cited in 3 places: `data/allergy/registry.json` (entries[].sources[].pmid); `data/allergy/registry.json` (entries[].sources[].url); `data/allergy/registry.json` (entries[].variants[].effect_allele_quote_source.pmid)
 
+<a id="pmid-31679514"></a>
+**Esposito D, Weile J, Shendure J et al. (2019).** MaveDB: an open-source platform to distribute and interpret data from multiplexed assays of variant effect. *Genome Biol.* PMID [31679514](https://pubmed.ncbi.nlm.nih.gov/31679514/) · DOI [10.1186/s13059-019-1845-6](https://doi.org/10.1186/s13059-019-1845-6) · PMC6827219  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/mave_scores.py` (CITATION)
+
 <a id="pmid-30218030"></a>
 **Esserman LJ, LaCroix AZ (2018).** Precision risk-based screening might maximize benefit and minimize harm. *Nat Rev Clin Oncol.* PMID [30218030](https://pubmed.ncbi.nlm.nih.gov/30218030/) · DOI [10.1038/s41571-018-0093-0](https://doi.org/10.1038/s41571-018-0093-0)  
 Cited in 1 places: `docs/evidence/OPPORTUNITY-PRS-STRATIFICATION.md` (2.3 A published methodological challenge exists and must be cited alongside)
@@ -1582,7 +1586,7 @@ Cited in 2 places: `data/cpic_cc0/drug_table.json` (drugs[].dosing_recommendatio
 
 <a id="pmid-29385237"></a>
 **Goetz MP, Sangkuhl K, Guchelaar HJ et al. (2018).** Clinical Pharmacogenetics Implementation Consortium (CPIC) Guideline for CYP2D6 and Tamoxifen Therapy. *Clin Pharmacol Ther.* PMID [29385237](https://pubmed.ncbi.nlm.nih.gov/29385237/) · DOI [10.1002/cpt.1007](https://doi.org/10.1002/cpt.1007) · PMC5931215  
-Cited in 3 places: `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `data/econ/pgx_decision_evidence.json` (decisions[].sources[].id); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each)
+Cited in 4 places: `data/cpic_cc0/level_a_pairs.json` (pairs[].pmids); `data/econ/pgx_decision_evidence.json` (decisions[].sources[].id); `docs/CPIC_LEVEL_A_COVERAGE.md` (CPIC level A gene-drug pairs and what the engine does with each); `econ/research/drug_action_econ.py` (DDGI_TABLE)
 
 <a id="pmid-15076658"></a>
 **Goetzel RZ, Long SR, Ozminkowski RJ et al. (2004).** Health, absence, disability, and presenteeism cost estimates of certain physical and mental health conditions affecting U.S. employers. *J Occup Environ Med.* PMID [15076658](https://pubmed.ncbi.nlm.nih.gov/15076658/) · DOI [10.1097/01.jom.0000121151.40413.bd](https://doi.org/10.1097/01.jom.0000121151.40413.bd)  
@@ -1819,6 +1823,10 @@ Cited in 6 places: `data/gene_detection/conditions.json` (conditions.uro_agt.bli
 <a id="pmid-22095942"></a>
 **Gribouval O, Morinière V, Pawtowski A et al. (2012).** Spectrum of mutations in the renin-angiotensin system genes in autosomal recessive renal tubular dysgenesis. *Hum Mutat.* PMID [22095942](https://pubmed.ncbi.nlm.nih.gov/22095942/) · DOI [10.1002/humu.21661](https://doi.org/10.1002/humu.21661)  
 Cited in 3 places: `data/gene_detection/conditions.json` (conditions.uro_agt.blind_spots[].pmids); `data/gene_detection/conditions.json` (conditions.uro_agt.genotype_rules[].pmids); `data/gene_detection/conditions.json` (conditions.uro_agtr1.blind_spots[].pmids)
+
+<a id="pmid-28138153"></a>
+**Griffith M, Spies NC, Krysiak K et al. (2017).** CIViC is a community knowledgebase for expert crowdsourcing the clinical interpretation of variants in cancer. *Nat Genet.* PMID [28138153](https://pubmed.ncbi.nlm.nih.gov/28138153/) · DOI [10.1038/ng.3774](https://doi.org/10.1038/ng.3774) · PMC5367263  
+Cited in 2 places: `core/data_licence.py` (ASSETS); `core/evidence_packs.py` (CITATIONS)
 
 <a id="pmid-10053178"></a>
 **Grimbacher B, Holland SM, Gallin JI et al. (1999).** Hyper-IgE syndrome with recurrent infections--an autosomal dominant multisystem disorder. *N Engl J Med.* PMID [10053178](https://pubmed.ncbi.nlm.nih.gov/10053178/) · DOI [10.1056/NEJM199903043400904](https://doi.org/10.1056/NEJM199903043400904)  

@@ -4426,7 +4426,7 @@ def analyze_welfare_comparison(voi: float, test_cost: float,
     one that reaches fewer, which is why the access channel below can dominate
     the per-person effect. See docs/METHODS.md section 22.
  Disclosure risk deters testing
-    altogether (Akerlof-style unravelling): people who decline forfeit the *entire* VOI.
+    altogether (Akerlof-style unraveling): people who decline forfeit the *entire* VOI.
     Social surplus is therefore participation-weighted, and local analysis can dominate
     on access even where per-person benefit is identical.
 

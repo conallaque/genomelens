@@ -63,6 +63,10 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DBSNP_SYSTEM`](core.md#core-fhir_export--DBSNP_SYSTEM) (constant), `core/fhir_export.py`
 - [`DBSNP_TABLE`](core.md#core-allele_audit--DBSNP_TABLE) (constant), `core/allele_audit.py`
 - [`DBSNP_TSV`](tools-audit.md#tools-audit-audit_coordinate_quality--DBSNP_TSV) (constant), `tools/audit/audit_coordinate_quality.py`
+- [`Ddgi`](econ-research.md#econ-research-drug_action_econ--Ddgi) (class), `econ/research/drug_action_econ.py`
+- [`ddgi_expected`](econ-research.md#econ-research-drug_action_econ--ddgi_expected) (function), `econ/research/drug_action_econ.py`
+- [`ddgi_status`](econ-research.md#econ-research-drug_action_econ--ddgi_status) (function), `econ/research/drug_action_econ.py`
+- [`DDGI_TABLE`](econ-research.md#econ-research-drug_action_econ--DDGI_TABLE) (constant), `econ/research/drug_action_econ.py`
 - [`decide`](core.md#core-pgs_policy--decide) (function), `core/pgs_policy.py`
 - [`decide`](core.md#core-read_phasing--decide) (function), `core/read_phasing.py`
 - [`decide`](econ-audit.md#econ-audit-attribution_decision--decide) (function), `econ/audit/attribution_decision.py`
@@ -332,6 +336,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DISCORDANT`](wellness.md#wellness-hormone_reconciliation--DISCORDANT) (constant), `wellness/hormone_reconciliation.py`
 - [`DISCOUNT`](econ-pathways.md#econ-pathways-eye-keratoconus_wgs--DISCOUNT) (constant), `econ/pathways/eye/keratoconus_wgs.py`
 - [`DISCOUNT`](econ-pathways.md#econ-pathways-iron-hfe_degraaff2017--DISCOUNT) (constant), `econ/pathways/iron/hfe_degraaff2017.py`
+- [`discount_factor`](econ-research.md#econ-research-drug_action_econ--discount_factor) (function), `econ/research/drug_action_econ.py`
 - [`discount_factors`](econ-lifecourse.md#econ-lifecourse-streams--discount_factors) (function), `econ/lifecourse/streams.py`
 - [`discount_factors`](econ-methods.md#econ-methods-cohort_solver--discount_factors) (function), `econ/methods/cohort_solver.py`
 - [`DISCOUNT_RATE`](econ-methods.md#econ-methods-frontier--DISCOUNT_RATE) (constant), `econ/methods/frontier.py`
@@ -342,6 +347,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DISCOUNT_RATE`](econ-voi.md#econ-voi-value_of_information--DISCOUNT_RATE) (constant), `econ/voi/value_of_information.py`
 - [`DISCOUNT_SENSITIVITY`](econ-voi.md#econ-voi-value_of_information--DISCOUNT_SENSITIVITY) (constant), `econ/voi/value_of_information.py`
 - [`discount_weights`](econ-methods.md#econ-methods-engine--discount_weights) (function), `econ/methods/engine.py`
+- [`discover`](tools-builders.md#tools-builders-build_mavedb_pack--discover) (function), `tools/builders/build_mavedb_pack.py`
 - [`discover_all`](core.md#core-curated_sources--discover_all) (function), `core/curated_sources.py`
 - [`discover_data_files`](core.md#core-curated_sources--discover_data_files) (function), `core/curated_sources.py`
 - [`discover_labs`](core.md#core-health_record_labs--discover_labs) (function), `core/health_record_labs.py`
@@ -374,9 +380,13 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`dispositions`](econ-totals.md#econ-totals-gene_detection_values--dispositions) (function), `econ/totals/gene_detection_values.py`
 - [`Dist`](econ-lifecourse.md#econ-lifecourse-uncertainty--Dist) (class), `econ/lifecourse/uncertainty.py`
 - [`Dist`](econ-program.md#econ-program-newborn_psa_inputs--Dist) (class), `econ/program/newborn_psa_inputs.py`
+- [`distill_actionability`](core.md#core-evidence_packs--distill_actionability) (function), `core/evidence_packs.py`
+- [`distill_civic`](core.md#core-evidence_packs--distill_civic) (function), `core/evidence_packs.py`
 - [`distill_clinvar_vcf`](risk.md#risk-clinical_variants--distill_clinvar_vcf) (function), `risk/clinical_variants.py`
 - [`distill_g2p`](core.md#core-evidence_packs--distill_g2p) (function), `core/evidence_packs.py`
 - [`distill_gencc`](core.md#core-evidence_packs--distill_gencc) (function), `core/evidence_packs.py`
+- [`distill_rmc`](core.md#core-evidence_packs--distill_rmc) (function), `core/evidence_packs.py`
+- [`distill_rows`](core.md#core-mave_scores--distill_rows) (function), `core/mave_scores.py`
 - [`distribution`](serve.md#serve-cohort_dashboard--distribution) (function), `serve/cohort_dashboard.py`
 - [`distribution_at`](econ-pathways.md#econ-pathways-iron-hfe_degraaff2017--distribution_at) (function), `econ/pathways/iron/hfe_degraaff2017.py`
 - [`distributional_cea`](econ-methods.md#econ-methods-decision--distributional_cea) (function), `econ/methods/decision.py`
@@ -420,6 +430,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DOSSIERS`](tools-builders.md#tools-builders-uro_readings--DOSSIERS) (constant), `tools/builders/uro_readings.py`
 - [`dotted_of`](tools-dev.md#tools-dev-program_index--dotted_of) (function), `tools/dev/program_index.py`
 - [`download_to`](entry-points.md#setup--download_to) (function), `setup.py`
+- [`DownloadCapReached`](tools-builders.md#tools-builders-build_mavedb_pack--DownloadCapReached) (class), `tools/builders/build_mavedb_pack.py`
 - [`downsample`](tools-benchmark.md#tools-benchmark-validate_mt_read_depth--downsample) (function), `tools/benchmark/validate_mt_read_depth.py`
 - [`downstream_net_cost`](econ-audit.md#econ-audit-fh_screening_printed--downstream_net_cost) (function), `econ/audit/fh_screening_printed.py`
 - [`DP_KEY`](econ-adapters.md#econ-adapters-research_lifetime_timing--DP_KEY) (constant), `econ/adapters/research_lifetime_timing.py`
@@ -472,7 +483,10 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`DRAWN_ON`](tools-demo.md#tools-demo-multimodal_benchmark--DRAWN_ON) (constant), `tools/demo/multimodal_benchmark.py`
 - [`driver_rule`](core.md#core-chip_reads--driver_rule) (function), `core/chip_reads.py`
 - [`DROP`](tools-dev.md#tools-dev-production_reachability--DROP) (constant), `tools/dev/production_reachability.py`
+- [`drug_action_entries`](econ-research.md#econ-research-drug_action_econ--drug_action_entries) (function), `econ/research/drug_action_econ.py`
 - [`DRUG_ADVICE_CATEGORIES`](core.md#core-pgx_display_policy--DRUG_ADVICE_CATEGORIES) (constant), `core/pgx_display_policy.py`
+- [`DRUG_ARM_TEXT`](core.md#core-mave_scores--DRUG_ARM_TEXT) (constant), `core/mave_scores.py`
+- [`DRUG_ARM_URNS`](core.md#core-mave_scores--DRUG_ARM_URNS) (constant), `core/mave_scores.py`
 - [`drug_counts`](tools-benchmark.md#tools-benchmark-validate_drug_phenotypes_wgs--drug_counts) (function), `tools/benchmark/validate_drug_phenotypes_wgs.py`
 - [`drug_database_freshness`](pgx.md#pgx-core--drug_database_freshness) (function), `pgx/core.py`
 - [`drug_database_license_block`](pgx.md#pgx-core--drug_database_license_block) (function), `pgx/core.py`
@@ -745,6 +759,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`EVENT_AGES`](econ-pathways.md#econ-pathways-cancer-palb2_surveillance--EVENT_AGES) (constant), `econ/pathways/cancer/palb2_surveillance.py`
 - [`EVENT_INCIDENCE`](econ-methods.md#econ-methods-survival_evidence--EVENT_INCIDENCE) (constant), `econ/methods/survival_evidence.py`
 - [`event_probability_text`](econ-parameters.md#econ-parameters-fh_discovehr--event_probability_text) (function), `econ/parameters/fh_discovehr.py`
+- [`EventAction`](econ-research.md#econ-research-drug_action_econ--EventAction) (class), `econ/research/drug_action_econ.py`
 - [`EventDeltas`](econ-research.md#econ-research-vha_antiplatelet_model--EventDeltas) (class), `econ/research/vha_antiplatelet_model.py`
 - [`every_row_for_main`](report.md#report-pages-economics-research_models--every_row_for_main) (function), `report/pages/economics/research_models.py`
 - [`EVIDENCE`](tools-builders.md#tools-builders-build_repeat_rules--EVIDENCE) (constant), `tools/builders/build_repeat_rules.py`
@@ -753,6 +768,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`EVIDENCE_HAIRCUT`](econ-voi.md#econ-voi-value_of_information--EVIDENCE_HAIRCUT) (constant), `econ/voi/value_of_information.py`
 - [`evidence_label`](econ-pathways.md#econ-pathways-pgx-cpic_level_a--evidence_label) (function), `econ/pathways/pgx/cpic_level_a.py`
 - [`EVIDENCE_MODULES`](econ-adapters.md#econ-adapters-research_iron_cvd--EVIDENCE_MODULES) (constant), `econ/adapters/research_iron_cvd.py`
+- [`EVIDENCE_PACK_USER_AGENT`](entry-points.md#setup--EVIDENCE_PACK_USER_AGENT) (constant), `setup.py`
 - [`EVIDENCE_PATH`](wellness.md#wellness-supplement_economics--EVIDENCE_PATH) (constant), `wellness/supplement_economics.py`
 - [`evidence_permits_value`](econ-pathways.md#econ-pathways-pathway--evidence_permits_value) (function), `econ/pathways/pathway.py`
 - [`evidence_populations`](econ-methods.md#econ-methods-uncertainty_register--evidence_populations) (function), `econ/methods/uncertainty_register.py`
@@ -913,6 +929,7 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`Family`](econ-audit.md#econ-audit-psa_eligibility--Family) (class), `econ/audit/psa_eligibility.py`
 - [`family_history_modifiers`](econ-research.md#econ-research-discovery_modifiers--family_history_modifiers) (function), `econ/research/discovery_modifiers.py`
 - [`family_ledger`](econ-lifecourse.md#econ-lifecourse-family_ledger--family_ledger) (function), `econ/lifecourse/family_ledger.py`
+- [`family_planning_triggers`](report.md#report-roh_context--family_planning_triggers) (function), `report/roh_context.py`
 - [`FamilyHistory`](core.md#core-clinical_state_context--FamilyHistory) (class), `core/clinical_state_context.py`
 - [`FamilyHistoryEntry`](core.md#core-clinical_state_context--FamilyHistoryEntry) (class), `core/clinical_state_context.py`
 - [`FamilyHistoryStrength`](core.md#core-clinical_state_context--FamilyHistoryStrength) (class), `core/clinical_state_context.py`
@@ -959,13 +976,17 @@ Other letters: [A-C](names-a-c.md) · [G-L](names-g-l.md) · [M-O](names-m-o.md)
 - [`figures`](tools-audit.md#tools-audit-econ_parity--figures) (function), `tools/audit/econ_parity.py`
 - [`FILE_ARGS`](core.md#core-public_allowlist--FILE_ARGS) (constant), `core/public_allowlist.py`
 - [`file_blocker`](core.md#core-variants_only--file_blocker) (function), `core/variants_only.py`
+- [`file_evidence_html`](report.md#report-evidence_context--file_evidence_html) (function), `report/evidence_context.py`
 - [`file_expressions`](tools-dev.md#tools-dev-move_modules--file_expressions) (function), `tools/dev/move_modules.py`
+- [`file_genotypes`](report.md#report-evidence_context--file_genotypes) (function), `report/evidence_context.py`
+- [`file_matches`](report.md#report-evidence_context--file_matches) (function), `report/evidence_context.py`
 - [`FILE_PATH`](tools-dev.md#tools-dev-move_modules--FILE_PATH) (constant), `tools/dev/move_modules.py`
 - [`FILE_PATH_UNRESOLVED`](tools-dev.md#tools-dev-move_modules--FILE_PATH_UNRESOLVED) (constant), `tools/dev/move_modules.py`
 - [`FILE_ROLES`](serve.md#serve-runs--FILE_ROLES) (constant), `serve/runs.py`
 - [`file_times`](tools-dev.md#tools-dev-test_tiers--file_times) (function), `tools/dev/test_tiers.py`
 - [`FILES`](risk.md#risk-hard_regions--FILES) (constant), `risk/hard_regions.py`
 - [`FILES`](tools-builders.md#tools-builders-build_nhanes_lipid_prior--FILES) (constant), `tools/builders/build_nhanes_lipid_prior.py`
+- [`FILES_DISAGREE`](tools-builders.md#tools-builders-build_sprime_archaic--FILES_DISAGREE) (constant), `tools/builders/build_sprime_archaic.py`
 - [`files_match`](tools-docs.md#tools-docs-fetch_vendor--files_match) (function), `tools/docs/fetch_vendor.py`
 - [`FileScan`](tools-dev.md#tools-dev-program_index--FileScan) (class), `tools/dev/program_index.py`
 - [`fill_af_from_reference`](risk.md#risk-pgs_packed--fill_af_from_reference) (function), `risk/pgs_packed.py`

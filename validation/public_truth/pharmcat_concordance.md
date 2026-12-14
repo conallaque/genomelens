@@ -6,7 +6,7 @@ GenomeLens and PharmCAT, a widely used open-source pharmacogenomics caller, were
 
 ## What these numbers describe
 
-The counts were measured once, on a frozen research build of GenomeLens (program revision `b76a6bb1`, setup manifest `29c8ec0d`) and PharmCAT v3.4.0. **This release's code has changed since that build, so the page describes that build, not this release, and rerunning the tools in this repository can give different counts.** The method, the truth tables and the scoring code are in this repository, so anyone can measure it again.
+The counts were measured on a frozen research build of GenomeLens (program revision `b76a6bb1`, setup manifest `29c8ec0d`) and PharmCAT v3.4.0. **They were reproduced on this release's code (commit `cab55b3`) on December 13, 2026: all 148 of 148 samples gave identical drug-gene results for the gVCF and the variant-sites-only forms.** The gVCF-plus-reads row was not rerun; it comes from the measured build. The method, the truth tables and the scoring code are in this repository, so anyone can measure it again.
 
 ## The setup
 

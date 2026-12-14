@@ -132,8 +132,10 @@ The optional archaic-segment table (Sprime calls, Browning et al. 2018) and a pe
 | <a id="ancestry-archaic_pack--FRAME_ENOUGH"></a>`FRAME_ENOUGH` | constant |  | a frame that reads fewer sites than this is a whole-genome file reduced to curated rsIDs: the callset is asked instead |
 | <a id="ancestry-archaic_pack--CALLSET_MAX_SITES"></a>`CALLSET_MAX_SITES` | constant |  | the most table sites a callset is asked about (point lookups are slow on a whole genome); the subset is spread evenly along the table |
 | <a id="ancestry-archaic_pack--REGION_MIN_READ"></a>`REGION_MIN_READ` | constant |  | a region is assessed when at least this many of its sites were read, and shown as "most sites carry" when this share of them carry at least one archaic-matching allele |
+| <a id="ancestry-archaic_pack--MATCH_GROUPS"></a>`MATCH_GROUPS` | constant |  | the match groups of the split, in the order the report lists them, from a site's NMATCH and DMATCH codes (the builder's MATCH_CODES: 1 match, 2 mismatch; 0, 3 and 4 are no value, notcomp and files that disagree, all not comparable) |
+| <a id="ancestry-archaic_pack--REBUILD_NOTE"></a>`REBUILD_NOTE` | constant |  | the one line a format-1 table (no match codes) adds under its count |
 | <a id="ancestry-archaic_pack--default_path"></a>`default_path` | function |  |  |
-| <a id="ancestry-archaic_pack--ArchaicPack"></a>`ArchaicPack` | class | `meta, chrom, pos, ref, alt, intro, pops, score, region, region_chrom, region_start, region_end, region_n, region_pops, region_score, _tables` | The installed table as read from its file. |
+| <a id="ancestry-archaic_pack--ArchaicPack"></a>`ArchaicPack` | class | `meta, chrom, pos, ref, alt, intro, pops, score, region, region_chrom, region_start, region_end, region_n, region_pops, region_score, nmatch, dmatch, _tables` | The installed table as read from its file. |
 | `ArchaicPack.n_snps` | method |  |  |
 | `ArchaicPack.position_table` | method | `build` | The sites as (chrom, pos, ref, alt, index). |
 | `_View.position_table` | method | `build` |  |
@@ -141,11 +143,12 @@ The optional archaic-segment table (Sprime calls, Browning et al. 2018) and a pe
 | <a id="ancestry-archaic_pack--archaic_dose"></a>`archaic_dose` | function | `alt_dose, intro` | Copies of the introgressed allele from copies of ALT: ALT's count where ALT is the introgressed allele, 2 minus it where REF is. |
 | <a id="ancestry-archaic_pack--read_dosage"></a>`read_dosage` | function | `pack, snps_df, build` | ALT counts at the table's sites for one person, NaN where unread. |
 | <a id="ancestry-archaic_pack--analyze"></a>`analyze` | function | `snps_df, build, path` | The person's archaic-matching alleles at the installed table, or None when no table is installed (the caller then adds nothing). |
+| <a id="ancestry-archaic_pack--match_group"></a>`match_group` | function | `nmatch, dmatch` | Each site's group, an index into MATCH_GROUPS, from its NMATCH and DMATCH codes. |
 
-Constants: <a id="ancestry-archaic_pack--PACK_NAME"></a>`PACK_NAME`, <a id="ancestry-archaic_pack--PACK_BUILD"></a>`PACK_BUILD`, <a id="ancestry-archaic_pack--REGION_CARRY_SHARE"></a>`REGION_CARRY_SHARE`, <a id="ancestry-archaic_pack--REGIONS_SHOWN"></a>`REGIONS_SHOWN`. Private: `_BASES`, `_GRCH37`, `_GRCH38`, `_View`, `_CACHE`, `_norm_build`, `_thin`, `_callset_available`, `_is_sequencing`, `_regions`.
+Constants: <a id="ancestry-archaic_pack--PACK_NAME"></a>`PACK_NAME`, <a id="ancestry-archaic_pack--PACK_BUILD"></a>`PACK_BUILD`, <a id="ancestry-archaic_pack--REGION_CARRY_SHARE"></a>`REGION_CARRY_SHARE`, <a id="ancestry-archaic_pack--REGIONS_SHOWN"></a>`REGIONS_SHOWN`, <a id="ancestry-archaic_pack--NO_COLUMNS_NOTE"></a>`NO_COLUMNS_NOTE`. Private: `_BASES`, `_GRCH37`, `_GRCH38`, `_MATCH`, `_MISMATCH`, `_View`, `_CACHE`, `_norm_build`, `_thin`, `_callset_available`, `_is_sequencing`, `_genome_match`, `_regions`.
 
 - **Used by** (2): [`ancestry/deep.py`](ancestry.md#ancestry-deep) (`analyze`); [`setup.py`](entry-points.md#setup) (`PACK_NAME`)
-- **Tests that import it** (2): `tests/unit/test_archaic_pack.py`, `tests/unit/test_setup_inventory.py`
+- **Tests that import it** (3): `tests/unit/test_archaic_match.py`, `tests/unit/test_archaic_pack.py`, `tests/unit/test_setup_inventory.py`
 - **Sources:** datasets: 1000 Genomes
 
 <a id="ancestry-contracts"></a>
@@ -182,7 +185,7 @@ Deep Ancestry — archaic + ancient-population + sub-continental + migration Run
 Private: `_NEANDERTHAL_SNPS`, `_ANCIENT_FINGERPRINTS`, `_count_derived`, `_NS_EUROPE_AXIS`, `_Y_TIMELINE`, `_MT_TIMELINE`, `_longest_prefix`.
 
 - **Used by** (4): [`analyze.py`](entry-points.md#analyze) (`analyze_deep_ancestry`); [`pipeline/common.py`](pipeline.md#pipeline-common) (`analyze_deep_ancestry`); [`pipeline/modules.py`](pipeline.md#pipeline-modules) (`analyze_deep_ancestry`); [`pipeline/stages/panels.py`](pipeline.md#pipeline-stages-panels) (`analyze_deep_ancestry`)
-- **Tests that import it** (4): `tests/unit/test_archaic_pack.py`, `tests/unit/test_deep_ancestry.py`, `tests/unit/test_mt_haplogroup_reported_call.py`, `tests/unit/test_plus_strand_wellness_and_tables.py`
+- **Tests that import it** (5): `tests/unit/test_archaic_match.py`, `tests/unit/test_archaic_pack.py`, `tests/unit/test_deep_ancestry.py`, `tests/unit/test_mt_haplogroup_reported_call.py`, `tests/unit/test_plus_strand_wellness_and_tables.py`
 - **In a run:** makes `deep_ancestry_result` (stage 11); receives `detected_build`, `mt_result`, `snps_df`, `y_result`
 
 <a id="ancestry-local"></a>

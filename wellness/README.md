@@ -24,7 +24,7 @@ Non-clinical-risk analyses: nutrition, exercise, supplements, bloodwork interpre
 | `bloodwork_ingest.py` | 873 | production | One ingestion boundary for `--bloodwork`, whatever the file actually is. |
 | `contracts.py` | 65 | production | The shapes of the `wellness` results that later pipeline stages read: bloodwork, neurochemistry and immunogenetics. |
 | `core.py` | 531 | production | Wellness Predictions |
-| `detox.py` | 789 | production | Detoxification & Environmental Resilience Panel |
+| `detox.py` | 787 | production | Detoxification & Environmental Resilience Panel |
 | `endocrine_context.py` | 83 | tests only | Qualitative reconciliation of PhenoAge with the endocrine picture. |
 | `environmental_optimization.py` | 318 | production | Environmental Optimization — behavioral protocols the report should generate |
 | `exercise.py` | 1,572 | production | Personalized Exercise Programming |

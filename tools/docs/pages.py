@@ -41,6 +41,7 @@ SECTIONS: tuple[tuple[str, tuple[Page, ...]], ...] = (
     ("User guide", (
         Page("user/what-v2-changes.md", "What v2.0 changes", "docs/WHAT_V2_CHANGES.md", audience="partner"),
         Page("user/about.md", "About GenomeLens", "README.md"),
+        Page("user/overview.md", "Full overview", "docs/OVERVIEW.md"),
         Page("user/architecture.md", "How a run flows", "ARCHITECTURE.md"),
         Page("user/running.md", "Running GenomeLens", "docs/USAGE.md"),
         Page("user/report-modes.md", "Report modes", "docs/REPORT_MODES.md"),

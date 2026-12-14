@@ -4,7 +4,7 @@
   "date": "2026-12-13",
   "smoke_seconds_per_file": 0.5,
   "core_seconds_per_file": 10.0,
-  "files_measured": 1237
+  "files_measured": 1245
  },
  "smoke": [
   "tests/golden/test_v6_golden.py",
@@ -128,6 +128,7 @@
   "tests/unit/test_ancient_dna_report_section.py",
   "tests/unit/test_apoe_homozygous_alt_chip.py",
   "tests/unit/test_ar_carriers_priced_in_reproductive_row.py",
+  "tests/unit/test_archaic_match.py",
   "tests/unit/test_array_indel_calls.py",
   "tests/unit/test_array_ppv.py",
   "tests/unit/test_artifact_consistency.py",
@@ -201,6 +202,7 @@
   "tests/unit/test_chip_vcf_source_line_e952.py",
   "tests/unit/test_ci_summary.py",
   "tests/unit/test_cis_phase_note.py",
+  "tests/unit/test_civic_drug_action_econ.py",
   "tests/unit/test_claims_boundary_e11.py",
   "tests/unit/test_cli.py",
   "tests/unit/test_clingen_validity.py",
@@ -506,6 +508,8 @@
   "tests/unit/test_markov_model.py",
   "tests/unit/test_mask_build_gate.py",
   "tests/unit/test_matched_wgs_fixture.py",
+  "tests/unit/test_mave_scores.py",
+  "tests/unit/test_mave_scores_not_installed.py",
   "tests/unit/test_mcf_from_registry_a2.py",
   "tests/unit/test_mefv_identity.py",
   "tests/unit/test_metal_oxidative_econ_carriage.py",
@@ -831,11 +835,14 @@
   "tests/unit/test_rhd_depth_grch37.py",
   "tests/unit/test_rhd_depth_wgs_2026_10_12.py",
   "tests/unit/test_roh_backbone_builder.py",
+  "tests/unit/test_roh_family_planning_value_wave3.py",
   "tests/unit/test_roh_founder_tier_on_sequence_input.py",
   "tests/unit/test_roh_genotypes.py",
   "tests/unit/test_roh_grch37_backbone.py",
+  "tests/unit/test_roh_homozygous_context_wave3.py",
   "tests/unit/test_roh_narrative_consistency.py",
   "tests/unit/test_roh_panel_value.py",
+  "tests/unit/test_roh_relatedness_value_wave3.py",
   "tests/unit/test_roh_schema.py",
   "tests/unit/test_roh_unavailable_is_not_zero.py",
   "tests/unit/test_roh_value_shown.py",
@@ -1117,6 +1124,7 @@
   "tests/unit/test_ancient_dna_report_section.py",
   "tests/unit/test_apoe_homozygous_alt_chip.py",
   "tests/unit/test_ar_carriers_priced_in_reproductive_row.py",
+  "tests/unit/test_archaic_match.py",
   "tests/unit/test_array_indel_calls.py",
   "tests/unit/test_array_ppv.py",
   "tests/unit/test_array_vcf_assay.py",
@@ -1203,6 +1211,7 @@
   "tests/unit/test_ci_summary.py",
   "tests/unit/test_cis_phase_note.py",
   "tests/unit/test_cited_pmids_match_their_text_e334.py",
+  "tests/unit/test_civic_drug_action_econ.py",
   "tests/unit/test_claims_boundary_e11.py",
   "tests/unit/test_cli.py",
   "tests/unit/test_clingen_validity.py",
@@ -1358,6 +1367,7 @@
   "tests/unit/test_evidence_lines_e3.py",
   "tests/unit/test_evidence_packs.py",
   "tests/unit/test_evidence_packs_not_installed.py",
+  "tests/unit/test_evidence_packs_wave2.py",
   "tests/unit/test_evppi_regression_2026_11_19.py",
   "tests/unit/test_excluded_rows_show_their_values_hv64_hv41.py",
   "tests/unit/test_execution_provenance.py",
@@ -1580,6 +1590,8 @@
   "tests/unit/test_markov_model.py",
   "tests/unit/test_mask_build_gate.py",
   "tests/unit/test_matched_wgs_fixture.py",
+  "tests/unit/test_mave_scores.py",
+  "tests/unit/test_mave_scores_not_installed.py",
   "tests/unit/test_mcf_from_registry_a2.py",
   "tests/unit/test_measured_null_shows_the_printed_result_hv28.py",
   "tests/unit/test_mefv_identity.py",
@@ -1993,11 +2005,14 @@
   "tests/unit/test_roh_bcftools_from_gvcf.py",
   "tests/unit/test_roh_carrier_panel_prior.py",
   "tests/unit/test_roh_detection.py",
+  "tests/unit/test_roh_family_planning_value_wave3.py",
   "tests/unit/test_roh_founder_tier_on_sequence_input.py",
   "tests/unit/test_roh_genotypes.py",
   "tests/unit/test_roh_grch37_backbone.py",
+  "tests/unit/test_roh_homozygous_context_wave3.py",
   "tests/unit/test_roh_narrative_consistency.py",
   "tests/unit/test_roh_panel_value.py",
+  "tests/unit/test_roh_relatedness_value_wave3.py",
   "tests/unit/test_roh_schema.py",
   "tests/unit/test_roh_unavailable_is_not_zero.py",
   "tests/unit/test_roh_value_shown.py",
@@ -2221,6 +2236,7 @@
  ],
  "unmeasured": [
   "tests/unit/test_cpic_level_a_doc_tool.py",
+  "tests/unit/test_drug_action_econ.py",
   "tests/unit/test_real_data_html_json_parity.py"
  ],
  "measured": {
@@ -2800,6 +2816,10 @@
    "tests": 12,
    "seconds": 0.1
   },
+  "tests/unit/test_archaic_match.py": {
+   "tests": 12,
+   "seconds": 0.16
+  },
   "tests/unit/test_archaic_pack.py": {
    "tests": 43,
    "seconds": 14.464
@@ -3163,6 +3183,10 @@
   "tests/unit/test_cited_pmids_match_their_text_e334.py": {
    "tests": 7,
    "seconds": 8.88
+  },
+  "tests/unit/test_civic_drug_action_econ.py": {
+   "tests": 10,
+   "seconds": 0.087
   },
   "tests/unit/test_claims_boundary_e11.py": {
    "tests": 8,
@@ -3803,6 +3827,10 @@
   "tests/unit/test_evidence_packs_not_installed.py": {
    "tests": 6,
    "seconds": 0.142
+  },
+  "tests/unit/test_evidence_packs_wave2.py": {
+   "tests": 144,
+   "seconds": 2.975
   },
   "tests/unit/test_evppi_regression_2026_11_19.py": {
    "tests": 12,
@@ -4707,6 +4735,14 @@
   "tests/unit/test_matched_wgs_fixture.py": {
    "tests": 24,
    "seconds": 0.24
+  },
+  "tests/unit/test_mave_scores.py": {
+   "tests": 27,
+   "seconds": 0.104
+  },
+  "tests/unit/test_mave_scores_not_installed.py": {
+   "tests": 5,
+   "seconds": 0.146
   },
   "tests/unit/test_mcf_from_registry_a2.py": {
    "tests": 7,
@@ -6404,6 +6440,10 @@
    "tests": 10,
    "seconds": 1.072
   },
+  "tests/unit/test_roh_family_planning_value_wave3.py": {
+   "tests": 13,
+   "seconds": 0.027
+  },
   "tests/unit/test_roh_founder_tier_on_sequence_input.py": {
    "tests": 4,
    "seconds": 0.002
@@ -6416,6 +6456,10 @@
    "tests": 4,
    "seconds": 0.206
   },
+  "tests/unit/test_roh_homozygous_context_wave3.py": {
+   "tests": 5,
+   "seconds": 0.081
+  },
   "tests/unit/test_roh_narrative_consistency.py": {
    "tests": 12,
    "seconds": 0.022
@@ -6423,6 +6467,10 @@
   "tests/unit/test_roh_panel_value.py": {
    "tests": 9,
    "seconds": 0.0
+  },
+  "tests/unit/test_roh_relatedness_value_wave3.py": {
+   "tests": 7,
+   "seconds": 0.001
   },
   "tests/unit/test_roh_schema.py": {
    "tests": 5,

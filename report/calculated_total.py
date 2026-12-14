@@ -29,6 +29,17 @@ from report.components.provenance_label import marked_html
 
 logger = logging.getLogger(__name__)
 
+#: entries this report adds to the projected list beyond the curated table (the ROH-adjusted family-planning value, owner 2026-12-13), set by `report_lookup`; empty outside a build
+_EXTRA_ENTRIES: contextvars.ContextVar = contextvars.ContextVar("report_calculated_extra_entries", default=())
+
+
+def _projected(economics_result, modeled_total) -> dict:
+    """`projected_values` with the report's extra entries (none unless `report_lookup` was given some, so every page is unchanged without them)."""
+    from econ.totals.projected_value import projected_values
+    extra = list(_EXTRA_ENTRIES.get())
+    return projected_values(economics_result, dict(modeled_total or {}), extra_entries=extra or None)
+
+
 LABEL = "Calculated for this genome"
 
 
@@ -38,8 +49,7 @@ def calculated_total(economics_result, modeled_total) -> dict | None:
     A failure is logged, never swallowed silently, and the caller prints nothing: the evidence-qualified figure beside it is unaffected.
     """
     try:
-        from econ.totals.projected_value import projected_values
-        return dict(projected_values(economics_result, dict(modeled_total or {})).get("total") or {}) or None
+        return dict(_projected(economics_result, modeled_total).get("total") or {}) or None
     except Exception as exc:  # a large subsystem; the page must still build without this tile
         logger.warning("the calculated total could not be built (%s: %s); no calculated tile is shown", type(exc).__name__, exc)
         return None
@@ -60,6 +70,12 @@ def basis_sentence(total: dict) -> str:
              (total.get("projected_findings"), "projected scenarios (Estimated)")]
     if sum(1 for v, _ in kinds if v) > 1:
         out += " It adds " + ", ".join(f"{money(v)} {name}" for v, name in kinds if v) + "."
+    if total.get("roh_family_planning") is not None:
+        out += (f" It includes the ROH-adjusted family-planning value ({money(total['roh_family_planning'])}), hypothetical and conditional on a couple's own kinship "
+                "equaling this genome's long-run F_ROH; it is in this total only, never in the evidence-supported one.")
+    if total.get("civic_drug_action") is not None:
+        out += (f" It includes {money(total['civic_drug_action'])} expected from acting on a drug-response finding in CIViC (a conditional value times a cited chance of the cancer); "
+                "it is in this total only, never in the evidence-supported one.")
     split = total.get("of_which") or {}
     prev, nov = split.get("population_prevalence") or {}, split.get("no_value_verdict") or {}
     bits = []
@@ -133,11 +149,11 @@ def _calc_cell(e: dict) -> str:
     A finding that carries an estimate never reads "No model yet" (project, 2026-11-29: estimate, don't refuse). The estimate sits on its own
     line under its own label and flag, and is summed into nothing.
     """
-    from econ.totals.projected_value import INPUT_QUALITY
+    from econ.totals.projected_value import input_quality
     from report.components.provenance_label import shown_values_html
     from report.economic_opportunity import _mz
     st = str(e.get("state") or "")
-    note = INPUT_QUALITY.get(st, ("", ""))[1]
+    note = input_quality(e)[1]
     val = e.get("projected_value")
     shown = shown_values_html(e.get("shown_values"))
     if st == "computed_zero":
@@ -206,9 +222,8 @@ class CalculatedBeside:
     def __init__(self, economics_result, modeled_total):
         self.entries: list[dict] = []
         try:
-            from econ.totals.projected_value import projected_values
             mt = dict(modeled_total or {})
-            self.entries = _with_row_estimates(list(projected_values(economics_result, mt).get("entries") or ()), mt)
+            self.entries = _with_row_estimates(list(_projected(economics_result, mt).get("entries") or ()), mt)
         except Exception as exc:
             logger.warning("the calculated values beside the ledger could not be built (%s: %s)", type(exc).__name__, exc)
 
@@ -379,13 +394,16 @@ _REPORT_LOOKUP: contextvars.ContextVar = contextvars.ContextVar("report_calculat
 
 
 @contextlib.contextmanager
-def report_lookup(economics_result, voi_result):
-    """Within this block every page of one report reads the same calculated values (`CalculatedBeside`), found once."""
+def report_lookup(economics_result, voi_result, extra_entries=()):
+    """Within this block every page of one report reads the same calculated values (`CalculatedBeside`), found once. `extra_entries` are projected entries the report adds to the calculated
+    total (the ROH-adjusted family-planning value); the default adds none."""
+    extra_token = _EXTRA_ENTRIES.set(tuple(extra_entries or ()))
     token = _REPORT_LOOKUP.set(CalculatedBeside(economics_result, (voi_result or {}).get("modeled_total")))
     try:
         yield _REPORT_LOOKUP.get()
     finally:
         _REPORT_LOOKUP.reset(token)
+        _EXTRA_ENTRIES.reset(extra_token)
 
 
 def assessment_html(mt) -> str:
@@ -535,8 +553,7 @@ def by_finding_html(economics_result, modeled_total) -> str:
     words saying why none can be computed soundly. Nothing is summed here, and nothing is booked.
     """
     try:
-        from econ.totals.projected_value import projected_values
-        entries = list(projected_values(economics_result, dict(modeled_total or {})).get("entries") or ())
+        entries = list(_projected(economics_result, modeled_total).get("entries") or ())
     except Exception as exc:
         logger.warning("the by-finding table could not be built (%s: %s)", type(exc).__name__, exc)
         return ""
@@ -563,8 +580,7 @@ def _voi_using_estimates(economics_result, modeled_total) -> tuple[str, str] | N
     if economics_result is None:
         return None
     try:
-        from econ.totals.projected_value import projected_values
-        t = (projected_values(economics_result, dict(modeled_total or {})).get("total") or {}).get("voi_using_estimates")
+        t = (_projected(economics_result, modeled_total).get("total") or {}).get("voi_using_estimates")
     except Exception as exc:
         logger.warning("the estimated value of information could not be built (%s: %s)", type(exc).__name__, exc)
         return None

@@ -2441,7 +2441,7 @@ def _research_blocks(p: EconomicsReportPayload) -> list[tuple[int, str]]:
     if not rm:
         return []
     out = [(60, '<p class="intro">What the research, life-course and lifetime models add for this genome. Each result is shown '
-                'beside its own reason and its model-grade line, and none is added to any total or headline.</p>'),
+                'beside its own reason and its model-grade line, and ' + (RM._ONE_IN_CALCULATED if RM.in_calculated_total(rm.get("rows")) else RM._NONE_IN_TOTAL) + '.</p>'),
            (40, '<h2 class="sec" style="margin-top:14px">1. Results for this genome</h2>')]
     rows = sorted(rm.get("rows") or (), key=RM.sort_key)
     out += [(150 + sum(_est(d.get("text")) for d in r.get("details") or ()) + _est(r.get("caveat")), RM.row_html(r, public=True))

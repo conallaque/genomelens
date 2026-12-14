@@ -29,7 +29,7 @@ saving it again, in the traced run.
 | [`database`](#database) | - | 2 | `load_snp_database` (core/tier1.py) | 6, 7 | - | - |
 | [`detected_build`](#detected_build) | - | 2 | computed in the stage | 3, 4, 7, 10, 11, 12, 13, 20, 21, 22 | - | - |
 | [`file_format`](#file_format) | - | 2 | computed in the stage | 7 | - | - |
-| [`snps_df`](#snps_df) | `SNPS_DF_COLUMNS` (core/contracts.py) | 2, 4, 5 | `parse_dna_file` (core/tier1.py); `enrich_and_profile_vcf` (core/genome_input.py), `apply` (core/abo_reads.py); `impute_genotypes` (core/imputation.py) | 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 20, 21 | - | - |
+| [`snps_df`](#snps_df) | `SNPS_DF_COLUMNS` (core/contracts.py) | 2, 4, 5 | `parse_dna_file` (core/tier1.py); `enrich_and_profile_vcf` (core/genome_input.py), `apply` (core/abo_reads.py); `impute_genotypes` (core/imputation.py) | 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 20, 21, 22 | - | - |
 | [`chip_scan`](#chip_scan) | - | 3 | computed in the stage | - | - | - |
 | [`cyp2d6_from_reads`](#cyp2d6_from_reads) | - | 3 | `call_cyp2d6` (core/cyp2d6_cyrius.py) | 7 | - | - |
 | [`hla_from_reads`](#hla_from_reads) | - | 3 | computed in the stage | 7, 10, 20 | - | - |
@@ -71,7 +71,7 @@ saving it again, in the traced run.
 | [`pgx_sim_result`](#pgx_sim_result) | - | 10 | `simulate_pgx` (pgx/simulation.py) | 22, 24 | - | `build_pgx_sim_html` (report/pages/pgx.py) |
 | [`phewas_result`](#phewas_result) | `PhewasResult` (risk/contracts.py) | 10 | `analyze_phewas` (risk/phewas.py) | 13, 15, 17, 20, 22, 24, 27 | - | `build_phewas_html` (report/pages/polygenic.py) |
 | [`reproductive_result`](#reproductive_result) | - | 10 | `analyze_reproductive` (risk/reproductive.py) | 22 | - | `build_reproductive_html` (report/pages/family.py) |
-| [`roh_result`](#roh_result) | - | 10 | computed in the stage | 15, 18, 22, 24 | - | `build_roh_html` (report/pages/roh.py) |
+| [`roh_result`](#roh_result) | - | 10 | computed in the stage | 15, 18, 21, 22, 24 | - | `build_clinical_variants_html` (report/pages/clinical.py), `build_roh_html` (report/pages/roh.py) |
 | [`tier1_path`](#tier1_path) | - | 10 | computed in the stage | 11 | - | - |
 | [`tier1_summary`](#tier1_summary) | - | 10 | computed in the stage | 15, 17 | - | - |
 | [`wellness_result`](#wellness_result) | - | 10 (placeholder: 9) | `analyze_wellness` (wellness/core.py) | 10, 13, 15, 17, 20, 22, 24 | - | `with_lifestyle_line` (report/evidence_banners.py), `build_wellness_html` (report/pages/wellness.py) |
@@ -88,7 +88,7 @@ saving it again, in the traced run.
 | [`tnrc18_result`](#tnrc18_result) | - | 11 | `analyze_tnrc18_marker` (risk/tnrc18_marker.py) | 22 | - | `build_tnrc18_html` (risk/tnrc18_marker.py) |
 | [`urologic_result`](#urologic_result) | - | 11 | `analyze_urologic` (wellness/urologic.py) | 15, 17, 22, 29 | - | `build_urologic_html` (report/pages/wellness.py) |
 | [`clinical_variants_result`](#clinical_variants_result) | `ClinicalVariantsResult` (risk/contracts.py) | 12 (placeholder: 11) | `analyze_clinical_variants` (risk/clinical_variants.py) | 12, 13, 15, 17, 18, 19, 20, 21, 22, 23, 24, 29 | - | `clinvar_listed_genes` (econ/totals/gene_detection_values.py), `with_screen_triggers` (report/counseling.py), `with_economics` (report/gene_detection_html.py), `build_clinical_variants_html` (report/pages/clinical.py), `build_urologic_detection_html` (report/urologic_detection_html.py) |
-| [`gene_detection_result`](#gene_detection_result) | - | 12 | `analyze_gene_detection` (risk/gene_detection.py), computed in the stage | 13, 22, 23 | - | `with_screen_triggers` (report/counseling.py), `with_economics` (report/gene_detection_html.py) |
+| [`gene_detection_result`](#gene_detection_result) | - | 12 | `analyze_gene_detection` (risk/gene_detection.py), computed in the stage | 13, 21, 22, 23, 24 | - | `with_screen_triggers` (report/counseling.py), `with_economics` (report/gene_detection_html.py) |
 | [`intelligence_markers_result`](#intelligence_markers_result) | - | 12 | computed in the stage | 22 | - | `build_intelligence_markers_html` (report/pages/intelligence_markers.py) |
 | [`novel_variants_result`](#novel_variants_result) | - | 13 | `analyze_novel_variants` (risk/novel_variants.py) | 15, 18, 19, 22, 29 | - | `build_novel_variants_html` (report/pages/clinical.py) |
 | [`supplement_result`](#supplement_result) | - | 13 (placeholder: 10) | `build_supplement_stack` (wellness/supplements.py), computed in the stage | 13, 22, 25, 26, 27 | - | (through the report steps) |
@@ -106,7 +106,7 @@ saving it again, in the traced run.
 | [`holistic_synthesis_result`](#holistic_synthesis_result) | - | 18 | `analyze_holistic_synthesis` (wellness/holistic_synthesis.py) | 19, 20, 22, 29 | - | `with_lifestyle_line` (report/evidence_banners.py), `build_holistic_synthesis_html` (report/pages/wellness.py) |
 | [`module_ai`](#module_ai) | - | 18, 19 | computed in the stage; `ai_interpret_modules` (interpret/legacy/module_ai.py) | 19, 22 | - | (through the report steps) |
 | [`module_context`](#module_context) | - | 18 | computed in the stage, `_build_module_context` (interpret/legacy/module_ai.py) | 19 | - | - |
-| [`read_scan_values`](#read_scan_values) | - | 18, 22 | computed in the stage, `value_read_findings` (econ/pathways/read_scan_value.py); computed in the stage, `with_callset_mtrnr1` (econ/pathways/read_scan_value.py) | 22, 23 | - | `render_read_scans_section` (report/pages/read_scans.py) |
+| [`read_scan_values`](#read_scan_values) | - | 18, 22 | computed in the stage, `value_read_findings` (econ/pathways/read_scan_value.py); computed in the stage | 22, 23 | - | `render_read_scans_section` (report/pages/read_scans.py), `build_roh_html` (report/pages/roh.py) |
 | [`voi_result`](#voi_result) | `VoiResult` (econ/contracts.py) | 18 (placeholder: 13) | `analyze_value_of_information` (econ/voi/value_of_information.py) | 18, 19, 20, 21, 22, 23, 29 | - | `collect` (econ/qualification/qualified_surface.py), `CalculatedBeside` (report/calculated_total.py), `by_finding_html` (report/calculated_total.py), `model_views_html` (report/calculated_total.py), `tile_html` (report/calculated_total.py), `build_economics_html` (report/pages/economics/tables.py), `calculated_beside` (report/pages/economics/tables.py), `build_voi_html` (report/pages/economics/voi.py) |
 | [`cross_cat`](#cross_cat) | - | 19 (placeholder: 18) | `cross_category_synthesis` (interpret/legacy/categories.py) | 19, 22 | - | `md_to_html` (report/components/html.py) |
 | [`exec_summary`](#exec_summary) | - | 19 (placeholder: 18) | `tier2_analysis` (interpret/legacy/categories.py) | 19, 22 | - | `md_to_html` (report/components/html.py) |
@@ -261,7 +261,7 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 
 - Made in stage 2, 4, 5 by `parse_dna_file` (core/tier1.py); `enrich_and_profile_vcf` (core/genome_input.py), `apply` (core/abo_reads.py); `impute_genotypes` (core/imputation.py).
 - Contract: `SNPS_DF_COLUMNS` (core/contracts.py); checked against recorded runs by `tests/structure/test_contracts_match_runs.py`.
-- Read by stages 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 20, 21.
+- Read by stages 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 17, 20, 21, 22.
 - Stage 2 (`intake`) passes it to `assay_of` (core/assay.py), `stamp_from_path` (core/assay.py).
 - Stage 4 (`vcf`) passes it to `apply` (core/abo_reads.py), `o_allele_from_reads` (core/abo_reads.py), `stamp_from_path` (core/assay.py), `enrich_and_profile_vcf` (core/genome_input.py).
 - Stage 5 (`compare_impute`) passes it to `impute_genotypes` (core/imputation.py), `analyze_multi_person` (report/multi_person.py).
@@ -520,7 +520,7 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 - Stage 15 (`annotations`) passes it to `analyze_top_drugs` (pgx/top_drugs.py).
 - Stage 18 (`synthesis`) passes it to `analyze_holistic_synthesis` (wellness/holistic_synthesis.py).
 - Stage 19 (`interpretation`) passes it to `run_batched_interpretation` (interpret/run.py).
-- Stage 22 (`render`) passes it to `with_callset_mtrnr1` (econ/pathways/read_scan_value.py), `build_html_report` (report/assemble.py).
+- Stage 22 (`render`) passes it to `build_html_report` (report/assemble.py).
 - Stage 24 (`documents`) passes it to `build_emergency_card` (core/emergency_card.py), `write_packet` (report/clinician_packet.py), `generate_narrative_report` (report/narrative.py), `write_cards` (report/pgx_cards.py).
 - Stage 27 (`dashboard`) passes it to `export_fhir` (core/fhir_export.py).
 - Main report: argument `pgx_result`; steps `_step_module_sections`; builders `build_medications_html` (report/pages/pgx.py), `build_pgx_html` (report/pages/pgx.py), `build_pharmcat_html` (report/pages/pharmcat.py).
@@ -556,7 +556,7 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 - Stage 14 (`family`) passes it to `reproductive_risk_costs` (econ/pathways/reproductive/reproductive_risk_costs.py), `analyze_family_planning` (risk/family_planning.py).
 - Stage 17 (`health_economics`) passes it to `analyze_health_economics` (econ/totals/health_economics.py).
 - Stage 20 (`personal_results`) passes it to `analyze_personal_economics` (econ/totals/health_economics.py), `analyze_allergy_genetics` (risk/allergy_genetics.py), `screen_allergy_genes` (risk/allergy_genetics.py).
-- Stage 22 (`render`) passes it to `person_for_values` (econ/pathways/read_scan_value.py), `with_callset_mtrnr1` (econ/pathways/read_scan_value.py), `build_html_report` (report/assemble.py).
+- Stage 22 (`render`) passes it to `build_html_report` (report/assemble.py).
 - Stage 23 (`consistency`) passes it to `html_to_pdf` (core/pdf_export.py), `smart_html_to_pdf` (core/pdf_export.py), `build_report_payload` (report/payload.py).
 - Stage 24 (`documents`) passes it to `build_emergency_card` (core/emergency_card.py), `html_to_pdf` (core/pdf_export.py), `write_packet` (report/clinician_packet.py), `generate_narrative_report` (report/narrative.py).
 - Stage 27 (`dashboard`) passes it to `export_fhir` (core/fhir_export.py).
@@ -615,7 +615,7 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 - Stage 18 (`synthesis`) passes it to `_build_module_context` (interpret/legacy/module_ai.py), `_age_attribute` (pipeline/common.py), `analyze_holistic_synthesis` (wellness/holistic_synthesis.py), `resolve_age` (wellness/life_stage_playbook.py).
 - Stage 19 (`interpretation`) passes it to `ai_interpret_modules` (interpret/legacy/module_ai.py).
 - Stage 20 (`personal_results`) passes it to `person_assessment` (econ/pathways/eye/keratoconus_wgs.py), `analyze_personal_economics` (econ/totals/health_economics.py), `resolve_age` (wellness/life_stage_playbook.py).
-- Stage 22 (`render`) passes it to `person_for_values` (econ/pathways/read_scan_value.py), `with_callset_mtrnr1` (econ/pathways/read_scan_value.py), `build_html_report` (report/assemble.py).
+- Stage 22 (`render`) passes it to `build_html_report` (report/assemble.py).
 - Stage 25 (`pages`) passes it to `emit_text` (core/artifact_emission.py), `_stamp_html` (pipeline/common.py), `render_bloodwork_html` (wellness/bloodwork.py).
 - Stage 27 (`dashboard`) passes it to `build_personalized_plan` (report/personalized_plan.py).
 - Stage 29 (`summary`) passes it to `_biological_age_summary_line` (pipeline/common.py).
@@ -718,12 +718,12 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 ### roh_result
 
 - Made in stage 10 by computed in the stage.
-- Read by stages 15, 18, 22, 24.
+- Read by stages 15, 18, 21, 22, 24.
 - Stage 10 (`wellness`) passes it to `analyze_reproductive` (risk/reproductive.py), `was_assessed` (risk/roh.py).
 - Stage 18 (`synthesis`) passes it to `analyze_value_of_information` (econ/voi/value_of_information.py).
 - Stage 22 (`render`) passes it to `build_html_report` (report/assemble.py).
 - Stage 24 (`documents`) passes it to `generate_narrative_report` (report/narrative.py).
-- Main report: argument `roh_result`; steps `_step_module_sections`; builders `build_roh_html` (report/pages/roh.py).
+- Main report: argument `roh_result`; steps `_step_module_sections`; builders `build_clinical_variants_html` (report/pages/clinical.py), `build_roh_html` (report/pages/roh.py).
 
 ### tier1_path
 
@@ -889,10 +889,11 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 ### gene_detection_result
 
 - Made in stage 12 by `analyze_gene_detection` (risk/gene_detection.py), computed in the stage.
-- Read by stages 13, 22, 23.
+- Read by stages 13, 21, 22, 23, 24.
 - Stage 13 (`supplements_novel`) passes it to `build_supplement_stack` (wellness/supplements.py).
 - Stage 22 (`render`) passes it to `emit_json` (core/artifact_emission.py), `build_html_report` (report/assemble.py).
 - Stage 23 (`consistency`) passes it to `build_report_payload` (report/payload.py).
+- Stage 24 (`documents`) passes it to `card_evidence` (report/evidence_context.py).
 - Left `None` in the traced synthetic run (it needs an input that run does not have).
 - Main report: argument `gene_detection_result`; steps `_step_module_sections`; builders `with_screen_triggers` (report/counseling.py), `with_economics` (report/gene_detection_html.py).
 - `risk.gene_detection` is on the production path; its tests: `python -m tools.dev.test_map risk.gene_detection`.
@@ -1062,11 +1063,11 @@ Imports that may fail quietly: `pipeline/modules.py` imports each optional analy
 
 ### read_scan_values
 
-- Made in stage 18, 22 by computed in the stage, `value_read_findings` (econ/pathways/read_scan_value.py); computed in the stage, `with_callset_mtrnr1` (econ/pathways/read_scan_value.py).
+- Made in stage 18, 22 by computed in the stage, `value_read_findings` (econ/pathways/read_scan_value.py); computed in the stage.
 - Read by stages 22, 23.
-- Stage 22 (`render`) passes it to `with_callset_mtrnr1` (econ/pathways/read_scan_value.py), `build_html_report` (report/assemble.py).
+- Stage 22 (`render`) passes it to `build_html_report` (report/assemble.py).
 - Stage 23 (`consistency`) passes it to `build_report_payload` (report/payload.py).
-- Main report: argument `read_scan_values`; steps `_step_module_sections`; builders `render_read_scans_section` (report/pages/read_scans.py).
+- Main report: argument `read_scan_values`; steps `_step_module_sections`; builders `render_read_scans_section` (report/pages/read_scans.py), `build_roh_html` (report/pages/roh.py).
 - `econ.pathways.read_scan_value` is on the production path; its tests: `python -m tools.dev.test_map econ.pathways.read_scan_value`.
 
 ### voi_result
@@ -1229,7 +1230,7 @@ Mostly the page builders in `report/pages/`, called by the steps in `report/asse
 | `render_ancient_dna_section` (report/pages/ancient_dna.py) | `ancient_dna_result` |
 | `build_carrier_html` (report/pages/carrier.py) | `carrier_result` |
 | `build_counseling_html` (report/pages/carrier.py) | `counseling_result` |
-| `build_clinical_variants_html` (report/pages/clinical.py) | `clinical_variants_result` |
+| `build_clinical_variants_html` (report/pages/clinical.py) | `clinical_variants_result`, `roh_result` |
 | `build_imputation_html` (report/pages/clinical.py) | `imputation_info` |
 | `build_keratoconus_html` (report/pages/clinical.py) | `keratoconus_assessment` |
 | `build_novel_variants_html` (report/pages/clinical.py) | `novel_variants_result` |
@@ -1262,7 +1263,7 @@ Mostly the page builders in `report/pages/`, called by the steps in `report/asse
 | `build_traits_html` (report/pages/polygenic.py) | `traits_result` |
 | `build_qc_html` (report/pages/qc.py) | `qc_result` |
 | `render_read_scans_section` (report/pages/read_scans.py) | `read_findings_result`, `read_scan_values` |
-| `build_roh_html` (report/pages/roh.py) | `roh_result` |
+| `build_roh_html` (report/pages/roh.py) | `read_scan_values`, `roh_result` |
 | `build_addiction_genetics_html` (report/pages/wellness.py) | `addiction_genetics_result` |
 | `build_detox_html` (report/pages/wellness.py) | `detox_result` |
 | `build_environmental_optimization_html` (report/pages/wellness.py) | `environmental_optimization_result` |

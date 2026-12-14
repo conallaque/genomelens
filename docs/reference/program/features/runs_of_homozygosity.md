@@ -36,6 +36,7 @@ Home: [`econ/pathways/reproductive/roh_panel_value.py`](../econ-pathways.md#econ
 - [`econ/contracts.py`](../econ.md#econ-contracts) (production): `VoiResult` [carrier_panel]
 - [`econ/pathways/iron/hfe_iron_pathways.py`](../econ-pathways.md#econ-pathways-iron-hfe_iron_pathways) (production): `surveillance_spec` [homozygosity]
 - [`econ/pathways/reproductive/roh_panel_value.py`](../econ-pathways.md#econ-pathways-reproductive-roh_panel_value) (production): home module; `roh_panel_value` [roh_panel]
+- [`econ/pathways/reproductive/roh_relatedness_value.py`](../econ-pathways.md#econ-pathways-reproductive-roh_relatedness_value) (not classified): `NOT_ASSESSED_REASON` [homozygosity]; `research_row` [roh_panel]
 - [`econ/qualification/modeled_identity.py`](../econ-qualification.md#econ-qualification-modeled_identity) (production): `MODEL_CONTEXT["carrier_hh_male"]` [homozygosity]; `MODEL_CONTEXT["carrier_hh_male_degraaff"]` [homozygosity]
 - [`econ/research/pediatric_models.py`](../econ-research.md#econ-research-pediatric_models) (production): `YIELD` [consanguin]
 - [`econ/voi/value_of_information.py`](../econ-voi.md#econ-voi-value_of_information) (production): `ROH_FOUNDER_F_THRESHOLD` [roh_founder]; `ROH_PANEL_TIERS` [homozygosity, roh_panel]; `ROH_SEQ_CALIBRATION` [roh_founder]; `assess_carrier_panel_prior` [carrier_panel, roh_founder, roh_panel]
@@ -48,6 +49,7 @@ Home: [`econ/pathways/reproductive/roh_panel_value.py`](../econ-pathways.md#econ
 - [`report/pages/economics/voi.py`](../report.md#report-pages-economics-voi) (production): `build_voi_html` [carrier_panel]; `roh_value_card` [homozygosity]
 - [`report/pages/roh.py`](../report.md#report-pages-roh) (production): `_REASON_WORDS` [homozygosity]; `_roh_denominator_note` [homozygosity]; `_roh_stats_html` [homozygosity]; `_roh_value_html` [carrier_panel]; `build_roh_html` [carrier_panel, homozygosity]
 - [`report/pages/wellness.py`](../report.md#report-pages-wellness) (production): `build_metal_oxidative_html` [homozygosity]
+- [`report/roh_context.py`](../report.md#report-roh_context) (not classified): `family_planning_triggers` [homozygosity]
 
 **Orchestration: one run as ordered stages**
 
@@ -75,6 +77,8 @@ Modules outside the list above that use the topic's own functions and classes:
 - [`pipeline/context.py`](../pipeline.md#pipeline-context) (production): `VoiResult`
 - [`pipeline/modules.py`](../pipeline.md#pipeline-modules) (production): `analyze_reproductive`, `detect_roh`, `generate_narrative_report`
 - [`pipeline/stages/documents.py`](../pipeline.md#pipeline-stages-documents) (production): `generate_narrative_report`
+- [`pipeline/stages/render.py`](../pipeline.md#pipeline-stages-render) (production): `family_planning_triggers`
+- [`pipeline/stages/research_economics.py`](../pipeline.md#pipeline-stages-research_economics) (production): `family_planning_triggers`, `research_row`
 - [`pipeline/stages/separate_arms.py`](../pipeline.md#pipeline-stages-separate_arms) (production): `assess_carrier_callability`
 - [`report/renderers.py`](../report.md#report-renderers) (production): `_roh_stats_html`, `build_metal_oxidative_html`, `build_roh_html`, `build_voi_html`
 - [`setup.py`](../entry-points.md#setup) (production): `DEPENDENCIES`
@@ -103,25 +107,25 @@ Pipeline values the topic's own code makes or receives (from [`CONNECTIONS.md`](
 - `qc_result`: made in stage 7 (`pipeline.stages.core_analyses`) by `core.qc.run_qc`, `pipeline.common._with_original_identity`, `pipeline.common.resolve_stated_sex`; received by the topic's `report.narrative.generate_narrative_report`; shown by `report.pages.qc.build_qc_html`
 - `read_source`: made in stage 3 (`pipeline.stages.reads`) by `core.reads.ReadSource`; received by the topic's `core.reads.assess_carrier_callability`
 - `reproductive_result` (the topic makes it): made in stage 10 (`pipeline.stages.wellness`) by `risk.reproductive.analyze_reproductive`; shown by `report.pages.family.build_reproductive_html`
-- `roh_result`: made in stage 10 (`pipeline.stages.wellness`) by `computed`; received by the topic's `report.narrative.generate_narrative_report`, `risk.reproductive.analyze_reproductive`; shown by `report.pages.roh.build_roh_html`
+- `roh_result`: made in stage 10 (`pipeline.stages.wellness`) by `computed`; received by the topic's `report.narrative.generate_narrative_report`, `risk.reproductive.analyze_reproductive`; shown by `report.pages.clinical.build_clinical_variants_html`, `report.pages.roh.build_roh_html`
 - `snps_df`: made in stage 2 (`pipeline.stages.intake`); stage 4 (`pipeline.stages.vcf`); stage 5 (`pipeline.stages.compare_impute`) by `core.abo_reads.apply`, `core.genome_input.enrich_and_profile_vcf`, `core.imputation.impute_genotypes`, `core.tier1.parse_dna_file`; received by the topic's `risk.roh.detect_roh`
 - `tier1_results`: made in stage 6 (`pipeline.stages.tier1`) by `core.tier1.tier1_lookup`; received by the topic's `report.narrative.generate_narrative_report`; shown by `core.categories.build_category_map`, `report.dosage.estimated_dosage_count`, `report.dosage.no_call_count`, `report.dosage.not_interpreted_count`
 - `traits_result`: made in stage 7 (`pipeline.stages.core_analyses`) by `risk.traits.predict_traits`; received by the topic's `report.narrative.generate_narrative_report`; shown by `report.pages.polygenic.build_traits_html`
 - `wellness_result`: made in stage 10 (`pipeline.stages.wellness`) by `wellness.core.analyze_wellness`; received by the topic's `report.narrative.generate_narrative_report`; shown by `report.evidence_banners.with_lifestyle_line`, `report.pages.wellness.build_wellness_html`
 - `y_result`: made in stage 6 (`pipeline.stages.tier1`) by `ancestry.y_haplogroup.analyze_y_haplogroup`; received by the topic's `report.narrative.generate_narrative_report`; shown by `report.pages.haplogroups.build_ydna_html`
 
-## Tests (29)
+## Tests (31)
 
-About it: `tests/registry/test_rsid_denotes_labelled_variant.py`, `tests/unit/test_array_vcf_assay.py`, `tests/unit/test_averted_birth_value_marginal_d2.py`, `tests/unit/test_carrier_callability_whole_panel.py`, `tests/unit/test_carrier_read_states_follow_the_panel.py`, `tests/unit/test_cftr_panel.py`, `tests/unit/test_curated_identity_gate.py`, `tests/unit/test_rc4a_identity_rows.py`, `tests/unit/test_read_consumers_build_guard_rc9.py`, `tests/unit/test_reproductive_doc_examples_f7.py`, `tests/unit/test_roh_bcftools_from_gvcf.py`, `tests/unit/test_roh_carrier_panel_prior.py`, `tests/unit/test_roh_detection.py`, `tests/unit/test_roh_founder_tier_on_sequence_input.py`, `tests/unit/test_roh_genotypes.py`, `tests/unit/test_roh_narrative_consistency.py`, `tests/unit/test_roh_panel_value.py`, `tests/unit/test_roh_unavailable_is_not_zero.py`, `tests/unit/test_roh_value_shown.py`, `tests/unit/test_roh_variant_only_end_to_end.py`.
+About it: `tests/registry/test_rsid_denotes_labelled_variant.py`, `tests/unit/test_array_vcf_assay.py`, `tests/unit/test_averted_birth_value_marginal_d2.py`, `tests/unit/test_carrier_callability_whole_panel.py`, `tests/unit/test_carrier_read_states_follow_the_panel.py`, `tests/unit/test_cftr_panel.py`, `tests/unit/test_curated_identity_gate.py`, `tests/unit/test_rc4a_identity_rows.py`, `tests/unit/test_read_consumers_build_guard_rc9.py`, `tests/unit/test_reproductive_doc_examples_f7.py`, `tests/unit/test_roh_bcftools_from_gvcf.py`, `tests/unit/test_roh_carrier_panel_prior.py`, `tests/unit/test_roh_detection.py`, `tests/unit/test_roh_founder_tier_on_sequence_input.py`, `tests/unit/test_roh_genotypes.py`, `tests/unit/test_roh_narrative_consistency.py`, `tests/unit/test_roh_panel_value.py`, `tests/unit/test_roh_relatedness_value_wave3.py`, `tests/unit/test_roh_unavailable_is_not_zero.py`, `tests/unit/test_roh_value_shown.py`, `tests/unit/test_roh_variant_only_end_to_end.py`.
 
-Naming it among 3 or more topics: `tests/unit/test_carrier_production_wiring.py`, `tests/unit/test_economic_finding_routing.py`, `tests/unit/test_expected_value_and_ledger.py`, `tests/unit/test_interpretation_integration.py`, `tests/unit/test_keratoconus_assessment.py`, `tests/unit/test_payload_genotype_gate_wiring.py`, `tests/unit/test_supplement_safety.py`, `tests/unit/test_voi_sections_degrade_visibly.py`, `tests/unit/test_within_arm_double_counting.py`.
+Naming it among 3 or more topics: `tests/unit/test_carrier_production_wiring.py`, `tests/unit/test_economic_finding_routing.py`, `tests/unit/test_evidence_packs_wave2.py`, `tests/unit/test_expected_value_and_ledger.py`, `tests/unit/test_interpretation_integration.py`, `tests/unit/test_keratoconus_assessment.py`, `tests/unit/test_payload_genotype_gate_wiring.py`, `tests/unit/test_supplement_safety.py`, `tests/unit/test_voi_sections_degrade_visibly.py`, `tests/unit/test_within_arm_double_counting.py`.
 
 ## Decisions
 
 - [D-036](../decisions.md#d-036) (2026-11-06): Put a dollar value on the runs-of-homozygosity finding.
 - [D-037](../decisions.md#d-037) (2026-11-06): Show everything behind the ROH value.
 - [D-038](../decisions.md#d-038) (2026-11-06): State every dollar in 2026 US dollars.
-- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23)): 2026-11-28 `econ/pathways/reproductive/roh_panel_value.py` (`module level`)
+- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-11-28 `econ/pathways/reproductive/roh_panel_value.py` (`module level`); 2026-12-13 `report/roh_context.py` (`family_planning_triggers`)
 
 ## Sources
 

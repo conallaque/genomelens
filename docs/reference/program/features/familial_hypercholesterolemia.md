@@ -133,7 +133,7 @@ Naming it among 3 or more topics: `tests/unit/test_acmg_sf_labels.py`, `tests/un
 
 ## Decisions
 
-- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23)): 2026-12-03 `econ/parameters/penetrance_table.py` (`_fh_estimate`)
+- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-12-03 `econ/parameters/penetrance_table.py` (`_fh_estimate`)
 
 ## Sources
 

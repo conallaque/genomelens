@@ -36,5 +36,5 @@ def test_the_samples_add_up():
 
 def test_the_page_states_the_limits_and_makes_no_superiority_claim():
     text = D.DEFAULT_OUT.read_text(encoding="utf-8")
-    for must in ("not clinical validation", "do not show that either tool is better", "less exposed, not unseen", "This release's code has changed since that build"):
+    for must in ("not clinical validation", "do not show that either tool is better", "less exposed, not unseen", "reproduced on this release's code"):
         assert must in text, must

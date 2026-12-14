@@ -32,6 +32,7 @@ if __name__ != "__main__":   # run as a script, it stays a separate copy, as bef
     _sys.modules["econ.projected_value"] = _sys.modules[__name__]
     _sys.modules["econ"].projected_value = _sys.modules[__name__]
 
+import logging
 import re
 
 PROJECTED_LABEL = "Projected, based on assumptions (not from published data for this genome)"
@@ -612,6 +613,39 @@ def _with_phenotype_estimates(e: dict, r: dict, mt: dict) -> dict:
     return e
 
 
+def _roh_family_planning_keys(projected: list[dict]) -> dict:
+    """THE ROH-ADJUSTED FAMILY-PLANNING VALUE (owner, 2026-12-13): a hypothetical, conditional row that is a term of the calculated total and of no other. Named in the total when it is present, so the
+    basis is true; {} when it is not, so a total without it is the total it was."""
+    fp = [e for e in projected if e.get("model_key") == "roh_family_planning"]
+    if not fp:
+        return {}
+    return {"roh_family_planning": round(sum(e["projected_value"] for e in fp), 2),
+            "basis_roh_family_planning": ("includes the ROH-adjusted family-planning value, a hypothetical figure conditional on a couple's own kinship equaling this genome's long-run F_ROH; "
+                                          "it is added to this calculated total only, never to the engine total")}
+
+
+def _with_drug_action_values(entries: list[dict], mt: dict, economics_result: dict | None) -> list[dict]:
+    """A drug-response finding the evidence rules withhold, priced as acting against not acting (`econ.research.drug_action_econ`); it enters this
+    calculated total only. A failure is logged and leaves the entries as they were."""
+    try:
+        from econ.research.drug_action_econ import drug_action_entries
+        return drug_action_entries(entries, mt, economics_result)
+    except Exception as exc:  # a research model must not stop the total from building
+        logging.getLogger(__name__).warning("drug-action values failed (%s: %s); the findings stay as they were", type(exc).__name__, exc)
+        return entries
+
+
+def _civic_drug_action_keys(projected: list[dict]) -> dict:
+    """THE CIVIC DRUG-RESPONSE EXPECTED VALUES: each is a conditional genome value times a cited chance of the cancer, a term of the calculated total and of no engine total. Named in the total when
+    one is present, so the basis is true; {} when none is, so a total without them is the total it was."""
+    cv = [e for e in projected if e.get("model_key") == "civic_drug_action"]
+    if not cv:
+        return {}
+    return {"civic_drug_action": round(sum(e["projected_value"] for e in cv), 2),
+            "basis_civic_drug_action": ("includes the expected value of acting on a drug-response finding in CIViC, a conditional value times a cited chance of the cancer; "
+                                        "it is added to this calculated total only, never to the engine total")}
+
+
 def projected_values(economics_result: dict | None, modeled_total: dict | None, findings=None, extra_entries=None) -> dict:
     """Every uncounted finding with its two sides, and the projected personal total.
 
@@ -681,6 +715,7 @@ def projected_values(economics_result: dict | None, modeled_total: dict | None, 
         if e.get("state") not in STATES:
             raise ValueError(f"projected-value entry {e.get('finding')!r} has state {e.get('state')!r}, not one of STATES")
         entries.append(dict(e))
+    entries = _with_drug_action_values(entries, mt, economics_result)
     entries = one_per_decision(entries)
     ev = _f(mt.get("evidence_supported_value")) or 0.0
     research = _f(mt.get("research_value")) or 0.0
@@ -708,7 +743,8 @@ def projected_values(economics_result: dict | None, modeled_total: dict | None, 
                                 "guideline no-change findings stay zero; findings "
                                 "valued by a decision model or under another row add nothing; reproductive and payer values are "
                                 "excluded"),
-                      "not_the_headline": True, "voi_using_estimates": voi_est}}
+                      "not_the_headline": True, "voi_using_estimates": voi_est,
+                      **_roh_family_planning_keys(projected), **_civic_drug_action_keys(projected)}}
 
 
 # ── how a professional appraisal reports it (project, 2026-10-21: "is there a way that professionals have this formatted") ──
@@ -730,6 +766,19 @@ INPUT_QUALITY = {
     NO_MODEL_YET: ("Not estimable", "No model yet"),
     HELD: ("Held: not clinically supported", "GenomeLens model, held"),
 }
+
+#: the ROH-adjusted family-planning row's own state label (owner, 2026-12-13): it is hypothetical, not a placeholder; no other row's label changes
+ROH_FAMILY_PLANNING_KEY = "roh_family_planning"
+HYPOTHETICAL_BASED_ON_ASSUMPTIONS = "Hypothetical, based on assumptions"
+
+
+def input_quality(e: dict) -> tuple[str, str]:
+    """`INPUT_QUALITY` for an entry's state, except that the ROH-adjusted family-planning row reads "Hypothetical, based on assumptions" in place of the generic assumption-based label."""
+    state = str(e.get("state") or "")
+    if state == ASSUMPTION_BASED and e.get("model_key") == ROH_FAMILY_PLANNING_KEY:
+        return (INPUT_QUALITY[state][0], HYPOTHETICAL_BASED_ON_ASSUMPTIONS)
+    return INPUT_QUALITY.get(state, ("", ""))
+
 
 #: (words in the assumption, its likely effect on the value); first match wins
 _EFFECTS = (

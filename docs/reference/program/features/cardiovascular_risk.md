@@ -102,6 +102,7 @@ Modules outside the list above that use the topic's own functions and classes:
 - [`econ/decisions/decision_registry.py`](../econ-decisions.md#econ-decisions-decision_registry) (production): `APOB_FH_CASCADE`
 - [`econ/methods/pool_inputs.py`](../econ-methods.md#econ-methods-pool_inputs) (production): `COSTS`
 - [`econ/qualification/economic_result.py`](../econ-qualification.md#econ-qualification-economic_result) (production): `ResultQualification`
+- [`econ/research/drug_action_econ.py`](../econ-research.md#econ-research-drug_action_econ) (not classified): `COSTS`
 - [`econ/research/dual_run.py`](../econ-research.md#econ-research-dual_run) (production): `ResultQualification`
 - [`econ/totals/row_estimates.py`](../econ-totals.md#econ-totals-row_estimates) (production): `POLYGENIC_EXPECTED`
 - [`interpret/candidates.py`](../interpret.md#interpret-candidates) (production): `_build_module_context`
@@ -186,7 +187,7 @@ Naming it among 3 or more topics: `tests/unit/test_adapters_iron_cvd.py`, `tests
 ## Decisions
 
 - [D-039](../decisions.md#d-039) (2026-11-06): Restate the registry's dollar parameters from the price year each source states.
-- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-23)): 2026-12-03 `econ/parameters/penetrance_table.py` (`_fh_estimate`)
+- Dated owner decisions in its code ([log](../../../decisions/DECISION_LOG.md#dated-owner-decisions-recorded-in-the-code-36)): 2026-12-03 `econ/parameters/penetrance_table.py` (`_fh_estimate`)
 
 ## Sources
 

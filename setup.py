@@ -14,12 +14,18 @@ Downloads and caches external dependencies needed for advanced features:
   --ancestry    Write the ancestry marker list and a README into reference/ancestry (downloads nothing; the PCA panel itself is built with tools/builders/build_kgp_pca_panel.py)
   --genome      Download + index the GRCh38 primary assembly (~0.9 GB, 3.1 GB on disk)
   --genome37    Download + index the pinned GRCh37 hs37d5 assembly (~0.9 GB, 3.2 GB on disk), for an alignment of that build
-  --evidence-packs  Download the public evidence tables (ClinGen dosage sensitivity, Gene2Phenotype, MANE, GenCC; about 28 MB, 26 MB of it GenCC's export, about
-                1.9 MB kept on disk) and switch on the ClinGen gene-disease validity display; gene-level context beside findings, nothing else changes. Optional;
-                see core/evidence_packs.py
+  --evidence-packs  Download the public evidence tables (ClinGen dosage sensitivity and clinical actionability, Gene2Phenotype, MANE, GenCC, CIViC germline
+                evidence, regional missense constraint; about 35 MB, 26 MB of it GenCC's export, about 2.3 MB kept on disk) and switch on the ClinGen gene-disease
+                validity display; gene-level and variant-level context beside findings, nothing else changes. Optional; see core/evidence_packs.py. A host that refuses a
+                download is named with the file's address: save it in a browser and use --evidence-packs-from
   --evidence-packs-refresh  Download them again even if they are installed
+  --evidence-packs-from FOLDER  Install them from files you saved yourself (each under the name the refusal message gives), checked exactly as a download is; fetches nothing
   --archaic     Optional: build the archaic-segment table (GRCh37) from the published Sprime calls, which you download yourself
                 from their dataset page (49.5 MB, CC BY 4.0); point --archaic-from at the folder or the zip
+  --mavedb      Optional: download experimental functional-assay scores from MaveDB for the genes the program reports on (CC0 and CC BY 4.0
+                score sets only; about 33 MB, gzip-encoded, capped at 150 MB) and show each beside a variant the report already lists; nothing else
+                changes. Not part of --all. See core/mave_scores.py
+  --mavedb-refresh  Download them again even if they are installed
   --all         Run --beagle, --pgs, --pgs-af, --ancestry, --clinvar and --evidence-packs, and --archaic when its files are in reference/archaic/source/
 
 All downloads go to reference/ beside this script and are idempotent (skip if
@@ -47,6 +53,7 @@ import shutil
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -369,8 +376,14 @@ def check_disk_space(path: Path, gb_needed: float) -> bool:
         return False
 
 
+class _TooBig(OSError):
+    """A download whose size is over the limit its caller set; asking again will not make it smaller."""
+
+
 def download_to(url: str, dest: Path, label: str = "",
-                attempts: int = 4, headers_out: dict | None = None) -> bool:
+                attempts: int = 4, headers_out: dict | None = None, *,
+                user_agent: str | None = None, error_out: dict | None = None,
+                max_bytes: int | None = None, fail_fast: bool = False) -> bool:
     """Download a URL to dest, RESUMING a partial file and retrying.
 
     WHY THIS IS NOT A PLAIN urlopen. The scheduled ClinVar refresh died at
@@ -388,6 +401,11 @@ def download_to(url: str, dest: Path, label: str = "",
 
     `headers_out`, when given, is filled with the response headers (names in lower case) of the last request, so a caller can record a file's own Last-Modified without
     a second request. It stays empty when the file was already there.
+
+    The four keyword-only arguments are for a caller that wants a refusal to be plain, and each leaves every other caller's behavior as it was when it is not given:
+    `user_agent` names the program in the request (the default is urllib's own); `error_out`, when given, is filled on a failure with `error` (the text), `status` (the HTTP
+    status, or None), `timeout` and `too_big` (booleans); `max_bytes` refuses a body that declares or reaches more than that many bytes; `fail_fast` makes a refusal
+    (an HTTP 4xx answer, or a body over `max_bytes`) final at once instead of asking again, so a host that blocks automated downloads is not asked four times.
     """
     if dest.exists() and dest.stat().st_size > 0:
         log(f"    [skip] {label or dest.name} already present")
@@ -400,6 +418,8 @@ def download_to(url: str, dest: Path, label: str = "",
     for attempt in range(1, attempts + 1):
         have = tmp.stat().st_size if tmp.exists() else 0
         req = urllib.request.Request(url)
+        if user_agent:
+            req.add_header("User-Agent", user_agent)
         if have:
             req.add_header("Range", f"bytes={have}-")
         try:
@@ -412,6 +432,8 @@ def download_to(url: str, dest: Path, label: str = "",
                     log(f"      (server sent the whole file; restarting)")
                     have = 0
                 total = int(r.headers.get("Content-Length", 0)) + (have if resuming else 0)
+                if max_bytes and total > max_bytes:
+                    raise _TooBig(f"the file is {total:,} bytes, over the {max_bytes:,}-byte limit for it")
                 seen = have if resuming else 0
                 mode = "ab" if (have and resuming) else "wb"
                 if have and resuming:
@@ -424,6 +446,8 @@ def download_to(url: str, dest: Path, label: str = "",
                             break
                         f.write(data)
                         seen += len(data)
+                        if max_bytes and seen > max_bytes:
+                            raise _TooBig(f"the file is over the {max_bytes:,}-byte limit for it")
                         # Only draw the bar on a terminal. Under launchd
                         # stdout is a FILE, and \r writes no newline -- which
                         # is why one scheduled run left a single 143 MB-wide
@@ -450,6 +474,16 @@ def download_to(url: str, dest: Path, label: str = "",
             kept = tmp.stat().st_size if tmp.exists() else 0
             log(f"    FAIL (attempt {attempt}/{attempts}): {e}"
                 + (f" -- keeping {kept/1e6:.1f} MB to resume" if kept else ""))
+            if error_out is not None:
+                code = e.code if isinstance(e, urllib.error.HTTPError) else None
+                reason = getattr(e, "reason", None)
+                error_out.update({"error": str(e), "status": code, "too_big": isinstance(e, _TooBig),
+                                  "timeout": isinstance(e, TimeoutError) or isinstance(reason, TimeoutError) or "timed out" in str(e).lower()})
+            if fail_fast and (isinstance(e, _TooBig) or (isinstance(e, urllib.error.HTTPError) and 400 <= e.code < 500)):
+                if isinstance(e, _TooBig):
+                    tmp.unlink(missing_ok=True)
+                log("    (refused; not asked again)")
+                return False
             if attempt < attempts:
                 # Backoff, because an immediate retry usually meets the same
                 # condition that caused the reset.
@@ -730,17 +764,89 @@ def setup_clinvar(force: bool = False) -> bool:
     return True
 
 
-def setup_evidence_packs(force: bool = False) -> bool:
-    """Install the optional evidence packs (`core/evidence_packs.py`): small public tables that add gene-level context beside findings the program already reports.
+#: What the evidence-pack downloads call themselves: a plain description of this setup step, with no name or address of anyone's in it. It is not a browser's string and nothing
+#: here works around a host that blocks automated downloads: such a host is reported, and the file can be saved in a browser and installed with --evidence-packs-from.
+EVIDENCE_PACK_USER_AGENT = ("reference-data-downloader/1.0 (command-line setup step of a local analysis program; fetches public reference files only; "
+                            "sends no personal data)")
 
-    ClinGen dosage sensitivity (CC0), Gene2Phenotype (EMBL-EBI terms; the OMIM and MIM columns are dropped as it is read in), the MANE transcript set (NCBI) and GenCC (CC0;
-    its OMIM columns are dropped as it is read in, and its raw 26 MB export is not kept) are each downloaded once, from the one official URL pinned in
-    `core/evidence_packs.PACKS`; the first three are under 5 MB each. ClinGen gene-disease validity downloads nothing: its record
+
+def _browser_steps(spec) -> str:
+    """The sentence a refused download ends with: where the file is, what to name it, and the command that installs it."""
+    return (f"Try again later, or open {spec.url} in a browser, save the file as {spec.filename} in a folder, and run: "
+            "python setup.py --evidence-packs-from FOLDER")
+
+
+def _download_refusal(spec, err: dict) -> str:
+    """A plain message for a download that did not complete: the reason in words, that nothing was installed, and `_browser_steps`."""
+    code = err.get("status")
+    if err.get("too_big"):
+        why = f"the file is over the {spec.max_bytes:,}-byte limit for it"
+    elif code in (401, 403, 429):
+        why = f"the host refused the download (HTTP {code}); it may block automated downloads"
+    elif code in (404, 410):
+        why = f"the host has no file at that address (HTTP {code})"
+    elif code:
+        why = f"the host answered HTTP {code}"
+    elif err.get("timeout"):
+        why = "the host did not answer in time"
+    else:
+        why = f"the connection failed ({err.get('error') or 'no reason given'})"
+    return f"{spec.name}: could not be downloaded ({why}). Nothing was installed and any installed copy is kept. {_browser_steps(spec)}"
+
+
+def _download_pack(EP, pack: str, spec) -> tuple[bool, str]:
+    """Download one pack's file into a staging folder and install it. The staging folder is removed whatever happens, and a pack folder that holds nothing (the first
+    download failed) is removed with it, so a failed first install leaves no folder behind and a failed refresh leaves the installed copy untouched."""
+    stage = EP.pack_dir(pack) / ".incoming"
+    shutil.rmtree(stage, ignore_errors=True)          # a staged file or a `.part` of an earlier run is an older copy; fetch afresh
+    stage.mkdir(parents=True, exist_ok=True)
+    staged = stage / spec.filename
+    headers: dict = {}
+    err: dict = {}
+    try:
+        if not download_to(spec.url, staged, label=spec.name, headers_out=headers, user_agent=EVIDENCE_PACK_USER_AGENT, error_out=err,
+                           max_bytes=spec.max_bytes, fail_fast=True):
+            return False, _download_refusal(spec, err)
+        if EP.is_web_page(staged):
+            return False, (f"{spec.name}: the host sent a web page instead of the file (a bot challenge or an error page looks like this). "
+                           f"Nothing was installed and any installed copy is kept. {_browser_steps(spec)}")
+        return EP.install_downloaded(pack, staged, last_modified=headers.get("last-modified"))
+    finally:
+        shutil.rmtree(stage, ignore_errors=True)
+        with contextlib.suppress(OSError):
+            EP.pack_dir(pack).rmdir()                 # only an empty folder goes: an installed pack's files stay
+
+
+def _install_saved_pack(EP, pack: str, spec, folder: Path) -> tuple[bool, str]:
+    """Install one pack from the file a person saved in `folder` under the pack's expected name, checked exactly as a download is (its pinned SHA-256, or its columns for a
+    file the source rewrites in place). Nothing is fetched; the saved file is only read."""
+    saved = folder / spec.filename
+    if not saved.is_file():
+        return False, (f"{spec.name}: {spec.filename} is not in {folder}. Save the file from {spec.url} under that name there. "
+                       "Nothing was installed and any installed copy is kept.")
+    return EP.install_downloaded(pack, saved)
+
+
+def setup_evidence_packs(force: bool = False, source: Path | str | None = None) -> bool:
+    """Install the optional evidence packs (`core/evidence_packs.py`): small public tables that add gene-level and variant-level context beside findings the program already reports.
+
+    ClinGen dosage sensitivity (CC0), Gene2Phenotype (EMBL-EBI terms; the OMIM and MIM columns are dropped as it is read in), the MANE transcript set (NCBI), GenCC (CC0;
+    its OMIM columns are dropped as it is read in, and its raw 26 MB export is not kept), ClinGen clinical actionability (CC0; the adult and the pediatric export, each read in
+    for the overall score and ClinGen's record address only), CIViC (CC0; the germline evidence only, matched exactly or by class) and the regional missense constraint table (the gnomAD
+    v2.1.1 release's CC0 terms; amino-acid spans and counts only) are each downloaded once, from the one official URL pinned in `core/evidence_packs.PACKS`; every one but
+    GenCC's is under 5 MB. ClinGen gene-disease validity downloads nothing: its record
     switches on the display of the extract that ships in `data/clingen/`. A file that does not match its pin (a release-named file) or whose columns are not the expected
-    ones is refused and an installed copy is kept; the download goes to a staging folder first. An installed pack is skipped unless `force`. Returns False when any pack
-    that was asked for could not be installed."""
+    ones is refused and an installed copy is kept; the download goes to a staging folder first. An installed pack is skipped unless `force`.
+
+    A host that refuses the download (an HTTP 403 bot challenge, a timeout, a web page in place of the file) is reported in plain words with the file's address and the way to
+    install it from a copy saved in a browser: with `source`, a folder, the saved file is looked for there under the pack's expected name and checked exactly as a download is;
+    nothing is fetched then. The requests carry `EVIDENCE_PACK_USER_AGENT`. Returns False when any pack that was asked for could not be installed."""
     from core import evidence_packs as EP
-    log("Optional evidence packs (gene-level context only; nothing here changes a finding or a value) ...")
+    log("Optional evidence packs (gene-level and variant-level context only; nothing here changes a finding or a value) ...")
+    folder = Path(source).expanduser() if source else None
+    if folder is not None and not folder.is_dir():
+        log(f"  WARNING: {folder} is not a folder; nothing was installed. Put the files you saved from each pack's address in one folder and name it.")
+        return False
     failed: list[str] = []
     for pack in EP.PACK_ORDER:
         spec = EP.PACKS[pack]
@@ -749,19 +855,10 @@ def setup_evidence_packs(force: bool = False) -> bool:
             continue
         if spec.url is None:
             ok, msg = EP.install_bundled(pack)
+        elif folder is not None:
+            ok, msg = _install_saved_pack(EP, pack, spec, folder)
         else:
-            stage = EP.pack_dir(pack) / ".incoming"
-            shutil.rmtree(stage, ignore_errors=True)          # a staged file or a `.part` of an earlier run is an older copy; fetch afresh
-            stage.mkdir(parents=True, exist_ok=True)
-            staged = stage / spec.filename
-            headers: dict = {}
-            try:
-                if not download_to(spec.url, staged, label=spec.name, headers_out=headers):
-                    ok, msg = False, f"{spec.name}: the download failed; any installed copy is kept"
-                else:
-                    ok, msg = EP.install_downloaded(pack, staged, last_modified=headers.get("last-modified"))
-            finally:
-                shutil.rmtree(stage, ignore_errors=True)
+            ok, msg = _download_pack(EP, pack, spec)
         log(f"  {msg}" if ok else f"  WARNING: {msg}")
         if not ok:
             failed.append(spec.name)
@@ -854,6 +951,23 @@ def setup_archaic(source: Path | str | None = None, force: bool = False) -> bool
         log("    Nothing else in the program needs it; without it the report is unchanged.")
         return False
     return B.build(src, ARCHAIC_DIR, log=log) is not None
+
+
+def setup_mavedb(force: bool = False) -> bool:
+    """Install the optional MaveDB pack (`core/mave_scores.py`): experimental functional-assay scores for the genes the program reports on, from CC0 and
+    CC BY 4.0 score sets only, matched exactly to variants the report already lists and shown beside them as research evidence. The download is
+    `tools/builders/build_mavedb_pack.py` (MaveDB's public API, about 33 MB gzip-encoded, capped at 150 MB; the MANE v1.5 summary is read from the
+    installed MANE evidence pack or fetched from its pinned NCBI address). An installed pack is skipped unless `force`. True when the pack is in place.
+    Asked for by name only: it is not part of --all."""
+    from core import mave_scores as MV
+    log("MaveDB experimental functional-assay scores (optional; CC0 and CC BY 4.0 score sets only; shown beside variants already reported, nothing else changes) ...")
+    if not force and MV.installed():
+        log(f"  [skip] already installed ({MV.status()[1]}); --mavedb-refresh downloads it again")
+        return True
+    from tools.builders import build_mavedb_pack as B
+    ok, msg = B.build(log=log)
+    log(f"  {msg}" if ok else f"  WARNING: {msg}")
+    return ok
 
 
 # ── GRCh38 reference genome ──────────────────────────────────────────────────
@@ -1029,6 +1143,13 @@ def _log_evidence_packs() -> None:
     for pack in EP.PACK_ORDER:
         state, detail = EP.status(pack)
         log(f"  [{'ok' if state == 'installed' else state}] {EP.PACKS[pack].name}" + (f" ({detail})" if detail else ""))
+
+
+def _log_mavedb() -> None:
+    """The optional MaveDB pack, one line. Optional, so a pack that is not installed is not a missing asset."""
+    from core import mave_scores as MV
+    state, detail = MV.status()
+    log(f"  [{'ok' if state == 'installed' else state}] MaveDB functional-assay scores (setup.py --mavedb)" + (f" ({detail})" if detail else ""))
 
 
 def _clinvar_has_mc(table: Path) -> bool:
@@ -1343,6 +1464,22 @@ def _evidence_packs_record(absent: list[str]) -> dict:
     return rec
 
 
+def _mavedb_record(absent: list[str]) -> dict:
+    """The optional MaveDB pack: whether it is installed, when its score sets were read, how many, and its file. Optional, so a pack that is not
+    installed is not listed under `absent`."""
+    from core import mave_scores as MV
+    state, detail = MV.status()
+    entry: dict = {"name": "MaveDB experimental functional-assay scores", "state": state}
+    rec = MV.record()
+    if rec is not None:
+        entry.update(retrieved=rec.get("retrieved"), installed=rec.get("installed"), score_sets=len(rec["sets"]), scores=rec.get("rows"),
+                     licenses=sorted({(s.get("license") or {}).get("short") or "" for s in rec["sets"].values()}),
+                     files=[{"file": _rel(MV.pack_dir() / f["name"]), "bytes": f["bytes"], "sha256": f["sha256"]} for f in rec["files"]])
+    elif state in ("damaged", "refused"):
+        entry["why"] = detail
+    return entry
+
+
 def _java_runs() -> bool:
     """Whether `java -version` succeeds from the PATH. macOS ships /usr/bin/java as a stub that only reports that
     no runtime is installed, so finding `java` on the PATH proves nothing."""
@@ -1376,7 +1513,8 @@ def inventory() -> dict:
         inv["locations"] = {"error": f"{type(e).__name__}: {e}"}
     for key, section in (("beagle", _beagle_record), ("pgs_catalog", _pgs_record), ("pgs_af", _pgs_af_record), ("ancestry", _ancestry_record),
                          ("archaic", _archaic_record), ("genome", _genome_record), ("genome37", _genome37_record), ("clinvar", _clinvar_record),
-                         ("predictors", _predictors_record), ("evidence_packs", _evidence_packs_record), ("tools", _tools_record), ("java", _java_record)):
+                         ("predictors", _predictors_record), ("evidence_packs", _evidence_packs_record), ("mavedb", _mavedb_record), ("tools", _tools_record),
+                         ("java", _java_record)):
         try:
             inv[key] = section(absent)
         except Exception as e:
@@ -1868,17 +2006,29 @@ def main() -> int:
                     help="Download + index the pinned GRCh37 hs37d5 assembly (1000 Genomes, ~0.9 GB download, ~3.2 GB on disk), the FASTA a GRCh37 alignment's "
                          "repeat and clonal-hematopoiesis callers read.")
     ap.add_argument("--evidence-packs", action="store_true",
-                    help="Download the optional evidence packs (ClinGen dosage sensitivity, Gene2Phenotype, MANE and GenCC; about 28 MB in all, 26 MB of it GenCC's "
-                         "export, which is read in and not kept; about 1.9 MB stays on disk) and switch on the ClinGen gene-disease validity display. They add gene-level "
-                         "context beside findings; nothing else changes. Skipped when installed.")
+                    help="Download the optional evidence packs (ClinGen dosage sensitivity and clinical actionability, Gene2Phenotype, MANE, GenCC, CIViC germline "
+                         "evidence and regional missense constraint; about 35 MB in all, 26 MB of it GenCC's export, which like most of the others is read in and not kept; "
+                         "about 2.3 MB stays on disk) and switch on the ClinGen gene-disease validity display. They add gene-level and variant-level "
+                         "context beside findings; nothing else changes. Skipped when installed. If a host refuses a download (an HTTP 403 bot challenge, a timeout), the "
+                         "message names the file's address: open it in a browser, save the file under the name given, and install it with --evidence-packs-from.")
     ap.add_argument("--evidence-packs-refresh", action="store_true",
                     help="Download the evidence packs again even if they are installed.")
+    ap.add_argument("--evidence-packs-from", metavar="FOLDER", default=None,
+                    help="Install the evidence packs from files you saved yourself, for a host that refuses automated downloads: FOLDER holds each pack's file under the "
+                         "name the refusal message gives (for example gencc-submissions.tsv). Each file is checked exactly as a download is (its pinned SHA-256, or its columns "
+                         "for a file the source rewrites in place) before anything is installed; a wrong file is refused. Fetches nothing. Implies --evidence-packs.")
     ap.add_argument("--archaic", action="store_true",
                     help="Optional: build the archaic-segment table (GRCh37) from the published Sprime calls (Browning et al. 2018, CC BY 4.0, 49.5 MB). "
                          "The files are downloaded by you in a browser from their dataset page (nothing is fetched here); name them with --archaic-from.")
     ap.add_argument("--archaic-from", metavar="PATH", default=None,
                     help="With --archaic: the folder holding the twenty *_sprime_results.tar.gz files, or the dataset's \"Download All\" zip "
                          "(default: reference/archaic/source/). Giving it rebuilds a table that is already there.")
+    ap.add_argument("--mavedb", action="store_true",
+                    help="Optional: download experimental functional-assay scores from MaveDB (CC0 and CC BY 4.0 score sets only) for the genes the program "
+                         "reports on, about 33 MB gzip-encoded, and show each beside a variant the report already lists. Research evidence only; nothing "
+                         "else changes. Not part of --all. Skipped when installed.")
+    ap.add_argument("--mavedb-refresh", action="store_true",
+                    help="Download the MaveDB scores again even if they are installed.")
     ap.add_argument("--all", action="store_true",
                     help="Run --beagle, --pgs, --pgs-af, --ancestry, --clinvar and --evidence-packs, and --archaic when its files are in reference/archaic/source/")
     args = ap.parse_args()
@@ -1887,7 +2037,8 @@ def main() -> int:
                         args.spliceai, args.cadd, args.predictors,
                         args.predictors_refresh]
     if not any([args.check, args.beagle, args.pgs, args.pgs_af, args.ancestry, args.clinvar, args.clinvar_refresh,
-                args.genome, args.genome37, args.genome_refresh, args.evidence_packs, args.evidence_packs_refresh, args.archaic, args.all, *_predictor_flags]):
+                args.genome, args.genome37, args.genome_refresh, args.evidence_packs, args.evidence_packs_refresh, args.archaic, args.all, args.evidence_packs_from,
+                args.mavedb, args.mavedb_refresh, *_predictor_flags]):
         ap.print_help()
         return
 
@@ -1903,6 +2054,7 @@ def main() -> int:
         check_reference_assets()
         log("Optional (the report is unchanged without it):")
         log(f"  [{'ok' if (ARCHAIC_DIR / ARCHAIC_TABLE_NAME).exists() else 'not installed'}] archaic-segment table (setup.py --archaic)")
+        _log_mavedb()
         log("Check-only mode — exiting without downloads.")
         return
 
@@ -1917,7 +2069,11 @@ def main() -> int:
     if args.clinvar or args.clinvar_refresh or args.all:
         if not setup_clinvar(force=args.clinvar_refresh):
             _exit_code = 1
-    if (args.evidence_packs or args.evidence_packs_refresh or args.all) and not setup_evidence_packs(force=args.evidence_packs_refresh):
+    # optional, like --archaic: a failure under --all alone (a host that refuses, a file that is not the pinned one) never changes the exit status; asked for by name, it does
+    _packs_named = bool(args.evidence_packs or args.evidence_packs_refresh or args.evidence_packs_from)
+    if ((_packs_named or args.all)
+            and not setup_evidence_packs(force=args.evidence_packs_refresh, **({"source": args.evidence_packs_from} if args.evidence_packs_from else {}))
+            and _packs_named):
         _exit_code = 1
     if args.genome or args.genome_refresh:
         if not setup_genome(force=args.genome_refresh):
@@ -1929,6 +2085,9 @@ def main() -> int:
     # optional: a failure under --all alone (its files not there, or not the pinned ones) never changes the exit status; asked for by name, it does
     _archaic_ran = args.archaic or (args.all and (ARCHAIC_DIR / "source").is_dir())
     if _archaic_ran and not setup_archaic(args.archaic_from, force=bool(args.archaic_from)) and args.archaic:
+        _exit_code = 1
+    # optional and asked for by name only (not part of --all): a failure is a failure of what was asked for
+    if (args.mavedb or args.mavedb_refresh) and not setup_mavedb(force=args.mavedb_refresh):
         _exit_code = 1
 
     _pf = args.predictors_refresh

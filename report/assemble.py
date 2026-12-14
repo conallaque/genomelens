@@ -1186,7 +1186,7 @@ def _step_module_sections(ctx: ReportContext):
     Reads: addiction_genetics_result, allergy_result, ancestral_story_result, ancestry_result, ancient_dna_result,
         blood_type_result, bloodwork_result, carrier_result, clinical_variants_result, counseling_result,
         cross_cat_synthesis, deep_ancestry_result, environmental_optimization_result, expanded_pgs_result,
-        family_planning_result, gene_detection_result, genetic_age_result, hla_result, holistic_synthesis_result,
+        family_planning_result, gene_detection_result, genetic_age_result, genome_build, hla_result, holistic_synthesis_result,
         immunogenetics_result, imputation_info, interactions_result, keratoconus_assessment,
         life_stage_playbook_result, local_ancestry_result, medications_result, module_ai, mr_result, mt_result,
         neurochemistry_result, no_ai, novel_variants_result, pgx_result, pgx_sim_result, phewas_result,
@@ -1354,7 +1354,7 @@ def _step_module_sections(ctx: ReportContext):
     holistic_synthesis_html = with_lifestyle_line(build_holistic_synthesis_html(holistic_synthesis_result))
     addiction_genetics_html = build_addiction_genetics_html(addiction_genetics_result)
     family_planning_html = build_family_planning_html(family_planning_result, reproductive_risk_costs)
-    clinical_variants_html = build_clinical_variants_html(clinical_variants_result)
+    clinical_variants_html = build_clinical_variants_html(clinical_variants_result, build=str(ctx.genome_build or "") if "genome_build" in ctx else "", roh_result=roh_result)
     from econ.totals.gene_detection_values import clinvar_listed_genes as _clinvar_genes
     from report.gene_detection_html import with_economics as _with_gd_economics
     _gd_with_econ = _with_gd_economics(gene_detection_result, _clinvar_genes(clinical_variants_result))      # RC9 M-01: each condition's value or reason
@@ -1401,7 +1401,7 @@ def _step_module_sections(ctx: ReportContext):
     bioage_html = build_biological_age_html(bloodwork_result)
     # ── V5 sections ──
     hla_html = build_hla_html(hla_result, ancestry_result)
-    roh_html = build_roh_html(roh_result)
+    roh_html = build_roh_html(roh_result, family_planning=any(e.get("model_key") == "roh_family_planning" for e in (read_scan_values or {}).get("entries") or ()))
     local_ancestry_html = build_local_ancestry_html(local_ancestry_result)
     phewas_html = build_phewas_html(phewas_result)
     mr_html = build_mr_html(mr_result)
@@ -2502,7 +2502,9 @@ def build_html_report(
     report_mode_sections(report_mode)                      # an unknown mode fails here, before any step runs
     ctx = ReportContext(locals())
     from report.calculated_total import report_lookup
-    with report_lookup(economics_result, voi_result):      # one set of calculated values for every page of this report
+    # the ROH-adjusted family-planning value (owner 12-13) and the CIViC drug-response expected values are terms of the calculated total on every page of this report: the same entry the economics payload sums
+    _roh_fp = [e for e in (read_scan_values or {}).get("entries") or () if e.get("model_key") in ("roh_family_planning", "civic_drug_action")]
+    with report_lookup(economics_result, voi_result, _roh_fp):      # one set of calculated values for every page of this report
         for step in _BUILD_STEPS:
             step(ctx)
         return _INTERNAL_BADGE.sub("", _render_document(ctx))

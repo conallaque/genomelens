@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 Conall R. Aque
 # SPDX-License-Identifier: LicenseRef-GenomeLens-NCREL-1.0
 # Research use only; not medical advice; provided as is, use at your own risk (LICENSE §§18–19).
-"""Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its text before it is written.
+"""Stage 22 of 29: the main HTML report; then the supplement section, the CIViC evidence section (when that optional pack is installed), the batched interpretation and the reader-text pass are edited into its text before it is written.
 
 Layer: L4 orchestration. The stage body is unchanged from the single-function pipeline; see `pipeline/__init__.py` for the run order."""
 from __future__ import annotations
@@ -11,12 +11,54 @@ from pipeline.common import (
     ArtifactKind, _provenance_path, build_html_report, emit_json, emit_text, log, write_failed_categories,
 )
 from pipeline.context import RunContext
+from report.reader_text import reader_text as _reader_text
+
+
+def _with_civic_section(html: str, report_mode: str, gene_detection_result, snps_df) -> str:
+    """The report with CIViC's germline evidence for the variants read in this file (an optional local pack, `core/evidence_packs.py`) as one section before the closing tag, as the
+    supplement section is. It is looked up here and stored nowhere. With the pack not installed nothing is read from the file and the report is as it was; a report mode without the
+    condition detection section does not hold it; a failure is logged and the report is written without it."""
+    from report.assemble import mode_holds
+    if not mode_holds(report_mode, "gene_detection"):
+        return html
+    try:
+        from report import evidence_context as _evc
+        return _evc.inject_file_evidence(html, _evc.file_evidence_html(_evc.file_matches(gene_detection_result, snps_df)))
+    except Exception as e:
+        log(f"  WARNING: CIViC evidence section failed: {e}")
+        return html
+
+
+def _with_civic_drug_actions(values, gene_detection_result, snps_df):
+    """`values` plus the CIViC drug-response entries for the level A or B items this file's matches hold (`econ.research.drug_action_econ`). The pack not installed, or no match, leaves `values` as it was; a failure is logged."""
+    try:
+        from econ.pathways.read_scan_value import with_civic_drug_actions
+        from econ.research.drug_action_econ import civic_assessments
+        from report import evidence_context as _evc
+        matches = _evc.file_matches(gene_detection_result, snps_df)
+        return with_civic_drug_actions(values, civic_assessments(matches), log) if matches else values
+    except Exception as e:
+        log(f"  WARNING: the CIViC drug-response values failed: {e}")
+        return values
+
+
+def _read_scan_values(values, pgx_result, args, qc_result, bloodwork_result, roh_result, clinical_variants_result):
+    """The read-scan values this report sums into the calculated total, as the run left them plus two entries added here.
+
+    E-840: the VCF's MT-RNR1 call, valued. Owner 2026-12-13: the ROH-adjusted family-planning value, a term of the calculated total only, and only when the run identifies a recessive carrier
+    finding or a homozygous recessive finding inside a long run of homozygosity. It is built by the same function that builds the "Other modeled values" row (`roh_relatedness_value.assess`),
+    so the two are one figure."""
+    from econ.pathways.read_scan_value import person_for_values, with_callset_mtrnr1, with_roh_family_planning
+    from econ.pathways.reproductive import roh_relatedness_value as roh_fp
+    from report.roh_context import family_planning_triggers
+    values = with_callset_mtrnr1(values, pgx_result, person_for_values(args, qc_result, bloodwork_result), log)
+    return with_roh_family_planning(values, roh_fp.assess(roh_result, family_planning_triggers(clinical_variants_result, roh_result)), log)
 
 
 def run(ctx: RunContext):
-    """Stage 22 of 29: the main HTML report; then the supplement section, the batched interpretation and the reader-text pass are edited into its text before it is written.
+    """Stage 22 of 29: the main HTML report; then the supplement section, the CIViC evidence section (when that optional pack is installed), the batched interpretation and the reader-text pass are edited into its text before it is written.
 
-    Reads: addiction_genetics_result, ai_results, allergy_result, ancestral_story_result, ancestry_result, ancient_dna_result, apoe_genotype, blood_type_result, bloodwork_result, carrier_result, clinical_variants_result, counseling_result, cross_cat, deep_ancestry_result, detected_build, detox_result, economics_result, environmental_optimization_result, exec_summary, expanded_pgs_result, failed_categories, family_planning_result, gene_detection_result, genetic_age_result, hla_result, holistic_synthesis_result, immunogenetics_result, imputation_info, intelligence_markers_result, interactions_result, interp_result, keratoconus_assessment, life_stage_playbook_result, local_ancestry_result, medications_result, metal_oxidative_result, module_ai, mr_result, mt_result, neurochemistry_result, novel_variants_result, output_path, personal_econ, pgx_result, pgx_sim_result, pharmcat_result, pharmgkb_result, phewas_result, polygenic_traits_result, prs_result, qc_result, read_findings_result, read_scan_values, references_used, reproductive_econ, reproductive_result, reproductive_risk_costs, research_econ_result, roh_result, substitution_econ, supplement_result, tier1_results, tnrc18_result, top_drugs_result, traits_result, urologic_result, voi_result, wellness_result, y_result.
+    Reads: addiction_genetics_result, ai_results, allergy_result, ancestral_story_result, ancestry_result, ancient_dna_result, apoe_genotype, blood_type_result, bloodwork_result, carrier_result, clinical_variants_result, counseling_result, cross_cat, deep_ancestry_result, detected_build, detox_result, economics_result, environmental_optimization_result, exec_summary, expanded_pgs_result, failed_categories, family_planning_result, gene_detection_result, genetic_age_result, hla_result, holistic_synthesis_result, immunogenetics_result, imputation_info, intelligence_markers_result, interactions_result, interp_result, keratoconus_assessment, life_stage_playbook_result, local_ancestry_result, medications_result, metal_oxidative_result, module_ai, mr_result, mt_result, neurochemistry_result, novel_variants_result, output_path, personal_econ, pgx_result, pgx_sim_result, pharmcat_result, pharmgkb_result, phewas_result, polygenic_traits_result, prs_result, qc_result, read_findings_result, read_scan_values, references_used, reproductive_econ, reproductive_result, reproductive_risk_costs, research_econ_result, roh_result, snps_df, substitution_econ, supplement_result, tier1_results, tnrc18_result, top_drugs_result, traits_result, urologic_result, voi_result, wellness_result, y_result.
     Writes: econ_gate_errors, econ_payload, read_scan_values.
     """
     args = ctx.args
@@ -152,8 +194,8 @@ def run(ctx: RunContext):
     if "y_result" in ctx:
         y_result = ctx.y_result
 
-    from econ.pathways.read_scan_value import person_for_values, with_callset_mtrnr1
-    read_scan_values = with_callset_mtrnr1(read_scan_values, pgx_result, person_for_values(args, qc_result, bloodwork_result), log)    # E-840: the VCF's MT-RNR1 call, valued
+    read_scan_values = _read_scan_values(read_scan_values, pgx_result, args, qc_result, bloodwork_result, roh_result, clinical_variants_result)
+    read_scan_values = _with_civic_drug_actions(read_scan_values, gene_detection_result, ctx.snps_df if "snps_df" in ctx else None)
     log("Generating HTML report ...")
     # HOW MUCH OF THE REPORT TO WRITE (external review, 2026-11-24, P1-4): the sections of one report mode; the comprehensive report is the default
     from core.report_modes import DEFAULT_MODE as _DEFAULT_MODE
@@ -271,7 +313,7 @@ def run(ctx: RunContext):
             # look like an absence of findings, so it is logged loudly.
             log(f"  WARNING: batched interpretation render failed: {e}")
 
-    from report.reader_text import reader_text as _reader_text
+    html = _with_civic_section(html, report_mode, gene_detection_result, ctx.snps_df if "snps_df" in ctx else None)
     html = _reader_text(html)
     emit_text(output_path, html, writer_id="pipeline.main_report",
               artifact_kind=ArtifactKind.HTML_REPORT)

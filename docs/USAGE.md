@@ -77,7 +77,7 @@ python analyze.py ~/Downloads/genome.txt --model mistral-small:latest
 python analyze.py ~/Downloads/genome.txt --ai --chat
 ```
 The AI only ever sees your deterministic findings, and a guardrail rejects any number
-it tries to invent (see [Engineering notes](../README.md#engineering-notes)).
+it tries to invent (see [the interpretation module's reference](reference/program/interpret.md)).
 
 > ### ⚠ Important — read before using the chat
 >

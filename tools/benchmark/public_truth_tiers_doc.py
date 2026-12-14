@@ -16,6 +16,13 @@ RESULTS = ROOT / "validation" / "public_truth" / "results" / "tier_concordance.j
 DEFAULT_OUT = ROOT / "validation" / "public_truth" / "pharmcat_concordance.md"
 
 
+def _long_date(iso: str) -> str:
+    """2026-12-13 as December 13, 2026."""
+    import datetime as _dt
+    d = _dt.date.fromisoformat(iso)
+    return f"{d:%B} {d.day}, {d.year}"
+
+
 def pct(n: int, d: int) -> str:
     return f"{100 * n / d:.1f}%"
 
@@ -42,7 +49,12 @@ def build(r: dict) -> str:
     w("")
     w("## What these numbers describe")
     w("")
-    w(f"The counts were measured once, on a frozen research build of GenomeLens (program revision `{m['program_revision'][:8]}`, setup manifest `{m['setup_manifest_sha256'][:8]}`) and PharmCAT {m['pharmcat']}. **This release's code has changed since that build, so the page describes that build, not this release, and rerunning the tools in this repository can give different counts.** The method, the truth tables and the scoring code are in this repository, so anyone can measure it again.")
+    rep = r.get("reproduced_on") or {}
+    w(f"The counts were measured on a frozen research build of GenomeLens (program revision `{m['program_revision'][:8]}`, setup manifest `{m['setup_manifest_sha256'][:8]}`) and PharmCAT {m['pharmcat']}."
+      + (f" **They were reproduced on this release's code (commit `{rep['program_revision'][:7]}`) on {_long_date(rep['date'])}: all {rep['identical']} of {rep['samples']} samples gave identical drug-gene results for the gVCF and the variant-sites-only forms.** "
+         "The gVCF-plus-reads row was not rerun; it comes from the measured build." if rep else
+         " **This release's code has changed since that build, so the page describes that build, not this release, and rerunning the tools in this repository can give different counts.**")
+      + " The method, the truth tables and the scoring code are in this repository, so anyone can measure it again.")
     w("")
     w("## The setup")
     w("")

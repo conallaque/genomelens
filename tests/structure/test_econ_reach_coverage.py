@@ -4,9 +4,9 @@
 """Every econ module that never ran in a report is named by a Phase 9 adapter (project, Phase 9: each must reach the reports).
 
 The real modules of `econ/research/`, `econ/audit/`, `econ/lifecourse/`, `econ/lifetime/` and `econ/partner/` (alias files and
-packages left out) are the 84 modules outside production (the 82 the Phase 9 inventory found, `econ.partner.decisions`, which the partner adapter
+packages left out) are the 85 modules outside production (the 82 the Phase 9 inventory found, `econ.research.drug_action_econ` (the drug-action rows, 2026-12-13), `econ.partner.decisions`, which the partner adapter
 imports inside its builder: C15, 2026-11-23, and `econ.audit.fh_screening_printed`, which the model-audit appendix names: A45, E-378, 2026-11-29), plus the seven production already imports through another route
-(`ALREADY_PRODUCTION`). Each of the 84 must be in some adapter's `modules` (`econ/adapters/`), the partner adapter's
+(`ALREADY_PRODUCTION`). Each of the 85 must be in some adapter's `modules` (`econ/adapters/`), the partner adapter's
 `MODULES` or the framework's own libraries (`registry.FRAMEWORK_MODULES`); every module an adapter names must exist; a new module
 in these packages must be named by an adapter or listed here as production. A pre-registered stub imports none of its modules, so
 it reaches no report until its batch wires it (its rows say "not yet wired" and count as reaching nothing).
@@ -59,7 +59,7 @@ def test_every_module_outside_production_is_named_by_an_adapter():
     real = _real_modules()
     assert real >= ALREADY_PRODUCTION, sorted(ALREADY_PRODUCTION - real)
     todo = real - ALREADY_PRODUCTION
-    assert len(todo) == 84, len(todo)
+    assert len(todo) == 85, len(todo)
     missing = sorted(todo - set(_named()))
     assert not missing, f"name these modules in an adapter's `modules` (econ/adapters/): {missing}"
 

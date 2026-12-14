@@ -2,8 +2,10 @@
 
 > **Disclaimer.** For Research Use Only — Not for Clinical Decision-Making. Research-grade software, not clinically validated. Nothing here is medical advice: take any result to a practicing physician or a certified genetic counselor or clinical geneticist before acting on it. Provided as is and used at your own risk; the author accepts no liability for decisions made from these results (see LICENSE Sections 18–19). See [DISCLAIMER.md](../DISCLAIMER.md) and [LICENSE](../LICENSE) Sections 18–20.
 
-What the program does not do, with its numbers where it has them. The numbers are measured on the committed synthetic test chip (a small consumer-array file
-made for testing). A real file gives different numbers, and the first page of its report gives that file's own. A test recomputes every number below, so this
+What the program does not do, with its numbers where it has them. The numbers are measured on the committed synthetic test chip, a made-up consumer-array file
+made for testing. Most of its 200,027 rows sit away from the program's loci, so it answers far fewer of them than a real file does: a public
+array file (1000 Genomes sample NA12878, Illumina Omni 2.5, 713,653 rows in consumer-chip text form) answered 108 of 246 loci (43.9%) on this
+release's code (measured December 14, 2026; no test rechecks it). A real file's report gives that file's own numbers on its first page. A test recomputes every number below, so this
 page cannot drift. Like [INTENDED_USE.md](INTENDED_USE.md), it is a draft for the author and for counsel.
 
 | # | Limit | What it means for a reader | Measured on the test chip | Where the report shows it |
@@ -21,7 +23,7 @@ page cannot drift. Like [INTENDED_USE.md](INTENDED_USE.md), it is a draft for th
 
 ## Panel by panel (the first limit)
 
-Each panel is a list of loci the program asks the file about; "answered" means the file held a call there.
+Each panel is a list of loci the program asks the file about; "answered" means the file held a call there. These are the synthetic test chip's counts.
 
 <!-- panel-table:start -->
 | Panel | Answered | Asked | Percent answered |

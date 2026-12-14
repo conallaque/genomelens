@@ -102,7 +102,7 @@ Cited in 1 places: `data/gene_detection/conditions.json` (conditions.hboc_brca2.
 
 <a id="pmid-28437150"></a>
 **Tai E, Guy GP, Dunbar A et al. (2017).** Cost of Cancer-Related Neutropenia or Fever Hospitalizations, United States, 2012. *J Oncol Pract.* PMID [28437150](https://pubmed.ncbi.nlm.nih.gov/28437150/) · DOI [10.1200/JOP.2016.019588](https://doi.org/10.1200/JOP.2016.019588) · PMC5470648  
-Cited in 1 places: `econ/parameters/cost_utility_registry.py` (module)
+Cited in 4 places: `econ/adapters/research_pgx.py` (TAI_TEXT); `econ/adapters/research_pgx.py` (_ugt1a1_row); `econ/parameters/cost_utility_registry.py` (module); `econ/research/drug_action_econ.py` (TAI)
 
 <a id="pmid-34763085"></a>
 **Tai CH, Lee NC, Chien YH et al. (2022).** Long-term efficacy and safety of eladocagene exuparvovec in patients with AADC deficiency. *Mol Ther.* PMID [34763085](https://pubmed.ncbi.nlm.nih.gov/34763085/) · DOI [10.1016/j.ymthe.2021.11.005](https://doi.org/10.1016/j.ymthe.2021.11.005) · PMC8822132  

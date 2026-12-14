@@ -297,6 +297,34 @@ def with_callset_mtrnr1(values: dict | None, pgx: Mapping[str, Any] | None, pers
         return values
 
 
+def with_roh_family_planning(values: dict | None, assessment: dict | None, log: Any = print) -> dict | None:
+    """`values` plus the ROH-adjusted family-planning entry (`econ/pathways/reproductive/roh_relatedness_value.py`), or `values` unchanged when the run identifies no condition or risk that bears on
+    family planning, or ROH was not assessed (then there is no figure to carry). The entry is summed into the calculated total only (owner, 2026-12-13)."""
+    try:
+        from econ.pathways.reproductive.roh_relatedness_value import projected_entry
+        e = projected_entry(assessment)
+        if e is None:
+            return values
+        return {**(values or {}), "entries": [*((values or {}).get("entries") or []), e], "label": (values or {}).get("label") or pv.PROJECTED_LABEL}
+    except Exception as exc:
+        log(f"  WARNING: the ROH family-planning value failed ({type(exc).__name__}: {exc})")
+        return values
+
+
+def with_civic_drug_actions(values: dict | None, assessments: list | None, log: Any = print) -> dict | None:
+    """`values` plus an entry for each level A or B CIViC drug-response item that has a value (`econ/research/drug_action_econ.py`), or `values` unchanged (None stays None) when none has one.
+    A priced entry is summed into the calculated total only; one with no cited chance is shown and summed into nothing."""
+    try:
+        from econ.research.drug_action_econ import civic_entry
+        extra = [e for e in (civic_entry(a) for a in assessments or ()) if e is not None]
+        if not extra:
+            return values
+        return {**(values or {}), "entries": [*((values or {}).get("entries") or []), *extra], "label": (values or {}).get("label") or pv.PROJECTED_LABEL}
+    except Exception as exc:
+        log(f"  WARNING: the CIViC drug-response values failed ({type(exc).__name__}: {exc})")
+        return values
+
+
 def _mito_entries(mito: dict, person: dict) -> list:
     if not mito.get("available"):
         return []

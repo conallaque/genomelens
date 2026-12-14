@@ -32,6 +32,7 @@ Modules outside the list above that use the topic's own functions and classes:
 - [`econ/adapters/registry.py`](../econ-adapters.md#econ-adapters-registry) (production): `ADAPTERS`
 - [`econ/totals/modeled_total.py`](../econ-totals.md#econ-totals-modeled_total) (production): `carrier_rows`, `scenario_rows`
 - [`scripts/render_alport_methods.py`](../other-code.md#scripts-render_alport_methods) (outside the product): `PARAMS`, `expected_nmb`, `prob_benefit`, `progression_delay`, `sensitivity`, `threshold_delay`, `threshold_hr`, `value_per_identified`
+- [`tools/builders/build_mavedb_pack.py`](../tools-builders.md#tools-builders-build_mavedb_pack) (tools): `_XLINKED_GENES`
 - [`tools/release/build_case_result.py`](../tools-release.md#tools-release-build_case_result) (tools): `CaseRecord`, `render_case_html`, `run_case`
 
 ## Tests (14)

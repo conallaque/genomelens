@@ -707,7 +707,7 @@ Write validation/public_truth/pharmcat_concordance.md from validation/public_tru
 | <a id="tools-benchmark-public_truth_tiers_doc--build"></a>`build` | function | `r` |  |
 | <a id="tools-benchmark-public_truth_tiers_doc--main"></a>`main` | function | `argv` |  |
 
-Constants: <a id="tools-benchmark-public_truth_tiers_doc--ROOT"></a>`ROOT`, <a id="tools-benchmark-public_truth_tiers_doc--RESULTS"></a>`RESULTS`, <a id="tools-benchmark-public_truth_tiers_doc--DEFAULT_OUT"></a>`DEFAULT_OUT`.
+Constants: <a id="tools-benchmark-public_truth_tiers_doc--ROOT"></a>`ROOT`, <a id="tools-benchmark-public_truth_tiers_doc--RESULTS"></a>`RESULTS`, <a id="tools-benchmark-public_truth_tiers_doc--DEFAULT_OUT"></a>`DEFAULT_OUT`. Private: `_long_date`.
 
 - **Tests that import it** (1): `tests/unit/test_public_truth_tiers_doc.py`
 - **Sources:** 2 DOIs; datasets: 1000 Genomes, CPIC guidelines, ClinPGx / PharmGKB, PharmVar; 2 web sites

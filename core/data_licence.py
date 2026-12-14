@@ -309,8 +309,10 @@ ASSETS: dict[str, DataAsset] = {
         runtime_loaded=True,
         notes=("Optional pack (`python setup.py --archaic`): without the table the Deep Ancestry section is unchanged. The dataset's file URLs are behind the host's bot challenge (HTTP 403 with "
                "cf-mitigated: challenge), which is not gotten past, so the installer fetches nothing: a person downloads the files in a browser and names them. GRCh37 only; the table is never lifted to "
-               "another build, so the UCSC chain question of `grch37_gene_lift` and `kgp_pca_panel` does not attach to it. The ALLELE column, the table's rows and any Neanderthal/Denisovan match "
-               "column were read from the Sprime documentation, not from the files; the first real build is the first check."),
+               "another build, so the UCSC chain question of `grch37_gene_lift` and `kgp_pca_panel` does not attach to it. The ALLELE column and the table's rows were first described from "
+               "the Sprime documentation; the files themselves, read on 2026-12-13, passed every pinned size and SHA-256, carry the eight documented columns and two more, NMATCH and "
+               "DMATCH (\"match\", \"mismatch\" or \"notcomp\" against the Altai Neanderthal and Altai Denisovan genomes, as the dataset's README defines them), which the table keeps "
+               "from format 2 on, one code per site and genome."),
         bundle_paths=(),
     ),
     "lab_loinc_map": DataAsset(
@@ -555,6 +557,114 @@ ASSETS: dict[str, DataAsset] = {
                "as the export gives them, beside the classification each gave. Gene-level context beside a finding that is already reported; never an input to a "
                "classification or a value. The export is rewritten at the source, so the installer accepts a copy that differs from the reviewed one when its columns "
                "check out, and records that it is not the reviewed copy."),
+    ),
+    "evidence_pack_clingen_actionability": DataAsset(
+        name="ClinGen clinical actionability summaries, adult and pediatric: overall scores and links only (optional evidence pack)",
+        path="reference/evidence_packs/actionability_adult/ and reference/evidence_packs/actionability_pediatric/ (gitignored, never tracked)",
+        owner="Clinical Genome Resource (ClinGen)",
+        licence="CC0 1.0 Universal (ClinGen curated content)",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Unrestricted (CC0). Not redistributed here: the two exports are downloaded onto the user's machine by `setup.py --evidence-packs`, read in once, and not kept.",
+        attribution="Requested: 'Clinical Genome Resource. https://clinicalgenome.org [date accessed]'; cite Rehm 2015 (N Engl J Med 372:2235, PMID 26014595) and ClinGen "
+                    "Consortium 2025 (Genet Med 27:101228, PMID 39404758). The ClinGen logo is not used.",
+        share_alike=False,
+        version="adult export SHA-256 b796210e867b..., 118,787 bytes; pediatric export SHA-256 78d2fce87250..., 100,759 bytes; both retrieved 2026-12-13 (the source rewrites "
+                "them as topics are released)",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Sources (one GET each): https://actionability.clinicalgenome.org/ac/Adult/api/summ?format=tsv and "
+               "https://actionability.clinicalgenome.org/ac/Pediatric/api/summ?format=tsv. Terms: https://clinicalgenome.org/docs/terms-of-use (CC0 1.0), as approved by the owner "
+               "for this pack. SCOPE, SET BY THE OWNER'S RULE THAT THE PUBLIC BUILD NEVER PRINTS WHAT TO DO ABOUT A FINDING: only the released gene-condition topics' overall "
+               "score (ClinGen's own notation, shown as given) and the link ClinGen gives for the topic are kept. The exports' outcome and intervention text, the four "
+               "component scores, the stage statuses and the curators' names are never carried, and the OMIM gene and disease numbers they hold are dropped (third-party "
+               "rights). Retracted topics, variant-condition topics and topics with no overall score are not kept. The exports carry no actionability-assertion field, so "
+               "none is shown and none is derived from a score. The link is ClinGen's own record address for the topic (a machine-readable record), kept only when it is an https "
+               "address on ClinGen's actionability host. Context beside a gene that already has a reported finding, and only a finding the program reports as pathogenic or likely pathogenic for the person: never beside a "
+               "carrier of a recessive condition, a limited-review finding, one marked not reportable, or one whose inheritance is not settled. Never an input to a classification "
+               "or a value. The exports "
+               "are rewritten at the source, so the installer accepts a copy that differs from the reviewed one when its columns check out, and records that it is not the "
+               "reviewed copy."),
+    ),
+    "evidence_pack_civic": DataAsset(
+        name="CIViC germline evidence (predisposing and drug-response items) for variants named exactly or by class (optional evidence pack)",
+        path="reference/evidence_packs/civic/ (gitignored, never tracked)",
+        owner="CIViC, the Clinical Interpretation of Variants in Cancer community knowledgebase",
+        licence="CC0 1.0 Universal (CIViC data)",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Unrestricted (CC0). Not redistributed here: the file is downloaded onto the user's machine by `setup.py --evidence-packs`, read in once, and not kept.",
+        attribution="CIViC, https://civicdb.org; cite Griffith 2017 (Nat Genet 49:170, PMID 28138153).",
+        share_alike=False,
+        version="CIViC release of 01-Dec-2026 (ClinicalEvidenceSummaries), last modified Tue, 01 Dec 2026 00:20:15 GMT; reviewed copy SHA-256 f0939052f19e..., 4,257,293 bytes",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Source (one GET): https://civicdb.org/downloads/01-Dec-2026/01-Dec-2026-ClinicalEvidenceSummaries.tsv, a dated release that does not change. Terms: CC0 1.0, as "
+               "approved by the owner for this pack. SCOPE, SET BY THE OWNER: only evidence items of a Rare or Common Germline variant (never a Somatic, N/A, Unknown, Mixed or "
+               "Combined one: those describe a tumor), accepted and not flagged, for a single variant named exactly as a protein change (a substitution, a stop, or a frameshift "
+               "written in full with its new residue and length), by its dbSNP number alone, or (owner, 2026-12-13) by a class: 552 of the release's 5,030 items, 480 of type Predisposing "
+               "and 72 of type Predictive, 46 of them class items. A class item ('Mutation', or a profile that names the gene alone) matches a variant the program reports in that gene as "
+               "pathogenic or likely pathogenic for the person; a 'Loss-of-function' or 'Truncating Mutation' item matches only a frameshift, a stop gain or a canonical splice-site "
+               "variant of that kind; never a VUS, a carrier-only finding or a limited-review finding, and the page says the match is by class. Any other class name (an Alu insertion, "
+               "promoter methylation, a deletion or amplification, anything structural or somatic), a frameshift named by its first changed residue only, a methylation or insertion "
+               "name and a name that adds a genotype are never matched. A Predictive item is kept only when it names a therapy and CIViC's direction is Supports; its drug names, "
+               "evidence level, disease and citation are kept, and its significance, rating and the evidence statement are not, and it is not used for a gene the "
+               "pharmacogenomics module already covers (core/pgx_display_policy.py). Predisposing items are printed with CIViC's own evidence direction and significance as "
+               "given, beside a variant a page already reports as pathogenic and, for a dbSNP-numbered variant, beside the person's own genotype in the file. A drug-response item is "
+               "printed only as 'Cancer-treatment evidence from CIViC' (drug names, level, disease, citation) ending in a pointer to the guideline, for a variant the gene screen read, "
+               "a class match or a genotype in the file, and on the emergency card at level A or B for a variant the gene screen read or a class match. CIViC's export has no field for the allele, so no page "
+               "says whether a genotype includes it. Prognostic, Diagnostic, Functional and Oncogenic evidence, every phenotype and trial column and the evidence statements are "
+               "never carried. Context only; never an input to a classification or a value."),
+    ),
+    "evidence_pack_rmc": DataAsset(
+        name="Regional missense constraint (includes data from the gnomAD v2.1.1 release): amino-acid regions and counts (optional evidence pack)",
+        path="reference/evidence_packs/rmc/ (gitignored, never tracked)",
+        owner="The gnomAD project (Broad Institute) and the authors of the regional missense constraint analysis",
+        licence="gnomAD v2.1.1 data under the gnomAD CC0 terms",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="Unrestricted under the gnomAD terms. Not redistributed here: the file is downloaded onto the user's machine by `setup.py --evidence-packs`, read in once, and not kept.",
+        attribution='Attribution line: "includes data from the gnomAD v2.1.1 release"; cite Chao et al. 2024 (bioRxiv preprint, PMID 38645134, doi 10.1101/2024.04.11.588920).',
+        share_alike=False,
+        version="regional missense constraint, gnomAD v2.1.1 release (transcripts_with_rmc), last modified Tue, 31 Oct 2023 00:00:36 GMT; reviewed copy SHA-256 a2785f7873e8..., "
+                "2,184,736 bytes",
+        retrieval_date="2026-12-13",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Source (one GET): https://storage.googleapis.com/gcp-public-data--gnomad/release/2.1.1/regional_missense_constraint/gnomAD_v2.1.1_transcripts_with_rmc.tsv, a "
+               "release file that does not change. Terms: the gnomAD CC0 terms, as approved by the owner for this pack. SCOPE: the Ensembl transcript, the amino-acid span "
+               "(build-independent), the observed and expected missense counts, their ratio and the region's p-value are kept; the table's GRCh37 genomic coordinates, gene "
+               "names and ids and its chi-square are dropped, and the table carries no splicing score. The table lists only transcripts in which regions of differing missense "
+               "tolerance were found, so a transcript that is absent from it says nothing and no line is printed for it. A region is matched to a missense variant by the "
+               "variant's amino-acid position on the same Ensembl transcript, and only when the region edges' residues agree with the program's own protein model for "
+               "that transcript. Context only; never an input to a classification or a value."),
+    ),
+    "mavedb_scores": DataAsset(
+        name="MaveDB experimental functional-assay scores for the genes the program reports on, CC0 and CC BY 4.0 score sets only (optional pack)",
+        path="reference/mavedb/ (gitignored, never tracked)",
+        owner="Each score set's own submitters (the investigators of the assay); distributed by MaveDB (Brotman Baty Institute, University of Washington, and the "
+              "Walter and Eliza Hall Institute)",
+        licence="PER SCORE SET, as MaveDB's record of each set states it: only sets under CC0 1.0 or CC BY 4.0 are kept; CC BY-SA 4.0, CC BY-NC-SA 4.0 and "
+                "\"Other - See Data Usage Guidelines\" sets are skipped (license list read from MaveDB's API, 2026-12-13). MaveDB's own code is AGPL-3.0 and none of it "
+                "is used.",
+        commercial_use=CommercialUse.PERMITTED_WITH_ATTRIBUTION,
+        redistribution="CC0 sets are unrestricted; CC BY 4.0 sets need credit, a link to the license and a note of changes. Not redistributed here anyway: the "
+                       "table is built on the user's machine by `setup.py --mavedb`, and `reference/` is never tracked.",
+        attribution="Cite MaveDB (Esposito D et al., Genome Biol 2019;20:223, PMID 31679514; Rubin AF et al., Genome Biol 2025;26:13, PMID 39838450) and each "
+                    "score set's own publication, which the pack's record carries per set and the report prints beside each score with the set's URN and "
+                    "license; the source line states what was changed (core/mave_scores.CHANGES).",
+        share_alike=False,
+        version="Fetched live from the MaveDB API (https://api.mavedb.org/api/v1) when installed; the pack's record lists every score set kept, its license "
+                "as read on the day of the install, and its publication",
+        retrieval_date="2026-12-13 (the license list and a sample of score sets, read while the pack was built); each install records its own date",
+        disposition="FETCH_OR_USER_SUPPLIED",
+        runtime_loaded=True,
+        notes=("Optional pack (`python setup.py --mavedb`; not part of `--all`): without it no report page changes. A score is research evidence from a "
+               "laboratory assay shown beside a variant the program already reports; it never makes or changes a call, a status, a headline or a value, and "
+               "carries no dollar figure. Only rows MaveDB itself maps onto a MANE Select transcript (protein-level sets) or onto a GRCh38 single-nucleotide "
+               "change (nucleotide-level sets) are kept; the MANE Select accessions come from the MANE v1.5 summary (row evidence_pack_mane, the same pinned "
+               "file), of which only the reported genes' accessions are kept. Sets with a data-usage policy of their own, private or superseded sets, and "
+               "drug-selection arms are left out. A set's license can change after publication, so each set's record is read again right before its "
+               "scores are fetched and a set no longer CC0 or CC BY 4.0 is refused."),
     ),
     "expansionhunter": DataAsset(
         name="ExpansionHunter repeat catalog and binary",

@@ -18,7 +18,7 @@ from pipeline.context import RunContext
 def run(ctx: RunContext):
     """Stage 24 of 29: carrier report (the hypothetical-value section is added to its text), emergency card, narrative report.
 
-    Reads: ancestry_result, apoe_genotype, carrier_result, clinical_variants_result, counseling_result, econ_gate_errors, econ_payload, genetic_age_result, hla_result, interactions_result, mr_result, msg, mt_result, output_path, pgx_result, pgx_sim_result, phewas_result, prs_result, qc_result, roh_result, tier1_results, traits_result, wellness_result, y_result.
+    Reads: ancestry_result, apoe_genotype, carrier_result, clinical_variants_result, counseling_result, econ_gate_errors, econ_payload, gene_detection_result, genetic_age_result, hla_result, interactions_result, mr_result, msg, mt_result, output_path, pgx_result, pgx_sim_result, phewas_result, prs_result, qc_result, roh_result, tier1_results, traits_result, wellness_result, y_result.
     Writes: file_label.
     """
     args = ctx.args
@@ -36,6 +36,7 @@ def run(ctx: RunContext):
         econ_gate_errors = ctx.econ_gate_errors
     if "econ_payload" in ctx:
         econ_payload = ctx.econ_payload
+    gene_detection_result = ctx.gene_detection_result if "gene_detection_result" in ctx else None
     if "genetic_age_result" in ctx:
         genetic_age_result = ctx.genetic_age_result
     if "hla_result" in ctx:
@@ -113,6 +114,14 @@ def run(ctx: RunContext):
             log("  Emergency card skipped: module not loaded")
         else:
             log("Generating emergency medical genetics card ...")
+            # CIViC cancer-treatment evidence (an optional local pack) for a variant the gene screen read, at evidence level A or B: passed on only when something matches, so a run without
+            # the pack builds the card exactly as before
+            _cancer_evidence: list = []
+            try:
+                from report.evidence_context import card_evidence as _card_evidence
+                _cancer_evidence = _card_evidence(gene_detection_result)
+            except Exception as _ce:
+                log(f"  WARNING: CIViC evidence for the emergency card failed: {_ce}")
             try:
                 ec_html = build_emergency_card(
                     file_label=Path(_provenance_path(args)).name,
@@ -125,6 +134,7 @@ def run(ctx: RunContext):
                     hla_result=hla_result,
                     interactions_result=interactions_result,
                     report_link=str(output_path.name),
+                    **({"cancer_treatment_evidence": _cancer_evidence} if _cancer_evidence else {}),
                 )
                 ec_path = output_path.parent / "emergency_card.html"
                 emit_text(ec_path, _stamp_html(ec_html),

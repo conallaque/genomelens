@@ -177,7 +177,7 @@ def test_readme_replication_count_matches_the_sibling_repo():
     actual = sorted(d.name for d in (sibling / "replications").iterdir()
                     if d.is_dir() and not d.name.startswith(("_", ".")) and
                     (d / "model.py").is_file() and (d / "reference.py").is_file())
-    readme = (root / "README.md").read_text(encoding="utf-8")
+    readme = ((root / "README.md").read_text(encoding="utf-8") + "\n" + (root / "docs" / "OVERVIEW.md").read_text(encoding="utf-8"))
 
     words = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6}
     stated = {words[m.lower()] for m in re.findall(
@@ -212,7 +212,7 @@ def test_readme_does_not_claim_this_engine_is_validated_against_published_models
     import re
 
     root = pathlib.Path(__file__).resolve().parents[2]
-    readme = (root / "README.md").read_text(encoding="utf-8")
+    readme = ((root / "README.md").read_text(encoding="utf-8") + "\n" + (root / "docs" / "OVERVIEW.md").read_text(encoding="utf-8"))
     for line in readme.splitlines():
         if not re.search(r"validated against published", line, re.I):
             continue
@@ -238,7 +238,7 @@ def test_readme_cites_only_tests_that_exist():
     import re
 
     root = pathlib.Path(__file__).resolve().parents[2]
-    readme = (root / "README.md").read_text(encoding="utf-8")
+    readme = ((root / "README.md").read_text(encoding="utf-8") + "\n" + (root / "docs" / "OVERVIEW.md").read_text(encoding="utf-8"))
     cited = sorted(set(re.findall(r"`(test_[A-Za-z0-9_]+)`", readme)))
     assert cited, "expected the README to cite test names"
 
@@ -900,8 +900,8 @@ def test_readme_quantitative_claims_match_the_current_commit():
     # Whitespace-normalized: the README is hard-wrapped prose, so a figure and
     # its unit routinely straddle a line break. A drift check that fails on
     # reflow gets disabled, and a disabled check is how the figures drifted.
-    readme = " ".join((root / "README.md")
-                      .read_text(encoding="utf-8").split())
+    readme = " ".join(((root / "README.md").read_text(encoding="utf-8") + "\n"
+                       + (root / "docs" / "OVERVIEW.md").read_text(encoding="utf-8")).split())   # the front page and the full overview it links
 
     # 1. registry provenance: the registry the reports print the share of. `PARAMS` also indexes the cohort simulator's scenario
     # inputs (A9), which are registered apart from it and are not part of the printed share, so count from the burden itself.

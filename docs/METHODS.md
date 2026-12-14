@@ -352,7 +352,7 @@ all, and a non-tester forfeits *100%* of the value. Weighting surplus by partici
 
 ```math
 W = \theta \cdot S,\qquad
-\underbrace{(\theta_L-\theta_C)\,S_{\text{local}}}_{\text{access channel}}
+W_L - W_C = \theta_C\,(S_{\text{local}} - S_{\text{central}}) + \underbrace{(\theta_L-\theta_C)\,S_{\text{local}}}_{\text{access channel}}
 ```
 
 The participation gap is **not an assumption**. Miller & Tucker (2018, *Management Science*)
@@ -371,7 +371,7 @@ more conservative than that literature**, whose implied control-vs-notice ratio 
 larger. Even so, the access channel is worth **\$6,175** — *larger than the entire
 per-person privacy effect (\$3,923)*.
 
-So the dominant welfare loss from centralization is **Akerlof-style unravelling among the
+So the dominant welfare loss from centralization is **Akerlof-style unraveling among the
 people who never test at all** — a deadweight loss concentrated in transactions that never
 happen, which is precisely why it is easy to miss: it is invisible in the data of people who
 did test. It also reframes what this tool is. GenomeLens is not mainly "the private option
@@ -673,7 +673,7 @@ Support HTA Decisions*, convened by ICER, NICE and CDA-AMC, October 2026), on a 
 **25 · Where a polygenic score sits is read among people of one's own ancestry**
 
 ```math
-\text{percentile}=100\times\frac{\#\{j\in N_{100}:\ s_j<s\}+\tfrac12\,\#\{j\in N_{100}:\ s_j=s\}}{100}
+\text{percentile}=100\times\frac{\#\{j\in N_{100}:\ s_j \lt s\}+\tfrac12\,\#\{j\in N_{100}:\ s_j=s\}}{100}
 ```
 
 *In plain English:* a polygenic score has no meaning on its own: its percentile says how it compares with other people's, and the answer depends on whose. The program used to compare every score with a European model, so for

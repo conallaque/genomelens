@@ -126,6 +126,8 @@ main [id]{scroll-margin-top:64px}
   .dt-tiles{grid-template-columns:repeat(4,1fr);gap:10px;margin:0 0 14px}
   .dt-tile{display:flex;align-items:center;gap:12px;text-align:left;padding:10px 14px}
   .dt-tile .stat-n{font-size:26px;line-height:1.1;min-width:2.2ch}
+  .dt-tile .stat-n{flex:0 0 auto}
+  .dt-tile .dt-l{flex:1 1 0;min-width:0}
   .dt-l{margin-top:0;font-size:12.5px;line-height:1.3}
 }
 /* the fourth tile's second line: the analytical coverage beside the file's grade (F2 (a)) */

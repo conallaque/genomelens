@@ -49,7 +49,7 @@ The health-economics engine: turns findings into costs, QALYs and net monetary b
 
 <!-- BEGIN GENERATED: module table -->
 
-228 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 138 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
+230 modules. Status comes from `validation/production_reachability.json`; regenerate after any move. 138 more files are aliases left at old paths by the restructure (each names the module's new home in its first line) and are not listed.
 
 | Module | Lines | Runs in | What it does (first docstring line) |
 |---|---:|---|---|
@@ -65,7 +65,7 @@ The health-economics engine: turns findings into costs, QALYs and net monetary b
 | `adapters/research_iron_cvd.py` | 560 | production | Iron, lipid and cardiovascular-risk research models: eight adapters (Phase 9 family B2). |
 | `adapters/research_lifetime_timing.py` | 548 | production | BRCA1 lifetime, timing and reproductive research models: eleven adapters, none a headline, none a total. |
 | `adapters/research_pediatric.py` | 221 | production | The pediatric economist models (29 pathways), for a genome that fires one of their registry rows. |
-| `adapters/research_pgx.py` | 1,234 | production | The pharmacogenomic research models, for a genome with an actionable PGx result (Phase 9, batch B1). |
+| `adapters/research_pgx.py` | 1,383 | production | The pharmacogenomic research models, for a genome with an actionable PGx result (Phase 9, batch B1). |
 | `adapters/rows.py` | 430 | production | The row types every research-model and audit adapter returns, the rules a row must keep, and the adapter type itself. |
 | `attribution/attribution_status.py` | 117 | production | Attribution, with REFUTED meaning something precise and narrow. |
 | `attribution/economic_attribution.py` | 459 | production | What an economic number must carry before anyone may read it. |
@@ -190,7 +190,7 @@ The health-economics engine: turns findings into costs, QALYs and net monetary b
 | `pathways/pgx/pgx_pathways.py` | 1,225 | production | Medication-specific pharmacogenomic economic pathways. |
 | `pathways/pgx/pgx_value_qualification.py` | 579 | production | What qualifies each pharmacogenomic value, separately from whether to keep it. |
 | `pathways/pgx/usual_care_comparator.py` | 260 | production | Costed usual-care arms for CYP2C19-guided antiplatelet therapy. |
-| `pathways/read_scan_value.py` | 573 | production | What GenomeLens calculates for each finding of the read-level scans, beside the reason no published anchor supports it. 2026-11-08, decision |
+| `pathways/read_scan_value.py` | 601 | production | What GenomeLens calculates for each finding of the read-level scans, beside the reason no published anchor supports it. 2026-11-08, decision |
 | `pathways/reproductive/alpha_globin.py` | 147 | production | What an alpha-globin copy number read from the sequencing reads means for a couple's risk (G3 H-22 / D-A-112, the reproductive half, 2026-12 |
 | `pathways/reproductive/cascade_value.py` | 348 | production | Family-cascade value, and one diagnostic-odyssey evaluation. |
 | `pathways/reproductive/ivf_pgt_cost.py` | 75 | production | The cost of acting on a carrier result by IVF with preimplantation testing, sourced (route 09, lane B, B11, 2026-11-24). |
@@ -200,6 +200,7 @@ The health-economics engine: turns findings into costs, QALYs and net monetary b
 | `pathways/reproductive/reproductive_risk_costs.py` | 501 | production | A cost on every reproductive risk the carrier screen identifies. 2026-10-21. |
 | `pathways/reproductive/reproductive_value.py` | 931 | production | Reproductive value of carrier status, reported as its own arm. |
 | `pathways/reproductive/roh_panel_value.py` | 246 | production | A dollar value on the runs-of-homozygosity finding: the carrier-panel decision it informs. 2026-11-06. |
+| `pathways/reproductive/roh_relatedness_value.py` | 173 | not classified | What a long-run F_ROH adds to the carrier-panel decision, if a couple's own kinship equals it: a labeled, conditional estimate. 2026-12-13. |
 | `pathways/testing/test_substitution.py` | 258 | production | Replacement-cost valuation: the billable tests a sequenced genome displaces. |
 | `program/newborn_cf.py` | 164 | tools only | Newborn screening for cystic fibrosis (CF): no screening, today's IRT-then-DNA screen, and genome sequencing as a third arm, per 100,000 US |
 | `program/newborn_fp.py` | 168 | tools only | The parents' quality-of-life burden of a false-positive newborn screen, on one footing across the eight models (P2.6, 2026-12-03). |
@@ -246,6 +247,7 @@ The health-economics engine: turns findings into costs, QALYs and net monetary b
 | `research/case_result.py` | 985 | production | A case result: one structured finding, run through the production engine and |
 | `research/conditional_pgx_model.py` | 366 | production | Two-arm conditional decision model for pharmacogenomic pathways. |
 | `research/discovery_modifiers.py` | 1,364 | production | Clinical context modifies the USUAL-CARE arm, and usually downward. |
+| `research/drug_action_econ.py` | 621 | not classified | What acting on a drug-response finding is worth against not acting, in QALYs and dollars, with the guideline's own text left out. |
 | `research/dual_run.py` | 269 | production | Legacy and qualified economics, side by side, with the difference explained. |
 | `research/exposure_reconstruction.py` | 205 | production | Reconstruct lifetime drug exposure from annual evidence, with bounds. |
 | `research/genome_bloodwork_view.py` | 96 | production | The genome x bloodwork state ladder, resolved by the real resolver. |
@@ -276,7 +278,7 @@ The health-economics engine: turns findings into costs, QALYs and net monetary b
 | `totals/gene_detection_values.py` | 133 | production | An economics consumer for the gene-detection screen: every one of its 62 conditions gets a labeled value or a specific reason (RC9 M-01, 202 |
 | `totals/health_economics.py` | 6,949 | production | Health Economics — Clinical & Payer ROI for Genomic Interventions |
 | `totals/modeled_total.py` | 8,268 | production | The modeled value of every finding, combined once. NOT the qualified total. |
-| `totals/projected_value.py` | 836 | production | Beside every finding that has no sound economic value, the value GenomeLens projects on its own assumptions. 2026-10-21. |
+| `totals/projected_value.py` | 885 | production | Beside every finding that has no sound economic value, the value GenomeLens projects on its own assumptions. 2026-10-21. |
 | `totals/row_estimates.py` | 886 | production | Labeled, cited estimates for the report rows that would otherwise carry no figure (RC2, the project's report-completeness plan, 2026-12-01). |
 | `totals/unanchored_variants.py` | 339 | production | A labeled expected-burden figure for a ClinVar pathogenic finding in a gene with no modeled condition (RC2b, 2026-12-01). |
 | `totals/warfarin_genotype.py` | 198 | production | The person-level value of genotype-guided warfarin dosing for one VKORC1 x CYP2C9 genotype, with CYP4F2 as a modifier (E-885, the project's  |

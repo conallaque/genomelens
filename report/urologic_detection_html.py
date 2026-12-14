@@ -108,7 +108,7 @@ def _summary_table(conds: list, names: dict) -> str:
             f"<tbody>{rows}</tbody></table></div>")
 
 
-def _blocks(conds: list, names: dict) -> str:
+def _blocks(conds: list, names: dict, build: str | None = None) -> str:
     out = ""
     for cat in _CATEGORY_ORDER:
         group = sorted((c for c in conds if c.get("category") == cat), key=lambda c: (_ORDER.get(c["status"], 3), c["name"]))
@@ -117,7 +117,7 @@ def _blocks(conds: list, names: dict) -> str:
         out += (f'<h3 style="margin:28px 0 8px;padding:7px 12px;background:#eef3f8;border-left:4px solid #2b5f8e;border-radius:4px;font-size:1.05em;'
                 f'color:#1a2b3c">{_e(names.get(cat, cat))}</h3>')
         for c in group:
-            block = _condition_block(c, True)
+            block = _condition_block(c, True, build)          # the build lets the optional MaveDB scores match a GRCh38 allele; "" unless that pack is installed
             out += block if _ORDER.get(c["status"], 3) in _OPEN else _collapse(block, c)
     return out
 
@@ -252,7 +252,7 @@ it lists every small variant the file carries in the gene, named on the standard
 only where the file shows the coding exons were read at adequate depth, and never for a condition caused mostly by deletions.{_e(stale)}
 </p>
 <p style="color:#41505f;margin:6px 0">{_count_line(conds)}</p>
-{_summary_table(conds, names)}{_coverage(res, conds)}{_blocks(conds, names)}{_cannot_read(data.get("not_assessed", []), res.get("gene_depth"))}{_not_read(data.get("research_only", []), res, clinical_variants)}{_see_also(data.get("see_also", []), present)}
+{_summary_table(conds, names)}{_coverage(res, conds)}{_blocks(conds, names, res.get("build"))}{_cannot_read(data.get("not_assessed", []), res.get("gene_depth"))}{_not_read(data.get("research_only", []), res, clinical_variants)}{_see_also(data.get("see_also", []), present)}
 <div class="anc-caveat" style="margin-top:14px"><strong>Assay scope: {_e(res.get('assay_scope', 'UNKNOWN'))}.</strong> {_e(res.get('assay_scope_note', ''))}</div>
 <div style="background:#fff6e5;border-left:4px solid #d29922;border-radius:0 8px 8px 0;padding:12px 16px;margin:10px 0;line-height:1.55;
 font-size:.92em">⚠️ <strong>{_e(res.get('negative_note', ''))}</strong></div>

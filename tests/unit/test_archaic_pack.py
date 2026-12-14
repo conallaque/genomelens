@@ -508,7 +508,7 @@ def _stub_main(monkeypatch, tmp_path, argv):
     monkeypatch.setattr(S, "REF_DIR", ref)
     monkeypatch.setattr(S, "ARCHAIC_DIR", ref / "archaic")
     monkeypatch.setattr("sys.argv", ["setup.py", *argv])
-    for name in ("check_java", "check_python_packages", "check_disk_space", "setup_beagle", "setup_pgs_catalog", "setup_pgs_af", "setup_ancestry", "write_manifest"):
+    for name in ("check_java", "check_python_packages", "check_disk_space", "setup_beagle", "setup_pgs_catalog", "setup_pgs_af", "setup_ancestry", "setup_evidence_packs", "write_manifest"):
         monkeypatch.setattr(S, name, lambda *a, **k: True)
     monkeypatch.setattr(S, "setup_clinvar", lambda force=False: True)
 
