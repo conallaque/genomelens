@@ -544,7 +544,7 @@ to avoid asserting a finding the labs contradict.
 
 ### 5.1 Thrombophilia (Factor V Leiden, prothrombin G20210A) + D-dimer — AGAINST
 
-The brief asked for scepticism here. The evidence is worse than sceptical: a
+The brief asked for skepticism here. The evidence is worse than skeptical: a
 formal evidence-review body **recommends against the testing itself.**
 
 EGAPP Working Group, Genet Med 2011;13(1):67-76 (PMID 21150787,

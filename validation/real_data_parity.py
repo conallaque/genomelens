@@ -94,7 +94,7 @@ def build_one(spec: dict) -> tuple[dict, str]:
     payload = build_payload(
         sample_id=spec["sample_id"], markers=markers, genotypes=genos,
         reconciliation=recon, phenoage=pa, subject_sex=spec["sex"],
-        limitations=["Public validation sample. Software behaviour only; "
+        limitations=["Public validation sample. Software behavior only; "
                      "no clinical conclusion is drawn."])
     return payload, render_hormone_html(payload)
 

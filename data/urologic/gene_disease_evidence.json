@@ -498,7 +498,7 @@
    "dossier": "g6_hsp",
    "gene": "REEP2;CAPN1;UBAP1;UBQLN2;AP4B1;KIF1A",
    "pmids": "39704400",
-   "why_excluded": "Not quantifiable: the cohort enrols patients with bladder complaints, so n of 1-2 gives no frequency (g6-misc-02)."
+   "why_excluded": "Not quantifiable: the cohort enrolls patients with bladder complaints, so n of 1-2 gives no frequency (g6-misc-02)."
   },
   {
    "claimed_link": "HSAN4 / CIPA (AR; ClinGen Definitive 2021-11-17): neurogenic bladder",

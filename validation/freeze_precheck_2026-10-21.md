@@ -26,11 +26,11 @@ the code at `a2b74fb`. The triage was made by a read-only reviewer; the three hi
 * **Project decisions** (policy, not defects): the uncalled-site contract (a or b); what a second allele is worth
   (`CANDIDATE_ANCHOR_COLLISIONS`); who owns the anchored carrier diseases; whether VCV000017662 is per-ALT evidence for BRCA1
   185delAG; the abacavir `p_rx` horizon (0.02 in one table, 0.0004 in the other); the pediatric age rule (an age-specific value,
-  or a refusal past infancy: only 2 of 58 modelled calculations set `max_age`); whether refused flat constants keep printing under
+  or a refusal past infancy: only 2 of 58 modeled calculations set `max_age`); whether refused flat constants keep printing under
   the 2026-10-21 hypothetical tier; the cross-item totals policy; how external cost-effectiveness studies are keyed.
 * **Needs research, not code**: the personal sheet's unsourced constants (`_PREDIAB_PROGRESSION_10YR`, `_T2D_COST`, `_T2D_QALY`,
   `_DPP_COST_10YR`, the biological-age multipliers). `_DPP_RRR` is already the 10-year 0.34. Their current state is visible and
-  labelled assumption, never headline-eligible.
+  labeled assumption, never headline-eligible.
 * **Could not be reproduced without a genome that carries the row**: a person-perspective pediatric row printing "ΔCost $0" with
   no insurer cost. The cause is located (`report/econ_anchor.py` entities for the conditional and lifetime rows get no
   `payer_components`), but the display was not changed blind. To be checked on the cohort run.

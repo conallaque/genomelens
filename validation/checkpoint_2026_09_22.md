@@ -255,7 +255,7 @@ too *small* — it had ample rows. A variant-only file lists only positions
 differing from the reference, so the homozygous stretches a run is made of
 are exactly the rows it omits. The scan was structurally incapable of finding
 the run and then reported `none_detected`, which downstream reads as a
-measured negative and feeds reproductive counselling as "no evidence of
+measured negative and feeds reproductive counseling as "no evidence of
 recent parental relatedness".
 
 ### Two things now close it
@@ -366,7 +366,7 @@ copied, grepped, indexed, or run against at any point in this work.
 
 # Economic engine — second pass, 2026-09-22
 
-The instruction was to optimise the economic engine. The honest summary is
+The instruction was to optimize the economic engine. The honest summary is
 that it now books **less** money than before, and every dollar it does book
 is traceable. Two of the three largest changes were **corrections downward**.
 
@@ -379,11 +379,11 @@ specific missing parameter. I worked the largest ones:
 | blocked row | missing parameter | outcome |
 |---|---|---|
 | `benefit:hfe_hh1_management` (PSA mean **$20,862**) | Medicare PFS price for CPT 99195 | **NOT RESOLVED** — no primary CMS figure obtainable; the one aggregator value could not be verified on the page it came from |
-| `benefit:pgx:tpmt_nudt15_thiopurine` | P(active thiopurine \| prevalent IBD) | **NOT RESOLVED** — every available figure is ever-use or single-centre, which is exactly the evidence class the code already rejected |
+| `benefit:pgx:tpmt_nudt15_thiopurine` | P(active thiopurine \| prevalent IBD) | **NOT RESOLVED** — every available figure is ever-use or single-center, which is exactly the evidence class the code already rejected |
 | `benefit:cascade:fh_relative_identification` | P(actionable \| carrier); value per relative | **SHARPENED, not resolved** — see below |
 
 **Two blockers survived contact with the literature.** That is a finding: the
-remaining gaps are not sloppiness. The code had already characterised both
+remaining gaps are not sloppiness. The code had already characterized both
 precisely, and I could not do better than its existing description.
 
 ## Corrections that reduced booked value
@@ -505,12 +505,12 @@ disease is a deliberate refusal, not an oversight.
 | probe | result |
 |---|---|
 | HFE phlebotomy unit price | genuine evidence gap — no primary CMS figure obtainable |
-| TPMT thiopurine utilisation | genuine evidence gap — every available figure was the ever-use, single-centre class the code had already examined and rejected |
+| TPMT thiopurine utilization | genuine evidence gap — every available figure was the ever-use, single-center class the code had already examined and rejected |
 | carrier anchor coverage | not a gap — the architecture was right and I was wrong |
 
 The remaining `UNSOURCED` markers (`pgx_triggers.py`, `pgx_cea_resolution.py`,
 `gene_anchors.py`) are very likely the same shape. They are not sloppiness;
-each is a precisely characterised gap with a stated "what would settle it".
+each is a precisely characterized gap with a stated "what would settle it".
 
 ---
 

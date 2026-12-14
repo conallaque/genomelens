@@ -275,7 +275,7 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
     ap.add_argument("--run", action="store_true"), ap.add_argument("--score", action="store_true")
     ap.add_argument("--cache", type=Path, required=True), ap.add_argument("--shard", default="0/1"), ap.add_argument("--samples")
-    ap.add_argument("--colorama-shim", help="a folder holding a colour-output stub for the preprocessor (it imports colorama only to colour messages)")
+    ap.add_argument("--colorama-shim", help="a folder holding a color-output stub for the preprocessor (it imports colorama only to color messages)")
     ap.add_argument("--out", type=Path), ap.add_argument("--report", type=Path, help="write the committed result file (scores, both tools side by side, inputs)")
     a = ap.parse_args(argv)
     if a.report:

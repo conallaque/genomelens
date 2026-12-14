@@ -74,13 +74,13 @@
    "effect_source": "GIFT, Gage BF et al., JAMA 2017;318(12):1115-1124. PMID 28973620",
    "effect_estimate": "composite RR 0.73 (95% CI 0.56-0.95) significant; the MONETISED component, major bleeding, is RR 0.24 (95% CI 0.05-1.15) on 2 versus 8 events and is NOT significant",
    "cost_source": "gi_bleed_index_with_mcc $14,272.86 against the registered $15,000; CMS Medicare Inpatient Hospitals by Geography and Service, national, 2024 program payment (econ/cost_utility_registry.py)",
-   "utility_source": "NONE: `major_bleed` is an explicit UTILITY_GAP -- 'not found; anaemia is not a substitute'",
+   "utility_source": "NONE: `major_bleed` is an explicit UTILITY_GAP -- 'not found; anemia is not a substitute'",
    "parameter_status": "COST_SOURCED_UTILITY_ABSENT",
    "canonical_cea_key": null,
    "canonically_wired": false,
    "external_cea": null,
    "classification": "RESEARCH_GAP",
-   "reason": "A real randomised effect exists and the event cost is sourceable to within 5% of the registered figure. Two things are unresolved: the monetised outcome (major bleeding) is a non-significant COMPONENT of a significant composite that is carried substantially by INR>=4, a surrogate which costs nothing; and no utility for an averted major bleed exists in the registry. NOT refuted -- RR 0.24 on 2 versus 8 events is an underpowered estimate pointing the right way, and the repository's own clopidogrel verdict states the principle: an interval crossing 1 'is not evidence of no effect either'.",
+   "reason": "A real randomized effect exists and the event cost is sourceable to within 5% of the registered figure. Two things are unresolved: the monetised outcome (major bleeding) is a non-significant COMPONENT of a significant composite that is carried substantially by INR>=4, a surrogate which costs nothing; and no utility for an averted major bleed exists in the registry. NOT refuted -- RR 0.24 on 2 versus 8 events is an underpowered estimate pointing the right way, and the repository's own clopidogrel verdict states the principle: an interval crossing 1 'is not evidence of no effect either'.",
    "open_questions": [
     "reprice on the composite, or source a major-bleed utility?",
     "the composite includes a costless surrogate, so a composite dollar figure would overstate the monetisable part"
@@ -97,7 +97,7 @@
    "booked_in_production": false,
    "clinical_action": "warfarin",
    "evidence_tier": "NO_ESTIMATE",
-   "effect_source": "same trial as CYP2C9; VKORC1 is not separately randomised",
+   "effect_source": "same trial as CYP2C9; VKORC1 is not separately randomized",
    "effect_estimate": "no separate estimate exists",
    "cost_source": "shares the warfarin event cost; CMS Medicare Inpatient Hospitals by Geography and Service, national, 2024 program payment (econ/cost_utility_registry.py)",
    "utility_source": "NONE: same `major_bleed` UTILITY_GAP",
@@ -129,7 +129,7 @@
    "canonically_wired": false,
    "external_cea": "CYP2C19-guided P2Y12 therapy in Veterans, Eur Heart J Qual Care Clin Outcomes 2023. PMID 35652783",
    "classification": "DEFENSIBLE_PROVENANCE_NOT_CANONICALLY_WIRED",
-   "reason": "Every component has a real in-repo source, and a published economic evaluation reaches the same SIGN: the VHA analysis reports +0.0027 QALY and -$527 per patient TESTED, dominant in 97.1% of simulations. The magnitudes are NOT comparable and an earlier note here treated them as though they were -- production's 0.0035 QALY and $300 are per CARRIER, so the two differ by roughly the carrier frequency. Direction transfers; magnitude does not. The canonical registry records this pathway as EFFECT_REFUSED on the ischaemic endpoint alone, which is a statement about one comparator, not about whether the pathway has economic value.",
+   "reason": "Every component has a real in-repo source, and a published economic evaluation reaches the same SIGN: the VHA analysis reports +0.0027 QALY and -$527 per patient TESTED, dominant in 97.1% of simulations. The magnitudes are NOT comparable and an earlier note here treated them as though they were -- production's 0.0035 QALY and $300 are per CARRIER, so the two differ by roughly the carrier frequency. Direction transfers; magnitude does not. The canonical registry records this pathway as EFFECT_REFUSED on the ischemic endpoint alone, which is a statement about one comparator, not about whether the pathway has economic value.",
    "open_questions": [
     "the VHA result requires de-escalation AND escalation together; production does not model which arm it assumes"
    ]
@@ -170,7 +170,7 @@
    "booked_in_production": true,
    "clinical_action": "tacrolimus",
    "evidence_tier": "MEASURED_NULL",
-   "effect_source": "Shuker et al., Am J Transplant 2016. PMID 26714287 (randomised, n=240); mechanism-to-outcome link: pooled n=1304, PMID 23480233",
+   "effect_source": "Shuker et al., Am J Transplant 2016. PMID 26714287 (randomized, n=240); mechanism-to-outcome link: pooled n=1304, PMID 23480233",
    "effect_estimate": "the strategy failed on its OWN mechanism: the primary endpoint is the proportion within target trough, null at 37.4% against 35.6%, p=0.79. Separately the mechanism is unlinked to the outcome -- trough concentration does not predict biopsy-proven rejection at any timepoint (PMID 23480233)",
    "cost_source": "NONE: `kidney_rejection_episode` is an explicit COST_GAP -- 'no rejection grouping exists'",
    "utility_source": "NONE for the monetised quantity: kidney_graft_functioning 0.83 (Neri L et al., PMID 23173709) exists, but it is a graft-STATE weight, not the utility of an averted rejection EVENT",
@@ -202,7 +202,7 @@
    "canonically_wired": false,
    "external_cea": "Sluiter et al., J Crohns Colitis 2019 (CEA within TOPIC). PMID 30698675 -- null PER PATIENT TESTED, which is the denominator production does NOT use",
    "classification": "DEFENSIBLE_PROVENANCE_NOT_CANONICALLY_WIRED",
-   "reason": "The effect is real, randomised, significant, and -- crucially -- established and monetised on the SAME outcome, so there is no estimand mismatch. The denominator trap resolves in production's favour: `p_adr` is conditioned on an actionable genotype, so the model is a PER-CARRIER model and the per-carrier arm is the significant one. What is missing is a sourced event cost and utility, which is a provenance gap, not a refutation.\nTHE NUMBER IS MILDLY ANTI-CONSERVATIVE, AND AN EARLIER NOTE HERE SAID THE OPPOSITE. Reading the rrr alone, 0.70 looks conservative against the published per-carrier 0.89. But the money comes from a PRODUCT: p_adr 0.35 x rrr 0.70 implies 24.5 percentage points averted per carrier prescribed, where TOPIC observed 22.9% against 2.6%, i.e. 20.3 points. Production is about 21% high. Flagged for repricing rather than withheld, because an overstated magnitude is not an absent effect.",
+   "reason": "The effect is real, randomized, significant, and -- crucially -- established and monetised on the SAME outcome, so there is no estimand mismatch. The denominator trap resolves in production's favor: `p_adr` is conditioned on an actionable genotype, so the model is a PER-CARRIER model and the per-carrier arm is the significant one. What is missing is a sourced event cost and utility, which is a provenance gap, not a refutation.\nTHE NUMBER IS MILDLY ANTI-CONSERVATIVE, AND AN EARLIER NOTE HERE SAID THE OPPOSITE. Reading the rrr alone, 0.70 looks conservative against the published per-carrier 0.89. But the money comes from a PRODUCT: p_adr 0.35 x rrr 0.70 implies 24.5 percentage points averted per carrier prescribed, where TOPIC observed 22.9% against 2.6%, i.e. 20.3 points. Production is about 21% high. Flagged for repricing rather than withheld, because an overstated magnitude is not an absent effect.",
    "open_questions": [
     "the event cost has no CMS grouping; a sourced figure is needed before this can be called fully wired"
    ]
@@ -227,7 +227,7 @@
    "canonically_wired": false,
    "external_cea": null,
    "classification": "RESEARCH_GAP",
-   "reason": "The trial that supports the thiopurine pathway did not test this gene, so its value can be neither confirmed nor refuted. Like VKORC1 it books nothing in production today, and like VKORC1 that is DEDUPLICATION keeping the higher-value sibling rather than a judgement about evidence.",
+   "reason": "The trial that supports the thiopurine pathway did not test this gene, so its value can be neither confirmed nor refuted. Like VKORC1 it books nothing in production today, and like VKORC1 that is DEDUPLICATION keeping the higher-value sibling rather than a judgment about evidence.",
    "open_questions": []
   },
   {
@@ -241,7 +241,7 @@
    "booked_in_production": true,
    "clinical_action": "simvastatin",
    "evidence_tier": "NO_ESTIMATE",
-   "effect_source": "I-PICC, JAMA Netw Open 2020. PMID 33270123 -- the only randomised trial of SLCO1B1-guided prescribing",
+   "effect_source": "I-PICC, JAMA Netw Open 2020. PMID 33270123 -- the only randomized trial of SLCO1B1-guided prescribing",
    "effect_estimate": "MEASURED BUT UNINFORMATIVE, which is neither of the two things the repository says elsewhere. Muscle symptoms WERE a prespecified secondary endpoint and events were counted: 2 against 3 across 408 patients, with no effect estimate derivable. Simvastatin was prescribed to ONE patient in the whole trial. The figure usually substituted, SEARCH OR 4.5 per C allele (PMID 18650507), is a GENOTYPE RISK at 80 mg simvastatin, a different quantity at a dose restricted by the FDA in 2011",
    "cost_source": "NONE for myopathy",
    "utility_source": "NONE",
@@ -275,7 +275,7 @@
    "canonically_wired": false,
    "external_cea": null,
    "classification": "DEFENSIBLE_PROVENANCE_NOT_CANONICALLY_WIRED",
-   "reason": "ADMITTED UNDER THE DECLARED TIER, AND THE TIER IS APPLIED CONSISTENTLY. This is a prospective genotype-guided dosing study with a historical comparator, a real event endpoint and a significant result, and its denominator -- per identified poor metaboliser -- matches the denominator production conditions on. That is structurally identical to the DPYD evidence base, so grading this pathway as review-pending while treating DPYD's as adequate would be two standards for one design. The non-randomised comparator is recorded as a caveat on the number, not as grounds to delete it.",
+   "reason": "ADMITTED UNDER THE DECLARED TIER, AND THE TIER IS APPLIED CONSISTENTLY. This is a prospective genotype-guided dosing study with a historical comparator, a real event endpoint and a significant result, and its denominator -- per identified poor metaboliser -- matches the denominator production conditions on. That is structurally identical to the DPYD evidence base, so grading this pathway as review-pending while treating DPYD's as adequate would be two standards for one design. The non-randomized comparator is recorded as a caveat on the number, not as grounds to delete it.",
    "open_questions": [
     "event cost unsourced; the historical comparator plausibly overstates the effect and no discount is currently applied"
    ]
@@ -300,7 +300,7 @@
    "canonically_wired": false,
    "external_cea": "Schackman BR et al., AIDS 2008;22(15):2025-2033. PMID 18784465 -- $36,700/QALY, +0.0033 QALY, +$110 per patient tested",
    "classification": "DEFENSIBLE_PROVENANCE_NOT_CANONICALLY_WIRED",
-   "reason": "The strongest effect evidence in the portfolio -- a randomised screening trial with a 100% negative predictive value -- and a published cost-effectiveness analysis for the same intervention at $36,700 per QALY. The production table already records the estimand distinction in its own `src` note (the published effect is per person tested; the registered QALY is per averted reaction), which is provenance the canonical registry never reads. Registered 0.95 is conservative against the published 1.0.",
+   "reason": "The strongest effect evidence in the portfolio -- a randomized screening trial with a 100% negative predictive value -- and a published cost-effectiveness analysis for the same intervention at $36,700 per QALY. The production table already records the estimand distinction in its own `src` note (the published effect is per person tested; the registered QALY is per averted reaction), which is provenance the canonical registry never reads. Registered 0.95 is conservative against the published 1.0.",
    "open_questions": [
     "the published ICER is conditional on a $4/month abacavir price gap that may no longer hold",
     "no sourced utility for an averted hypersensitivity reaction"
@@ -310,7 +310,7 @@
  "_specialist_corrections_applied": [
   "CYP2D6 was classified MEASURED_NULL on the claim that the effect was measured and not found. That is false: no trial has ever estimated a single-gene CYP2D6 effect, and the one economic evaluation is graded 'uninformative' by this repository, studies tricyclics rather than the codeine toxicity this row monetises, and is itself a two-gene panel. Reclassified ESTIMAND_INVALID on the demonstrated defect that the single registered value spans two clinical decisions with different outcomes and comparators. The withholding stands on the stronger ground; the report prose that asserted the weaker claim was corrected.",
   "CYP3A5 is argued from the primary endpoint (trough in target, p=0.79) and the unlinked mechanism (PMID 23480233, n=1304), NOT from the underpowered rejection secondary, which would be structurally symmetric with the CYP2C9 non-significance this audit retains.",
-  "SLCO1B1 retention CONFIRMED. I-PICC (PMID 33270123) did prespecify a muscle-symptom endpoint and counted 2 vs 3 events across 408 patients with simvastatin prescribed to one patient in the whole trial: measured but uninformative, which refutes nothing. Three places in this repository describe this evidence differently and a test docstring asserts a randomised null that does not exist.",
+  "SLCO1B1 retention CONFIRMED. I-PICC (PMID 33270123) did prespecify a muscle-symptom endpoint and counted 2 vs 3 events across 408 patients with simvastatin prescribed to one patient in the whole trial: measured but uninformative, which refutes nothing. Three places in this repository describe this evidence differently and a test docstring asserts a randomized null that does not exist.",
   "TPMT: the claim that 0.70 is conservative was backwards at the level of the product that reaches money (24.5pp implied vs 20.3pp observed).",
   "CYP2C19: the VHA comparison mixed per-tested against per-carrier denominators; only the sign transfers.",
   "Withheld rows were charging their full intervention cost while booking no benefit, contradicting the docstring of SUPPRESSED_FROM_PRICED_LIST. Both sides are now zeroed."
@@ -424,7 +424,7 @@
     "defect": "UGT1A1 effect rests on a historical-control comparison with no bias discount",
     "classification": "REAL_VALUE_DEFECT",
     "actioned": false,
-    "why_not": "correcting it requires CHOOSING a bias-adjustment methodology, which is a modelling decision rather than a parameter repair. Two sourced options: halve the log risk ratio per Turner RM et al., J R Stat Soc Ser A 2009;172(1):21-47 (PMID 19381328), justified by Sacks H et al., Am J Med 1982;72(2):233-40 (PMID 7058834), which found 79% of historically-controlled trials favourable against 20% of randomised ones -- that moves RR 0.27 to ~0.52, i.e. rrr 0.729 -> ~0.48; or price on the lower confidence bound of the risk difference. Note the registered 0.60 already sits between the unadjusted 0.729 and the adjusted 0.48, so it is conservative against the observed effect and anti-conservative against the adjusted one.",
+    "why_not": "correcting it requires CHOOSING a bias-adjustment methodology, which is a modeling decision rather than a parameter repair. Two sourced options: halve the log risk ratio per Turner RM et al., J R Stat Soc Ser A 2009;172(1):21-47 (PMID 19381328), justified by Sacks H et al., Am J Med 1982;72(2):233-40 (PMID 7058834), which found 79% of historically-controlled trials favorable against 20% of randomized ones -- that moves RR 0.27 to ~0.52, i.e. rrr 0.729 -> ~0.48; or price on the lower confidence bound of the risk difference. Note the registered 0.60 already sits between the unadjusted 0.729 and the adjusted 0.48, so it is conservative against the observed effect and anti-conservative against the adjusted one.",
     "unblocked_by": "an operator decision on which discount to adopt"
    },
    {

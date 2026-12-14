@@ -364,7 +364,7 @@ from `preventr` corroborates nothing.
 ### Why the workbook is the genuine supplement and not a reconstruction
 
 The workbook was retrieved from a third-party mirror, not from the publisher.
-That warrants scepticism, so it was tested four ways:
+That warrants skepticism, so it was tested four ways:
 
 1. **Embedded authorship metadata predates publication.** `docProps/core.xml`
    gives `dc:creator = Shoshana Ballew` — a CKD-PC investigator and PREVENT

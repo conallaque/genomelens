@@ -48,7 +48,7 @@
   "lock_1_effect": {
    "current": "PATHWAY_UNREVIEWED",
    "cause": "the KeyRecord for DPYD/fluoropyrimidine carries pathway=\"\", and gate_for() returns EFFECT_UNREVIEWED for anything absent from EFFECTS. Opening it requires edits in TWO authorities, not one.",
-   "admissibility_finding": "EffectEvidence.gate() inspects kind and significance but NOT study design, so an entry with kind=GUIDED_VS_USUAL_CARE_EVENT and significant=True would return SUPPORTED on a historical-control cohort. Measured precedent: all existing entries admitted as SUPPORTED are randomised trials with concurrent comparator arms (abacavir PREDICT-1 PMID 18256392; thiopurines TOPIC PMID 26072396). No DPYD randomised comparison exists. Admitting one here would silently widen the registry's evidentiary standard for every future pathway."
+   "admissibility_finding": "EffectEvidence.gate() inspects kind and significance but NOT study design, so an entry with kind=GUIDED_VS_USUAL_CARE_EVENT and significant=True would return SUPPORTED on a historical-control cohort. Measured precedent: all existing entries admitted as SUPPORTED are randomized trials with concurrent comparator arms (abacavir PREDICT-1 PMID 18256392; thiopurines TOPIC PMID 26072396). No DPYD randomized comparison exists. Admitting one here would silently widen the registry's evidentiary standard for every future pathway."
   },
   "lock_2_parameters": {
    "current": "qaly_provenance UNSOURCED, cost_provenance UNSOURCED",

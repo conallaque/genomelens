@@ -1111,7 +1111,7 @@
   },
   "tag_or_proxy_checked": "0 of 38 curated records declare themselves a tag or proxy, so TAG_OR_PROXY_VALID is not available for any of them.",
   "containment_verified": "0 of 38 render definitive language on a homozygous-reference genome (no 'you carry', 'you have', 'pathogenic', 'homozygous for', 'carrier of'); 0 are at high/pathogenic significance (25 moderate, 13 low); 0 are in a REF-orientation-critical category; 0 are economically priced. They report associations and risk-score contributions, which is the weaker use the evidence supports.",
-  "instrument_needed": "GWAS Catalog effect alleles for these 38 rsIDs, or ClinVar classifications covering them. `setup.py --clinvar` fetches the full ClinVar VCF but distils pathogenic/likely-pathogenic ONLY, so it would adjudicate by ABSENCE from a P/LP table -- weaker than a classification, and a clinical judgement rather than a code change. Not run.",
+  "instrument_needed": "GWAS Catalog effect alleles for these 38 rsIDs, or ClinVar classifications covering them. `setup.py --clinvar` fetches the full ClinVar VCF but distils pathogenic/likely-pathogenic ONLY, so it would adjudicate by ABSENCE from a P/LP table -- weaker than a classification, and a clinical judgment rather than a code change. Not run.",
   "ratchet": {
    "uncertain_total_before": 44,
    "uncertain_total_after": 44,
@@ -1123,7 +1123,7 @@
   }
  },
  "_value_analysis": {
-  "question": "Not 'are these safe to leave' but 'would resolving them unlock defensible actionable value'. The optimisation target is maximum DEFENSIBLE actionable value, not the minimum value that is safe.",
+  "question": "Not 'are these safe to leave' but 'would resolving them unlock defensible actionable value'. The optimization target is maximum DEFENSIBLE actionable value, not the minimum value that is safe.",
   "rows_examined": 38,
   "rows_with_a_declared_cost_of_illness_anchor": 1,
   "rows_whose_gene_is_in_PGX_ECONOMICS": 0,

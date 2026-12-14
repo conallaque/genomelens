@@ -192,7 +192,7 @@
    "producer": "econ.lifetime.*",
    "evidence": "12 modules reachable only from tools/",
    "rendered": false,
-   "notes": "12 modules reachable only from tools/. NOT a missing capability: live cohort modelling exists in econ.markov. Recorded so the two are not confused, as they were in a draft of this audit."
+   "notes": "12 modules reachable only from tools/. NOT a missing capability: live cohort modeling exists in econ.markov. Recorded so the two are not confused, as they were in a draft of this audit."
   },
   {
    "capability": "variant_identity_verification",
@@ -220,7 +220,7 @@
    "evidence": "PROD_IMPORTED but NOT CALLED on either traced run, both of which used a 23andMe chip export.",
    "rendered": false,
    "required_inputs": [
-    "a VCF input (normalisation is not needed for chip genotype exports)"
+    "a VCF input (normalization is not needed for chip genotype exports)"
    ],
    "notes": "One of 15 modules production imports and this run never called. Not audited on the VCF path."
   },
@@ -267,7 +267,7 @@
    "consumer": "econ.health_economics.analyze_health_economics -> high_confidence",
    "evidence": "CALLED on all three traced runs; the first run's economics were PGx-dominated.",
    "rendered": true,
-   "notes": "DEFECT FOUND AND FIXED 2026-09-22 by this audit. pipeline.py projected pgx/core's 19-field per-gene result to 2 keys and _pgx_findings hardcoded confidence='high'. CYP2C19 resolved Poor Metabolizer from 1 of 2 callable variants (callability 50%, producer confidence 'moderate') and was booked at full value, labelled high, and placed in the list feeding the report's 'Top high-confidence interventions by ROI'. Value unchanged; the claim corrected. 17 tests, 3 mutations killed. PGx rows still carry NO identity_status -- see the manifest's blocker 6."
+   "notes": "DEFECT FOUND AND FIXED 2026-09-22 by this audit. pipeline.py projected pgx/core's 19-field per-gene result to 2 keys and _pgx_findings hardcoded confidence='high'. CYP2C19 resolved Poor Metabolizer from 1 of 2 callable variants (callability 50%, producer confidence 'moderate') and was booked at full value, labeled high, and placed in the list feeding the report's 'Top high-confidence interventions by ROI'. Value unchanged; the claim corrected. 17 tests, 3 mutations killed. PGx rows still carry NO identity_status -- see the manifest's blocker 6."
   },
   {
    "capability": "curated_source_identity_gating",
@@ -302,7 +302,7 @@
    "required_inputs": [
     "--bloodwork containing hormone values (e.g. testosterone, SHBG)"
    ],
-   "input_type": "MEASURED for supplied values; ONE DERIVED value, free testosterone, computed from total testosterone and SHBG and labelled 'Free Testosterone (est.)' with derived=true",
+   "input_type": "MEASURED for supplied values; ONE DERIVED value, free testosterone, computed from total testosterone and SHBG and labeled 'Free Testosterone (est.)' with derived=true",
    "evidence": "Driven directly: labs {testosterone: 480, shbg: 32} yield a \"Hormones\" system with Total Testosterone (derived=false), SHBG (derived=false) and Free Testosterone (est.) (derived=true), n_derived=1. `wellness.bloodwork` is PROD_IMPORTED and executed on both --bloodwork traced runs.",
    "notes": "DISTINCT FROM THE HORMONE SUBSYSTEM ABOVE, and this is why a blanket VALIDATION_ONLY claim would have been wrong. A reader who supplies testosterone does get a hormone result in the production report -- from wellness.bloodwork, not from any wellness.hormone_* module. The CLI help listing testosterone as an accepted lab value is therefore accurate."
   },
@@ -335,7 +335,7 @@
    "entrypoint": "pipeline.py",
    "producer": "risk.gene_detection.detect.analyze_gene_detection",
    "consumer": "report.gene_detection_html.build_gene_detection_html",
-   "evidence": "CALLED WITH PRODUCTION DATA and RENDERED on full runs of three inputs on 2026-10-04: a public 30x GIAB HG002 callset (log line 'Gene detection (BRCA1): none detected', section and gene_detection.json written), the same callset with a synthetic BRCA1 c.68_69del added ('pathogenic detected', flagged TRUE with its VCV/RCV accessions, agreeing with the clinical-variants section), and a GRCh37-labelled VCF (a 'Not run' block, no negative sentence).",
+   "evidence": "CALLED WITH PRODUCTION DATA and RENDERED on full runs of three inputs on 2026-10-04: a public 30x GIAB HG002 callset (log line 'Gene detection (BRCA1): none detected', section and gene_detection.json written), the same callset with a synthetic BRCA1 c.68_69del added ('pathogenic detected', flagged TRUE with its VCV/RCV accessions, agreeing with the clinical-variants section), and a GRCh37-labeled VCF (a 'Not run' block, no negative sentence).",
    "rendered": true,
    "required_inputs": [
     "a sequencing VCF whose build resolves to GRCh38"
@@ -1191,7 +1191,7 @@
   "wellness.urologic": "PROD_IMPORTED",
   "wellness.vitamin_d_dosing": "PROD_IMPORTED"
  },
- "_corrections": "Three draft findings of this audit were wrong and are recorded rather than quietly dropped. PSA, replacement-testing economics and Markov cohort modelling were each first classed TOOL_ONLY by matching the capability to the module with the matching NAME (econ.psa, econ.replacement_testing, econ.lifetime). Tracing the actual producer showed all three run in production from different modules. Name-matching a capability to a module is not reachability either.",
+ "_corrections": "Three draft findings of this audit were wrong and are recorded rather than quietly dropped. PSA, replacement-testing economics and Markov cohort modeling were each first classed TOOL_ONLY by matching the capability to the module with the matching NAME (econ.psa, econ.replacement_testing, econ.lifetime). Tracing the actual producer showed all three run in production from different modules. Name-matching a capability to a module is not reachability either.",
  "_trace_evidence": {
   "runs": [
    {

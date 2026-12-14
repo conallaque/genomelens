@@ -332,7 +332,7 @@ The 15 pathways split into two groups, and **each group fails a different test**
   source**, and there is no reason to assume the general working-population values.
 
 **There is no pathway for which both tests pass.** That is the specific finding that
-sinks the producer — not general scepticism about employer perspectives.
+sinks the producer — not general skepticism about employer perspectives.
 
 **Quantifying the horizon haircut, using only the repo's own cited parameters.**
 With `discount_rate = 0.03` (`params.py:194`, Second Panel, PMID 27623463) and

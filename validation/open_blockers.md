@@ -42,7 +42,7 @@ does `snps_df.index` lookups. Fixing one does not fix the other.
 **What would close it.** A canonical dense-genotype evidence layer that can
 return HOM_REF / HET / HOM_ALT / NO_CALL at an arbitrary locus from sequence
 evidence. Ancestry would then ask that layer rather than testing frame
-membership. Until such a layer exists, the honest interim behaviour is to
+membership. Until such a layer exists, the honest interim behavior is to
 report the assessable AIM fraction and refuse when it is too low — which is
 also not implemented.
 
@@ -100,7 +100,7 @@ of 48 panel rsIDs. The other 18 have no registry coordinate and are
 unreachable by mask, back-fill, or any rsID-keyed service. Coordinate coverage
 must close first or a genotype service silently inherits the same gap.
 
-**Migration hazard, previously realised.** `risk/carrier.py`'s own audit block
+**Migration hazard, previously realized.** `risk/carrier.py`'s own audit block
 records four entries whose REFERENCE base was recorded as pathogenic, and that
 three "did exactly that the first time gVCF reference blocks were resolved" --
 hom-ref counted two copies and reported AFFECTED. Six UNRESOLVED entries and
@@ -119,7 +119,7 @@ genotype with `evidence="confident_region"`.
 
 A state whose own contract forbids absence claims is the basis for one. The
 two resolutions point opposite ways and the choice is a clinical-safety
-judgement, not a refactor:
+judgment, not a refactor:
 
   (a) add it to `_HOM_REF_STATES` -- consistent with the mask's purpose, but
       widens the set of loci about which the engine may assert absence;
@@ -147,7 +147,7 @@ already runs, and reaches no report and no economic consumer.
   `allele_string(empty_frame, rsid) is None` but installs no mask, so
   `resolve_locus` would return MISSING anyway. It does not guard the mask case
   and would not break if the short-circuit were removed.
-- `tests/unit/test_callable_region_mask.py:343`, explicitly labelled
+- `tests/unit/test_callable_region_mask.py:343`, explicitly labeled
   "Anti-vacuity", asserts only that the strings `"mask_is_safe_for_build"` and
   `"callable_regions"` appear in `pipeline.py` source text. It would pass if
   the mask branch were unreachable.
@@ -253,7 +253,7 @@ positions by construction.** The homozygous-reference stretches that a run of
 homozygosity is made of are precisely the rows such a file omits. The scan is
 structurally incapable of finding a run, and then reports `none_detected`,
 which downstream reads as a measured negative and feeds reproductive
-counselling as "no evidence of recent parental relatedness".
+counseling as "no evidence of recent parental relatedness".
 
 So the failure is not low sensitivity. It is a **confident false negative
 whose confidence comes from the file format**, and it is worse than the empty

@@ -7,7 +7,7 @@ The $1,062.52 is POPular Genetics' comparison: a patient with no
 loss-of-function allele, having primary PCI where the default is ticagrelor
 or prasugrel, moved to clopidogrel. Weighting it by a US exposure chain
 (first MI x stent x the non-clopidogrel share) would apply the trial to
-patients it did not enrol and promote it to an expected lifetime value; that
+patients it did not enroll and promote it to an expected lifetime value; that
 conversion was tried and reverted. These tests keep it conditional, eligible
 only for the genotype the source supports, and out of every total.
 """
